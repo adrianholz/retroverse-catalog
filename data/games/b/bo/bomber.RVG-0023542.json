@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023542",
+  "title": "Bomber",
+  "year": 2005,
+  "developer": "Tec Toy",
+  "releases": [
+    {
+      "id": "RVR-0023984",
+      "system": "megadrive",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Bomber (Europe) (Sega Reactor)",
+          "hash": "c9869441d68892b32ce4fa806e6d8464",
+          "serial": "TECTOY-2005-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomber (USA) (Sega Gopher)",
+          "hash": "fd36dc99f8915416005880427fdae2d9",
+          "serial": "TECTOY-2005-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

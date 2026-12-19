@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0020563",
+  "title": "Disney Sing It",
+  "releases": [
+    {
+      "id": "RVR-0020814",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Disney Sing It (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RUIP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Sing It (Russia) (En,Ru)",
+          "serial": "RVL-RUIY-RUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Sing It (Scandinavia) (En,Sv,No,Da)",
+          "serial": "RVL-RUIX-SCN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Sing It (USA) (En,Fr,Es)",
+          "serial": "RVL-RUIE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

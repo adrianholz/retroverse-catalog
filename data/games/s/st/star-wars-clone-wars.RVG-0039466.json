@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039466",
+  "title": "Star Wars - The Clone Wars",
+  "releases": [
+    {
+      "id": "RVR-0040130",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Star Wars - The Clone Wars (Europe)",
+          "serial": "SLES-50826",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Clone Wars (France)",
+          "serial": "SLES-50827",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Clone Wars (Germany)",
+          "serial": "SLES-50828",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Clone Wars (USA)",
+          "serial": "SLUS-20510",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

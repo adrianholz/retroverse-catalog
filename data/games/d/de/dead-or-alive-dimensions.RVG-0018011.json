@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018011",
+  "title": "Dead or Alive - Dimensions",
+  "releases": [
+    {
+      "id": "RVR-0018262",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Dead or Alive - Dimensions (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "CTR-P-ADDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead or Alive - Dimensions (Japan)",
+          "serial": "CTR-P-ADDJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead or Alive - Dimensions (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "CTR-P-ADDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

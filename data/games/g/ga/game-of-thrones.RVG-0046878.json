@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046878",
+  "title": "Game of Thrones",
+  "releases": [
+    {
+      "id": "RVR-0047542",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Game of Thrones (Europe) (En,De,Pl,Ru)",
+          "serial": "FE-2011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Game of Thrones (Europe) (En,Fr,Es,It)",
+          "serial": "FE-2011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Game of Thrones (USA)",
+          "serial": "AT-2014",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

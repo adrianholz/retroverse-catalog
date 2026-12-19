@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0004118",
+  "title": "Fatal Fury",
+  "developer": "Takara",
+  "releases": [
+    {
+      "id": "RVR-0004141",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Fatal Fury (Europe)",
+          "hash": "36a155555d05d4a04f1ad8f367d8c9ca",
+          "serial": "SNSP-GN-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fatal Fury (USA)",
+          "hash": "44a0e420744a8c77a0832d079dd25476",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

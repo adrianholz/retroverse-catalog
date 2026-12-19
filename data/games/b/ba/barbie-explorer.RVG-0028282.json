@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028282",
+  "title": "Barbie - Explorer",
+  "releases": [
+    {
+      "id": "RVR-0028946",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Barbie - Explorer (Europe)",
+          "serial": "SLES-03692",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie - Explorer (Germany)",
+          "serial": "SLES-03694",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie - Explorer (Spain)",
+          "serial": "SLES-03696",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie - Explorer (USA)",
+          "serial": "SLUS-01361",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

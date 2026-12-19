@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010434",
+  "title": "Blackthorne",
+  "year": 2003,
+  "developer": "Mass Media",
+  "releases": [
+    {
+      "id": "RVR-0010658",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Blackthorne (Europe)",
+          "hash": "4c84df7f486bf96316e73cd655c0f46b",
+          "serial": "AQXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blackthorne (USA)",
+          "hash": "d0bb79fb5a05702ce8b7d03320fcdf52",
+          "serial": "AQXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

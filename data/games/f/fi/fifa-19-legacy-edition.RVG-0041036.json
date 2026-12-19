@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041036",
+  "title": "FIFA 19 - Legacy Edition",
+  "releases": [
+    {
+      "id": "RVR-0041700",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "FIFA 19 - Legacy Edition (Brazil) (En,Pt)",
+          "serial": "BLUS-31617",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 19 - Legacy Edition (Europe) (En,Fr,De,Es,It,Nl,Pl,Ru)",
+          "serial": "BLES-02258",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 19 - Legacy Edition (Japan)",
+          "serial": "BLJM-70001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 19 - Legacy Edition (Latin America) (En,Fr,Es)",
+          "serial": "BLUS-31616",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

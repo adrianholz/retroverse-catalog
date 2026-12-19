@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0021160",
+  "title": "Littlest Pet Shop",
+  "releases": [
+    {
+      "id": "RVR-0021411",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Littlest Pet Shop (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi,Pl,Cs)",
+          "serial": "RVL-RLPP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Littlest Pet Shop (USA) (En,Fr,Es)",
+          "serial": "RVL-RLPE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0004042",
+  "title": "Drakkhen",
+  "year": 1991,
+  "developer": "Infogrames",
+  "releases": [
+    {
+      "id": "RVR-0004065",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Drakkhen (Europe)",
+          "hash": "c24c4c442a4ca29cadb368a82dbf2b60",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Drakkhen (Germany)",
+          "hash": "00dec808d74998f8f95d804dc43fa0d1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Drakkhen (Japan)",
+          "hash": "38d2f009f6352f044dbaf6405cc2ef4a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Drakkhen (USA)",
+          "hash": "dbbf6ea2e52c988a1d519029ae4e731c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Drakkhen (World) (Evercade)",
+          "hash": "457d1e43ee85fc15a831479908c6957b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

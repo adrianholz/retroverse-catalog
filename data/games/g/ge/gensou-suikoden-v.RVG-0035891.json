@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0035891",
+  "title": "Gensou Suikoden V",
+  "releases": [
+    {
+      "id": "RVR-0036555",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Gensou Suikoden V (Japan)",
+          "serial": "SLPM-66286, SLPM-74238",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gensou Suikoden V (Japan) (Genteiban)",
+          "serial": "SLPM-66170",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

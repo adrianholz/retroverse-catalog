@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004667",
+  "title": "Mega Man 7",
+  "year": 1995,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0004696",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Mega Man 7 (Europe)",
+          "hash": "c533c4ef3d086acec510a6e3b55b3af3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man 7 (USA)",
+          "hash": "301d8c4f1b5de2cd10b68686b17b281a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

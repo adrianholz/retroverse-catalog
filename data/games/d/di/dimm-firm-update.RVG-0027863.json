@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027863",
+  "title": "DIMM Firm Update",
+  "releases": [
+    {
+      "id": "RVR-0028527",
+      "system": "naomi",
+      "versions": [
+        {
+          "name": "DIMM Firm Update (Japan) (Rev A)",
+          "serial": "GDS-0023A",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DIMM Firm Update (Japan) (Rev C)",
+          "serial": "GDS-0023C",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DIMM Firm Update (Japan) (Rev E)",
+          "serial": "GDS-0023E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

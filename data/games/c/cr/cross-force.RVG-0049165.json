@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049165",
+  "title": "Cross Force",
+  "developer": "Spectravision",
+  "releases": [
+    {
+      "id": "RVR-0049863",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Cross Force (Europe)",
+          "hash": "8f88309afad108936ca70f8b2b084718",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cross Force (USA)",
+          "hash": "c17bdc7d14a36e10837d039f43ee5fa3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

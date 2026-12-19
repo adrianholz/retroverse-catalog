@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0050388",
+  "title": "Puzzle Bobble Mini",
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0051179",
+      "system": "ngpc",
+      "versions": [
+        {
+          "name": "Puzzle Bobble Mini (Europe)",
+          "hash": "f371e9278973926ad01a0982772f16ae",
+          "serial": "0020",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puzzle Bobble Mini (Japan) (En)",
+          "hash": "25582ba7d573db17de4ff717f08d0221",
+          "serial": "0020",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "RVG-0007382",
+  "title": "The Legend of Zelda - Link's Awakening DX",
+  "year": 1998,
+  "developer": "Nintendo EAD",
+  "releases": [
+    {
+      "id": "RVR-0007510",
+      "system": "gb",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Legend of Zelda, The - Link's Awakening DX (France) (Proto) (1998-11-17)",
+          "hash": "340e4ab12d1151b68ec6425f509d115c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Link's Awakening DX (Germany) (Proto) (1998-11-16)",
+          "hash": "d09f2f5306655baf5b910a5c115dd77c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Link's Awakening DX (USA, Europe) (Proto) (1998-11-08)",
+          "hash": "3c0025edba53399e4fece1811d8e2be2",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0009095",
+      "system": "gbc",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Legend of Zelda, The - Link's Awakening DX (France) (Rev 1) (SGB Enhanced) (GB Compatible)",
+          "hash": "68242187b65166b5f8225b20e2021659",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Link's Awakening DX (France) (SGB Enhanced) (GB Compatible)",
+          "hash": "1043fd167d0ed9c4094e3c9d8e757f1e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Link's Awakening DX (Germany) (Rev 1) (SGB Enhanced) (GB Compatible)",
+          "hash": "b0080c2f1919a4bb0ea73b788f4a6786",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Link's Awakening DX (Germany) (SGB Enhanced) (GB Compatible)",
+          "hash": "e91fd46e7092d32ca264f21853f09539",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Link's Awakening DX (USA, Europe) (Rev 1) (SGB Enhanced) (GB Compatible)",
+          "hash": "ccbb56212e3dbaa9007d389a17e9d075",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Link's Awakening DX (USA, Europe) (Rev 2) (SGB Enhanced) (GB Compatible)",
+          "hash": "7351daa3c0a91d8f6fe2fbcca6182478",
+          "serial": "AZLE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Link's Awakening DX (USA, Europe) (SGB Enhanced) (GB Compatible)",
+          "hash": "07c211479386825042efb4ad31bb525f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

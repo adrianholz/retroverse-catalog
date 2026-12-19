@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027909",
+  "title": "Virtua Fighter 4",
+  "releases": [
+    {
+      "id": "RVR-0028573",
+      "system": "naomi2",
+      "versions": [
+        {
+          "name": "Virtua Fighter 4 (Japan) (Rev B)",
+          "serial": "GDS-0012B",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter 4 (Japan) (Rev C)",
+          "serial": "GDS-0012C",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

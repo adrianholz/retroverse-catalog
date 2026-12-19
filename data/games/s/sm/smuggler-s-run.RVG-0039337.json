@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039337",
+  "title": "Smuggler's Run",
+  "releases": [
+    {
+      "id": "RVR-0040001",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Smuggler's Run (Europe)",
+          "serial": "SLES-50055",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Smuggler's Run (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50061",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Smuggler's Run (USA)",
+          "serial": "SLUS-20065, SLUS-20065GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

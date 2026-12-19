@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0049749",
+  "title": "Mr. Do!'s Castle",
+  "developer": "Universal",
+  "releases": [
+    {
+      "id": "RVR-0050483",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Mr. Do!'s Castle (USA)",
+          "hash": "d1873645fee21e84b25dc5e939d93e9b",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053222",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Mr. Do!'s Castle (USA)",
+          "hash": "7eaa827c9976e24e47ef49e2b1e2f0f7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

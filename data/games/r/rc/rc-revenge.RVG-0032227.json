@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032227",
+  "title": "RC Revenge",
+  "releases": [
+    {
+      "id": "RVR-0032891",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "RC Revenge (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-02824",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RC Revenge (Japan)",
+          "serial": "SLPM-86635",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RC Revenge (USA)",
+          "serial": "SLUS-01168",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

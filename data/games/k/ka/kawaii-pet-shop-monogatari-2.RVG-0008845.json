@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008845",
+  "title": "Kawaii Pet Shop Monogatari 2",
+  "year": 2000,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0009052",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Kawaii Pet Shop Monogatari 2 (Japan) (GB Compatible)",
+          "hash": "25bd0ec7f8959a9a29c4af3c7d6fddde",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kawaii Pet Shop Monogatari 2 (Japan) (Rev 1) (GB Compatible)",
+          "hash": "6f4b114b010c05ed286e4470d165abe2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

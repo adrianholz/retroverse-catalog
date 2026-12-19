@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0047848",
+  "title": "Top Spin 2",
+  "releases": [
+    {
+      "id": "RVR-0048512",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Top Spin 2 (Asia)",
+          "serial": "TT-2005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Spin 2 (Europe)",
+          "serial": "TT-2005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Spin 2 (Japan)",
+          "serial": "TT-2005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Spin 2 (USA)",
+          "serial": "TT-2005",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

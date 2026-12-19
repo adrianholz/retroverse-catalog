@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0036739",
+  "title": "Killzone",
+  "releases": [
+    {
+      "id": "RVR-0037403",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Killzone (Europe) (Demo 1)",
+          "serial": "SCED-52846",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killzone (Europe) (Demo 2)",
+          "serial": "SCED-52759",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killzone (Europe) (En,Fr,De,Es,It) (Bonus Disc)",
+          "serial": "SCED-52899",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killzone (Europe) (En,Ru,El)",
+          "serial": "SCES-52893",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killzone (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+          "serial": "SCES-52004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killzone (Japan)",
+          "serial": "SLPM-66151",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killzone (Korea)",
+          "serial": "SCKA-20048",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killzone (USA)",
+          "serial": "SCUS-97402",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

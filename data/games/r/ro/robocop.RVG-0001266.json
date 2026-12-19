@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001266",
+  "title": "RoboCop",
+  "year": 1989,
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0001266",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "RoboCop (Europe)",
+          "hash": "6d7af07156398466e2a606509aa23baf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RoboCop (Japan)",
+          "hash": "76856ec3fae50267b7ae86652ca38ee3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RoboCop (USA)",
+          "hash": "4d95586eac0286d269875ebcf864a1e0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

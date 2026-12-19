@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0001861",
+  "title": "Anna",
+  "releases": [
+    {
+      "id": "RVR-0001861",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Anna (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "78a834567832dd2e7d92306f726e6bdd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Anna (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "8f42568fe3fa9b1b24670247406ae8bc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Anna (World) (Demo 3) (Aftermarket) (Unl)",
+          "hash": "b874704f668fb3cb3f1c3c8784357ea0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0045970",
+  "title": "Tom Clancy's Ghost Recon",
+  "releases": [
+    {
+      "id": "RVR-0046634",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Tom Clancy's Ghost Recon (Asia)",
+          "serial": "US-010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon (Europe) (En,Fr,Es,It)",
+          "serial": "US-006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon (Germany)",
+          "serial": "US-006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon (Japan)",
+          "serial": "US-006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon (USA)",
+          "serial": "US-006",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

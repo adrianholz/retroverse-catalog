@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011779",
+  "title": "Scrabble Scramble!",
+  "year": 2005,
+  "developer": "Visual Impact",
+  "releases": [
+    {
+      "id": "RVR-0012025",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Scrabble Scramble! (Europe)",
+          "hash": "b0d1a5d5633e521dc9116f866b3e3cd4",
+          "serial": "BLAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scrabble Scramble! (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "822cd888edfe00dea8cf75a848c64988",
+          "serial": "BLAX",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

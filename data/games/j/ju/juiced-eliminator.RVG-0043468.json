@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043468",
+  "title": "Juiced - Eliminator",
+  "releases": [
+    {
+      "id": "RVR-0044132",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Juiced - Eliminator (Europe)",
+          "serial": "ULES-00379",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Juiced - Eliminator (Japan)",
+          "serial": "ULJM-05154",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Juiced - Eliminator (USA)",
+          "serial": "ULUS-10090",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

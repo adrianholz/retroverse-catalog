@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040295",
+  "title": "X-Men - Next Dimension",
+  "releases": [
+    {
+      "id": "RVR-0040959",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "X-Men - Next Dimension (Europe)",
+          "serial": "SLES-50898",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Men - Next Dimension (France)",
+          "serial": "SLES-50900",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Men - Next Dimension (Germany)",
+          "serial": "SLES-50899",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Men - Next Dimension (USA)",
+          "serial": "SLUS-20279",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

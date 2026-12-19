@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005392",
+  "title": "Super Hockey",
+  "year": 1993,
+  "developer": "Sculptured Software",
+  "releases": [
+    {
+      "id": "RVR-0005431",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Super Hockey (Europe)",
+          "hash": "0652e8e1c7712ced0d1e04825fdbfa5a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Hockey (France) (En,Fr)",
+          "hash": "9a1d538f553bcbbeadf248ef1fde8646",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034147",
+  "title": "4x4 Evo",
+  "releases": [
+    {
+      "id": "RVR-0034811",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "4x4 Evo (Europe) (En,Fr,De)",
+          "serial": "SLES-50194",
+          "source": "libretro-database"
+        },
+        {
+          "name": "4x4 Evo (USA)",
+          "serial": "SLUS-20091",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0052114",
+  "title": "Surf City",
+  "releases": [
+    {
+      "id": "RVR-0052916",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Surf City (Europe)",
+          "serial": "810-0091",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Surf City (USA)",
+          "serial": "310-690-131-2, 310690131-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

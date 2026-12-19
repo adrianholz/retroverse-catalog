@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010140",
+  "title": "Waternet",
+  "releases": [
+    {
+      "id": "RVR-0010362",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Waternet (World) (Batteryless Generic Save Flash Cartridge Version) (GB Compatible) (Aftermarket) (Unl)",
+          "hash": "e333c74332067d817732f06cf301d736",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Waternet (World) (Batteryless Save Flash Cartridge Version) (GB Compatible) (Aftermarket) (Unl)",
+          "hash": "6f94a1bf91839706d2ef586acc9a82c8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Waternet (World) (GB Compatible) (Aftermarket) (Unl)",
+          "hash": "88babaabfc8c65454dd11590ff5c9f33",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

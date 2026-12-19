@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0004699",
+  "title": "Mighty Morphin Power Rangers",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0004728",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Mighty Morphin Power Rangers (Japan) (En)",
+          "hash": "6fc7d9663c350799d8f0b6168691385a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mighty Morphin Power Rangers (USA)",
+          "hash": "c0a6ae7a3cff034232cb23d765bcb36d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

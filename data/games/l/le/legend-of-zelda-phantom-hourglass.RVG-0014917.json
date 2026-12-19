@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0014917",
+  "title": "The Legend of Zelda - Phantom Hourglass",
+  "year": 2007,
+  "developer": "Nintendo EAD",
+  "releases": [
+    {
+      "id": "RVR-0015167",
+      "system": "nds",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "Legend of Zelda, The - Phantom Hourglass (Europe) (En,Fr,De,Es,It)",
+          "serial": "AZEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Phantom Hourglass (Europe) (En,Fr,De,Es,It) (Wii U Virtual Console)",
+          "serial": "WUP-N-DATP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Phantom Hourglass (USA) (En,Fr,Es)",
+          "serial": "AZEE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Phantom Hourglass (USA) (En,Fr,Es) (Wii U Virtual Console)",
+          "serial": "WUP-N-DATE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

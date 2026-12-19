@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025488",
+  "title": "Novastorm",
+  "releases": [
+    {
+      "id": "RVR-0026152",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Novastorm (Europe)",
+          "serial": "T-113065-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Novastorm (USA)",
+          "serial": "T-113025",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010626",
+  "title": "Defender of the Crown",
+  "year": 2002,
+  "developer": "Crawfish Interactive",
+  "releases": [
+    {
+      "id": "RVR-0010855",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Defender of the Crown (Europe)",
+          "hash": "a6fe988a31724789a21bae6b65cd79b2",
+          "serial": "ADHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Defender of the Crown (USA)",
+          "hash": "7ba10bec1582dc62d0a1ac742af9ab7b",
+          "serial": "ADHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007296",
+  "title": "Jeep Jamboree - Off-Road Adventure",
+  "year": 1992,
+  "developer": "Gremlin Graphics Software",
+  "releases": [
+    {
+      "id": "RVR-0007409",
+      "system": "gb",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Jeep Jamboree - Off-Road Adventure (Europe) (Proto)",
+          "hash": "18e5146097aa9dfcb91b128e87dbff72",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jeep Jamboree - Off-Road Adventure (USA)",
+          "hash": "47b2627e14592a8c5b53c84c5f06400b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

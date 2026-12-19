@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006475",
+  "title": "Kobe Bryant in NBA Courtside",
+  "year": 1998,
+  "developer": "Left Field Productions",
+  "releases": [
+    {
+      "id": "RVR-0006521",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Kobe Bryant in NBA Courtside (Europe)",
+          "hash": "c6b01c020fdfd2e5c037c5a330b161ad",
+          "serial": "NNBP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kobe Bryant in NBA Courtside (USA)",
+          "hash": "d37c79e4e4eabcb5dc6a07bd76688223",
+          "serial": "NNBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

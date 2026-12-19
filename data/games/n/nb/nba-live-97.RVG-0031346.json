@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031346",
+  "title": "NBA Live 97",
+  "releases": [
+    {
+      "id": "RVR-0032010",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NBA Live 97 (Europe) (En,Fr,De)",
+          "serial": "SLES-00517",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 97 (Japan)",
+          "serial": "SLPS-00736",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 97 (USA)",
+          "serial": "SLUS-00267",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

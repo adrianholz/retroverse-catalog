@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0038699",
+  "title": "Samurai Warriors - Xtreme Legends",
+  "releases": [
+    {
+      "id": "RVR-0039363",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Samurai Warriors - Xtreme Legends (Europe)",
+          "serial": "SLES-53002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Samurai Warriors - Xtreme Legends (France)",
+          "serial": "SLES-53003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Samurai Warriors - Xtreme Legends (Germany)",
+          "serial": "SLES-53004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Samurai Warriors - Xtreme Legends (USA)",
+          "serial": "SLUS-21080",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

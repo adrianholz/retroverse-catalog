@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004143",
+  "title": "Fire Emblem - Thracia 776",
+  "year": 1999,
+  "developer": "Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0004167",
+      "system": "snes",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Fire Emblem - Thracia 776 (Japan)",
+          "hash": "c3fd1cad754256d7a013864d917f47fa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fire Emblem - Thracia 776 (Japan) (NP)",
+          "hash": "26be9c87aac0cb3d3af5dffb4e6aa059",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fire Emblem - Thracia 776 (Japan) (Rev 1) (NP)",
+          "hash": "b128f6cbbd323cdcd34a5b06003e1135",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

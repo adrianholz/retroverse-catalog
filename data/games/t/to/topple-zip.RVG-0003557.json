@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003557",
+  "title": "Topple Zip",
+  "year": 1987,
+  "developer": "Bothtec",
+  "releases": [
+    {
+      "id": "RVR-0003568",
+      "system": "fds",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Topple Zip (Japan)",
+          "hash": "c2f4ae141ac73daa00b70d9c71338506",
+          "serial": "TPZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Topple Zip (Japan) (Project EGG)",
+          "hash": "ebb3ccd86e68de110b4fe528129d52d5",
+          "serial": "TPZ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

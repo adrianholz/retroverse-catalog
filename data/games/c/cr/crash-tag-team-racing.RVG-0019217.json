@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0019217",
+  "title": "Crash Tag Team Racing",
+  "releases": [
+    {
+      "id": "RVR-0019468",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Crash Tag Team Racing (Europe, Australia)",
+          "serial": "DL-DOL-G9RP-AUS, DL-DOL-G9RP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash Tag Team Racing (France)",
+          "serial": "DL-DOL-G9RF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash Tag Team Racing (Germany)",
+          "serial": "DL-DOL-G9RD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash Tag Team Racing (Netherlands)",
+          "serial": "DL-DOL-G9RH-HOL",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash Tag Team Racing (USA)",
+          "serial": "DL-DOL-G9RE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

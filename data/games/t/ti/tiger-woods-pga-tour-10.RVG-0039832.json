@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039832",
+  "title": "Tiger Woods PGA Tour 10",
+  "releases": [
+    {
+      "id": "RVR-0040496",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 10 (Europe, Australia)",
+          "serial": "SLES-55528",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 10 (USA)",
+          "serial": "SLUS-21877",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

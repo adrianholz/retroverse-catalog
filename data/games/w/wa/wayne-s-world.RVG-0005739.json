@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0005739",
+  "title": "Wayne's World",
+  "year": 1993,
+  "developer": "Gray Matter",
+  "releases": [
+    {
+      "id": "RVR-0005782",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Wayne's World (Europe)",
+          "hash": "88b5f1a795fcbd1bd5e7eea8f795bf9d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wayne's World (USA)",
+          "hash": "45a4bca91f659b9020d9f69faf53ae23",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025042",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Wayne's World (USA)",
+          "hash": "f0e8150da96d61f7364a020d6c1df07c",
+          "serial": "T-100026",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

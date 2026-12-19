@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0014392",
+  "title": "Imagine - Movie Star",
+  "releases": [
+    {
+      "id": "RVR-0014642",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Imagine - Movie Star (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)",
+          "serial": "CIMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Imagine - Movie Star (USA) (En,Fr,Es)",
+          "serial": "CIME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

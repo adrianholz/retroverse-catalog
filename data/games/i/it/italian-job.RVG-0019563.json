@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019563",
+  "title": "The Italian Job",
+  "releases": [
+    {
+      "id": "RVR-0019814",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Italian Job, The (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GIBP-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Italian Job, The (USA)",
+          "serial": "DL-DOL-GIBE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

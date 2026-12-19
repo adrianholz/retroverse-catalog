@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022239",
+  "title": "007 James Bond",
+  "year": 1983,
+  "developer": "Tsukuda Original",
+  "releases": [
+    {
+      "id": "RVR-0022490",
+      "system": "sg1000",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "007 James Bond (Japan) (Othello Multivision)",
+          "hash": "b2ac0c7755e0d6ba0a737861ee190a53",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 James Bond (Japan) (Othello Multivision) (Alt)",
+          "hash": "deaa6e9f7bef3a7af55c6e899967bf79",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

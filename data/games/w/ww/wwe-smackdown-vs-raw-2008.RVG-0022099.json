@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0022099",
+  "title": "WWE SmackDown vs. Raw 2008",
+  "releases": [
+    {
+      "id": "RVR-0022350",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "WWE SmackDown vs. Raw 2008 (Europe) (En,De,Es,It)",
+          "serial": "RVL-RWWX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown vs. Raw 2008 (Japan)",
+          "serial": "RVL-RWWJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown vs. Raw 2008 (UK)",
+          "serial": "RVL-RWWP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown vs. Raw 2008 (USA)",
+          "serial": "RVL-RWWE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

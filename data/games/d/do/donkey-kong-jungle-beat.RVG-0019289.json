@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019289",
+  "title": "Donkey Kong Jungle Beat",
+  "releases": [
+    {
+      "id": "RVR-0019540",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Donkey Kong Jungle Beat (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GYBP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong Jungle Beat (Japan)",
+          "serial": "DL-DOL-GYBJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong Jungle Beat (USA)",
+          "serial": "DL-DOL-GYBE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

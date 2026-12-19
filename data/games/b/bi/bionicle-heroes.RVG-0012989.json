@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012989",
+  "title": "Bionicle Heroes",
+  "releases": [
+    {
+      "id": "RVR-0013239",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Bionicle Heroes (Europe) (En,Fr,De,Es,It,Da)",
+          "serial": "AH8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bionicle Heroes (Japan)",
+          "serial": "AH8J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bionicle Heroes (USA)",
+          "serial": "AH8E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

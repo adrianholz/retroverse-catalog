@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040179",
+  "title": "Wild Arms 4",
+  "releases": [
+    {
+      "id": "RVR-0040843",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Wild Arms 4 (Europe)",
+          "serial": "SLES-54239",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wild Arms 4 (USA)",
+          "serial": "SLUS-21292",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

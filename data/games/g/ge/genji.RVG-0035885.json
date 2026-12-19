@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035885",
+  "title": "Genji",
+  "releases": [
+    {
+      "id": "RVR-0036549",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Genji (Europe, Australia) (En,Ja,Fr,De,Es,It)",
+          "serial": "SCES-53328",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Genji (Japan) (Taikenban)",
+          "serial": "PAPX-90522",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Genji (Japan, Asia)",
+          "serial": "SCAJ-20134, SCPS-15095, SCPS-19318",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Genji (Korea)",
+          "serial": "SCKA-20052",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

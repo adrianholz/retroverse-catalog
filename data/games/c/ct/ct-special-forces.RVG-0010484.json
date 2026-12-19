@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010484",
+  "title": "CT Special Forces",
+  "year": 2004,
+  "developer": "Light & Shadow Production",
+  "releases": [
+    {
+      "id": "RVR-0010712",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "CT Special Forces (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "81a78ebff4713c80857482ac6956f52f",
+          "serial": "AC7P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "CT Special Forces (USA) (En,Fr,De,Es,It,Nl)",
+          "hash": "bb8477087e3d927af99cd3263c66f7cf",
+          "serial": "AC7E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

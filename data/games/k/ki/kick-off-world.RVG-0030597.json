@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0030597",
+  "title": "Kick Off World",
+  "releases": [
+    {
+      "id": "RVR-0031261",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Kick Off World (Europe) (Es,Nl)",
+          "serial": "SLES-01327",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kick Off World (Europe, Australia) (En,Fr)",
+          "serial": "SLES-01061",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kick Off World (Germany)",
+          "serial": "SLES-01062",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kick Off World (Greece)",
+          "serial": "SLES-01328",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

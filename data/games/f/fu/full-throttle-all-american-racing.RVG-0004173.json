@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004173",
+  "title": "Full Throttle - All-American Racing",
+  "year": 1994,
+  "developer": "Gremlin Graphics Software",
+  "releases": [
+    {
+      "id": "RVR-0004197",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Full Throttle - All-American Racing (Europe)",
+          "hash": "94787721886fddf84014bed682732b47",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Full Throttle - All-American Racing (USA)",
+          "hash": "ff9755523906f939adb67777552b67c9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Full Throttle - All-American Racing (World) (Evercade)",
+          "hash": "48da7271712f260c86bbb666ef84f2a5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

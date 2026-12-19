@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024091",
+  "title": "Pocahontas",
+  "year": 1996,
+  "developer": "Disney Interactive",
+  "releases": [
+    {
+      "id": "RVR-0024656",
+      "system": "megadrive",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Pocahontas (Europe)",
+          "hash": "3a8c3dacdbb7462397cde4013ae29bc8",
+          "serial": "T-239036-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocahontas (USA)",
+          "hash": "04d546c82591ce29d7135c0e0fc5fdd2",
+          "serial": "T-239036-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

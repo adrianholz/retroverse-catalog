@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045098",
+  "title": "Double-S.T.E.A.L",
+  "releases": [
+    {
+      "id": "RVR-0045762",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Double-S.T.E.A.L (Japan)",
+          "serial": "BU-001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Double-S.T.E.A.L (Japan) (Demo 1)",
+          "serial": "BU-002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Double-S.T.E.A.L (Japan) (Demo 2)",
+          "serial": "BU-001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

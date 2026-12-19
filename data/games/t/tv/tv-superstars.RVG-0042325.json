@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042325",
+  "title": "TV Superstars",
+  "releases": [
+    {
+      "id": "RVR-0042989",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "TV Superstars (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-00598",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TV Superstars (Korea)",
+          "serial": "BCKS-10138",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TV Superstars (UK)",
+          "serial": "BCES-01077",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TV Superstars (USA) (En,Fr,Es,Pt)",
+          "serial": "BCUS-98224",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

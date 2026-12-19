@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010956",
+  "title": "Guilty Gear X - Advance Edition",
+  "year": 2002,
+  "developer": "Arc System Works",
+  "releases": [
+    {
+      "id": "RVR-0011190",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Guilty Gear X - Advance Edition (Europe)",
+          "hash": "9145ded7c7fb57275b6bd23ac1e93fd5",
+          "serial": "AGXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear X - Advance Edition (Japan)",
+          "hash": "58d312653a7291637fa09d541544de88",
+          "serial": "AGXJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear X - Advance Edition (USA)",
+          "hash": "509139bb43b0fa487056e6068c46ab70",
+          "serial": "AGXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

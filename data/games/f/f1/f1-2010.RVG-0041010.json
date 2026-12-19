@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041010",
+  "title": "F1 2010",
+  "releases": [
+    {
+      "id": "RVR-0041674",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "F1 2010 (Europe) (Pl,Ru)",
+          "serial": "BLES-00918",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2010 (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "BLES-00917",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2010 (Japan)",
+          "serial": "BLJM-60257",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2010 (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30379",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

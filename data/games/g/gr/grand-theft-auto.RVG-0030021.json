@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030021",
+  "title": "Grand Theft Auto",
+  "releases": [
+    {
+      "id": "RVR-0030685",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Grand Theft Auto (Europe) (En,Fr,De,It)",
+          "serial": "SLES-00032, SLES-000322",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto (Europe) (En,Fr,De,It) (EDC)",
+          "serial": "SLES-00032, SLES-000322",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto (USA)",
+          "serial": "SLUS-00106, SLUS-00106CE, SLUS-00106GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

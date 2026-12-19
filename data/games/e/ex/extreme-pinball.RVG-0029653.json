@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029653",
+  "title": "Extreme Pinball",
+  "releases": [
+    {
+      "id": "RVR-0030317",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Extreme Pinball (Europe)",
+          "serial": "SLES-00206",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Extreme Pinball (USA)",
+          "serial": "SLUS-00200",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

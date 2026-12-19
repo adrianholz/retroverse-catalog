@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001613",
+  "title": "Totally Rad",
+  "year": 1991,
+  "developer": "Aicom",
+  "releases": [
+    {
+      "id": "RVR-0001613",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Totally Rad (Europe)",
+          "hash": "41b86cdb730f66b1143e61d1bf03ed11",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Totally Rad (USA)",
+          "hash": "046e0fc4a03afbb58fc7ed7671698d33",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Totally Rad (World) (Evercade)",
+          "hash": "34013ac0cb2c6f6f785d2923a334fdef",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

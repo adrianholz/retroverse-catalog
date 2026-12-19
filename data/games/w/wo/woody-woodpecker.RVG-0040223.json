@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040223",
+  "title": "Woody Woodpecker",
+  "releases": [
+    {
+      "id": "RVR-0040887",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Woody Woodpecker (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50613",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Woody Woodpecker (Korea)",
+          "serial": "SLPM-64519",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Woody Woodpecker (USA)",
+          "serial": "SLUS-20341",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

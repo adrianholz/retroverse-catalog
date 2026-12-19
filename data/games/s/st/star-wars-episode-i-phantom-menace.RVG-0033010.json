@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0033010",
+  "title": "Star Wars - Episode I - The Phantom Menace",
+  "releases": [
+    {
+      "id": "RVR-0033674",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Star Wars - Episode I - The Phantom Menace (Europe)",
+          "serial": "SLES-02034",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Episode I - The Phantom Menace (Japan)",
+          "serial": "SLPS-02153",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Episode I - The Phantom Menace (USA)",
+          "serial": "SLUS-00884",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Episode I - The Phantom Menace (USA) (Rev 1)",
+          "serial": "SLUS-00884, SLUS-00884GH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Episode I - The Phantom Menace (USA) (Trade Demo)",
+          "serial": "SLUS-80884",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

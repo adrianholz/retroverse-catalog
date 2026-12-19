@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0011980",
+  "title": "Sword of Mana",
+  "developer": "Brownie Brown",
+  "releases": [
+    {
+      "id": "RVR-0012229",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Sword of Mana (Europe)",
+          "hash": "15a038b656bce4a0d293ad1b47737f9f",
+          "serial": "AVSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sword of Mana (Europe) (Es,It)",
+          "hash": "cb24766d8e3e10b9a087dc52740daeb0",
+          "serial": "AVSY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sword of Mana (Europe) (Fr,De)",
+          "hash": "1fb4a4b0891ed489183ba487e2f9046e",
+          "serial": "AVSX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sword of Mana (USA, Australia)",
+          "hash": "c7e5d28e7c430454aeff766961095561",
+          "serial": "AVSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

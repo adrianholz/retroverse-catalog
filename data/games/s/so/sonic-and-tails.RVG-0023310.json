@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023310",
+  "title": "Sonic & Tails",
+  "year": 1993,
+  "developer": "Aspect",
+  "releases": [
+    {
+      "id": "RVR-0023679",
+      "system": "gamegear",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Sonic & Tails (Japan) (En)",
+          "hash": "aac8371d2179295159c73ae2cb92892d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic & Tails (Japan) (En) (Sample)",
+          "hash": "f26a5632af1edbca9951a53bbaa68210",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

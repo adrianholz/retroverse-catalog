@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040025",
+  "title": "Under the Skin",
+  "releases": [
+    {
+      "id": "RVR-0040689",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Under the Skin (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52719",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Under the Skin (USA)",
+          "serial": "SLUS-20985",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

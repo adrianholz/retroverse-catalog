@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044407",
+  "title": "Spider-Man - Friend or Foe",
+  "releases": [
+    {
+      "id": "RVR-0045071",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Spider-Man - Friend or Foe (Europe) (En,It)",
+          "serial": "ULES-00899",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - Friend or Foe (Europe) (Fr,Es)",
+          "serial": "ULES-00900",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - Friend or Foe (USA)",
+          "serial": "ULUS-10318",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

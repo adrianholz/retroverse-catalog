@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006572",
+  "title": "O.D.T.",
+  "year": 1999,
+  "developer": "Psygnosis",
+  "releases": [
+    {
+      "id": "RVR-0006618",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "O.D.T. (Europe) (En,Fr,De,Es,It) (Proto)",
+          "hash": "e2fb4f16a039a0e302d28aca94d5d928",
+          "serial": "NTDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "O.D.T. (USA) (En,Fr,Es) (Proto)",
+          "hash": "4116e492168aafff1bd3100c7b0aa28f",
+          "serial": "NTDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

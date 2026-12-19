@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0006697",
+  "title": "Tom Clancy's Rainbow Six",
+  "year": 1999,
+  "developer": "Saffire",
+  "releases": [
+    {
+      "id": "RVR-0006744",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Tom Clancy's Rainbow Six (Europe)",
+          "hash": "1b991cf41c70ff2c92ffbefacabe8d03",
+          "serial": "NR6P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Rainbow Six (France)",
+          "hash": "15e4c1b4f3f459d4caa7f7e2cf0c95da",
+          "serial": "NR6F",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Rainbow Six (Germany)",
+          "hash": "fdc76a53b1056d3e50ea6a3e295fe4d1",
+          "serial": "NR6D",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Rainbow Six (USA)",
+          "hash": "80f3b1abd9fb9ae73997489db185a74d",
+          "serial": "NR6E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

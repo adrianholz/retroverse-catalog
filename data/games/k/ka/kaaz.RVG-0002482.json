@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002482",
+  "title": "KAAZ",
+  "releases": [
+    {
+      "id": "RVR-0002482",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "KAAZ (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "2ef343451dd5e5bcb9bf188eb75b947a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "KAAZ (World) (v1.2) (Aftermarket) (Unl)",
+          "hash": "20776c72510ee08e2c01af3c622a43c4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

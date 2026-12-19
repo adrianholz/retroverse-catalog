@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027696",
+  "title": "Soul Fighter",
+  "releases": [
+    {
+      "id": "RVR-0028360",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Soul Fighter (Europe)",
+          "serial": "T-41401D-18, T-41401D-61",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soul Fighter (USA)",
+          "serial": "T-41401N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0045127",
+  "title": "ESPN NBA Basketball",
+  "releases": [
+    {
+      "id": "RVR-0045791",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "ESPN NBA Basketball (Europe)",
+          "serial": "SE-046",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ESPN NBA Basketball (USA)",
+          "serial": "SE-035",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0000542",
+  "title": "Formation Z",
+  "releases": [
+    {
+      "id": "RVR-0000542",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Formation Z (Japan) (En)",
+          "hash": "3a5922efb5f9f6ee8b1a36e136e254e9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formation Z (Japan) (En) (Rev 1)",
+          "hash": "5f79c64d8e73b51149ec8a29b160a7a6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formation Z (Japan) (En) (Rev 1) (Virtual Console)",
+          "hash": "6dc623953766b01fa684cd79d0a53053",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

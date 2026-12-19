@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021373",
+  "title": "Myth Makers - Super Kart GP",
+  "releases": [
+    {
+      "id": "RVR-0021624",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Myth Makers - Super Kart GP (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RMYX-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myth Makers - Super Kart GP (UK)",
+          "serial": "RVL-RMYP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myth Makers - Super Kart GP (USA)",
+          "serial": "RVL-RMYE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

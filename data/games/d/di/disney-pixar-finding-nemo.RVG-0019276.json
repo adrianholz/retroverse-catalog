@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019276",
+  "title": "Disney-Pixar Finding Nemo",
+  "releases": [
+    {
+      "id": "RVR-0019527",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Disney-Pixar Finding Nemo (Europe)",
+          "serial": "DL-DOL-GNEP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Finding Nemo (Japan)",
+          "serial": "DL-DOL-GFNJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Finding Nemo (USA)",
+          "serial": "DL-DOL-GNEE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Finding Nemo (USA) (Rev 1)",
+          "serial": "DL-DOL-GNEE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

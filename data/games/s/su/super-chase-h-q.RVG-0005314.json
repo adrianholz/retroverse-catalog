@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005314",
+  "title": "Super Chase H.Q.",
+  "year": 1993,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0005353",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Super Chase H.Q. (Australia)",
+          "hash": "1c05d1b60aa41166d04dc93894f79d05",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Chase H.Q. (USA)",
+          "hash": "8596f1bdbabf96aa39fd29b24917b916",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

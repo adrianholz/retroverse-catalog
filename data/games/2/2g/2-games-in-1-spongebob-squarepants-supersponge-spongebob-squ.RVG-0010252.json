@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010252",
+  "title": "2 Games in 1 - SpongeBob SquarePants - SuperSponge + SpongeBob SquarePants - Battle for Bikini Bottom",
+  "year": 2005,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0010474",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "2 Games in 1 - SpongeBob SquarePants - SuperSponge + SpongeBob SquarePants - Battle for Bikini Bottom (Europe)",
+          "hash": "d1d4df6cf579a743171f39f06fb884fb",
+          "serial": "BSZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "2 Games in 1 - SpongeBob SquarePants - SuperSponge + SpongeBob SquarePants - Battle for Bikini Bottom (Europe) (En+En,Fr,De)",
+          "hash": "6f77e7bfa48f13113ed42aaafc791368",
+          "serial": "BSZX",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

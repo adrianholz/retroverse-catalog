@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002129",
+  "title": "DC26-6502 - Brainfuck Interpreter",
+  "releases": [
+    {
+      "id": "RVR-0002129",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "DC26-6502 - Brainfuck Interpreter (World) (2nd Print Edition) (Aftermarket) (Unl)",
+          "hash": "2c9922be72440391e73f53b50c0360aa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DC26-6502 - Brainfuck Interpreter (World) (DEFCON 26 Indie Badge) (Aftermarket) (Unl)",
+          "hash": "aaba79c8de2d514b9ee5475a8a6ab84f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

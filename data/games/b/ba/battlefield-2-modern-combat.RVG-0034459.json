@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0034459",
+  "title": "Battlefield 2 - Modern Combat",
+  "releases": [
+    {
+      "id": "RVR-0035123",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Battlefield 2 - Modern Combat (Europe) (En,Es,Nl,Sv) (v1.00)",
+          "serial": "SLES-53729",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battlefield 2 - Modern Combat (Europe) (En,Es,Nl,Sv) (v2.01)",
+          "serial": "SLES-53729/P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battlefield 2 - Modern Combat (Europe) (Fr,De,It)",
+          "serial": "SLES-53730",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battlefield 2 - Modern Combat (Japan)",
+          "serial": "SLPM-55034, SLPM-66206, SLPM-66651",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battlefield 2 - Modern Combat (Korea)",
+          "serial": "SLKA-25330",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battlefield 2 - Modern Combat (USA)",
+          "serial": "SLUS-21026, SLUS-21026GH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battlefield 2 - Modern Combat (USA) (Demo 1)",
+          "serial": "SLUS-29152",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battlefield 2 - Modern Combat (USA) (Demo 2)",
+          "serial": "SLUS-29172",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

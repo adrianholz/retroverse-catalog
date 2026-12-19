@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006737",
+  "title": "WCW vs. nWo - World Tour",
+  "year": 1997,
+  "developer": "AKI Corporation",
+  "releases": [
+    {
+      "id": "RVR-0006784",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "WCW vs. nWo - World Tour (Europe)",
+          "hash": "553d8d5347969c66e5d91c3fe35208b9",
+          "serial": "NWNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WCW vs. nWo - World Tour (USA)",
+          "hash": "203c3bbfdd10c5a0b7c5d0cdb085d853",
+          "serial": "NWNE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WCW vs. nWo - World Tour (USA) (Rev 1)",
+          "hash": "b7a220b59303d47f3beae233ca868cfd",
+          "serial": "NWNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

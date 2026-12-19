@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0026441",
+  "title": "Quake",
+  "releases": [
+    {
+      "id": "RVR-0027105",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Quake (Europe)",
+          "serial": "MK81066-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Quake (USA)",
+          "serial": "81066",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

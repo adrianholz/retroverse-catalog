@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046470",
+  "title": "Command & Conquer - Red Alert 3",
+  "releases": [
+    {
+      "id": "RVR-0047134",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Command & Conquer - Red Alert 3 (Italy)",
+          "serial": "EA-2144",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Command & Conquer - Red Alert 3 (Russia)",
+          "serial": "EA-2144",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Command & Conquer - Red Alert 3 (USA, Europe) (En,Es)",
+          "serial": "EA-2144",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

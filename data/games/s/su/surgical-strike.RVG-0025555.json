@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0025555",
+  "title": "Surgical Strike",
+  "releases": [
+    {
+      "id": "RVR-0026219",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Surgical Strike (Brazil) (Sega CD 32X)",
+          "serial": "157036, 4435",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Surgical Strike (Europe)",
+          "serial": "4435-50, 670-6783-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Surgical Strike (Japan)",
+          "serial": "G-6044",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Surgical Strike (USA)",
+          "serial": "4435",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

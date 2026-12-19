@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0051497",
+  "title": "Caesars World of Boxing",
+  "releases": [
+    {
+      "id": "RVR-0052299",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Caesars World of Boxing (Europe)",
+          "serial": "810-0143",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Caesars World of Boxing (France)",
+          "serial": "812-0080",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Caesars World of Boxing (USA) (Rev 1)",
+          "serial": "310690186-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

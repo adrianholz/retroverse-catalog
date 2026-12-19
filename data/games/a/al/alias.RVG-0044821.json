@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0044821",
+  "title": "Alias",
+  "releases": [
+    {
+      "id": "RVR-0045485",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Alias (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "AC-022",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alias (USA)",
+          "serial": "AC-022",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

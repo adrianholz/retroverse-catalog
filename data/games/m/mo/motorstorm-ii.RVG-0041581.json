@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041581",
+  "title": "MotorStorm II",
+  "releases": [
+    {
+      "id": "RVR-0042245",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "MotorStorm II (Asia)",
+          "serial": "BCAS-20044",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotorStorm II (Japan)",
+          "serial": "BCJS-30027",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

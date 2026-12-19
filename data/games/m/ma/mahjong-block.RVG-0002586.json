@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002586",
+  "title": "Mahjong Block",
+  "releases": [
+    {
+      "id": "RVR-0002586",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Mahjong Block (Taiwan) (Super Mega) (Unl)",
+          "hash": "fddfcfeca33c464423cdf9e2901695d2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mahjong Block (Taiwan) (TXC) (Unl)",
+          "hash": "dc73e5b44ada0d14591d5a66abd75a9b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

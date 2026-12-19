@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005402",
+  "title": "Super Jinsei Game",
+  "year": 1994,
+  "developer": "Geo Factory",
+  "releases": [
+    {
+      "id": "RVR-0005441",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Super Jinsei Game (Japan)",
+          "hash": "23def3f2df69d90278210a60bda8a54b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Jinsei Game (Japan) (Rev 1)",
+          "hash": "6143e0cc3ad67a58ac1bac2c54f71bde",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

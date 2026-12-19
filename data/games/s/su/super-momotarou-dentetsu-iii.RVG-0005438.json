@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005438",
+  "title": "Super Momotarou Dentetsu III",
+  "year": 1994,
+  "developer": "Make",
+  "releases": [
+    {
+      "id": "RVR-0005477",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Super Momotarou Dentetsu III (Japan)",
+          "hash": "edff6c0a924f42c0f4790f3cf9d20e5a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Momotarou Dentetsu III (Japan) (Rev 1)",
+          "hash": "5700e69aea19c6c41ba55a9991973e11",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Momotarou Dentetsu III (Japan) (Rev 2)",
+          "hash": "7817b84e7f305279e767ddc355a573f7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0000990",
+  "title": "MetalMech - Man & Machine",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0000990",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "MetalMech - Man & Machine (USA)",
+          "hash": "3221bc8b0462d7e140375c3d0dd458cd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MetalMech - Man & Machine (World) (Evercade)",
+          "hash": "3d266de25c780282528731e7139da8b5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035303",
+  "title": "Dot Hack Part 2 - Mutation",
+  "releases": [
+    {
+      "id": "RVR-0035967",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Dot Hack Part 2 - Mutation (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52467",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dot Hack Part 2 - Mutation (USA)",
+          "serial": "SLUS-20562",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dot Hack Part 2 - Mutation (USA) (Trade Demo)",
+          "serial": "SLUS-28032",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

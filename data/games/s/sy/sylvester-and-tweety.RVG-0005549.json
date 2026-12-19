@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0005549",
+  "title": "Sylvester and Tweety",
+  "developer": "Visual Concepts",
+  "releases": [
+    {
+      "id": "RVR-0005588",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Sylvester and Tweety (USA) (Proto 1)",
+          "hash": "bb455f037dbf18dc0fe61c72b07e7686",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sylvester and Tweety (USA) (Proto 2)",
+          "hash": "9e900182c2f01ddfb61901e058c0e5e1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

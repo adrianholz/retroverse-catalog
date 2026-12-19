@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008608",
+  "title": "Dracula - Crazy Vampire",
+  "year": 2001,
+  "developer": "Planet Interactive",
+  "releases": [
+    {
+      "id": "RVR-0008807",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Dracula - Crazy Vampire (Europe) (En,Fr,De,Es,It)",
+          "hash": "192aec8dca7656463be56991f497cff3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dracula - Crazy Vampire (USA)",
+          "hash": "0b943efdf2ca967827a4c7bf951f6448",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

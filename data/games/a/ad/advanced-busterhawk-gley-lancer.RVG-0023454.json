@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0023454",
+  "title": "Advanced Busterhawk Gley Lancer",
+  "year": 1992,
+  "developer": "Masaya",
+  "releases": [
+    {
+      "id": "RVR-0023869",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Advanced Busterhawk Gley Lancer (Japan)",
+          "hash": "8bd4a97783cda077c342173df0a9b51e",
+          "serial": "T-25123-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Advanced Busterhawk Gley Lancer (Japan) (Columbus Circle)",
+          "hash": "d32d0f772ba8d8b51dd78fd1aa37ef9b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Advanced Busterhawk Gley Lancer (World) (En,Ja) (Retro-Bit)",
+          "hash": "179aca1ab8345880627edcdb4980ccfe",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Advanced Busterhawk Gley Lancer (World) (Ratalaika Games)",
+          "hash": "7483e30af7e068ee40f0eca806786e68",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

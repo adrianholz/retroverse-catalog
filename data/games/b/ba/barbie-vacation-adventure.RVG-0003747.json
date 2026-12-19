@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0003747",
+  "title": "Barbie - Vacation Adventure",
+  "year": 1994,
+  "developer": "Software Creations",
+  "releases": [
+    {
+      "id": "RVR-0003762",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Barbie - Vacation Adventure (USA) (Proto)",
+          "hash": "e0d0b07b27a2703cc69fbb3db4ccbf13",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023937",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Barbie Vacation Adventure (USA) (Proto)",
+          "hash": "8befaee319db7aa82ce1635184084d4c",
+          "serial": "T-112066-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

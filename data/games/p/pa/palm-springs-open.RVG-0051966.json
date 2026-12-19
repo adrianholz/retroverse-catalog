@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0051966",
+  "title": "The Palm Springs Open",
+  "releases": [
+    {
+      "id": "RVR-0052768",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Palm Springs Open, The (Germany)",
+          "serial": "813-0001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Palm Springs Open, The (Italy)",
+          "serial": "815-0020",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Palm Springs Open, The (USA)",
+          "serial": "310-690-013-2, 310690013-2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Palm Springs Open, The (World)",
+          "serial": "310-690-013-2, 310690013-2, 690-0132, 699-013-2, 814-0030, 817-0001, PCIM-00006",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

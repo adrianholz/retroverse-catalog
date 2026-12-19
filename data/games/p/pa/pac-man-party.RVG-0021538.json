@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021538",
+  "title": "Pac-Man Party",
+  "releases": [
+    {
+      "id": "RVR-0021789",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Pac-Man Party (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-SP7P-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man Party (Japan)",
+          "serial": "RVL-SP7J-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man Party (USA) (En,Fr,Es)",
+          "serial": "RVL-SP7E-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

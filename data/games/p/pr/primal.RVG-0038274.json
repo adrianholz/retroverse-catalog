@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038274",
+  "title": "Primal",
+  "releases": [
+    {
+      "id": "RVR-0038938",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Primal (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-51135",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Primal (Russia) (En,Ru)",
+          "serial": "SCES-51685",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Primal (USA) (En,Fr,Es)",
+          "serial": "SCUS-97142",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

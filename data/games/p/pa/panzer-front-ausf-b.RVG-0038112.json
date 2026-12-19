@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038112",
+  "title": "Panzer Front Ausf.B",
+  "releases": [
+    {
+      "id": "RVR-0038776",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Panzer Front Ausf.B (Europe)",
+          "serial": "SLES-52984",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Panzer Front Ausf.B (Japan)",
+          "serial": "SLPS-25354",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Panzer Front Ausf.B (Japan) (Taikenban)",
+          "serial": "SLPM-61076",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

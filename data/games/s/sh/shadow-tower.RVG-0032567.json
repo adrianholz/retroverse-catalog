@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032567",
+  "title": "Shadow Tower",
+  "releases": [
+    {
+      "id": "RVR-0033231",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Shadow Tower (Japan)",
+          "serial": "SLPS-01420",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow Tower (USA)",
+          "serial": "SLUS-00863",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

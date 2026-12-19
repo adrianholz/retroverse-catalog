@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0015998",
+  "title": "Phoenix Wright - Ace Attorney",
+  "year": 2005,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0016248",
+      "system": "nds",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Phoenix Wright - Ace Attorney (Europe) (De,Es,It)",
+          "serial": "AGYX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phoenix Wright - Ace Attorney (Europe) (En,Fr)",
+          "serial": "AGYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phoenix Wright - Ace Attorney (USA)",
+          "serial": "AGYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

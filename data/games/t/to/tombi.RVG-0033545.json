@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033545",
+  "title": "Tombi!",
+  "releases": [
+    {
+      "id": "RVR-0034209",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tombi! (Europe) (En,Es,Pt,Sv,Da)",
+          "serial": "SCES-01331",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tombi! (Europe) (En,Es,Pt,Sv,Da) (Rev 1)",
+          "serial": "SCES-01331",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tombi! (Europe) (En,Fr,De,It,Nl)",
+          "serial": "SCES-01330",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tombi! (Europe) (En,Fr,De,It,Nl) (Rev 1)",
+          "serial": "SCES-01330-",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

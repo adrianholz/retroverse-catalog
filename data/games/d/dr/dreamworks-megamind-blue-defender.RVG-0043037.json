@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0043037",
+  "title": "DreamWorks Megamind - The Blue Defender",
+  "releases": [
+    {
+      "id": "RVR-0043701",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "DreamWorks Megamind - The Blue Defender (Asia)",
+          "serial": "ULAS-42258",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Megamind - The Blue Defender (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "ULES-01415",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Megamind - The Blue Defender (Russia)",
+          "serial": "ULES-01465",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Megamind - The Blue Defender (USA) (En,Fr)",
+          "serial": "ULUS-10520",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

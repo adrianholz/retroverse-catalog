@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003893",
+  "title": "Chrono Trigger",
+  "year": 1995,
+  "developer": "Square",
+  "releases": [
+    {
+      "id": "RVR-0003914",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Chrono Trigger (Japan)",
+          "hash": "9d56fb54af198d43dcd62550767999df",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chrono Trigger (USA)",
+          "hash": "a2bc447961e52fd2227baed164f729dc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

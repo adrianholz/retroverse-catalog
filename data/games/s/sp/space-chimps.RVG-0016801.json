@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016801",
+  "title": "Space Chimps",
+  "releases": [
+    {
+      "id": "RVR-0017051",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Space Chimps (Europe) (En,Fr,De,Es,It)",
+          "serial": "CMPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Chimps (USA) (En,Fr)",
+          "serial": "CMPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

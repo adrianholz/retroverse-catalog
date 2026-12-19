@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0009703",
+  "title": "Digimon Pocket",
+  "releases": [
+    {
+      "id": "RVR-0009925",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Digimon Pocket (Taiwan) (En) (Unl)",
+          "hash": "535dbd4550114faa20678be0fbf973a9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Digimon Pocket (Taiwan) (Zh) (Unl)",
+          "hash": "093e3b0eb0723fd652cfe08a0a61a1c4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

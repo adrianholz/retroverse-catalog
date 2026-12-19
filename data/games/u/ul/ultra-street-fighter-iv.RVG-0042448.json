@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042448",
+  "title": "Ultra Street Fighter IV",
+  "releases": [
+    {
+      "id": "RVR-0043112",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Ultra Street Fighter IV (Europe) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "BLES-01900",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultra Street Fighter IV (Japan)",
+          "serial": "BLJM-55080, BLJM-61147",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultra Street Fighter IV (USA, Asia) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "BLAS-50678, BLUS-31218",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

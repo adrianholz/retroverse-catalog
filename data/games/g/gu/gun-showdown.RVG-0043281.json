@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043281",
+  "title": "Gun Showdown",
+  "releases": [
+    {
+      "id": "RVR-0043945",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Gun Showdown (Europe) (En,Fr,Es,It)",
+          "serial": "ULES-00484",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gun Showdown (Germany) (En,De)",
+          "serial": "ULES-00485",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gun Showdown (USA)",
+          "serial": "ULUS-10158",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

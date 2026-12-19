@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031223",
+  "title": "Momotarou Dentetsu V",
+  "releases": [
+    {
+      "id": "RVR-0031887",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Momotarou Dentetsu V (Japan)",
+          "serial": "SLPS-02456",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Momotarou Dentetsu V (Japan) (Rev 1)",
+          "serial": "SLPS-02458",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Momotarou Dentetsu V (Japan) (Rev 2)",
+          "serial": "SLPM-87032, SLPM-87347",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

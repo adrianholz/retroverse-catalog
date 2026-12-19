@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0035504",
+  "title": "Everblue",
+  "releases": [
+    {
+      "id": "RVR-0036168",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Everblue (Europe)",
+          "serial": "SLES-50639",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Everblue (Japan)",
+          "serial": "SLPM-62081, SLPM-62216",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

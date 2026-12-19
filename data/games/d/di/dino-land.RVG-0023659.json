@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023659",
+  "title": "Dino Land",
+  "year": 1991,
+  "developer": "Wolf Team",
+  "releases": [
+    {
+      "id": "RVR-0024125",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Dino Land (USA)",
+          "hash": "804c5c0644d9318ba294ee6ef6503933",
+          "serial": "T-32043-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dino Land (World) (Evercade)",
+          "hash": "24cb8fa645610709e77c9300fa2cfbdc",
+          "serial": "T-32043-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011332",
+  "title": "Mega Man - Battle Network 3 - Blue Version",
+  "year": 2003,
+  "developer": "Capcom Production Studio 2",
+  "releases": [
+    {
+      "id": "RVR-0011571",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Mega Man - Battle Network 3 - Blue Version (USA)",
+          "hash": "6fe31df0144759b34ad666badaacc442",
+          "serial": "A3XE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man - Battle Network 3 - Blue Version (USA) (Virtual Console)",
+          "hash": "41fabd164c0e4102c0187329e9f52c5c",
+          "serial": "A3XE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

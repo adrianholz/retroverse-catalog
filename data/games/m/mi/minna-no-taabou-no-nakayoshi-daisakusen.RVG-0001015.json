@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001015",
+  "title": "Minna no Taabou no Nakayoshi Daisakusen",
+  "year": 1991,
+  "developer": "Bits Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0001015",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Minna no Taabou no Nakayoshi Daisakusen (Japan)",
+          "hash": "81115b54fca5e7574f0d395e6a19b654",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Minna no Taabou no Nakayoshi Daisakusen (Japan) (Rev 1)",
+          "hash": "00b049a36318f81e4d449103648324c1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0050936",
+  "title": "Defcon 5",
+  "releases": [
+    {
+      "id": "RVR-0051738",
+      "system": "3do",
+      "versions": [
+        {
+          "name": "Defcon 5 (Japan)",
+          "serial": "MS3018",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Defcon 5 (Korea)",
+          "serial": "GDT-GA341",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0003738",
+  "title": "BASS Masters Classic - Pro Edition",
+  "year": 1995,
+  "developer": "Black Pearl Software",
+  "releases": [
+    {
+      "id": "RVR-0003753",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "BASS Masters Classic - Pro Edition (Europe)",
+          "hash": "d7ff8ef321ab2b1d043d0577b9c2eec2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BASS Masters Classic - Pro Edition (USA)",
+          "hash": "7200b3e05b334201b33e174f487ff021",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023943",
+      "system": "megadrive",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Bass Masters Classic - Pro Edition (USA)",
+          "hash": "622e303c560db177fe386229243ab7b6",
+          "serial": "T-100116-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0000248",
+  "title": "The Chessmaster",
+  "year": 1990,
+  "developer": "The Software Toolworks",
+  "releases": [
+    {
+      "id": "RVR-0000248",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Chessmaster, The (Europe)",
+          "hash": "8811159378c17ffebe9b1fe3252ae886",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chessmaster, The (USA)",
+          "hash": "3f9505d68d90b2e1429690c659b25e15",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chessmaster, The (USA) (Rev 1)",
+          "hash": "812fd2e1a6b18c50325e995db546074e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0003899",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Chessmaster, The (Europe)",
+          "hash": "ac870a1817f2445522b224e3a591ab2d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chessmaster, The (Japan)",
+          "hash": "a53044f9b786003813f175948ea7a69e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chessmaster, The (USA)",
+          "hash": "3fd137462f559063672f66fcbdc38329",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

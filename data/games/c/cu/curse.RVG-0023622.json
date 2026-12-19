@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023622",
+  "title": "Curse",
+  "year": 1989,
+  "developer": "Micronet",
+  "releases": [
+    {
+      "id": "RVR-0024080",
+      "system": "megadrive",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Curse (Japan) (En)",
+          "hash": "513c1a3f2ddd5b8bf705215f820ada72",
+          "serial": "T-22013-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Curse (USA) (Proto) (Sega Channel)",
+          "hash": "9cb8328ffa3cb8b932bbcdd4198ce50b",
+          "serial": "T-37016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

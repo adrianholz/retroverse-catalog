@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028058",
+  "title": "Alien Resurrection",
+  "releases": [
+    {
+      "id": "RVR-0028722",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Alien Resurrection (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-02913",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien Resurrection (USA)",
+          "serial": "SLUS-00633",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0021627",
+  "title": "Punch-Out!!",
+  "releases": [
+    {
+      "id": "RVR-0021878",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Punch-Out!! (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-R7PP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Punch-Out!! (Europe, Australia) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "RVL-R7PP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Punch-Out!! (Japan) (Rev 1)",
+          "serial": "RVL-R7PJ-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Punch-Out!! (USA) (En,Fr,Es)",
+          "serial": "RVL-R7PE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Punch-Out!! (USA, Asia) (En,Fr,Es) (Rev 1)",
+          "serial": "RVL-R7PE-MDE-B0, RVL-R7PE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

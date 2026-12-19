@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034540",
+  "title": "Blowout",
+  "releases": [
+    {
+      "id": "RVR-0035204",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Blowout (Europe)",
+          "serial": "SLES-52989",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blowout (USA)",
+          "serial": "SLUS-20850",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011027",
+  "title": "Hot Wheels - All Out",
+  "year": 2006,
+  "developer": "TwoFiveSix",
+  "releases": [
+    {
+      "id": "RVR-0011263",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Hot Wheels - All Out (Europe) (En,Fr,De,Es,It)",
+          "hash": "e44c57a05f836d7ec7fa1c18153b151a",
+          "serial": "BHXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hot Wheels - All Out (USA)",
+          "hash": "2a3c66736cb90dc1dac6cb94944d0430",
+          "serial": "BHXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

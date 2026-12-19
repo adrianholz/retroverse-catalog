@@ -1,0 +1,77 @@
+{
+  "id": "RVG-0005252",
+  "title": "Street Fighter II",
+  "year": 1992,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0005291",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Street Fighter II (Europe)",
+          "hash": "a5adb1ab3daa665a58ad6ad1111d8f5b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter II (Europe) (Virtual Console)",
+          "hash": "8948c29da76fd031b5b4dfa0fc7af585",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter II (Japan)",
+          "hash": "7ba1a7e9da4bff995242f57470e479a7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter II (Japan) (Capcom Town)",
+          "hash": "4fd99f7ebfbc21becaf7eaf2ff782e1a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter II (Japan) (Virtual Console)",
+          "hash": "399a8607ccf27dc20cc7dc835e0aeb75",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter II (USA)",
+          "hash": "be7fc84ac1151b99ad48329327e2aaa7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter II (USA) (Capcom Town)",
+          "hash": "c2ad138aad03bf696824c81126f80bc1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter II (USA) (Virtual Console)",
+          "hash": "9f51dae0a6370b9ea54ed38760b347dc",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008023",
+      "system": "gb",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Street Fighter II (Japan) (SGB Enhanced)",
+          "hash": "c87119b643ff4de3e2614ff10bd0c6ea",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter II (USA, Europe) (Rev 1) (SGB Enhanced)",
+          "hash": "2cf83df10495ad163c88698c6c44f1ef",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter II (USA, Europe) (SGB Enhanced)",
+          "hash": "dc3ef8d3fad26cba840327cc428cadbc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

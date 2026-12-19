@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005664",
+  "title": "Tsuri Tarou",
+  "year": 1994,
+  "developer": "Pack In Video",
+  "releases": [
+    {
+      "id": "RVR-0005706",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Tsuri Tarou (Japan)",
+          "hash": "427057a9f665735fd086efd33a889158",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tsuri Tarou (Japan)",
+          "hash": "bc648509fb9a5ab61903b10df21e979c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

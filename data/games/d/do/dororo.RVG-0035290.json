@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035290",
+  "title": "Dororo",
+  "releases": [
+    {
+      "id": "RVR-0035954",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Dororo (Japan)",
+          "serial": "SLPM-65526, SLPM-66207",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dororo (Japan) (Taikenban)",
+          "serial": "SLPM-60248",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dororo (Korea)",
+          "serial": "SLKA-25225",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

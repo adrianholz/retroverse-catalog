@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0026381",
+  "title": "Pebble Beach Golf Links",
+  "releases": [
+    {
+      "id": "RVR-0027045",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Pebble Beach Golf Links (Europe) (4S)",
+          "serial": "MK81101-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pebble Beach Golf Links (USA)",
+          "serial": "81101",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

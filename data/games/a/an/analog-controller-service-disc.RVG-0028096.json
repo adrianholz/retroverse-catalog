@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028096",
+  "title": "Analog Controller Service Disc",
+  "releases": [
+    {
+      "id": "RVR-0028760",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Analog Controller Service Disc (Revised) (Europe)",
+          "serial": "PEPX-94009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Analog Controller Service Disc (Revised) (USA)",
+          "serial": "PUPX-93010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Analog Controller Service Disc (USA)",
+          "serial": "PUPX-93008",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

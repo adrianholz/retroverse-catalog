@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006411",
+  "title": "Glover",
+  "year": 1998,
+  "developer": "Interactive Studios",
+  "releases": [
+    {
+      "id": "RVR-0006457",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Glover (Europe) (En,Fr,De)",
+          "hash": "2f2163c53db135792331df00398b3f87",
+          "serial": "NGVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Glover (USA)",
+          "hash": "87aa5740dff79291ee97832da1f86205",
+          "serial": "NGVE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Glover (USA) (En,Fr,De) (Limited Run Games)",
+          "hash": "e2967f0a257f870d53af51e887c0d501",
+          "serial": "NGVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

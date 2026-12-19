@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027402",
+  "title": "MDK2",
+  "releases": [
+    {
+      "id": "RVR-0028066",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "MDK2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "T-12501D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MDK2 (USA)",
+          "serial": "T-12502N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

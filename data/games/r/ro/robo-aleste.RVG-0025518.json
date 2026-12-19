@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025518",
+  "title": "Robo Aleste",
+  "releases": [
+    {
+      "id": "RVR-0026182",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Robo Aleste (Europe)",
+          "serial": "4416",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robo Aleste (USA)",
+          "serial": "T-48015",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036690",
+  "title": "Kengou 2",
+  "releases": [
+    {
+      "id": "RVR-0037354",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Kengou 2 (Japan) (Taikenban)",
+          "serial": "SLPM-60177",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kengou 2 (Japan, Asia)",
+          "serial": "SCPS-55020, SLPM-74412, SLPS-25107",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

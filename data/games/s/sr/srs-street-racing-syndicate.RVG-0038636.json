@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038636",
+  "title": "SRS - Street Racing Syndicate",
+  "releases": [
+    {
+      "id": "RVR-0039300",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "SRS - Street Racing Syndicate (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53045",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SRS - Street Racing Syndicate (USA) (v1.03)",
+          "serial": "SLUS-20582",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SRS - Street Racing Syndicate (USA) (v2.00)",
+          "serial": "SLUS-20582",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

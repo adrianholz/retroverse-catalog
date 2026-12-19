@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040408",
+  "title": "Zettai Zetsumei Toshi 2 - Itetsuita Kiokutachi",
+  "releases": [
+    {
+      "id": "RVR-0041072",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Zettai Zetsumei Toshi 2 - Itetsuita Kiokutachi (Japan)",
+          "serial": "SLPS-25606, SLPS-25851",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zettai Zetsumei Toshi 2 - Itetsuita Kiokutachi (Japan) (Taikenban Type-A)",
+          "serial": "SLPM-60254",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zettai Zetsumei Toshi 2 - Itetsuita Kiokutachi (Japan) (Taikenban Type-B)",
+          "serial": "SLPM-60273",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

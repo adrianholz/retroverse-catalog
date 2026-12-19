@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006660",
+  "title": "South Park - Chef's Luv Shack",
+  "year": 1999,
+  "developer": "Acclaim Studios Austin",
+  "releases": [
+    {
+      "id": "RVR-0006706",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "South Park - Chef's Luv Shack (Europe)",
+          "hash": "f1ae48b778c8431a50c37eb1ed96b120",
+          "serial": "NCYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "South Park - Chef's Luv Shack (USA)",
+          "hash": "6af573eb055648a8542aa82d9524fb2f",
+          "serial": "NCYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

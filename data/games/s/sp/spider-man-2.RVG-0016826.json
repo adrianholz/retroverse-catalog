@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0016826",
+  "title": "Spider-Man 2",
+  "year": 2004,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0017076",
+      "system": "nds",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Spider-Man 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "AS2X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 2 (Japan)",
+          "serial": "AS2J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 2 (USA)",
+          "serial": "AS2E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 2 (United Kingdom)",
+          "serial": "AS2P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

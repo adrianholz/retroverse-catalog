@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006554",
+  "title": "NFL Quarterback Club 98",
+  "year": 1997,
+  "developer": "Iguana Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0006600",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "NFL Quarterback Club 98 (Europe)",
+          "hash": "a18ca5dbc85668667aa467add6a62b39",
+          "serial": "NQ8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NFL Quarterback Club 98 (USA)",
+          "hash": "709f966c30ce6df1833e95740a5a2ab2",
+          "serial": "NQ8E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

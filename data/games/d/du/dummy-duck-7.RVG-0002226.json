@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002226",
+  "title": "Dummy Duck 7",
+  "releases": [
+    {
+      "id": "RVR-0002226",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Dummy Duck 7 (World) (Demo 1) (Byte-Off 2019) (Aftermarket) (Unl)",
+          "hash": "6e36d1c9ffa0a53bb4418ea71419e5b6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dummy Duck 7 (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "6121f69a315aeffe634e70b8a9d8a942",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

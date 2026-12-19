@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0023144",
+  "title": "F1 - World Championship Edition",
+  "year": 1995,
+  "developer": "Peakstar Software",
+  "releases": [
+    {
+      "id": "RVR-0023453",
+      "system": "gamegear",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "F1 - World Championship Edition (Europe)",
+          "hash": "309abe6822c52df971856912c77a57cc",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024199",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "F1 - World Championship Edition (Europe)",
+          "hash": "b274adf5abc70d75f918331bf682cdc0",
+          "serial": "T-88146-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 - World Championship Edition (USA) (Proto 1)",
+          "hash": "5620b7866f2db94824d8e0eebc00ffc8",
+          "serial": "T-50016-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 - World Championship Edition (USA) (Proto 2)",
+          "hash": "f222015550b9b02ffe7c2fb2c6fe5d57",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

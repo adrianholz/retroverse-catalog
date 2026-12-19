@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0047479",
+  "title": "PES 2016 - Pro Evolution Soccer",
+  "releases": [
+    {
+      "id": "RVR-0048143",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "PES 2016 - Pro Evolution Soccer (Brazil) (En,Pt)",
+          "serial": "KN-2145",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2016 - Pro Evolution Soccer (Europe) (En,Fr,De,It,Nl,Ru,Tr)",
+          "serial": "KN-2145",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2016 - Pro Evolution Soccer (Europe) (Es,Pt,El)",
+          "serial": "KN-2145",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2016 - Pro Evolution Soccer (USA) (En,Es)",
+          "serial": "KN-2145",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

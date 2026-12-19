@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0012712",
+  "title": "Alpha and Omega",
+  "releases": [
+    {
+      "id": "RVR-0012962",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Alpha and Omega (Europe) (En,Fr,De,Es,It)",
+          "serial": "BHVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alpha and Omega (USA)",
+          "serial": "BHVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

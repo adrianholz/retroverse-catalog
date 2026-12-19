@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028001",
+  "title": "Actua Soccer",
+  "releases": [
+    {
+      "id": "RVR-0028665",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Actua Soccer (Europe) (En,Fr)",
+          "serial": "SLES-00014",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Actua Soccer (Europe) (En,Fr) (Rev 1)",
+          "serial": "SLES-00014",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Actua Soccer (Japan)",
+          "serial": "SLPS-00297",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

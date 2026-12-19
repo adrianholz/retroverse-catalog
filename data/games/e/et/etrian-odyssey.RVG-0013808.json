@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013808",
+  "title": "Etrian Odyssey",
+  "releases": [
+    {
+      "id": "RVR-0014058",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Etrian Odyssey (Europe) (En,Fr,De,Es,It)",
+          "serial": "AKYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Etrian Odyssey (USA)",
+          "serial": "AKYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

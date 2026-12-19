@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0004743",
+  "title": "NBA Hang Time",
+  "year": 1996,
+  "developer": "Funcom",
+  "releases": [
+    {
+      "id": "RVR-0004773",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "NBA Hang Time (Europe)",
+          "hash": "abc44359e784588692f6ed0bc5ef1f61",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Hang Time (USA)",
+          "hash": "e9a46430216ca4cbcc3d58dadb4e3ff1",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024530",
+      "system": "megadrive",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "NBA Hang Time (Europe)",
+          "hash": "f9a4e85931dcaaceded19c0c2a7aace1",
+          "serial": "T-97136-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Hang Time (USA)",
+          "hash": "a2dddb13539df45f45ff4061cd6caacd",
+          "serial": "T-97136-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

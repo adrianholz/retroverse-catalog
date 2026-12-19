@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0035679",
+  "title": "Fisherman's Challenge",
+  "releases": [
+    {
+      "id": "RVR-0036343",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Fisherman's Challenge (Europe) (En,Fr,De)",
+          "serial": "SLES-51418",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fisherman's Challenge (USA)",
+          "serial": "SLUS-20553",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

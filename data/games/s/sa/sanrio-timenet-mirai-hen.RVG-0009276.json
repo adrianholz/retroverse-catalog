@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009276",
+  "title": "Sanrio Timenet - Mirai Hen",
+  "year": 1998,
+  "developer": "TOSE",
+  "releases": [
+    {
+      "id": "RVR-0009494",
+      "system": "gbc",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Sanrio Timenet - Mirai Hen (Japan) (Rev 1) (SGB Enhanced) (GB Compatible)",
+          "hash": "84b71ee450ba95087d2194d17dd3bf1f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sanrio Timenet - Mirai Hen (Japan) (SGB Enhanced) (GB Compatible)",
+          "hash": "388a603e8b6d0fcf7c553fb00a7c5171",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

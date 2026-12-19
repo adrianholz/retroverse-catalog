@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044833",
+  "title": "Amped 2",
+  "releases": [
+    {
+      "id": "RVR-0045497",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Amped 2 (Asia) (En,Fr,De)",
+          "serial": "MS-065",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Amped 2 (Europe, Australia) (En,Fr,De)",
+          "serial": "MS-065",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Amped 2 (USA)",
+          "serial": "MS-065",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

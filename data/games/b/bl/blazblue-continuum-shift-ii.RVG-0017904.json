@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0017904",
+  "title": "Blazblue - Continuum Shift II",
+  "releases": [
+    {
+      "id": "RVR-0018155",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Blazblue - Continuum Shift II (Europe) (En,Ja,Zh,Ko)",
+          "serial": "CTR-P-ABLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blazblue - Continuum Shift II (Japan)",
+          "serial": "CTR-P-ABLJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blazblue - Continuum Shift II (USA) (En,Ja,Zh,Ko)",
+          "serial": "CTR-P-ABLZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blazblue - Continuum Shift II (USA) (En,Ja,Zh,Ko) (Rev 1)",
+          "serial": "CTR-P-ABLZ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

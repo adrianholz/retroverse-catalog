@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0022230",
+  "title": "Zoo Hospital",
+  "releases": [
+    {
+      "id": "RVR-0022481",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Zoo Hospital (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RZHX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zoo Hospital (USA)",
+          "serial": "RVL-RZHE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

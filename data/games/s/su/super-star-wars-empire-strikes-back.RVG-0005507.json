@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0005507",
+  "title": "Super Star Wars - The Empire Strikes Back",
+  "year": 1993,
+  "developer": "Sculptured Software",
+  "releases": [
+    {
+      "id": "RVR-0005546",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Super Star Wars - The Empire Strikes Back (Europe)",
+          "hash": "c2952fb60c0b269c19972bed8fcbcff6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Star Wars - The Empire Strikes Back (Europe) (Rev 1)",
+          "hash": "54399f40577b0988593dcaeba06e7ca1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Star Wars - The Empire Strikes Back (USA)",
+          "hash": "9e9286f8971abe77f34b0fcda8391e8f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Star Wars - The Empire Strikes Back (USA) (Rev 1)",
+          "hash": "61003f39100168a2ace6ff952c72689d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

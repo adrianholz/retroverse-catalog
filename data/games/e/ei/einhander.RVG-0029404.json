@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029404",
+  "title": "Einhander",
+  "releases": [
+    {
+      "id": "RVR-0030068",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Einhander (Japan)",
+          "serial": "SLPS-01008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Einhander (USA)",
+          "serial": "SCUS-94243",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

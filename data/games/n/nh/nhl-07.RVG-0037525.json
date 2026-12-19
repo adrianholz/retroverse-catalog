@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037525",
+  "title": "NHL 07",
+  "releases": [
+    {
+      "id": "RVR-0038189",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "NHL 07 (Europe) (En,Fr,De,Sv,Fi,Cs)",
+          "serial": "SLES-54245",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 07 (USA)",
+          "serial": "SLUS-21458",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

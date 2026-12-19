@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0018743",
+  "title": "RPG Maker Fes",
+  "releases": [
+    {
+      "id": "RVR-0018994",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "RPG Maker Fes (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-BRPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RPG Maker Fes (USA) (En,Fr,Es)",
+          "serial": "CTR-P-BRPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

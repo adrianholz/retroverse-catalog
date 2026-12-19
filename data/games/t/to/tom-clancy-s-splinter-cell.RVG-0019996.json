@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019996",
+  "title": "Tom Clancy's Splinter Cell",
+  "releases": [
+    {
+      "id": "RVR-0020247",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Tom Clancy's Splinter Cell (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GCEP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell (USA)",
+          "serial": "DL-DOL-GCEE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell (USA) (Rev 1)",
+          "serial": "DL-DOL-GCEE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

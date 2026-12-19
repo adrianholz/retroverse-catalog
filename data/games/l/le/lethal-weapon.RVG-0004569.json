@@ -1,0 +1,41 @@
+{
+  "id": "RVG-0004569",
+  "title": "Lethal Weapon",
+  "year": 1992,
+  "developer": "Eurocom Entertainment Software",
+  "releases": [
+    {
+      "id": "RVR-0004598",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Lethal Weapon (Europe)",
+          "hash": "20bf4f66a39977bba99a570f1a51d3d4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lethal Weapon (USA)",
+          "hash": "29a70ecf317ede4ec1c19365a76e8201",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lethal Weapon (USA) (Arcade)",
+          "hash": "d1999ef1fd8de2875acfda287f533c2e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007515",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Lethal Weapon (USA, Europe)",
+          "hash": "d345b97e4b43f20a01fa2e4ea4a63a2b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

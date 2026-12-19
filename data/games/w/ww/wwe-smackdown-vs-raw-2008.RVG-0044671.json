@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044671",
+  "title": "WWE SmackDown vs. Raw 2008",
+  "releases": [
+    {
+      "id": "RVR-0045335",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "WWE SmackDown vs. Raw 2008 (Europe)",
+          "serial": "ULES-00931",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown vs. Raw 2008 (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00932",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown vs. Raw 2008 (USA)",
+          "serial": "ULUS-10281GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0043210",
+  "title": "Gangs of London",
+  "year": 2006,
+  "releases": [
+    {
+      "id": "RVR-0043874",
+      "system": "psp",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Gangs of London (Asia)",
+          "serial": "UCAS-40125",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gangs of London (Europe) (En,Fr,De,Es,It,Pt)",
+          "serial": "UCES-00113",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gangs of London (Germany)",
+          "serial": "UCES-00523",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gangs of London (USA)",
+          "serial": "UCUS-98617",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

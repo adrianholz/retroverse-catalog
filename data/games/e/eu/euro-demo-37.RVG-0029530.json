@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029530",
+  "title": "Euro Demo 37",
+  "releases": [
+    {
+      "id": "RVR-0030194",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Euro Demo 37 (Europe, Australia)",
+          "serial": "SCED-01147",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 37 (France)",
+          "serial": "SCED-01857",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

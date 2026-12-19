@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044421",
+  "title": "Star Wars - Battlefront - Renegade Squadron",
+  "releases": [
+    {
+      "id": "RVR-0045085",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Star Wars - Battlefront - Renegade Squadron (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00861",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Battlefront - Renegade Squadron (Korea)",
+          "serial": "ULKS-46017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Battlefront - Renegade Squadron (USA)",
+          "serial": "ULUS-10292, ULUS-10292GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

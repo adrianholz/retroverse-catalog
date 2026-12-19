@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027061",
+  "title": "Comic Party",
+  "releases": [
+    {
+      "id": "RVR-0027725",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Comic Party (Japan) (Disc 1) (Rev A)",
+          "serial": "T-38301M, T-38302M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Comic Party (Japan) (Disc 1) (Rev B)",
+          "serial": "T-38301M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Comic Party (Japan) (Disc 2)",
+          "serial": "T-38301M, T-38302M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Comic Party (Japan) (Disc 2) (Rev B)",
+          "serial": "T-38301M",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

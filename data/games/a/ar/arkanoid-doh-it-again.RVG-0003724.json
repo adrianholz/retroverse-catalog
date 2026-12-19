@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0003724",
+  "title": "Arkanoid - Doh It Again",
+  "year": 1997,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0003739",
+      "system": "snes",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Arkanoid - Doh It Again (Japan) (En)",
+          "hash": "2cdba2ea2369bfe29e9b5c59a04c8f8e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Arkanoid - Doh It Again (Japan) (En) (4-10)",
+          "hash": "18ef6df6a2048149c17727f337c81c8e",
+          "serial": "A6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Arkanoid - Doh It Again (USA)",
+          "hash": "03d30ca9aaa89738640cf14532ddfe6c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0038996",
+  "title": "Silent Hill 4 - The Room",
+  "releases": [
+    {
+      "id": "RVR-0039660",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Silent Hill 4 - The Room (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52445, SLES-524452",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill 4 - The Room (Japan) (En,Ja)",
+          "serial": "SLPM-55140, SLPM-65574, SLPM-66032",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill 4 - The Room (Korea) (En,Ko)",
+          "serial": "SLKA-25149",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill 4 - The Room (USA) (En,Ja)",
+          "serial": "SLUS-20873, SLUS-20873F",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

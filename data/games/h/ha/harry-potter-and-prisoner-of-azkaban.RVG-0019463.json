@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019463",
+  "title": "Harry Potter and the Prisoner of Azkaban",
+  "releases": [
+    {
+      "id": "RVR-0019714",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Harry Potter and the Prisoner of Azkaban (Europe)",
+          "serial": "DL-DOL-GAZP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter and the Prisoner of Azkaban (USA)",
+          "serial": "DL-DOL-GAZE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

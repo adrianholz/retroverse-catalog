@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049197",
+  "title": "Dragster",
+  "year": 1980,
+  "developer": "Activision",
+  "releases": [
+    {
+      "id": "RVR-0049897",
+      "system": "atari2600",
+      "year": 1980,
+      "versions": [
+        {
+          "name": "Dragster (Europe)",
+          "hash": "0c54811cf3b1f1573c9164d5f19eca65",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragster (USA)",
+          "hash": "77057d9d14b99e465ea9e29783af0ae3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

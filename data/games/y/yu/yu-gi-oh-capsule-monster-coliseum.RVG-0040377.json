@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040377",
+  "title": "Yu-Gi-Oh! Capsule Monster Coliseum",
+  "releases": [
+    {
+      "id": "RVR-0041041",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Yu-Gi-Oh! Capsule Monster Coliseum (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52576",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yu-Gi-Oh! Capsule Monster Coliseum (Japan)",
+          "serial": "SLPM-65613, SLPM-66066",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yu-Gi-Oh! Capsule Monster Coliseum (USA)",
+          "serial": "SLUS-20940",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

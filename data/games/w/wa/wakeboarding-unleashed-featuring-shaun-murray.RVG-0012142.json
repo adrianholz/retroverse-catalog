@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012142",
+  "title": "Wakeboarding Unleashed Featuring Shaun Murray",
+  "year": 2003,
+  "developer": "Small Rockets",
+  "releases": [
+    {
+      "id": "RVR-0012392",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Wakeboarding Unleashed Featuring Shaun Murray (Europe)",
+          "hash": "04d7e6cd55b91ff493e8529fbcf82266",
+          "serial": "AWDE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wakeboarding Unleashed Featuring Shaun Murray (USA)",
+          "hash": "8bd140d7a98757926e62b6f6b6cdb02a",
+          "serial": "AWDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

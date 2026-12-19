@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019772",
+  "title": "Nickelodeon SpongeBob SquarePants - Lights, Camera, Pants!",
+  "releases": [
+    {
+      "id": "RVR-0020023",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Nickelodeon SpongeBob SquarePants - Lights, Camera, Pants! (Europe)",
+          "serial": "DL-DOL-GQQP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon SpongeBob SquarePants - Lights, Camera, Pants! (USA)",
+          "serial": "DL-DOL-GQQE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

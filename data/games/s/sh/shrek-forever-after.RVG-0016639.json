@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0016639",
+  "title": "Shrek - Forever After",
+  "releases": [
+    {
+      "id": "RVR-0016889",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Shrek - Forever After (Europe) (De,Es) (NDSi Enhanced)",
+          "serial": "VSKX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shrek - Forever After (Europe) (En,Fr) (NDSi Enhanced)",
+          "serial": "VSKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shrek - Forever After (Europe) (Nl,Sv) (NDSi Enhanced)",
+          "serial": "VSKY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shrek - Forever After (USA) (En,Fr) (NDSi Enhanced)",
+          "serial": "VSKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

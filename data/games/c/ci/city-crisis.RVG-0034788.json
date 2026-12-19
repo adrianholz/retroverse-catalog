@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034788",
+  "title": "City Crisis",
+  "releases": [
+    {
+      "id": "RVR-0035452",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "City Crisis (Europe) (En,Fr,De,It)",
+          "serial": "SLES-50364",
+          "source": "libretro-database"
+        },
+        {
+          "name": "City Crisis (Japan)",
+          "serial": "SLPS-20101",
+          "source": "libretro-database"
+        },
+        {
+          "name": "City Crisis (USA)",
+          "serial": "SLUS-20274",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

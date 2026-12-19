@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013829",
+  "title": "FIFA Street 2",
+  "releases": [
+    {
+      "id": "RVR-0014079",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "FIFA Street 2 (Europe) (En,Fr,De)",
+          "serial": "AFSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Street 2 (USA) (En,Fr,De)",
+          "serial": "AFSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0006971",
+  "title": "Brain Drain",
+  "year": 1998,
+  "developer": "Visual Impact",
+  "releases": [
+    {
+      "id": "RVR-0007036",
+      "system": "gb",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Brain Drain (Europe) (SGB Enhanced)",
+          "hash": "56f304dbd0045521271de857ffc77fbe",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brain Drain (Japan) (En) (SGB Enhanced)",
+          "hash": "ded286dc9fb5708292f01db0839e0102",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brain Drain (USA) (SGB Enhanced)",
+          "hash": "0c7beead4f65e97a23b718ce20a1bf55",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

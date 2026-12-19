@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040119",
+  "title": "WWF SmackDown! Just Bring It",
+  "releases": [
+    {
+      "id": "RVR-0040783",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "WWF SmackDown! Just Bring It (Europe, Australia)",
+          "serial": "SLES-50477",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF SmackDown! Just Bring It (USA)",
+          "serial": "SLUS-20316, SLUS-20316GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

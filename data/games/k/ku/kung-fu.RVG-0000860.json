@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0000860",
+  "title": "Kung Fu",
+  "releases": [
+    {
+      "id": "RVR-0000860",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Kung Fu (Europe, Hong Kong) (En)",
+          "hash": "24beeebcd540f08471be5ef1353dd332",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kung Fu (Japan, USA) (En)",
+          "hash": "08b21d774b2adaed5480f6a941c576e4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

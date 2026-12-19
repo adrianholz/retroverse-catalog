@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041919",
+  "title": "Quantum Theory",
+  "releases": [
+    {
+      "id": "RVR-0042583",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Quantum Theory (Australia)",
+          "serial": "BLES-00900",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Quantum Theory (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00868",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Quantum Theory (Japan)",
+          "serial": "BLJM-60214",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Quantum Theory (USA) (En,Fr)",
+          "serial": "BLUS-30329",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0012683",
+  "title": "Age of Empires - The Age of Kings",
+  "year": 2006,
+  "developer": "Backbone Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0012933",
+      "system": "nds",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Age of Empires - The Age of Kings (Europe) (En,Es,It)",
+          "serial": "AEKX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Age of Empires - The Age of Kings (Europe) (En,Fr,De)",
+          "serial": "AEKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Age of Empires - The Age of Kings (USA)",
+          "serial": "AEKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

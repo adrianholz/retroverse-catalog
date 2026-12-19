@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019489",
+  "title": "Hitman 2 - Silent Assassin",
+  "releases": [
+    {
+      "id": "RVR-0019740",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Hitman 2 - Silent Assassin (Europe)",
+          "serial": "DL-DOL-GHMP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hitman 2 - Silent Assassin (France)",
+          "serial": "DL-DOL-GHMF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hitman 2 - Silent Assassin (Germany)",
+          "serial": "DL-DOL-GHMD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hitman 2 - Silent Assassin (USA)",
+          "serial": "DL-DOL-GHME-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

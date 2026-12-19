@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006721",
+  "title": "Turok 3 - Shadow of Oblivion",
+  "year": 2000,
+  "developer": "Acclaim Studios Austin",
+  "releases": [
+    {
+      "id": "RVR-0006768",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Turok 3 - Shadow of Oblivion (Europe)",
+          "hash": "279ec83bd60a3cce69a1db22b0a5c318",
+          "serial": "NTKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turok 3 - Shadow of Oblivion (USA)",
+          "hash": "1211c556d77b169d81a666a9661e1777",
+          "serial": "NTKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035064",
+  "title": "Death by Degrees",
+  "releases": [
+    {
+      "id": "RVR-0035728",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Death by Degrees (Asia)",
+          "serial": "SCAJ-20116",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Death by Degrees (Japan) (Taikenban)",
+          "serial": "SLPM-60257",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Death by Degrees (USA)",
+          "serial": "SLUS-20934",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031612",
+  "title": "Off-World Interceptor Extreme",
+  "releases": [
+    {
+      "id": "RVR-0032276",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Off-World Interceptor Extreme (Europe)",
+          "serial": "SLES-00047",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Off-World Interceptor Extreme (Japan)",
+          "serial": "SLPS-00122",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Off-World Interceptor Extreme (USA)",
+          "serial": "SLUS-00020",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

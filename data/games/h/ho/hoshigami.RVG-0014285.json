@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0014285",
+  "title": "Hoshigami",
+  "releases": [
+    {
+      "id": "RVR-0014535",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Hoshigami (Europe)",
+          "serial": "AHKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hoshigami (France)",
+          "serial": "AHKF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hoshigami (Japan)",
+          "serial": "AHKJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hoshigami (Korea)",
+          "serial": "AHKK",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

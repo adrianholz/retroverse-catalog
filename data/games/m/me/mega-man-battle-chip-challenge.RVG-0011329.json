@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011329",
+  "title": "Mega Man - Battle Chip Challenge",
+  "year": 2004,
+  "developer": "Inti Creates",
+  "releases": [
+    {
+      "id": "RVR-0011568",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Mega Man - Battle Chip Challenge (USA)",
+          "hash": "d996f6cbb36eb15063b290d8f00ad654",
+          "serial": "A89E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man - Battle Chip Challenge (USA) (Virtual Console)",
+          "hash": "55e2ee8dd7a4a6574a1c8545b7d53fb8",
+          "serial": "A89E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

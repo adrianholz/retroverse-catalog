@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011943",
+  "title": "Super Bust-A-Move",
+  "year": 2001,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0012191",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Super Bust-A-Move (Europe) (En,Fr,De,Es,It)",
+          "hash": "063f1a5c5dc09ce899c983db8cc28c01",
+          "serial": "ABMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Bust-A-Move (USA) (En,Fr,Es)",
+          "hash": "00b3169c025d8000f8944e2e8b81c2b5",
+          "serial": "ABME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

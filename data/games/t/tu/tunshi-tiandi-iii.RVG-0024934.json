@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0024934",
+  "title": "Tunshi Tiandi III",
+  "developer": "SKOB",
+  "releases": [
+    {
+      "id": "RVR-0025585",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Tunshi Tiandi III (Taiwan) (Simplified) (Unl)",
+          "hash": "88f19e23af14c35152d4964f426529e1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tunshi Tiandi III (Taiwan) (Traditional) (Unl)",
+          "hash": "0fd2eb3dddced1d42c371220aa5b0359",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

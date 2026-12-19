@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024386",
+  "title": "Vectorman 2",
+  "year": 1996,
+  "developer": "BlueSky Software",
+  "releases": [
+    {
+      "id": "RVR-0025016",
+      "system": "megadrive",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Vectorman 2 (USA)",
+          "hash": "9666d682cc7c69b26b834b4d8a949277",
+          "serial": "MK-1843-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vectorman 2 (USA) (Sample)",
+          "hash": "154b710fe1e0e2edf713ba29131655c7",
+          "serial": "MK-1843-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

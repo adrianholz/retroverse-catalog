@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016031",
+  "title": "Pirates of the Caribbean - At World's End",
+  "releases": [
+    {
+      "id": "RVR-0016281",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Pirates of the Caribbean - At World's End (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "AW3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pirates of the Caribbean - At World's End (Japan)",
+          "serial": "AW3J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pirates of the Caribbean - At World's End (USA) (En,Fr,De,Es,It,Nl)",
+          "serial": "AW3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017750",
+  "title": "GO Series - Picdun",
+  "releases": [
+    {
+      "id": "RVR-0018001",
+      "system": "dsi",
+      "versions": [
+        {
+          "name": "GO Series - Picdun (Europe) (Rev 1)",
+          "serial": "KPQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GO Series - Picdun (USA) (Rev 1)",
+          "serial": "KPQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

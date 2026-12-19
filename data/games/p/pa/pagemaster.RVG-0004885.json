@@ -1,0 +1,61 @@
+{
+  "id": "RVG-0004885",
+  "title": "The Pagemaster",
+  "year": 1994,
+  "developer": "Probe Software",
+  "releases": [
+    {
+      "id": "RVR-0004916",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Pagemaster, The (Europe)",
+          "hash": "4e26f72e5879c5a4bc56c01b4dd9f622",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pagemaster, The (USA)",
+          "hash": "46fbdebb1227b6068d7a44f03a0f04a4",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007759",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Pagemaster, The (Europe) (SGB Enhanced)",
+          "hash": "2b3c9ee51f0e89df14c3698b293ba531",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pagemaster, The (USA) (SGB Enhanced)",
+          "hash": "0040b5bd11a936063a0dc9a30b9a8727",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024617",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Pagemaster, The (Europe)",
+          "hash": "46b265c3ea4e739656363e5232c8c56b",
+          "serial": "MK-1180-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pagemaster, The (USA)",
+          "hash": "aafa1208e6c1f0850d091d6b20ede002",
+          "serial": "T-161016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

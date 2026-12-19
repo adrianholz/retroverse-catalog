@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015505",
+  "title": "My Dress-Up",
+  "releases": [
+    {
+      "id": "RVR-0015755",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "My Dress-Up (Europe) (En,Fr,De,Es,It,Sv,No,Da,Fi)",
+          "serial": "CDUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "My Dress-Up (USA)",
+          "serial": "CDUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0004099",
+  "title": "F1 Pole Position",
+  "year": 1993,
+  "developer": "Human Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0004122",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "F1 Pole Position (Europe)",
+          "hash": "3a813107c0b95a2ea503bd1bd928bac9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 Pole Position (USA)",
+          "hash": "f5d6de2eee13052edf75d9ac84f9b537",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007196",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "F1 Pole Position (USA, Europe)",
+          "hash": "2f367a3ffd68a90d45909f89ed835e2c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

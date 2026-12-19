@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0022410",
+  "title": "Cosmic Spacehead",
+  "year": 1993,
+  "developer": "Supersonic Software",
+  "releases": [
+    {
+      "id": "RVR-0022669",
+      "system": "mastersystem",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Cosmic Spacehead (Europe) (En,Fr,De,Es)",
+          "hash": "7debf96f69c896d8571a6ad6cfacf502",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023417",
+      "system": "gamegear",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Cosmic Spacehead (USA, Europe)",
+          "hash": "0ad508b2a076990b49ae2bcda0f1e9e7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

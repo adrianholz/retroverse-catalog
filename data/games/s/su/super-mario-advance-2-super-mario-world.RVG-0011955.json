@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011955",
+  "title": "Super Mario Advance 2 - Super Mario World",
+  "year": 2002,
+  "developer": "Nintendo R&D2",
+  "releases": [
+    {
+      "id": "RVR-0012204",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Super Mario Advance 2 - Super Mario World (Europe) (En,Fr,De,Es)",
+          "hash": "f877b87f140945ad93cfce50411507c0",
+          "serial": "AA2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Advance 2 - Super Mario World (USA, Australia)",
+          "hash": "2f660377581b7e48c06131f56c791b72",
+          "serial": "AA2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

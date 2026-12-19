@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0030108",
+  "title": "HardBall 5",
+  "releases": [
+    {
+      "id": "RVR-0030772",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "HardBall 5 (Japan)",
+          "serial": "SLPS-00571",
+          "source": "libretro-database"
+        },
+        {
+          "name": "HardBall 5 (USA)",
+          "serial": "SLUS-00108",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0036091",
+  "title": "Gungriffon Blaze",
+  "releases": [
+    {
+      "id": "RVR-0036755",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Gungriffon Blaze (Europe)",
+          "serial": "SLES-50158",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gungriffon Blaze (France)",
+          "serial": "SLES-50159",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gungriffon Blaze (Germany)",
+          "serial": "SLES-50160",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gungriffon Blaze (Japan)",
+          "serial": "SLPM-74001, SLPS-20033",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gungriffon Blaze (USA)",
+          "serial": "SLUS-20080A, SLUS-20080B",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

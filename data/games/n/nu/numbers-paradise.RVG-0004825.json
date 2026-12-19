@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004825",
+  "title": "Numbers Paradise",
+  "year": 1996,
+  "developer": "ISCO",
+  "releases": [
+    {
+      "id": "RVR-0004856",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Numbers Paradise (Japan)",
+          "hash": "1606f031d9b1da1fc8c38d8d7efcf890",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Numbers Paradise (Japan) (Rev 1)",
+          "hash": "62117e19532e9a561d17c90c4e60cf8b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012701",
+  "title": "Alex Rider - Stormbreaker",
+  "releases": [
+    {
+      "id": "RVR-0012951",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Alex Rider - Stormbreaker (Europe)",
+          "serial": "ALXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alex Rider - Stormbreaker (Europe) (En,Fr,De,Es)",
+          "serial": "ALXX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alex Rider - Stormbreaker (USA)",
+          "serial": "ALXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

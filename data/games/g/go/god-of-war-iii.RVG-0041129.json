@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0041129",
+  "title": "God of War III",
+  "releases": [
+    {
+      "id": "RVR-0041793",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "God of War III (Asia) (En,Zh)",
+          "serial": "BCAS-25003, BCAS-25007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "God of War III (Europe) (En,Fr,De,Es,It,Nl,Pt,Pl,Ru)",
+          "serial": "BCES-00510",
+          "source": "libretro-database"
+        },
+        {
+          "name": "God of War III (Japan)",
+          "serial": "BCJS-37001, BCJS-37002, BCJS-75001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "God of War III (Korea)",
+          "serial": "BCKS-15003, BCKS-15007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "God of War III (UK)",
+          "serial": "BCES-00799",
+          "source": "libretro-database"
+        },
+        {
+          "name": "God of War III (USA, Canada) (v01.03)",
+          "serial": "BCUS-98111",
+          "source": "libretro-database"
+        },
+        {
+          "name": "God of War III (USA, Canada) (v02.00)",
+          "serial": "BCUS-98111",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

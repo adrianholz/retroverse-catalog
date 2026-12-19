@@ -1,0 +1,59 @@
+{
+  "id": "RVG-0004553",
+  "title": "Last Action Hero",
+  "year": 1993,
+  "developer": "Bits Studios",
+  "releases": [
+    {
+      "id": "RVR-0004582",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Last Action Hero (Europe)",
+          "hash": "d808e9e8d2577d6088a78bfb5484eb18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Last Action Hero (USA)",
+          "hash": "2c22830019d300eef94e52a31f7b9a4a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007503",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Last Action Hero (USA, Europe)",
+          "hash": "36ce150459099b9a7fccbc2ee46ac22c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023532",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Last Action Hero (USA)",
+          "hash": "153243555c10f79ccfc854945472e5ed",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024418",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Last Action Hero (USA)",
+          "hash": "960d31f44cc668d331d2711dd7def19d",
+          "serial": "T-93066-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

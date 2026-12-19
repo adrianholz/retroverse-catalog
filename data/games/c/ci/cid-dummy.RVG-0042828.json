@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0042828",
+  "title": "CID the Dummy",
+  "releases": [
+    {
+      "id": "RVR-0043492",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "CID the Dummy (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-01024",
+          "source": "libretro-database"
+        },
+        {
+          "name": "CID the Dummy (USA)",
+          "serial": "ULUS-10356",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

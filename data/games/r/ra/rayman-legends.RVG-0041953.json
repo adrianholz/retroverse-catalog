@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041953",
+  "title": "Rayman Legends",
+  "releases": [
+    {
+      "id": "RVR-0042617",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Rayman Legends (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi,Pl)",
+          "serial": "BLES-01863",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman Legends (Europe, Australia) (En,Ru)",
+          "serial": "BLES-01896/ANZ, BLES-01896/E/RUS, BLES-01896/RUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman Legends (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31183",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

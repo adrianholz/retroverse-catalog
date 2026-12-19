@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041990",
+  "title": "Risen 3 - Titan Lords",
+  "releases": [
+    {
+      "id": "RVR-0042654",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Risen 3 - Titan Lords (Asia)",
+          "serial": "BLAS-50737",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Risen 3 - Titan Lords (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-02010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Risen 3 - Titan Lords (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-31432",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

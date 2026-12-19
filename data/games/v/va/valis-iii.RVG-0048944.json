@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0048944",
+  "title": "Valis III",
+  "releases": [
+    {
+      "id": "RVR-0049637",
+      "system": "pcenginecd",
+      "versions": [
+        {
+          "name": "Valis III (Japan)",
+          "serial": "TJCD0009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valis III (USA)",
+          "serial": "TGXCD1024",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

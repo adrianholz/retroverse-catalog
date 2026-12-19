@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0012056",
+  "title": "Tony Hawk's Pro Skater 2",
+  "year": 2001,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0012306",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Tony Hawk's Pro Skater 2 (France)",
+          "hash": "7f9a6636189a1c57276ca6e0a352565b",
+          "serial": "ATHF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 2 (Germany)",
+          "hash": "111715b064a0de33d49034937dbc48d8",
+          "serial": "ATHD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 2 (USA, Europe)",
+          "hash": "b658a9b8641db5c1a94d61b6fcc05da5",
+          "serial": "ATHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

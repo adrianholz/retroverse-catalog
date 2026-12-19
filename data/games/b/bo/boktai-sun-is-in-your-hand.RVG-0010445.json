@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010445",
+  "title": "Boktai - The Sun Is in Your Hand",
+  "year": 2003,
+  "developer": "Konami Computer Entertainment Japan",
+  "releases": [
+    {
+      "id": "RVR-0010669",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Boktai - The Sun Is in Your Hand (Europe) (En,Fr,De,Es,It)",
+          "hash": "c8b49c53003b8d9a15d91a5a5d5cc91b",
+          "serial": "U3IP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Boktai - The Sun Is in Your Hand (USA)",
+          "hash": "ff75c62ab690410cc8fca24204d783e9",
+          "serial": "U3IE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

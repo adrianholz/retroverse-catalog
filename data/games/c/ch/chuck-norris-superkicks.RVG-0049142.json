@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0049142",
+  "title": "Chuck Norris Superkicks",
+  "developer": "Xonox",
+  "releases": [
+    {
+      "id": "RVR-0049838",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Chuck Norris Superkicks (USA)",
+          "hash": "3f58f972276d1e4e0e09582521ed7a5b",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053156",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Chuck Norris - Superkicks (USA)",
+          "hash": "5a539c992ec8040b914098d0a9b23d09",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

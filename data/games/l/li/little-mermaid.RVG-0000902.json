@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0000902",
+  "title": "The Little Mermaid",
+  "year": 1991,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0000902",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Little Mermaid, The (USA)",
+          "hash": "725026e6566fe3996e11811fadc0f7d0",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007521",
+      "system": "gb",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Little Mermaid, The (Europe)",
+          "hash": "8cfce7b63aa070b5bcdc2e1bcb56e18e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Little Mermaid, The (Spain) (Proto)",
+          "hash": "f2de4c011304bf6edd31e5911e3141ec",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Little Mermaid, The (USA)",
+          "hash": "a4dee5de1b4c3d9083f307d910fa0c3f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

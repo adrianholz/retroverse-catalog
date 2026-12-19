@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031295",
+  "title": "The Mummy",
+  "releases": [
+    {
+      "id": "RVR-0031959",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Mummy, The (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-02973",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mummy, The (USA)",
+          "serial": "SLUS-01187",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

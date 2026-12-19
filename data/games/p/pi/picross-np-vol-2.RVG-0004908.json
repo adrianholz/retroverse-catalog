@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004908",
+  "title": "Picross NP Vol. 2",
+  "year": 1999,
+  "developer": "Jupiter Corporation",
+  "releases": [
+    {
+      "id": "RVR-0004941",
+      "system": "snes",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Picross NP Vol. 2 (Japan) (NP)",
+          "hash": "7ccd3d8fc102f5898f60e85d3a58344c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Picross NP Vol. 2 (Japan) (Rev 1) (NP)",
+          "hash": "38de95c1e45b718fa97a8648b0c60993",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

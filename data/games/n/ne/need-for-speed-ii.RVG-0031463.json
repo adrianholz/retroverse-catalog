@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031463",
+  "title": "Need for Speed II",
+  "releases": [
+    {
+      "id": "RVR-0032127",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Need for Speed II (Europe) (En,Fr,De,Es,It,Sv)",
+          "serial": "SLES-00658",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed II (USA)",
+          "serial": "SLUS-00276",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

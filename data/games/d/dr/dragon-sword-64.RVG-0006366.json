@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0006366",
+  "title": "Dragon Sword 64",
+  "year": 1999,
+  "developer": "Team Storm",
+  "releases": [
+    {
+      "id": "RVR-0006412",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Dragon Sword 64 (Europe) (Proto)",
+          "hash": "4d901e4e15f931fd09e803343017ebfe",
+          "serial": "MGVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Sword 64 (USA) (Proto) (1999-08-25)",
+          "hash": "942fc6737765ac718799a7f66202216c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039181",
+  "title": "The Simpsons - Road Rage",
+  "releases": [
+    {
+      "id": "RVR-0039845",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Simpsons, The - Road Rage (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50628",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons, The - Road Rage (Europe, Australia)",
+          "serial": "SLES-50540",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons, The - Road Rage (USA)",
+          "serial": "SLUS-20305, SLUS-20305GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

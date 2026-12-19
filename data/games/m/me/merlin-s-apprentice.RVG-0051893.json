@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0051893",
+  "title": "Merlin's Apprentice",
+  "releases": [
+    {
+      "id": "RVR-0052695",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Merlin's Apprentice (Europe)",
+          "serial": "810-0192",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Merlin's Apprentice (USA)",
+          "serial": "310690099-2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Merlin's Apprentice (USA) (Rev 1)",
+          "serial": "310-690-099-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

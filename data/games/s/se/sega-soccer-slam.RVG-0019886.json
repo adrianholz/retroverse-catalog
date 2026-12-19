@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019886",
+  "title": "Sega Soccer Slam",
+  "releases": [
+    {
+      "id": "RVR-0020137",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Sega Soccer Slam (Europe)",
+          "serial": "DL-DOL-GSSP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Soccer Slam (Japan)",
+          "serial": "DL-DOL-GSSJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Soccer Slam (USA)",
+          "serial": "DL-DOL-GSSE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

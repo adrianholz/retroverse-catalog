@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006742",
+  "title": "WWF WrestleMania 2000",
+  "year": 1999,
+  "developer": "AKI Corporation",
+  "releases": [
+    {
+      "id": "RVR-0006789",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "WWF WrestleMania 2000 (Europe)",
+          "hash": "b75149f87cc5f3a508643ac377f2fcc9",
+          "serial": "NWXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF WrestleMania 2000 (Japan)",
+          "hash": "11eee2f34bf8da05a1b8f4fb9fe9f74c",
+          "serial": "NWXJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF WrestleMania 2000 (USA)",
+          "hash": "d9030ca30e4d1af805acce1bfed988cc",
+          "serial": "NWXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

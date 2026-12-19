@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0012675",
+  "title": "Advance Wars - Dual Strike",
+  "year": 2005,
+  "developer": "Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0012925",
+      "system": "nds",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Advance Wars - Dual Strike (Europe) (En,Fr,De,Es,It)",
+          "serial": "AWRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Advance Wars - Dual Strike (Europe) (En,Fr,De,Es,It) (Wii U Virtual Console)",
+          "serial": "WUP-N-DA3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Advance Wars - Dual Strike (USA) (Wii U Virtual Console)",
+          "serial": "WUP-N-DA3E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Advance Wars - Dual Strike (USA, Australia)",
+          "serial": "AWRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

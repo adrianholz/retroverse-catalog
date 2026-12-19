@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040530",
+  "title": "Armored Core V",
+  "releases": [
+    {
+      "id": "RVR-0041194",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Armored Core V (Asia)",
+          "serial": "BLAS-50448",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core V (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01440",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core V (Japan)",
+          "serial": "BLJM-60378",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core V (USA) (En,Fr,Es)",
+          "serial": "BLUS-30516",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

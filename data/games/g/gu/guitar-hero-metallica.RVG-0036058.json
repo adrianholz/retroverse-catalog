@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036058",
+  "title": "Guitar Hero - Metallica",
+  "releases": [
+    {
+      "id": "RVR-0036722",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Guitar Hero - Metallica (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-55472",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero - Metallica (USA) (En,Fr)",
+          "serial": "SLUS-21843",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

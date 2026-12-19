@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040612",
+  "title": "BioShock 2",
+  "releases": [
+    {
+      "id": "RVR-0041276",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "BioShock 2 (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "BLES-00728",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BioShock 2 (Japan) (En,Ja)",
+          "serial": "BLJS-10078",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BioShock 2 (Korea) (En,Ko)",
+          "serial": "BLKS-20146",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BioShock 2 (USA, Asia) (En,Fr,Es)",
+          "serial": "BLAS-50179, BLUS-30420, BLUS-30420GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0049380",
+  "title": "Mountain King",
+  "developer": "E.F. Dreyer",
+  "releases": [
+    {
+      "id": "RVR-0050084",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Mountain King (USA)",
+          "hash": "db4eb44bc5d652d9192451383d3249fc",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050482",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Mountain King (USA)",
+          "hash": "618e3eb7ae2810768e1aefed1bfdcec4",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053219",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Mountain King (USA)",
+          "hash": "bb79207c51e772fd26276712cc4e6927",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

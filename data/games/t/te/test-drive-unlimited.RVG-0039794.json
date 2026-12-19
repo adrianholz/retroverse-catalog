@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039794",
+  "title": "Test Drive Unlimited",
+  "releases": [
+    {
+      "id": "RVR-0040458",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Test Drive Unlimited (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53753",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Test Drive Unlimited (Europe, Australia) (En,Fr,De,Es)",
+          "serial": "SLES-54466",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Test Drive Unlimited (USA)",
+          "serial": "SLUS-21490",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

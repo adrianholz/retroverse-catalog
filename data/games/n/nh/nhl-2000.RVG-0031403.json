@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0031403",
+  "title": "NHL 2000",
+  "releases": [
+    {
+      "id": "RVR-0032067",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NHL 2000 (Europe) (En,Sv,Fi)",
+          "serial": "SLES-02225",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 2000 (Europe) (Fr,Cs)",
+          "serial": "SLES-02226",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 2000 (Germany)",
+          "serial": "SLES-02227",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 2000 (USA)",
+          "serial": "SLUS-00965",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

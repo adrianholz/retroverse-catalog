@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023273",
+  "title": "Psychic World",
+  "year": 1991,
+  "developer": "Sanritsu Denki",
+  "releases": [
+    {
+      "id": "RVR-0023631",
+      "system": "gamegear",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Psychic World (Japan)",
+          "hash": "a764b44555aadb48c519e7c85bdf7895",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Psychic World (USA, Europe, Brazil) (En) (Rev 1)",
+          "hash": "52cfddc12af6a3a64030f62ccf6aca83",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

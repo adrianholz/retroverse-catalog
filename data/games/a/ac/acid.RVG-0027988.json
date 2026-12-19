@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027988",
+  "title": "Acid",
+  "releases": [
+    {
+      "id": "RVR-0028652",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Acid (Japan)",
+          "serial": "SLPS-02119",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Acid (Japan) (Major Wave)",
+          "serial": "SLPM-86589",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

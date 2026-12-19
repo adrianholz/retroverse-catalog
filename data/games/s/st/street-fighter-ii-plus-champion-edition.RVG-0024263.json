@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024263",
+  "title": "Street Fighter II' Plus - Champion Edition",
+  "year": 1993,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0024865",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Street Fighter II' Plus - Champion Edition (Japan) (Virtual Console)",
+          "hash": "73e423b24b47abc3edfd6de4ede26541",
+          "serial": "T-12033",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter II' Plus - Champion Edition (Japan, Korea) (Ja)",
+          "hash": "8828f4691cfbb4b9f2448ee4ca9c2755",
+          "serial": "T-12033",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

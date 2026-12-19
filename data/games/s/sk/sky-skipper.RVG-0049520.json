@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049520",
+  "title": "Sky Skipper",
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0050226",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Sky Skipper (Europe)",
+          "hash": "514f911ecff2be5eeff2f39c49a9725c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sky Skipper (USA)",
+          "hash": "3b91c347d8e6427edbe942a7a405290d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

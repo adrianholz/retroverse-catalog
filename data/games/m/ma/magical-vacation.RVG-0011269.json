@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011269",
+  "title": "Magical Vacation",
+  "year": 2001,
+  "developer": "Brownie Brown",
+  "releases": [
+    {
+      "id": "RVR-0011508",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Magical Vacation (Japan)",
+          "hash": "814cd6fb465041da0c39c40d89993339",
+          "serial": "AMVJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magical Vacation (Japan) (Virtual Console)",
+          "hash": "20e17b68ad10086ddb5f9f899d1ff6d8",
+          "serial": "AMVJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

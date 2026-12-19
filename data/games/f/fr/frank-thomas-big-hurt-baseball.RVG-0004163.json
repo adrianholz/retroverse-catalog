@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0004163",
+  "title": "Frank Thomas Big Hurt Baseball",
+  "year": 1995,
+  "developer": "Iguana Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0004187",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Frank Thomas Big Hurt Baseball (Europe)",
+          "hash": "17430ed06ac0b9f8e1e13f2ed49d26f5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Frank Thomas Big Hurt Baseball (USA)",
+          "hash": "98e4921fadeae7936190e974b92dac87",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007232",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Frank Thomas Big Hurt Baseball (USA, Europe)",
+          "hash": "c5b36de3dd613b23e2aef7fc4427e5f8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

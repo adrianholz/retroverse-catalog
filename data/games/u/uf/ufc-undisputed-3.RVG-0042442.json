@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042442",
+  "title": "UFC Undisputed 3",
+  "releases": [
+    {
+      "id": "RVR-0043106",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "UFC Undisputed 3 (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01231",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UFC Undisputed 3 (Japan)",
+          "serial": "BLJM-60450",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UFC Undisputed 3 (USA, Asia) (En,Fr,Es,Pt)",
+          "serial": "BLAS-50446, BLUS-30738",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

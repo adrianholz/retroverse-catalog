@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018852",
+  "title": "The Sims 3",
+  "releases": [
+    {
+      "id": "RVR-0019103",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Sims 3, The (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CTR-P-AS3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sims 3, The (Japan)",
+          "serial": "CTR-P-AS3J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sims 3, The (USA) (En,Fr,Es)",
+          "serial": "CTR-P-AS3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

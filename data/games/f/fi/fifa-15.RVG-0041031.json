@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041031",
+  "title": "FIFA 15",
+  "releases": [
+    {
+      "id": "RVR-0041695",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "FIFA 15 (Brazil) (En,Pt)",
+          "serial": "BLUS-31457",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 15 (Europe, Asia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Pl,Ru,Cs,Hu)",
+          "serial": "BLAS-50742, BLES-02048",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 15 (Japan)",
+          "serial": "BLJM-61202, BLJM-61285",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 15 (USA) (En,Fr,Es)",
+          "serial": "BLUS-31443, BLUS-31487",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

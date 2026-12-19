@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011799",
+  "title": "Shaun Palmer's Pro Snowboarder",
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0012045",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Shaun Palmer's Pro Snowboarder (Germany)",
+          "hash": "15c95e0d6067d9f60b4baba4c6ffd02c",
+          "serial": "ASCD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shaun Palmer's Pro Snowboarder (USA, Europe)",
+          "hash": "e08250206b5cf301c15417112f306a16",
+          "serial": "ASCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

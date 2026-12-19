@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0045186",
+  "title": "FireBlade",
+  "releases": [
+    {
+      "id": "RVR-0045850",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "FireBlade (Europe) (En,Fr,De,Es,It)",
+          "serial": "MW-018",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FireBlade (USA)",
+          "serial": "MW-018",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

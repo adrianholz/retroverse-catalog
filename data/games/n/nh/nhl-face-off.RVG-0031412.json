@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031412",
+  "title": "NHL Face Off",
+  "releases": [
+    {
+      "id": "RVR-0032076",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NHL Face Off (Europe)",
+          "serial": "SCES-00220",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL Face Off (USA)",
+          "serial": "SCUS-94504",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

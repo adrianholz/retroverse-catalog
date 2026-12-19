@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010325",
+  "title": "An American Tail - Fievel's Gold Rush",
+  "year": 2003,
+  "developer": "Hokus Pokus",
+  "releases": [
+    {
+      "id": "RVR-0010548",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "American Tail, An - Fievel's Gold Rush (Europe) (En,Fr,De,Es,It)",
+          "hash": "2d434f2b0392f91f7715841a122621c1",
+          "serial": "AFGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "American Tail, An - Fievel's Gold Rush (USA) (En,Es)",
+          "hash": "0051c7b9d4a3908afea19da18813fcbc",
+          "serial": "AFGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

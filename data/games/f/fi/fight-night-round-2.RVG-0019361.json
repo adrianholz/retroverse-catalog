@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019361",
+  "title": "Fight Night Round 2",
+  "releases": [
+    {
+      "id": "RVR-0019612",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Fight Night Round 2 (Europe) (En,Fr,De)",
+          "serial": "DL-DOL-GEYP-EUR, DL-DOL-GEYP-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fight Night Round 2 (Japan)",
+          "serial": "DL-DOL-GEYJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fight Night Round 2 (USA)",
+          "serial": "DL-DOL-GEYE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

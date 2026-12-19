@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042254",
+  "title": "Sonic & All-Stars Racing Transformed",
+  "releases": [
+    {
+      "id": "RVR-0042918",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Sonic & All-Stars Racing Transformed (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "BLES-01646",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic & All-Stars Racing Transformed (Japan)",
+          "serial": "BLJM-61145",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic & All-Stars Racing Transformed (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30839",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

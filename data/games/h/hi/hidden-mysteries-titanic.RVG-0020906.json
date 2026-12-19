@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0020906",
+  "title": "Hidden Mysteries - Titanic",
+  "releases": [
+    {
+      "id": "RVR-0021157",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Hidden Mysteries - Titanic (Europe) (En,Fr,It)",
+          "serial": "RVL-STTX-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hidden Mysteries - Titanic (Germany)",
+          "serial": "RVL-STTD-NOE-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hidden Mysteries - Titanic (UK)",
+          "serial": "RVL-STTP-UKV-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hidden Mysteries - Titanic (USA)",
+          "serial": "RVL-STTE-USA-B0, RVL-STTE-USA-B1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

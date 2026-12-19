@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0009289",
+  "title": "Sewing Machine Operation Software",
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0009507",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Sewing Machine Operation Software (Europe) (En,De,It,Nl) (Proto) (GB Compatible)",
+          "hash": "65e85e5ad524ed60a9b0a8122a55d7af",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sewing Machine Operation Software (Europe) (En,Fr,De,It) (GB Compatible)",
+          "hash": "14bb0a822dfea564358a99378186141f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sewing Machine Operation Software (Europe) (En,Fr,Es,Pt) (Proto) (GB Compatible)",
+          "hash": "fb343f6c1e4d9ddb10f160ede0f3410e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sewing Machine Operation Software (USA) (En,Fr,Es) (GB Compatible)",
+          "hash": "52f46e74689516225055b8576079ee24",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

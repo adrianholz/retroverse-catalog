@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012044",
+  "title": "Tokyo Xtreme Racer Advance",
+  "year": 2005,
+  "developer": "David A. Palmer Productions",
+  "releases": [
+    {
+      "id": "RVR-0012294",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Tokyo Xtreme Racer Advance (Europe) (En,Fr,De,Es,It)",
+          "hash": "540379fc48a27baafbd1571dea34c9da",
+          "serial": "BTZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tokyo Xtreme Racer Advance (USA)",
+          "hash": "51664a136b5c9383258e58b384a8d9a8",
+          "serial": "BTZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

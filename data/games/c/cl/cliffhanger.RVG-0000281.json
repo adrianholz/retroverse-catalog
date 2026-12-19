@@ -1,0 +1,67 @@
+{
+  "id": "RVG-0000281",
+  "title": "Cliffhanger",
+  "year": 1993,
+  "developer": "Malibu Games",
+  "releases": [
+    {
+      "id": "RVR-0000281",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Cliffhanger (USA)",
+          "hash": "6c8788181ceffece90f33b3f51dfb170",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0003924",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Cliffhanger (Europe)",
+          "hash": "b60db127a0371e807a7270f1884600d0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cliffhanger (USA)",
+          "hash": "48001f4c765da0965cea9d9ab4d59a35",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007094",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Cliffhanger (USA, Europe)",
+          "hash": "b33d6f65f4a566d715ce480bffd004ad",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024051",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Cliffhanger (Europe)",
+          "hash": "80a9ae4fcf1fbe626efa38a654f4e926",
+          "serial": "T-93036-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cliffhanger (USA)",
+          "hash": "7deb4b6859c115e0c9ad816476237465",
+          "serial": "T-93036-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

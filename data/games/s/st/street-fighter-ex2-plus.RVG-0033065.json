@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033065",
+  "title": "Street Fighter EX2 Plus",
+  "releases": [
+    {
+      "id": "RVR-0033729",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Street Fighter EX2 Plus (Europe)",
+          "serial": "SLES-02598",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter EX2 Plus (Japan)",
+          "serial": "SLPS-02508",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter EX2 Plus (USA)",
+          "serial": "SLUS-01105",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

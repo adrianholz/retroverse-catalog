@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0020858",
+  "title": "Guitar Hero III - Legends of Rock",
+  "releases": [
+    {
+      "id": "RVR-0021109",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Guitar Hero III - Legends of Rock (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RGHP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero III - Legends of Rock (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "RVL-RGHP-EUR-2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero III - Legends of Rock (Japan) (En,Ja)",
+          "serial": "RVL-RGHJ-JPN-1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero III - Legends of Rock (Korea)",
+          "serial": "RVL-RGHK-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero III - Legends of Rock (USA)",
+          "serial": "RVL-RGHE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero III - Legends of Rock (USA) (Rev 1)",
+          "serial": "RVL-RGHE-USA-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

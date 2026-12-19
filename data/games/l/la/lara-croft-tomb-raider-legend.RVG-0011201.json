@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011201",
+  "title": "Lara Croft Tomb Raider - Legend",
+  "year": 2006,
+  "developer": "Human Soft",
+  "releases": [
+    {
+      "id": "RVR-0011438",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Lara Croft Tomb Raider - Legend (Europe) (En,Fr,De,Es,It)",
+          "hash": "d147f80b54cfb16b1df295aabaf4c90c",
+          "serial": "BL8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lara Croft Tomb Raider - Legend (USA) (En,Fr,De,Es,It)",
+          "hash": "2f3f8e8d7874528acac3b7b89ccf98dd",
+          "serial": "BL8E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

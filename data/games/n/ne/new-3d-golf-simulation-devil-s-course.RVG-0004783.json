@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0004783",
+  "title": "New 3D Golf Simulation - Devil's Course",
+  "year": 1993,
+  "developer": "T&E Soft",
+  "releases": [
+    {
+      "id": "RVR-0004813",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "New 3D Golf Simulation - Devil's Course (Japan)",
+          "hash": "c05fc3328007b478495eb0bb5f23eaa8",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024567",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "New 3D Golf Simulation - Devil's Course (Japan)",
+          "hash": "7d08c574b564530571f2dee488ae40a9",
+          "serial": "G-5527-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

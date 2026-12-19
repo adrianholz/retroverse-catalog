@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024725",
+  "title": "Mega Q-bert",
+  "releases": [
+    {
+      "id": "RVR-0025375",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Mega Q-bert (World) (v1.2) (NTSC) (Aftermarket) (Unl)",
+          "hash": "50a8a3e41b42df0a42d9eb6e471dfd03",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Q-bert (World) (v1.2) (PAL) (Aftermarket) (Unl)",
+          "hash": "0448b7e21e83d2e11023e6f00c54ee00",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

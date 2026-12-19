@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0003510",
+  "title": "Roger Rabbit",
+  "year": 1989,
+  "developer": "Kemco",
+  "releases": [
+    {
+      "id": "RVR-0003519",
+      "system": "fds",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Roger Rabbit (Japan)",
+          "hash": "dd8d0ccaa15da2af308985dea5c55bf5",
+          "serial": "RRR",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031750",
+  "title": "PO'ed",
+  "releases": [
+    {
+      "id": "RVR-0032414",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "PO'ed (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-00168",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PO'ed (Japan)",
+          "serial": "SLPS-00437",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PO'ed (USA)",
+          "serial": "SLUS-00097",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

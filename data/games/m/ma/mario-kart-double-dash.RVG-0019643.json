@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0019643",
+  "title": "Mario Kart - Double Dash!!",
+  "releases": [
+    {
+      "id": "RVR-0019894",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Mario Kart - Double Dash!! (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GM4P-EUR, IM-DOL-GM4P-ESP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Kart - Double Dash!! (Japan)",
+          "serial": "DL-DOL-GM4J-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Kart - Double Dash!! (Korea)",
+          "serial": "DL-DOL-GM4E-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Kart - Double Dash!! (USA)",
+          "serial": "DL-DOL-GM4E-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Kart - Double Dash!! (USA) (Bonus Disc)",
+          "serial": "DL-DOL-PM4E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

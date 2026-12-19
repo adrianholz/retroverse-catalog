@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0026803",
+  "title": "Tomb Raiders",
+  "releases": [
+    {
+      "id": "RVR-0027467",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Tomb Raiders (Japan)",
+          "serial": "T-6010G, T-9113G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raiders (Japan) (Taikenban)",
+          "serial": "ST-6010G",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

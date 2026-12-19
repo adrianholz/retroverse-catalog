@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0008041",
+  "title": "Worms",
+  "developer": "Team 17",
+  "releases": [
+    {
+      "id": "RVR-0008229",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Worms (Europe)",
+          "hash": "45dcc259728a00118fe86f841d48564f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms (World) (Limited Run Games)",
+          "hash": "a2fe1d8d644bbad02913c810dc67e216",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028404",
+  "title": "Blaze & Blade - Eternal Quest",
+  "releases": [
+    {
+      "id": "RVR-0029068",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Blaze & Blade - Eternal Quest (Europe)",
+          "serial": "SLES-00845",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blaze & Blade - Eternal Quest (Germany)",
+          "serial": "SLES-01274",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blaze & Blade - Eternal Quest (Japan)",
+          "serial": "SLPS-01209",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

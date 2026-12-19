@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0052647",
+  "title": "Fortress of Narzod",
+  "developer": "GCE",
+  "releases": [
+    {
+      "id": "RVR-0053535",
+      "system": "vectrex",
+      "versions": [
+        {
+          "name": "Fortress of Narzod (Europe) (Rev 2)",
+          "hash": "b7d7136821984071bddffd185509602d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fortress of Narzod (USA)",
+          "hash": "e65b3262e9447a747d93e0ccb1dbb7df",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

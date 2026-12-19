@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0008620",
+  "title": "Dragon Tales - Dragon Adventures",
+  "year": 2004,
+  "developer": "Handheld Games",
+  "releases": [
+    {
+      "id": "RVR-0008821",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Dragon Tales - Dragon Adventures (USA)",
+          "hash": "27791ff8bb7993ebba8c8f2cf353a6b3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0010944",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Dragon Tales - Dragon Adventures (USA)",
+          "hash": "eb345977c4b1c846c9dec4141ec18343",
+          "serial": "BD9E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

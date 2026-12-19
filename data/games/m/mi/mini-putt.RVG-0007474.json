@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0007474",
+  "title": "Mini Putt",
+  "developer": "Artech Digital Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0007608",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Mini Putt (Europe) (Proto)",
+          "hash": "d21322204e66c5f40ab3a86cbb63fccf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mini Putt (USA) (Proto)",
+          "hash": "db9e4e9d4a4b9f4e282448284ddea155",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mini-Putt (Japan) (En)",
+          "hash": "872b8eb18385ed6b1937b42436af56fd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

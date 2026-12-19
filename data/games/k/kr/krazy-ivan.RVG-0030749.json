@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0030749",
+  "title": "Krazy Ivan",
+  "releases": [
+    {
+      "id": "RVR-0031413",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Krazy Ivan (Europe)",
+          "serial": "SLES-00084",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Krazy Ivan (France)",
+          "serial": "SLES-00128",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Krazy Ivan (Germany)",
+          "serial": "SLES-00127",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Krazy Ivan (Italy)",
+          "serial": "SLES-00125",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Krazy Ivan (Japan)",
+          "serial": "SLPS-00492",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Krazy Ivan (Spain)",
+          "serial": "SLES-00126",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Krazy Ivan (USA)",
+          "serial": "SCUS-94303",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

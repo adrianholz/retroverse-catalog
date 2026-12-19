@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029511",
+  "title": "Euro Demo 18",
+  "releases": [
+    {
+      "id": "RVR-0030175",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Euro Demo 18 (Europe)",
+          "serial": "SCED-00370",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 18 (France)",
+          "serial": "SCED-00781",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0051853",
+  "title": "Link - The Faces of Evil",
+  "releases": [
+    {
+      "id": "RVR-0052655",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Link - The Faces of Evil (Europe)",
+          "serial": "810-0080, 815-0063",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Link - The Faces of Evil (France)",
+          "serial": "812-0089",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Link - The Faces of Evil (USA)",
+          "serial": "310-690-118-2, 310690118-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

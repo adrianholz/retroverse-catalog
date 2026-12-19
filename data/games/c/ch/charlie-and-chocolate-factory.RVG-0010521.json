@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010521",
+  "title": "Charlie and the Chocolate Factory",
+  "year": 2005,
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0010750",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Charlie and the Chocolate Factory (Europe) (En,Fr,Es,Nl)",
+          "hash": "1944e6ac9631eeec604e5fadf749885e",
+          "serial": "BCFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Charlie and the Chocolate Factory (USA) (En,Fr,Es,Nl)",
+          "hash": "5ea39a20a2afb038555f013142a2a97a",
+          "serial": "BCFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

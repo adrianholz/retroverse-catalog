@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0006052",
+  "title": "Cock-A-Doodle-Do",
+  "year": 1996,
+  "developer": "Super Dante",
+  "releases": [
+    {
+      "id": "RVR-0006098",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Cock-A-Doodle-Do (Japan) (Data Pack)",
+          "hash": "7ea34dc2a233d7adc13297dae563c053",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cock-A-Doodle-Do (Japan) (Data Pack)",
+          "hash": "aa757052f9930e0cd53ad3904c7d0cd9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

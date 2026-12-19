@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040741",
+  "title": "Cloudy with a Chance of Meatballs",
+  "releases": [
+    {
+      "id": "RVR-0041405",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Cloudy with a Chance of Meatballs (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00619",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cloudy with a Chance of Meatballs (UK)",
+          "serial": "BLES-00618",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cloudy with a Chance of Meatballs (USA) (En,Fr,Es)",
+          "serial": "BLUS-30363",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

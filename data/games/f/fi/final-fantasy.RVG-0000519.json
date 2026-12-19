@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0000519",
+  "title": "Final Fantasy",
+  "year": 1987,
+  "developer": "Squaresoft",
+  "releases": [
+    {
+      "id": "RVR-0000519",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Final Fantasy (Japan)",
+          "hash": "881ecc27f0d3b10ed63dcc68c2b20adc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy (Japan) (Rev 1)",
+          "hash": "4dd4c6f2ff32da4d75dcd139f75150ec",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy (Japan) (Rev 1) (3DS Virtual Console)",
+          "hash": "697a5dd2b2cd36e63c43ca4bdee28deb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy (Japan) (Rev 1) (Wii and Wii U Virtual Console)",
+          "hash": "56fe20be1d06ce6bea78d931146bf11c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy (USA)",
+          "hash": "24ae5edf8375162f91a6846d3202e3d6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy (USA) (Virtual Console)",
+          "hash": "1388bcc7777e55ae7e128e997a62b74b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0050045",
+  "title": "Lode Runner",
+  "developer": "Kurt Olsen",
+  "releases": [
+    {
+      "id": "RVR-0050833",
+      "system": "lynx",
+      "versions": [
+        {
+          "name": "Lode Runner (World) (Proto 1) (Aftermarket) (Unl)",
+          "hash": "b28964fac53dd55c413862a9ad8ccb50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lode Runner (World) (Proto 2) (Aftermarket) (Unl)",
+          "hash": "908ced914b1308d166ae83226aa12985",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

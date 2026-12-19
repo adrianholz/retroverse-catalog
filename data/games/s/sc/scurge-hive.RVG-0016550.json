@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016550",
+  "title": "Scurge - Hive",
+  "releases": [
+    {
+      "id": "RVR-0016800",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Scurge - Hive (Europe) (En,Fr,De,Es,It)",
+          "serial": "AHVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scurge - Hive (USA) (En,Fr,Es)",
+          "serial": "AHVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

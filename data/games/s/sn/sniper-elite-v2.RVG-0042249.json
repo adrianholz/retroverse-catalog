@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042249",
+  "title": "Sniper Elite V2",
+  "releases": [
+    {
+      "id": "RVR-0042913",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Sniper Elite V2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01290",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sniper Elite V2 (Japan)",
+          "serial": "BLJM-60503",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sniper Elite V2 (USA) (En,Fr,Es)",
+          "serial": "BLUS-30798",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

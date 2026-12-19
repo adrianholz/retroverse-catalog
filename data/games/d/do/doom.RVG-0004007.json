@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004007",
+  "title": "Doom",
+  "year": 1996,
+  "developer": "Sculptured Software",
+  "releases": [
+    {
+      "id": "RVR-0004030",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Doom (Europe)",
+          "hash": "e5c40a329e355486b6971494687fe41d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doom (Japan) (En)",
+          "hash": "97503ea48f51d65399fe8235155acd7f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doom (USA)",
+          "hash": "e218531fe541b05cf44c2667e101d117",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

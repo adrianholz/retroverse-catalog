@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042275",
+  "title": "Split-Second",
+  "releases": [
+    {
+      "id": "RVR-0042939",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Split-Second (Asia) (En,Fr,Es)",
+          "serial": "BCAS-20192",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Split-Second (Japan)",
+          "serial": "BLJM-60251",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Split-Second (USA) (En,Fr,Es)",
+          "serial": "BLUS-30300",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

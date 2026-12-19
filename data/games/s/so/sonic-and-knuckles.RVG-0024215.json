@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0024215",
+  "title": "Sonic & Knuckles",
+  "year": 1994,
+  "developer": "Sega Technical Institute",
+  "releases": [
+    {
+      "id": "RVR-0024810",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Sonic & Knuckles (USA) (Sega Channel)",
+          "hash": "8e3aabc5725d0d8416b70638cc858561",
+          "serial": "MK-1563-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic & Knuckles (World) (Lock-On)",
+          "hash": "b4e76e416b887f4e7413ba76fa735f16",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic & Knuckles (World) (Sonic Classic Collection)",
+          "hash": "655b8fcdc0ee2112a347854dd339bfce",
+          "serial": "MK-1563-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

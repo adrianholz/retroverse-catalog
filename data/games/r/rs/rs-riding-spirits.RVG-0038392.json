@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038392",
+  "title": "RS - Riding Spirits",
+  "releases": [
+    {
+      "id": "RVR-0039056",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "RS - Riding Spirits (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50963",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RS - Riding Spirits (Japan)",
+          "serial": "SLPM-65158",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RS - Riding Spirits (USA)",
+          "serial": "SLUS-20429",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

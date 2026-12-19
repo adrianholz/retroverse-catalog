@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031166",
+  "title": "Miracle Space Race",
+  "releases": [
+    {
+      "id": "RVR-0031830",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Miracle Space Race (Europe)",
+          "serial": "SLES-04057",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Miracle Space Race (USA)",
+          "serial": "SLUS-01556",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

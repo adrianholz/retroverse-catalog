@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0040111",
+  "title": "WWE SmackDown vs. Raw 2008",
+  "releases": [
+    {
+      "id": "RVR-0040775",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "WWE SmackDown vs. Raw 2008 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-54879",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown vs. Raw 2008 (Europe, Australia)",
+          "serial": "SLES-54793",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown vs. Raw 2008 (Japan)",
+          "serial": "SLPM-66863",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown vs. Raw 2008 (Korea)",
+          "serial": "SLKA-25365",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown vs. Raw 2008 (USA)",
+          "serial": "SLUS-21645",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0045993",
+  "title": "Top Spin",
+  "releases": [
+    {
+      "id": "RVR-0046657",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Top Spin (Asia) (En,Fr,De)",
+          "serial": "MS-053",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Spin (Europe, Australia) (En,Fr,De)",
+          "serial": "MS-053",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Spin (Japan)",
+          "serial": "MS-053",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Spin (USA) (En,Fr,De)",
+          "serial": "MS-053",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

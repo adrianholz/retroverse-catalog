@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023523",
+  "title": "Beastball",
+  "year": 1993,
+  "developer": "Teque",
+  "releases": [
+    {
+      "id": "RVR-0023961",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Beastball (Europe) (Proto)",
+          "hash": "15af490814261081b6885f5bc1d9e187",
+          "serial": "T-124026-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beastball (World) (Evercade)",
+          "hash": "833199046b98d258416de970e3b54c98",
+          "serial": "T-124026-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

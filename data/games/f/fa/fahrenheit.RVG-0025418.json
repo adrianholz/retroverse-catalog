@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0025418",
+  "title": "Fahrenheit",
+  "releases": [
+    {
+      "id": "RVR-0026082",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Fahrenheit (Europe)",
+          "serial": "4438-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fahrenheit (France)",
+          "serial": "4438-09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fahrenheit (Japan)",
+          "serial": "G-6043",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fahrenheit (USA) (Disc 1) (Key Disc) (Sega CD)",
+          "serial": "4438",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fahrenheit (USA) (Disc 2) (32X CD)",
+          "serial": "4438",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

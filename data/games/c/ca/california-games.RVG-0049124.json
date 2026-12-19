@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0049124",
+  "title": "California Games",
+  "releases": [
+    {
+      "id": "RVR-0049820",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "California Games (Europe)",
+          "hash": "8068e07b484dfd661158b3771d6621ca",
+          "source": "libretro-database"
+        },
+        {
+          "name": "California Games (USA)",
+          "hash": "9ab72d3fd2cc1a0c9adb504502579037",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0045418",
+  "title": "MechAssault",
+  "releases": [
+    {
+      "id": "RVR-0046082",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "MechAssault (Asia)",
+          "serial": "MS-023",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MechAssault (Japan) (En,Ja)",
+          "serial": "MS-023",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MechAssault (USA) (En,Fr,De) (Rev 1)",
+          "serial": "MS-023",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MechAssault (USA, Europe) (En,Fr,De)",
+          "serial": "MS-023",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

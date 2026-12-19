@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0002566",
+  "title": "Machine Cave",
+  "releases": [
+    {
+      "id": "RVR-0002566",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Machine Cave (World) (v1.15) (Aftermarket) (Unl)",
+          "hash": "0011431aff8f3b395eddd1671375d3e3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Machine Cave (World) (v1.18b) (Aftermarket) (Unl)",
+          "hash": "eb61449995034d173bb5152c702c3676",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Machine Cave (World) (v1.19) (Aftermarket) (Unl)",
+          "hash": "7c58cac007b29a3df31dca6c5c779f81",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

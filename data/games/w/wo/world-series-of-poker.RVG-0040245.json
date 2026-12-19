@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040245",
+  "title": "World Series of Poker",
+  "releases": [
+    {
+      "id": "RVR-0040909",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "World Series of Poker (Europe)",
+          "serial": "SLES-53724",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Series of Poker (USA)",
+          "serial": "SLUS-21301",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

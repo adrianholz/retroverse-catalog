@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021884",
+  "title": "Spider-Man - Friend or Foe",
+  "releases": [
+    {
+      "id": "RVR-0022135",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Spider-Man - Friend or Foe (Europe)",
+          "serial": "RVL-RFOP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - Friend or Foe (Europe) (Fr,De,Es,It)",
+          "serial": "RVL-RFOX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - Friend or Foe (USA)",
+          "serial": "RVL-RFOE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

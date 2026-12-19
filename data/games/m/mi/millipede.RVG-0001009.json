@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0001009",
+  "title": "Millipede",
+  "year": 1987,
+  "releases": [
+    {
+      "id": "RVR-0001009",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Millipede (Japan) (En) (Proto)",
+          "hash": "fe456620cc5821719746c6d52b3cced1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Millipede (USA)",
+          "hash": "f511c234f8b945ae885dada03228bcd6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

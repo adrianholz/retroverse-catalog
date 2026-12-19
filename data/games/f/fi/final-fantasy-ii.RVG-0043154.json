@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043154",
+  "title": "Final Fantasy II",
+  "releases": [
+    {
+      "id": "RVR-0043818",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Final Fantasy II (Europe) (En,Ja)",
+          "serial": "ULES-00987",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy II (Japan, Asia) (En,Ja)",
+          "serial": "UCAS-40152, ULJM-05245, ULJM-05515",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy II (USA, Canada) (En,Ja)",
+          "serial": "ULUS-10263",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

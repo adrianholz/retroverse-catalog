@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011208",
+  "title": "The Legend of Zelda - The Minish Cap",
+  "year": 2005,
+  "developer": "Flagship",
+  "releases": [
+    {
+      "id": "RVR-0011445",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Legend of Zelda, The - The Minish Cap (Europe) (En,Fr,De,Es,It)",
+          "hash": "2af78edbe244b5de44471368ae2b6f0b",
+          "serial": "BZMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - The Minish Cap (USA)",
+          "hash": "a104896da0047abe8bee2a6e3f4c7290",
+          "serial": "BZME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

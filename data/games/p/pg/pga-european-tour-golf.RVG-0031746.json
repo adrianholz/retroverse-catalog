@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031746",
+  "title": "PGA European Tour Golf",
+  "releases": [
+    {
+      "id": "RVR-0032410",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "PGA European Tour Golf (Europe) (En,De)",
+          "serial": "SLES-02061",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PGA European Tour Golf (Europe) (Fr,Es,It)",
+          "serial": "SLES-02396, SLES-023962",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0034532",
+  "title": "Blood Omen 2 - The Legacy of Kain Series",
+  "releases": [
+    {
+      "id": "RVR-0035196",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Blood Omen 2 - The Legacy of Kain Series (Europe) (Fr,Es,It)",
+          "serial": "SLES-50772",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blood Omen 2 - The Legacy of Kain Series (Germany)",
+          "serial": "SLES-50815",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blood Omen 2 - The Legacy of Kain Series (UK)",
+          "serial": "SLES-50771",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blood Omen 2 - The Legacy of Kain Series (USA)",
+          "serial": "SLUS-20024",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

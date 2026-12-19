@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0030490",
+  "title": "JoJo's Bizarre Adventure",
+  "releases": [
+    {
+      "id": "RVR-0031154",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "JoJo's Bizarre Adventure (Europe)",
+          "serial": "SLES-02599",
+          "source": "libretro-database"
+        },
+        {
+          "name": "JoJo's Bizarre Adventure (USA)",
+          "serial": "SLUS-01060",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0004214",
+  "title": "Genghis Khan II - Clan of the Gray Wolf",
+  "year": 1993,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0004239",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Genghis Khan II - Clan of the Gray Wolf (USA)",
+          "hash": "df368f8933dec39c701908f10480eddc",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024264",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Genghis Khan II - Clan of the Gray Wolf (USA)",
+          "hash": "cf67700c0ef63427307634d2404901fc",
+          "serial": "T-76066-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

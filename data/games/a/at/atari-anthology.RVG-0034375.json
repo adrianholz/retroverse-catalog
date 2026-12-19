@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034375",
+  "title": "Atari Anthology",
+  "releases": [
+    {
+      "id": "RVR-0035039",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Atari Anthology (Europe)",
+          "serial": "SLES-53061",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Atari Anthology (USA)",
+          "serial": "SLUS-21076",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

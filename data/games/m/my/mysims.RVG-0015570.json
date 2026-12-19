@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015570",
+  "title": "MySims",
+  "releases": [
+    {
+      "id": "RVR-0015820",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "MySims (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "AQIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MySims (Korea)",
+          "serial": "AQIK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MySims (USA) (En,Fr,Es)",
+          "serial": "AQIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

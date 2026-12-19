@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0051142",
+  "title": "Super Wing Commander",
+  "releases": [
+    {
+      "id": "RVR-0051944",
+      "system": "3do",
+      "versions": [
+        {
+          "name": "Super Wing Commander (Europe)",
+          "serial": "R988DCXD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Wing Commander (Japan)",
+          "serial": "FZ-SJ1653",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Wing Commander (Korea)",
+          "serial": "GDT-GA151",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0040879",
+  "title": "Disney-Pixar Cars 2",
+  "releases": [
+    {
+      "id": "RVR-0041543",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Disney-Pixar Cars 2 (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BLES-01242",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars 2 (Europe) (En,Sv,No,Da,Fi)",
+          "serial": "BLES-01244",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars 2 (Europe) (Pl,Ru)",
+          "serial": "BLES-01246/E, BLES-01246/RUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars 2 (Germany)",
+          "serial": "BLES-01328",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars 2 (USA, Asia) (En,Fr,Es)",
+          "serial": "BCAS-20184, BLUS-30725",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

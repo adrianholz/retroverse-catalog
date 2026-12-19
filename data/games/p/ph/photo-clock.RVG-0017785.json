@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017785",
+  "title": "Photo Clock",
+  "releases": [
+    {
+      "id": "RVR-0018036",
+      "system": "dsi",
+      "versions": [
+        {
+          "name": "Photo Clock (Europe, Australia) (Rev 1)",
+          "serial": "KWDV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Photo Clock (USA) (Rev 1)",
+          "serial": "KWDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

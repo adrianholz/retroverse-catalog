@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006534",
+  "title": "NASCAR 99",
+  "year": 1998,
+  "developer": "Stormfront Studios",
+  "releases": [
+    {
+      "id": "RVR-0006580",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "NASCAR 99 (Europe) (En,Fr,De)",
+          "hash": "15a87a6d01dba1a7c4375ffbc1214bb8",
+          "serial": "N9CP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NASCAR 99 (USA)",
+          "hash": "dc5f1a814c8423b4b43f71c229d65a84",
+          "serial": "N9CE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035716",
+  "title": "Formula One 2001",
+  "releases": [
+    {
+      "id": "RVR-0036380",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Formula One 2001 (Europe) (En,Fr,De,Es,It,Fi) (v1.01)",
+          "serial": "SCES-50004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula One 2001 (Europe, Australia) (En,Fr,De,Es,It,Fi) (v2.00)",
+          "serial": "SCES-50004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula One 2001 (Japan)",
+          "serial": "SCPS-15019",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula One 2001 (USA)",
+          "serial": "SCUS-97150",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

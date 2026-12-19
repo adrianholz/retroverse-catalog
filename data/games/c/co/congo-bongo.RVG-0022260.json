@@ -1,0 +1,74 @@
+{
+  "id": "RVG-0022260",
+  "title": "Congo Bongo",
+  "year": 1983,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022511",
+      "system": "sg1000",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Congo Bongo (Japan)",
+          "hash": "35aa60be1827402f86065e226888fb44",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Congo Bongo (Japan, Europe) (Ja) (Rev 1) (Alt)",
+          "hash": "a0620fb61aa7d023ca52c5eee559832f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Congo Bongo (Japan, Europe, Australia, New Zealand) (En) (Rev 1)",
+          "hash": "5f4d3c629e37e83794233b3cffc4cc0e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0049853",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Congo Bongo (USA)",
+          "hash": "00b7b4cbec81570642283e7fc1ef17af",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050446",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Congo Bongo (USA)",
+          "hash": "5720423ebd7575941a1586466ba9beaf",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053158",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Congo Bongo (USA)",
+          "hash": "1e5dc0f3a8b974b20340bdf8593b309b",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053322",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Congo Bongo (USA)",
+          "hash": "75276981f9eab0ddc260fcf2331fa5d9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

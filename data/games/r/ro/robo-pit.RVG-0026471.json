@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026471",
+  "title": "Robo Pit",
+  "releases": [
+    {
+      "id": "RVR-0027135",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Robo Pit (Europe)",
+          "serial": "T-1002H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robo Pit (Japan)",
+          "serial": "T-16603G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robo Pit (USA)",
+          "serial": "T-10002H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

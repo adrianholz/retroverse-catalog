@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0045430",
+  "title": "Metal Dungeon",
+  "releases": [
+    {
+      "id": "RVR-0046094",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Metal Dungeon (Europe)",
+          "serial": "TQ-019",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Dungeon (Japan)",
+          "serial": "IL-001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Dungeon (Korea)",
+          "serial": "IL-001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Dungeon (USA)",
+          "serial": "XI-001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0005902",
+  "title": "Mega Man II",
+  "releases": [
+    {
+      "id": "RVR-0005948",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Mega Man II (World) (REV-A) (NES Conversion) (Aftermarket) (Unl)",
+          "hash": "ce1259b08151f9351b6fd9dc5d178a45",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man II (World) (REV-B) (NES Conversion) (Aftermarket) (Unl)",
+          "hash": "1df88354201a40c70d9f455451421932",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man II (World) (REV-C) (NES Conversion) (Aftermarket) (Unl)",
+          "hash": "e12dd2f0ead7bca3e5289eaf1a71d4db",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man II (World) (REV-E) (NES Conversion) (Aftermarket) (Unl)",
+          "hash": "259965903452e0f1da75cc126df1cf1a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

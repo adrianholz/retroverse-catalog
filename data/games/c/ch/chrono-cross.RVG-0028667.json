@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028667",
+  "title": "Chrono Cross",
+  "releases": [
+    {
+      "id": "RVR-0029331",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Chrono Cross (Japan, Asia) (Disc 1)",
+          "serial": "SCPS-45447, SLPM-87395, SLPS-02364, SLPS-02777, SLPS-91464",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chrono Cross (Japan, Asia) (Disc 2)",
+          "serial": "SCPS-45448, SLPM-87396, SLPS-02365, SLPS-02778, SLPS-91465",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chrono Cross (USA, Canada) (Disc 1)",
+          "serial": "SLUS-01041, SLUS-01041GH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chrono Cross (USA, Canada) (Disc 2)",
+          "serial": "SLUS-01080, SLUS-01080GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

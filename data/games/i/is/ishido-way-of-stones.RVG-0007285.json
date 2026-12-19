@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0007285",
+  "title": "Ishido - The Way of Stones",
+  "year": 1990,
+  "developer": "Publishing International",
+  "releases": [
+    {
+      "id": "RVR-0007396",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Ishido - The Way of Stones (Japan)",
+          "hash": "e90254b52fbb54f563697134efe57c15",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ishido - The Way of Stones (USA)",
+          "hash": "e904ad95019fad36decd3b8bae8b3f09",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025314",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Ishido - The Way of Stones (USA) (Unl)",
+          "hash": "30ee5ae0e2a4b2995a79173f67278c69",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

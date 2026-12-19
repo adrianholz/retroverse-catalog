@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004357",
+  "title": "The Incredible Crash Dummies",
+  "year": 1993,
+  "developer": "Gray Matter",
+  "releases": [
+    {
+      "id": "RVR-0004385",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Incredible Crash Dummies, The (Europe)",
+          "hash": "cedc550346d9a4c214b167ab65b03dbe",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Incredible Crash Dummies, The (USA)",
+          "hash": "0ab3c798b9ad173ee0f88473e1e1ae0b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

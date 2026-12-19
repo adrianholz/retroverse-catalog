@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020423",
+  "title": "Cocoto Magic Circus",
+  "releases": [
+    {
+      "id": "RVR-0020674",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Cocoto Magic Circus (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RMRP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cocoto Magic Circus (Scandinavia) (Sv,No,Da)",
+          "serial": "RVL-RMRX-SCN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cocoto Magic Circus (USA) (En,Fr,Es)",
+          "serial": "RVL-RMRE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

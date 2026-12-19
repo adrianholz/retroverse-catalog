@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040654",
+  "title": "Borderlands",
+  "releases": [
+    {
+      "id": "RVR-0041318",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Borderlands (Europe, Asia) (En,Fr,De,Es,It)",
+          "serial": "BLAS-50267, BLES-00697, BLKS-20145",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Borderlands (Germany) (En,Fr,De,Es,It)",
+          "serial": "BLES-00698",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Borderlands (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30386, BLUS-30386GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037534",
+  "title": "NHL 2K3",
+  "releases": [
+    {
+      "id": "RVR-0038198",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "NHL 2K3 (Europe)",
+          "serial": "SLES-51341",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 2K3 (USA)",
+          "serial": "SLUS-20477",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

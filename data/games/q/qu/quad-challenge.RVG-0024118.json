@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024118",
+  "title": "Quad Challenge",
+  "year": 1991,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0024692",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Quad Challenge (USA)",
+          "hash": "9059e6c9ee0fc3fb80975e6f7c3a935b",
+          "serial": "T-14056-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Quad Challenge (World) (Evercade)",
+          "hash": "67ccc569fa16481177859cf4f43c83f4",
+          "serial": "T-14056-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

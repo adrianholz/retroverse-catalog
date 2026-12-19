@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0047629",
+  "title": "Saints Row 2",
+  "releases": [
+    {
+      "id": "RVR-0048293",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Saints Row 2 (Germany) (En,De)",
+          "serial": "TQ-2102",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saints Row 2 (Japan) (En,Ja)",
+          "serial": "TQ-2044",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saints Row 2 (Korea) (En,Ko)",
+          "serial": "TQ-2044",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saints Row 2 (Russia) (En,Ru)",
+          "serial": "TQ-2044",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saints Row 2 (USA, Europe) (En,Fr,De,Es,It,Nl,Sv,Da)",
+          "serial": "TQ-2044",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

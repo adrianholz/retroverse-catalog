@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0049838",
+  "title": "FailSafe",
+  "releases": [
+    {
+      "id": "RVR-0050619",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "FailSafe (World) (NTSC) (Aftermarket) (Unl)",
+          "hash": "6287727ab36391a62f728bbdee88675c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FailSafe (World) (PAL) (Aftermarket) (Unl)",
+          "hash": "84c4b4ed75f41417ac7cbceac71e3856",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

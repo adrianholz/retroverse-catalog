@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0006487",
+  "title": "Madden Football 64",
+  "year": 1997,
+  "releases": [
+    {
+      "id": "RVR-0006533",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Madden Football 64 (Europe)",
+          "hash": "67c96076459eb5f71733f39d7fcc76a3",
+          "serial": "N8MP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden Football 64 (USA)",
+          "hash": "903b912ce88626900221731224e9dbe8",
+          "serial": "N8ME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

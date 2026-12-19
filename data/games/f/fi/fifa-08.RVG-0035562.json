@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0035562",
+  "title": "FIFA 08",
+  "releases": [
+    {
+      "id": "RVR-0036226",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "FIFA 08 (Europe) (En,Nl,Sv,No,Da)",
+          "serial": "SLES-54873",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 08 (Europe) (En,Pl,Ru,Cs,Hu)",
+          "serial": "SLES-54874/P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 08 (Europe) (Es,Pt)",
+          "serial": "SLES-54872",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 08 (Europe) (Fr,De,It)",
+          "serial": "SLES-54871",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 08 (Europe, Australia)",
+          "serial": "SLES-54870",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 08 (Korea) (En,Es)",
+          "serial": "SLKA-25408",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

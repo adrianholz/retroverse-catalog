@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011402",
+  "title": "Mission Impossible - Operation Surma",
+  "year": 2003,
+  "developer": "M4",
+  "releases": [
+    {
+      "id": "RVR-0011641",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Mission Impossible - Operation Surma (Europe) (En,Fr,De,Es,It)",
+          "hash": "54068c4366ce9072837003184b361a68",
+          "serial": "AIHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mission Impossible - Operation Surma (USA) (En,Fr,Es)",
+          "hash": "6ce6741e0a522351047b79851cd2d651",
+          "serial": "AIHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

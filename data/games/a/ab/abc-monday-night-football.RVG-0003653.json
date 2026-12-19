@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003653",
+  "title": "ABC Monday Night Football",
+  "year": 1993,
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0003664",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "ABC Monday Night Football (Japan)",
+          "hash": "931b0f1da8faedf8fe986d78f946665f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ABC Monday Night Football (USA)",
+          "hash": "acaab9b12349f4aa3c6669878dc35ef4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

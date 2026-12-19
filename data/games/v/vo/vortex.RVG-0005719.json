@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005719",
+  "title": "Vortex",
+  "year": 1994,
+  "developer": "Argonaut Software",
+  "releases": [
+    {
+      "id": "RVR-0005762",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Vortex (Europe) (En,Es)",
+          "hash": "142e09e60a279244e99fdef1ae9e7dc4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vortex (USA) (En,Es)",
+          "hash": "c4a6eb75ed7c81d92d298ca0fe591921",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

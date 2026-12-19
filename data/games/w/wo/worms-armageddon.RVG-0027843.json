@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027843",
+  "title": "Worms Armageddon",
+  "releases": [
+    {
+      "id": "RVR-0028507",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Worms Armageddon (Europe) (En,Fr,De,Nl,Sv,No,Da)",
+          "serial": "T-40601D-05, T-40601D-79",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms Armageddon (USA) (En,Fr,De,Nl,Sv,No,Da)",
+          "serial": "T-40601N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

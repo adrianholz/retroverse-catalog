@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0012080",
+  "title": "Treasure Planet",
+  "year": 2002,
+  "developer": "Bizarre Creations",
+  "releases": [
+    {
+      "id": "RVR-0012330",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Treasure Planet (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "d90c08ee30985bf120d394bdd98e2693",
+          "serial": "AZQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Treasure Planet (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)",
+          "hash": "fa19435d7060761379f5583fd95e1d24",
+          "serial": "AZQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Treasure Planet (USA)",
+          "hash": "2a47d9da2a8653f65f2a23d8052efe8c",
+          "serial": "AZQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

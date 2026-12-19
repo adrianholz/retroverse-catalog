@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000905",
+  "title": "Little Samson",
+  "year": 1992,
+  "developer": "Sur de Wave",
+  "releases": [
+    {
+      "id": "RVR-0000905",
+      "system": "nes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Little Samson (Europe)",
+          "hash": "fc6b21f908a817a51740e4d07045f80f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Little Samson (USA)",
+          "hash": "89dc61628d31e48497cf2eb72bde44d8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

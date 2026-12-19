@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0012108",
+  "title": "Ultimate Card Games",
+  "year": 2004,
+  "developer": "Cosmigo",
+  "releases": [
+    {
+      "id": "RVR-0012358",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Ultimate Card Games (USA) (Rev 1)",
+          "hash": "7aa882a970083c9998f52bba98108d9a",
+          "serial": "BUCE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Card Games (USA) (Rev 2)",
+          "hash": "7b32379f139798165e161623745b7451",
+          "serial": "BUCE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Card Games (USA, Europe)",
+          "hash": "05271b3c67aaa0a36fcdf723364a8c46",
+          "serial": "BUCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

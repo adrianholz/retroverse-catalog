@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0045772",
+  "title": "RoadKill",
+  "releases": [
+    {
+      "id": "RVR-0046436",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "RoadKill (Europe) (En,Fr,Es,It)",
+          "serial": "MW-024",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RoadKill (USA)",
+          "serial": "MW-024",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

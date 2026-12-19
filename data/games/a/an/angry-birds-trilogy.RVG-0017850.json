@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017850",
+  "title": "Angry Birds Trilogy",
+  "releases": [
+    {
+      "id": "RVR-0018101",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Angry Birds Trilogy (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-ANGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Angry Birds Trilogy (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "CTR-P-ANGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Angry Birds Trilogy (USA) (En,Fr)",
+          "serial": "CTR-P-ANGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

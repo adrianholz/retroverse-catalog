@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044049",
+  "title": "Pirates of the Caribbean - Dead Man's Chest",
+  "releases": [
+    {
+      "id": "RVR-0044713",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Pirates of the Caribbean - Dead Man's Chest (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00366",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pirates of the Caribbean - Dead Man's Chest (Japan)",
+          "serial": "ULJS-00071",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pirates of the Caribbean - Dead Man's Chest (USA) (En,Fr)",
+          "serial": "ULUS-10111",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0020549",
+  "title": "Disney Hannah Montana - Spotlight World Tour",
+  "releases": [
+    {
+      "id": "RVR-0020800",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Disney Hannah Montana - Spotlight World Tour (Europe) (En,De,Es)",
+          "serial": "RVL-RHQP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Hannah Montana - Spotlight World Tour (Europe) (Fr,It)",
+          "serial": "RVL-RHQX-EUU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Hannah Montana - Spotlight World Tour (Scandinavia) (En,Sv,No,Da)",
+          "serial": "RVL-RHQY-SCN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Hannah Montana - Spotlight World Tour (USA)",
+          "serial": "RVL-RHQE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

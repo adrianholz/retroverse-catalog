@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019209",
+  "title": "Conflict - Desert Storm",
+  "releases": [
+    {
+      "id": "RVR-0019460",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Conflict - Desert Storm (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GCFP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Conflict - Desert Storm (USA)",
+          "serial": "DL-DOL-GCFE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Conflict - Desert Storm (USA) (Rev 1)",
+          "serial": "DL-DOL-GCFE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

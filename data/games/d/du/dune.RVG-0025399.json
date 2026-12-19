@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025399",
+  "title": "Dune",
+  "releases": [
+    {
+      "id": "RVR-0026063",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Dune (Europe) (En,Fr,De,Es,It)",
+          "serial": "T-70035-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dune (USA) (En,Fr,De,Es,It)",
+          "serial": "T-70065",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040883",
+  "title": "Disney-Pixar Ratatouille",
+  "releases": [
+    {
+      "id": "RVR-0041547",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Disney-Pixar Ratatouille (Europe)",
+          "serial": "BLES-00089",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Ratatouille (Europe) (En,It,Sv,No,Da,El)",
+          "serial": "BLES-00079",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Ratatouille (Europe) (Fr,De,Es,Nl,Pt)",
+          "serial": "BLES-00080",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Ratatouille (USA)",
+          "serial": "BLUS-30043",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

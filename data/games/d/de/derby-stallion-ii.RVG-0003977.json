@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003977",
+  "title": "Derby Stallion II",
+  "year": 1994,
+  "developer": "ASCII Corporation",
+  "releases": [
+    {
+      "id": "RVR-0004000",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Derby Stallion II (Japan)",
+          "hash": "76473356177e66568e4ef22c7088c441",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Derby Stallion II (Japan) (Rev 1)",
+          "hash": "fcd50f3c96881233422e68d244843658",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016444",
+  "title": "Rooms - The Main Building",
+  "releases": [
+    {
+      "id": "RVR-0016694",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Rooms - The Main Building (Europe) (En,Fr,De,Es,It)",
+          "serial": "BRMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rooms - The Main Building (USA) (En,Fr,Es)",
+          "serial": "BRME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

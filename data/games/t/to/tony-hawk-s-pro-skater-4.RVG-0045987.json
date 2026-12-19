@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0045987",
+  "title": "Tony Hawk's Pro Skater 4",
+  "releases": [
+    {
+      "id": "RVR-0046651",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Tony Hawk's Pro Skater 4 (Europe)",
+          "serial": "AV-023",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 4 (France)",
+          "serial": "AV-023",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 4 (Germany)",
+          "serial": "AV-023",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 4 (USA)",
+          "serial": "AV-023",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011494",
+  "title": "Nicktoons Racing",
+  "year": 2002,
+  "developer": "Crawfish Interactive",
+  "releases": [
+    {
+      "id": "RVR-0011733",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Nicktoons Racing (Europe) (En,Fr,De,Es,It)",
+          "hash": "10eaeb09b2a583574fd0c7f416c68f82",
+          "serial": "ANQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nicktoons Racing (USA)",
+          "hash": "cc25621658169b41ada436ef99c078e8",
+          "serial": "ANQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

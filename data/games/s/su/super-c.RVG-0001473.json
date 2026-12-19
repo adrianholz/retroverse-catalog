@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001473",
+  "title": "Super C",
+  "year": 1990,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0001473",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Super C (USA)",
+          "hash": "8782ba5a0b02aceb272757667af1066a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super C (World) (Contra Anniversary Collection)",
+          "hash": "5289a541b801040791f5bac29590464d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super C (World) (Konami Collector's Series)",
+          "hash": "7b59f4e4afaa8aa410bfda6711bdb132",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

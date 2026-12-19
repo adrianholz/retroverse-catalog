@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024234",
+  "title": "Space Harrier II",
+  "year": 1988,
+  "releases": [
+    {
+      "id": "RVR-0024830",
+      "system": "megadrive",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Space Harrier II (Japan) (En) (Launch Cart)",
+          "hash": "7954ee34b566ed50465359d1e3a4f704",
+          "serial": "00004002-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Harrier II (World)",
+          "hash": "2864c05f9bf67f92af830f2fa7de1d61",
+          "serial": "00004002-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

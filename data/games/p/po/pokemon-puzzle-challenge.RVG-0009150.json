@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0009150",
+  "title": "Pokemon Puzzle Challenge",
+  "year": 2000,
+  "developer": "Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0009365",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Pokemon Puzzle Challenge (Europe) (En,Fr,De,Es,It)",
+          "hash": "c7a879befd45bbc5cdab7413d86fff76",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Puzzle Challenge (USA, Australia)",
+          "hash": "f9ec4cc3c9df3887dc731ccf53663ffb",
+          "serial": "BPNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

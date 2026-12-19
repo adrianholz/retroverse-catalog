@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0035413",
+  "title": "EGBrowser",
+  "releases": [
+    {
+      "id": "RVR-0036077",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "EGBrowser (Japan) (v1.06)",
+          "serial": "SLPM-62068",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EGBrowser (Japan) (v1.16)",
+          "serial": "SLPM-62111",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0052441",
+  "title": "Armor Battle",
+  "developer": "APh Technological Consulting",
+  "releases": [
+    {
+      "id": "RVR-0053299",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Armor Battle (USA, Europe) (Fast Tanks)",
+          "hash": "7fa60b1cb4adac3088727d5ac53ec183",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armor Battle (USA, Europe) (Fast Tanks) (Intellivision Lives!) (Gamecube)",
+          "hash": "7d7ed146d133d87f73d2da6738eb948e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armor Battle (USA, Europe) (Slow Tanks)",
+          "hash": "7f2478e931dc61c5a0f2b30eada527c2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

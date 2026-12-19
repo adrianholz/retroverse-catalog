@@ -1,0 +1,60 @@
+{
+  "id": "RVG-0001016",
+  "title": "The Miracle Piano Teaching System",
+  "year": 1991,
+  "developer": "The Software Toolworks",
+  "releases": [
+    {
+      "id": "RVR-0001016",
+      "system": "nes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Miracle Piano Teaching System, The (France)",
+          "hash": "09bc5632ec55b176e79a830a9b79aad9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Miracle Piano Teaching System, The (Germany)",
+          "hash": "a09120858773df99adc23fbc4f1a9aa4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Miracle Piano Teaching System, The (USA)",
+          "hash": "fa144048d6c9ce84024a54f7ae5d6360",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Miracle Piano Teaching System, The (United Kingdom)",
+          "hash": "93ff47a074978fcf21f2be02cbebfdee",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0004738",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Miracle Piano Teaching System, The (USA)",
+          "hash": "05739c59da11f5822f9e446aaab4277e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024509",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Miracle Piano Teaching System, The (USA)",
+          "hash": "72b4e2c76751a91726f5e1fb2e8e129f",
+          "serial": "T-87056-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

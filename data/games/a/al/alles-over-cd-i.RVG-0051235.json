@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0051235",
+  "title": "Alles over CD-i",
+  "releases": [
+    {
+      "id": "RVR-0052037",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Alles over CD-i (Netherlands) (Dealer-versie) (Apr-Mei 1995)",
+          "serial": "8180066",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alles over CD-i (Netherlands) (Dealer-versie) (Aug-Sept 1994)",
+          "serial": "8140082",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alles over CD-i (Netherlands) (Thuis-versie) (Apr-Mei 1995)",
+          "serial": "8180065",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alles over CD-i (Netherlands) (Thuis-versie) (Aug-Sept 1994)",
+          "serial": "814-0083",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

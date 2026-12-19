@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0016880",
+  "title": "Star Wars - The Force Unleashed",
+  "releases": [
+    {
+      "id": "RVR-0017130",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Star Wars - The Force Unleashed (Europe) (En,Fr,De,Es,It)",
+          "serial": "YSTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Force Unleashed (Japan)",
+          "serial": "YSTJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Force Unleashed (Korea)",
+          "serial": "YSTK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Force Unleashed (USA) (En,Fr,De,Es,It)",
+          "serial": "YSTE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Force Unleashed (USA) (Video)",
+          "serial": "AGEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005296",
+  "title": "Super Black Bass 3",
+  "year": 1995,
+  "developer": "Starfish",
+  "releases": [
+    {
+      "id": "RVR-0005335",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Super Black Bass 3 (Japan)",
+          "hash": "f251867b759ec5450d70ef63365a91b9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Black Bass 3 (Japan) (Rev 1)",
+          "hash": "eb4eee0e4a9abf9d1567ad6135e3f520",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

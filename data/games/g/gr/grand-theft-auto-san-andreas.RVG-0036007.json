@@ -1,0 +1,57 @@
+{
+  "id": "RVG-0036007",
+  "title": "Grand Theft Auto - San Andreas",
+  "releases": [
+    {
+      "id": "RVR-0036671",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Grand Theft Auto - San Andreas (Europe, Australia) (En,Fr,De,Es,It) (v1.03)",
+          "serial": "SLES-52541",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - San Andreas (Europe, Australia) (En,Fr,De,Es,It) (v2.01)",
+          "serial": "SLES-52541-ANZ, SLES-52541-P, SLES-52541/ANZ-P, SLES-525413",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - San Andreas (Germany) (En,De) (v1.00)",
+          "serial": "SLES-52927",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - San Andreas (Germany) (En,De) (v2.01)",
+          "serial": "SLES-52927-P, SLES-529273",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - San Andreas (Japan)",
+          "serial": "SLPM-55092, SLPM-65984, SLPM-66788",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - San Andreas (Japan) (Rockstar Classics)",
+          "serial": "SLPM-55292",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - San Andreas (USA) (v1.03)",
+          "serial": "SLUS-20946",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - San Andreas (USA) (v3.00) (Rev 1)",
+          "serial": "SLUS-20946P3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - San Andreas (USA, Canada) (v3.00)",
+          "serial": "SLUS-20946, SLUS-20946GH, SLUS-20946P, SLUS-20946P3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

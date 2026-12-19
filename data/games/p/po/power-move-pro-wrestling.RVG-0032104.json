@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032104",
+  "title": "Power Move Pro Wrestling",
+  "releases": [
+    {
+      "id": "RVR-0032768",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Power Move Pro Wrestling (Europe)",
+          "serial": "SLES-00202",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Move Pro Wrestling (USA)",
+          "serial": "SLUS-00408",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032308",
+  "title": "Remote Control Dandy",
+  "releases": [
+    {
+      "id": "RVR-0032972",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Remote Control Dandy (Japan)",
+          "serial": "SLPS-02243",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Remote Control Dandy (Japan) (Demo 1)",
+          "serial": "SLPM-80428",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Remote Control Dandy (Japan) (Demo 2)",
+          "serial": "SLPM-80445",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

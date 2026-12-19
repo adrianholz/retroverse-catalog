@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0023744",
+  "title": "Fire Shark",
+  "year": 1990,
+  "developer": "Toaplan",
+  "releases": [
+    {
+      "id": "RVR-0024227",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Fire Shark (Europe)",
+          "hash": "de1cab62facb121904d0cb1da9cc00a8",
+          "serial": "T-34016-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fire Shark (USA)",
+          "hash": "c00981929f3eca882d123809e81185df",
+          "serial": "T-34016-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fire Shark (World) (Retro-Bit)",
+          "hash": "366624eaec370c1be4d64a96dd4b626b",
+          "serial": "T-34016--00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017651",
+  "title": "Zoo Keeper",
+  "releases": [
+    {
+      "id": "RVR-0017902",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Zoo Keeper (Europe) (En,Fr,De,Es,It)",
+          "serial": "AZKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zoo Keeper (Japan)",
+          "serial": "AZKJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zoo Keeper (USA)",
+          "serial": "AZKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

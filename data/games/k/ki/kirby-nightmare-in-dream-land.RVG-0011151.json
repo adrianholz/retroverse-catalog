@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0011151",
+  "title": "Kirby - Nightmare in Dream Land",
+  "year": 2002,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0011388",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Kirby - Nightmare in Dream Land (Europe) (En,Fr,De,Es,It)",
+          "hash": "6dd162a103fb55ddf99b6e688019354f",
+          "serial": "A7KP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby - Nightmare in Dream Land (Europe) (En,Fr,De,Es,It) (Virtual Console)",
+          "hash": "b1c3362836665e8cbc70afbc258078ed",
+          "serial": "A7KP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby - Nightmare in Dream Land (USA)",
+          "hash": "35ae64b0f27e60107c14ab956f6cdf70",
+          "serial": "A7KE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby - Nightmare in Dream Land (USA) (Virtual Console)",
+          "hash": "c702f8da946f5a50df244151dd7f9e6a",
+          "serial": "A7KE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

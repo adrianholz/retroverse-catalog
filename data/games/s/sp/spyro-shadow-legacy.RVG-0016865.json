@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016865",
+  "title": "Spyro - Shadow Legacy",
+  "releases": [
+    {
+      "id": "RVR-0017115",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Spyro - Shadow Legacy (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "ASSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spyro - Shadow Legacy (USA)",
+          "serial": "ASSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

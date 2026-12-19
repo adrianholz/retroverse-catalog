@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004754",
+  "title": "NCAA Basketball",
+  "year": 1992,
+  "developer": "Sculptured Software",
+  "releases": [
+    {
+      "id": "RVR-0004784",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "NCAA Basketball (USA)",
+          "hash": "bdc235fccd36a0676fb9cddaaf1c534a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NCAA Basketball (USA) (Arcade)",
+          "hash": "7d2242f7e531fd337fcf451319c55dac",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NCAA Basketball (USA) (Rev 1)",
+          "hash": "65f98fa7772b6f006dbe153f71a34445",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

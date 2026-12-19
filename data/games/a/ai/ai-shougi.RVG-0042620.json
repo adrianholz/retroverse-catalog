@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0042620",
+  "title": "AI Shougi",
+  "releases": [
+    {
+      "id": "RVR-0043284",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "AI Shougi (Japan) (v1.04)",
+          "serial": "ULJS-00009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "AI Shougi (Japan) (v2.00)",
+          "serial": "ULJS-00009, ULJS-00101",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

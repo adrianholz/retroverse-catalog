@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004626",
+  "title": "Mahjong Taikai II",
+  "year": 1994,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0004655",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Mahjong Taikai II (Japan)",
+          "hash": "694500ccb326f59191accef14d843a17",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mahjong Taikai II (Japan) (Rev 1)",
+          "hash": "d0430c584a6cfd1353b7ab335449e13d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

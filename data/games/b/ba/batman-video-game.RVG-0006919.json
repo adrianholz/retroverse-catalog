@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0006919",
+  "title": "Batman - The Video Game",
+  "year": 1991,
+  "developer": "Sunsoft",
+  "releases": [
+    {
+      "id": "RVR-0006977",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Batman - The Video Game (World)",
+          "hash": "03c6d84a951be6703b7458478f4277b9",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023947",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Batman - The Video Game (USA)",
+          "hash": "5ae78355da64cf17755175e9cfe48405",
+          "serial": "T-15016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0003884",
+  "title": "Choplifter III",
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0003905",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Choplifter III (Europe)",
+          "hash": "768bb8313aef9484172e18ab3cb5960b",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007089",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Choplifter III (Europe)",
+          "hash": "04a6e77d1fabcbe325882e4bd79d6d4b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

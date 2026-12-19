@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007188",
+  "title": "Goal!",
+  "year": 1993,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0007290",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Goal! (Europe)",
+          "hash": "613c2336e19ea8f958f66c3e7dfef3c5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Goal! (USA)",
+          "hash": "009aea0ac7f214ff6f3c8c070d4a6421",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

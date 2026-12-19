@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0001170",
+  "title": "Parodius",
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0001170",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Parodius (Europe)",
+          "hash": "c3cc52213ede31a8b3f92aa39c2984dd",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0004933",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Parodius (Europe)",
+          "hash": "59146e26b4fd75d74f953037868defa9",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007769",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Parodius (Europe)",
+          "hash": "c94afb46cada0118aa8ff08cc07749a4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035568",
+  "title": "FIFA 12",
+  "releases": [
+    {
+      "id": "RVR-0036232",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "FIFA 12 (Europe) (En,De,Sv,No,Da)",
+          "serial": "SLES-55653",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 12 (Europe) (En,Es,Pt,Pl,Ru)",
+          "serial": "SLES-55654",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 12 (Europe, Australia) (En,Fr,It,Nl)",
+          "serial": "SLES-55652",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

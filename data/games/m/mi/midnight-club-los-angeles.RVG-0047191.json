@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047191",
+  "title": "Midnight Club - Los Angeles",
+  "releases": [
+    {
+      "id": "RVR-0047855",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Midnight Club - Los Angeles (Europe) (En,Fr,De,Es,It)",
+          "serial": "TT-2040",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midnight Club - Los Angeles (Japan)",
+          "serial": "TT-2040",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midnight Club - Los Angeles (USA) (En,Fr,Es)",
+          "serial": "TT-2040",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

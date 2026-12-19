@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022293",
+  "title": "Sega Flipper",
+  "year": 1983,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022546",
+      "system": "sg1000",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Sega Flipper (Japan) (Alt)",
+          "hash": "49c7c14879a437e60730b62a7550cdf6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Flipper (Japan, Europe, Australia, New Zealand) (En)",
+          "hash": "3f2acc9de65c8496c3d8470ef12dc210",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

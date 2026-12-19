@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005471",
+  "title": "Super Putty",
+  "year": 1993,
+  "developer": "System 3",
+  "releases": [
+    {
+      "id": "RVR-0005510",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Super Putty (Europe)",
+          "hash": "b706034ede81b223bc69246f456355d6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Putty (USA)",
+          "hash": "b9321c3f5cf67a9867f842028b2a6c59",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0009017",
+  "title": "Mortal Kombat 4",
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0009232",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Mortal Kombat 4 (Germany) (En) (SGB Enhanced) (GB Compatible)",
+          "hash": "7311f937a542baadf113e9115158cde3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat 4 (USA, Europe) (SGB Enhanced) (GB Compatible)",
+          "hash": "168ae412b379786f7df07bd8231baf44",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

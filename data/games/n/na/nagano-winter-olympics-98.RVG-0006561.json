@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0006561",
+  "title": "Nagano Winter Olympics '98",
+  "year": 1998,
+  "releases": [
+    {
+      "id": "RVR-0006607",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Nagano Winter Olympics '98 (Europe)",
+          "hash": "b935b87f3dcca8aeeb6a9365124846dc",
+          "serial": "NH5P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nagano Winter Olympics '98 (USA)",
+          "hash": "c17f78a103d99b21533f0c1566378ef6",
+          "serial": "NH5E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

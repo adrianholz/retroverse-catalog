@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023552",
+  "title": "Brian Lara Cricket 96",
+  "year": 1996,
+  "developer": "Audiogenic Software",
+  "releases": [
+    {
+      "id": "RVR-0023996",
+      "system": "megadrive",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Brian Lara Cricket 96 (Europe)",
+          "hash": "50407b85bbc21a6647e2b649cbfe40aa",
+          "serial": "T-120146-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brian Lara Cricket 96 (Europe) (Rev 1)",
+          "hash": "10124f2ccf645d21af8f4a745f0905ec",
+          "serial": "T-120146-50",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

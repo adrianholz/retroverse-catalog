@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001531",
+  "title": "Takeshi no Chousenjou",
+  "year": 1986,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0001531",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Takeshi no Chousenjou (Japan)",
+          "hash": "2c22f510f0561f442ba0e282c6940832",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Takeshi no Chousenjou (Japan) (Virtual Console)",
+          "hash": "49173cb8f31113fb1ec0e7e8119cdbe1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

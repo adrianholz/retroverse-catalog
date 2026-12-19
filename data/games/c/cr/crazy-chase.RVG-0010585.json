@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010585",
+  "title": "Crazy Chase",
+  "year": 2002,
+  "developer": "Nobilis",
+  "releases": [
+    {
+      "id": "RVR-0010814",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Crazy Chase (Europe) (En,Fr,De)",
+          "hash": "0a9938a6bb7b657a1fb2588b91900122",
+          "serial": "ACCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crazy Chase (USA)",
+          "hash": "44a36f758c4328aa0ffc91ec118cf28d",
+          "serial": "ACCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

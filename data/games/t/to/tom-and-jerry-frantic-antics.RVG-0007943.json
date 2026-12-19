@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0007943",
+  "title": "Tom and Jerry - Frantic Antics!",
+  "year": 1993,
+  "developer": "Beam Software",
+  "releases": [
+    {
+      "id": "RVR-0008124",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Tom and Jerry - Frantic Antics! (USA, Europe)",
+          "hash": "cb61afd7708d90d976f585edebcaaa89",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024968",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Tom and Jerry - Frantic Antics! (USA)",
+          "hash": "61246a57e46da52d32d934edea7b628f",
+          "serial": "T-112016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

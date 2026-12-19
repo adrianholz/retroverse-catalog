@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019923",
+  "title": "Sonic Riders",
+  "releases": [
+    {
+      "id": "RVR-0020174",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Sonic Riders (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "DL-DOL-GXEP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Riders (Japan) (En,Ja,Fr,De,Es,It)",
+          "serial": "DL-DOL-GXEJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Riders (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "DL-DOL-GXEE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0021112",
+  "title": "The Last Airbender",
+  "releases": [
+    {
+      "id": "RVR-0021363",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Last Airbender, The (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-SLAP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Last Airbender, The (Europe) (En,Fr,De,Es,It) (Special Edition)",
+          "serial": "RVL-SLAX-EUU-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Last Airbender, The (USA) (En,Fr)",
+          "serial": "RVL-SLAE-USA-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Last Airbender, The (USA) (En,Fr) (Toys R Us)",
+          "serial": "RVL-SLAZ-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031408",
+  "title": "NHL Blades of Steel 2000",
+  "releases": [
+    {
+      "id": "RVR-0032072",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NHL Blades of Steel 2000 (Europe)",
+          "serial": "SLES-02514",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL Blades of Steel 2000 (Japan)",
+          "serial": "SLPM-86193",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL Blades of Steel 2000 (USA)",
+          "serial": "SLUS-00825",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

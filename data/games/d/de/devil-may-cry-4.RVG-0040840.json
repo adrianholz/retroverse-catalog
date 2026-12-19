@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040840",
+  "title": "Devil May Cry 4",
+  "releases": [
+    {
+      "id": "RVR-0041504",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Devil May Cry 4 (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLES-00186",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Devil May Cry 4 (Japan) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLJM-55010, BLJM-55017, BLJM-60056",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Devil May Cry 4 (USA, Asia) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLAS-50040, BLAS-50116, BLKS-20053, BLUS-30092, BLUS-30092GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

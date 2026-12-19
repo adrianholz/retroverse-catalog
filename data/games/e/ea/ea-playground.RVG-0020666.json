@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020666",
+  "title": "EA Playground",
+  "releases": [
+    {
+      "id": "RVR-0020917",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "EA Playground (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RPXP-EUR, RVL-RPXP-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EA Playground (USA)",
+          "serial": "RVL-RPXE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "RVG-0005224",
+  "title": "Spider-Man - X-Men - Arcade's Revenge",
+  "year": 1992,
+  "developer": "Software Creations",
+  "releases": [
+    {
+      "id": "RVR-0005263",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Spider-Man - X-Men - Arcade's Revenge (Europe)",
+          "hash": "251873d26feda1e9b99c61271cd79d64",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - X-Men - Arcade's Revenge (USA)",
+          "hash": "9d59f3def2b1a8d87f7e97cef41a04c0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - X-Men - Arcade's Revenge (World) (Marvel MaXimum Collection)",
+          "hash": "7398d0bfc067e010e357486546fc47c5",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023694",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Spider-Man - X-Men - Arcade's Revenge (USA)",
+          "hash": "912075356cc3bb5bbab641e61d3904d7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - X-Men - Arcade's Revenge (World) (Marvel MaXimum Collection)",
+          "hash": "c7850a354d01346af335667d68beac60",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024840",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Spider-Man - X-Men - Arcade's Revenge (Europe) (Rev 1)",
+          "hash": "144f9919f0e7372debe5e0c9b8bad3e9",
+          "serial": "T-081136-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - X-Men - Arcade's Revenge (USA, Europe)",
+          "hash": "16205f67804ec434085121f3c4a81bf5",
+          "serial": "T-081136-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - X-Men - Arcade's Revenge (World) (Marvel MaXimum Collection)",
+          "hash": "c62557c957e70234df4094a67c8a4b3e",
+          "serial": "T-081136-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

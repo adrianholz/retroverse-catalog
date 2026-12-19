@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025381",
+  "title": "Cobra Command",
+  "releases": [
+    {
+      "id": "RVR-0026045",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Cobra Command (Europe)",
+          "serial": "4402",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cobra Command (USA)",
+          "serial": "4402",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

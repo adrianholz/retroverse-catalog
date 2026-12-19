@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011144",
+  "title": "The King of Fighters EX 2 - Howling Blood",
+  "year": 2003,
+  "developer": "Marvelous Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0011381",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "King of Fighters EX 2, The - Howling Blood (Europe)",
+          "hash": "80826c4afcbad51231c8721118f13223",
+          "serial": "AEXE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Fighters EX 2, The - Howling Blood (Japan) (Rev 1)",
+          "hash": "2ae7ae75669717e299671d26ea883f98",
+          "serial": "AEXJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Fighters EX 2, The - Howling Blood (USA)",
+          "hash": "6be741eea41598baeed52e4dd7ddb9f5",
+          "serial": "AEXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

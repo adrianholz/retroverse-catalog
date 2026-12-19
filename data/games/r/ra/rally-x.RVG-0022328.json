@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0022328",
+  "title": "Rally-X",
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0022581",
+      "system": "sg1000",
+      "versions": [
+        {
+          "name": "Rally-X (Taiwan) (Chinese Logo) (Unl)",
+          "hash": "3071f939aaa0911fc0907aae5daaa160",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rally-X (Taiwan) (English Logo) (Unl)",
+          "hash": "42f2844dcc4b3979b7f538ef9f52e4a5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

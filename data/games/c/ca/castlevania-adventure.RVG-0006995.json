@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0006995",
+  "title": "Castlevania - The Adventure",
+  "year": 1990,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0007067",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Castlevania - The Adventure (Europe)",
+          "hash": "7c0cbb81025deed9e32ecdca5f1bb482",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania - The Adventure (USA)",
+          "hash": "0b4410c6b94d6359dba5609ae9a32909",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania - The Adventure (USA) (Castlevania Anniversary Collection)",
+          "hash": "1e5fe428068d8e051e20874ce7c38349",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

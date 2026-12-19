@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0022052",
+  "title": "Truck Racer",
+  "releases": [
+    {
+      "id": "RVR-0022303",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Truck Racer (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RIKP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Truck Racer (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "RVL-RIKP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Truck Racer (USA)",
+          "serial": "RVL-RIKE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

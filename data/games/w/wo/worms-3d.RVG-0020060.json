@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020060",
+  "title": "Worms 3D",
+  "releases": [
+    {
+      "id": "RVR-0020311",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Worms 3D (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GWMP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms 3D (USA) (En,Fr)",
+          "serial": "DL-DOL-GWME-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

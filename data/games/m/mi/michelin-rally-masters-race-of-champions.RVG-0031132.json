@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031132",
+  "title": "Michelin Rally Masters - Race of Champions",
+  "releases": [
+    {
+      "id": "RVR-0031796",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Michelin Rally Masters - Race of Champions (Europe) (En,De,Sv)",
+          "serial": "SLES-01545",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Michelin Rally Masters - Race of Champions (Europe) (Fr,Es,It)",
+          "serial": "SLES-02395",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Michelin Rally Masters - Race of Champions (USA) (En,Fr,Es)",
+          "serial": "SLUS-01229",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

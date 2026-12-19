@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025620",
+  "title": "Amok",
+  "releases": [
+    {
+      "id": "RVR-0026284",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Amok (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "MK81064-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Amok (Japan)",
+          "serial": "T-7637G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Amok (USA)",
+          "serial": "81064",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

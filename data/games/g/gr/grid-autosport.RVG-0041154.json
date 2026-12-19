@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041154",
+  "title": "Grid Autosport",
+  "releases": [
+    {
+      "id": "RVR-0041818",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Grid Autosport (Europe, Asia) (En,Fr,De,Es,It,Pl,Ru)",
+          "serial": "BLAS-50724, BLES-02038/SE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grid Autosport (Japan)",
+          "serial": "BLJM-61207",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grid Autosport (USA, Canada) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31452LE, BLUS-31452LES",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

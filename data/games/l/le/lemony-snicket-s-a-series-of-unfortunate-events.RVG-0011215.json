@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011215",
+  "title": "Lemony Snicket's A Series of Unfortunate Events",
+  "developer": "Griptonite Games",
+  "releases": [
+    {
+      "id": "RVR-0011452",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Lemony Snicket's A Series of Unfortunate Events (Europe) (Fr,Es)",
+          "hash": "5952ee810c9d2a1203d6873b8004d24a",
+          "serial": "BLYX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lemony Snicket's A Series of Unfortunate Events (USA, Europe)",
+          "hash": "49a2135d9680e86ed881bf1458fe4746",
+          "serial": "BLYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

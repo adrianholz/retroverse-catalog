@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019333",
+  "title": "Evolution Skateboarding",
+  "releases": [
+    {
+      "id": "RVR-0019584",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Evolution Skateboarding (Europe) (En,Fr,De)",
+          "serial": "DL-DOL-GESP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Evolution Skateboarding (Japan)",
+          "serial": "DL-DOL-GESJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Evolution Skateboarding (USA)",
+          "serial": "DL-DOL-GESE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

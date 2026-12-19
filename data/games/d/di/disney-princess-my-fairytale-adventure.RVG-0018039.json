@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0018039",
+  "title": "Disney Princess - My Fairytale Adventure",
+  "releases": [
+    {
+      "id": "RVR-0018290",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Disney Princess - My Fairytale Adventure (Europe) (En,Fr,Nl)",
+          "serial": "CTR-P-ADPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Princess - My Fairytale Adventure (Europe) (Fr,De,It)",
+          "serial": "CTR-P-ADPD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Princess - My Fairytale Adventure (Europe) (Sv,No,Da)",
+          "serial": "CTR-P-ADPX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Princess - My Fairytale Adventure (Spain) (En,Es)",
+          "serial": "CTR-P-ADPS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Princess - My Fairytale Adventure (USA) (En,Fr,Es)",
+          "serial": "CTR-P-ADPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0005523",
+  "title": "Super Turrican",
+  "year": 1993,
+  "developer": "Factor 5",
+  "releases": [
+    {
+      "id": "RVR-0005562",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Super Turrican (Europe)",
+          "hash": "90c9fe8386a7f69de475c58bb8de01f7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Turrican (Europe) (Virtual Console)",
+          "hash": "4179c2c32b141b25856d15f31b1eb530",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Turrican (Japan) (En)",
+          "hash": "e2c52c906835819de078044978d6560c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Turrican (USA)",
+          "hash": "24d31806dd79e6e2be36ef27b51c8858",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Turrican (USA) (Virtual Console)",
+          "hash": "1323e2c59678675b2d1ad58a131a69be",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

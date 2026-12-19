@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0023192",
+  "title": "Journey from Darkness - Strider Returns",
+  "developer": "Tiertex",
+  "releases": [
+    {
+      "id": "RVR-0023515",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Journey from Darkness - Strider Returns (USA, Europe)",
+          "hash": "d9393afce9cc368eb1b0217cff994c8e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024372",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Journey from Darkness - Strider Returns (USA)",
+          "hash": "62ccc620d3a721c9040d85aa5d540f86",
+          "serial": "T-79036",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011835",
+  "title": "Silent Scope",
+  "year": 2002,
+  "developer": "Now Production",
+  "releases": [
+    {
+      "id": "RVR-0012083",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Silent Scope (Europe) (En,Fr,De,Es,It)",
+          "hash": "6116d8cca2087fdaacbf6f4390c21ffd",
+          "serial": "AIPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Scope (Japan)",
+          "hash": "e953331481a9d72101db59ed98dcf57a",
+          "serial": "AIPJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Scope (USA) (En,Fr,De,Es,It)",
+          "hash": "164e42954fe047552701ff62836642ae",
+          "serial": "AIPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

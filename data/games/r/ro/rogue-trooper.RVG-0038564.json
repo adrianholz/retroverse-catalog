@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038564",
+  "title": "Rogue Trooper",
+  "releases": [
+    {
+      "id": "RVR-0039228",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Rogue Trooper (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52921",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rogue Trooper (USA)",
+          "serial": "SLUS-21320",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

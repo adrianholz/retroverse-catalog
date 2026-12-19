@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0034690",
+  "title": "Call of Duty 2 - Big Red One",
+  "releases": [
+    {
+      "id": "RVR-0035354",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Call of Duty 2 - Big Red One (Europe)",
+          "serial": "SLES-53415",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 2 - Big Red One (Europe) (Fr,Es,It)",
+          "serial": "SLES-53416",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 2 - Big Red One (Europe, Australia) (Collector's Edition)",
+          "serial": "SLES-53722",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 2 - Big Red One (Germany)",
+          "serial": "SLES-53417/P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 2 - Big Red One (Japan)",
+          "serial": "SLPM-66328",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 2 - Big Red One (USA)",
+          "serial": "SLUS-21228",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 2 - Big Red One (USA) (Collector's Edition)",
+          "serial": "SLUS-21228GH, SLUS-21228P2, SLUS-21318",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

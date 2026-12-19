@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039383",
+  "title": "Soul Reaver 2",
+  "releases": [
+    {
+      "id": "RVR-0040047",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Soul Reaver 2 (Asia)",
+          "serial": "SCPS-55013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soul Reaver 2 (Japan)",
+          "serial": "SLPS-25085",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soul Reaver 2 (Japan) (Taikenban)",
+          "serial": "SLPM-60171",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soul Reaver 2 (Korea)",
+          "serial": "SLPM-67516",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

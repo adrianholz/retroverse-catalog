@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013556",
+  "title": "Disney Princess - Enchanting Storybooks",
+  "releases": [
+    {
+      "id": "RVR-0013806",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Disney Princess - Enchanting Storybooks (Europe) (De,Es,It)",
+          "serial": "B6IX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Princess - Enchanting Storybooks (Europe) (En,Fr,Nl)",
+          "serial": "B6IP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Princess - Enchanting Storybooks (USA) (En,Fr)",
+          "serial": "B6IE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

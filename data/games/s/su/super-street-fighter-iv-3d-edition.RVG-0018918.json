@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0018918",
+  "title": "Super Street Fighter IV - 3D Edition",
+  "releases": [
+    {
+      "id": "RVR-0019169",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Super Street Fighter IV - 3D Edition (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-ASSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter IV - 3D Edition (Japan)",
+          "serial": "CTR-P-ASSJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter IV - 3D Edition (USA) (En,Fr,Es)",
+          "serial": "CTR-P-ASSE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter IV - 3D Edition (USA) (En,Fr,Es) (Rev 1)",
+          "serial": "CTR-P-ASSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

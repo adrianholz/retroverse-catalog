@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009491",
+  "title": "Wings of Fury",
+  "year": 1999,
+  "developer": "Ed Magnin and Associates",
+  "releases": [
+    {
+      "id": "RVR-0009713",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Wings of Fury (Europe) (En,Fr,De) (GB Compatible)",
+          "hash": "b80371a8c851a4c0b9c944fd14b44d6e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wings of Fury (USA) (GB Compatible)",
+          "hash": "8b01ed48b1f51f57cfba2f3024fa60d8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

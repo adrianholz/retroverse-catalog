@@ -1,0 +1,83 @@
+{
+  "id": "RVG-0000220",
+  "title": "Captain America and the Avengers",
+  "year": 1991,
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0000220",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Captain America and the Avengers (Australia)",
+          "hash": "a416a24e9f590d15f55e2646a6bc1a68",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Captain America and the Avengers (USA)",
+          "hash": "f5d6c0ccc98ceba73d680b5fd1de8ab2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Captain America and the Avengers (World) (Marvel MaXimum Collection)",
+          "hash": "aaae8ec17b83bd0b22f4c4253db29363",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0003878",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Captain America and the Avengers (Europe)",
+          "hash": "0dcb75c9918260439599656e4a648872",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Captain America and the Avengers (USA)",
+          "hash": "a3181e27cf6644ef8b67e4316255936c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007058",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Captain America and the Avengers (USA)",
+          "hash": "dd5d45d9f8722f8ded9ab85097daa4e5",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024017",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Captain America and the Avengers (Europe)",
+          "hash": "60f06161f62e0c11d2de317ceed3c24e",
+          "serial": "MK-1031-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Captain America and the Avengers (USA)",
+          "hash": "1dc96693afd74e7b0623a6e06fbdcf87",
+          "serial": "T-13056-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Captain America and the Avengers (World) (Marvel MaXimum Collection)",
+          "hash": "8cb7cf4fd403f6faec238b97a0cf1359",
+          "serial": "T-13056-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

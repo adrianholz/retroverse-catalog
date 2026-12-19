@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014496",
+  "title": "James Cameron's Avatar - The Game",
+  "releases": [
+    {
+      "id": "RVR-0014746",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "James Cameron's Avatar - The Game (Europe) (En,Fr,De,Es,It,Nl) (NDSi Enhanced)",
+          "serial": "VAVV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "James Cameron's Avatar - The Game (Japan) (NDSi Enhanced)",
+          "serial": "VAVJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "James Cameron's Avatar - The Game (USA) (En,Fr,Es) (NDSi Enhanced)",
+          "serial": "VAVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

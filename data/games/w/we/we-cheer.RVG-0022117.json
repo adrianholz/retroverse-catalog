@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0022117",
+  "title": "We Cheer",
+  "releases": [
+    {
+      "id": "RVR-0022368",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "We Cheer (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RCHP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "We Cheer (Japan)",
+          "serial": "RVL-RCHJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "We Cheer (USA) (En,Fr,Es)",
+          "serial": "RVL-RCHE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "We Cheer (USA) (En,Fr,Es) (Rev 1)",
+          "serial": "RVL-RCHE-USA-1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0001573",
+  "title": "Tetris",
+  "year": 1989,
+  "developer": "HiTech Software",
+  "releases": [
+    {
+      "id": "RVR-0001573",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Tetris (Europe)",
+          "hash": "339d790c0c4d7b3e2bf2931b435bec02",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris (Japan) (En) (Bullet-Proof)",
+          "hash": "47bbda794cd043a7d6c650b31e348a98",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris (Japan) (En) (Rev 1) (Bullet-Proof)",
+          "hash": "bb4adec1141efc90f9bc7c48d9bae8a6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris (Japan) (En) (Rev 2) (Bullet-Proof)",
+          "hash": "127f9833ba881aa52a51c08409effa95",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris (USA)",
+          "hash": "5b0e571558c8c796937b96af469561c6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

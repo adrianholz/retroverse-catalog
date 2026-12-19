@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034370",
+  "title": "Astro Boy",
+  "releases": [
+    {
+      "id": "RVR-0035034",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Astro Boy (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52486",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Astro Boy (USA)",
+          "serial": "SLUS-20867",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

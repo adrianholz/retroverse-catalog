@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0011498",
+  "title": "Ninja Five-O",
+  "year": 2003,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0011737",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Ninja Five-O (USA)",
+          "hash": "04244f72a9b8f17ee33e0b5bff2b8b1f",
+          "serial": "ANXE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Five-O (USA) (Limited Run Games)",
+          "hash": "18d2087395473d38c083f4c49ca7afad",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

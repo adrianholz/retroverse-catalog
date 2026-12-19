@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019319",
+  "title": "Drome Racers",
+  "releases": [
+    {
+      "id": "RVR-0019570",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Drome Racers (Europe) (En,Fr,De,Es,It,Nl,Sv,Da)",
+          "serial": "DL-DOL-GD9P-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Drome Racers (USA)",
+          "serial": "DL-DOL-GD9E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

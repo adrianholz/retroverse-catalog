@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007437",
+  "title": "Medarot - Kuwagata Version",
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0007570",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Medarot - Kuwagata Version (Japan) (Rev 1) (SGB Enhanced)",
+          "hash": "a9c9d6b6759c28f2b3986717f4df2f98",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medarot - Kuwagata Version (Japan) (SGB Enhanced)",
+          "hash": "d6cf6d5b5a86292d88116b9c4ebee091",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

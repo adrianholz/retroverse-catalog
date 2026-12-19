@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005655",
+  "title": "Troddlers",
+  "year": 1993,
+  "developer": "Atod",
+  "releases": [
+    {
+      "id": "RVR-0005697",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Troddlers (Europe)",
+          "hash": "fbf8d0e416d892a2e54bdde9a16408de",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Troddlers (Japan) (En) (Proto)",
+          "hash": "d0ebb859a0e97989da3e55ee7811cce8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Troddlers (USA)",
+          "hash": "8b417009cef92249fadaed884ecb5ac4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

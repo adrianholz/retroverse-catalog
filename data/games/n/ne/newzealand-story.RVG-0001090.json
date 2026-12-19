@@ -1,0 +1,55 @@
+{
+  "id": "RVG-0001090",
+  "title": "The NewZealand Story",
+  "year": 1990,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0001090",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "NewZealand Story, The (Europe)",
+          "hash": "5ed2f332b4fea928a62502a49f2d906a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0022816",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "NewZealand Story, The (Europe)",
+          "hash": "05e5054e2ea818d4b7eb53d624562dcf",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024572",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "NewZealand Story, The (Japan) (En)",
+          "hash": "4738aa21d4c239fbbd01a25d378b91d3",
+          "serial": "T-11013-00",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0049037",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "NewZealand Story, The (Japan) (En)",
+          "hash": "553dd0a65c0d060290f66c820ca94b1c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

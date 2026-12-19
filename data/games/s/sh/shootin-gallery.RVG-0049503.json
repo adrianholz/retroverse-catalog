@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049503",
+  "title": "Shootin' Gallery",
+  "developer": "Imagic",
+  "releases": [
+    {
+      "id": "RVR-0050209",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Shootin' Gallery (Europe) (Proto)",
+          "hash": "f20d393bdcc8a012d6277847e38b429f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shootin' Gallery (USA)",
+          "hash": "b5a1a189601a785bdb2f02a424080412",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

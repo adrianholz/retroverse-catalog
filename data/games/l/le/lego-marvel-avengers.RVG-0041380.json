@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041380",
+  "title": "LEGO Marvel Avengers",
+  "releases": [
+    {
+      "id": "RVR-0042044",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "LEGO Marvel Avengers (Europe) (En,Fr,De,Es,It,Nl,Da,Pl,Ru)",
+          "serial": "BLES-02169",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Marvel Avengers (Japan) (En,Ja)",
+          "serial": "BLJM-61329",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Marvel Avengers (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31550",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

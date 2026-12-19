@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0009194",
+  "title": "Qix Adventure",
+  "year": 1999,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0009410",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Qix Adventure (Europe)",
+          "hash": "95b284df7ba2f862406f747b4ca7c380",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Qix Adventure (Japan)",
+          "hash": "1c3d719f529c1bf57b5b798fc1f3bfe5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Qix Adventure (USA) (Proto)",
+          "hash": "3e62f2ac50ccf89d43a111ab0afe93b6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

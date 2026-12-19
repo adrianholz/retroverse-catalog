@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020006",
+  "title": "Tony Hawk's Underground 2",
+  "releases": [
+    {
+      "id": "RVR-0020257",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Tony Hawk's Underground 2 (Europe) (En,Fr,De)",
+          "serial": "DL-DOL-G2TP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Underground 2 (USA)",
+          "serial": "DL-DOL-G2TE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

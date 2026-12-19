@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022262",
+  "title": "Dragon Wang",
+  "year": 1985,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022513",
+      "system": "sg1000",
+      "year": 1985,
+      "versions": [
+        {
+          "name": "Dragon Wang (Japan)",
+          "hash": "0528eed7e7ae46ec8298098f1a22d18f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Wang (Japan) (Rev 1)",
+          "hash": "64d3cc8117292f6d5af8e1aad95bcb90",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

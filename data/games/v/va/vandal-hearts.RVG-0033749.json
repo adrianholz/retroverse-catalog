@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033749",
+  "title": "Vandal Hearts",
+  "releases": [
+    {
+      "id": "RVR-0034413",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Vandal Hearts (Asia)",
+          "serial": "SCPS-45183",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vandal Hearts (Europe) (En,Fr,De)",
+          "serial": "SLES-00204",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vandal Hearts (USA)",
+          "serial": "SLUS-00447",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

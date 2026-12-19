@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017114",
+  "title": "Texas Hold 'em Poker Pack",
+  "releases": [
+    {
+      "id": "RVR-0017364",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Texas Hold 'em Poker Pack (Europe)",
+          "serial": "ATXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Texas Hold 'em Poker Pack (USA)",
+          "serial": "ATXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

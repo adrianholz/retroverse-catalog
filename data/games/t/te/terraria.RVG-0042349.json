@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042349",
+  "title": "Terraria",
+  "releases": [
+    {
+      "id": "RVR-0043013",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Terraria (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01938",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Terraria (Japan)",
+          "serial": "BLJS-10222",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Terraria (USA) (En,Fr,Es)",
+          "serial": "BLUS-31537",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048398",
+  "title": "R-Type II",
+  "year": 1988,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0049082",
+      "system": "pcengine",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "R-Type II (Japan) (En)",
+          "hash": "9fda7ef8db7fe2799149cb0fbef20c95",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R-Type II (Japan) (En) (V1.1)",
+          "hash": "1b00aea45aa694e0ae58a7d35aede8ad",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

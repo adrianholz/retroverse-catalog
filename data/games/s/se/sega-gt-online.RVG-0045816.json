@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045816",
+  "title": "Sega GT Online",
+  "releases": [
+    {
+      "id": "RVR-0046480",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Sega GT Online (Europe)",
+          "serial": "SE-033",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega GT Online (Japan)",
+          "serial": "SE-033",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega GT Online (USA) (En,Ja)",
+          "serial": "SE-033",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011593",
+  "title": "Pocket Monsters - LeafGreen",
+  "year": 2004,
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0011834",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Pocket Monsters - LeafGreen (Japan)",
+          "hash": "138a71a5be83f3f3d7af3d31916a5fc7",
+          "serial": "BPGJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Monsters - LeafGreen (Japan) (Rev 1)",
+          "hash": "89b9f7d5d4ecdf933981aa6f9f05c53e",
+          "serial": "BPGJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

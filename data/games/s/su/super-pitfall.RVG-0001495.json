@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001495",
+  "title": "Super Pitfall",
+  "year": 1986,
+  "developer": "Micronics",
+  "releases": [
+    {
+      "id": "RVR-0001495",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Super Pitfall (Japan)",
+          "hash": "63cf61ae66f6ccecdcd9eee764483e04",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Pitfall (USA)",
+          "hash": "89af175e32fbd07b70b16ba32b4fab30",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

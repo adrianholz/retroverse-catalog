@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015434",
+  "title": "Monster Trucks DS",
+  "releases": [
+    {
+      "id": "RVR-0015684",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Monster Trucks DS (Europe) (En,Fr,De)",
+          "serial": "AMXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Trucks DS (USA)",
+          "serial": "AMXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

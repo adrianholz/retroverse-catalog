@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0021861",
+  "title": "Sonic Colors",
+  "releases": [
+    {
+      "id": "RVR-0022112",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Sonic Colors (Japan)",
+          "serial": "RVL-SNCJ-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Colors (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "RVL-SNCE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

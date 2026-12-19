@@ -1,0 +1,20 @@
+{
+  "id": "RVG-0000105",
+  "title": "Back to the Future",
+  "year": 1989,
+  "developer": "Beam Software",
+  "releases": [
+    {
+      "id": "RVR-0000105",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Back to the Future (USA)",
+          "hash": "a14e90da461526694c0620ce040eb169",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

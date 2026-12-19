@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041885",
+  "title": "Portal 2",
+  "releases": [
+    {
+      "id": "RVR-0042549",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Portal 2 (Europe, Australia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko,Pl,Ru)",
+          "serial": "BLES-01222",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Portal 2 (Japan)",
+          "serial": "BLJM-60473",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Portal 2 (USA, Asia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko,Pl,Ru)",
+          "serial": "BLAS-50331, BLKS-20269, BLUS-30732",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

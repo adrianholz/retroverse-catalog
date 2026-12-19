@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017156",
+  "title": "Titanic Mystery",
+  "releases": [
+    {
+      "id": "RVR-0017406",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Titanic Mystery (Europe) (En,Fr,De)",
+          "serial": "BTIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Titanic Mystery (Europe) (Fr,Nl)",
+          "serial": "BTIX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Titanic Mystery (USA)",
+          "serial": "BTIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

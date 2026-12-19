@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0023269",
+  "title": "Prime",
+  "releases": [
+    {
+      "id": "RVR-0023626",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Prime (USA) (Proto 1)",
+          "hash": "22ace6418fef46c0b5945a168a6b24f1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prime (USA) (Proto 2)",
+          "hash": "086ac5f604b78d132479ec06acb062ee",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

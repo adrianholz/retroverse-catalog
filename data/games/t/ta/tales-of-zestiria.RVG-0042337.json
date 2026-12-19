@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042337",
+  "title": "Tales of Zestiria",
+  "releases": [
+    {
+      "id": "RVR-0043001",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Tales of Zestiria (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-02152",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of Zestiria (Japan, Korea)",
+          "serial": "BLJS-93020, BLKS-97002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of Zestiria (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-31533",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

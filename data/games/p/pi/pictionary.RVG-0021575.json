@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021575",
+  "title": "Pictionary",
+  "releases": [
+    {
+      "id": "RVR-0021826",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Pictionary (Australia)",
+          "serial": "RVL-STAU-AUS-B1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pictionary (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-STAP-EUR-B1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pictionary (USA) (En,Fr,Es)",
+          "serial": "RVL-STAE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

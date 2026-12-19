@@ -1,0 +1,57 @@
+{
+  "id": "RVG-0004930",
+  "title": "Pitfall - The Mayan Adventure",
+  "year": 1994,
+  "developer": "Activision",
+  "releases": [
+    {
+      "id": "RVR-0004963",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Pitfall - The Mayan Adventure (Europe)",
+          "hash": "6afd4437a7b62528e0fff7a5bda5ef92",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pitfall - The Mayan Adventure (USA)",
+          "hash": "02cae4c360567cd228e4dc951be6cb85",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024654",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Pitfall - The Mayan Adventure (Europe)",
+          "hash": "afb791f94ddec643f4d351530fdf36f0",
+          "serial": "T-130036-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pitfall - The Mayan Adventure (USA)",
+          "hash": "6a80d2d34cdfafd03703b0fe76d10399",
+          "serial": "T-130036-00",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025661",
+      "system": "sega32x",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Pitfall - The Mayan Adventure (USA)",
+          "hash": "e091e542f7ea29ef3daf6022b36e219b",
+          "serial": "T-13001B-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

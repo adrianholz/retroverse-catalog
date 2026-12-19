@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0005613",
+  "title": "The Tick",
+  "year": 1994,
+  "developer": "Software Creations",
+  "releases": [
+    {
+      "id": "RVR-0005654",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Tick, The (USA)",
+          "hash": "e2d1f8e997e1091a4465ba8a76d4357e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024951",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Tick, The (USA)",
+          "hash": "9927d1daf990e0014846d63559642d82",
+          "serial": "T-161026-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

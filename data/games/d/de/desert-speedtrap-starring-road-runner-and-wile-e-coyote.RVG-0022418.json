@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0022418",
+  "title": "Desert Speedtrap Starring Road Runner and Wile E. Coyote",
+  "year": 1993,
+  "developer": "Probe Software",
+  "releases": [
+    {
+      "id": "RVR-0022677",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Desert Speedtrap Starring Road Runner and Wile E. Coyote (Europe, Brazil) (En,Fr,De,Es,It)",
+          "hash": "8fe55ade7b34aa4e42c5f63f4368497f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023426",
+      "system": "gamegear",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Desert Speedtrap Starring Road Runner and Wile E. Coyote (Europe) (En,Fr,De,Es,It)",
+          "hash": "91af8b30e432d8eacf1f4a0670ddf84f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Desert Speedtrap Starring Road Runner and Wile E. Coyote (USA, Brazil) (En)",
+          "hash": "5c6c0fd3d95f74b03d084dded29c6bcb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

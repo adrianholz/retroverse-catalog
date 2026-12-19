@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042171",
+  "title": "SingStar ABBA",
+  "releases": [
+    {
+      "id": "RVR-0042835",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "SingStar ABBA (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "BCES-00381",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar ABBA (Spain) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "BCES-00423",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar ABBA (USA) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "BCUS-98192",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

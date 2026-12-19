@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016280",
+  "title": "Puzzle City",
+  "releases": [
+    {
+      "id": "RVR-0016530",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Puzzle City (Germany)",
+          "serial": "CCCD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puzzle City (USA)",
+          "serial": "CCCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

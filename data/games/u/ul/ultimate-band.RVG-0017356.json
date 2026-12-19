@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017356",
+  "title": "Ultimate Band",
+  "releases": [
+    {
+      "id": "RVR-0017607",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Ultimate Band (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CUBP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Band (USA) (En,Fr,Es)",
+          "serial": "CUBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "RVG-0022308",
+  "title": "Zaxxon",
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022561",
+      "system": "sg1000",
+      "versions": [
+        {
+          "name": "Zaxxon (Japan)",
+          "hash": "52bbf5336c190610a0fb1ab0bdaca455",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050393",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Zaxxon (USA)",
+          "hash": "eea0da9b987d661264cce69a7c13c3bd",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050521",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Zaxxon (USA)",
+          "hash": "9fee054e7d4ba2392f4ba0cb73fc99a5",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053291",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Zaxxon (USA, Europe)",
+          "hash": "7c677f80c4ee957559d7abebd8ee1be1",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053463",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Zaxxon (USA, Europe)",
+          "hash": "4c5c490b225748cc6777afe3af0d74cb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

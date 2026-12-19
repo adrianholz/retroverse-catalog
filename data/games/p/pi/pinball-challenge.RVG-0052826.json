@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0052826",
+  "title": "Pinball Challenge",
+  "year": 1978,
+  "developer": "Fairlight",
+  "releases": [
+    {
+      "id": "RVR-0053717",
+      "system": "channelf",
+      "year": 1978,
+      "versions": [
+        {
+          "name": "Pinball Challenge (USA)",
+          "hash": "e90339b7068c6227d54f3c0ca637e017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pinball Challenge (USA) (Alt)",
+          "hash": "5cbcda1c44f0dad02b0dfe209b6325d5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

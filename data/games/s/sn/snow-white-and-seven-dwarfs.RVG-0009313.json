@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009313",
+  "title": "Snow White and the Seven Dwarfs",
+  "year": 2001,
+  "developer": "Disney Interactive",
+  "releases": [
+    {
+      "id": "RVR-0009532",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Snow White and the Seven Dwarfs (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)",
+          "hash": "6156e8789ce8126c299892f34d2c9805",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Snow White and the Seven Dwarfs (USA)",
+          "hash": "0c1c350ce431ace4328c0e935fa2f41b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

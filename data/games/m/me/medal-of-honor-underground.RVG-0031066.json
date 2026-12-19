@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031066",
+  "title": "Medal of Honor - Underground",
+  "releases": [
+    {
+      "id": "RVR-0031730",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Medal of Honor - Underground (Europe)",
+          "serial": "SLES-03124",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Underground (Germany)",
+          "serial": "SLES-03126",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Underground (USA)",
+          "serial": "SLUS-01270, SLUS-01270GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

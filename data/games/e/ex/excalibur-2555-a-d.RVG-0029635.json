@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0029635",
+  "title": "Excalibur 2555 A.D.",
+  "releases": [
+    {
+      "id": "RVR-0030299",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Excalibur 2555 A.D. (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-00478",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Excalibur 2555 A.D. (Europe) (En,Fr,De,Es) (Rev 1)",
+          "serial": "SLES-00478",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Excalibur 2555 A.D. (Italy)",
+          "serial": "SLES-00693",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Excalibur 2555 A.D. (USA)",
+          "serial": "SLUS-00541",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

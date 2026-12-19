@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033399",
+  "title": "Tennis Arena",
+  "releases": [
+    {
+      "id": "RVR-0034063",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tennis Arena (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-00935",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tennis Arena (Japan)",
+          "serial": "SLPS-01303",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tennis Arena (USA)",
+          "serial": "SLUS-00596",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

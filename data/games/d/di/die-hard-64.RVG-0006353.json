@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0006353",
+  "title": "Die Hard 64",
+  "developer": "Bits Studios",
+  "releases": [
+    {
+      "id": "RVR-0006399",
+      "system": "n64",
+      "versions": [
+        {
+          "name": "Die Hard 64 (USA) (Proto) (Level 1)",
+          "hash": "820929ebbe6fd332ac1720f94b745a8b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Die Hard 64 (USA) (Proto) (Level 2)",
+          "hash": "3d1e03b097f2124f8f713013d8219291",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Die Hard 64 (USA) (Proto) (Level 3)",
+          "hash": "1b28c4ca21648d318bc6dd3ef27bb1fa",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

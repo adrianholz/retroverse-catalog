@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013868",
+  "title": "Final Fantasy Crystal Chronicles - Echoes of Time",
+  "releases": [
+    {
+      "id": "RVR-0014118",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Final Fantasy Crystal Chronicles - Echoes of Time (Europe) (En,Fr,De,Es)",
+          "serial": "CFIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy Crystal Chronicles - Echoes of Time (Japan)",
+          "serial": "CFIJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy Crystal Chronicles - Echoes of Time (USA) (En,Fr,Es)",
+          "serial": "CFIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

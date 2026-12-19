@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023489",
+  "title": "Arrow Flash",
+  "developer": "Renovation Products",
+  "releases": [
+    {
+      "id": "RVR-0023914",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Arrow Flash (Japan, Europe) (En)",
+          "hash": "cc6c03def1e6ca137ee4814d4920fa7d",
+          "serial": "00004039-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Arrow Flash (USA)",
+          "hash": "7f8f0a581158a00b6799204c9afe646b",
+          "serial": "00004039-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

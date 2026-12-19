@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0029333",
+  "title": "Driver 2",
+  "releases": [
+    {
+      "id": "RVR-0029997",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Driver 2 (USA) (Disc 1)",
+          "serial": "SLUS-01161",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Driver 2 (USA) (Disc 1) (Rev 1)",
+          "serial": "SLUS-01161GH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Driver 2 (USA) (Disc 2)",
+          "serial": "SLUS-01318",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Driver 2 (USA) (Disc 2) (Rev 1)",
+          "serial": "SLUS-01318, SLUS-01318GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

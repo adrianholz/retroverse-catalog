@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035908",
+  "title": "Ghost Vibration",
+  "releases": [
+    {
+      "id": "RVR-0036572",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Ghost Vibration (Europe)",
+          "serial": "SLES-51433",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghost Vibration (Japan)",
+          "serial": "SLPS-25131",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghost Vibration (Korea)",
+          "serial": "SLPM-67526",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

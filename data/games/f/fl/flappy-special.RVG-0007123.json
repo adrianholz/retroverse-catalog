@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007123",
+  "title": "Flappy Special",
+  "year": 1990,
+  "developer": "DB Soft",
+  "releases": [
+    {
+      "id": "RVR-0007221",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Flappy Special (Japan) (En)",
+          "hash": "c27ebebee5a53fe6eb857747c0556111",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flappy Special (USA) (Proto)",
+          "hash": "1695655af0d4320bc657cc5d3b26f4c3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003874",
+  "title": "Chaos Drop",
+  "releases": [
+    {
+      "id": "RVR-0003894",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Chaos Drop (Europe) (Proto 1)",
+          "hash": "1c9dd9a6b842312943e1c6ab8d45e2f0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chaos Drop (Europe) (Proto 2)",
+          "hash": "e3fcaa4b80896df20d85aa3f0c019c8a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chaos Drop (Europe) (Proto 3)",
+          "hash": "2542dbf54628b5d66d2db579e90fac58",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

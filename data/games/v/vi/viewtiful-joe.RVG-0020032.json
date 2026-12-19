@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020032",
+  "title": "Viewtiful Joe",
+  "releases": [
+    {
+      "id": "RVR-0020283",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Viewtiful Joe (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GVJP-EUR, DL-DOL-GVJP-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Viewtiful Joe (Japan)",
+          "serial": "DL-DOL-GVJJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Viewtiful Joe (USA)",
+          "serial": "DL-DOL-GVJE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

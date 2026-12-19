@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011266",
+  "title": "Magical Quest 2 Starring Mickey & Minnie",
+  "year": 2003,
+  "developer": "Klein Computer Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0011505",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Magical Quest 2 Starring Mickey & Minnie (Europe) (En,Fr,De)",
+          "hash": "9a56bc96339193e7c198c20d2ca11afe",
+          "serial": "AQMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magical Quest 2 Starring Mickey & Minnie (USA) (En,Fr,De)",
+          "hash": "9397ee8e46cd0357d49af1cff6fd97b3",
+          "serial": "AQME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

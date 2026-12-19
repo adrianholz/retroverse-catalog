@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0006588",
+  "title": "Pilotwings 64",
+  "year": 1996,
+  "developer": "Nintendo EAD / Nintendo R&D3 / Paradigm Simulation",
+  "releases": [
+    {
+      "id": "RVR-0006634",
+      "system": "n64",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Pilotwings 64 (Europe) (En,Fr,De)",
+          "hash": "3fcd4969f9a080bd2bcb913ec5d7a3bd",
+          "serial": "NPWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pilotwings 64 (Japan)",
+          "hash": "e8e6ec0692009009f5dca6827b21f59a",
+          "serial": "NPWJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pilotwings 64 (USA)",
+          "hash": "8b346182730ceaffe5e2ccf6d223c5ef",
+          "serial": "NPWE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pilotwings 64 (USA) (LodgeNet)",
+          "hash": "84ff2eb492778fdc3b734ad18bab38c6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

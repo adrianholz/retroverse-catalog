@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017385",
+  "title": "The Urbz - Sims in the City",
+  "releases": [
+    {
+      "id": "RVR-0017636",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Urbz, The - Sims in the City (Europe) (En,Fr,De,Es,It)",
+          "serial": "ASIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Urbz, The - Sims in the City (Japan)",
+          "serial": "ASIJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Urbz, The - Sims in the City (USA)",
+          "serial": "ASIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

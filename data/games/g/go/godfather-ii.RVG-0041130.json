@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041130",
+  "title": "The Godfather II",
+  "releases": [
+    {
+      "id": "RVR-0041794",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Godfather II, The (Europe) (En,Es,Nl,Pl,Ru,Cs)",
+          "serial": "BLES-00477",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Godfather II, The (Europe) (Fr,De,It)",
+          "serial": "BLES-00478",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Godfather II, The (Japan)",
+          "serial": "BLJM-60217",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Godfather II, The (USA, Canada) (En,Fr,Es)",
+          "serial": "BLUS-30261, BLUS-30261F",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

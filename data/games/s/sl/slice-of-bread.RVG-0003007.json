@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003007",
+  "title": "Slice of Bread",
+  "releases": [
+    {
+      "id": "RVR-0003007",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Slice of Bread (World) (Proto 1) (Aftermarket) (Unl)",
+          "hash": "3622401df64a5b16984884e56a21961b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Slice of Bread (World) (Proto 2) (Aftermarket) (Unl)",
+          "hash": "36ebe675b6d09e07bd501bb789aacbd3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

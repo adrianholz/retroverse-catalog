@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002440",
+  "title": "Interstellar Slipstream",
+  "releases": [
+    {
+      "id": "RVR-0002440",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Interstellar Slipstream (World) (Proto 1) (Aftermarket) (Unl)",
+          "hash": "dff86ad2bb1b2297574067671b2b7513",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Interstellar Slipstream (World) (Proto 2) (Aftermarket) (Unl)",
+          "hash": "811b7530530ee08f503fdbdb68886bbb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

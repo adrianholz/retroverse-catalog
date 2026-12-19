@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006583",
+  "title": "Paperboy",
+  "year": 1999,
+  "developer": "High Voltage Software",
+  "releases": [
+    {
+      "id": "RVR-0006629",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Paperboy (Europe)",
+          "hash": "b7f2eb7989c9c00096655d087d72ec51",
+          "serial": "NYPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Paperboy (USA)",
+          "hash": "c4cbcb54b010a5a71fe5caa391e5c25f",
+          "serial": "NYPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

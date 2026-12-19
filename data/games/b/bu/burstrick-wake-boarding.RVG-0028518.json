@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028518",
+  "title": "BursTrick - Wake Boarding!!",
+  "releases": [
+    {
+      "id": "RVR-0029182",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "BursTrick - Wake Boarding!! (Europe) (En,Fr,De)",
+          "serial": "SLES-03338",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BursTrick - Wake Boarding!! (Japan)",
+          "serial": "SLPS-02792",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BursTrick - Wake Boarding!! (USA)",
+          "serial": "SLUS-01317",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

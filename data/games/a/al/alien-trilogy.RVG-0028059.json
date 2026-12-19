@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028059",
+  "title": "Alien Trilogy",
+  "releases": [
+    {
+      "id": "RVR-0028723",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Alien Trilogy (Europe) (En,Fr,Es,It)",
+          "serial": "SLES-00101",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien Trilogy (Germany)",
+          "serial": "SLES-00246",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien Trilogy (Japan)",
+          "serial": "SLPS-00332",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien Trilogy (USA)",
+          "serial": "SLUS-00007",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

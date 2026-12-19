@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006339",
+  "title": "Cruis'n World",
+  "year": 1998,
+  "developer": "Eurocom Entertainment Software",
+  "releases": [
+    {
+      "id": "RVR-0006385",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Cruis'n World (Europe)",
+          "hash": "af950a1b6c460d7fc3e78375d35047ef",
+          "serial": "NCWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cruis'n World (Europe) (Rev 1)",
+          "hash": "20db5e4ddb0cd5b04c4bf09cdc95592f",
+          "serial": "NCWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cruis'n World (USA)",
+          "hash": "aada4cbd938e58a447b399a1d46f03e6",
+          "serial": "NCWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

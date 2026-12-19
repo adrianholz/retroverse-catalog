@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0021532",
+  "title": "PES 2010 - Pro Evolution Soccer",
+  "releases": [
+    {
+      "id": "RVR-0021783",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "PES 2010 - Pro Evolution Soccer (Europe) (En,Nl,Sv,Ru,El)",
+          "serial": "RVL-SUXP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2010 - Pro Evolution Soccer (Europe) (Es,It,Pt)",
+          "serial": "RVL-SUXY-EUT-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2010 - Pro Evolution Soccer (Europe) (Fr,De)",
+          "serial": "RVL-SUXX-EUU-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2010 - Pro Evolution Soccer (USA) (En,Fr,Es,Pt)",
+          "serial": "RVL-SUXE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

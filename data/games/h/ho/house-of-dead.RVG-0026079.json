@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0026079",
+  "title": "The House of the Dead",
+  "releases": [
+    {
+      "id": "RVR-0026743",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "House of the Dead, The (Europe)",
+          "serial": "MK81307-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "House of the Dead, The (Japan)",
+          "serial": "GS-9173",
+          "source": "libretro-database"
+        },
+        {
+          "name": "House of the Dead, The (Japan) (Rev A)",
+          "serial": "GS-9207",
+          "source": "libretro-database"
+        },
+        {
+          "name": "House of the Dead, The (USA)",
+          "serial": "81802",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

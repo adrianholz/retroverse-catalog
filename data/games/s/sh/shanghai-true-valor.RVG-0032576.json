@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032576",
+  "title": "Shanghai - True Valor",
+  "releases": [
+    {
+      "id": "RVR-0033240",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Shanghai - True Valor (Europe)",
+          "serial": "SLES-01618",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shanghai - True Valor (USA)",
+          "serial": "SLUS-00795",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

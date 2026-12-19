@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0004859",
+  "title": "PGA European Tour",
+  "year": 1996,
+  "releases": [
+    {
+      "id": "RVR-0004890",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "PGA European Tour (Europe)",
+          "hash": "ab689e7f367c039d8a0655611bbddb8b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PGA European Tour (USA)",
+          "hash": "f517ca4cffba9e977b243b06434c7972",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

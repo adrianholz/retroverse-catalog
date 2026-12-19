@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0020313",
+  "title": "Bratz - Girlz Really Rock",
+  "releases": [
+    {
+      "id": "RVR-0020564",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Bratz - Girlz Really Rock (Europe) (De,Es,It)",
+          "serial": "RVL-RRLY-EUU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - Girlz Really Rock (Europe) (En,Sv)",
+          "serial": "RVL-RRLP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - Girlz Really Rock (Europe) (Fr,Nl)",
+          "serial": "RVL-RRLX-FAH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - Girlz Really Rock (Scandinavia) (No,Da)",
+          "serial": "RVL-RRLZ-SCN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - Girlz Really Rock (USA) (En,Fr)",
+          "serial": "RVL-RRLE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

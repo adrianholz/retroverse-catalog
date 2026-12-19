@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025897",
+  "title": "FIFA 97",
+  "releases": [
+    {
+      "id": "RVR-0026561",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "FIFA 97 (Europe) (En,Fr,De,Es,It,Sv)",
+          "serial": "T-5017H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 97 (France) (En,Fr,De,Es,It,Sv)",
+          "serial": "T-5017H-09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 97 (Germany) (En,Fr,De,Es,It,Sv)",
+          "serial": "T-5017H-18",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

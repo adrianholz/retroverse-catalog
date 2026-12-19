@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010282",
+  "title": "3 Games in One! - Super Breakout + Millipede + Lunar Lander",
+  "year": 2005,
+  "developer": "Gravity-i",
+  "releases": [
+    {
+      "id": "RVR-0010504",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "3 Games in One! - Super Breakout + Millipede + Lunar Lander (Europe) (En,Fr,De,Es,It)",
+          "hash": "426846f424d7463a86f637fdb1765080",
+          "serial": "B62P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "3 Games in One! - Super Breakout + Millipede + Lunar Lander (USA)",
+          "hash": "1739ddafb47c12da4709e9529c103d68",
+          "serial": "B62E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

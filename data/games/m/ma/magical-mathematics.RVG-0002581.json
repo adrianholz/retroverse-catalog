@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002581",
+  "title": "Magical Mathematics",
+  "releases": [
+    {
+      "id": "RVR-0002581",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Magical Mathematics (Asia) (En) (PAL) (Unl)",
+          "hash": "6df03fe6fa1dd296008d8ce9dad47f94",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magical Mathematics (Taiwan) (En) (NTSC) (Unl)",
+          "hash": "cf587864e8a788689ae9f8e44a214a68",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033408",
+  "title": "Test Drive 4",
+  "releases": [
+    {
+      "id": "RVR-0034072",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Test Drive 4 (Europe) (En,Fr,De,It)",
+          "serial": "SLES-00948",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Test Drive 4 (Japan)",
+          "serial": "SLPS-01288",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Test Drive 4 (USA)",
+          "serial": "SLUS-00487",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

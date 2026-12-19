@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035634",
+  "title": "Fight Night Round 3",
+  "releases": [
+    {
+      "id": "RVR-0036298",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Fight Night Round 3 (Europe, Australia) (En,Fr)",
+          "serial": "SLES-53982",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fight Night Round 3 (Korea)",
+          "serial": "SLKA-25373",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fight Night Round 3 (USA)",
+          "serial": "SLUS-21383",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

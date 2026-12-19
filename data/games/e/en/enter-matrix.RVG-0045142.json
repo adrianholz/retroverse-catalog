@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0045142",
+  "title": "Enter the Matrix",
+  "releases": [
+    {
+      "id": "RVR-0045806",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Enter the Matrix (Europe) (En,Fr,De,Es,It)",
+          "serial": "IG-034",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Enter the Matrix (Japan)",
+          "serial": "IG-034",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Enter the Matrix (Korea) (En,Zh,Ko)",
+          "serial": "IG-034",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Enter the Matrix (USA)",
+          "serial": "IG-034",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Enter the Matrix (USA) (Rev 1)",
+          "serial": "IG-034",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

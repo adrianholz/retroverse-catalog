@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0050171",
+  "title": "Virtual VCS",
+  "developer": "Temporary Sanity Designs",
+  "releases": [
+    {
+      "id": "RVR-0050961",
+      "system": "jaguar",
+      "versions": [
+        {
+          "name": "Virtual VCS (USA) (Proto)",
+          "hash": "56049459c330c7557254747065377b10",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtual VCS (USA) (Proto)",
+          "hash": "6035c923581671588d37e1fd30ba187c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

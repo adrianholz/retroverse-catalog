@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0005860",
+  "title": "BLT",
+  "releases": [
+    {
+      "id": "RVR-0005906",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "BLT (World) (Aftermarket) (Unl)",
+          "hash": "51f3c9d06a3ccdd683c953bf57b0d6b9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BLT (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "4839bd9545086a33fe81cfb18b52db2d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BLT (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "3e22aa87899dedfa1d34ba5805999bf6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

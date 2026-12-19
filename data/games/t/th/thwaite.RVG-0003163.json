@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0003163",
+  "title": "Thwaite",
+  "releases": [
+    {
+      "id": "RVR-0003163",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Thwaite (World) (Proto 1) (NESDev 2011) (Aftermarket) (Unl)",
+          "hash": "a978dad4d7a2a16e89b9718a8dc9bfab",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thwaite (World) (Proto 2) (Aftermarket) (Unl)",
+          "hash": "5ed9e181919c0a95389076e69458fe6d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thwaite (World) (Proto 3) (Aftermarket) (Unl)",
+          "hash": "a6adedb98e157b5dd7ff6fb35036b6db",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thwaite (World) (Proto 4) (Aftermarket) (Unl)",
+          "hash": "bd83bb09e87024175db1a00ebbf8e8dd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

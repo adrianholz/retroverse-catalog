@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0024374",
+  "title": "Ultracore",
+  "developer": "Digital Illusions",
+  "releases": [
+    {
+      "id": "RVR-0025001",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Ultracore (Europe) (Strictly Limited Games)",
+          "hash": "d3d42b4291066b9aadd4a363fc324235",
+          "serial": "T-SNAKE-MOD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultracore (Japan) (En) (Columbus Circle)",
+          "hash": "42781a2d30441e259cec4b4a4ee10097",
+          "serial": "T-SNAKE-MOD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultracore (USA) (Strictly Limited Games)",
+          "hash": "fa1039ffa11bbe351ec33f6f8453bfd5",
+          "serial": "T-SNAKE-MOD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultracore (USA, Europe) (Switch, PS Vita)",
+          "hash": "9cfa000f071866f439c7acdcf0149fea",
+          "serial": "T-113066",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

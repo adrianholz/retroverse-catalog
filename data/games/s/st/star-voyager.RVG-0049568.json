@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049568",
+  "title": "Star Voyager",
+  "developer": "Imagic",
+  "releases": [
+    {
+      "id": "RVR-0050275",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Star Voyager (USA)",
+          "hash": "813985a940aa739cc28df19e0edd4722",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Voyager (World)",
+          "hash": "0aceb7c3bd13fe048b77a1928ed4267d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

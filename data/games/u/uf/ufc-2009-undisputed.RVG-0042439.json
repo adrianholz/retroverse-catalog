@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042439",
+  "title": "UFC 2009 Undisputed",
+  "releases": [
+    {
+      "id": "RVR-0043103",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "UFC 2009 Undisputed (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00539",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UFC 2009 Undisputed (Japan)",
+          "serial": "BLJM-60164",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UFC 2009 Undisputed (USA, Asia) (En,Fr)",
+          "serial": "BLAS-50113, BLUS-30299",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

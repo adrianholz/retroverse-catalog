@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019651",
+  "title": "Mario Superstar Baseball",
+  "releases": [
+    {
+      "id": "RVR-0019902",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Mario Superstar Baseball (Europe)",
+          "serial": "DL-DOL-GYQP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Superstar Baseball (USA)",
+          "serial": "DL-DOL-GYQE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

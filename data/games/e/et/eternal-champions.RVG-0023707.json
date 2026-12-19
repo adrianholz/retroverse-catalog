@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0023707",
+  "title": "Eternal Champions",
+  "year": 1993,
+  "releases": [
+    {
+      "id": "RVR-0024184",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Eternal Champions (Europe)",
+          "hash": "c8e1cd8e715e92f19f91e073ca9ffae1",
+          "serial": "MK-1145-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eternal Champions (Japan, Korea) (En)",
+          "hash": "9f72a583823d839d6e2d68a8d418fc5f",
+          "serial": "G-4114-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eternal Champions (USA)",
+          "hash": "bde8b2396241aa27463ca875e604b8d3",
+          "serial": "MK-1145-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

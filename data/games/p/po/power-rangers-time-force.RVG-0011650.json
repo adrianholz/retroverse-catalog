@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011650",
+  "title": "Power Rangers - Time Force",
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0011892",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Power Rangers - Time Force (Germany)",
+          "hash": "f29fe8cae0acb618d7c48fb5e292b367",
+          "serial": "APRD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Rangers - Time Force (USA, Europe)",
+          "hash": "21b6d4d9631896145f94b869de43f543",
+          "serial": "APRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

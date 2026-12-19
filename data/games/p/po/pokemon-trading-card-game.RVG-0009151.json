@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0009151",
+  "title": "Pokemon Trading Card Game",
+  "year": 2000,
+  "developer": "Hudson",
+  "releases": [
+    {
+      "id": "RVR-0009366",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Pokemon Trading Card Game (Europe) (En,Es,It) (Rev 1) (SGB Enhanced) (GB Compatible)",
+          "hash": "e8e8c096bebc6b6412fa810422ffd872",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Trading Card Game (Europe) (En,Es,It) (SGB Enhanced) (GB Compatible)",
+          "hash": "7eb08ef6d67164251eeeabf537fedccb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Trading Card Game (Europe) (En,Fr,De) (Rev 1) (SGB Enhanced) (GB Compatible)",
+          "hash": "93dbee715a523e2081a17c44d7a16459",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Trading Card Game (Europe) (En,Fr,De) (SGB Enhanced) (GB Compatible)",
+          "hash": "4572f09b61a36e94762ff60cbe182834",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Trading Card Game (USA, Australia) (SGB Enhanced) (GB Compatible)",
+          "hash": "219b2cc64e5a052003015d4bd4c622cd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0047879",
+  "title": "Turok",
+  "releases": [
+    {
+      "id": "RVR-0048543",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Turok (Europe) (Es,It)",
+          "serial": "BV-2003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turok (Europe) (Fr,De)",
+          "serial": "BV-2003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turok (Japan)",
+          "serial": "BV-2003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turok (USA, Europe)",
+          "serial": "BV-2003",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

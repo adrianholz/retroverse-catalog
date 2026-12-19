@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005037",
+  "title": "Rock 'N' Roll Racing",
+  "year": 1993,
+  "developer": "Silicon & Synapse",
+  "releases": [
+    {
+      "id": "RVR-0005072",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Rock 'N' Roll Racing (Europe)",
+          "hash": "ea99d9924329380fe4a0d523caf9d2e2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rock N' Roll Racing (Japan)",
+          "hash": "c8b23ec6e96472ee45828efbf287c903",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rock N' Roll Racing (USA)",
+          "hash": "1978359063c02ad2badd3c0e993aca14",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

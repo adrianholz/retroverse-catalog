@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0049715",
+  "title": "A.E.",
+  "year": 1984,
+  "developer": "Programmers-3",
+  "releases": [
+    {
+      "id": "RVR-0050425",
+      "system": "atari5200",
+      "year": 1984,
+      "versions": [
+        {
+          "name": "A.E. (USA) (Proto 1)",
+          "hash": "a47fcb4eedab9418ea098bb431a407aa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "A.E. (USA) (Proto 2) (1984-01-04)",
+          "hash": "27cda287fe48a970b5093d6961f154b2",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053132",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "A.E. (USA) (Proto)",
+          "hash": "087e65a78ad4ff1dbd302164222589eb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

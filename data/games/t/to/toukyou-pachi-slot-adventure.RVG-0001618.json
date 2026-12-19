@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001618",
+  "title": "Toukyou Pachi-Slot Adventure",
+  "year": 1991,
+  "developer": "C-Dream",
+  "releases": [
+    {
+      "id": "RVR-0001618",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Toukyou Pachi-Slot Adventure (Japan)",
+          "hash": "8686539ba82cb9f5b7824b95282d32c6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toukyou Pachi-Slot Adventure (Japan) (Rev 1)",
+          "hash": "ca2251ea6900d17a54e91871c93f09da",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

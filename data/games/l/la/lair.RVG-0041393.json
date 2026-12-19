@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041393",
+  "title": "Lair",
+  "releases": [
+    {
+      "id": "RVR-0042057",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Lair (Asia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko)",
+          "serial": "BCAS-20014, BCKS-10011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lair (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko)",
+          "serial": "BCES-00004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lair (USA)",
+          "serial": "BCUS-98112",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

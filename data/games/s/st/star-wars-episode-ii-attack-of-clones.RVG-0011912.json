@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011912",
+  "title": "Star Wars - Episode II - Attack of the Clones",
+  "year": 2002,
+  "developer": "David A. Palmer Productions",
+  "releases": [
+    {
+      "id": "RVR-0012160",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Star Wars - Episode II - Attack of the Clones (Europe) (En,Fr,De,Es,It)",
+          "hash": "61aa3eabb062688c15ce723546dfc0e8",
+          "serial": "AS2X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Episode II - Attack of the Clones (USA)",
+          "hash": "f0d3e68e554e44d1df20a16359f13f5f",
+          "serial": "AS2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

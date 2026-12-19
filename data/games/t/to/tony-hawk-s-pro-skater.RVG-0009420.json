@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0009420",
+  "title": "Tony Hawk's Pro Skater",
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0009641",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Tony Hawk's Pro Skater (Japan) (Proto)",
+          "hash": "a26cfbd01895b12ad64b7191a607fc11",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater (USA, Europe)",
+          "hash": "75be6e3561908e705d9e790b34eddb4d",
+          "serial": "BTFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

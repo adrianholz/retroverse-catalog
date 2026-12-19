@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0023005",
+  "title": "Snail II",
+  "releases": [
+    {
+      "id": "RVR-0023281",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Snail II (World) (Auto Demo) (NTSC) (Aftermarket) (Unl)",
+          "hash": "5c60c0c536a409d604e9bd8575626961",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Snail II (World) (Auto Demo) (PAL) (Aftermarket) (Unl)",
+          "hash": "c95a5a3ee1ada92f8dca76765e13b9a6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

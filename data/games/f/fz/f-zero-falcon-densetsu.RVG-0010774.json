@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010774",
+  "title": "F-Zero - Falcon Densetsu",
+  "year": 2003,
+  "developer": "Suzak",
+  "releases": [
+    {
+      "id": "RVR-0011007",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "F-Zero - Falcon Densetsu (Japan)",
+          "hash": "9175a1771a550ed2237de4231aebc1f1",
+          "serial": "BFZJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-Zero - Falcon Densetsu (Japan) (Virtual Console)",
+          "hash": "b89053aa50d8eb4b869e7dfec83a3043",
+          "serial": "BFZJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

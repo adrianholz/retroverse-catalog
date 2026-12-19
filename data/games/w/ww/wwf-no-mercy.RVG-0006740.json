@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0006740",
+  "title": "WWF No Mercy",
+  "year": 2000,
+  "developer": "AKI Corporation",
+  "releases": [
+    {
+      "id": "RVR-0006787",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "WWF No Mercy (Europe)",
+          "hash": "d94a8f78178473d4ba4bed62fa8e2e66",
+          "serial": "NW4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF No Mercy (Europe) (Rev 1)",
+          "hash": "400a14f132d993f5544f8b008ec136fa",
+          "serial": "NW4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF No Mercy (USA)",
+          "hash": "04c492be7f89fc6f425238bd67629544",
+          "serial": "NW4E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF No Mercy (USA) (Rev 1)",
+          "hash": "66b8ec24557a50514a814f15429bd559",
+          "serial": "NW4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

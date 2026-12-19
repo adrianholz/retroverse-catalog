@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0043758",
+  "title": "Metal Gear Solid - Peace Walker",
+  "releases": [
+    {
+      "id": "RVR-0044422",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Metal Gear Solid - Peace Walker (Asia) (En,Fr,Es)",
+          "serial": "ULAS-42220",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Solid - Peace Walker (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "ULES-01372",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Solid - Peace Walker (Japan) (v1.03)",
+          "serial": "ULJM-08038",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Solid - Peace Walker (Japan, Asia) (v1.02)",
+          "serial": "ULAS-42218, ULJM-05630, ULJM-08038, ULKS-46239",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Solid - Peace Walker (USA) (En,Fr,Es) (v1.01)",
+          "serial": "UCUS-98919, ULUS-10509, ULUS-10509GH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Solid - Peace Walker (USA) (En,Fr,Es) (v2.00)",
+          "serial": "ULUS-10509",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

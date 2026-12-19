@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026636",
+  "title": "SimCity 2000",
+  "releases": [
+    {
+      "id": "RVR-0027300",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "SimCity 2000 (Europe)",
+          "serial": "MK81580-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimCity 2000 (Japan) (Rev A)",
+          "serial": "GS-9027",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimCity 2000 (USA)",
+          "serial": "T-12601H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

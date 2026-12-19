@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0010080",
+  "title": "Super Donkey Kong 5",
+  "releases": [
+    {
+      "id": "RVR-0010302",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Super Donkey Kong 5 (Taiwan) (En) (Rumble Version) (Unl)",
+          "hash": "75e614f3741f6c5ca34efc52a2b35ed5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Donkey Kong 5 (Taiwan) (En) (Rumble Version) (Unl) (Alt)",
+          "hash": "dcc4505e35d2d4780a56d39c8d268e1c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

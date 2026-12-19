@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0010673",
+  "title": "Donkey Kong Country 3",
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0010903",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Donkey Kong Country 3 (Europe) (En,Fr,De,Es,It)",
+          "hash": "d7f41d490bcb72f0711b070de85a8c8b",
+          "serial": "BDQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong Country 3 (USA)",
+          "hash": "f577a97d679e669f8063910eb060e864",
+          "serial": "BDQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

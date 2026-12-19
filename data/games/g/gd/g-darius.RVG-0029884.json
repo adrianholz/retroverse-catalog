@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029884",
+  "title": "G Darius",
+  "releases": [
+    {
+      "id": "RVR-0030548",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "G Darius (Japan, Asia)",
+          "serial": "SCPS-45202, SLPM-86453, SLPS-01348",
+          "source": "libretro-database"
+        },
+        {
+          "name": "G. Darius (Europe)",
+          "serial": "SLES-01314",
+          "source": "libretro-database"
+        },
+        {
+          "name": "G. Darius (USA)",
+          "serial": "SLUS-00690",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

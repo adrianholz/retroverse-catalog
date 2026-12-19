@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0031064",
+  "title": "Medal of Honor",
+  "releases": [
+    {
+      "id": "RVR-0031728",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Medal of Honor (Europe)",
+          "serial": "SLES-02470",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor (France)",
+          "serial": "SLES-02471",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor (Germany)",
+          "serial": "SLES-02472",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor (USA)",
+          "serial": "SLUS-00974, SLUS-00974CE, SLUS-00974GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

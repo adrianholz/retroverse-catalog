@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010330",
+  "title": "Animal Snap - Rescue Them 2 by 2",
+  "year": 2003,
+  "developer": "Awesome Developments",
+  "releases": [
+    {
+      "id": "RVR-0010553",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Animal Snap - Rescue Them 2 by 2 (Europe)",
+          "hash": "59efe4673056b6385379b83883b30e47",
+          "serial": "AAQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Animal Snap - Rescue Them 2 by 2 (USA)",
+          "hash": "8a65cc927274981d1b431bc005fe185d",
+          "serial": "AAQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

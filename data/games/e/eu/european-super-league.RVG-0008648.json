@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0008648",
+  "title": "European Super League",
+  "year": 2001,
+  "developer": "Aqua Pacific",
+  "releases": [
+    {
+      "id": "RVR-0008851",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "European Super League (Europe) (En,Fr,De,Es,It)",
+          "hash": "0c80cbbae8650152fba0278350bd0bd4",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0010999",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "European Super League (Europe) (En,Fr,De,Es,It)",
+          "hash": "a0b6c2fd85ba0fcde92a15daf7aaceab",
+          "serial": "AELP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

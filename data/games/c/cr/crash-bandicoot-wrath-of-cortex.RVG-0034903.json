@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0034903",
+  "title": "Crash Bandicoot - The Wrath of Cortex",
+  "releases": [
+    {
+      "id": "RVR-0035567",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Crash Bandicoot - The Wrath of Cortex (Europe) (En,Fr,De,Es,It,Nl) (v1.03)",
+          "serial": "SLES-50386",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash Bandicoot - The Wrath of Cortex (Europe) (En,Fr,De,Es,It,Nl) (v2.01)",
+          "serial": "SLES-50386-P, SLES-50386-P2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash Bandicoot - The Wrath of Cortex (USA) (v1.00)",
+          "serial": "SLUS-20238",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash Bandicoot - The Wrath of Cortex (USA) (v1.01)",
+          "serial": "SLUS-20238GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

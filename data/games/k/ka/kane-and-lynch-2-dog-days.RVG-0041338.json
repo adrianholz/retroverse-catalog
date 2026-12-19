@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041338",
+  "title": "Kane & Lynch 2 - Dog Days",
+  "releases": [
+    {
+      "id": "RVR-0042002",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Kane & Lynch 2 - Dog Days (Europe) (En,Fr,Es,It)",
+          "serial": "BLES-00604",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kane & Lynch 2 - Dog Days (Germany) (En,De)",
+          "serial": "BLES-00947",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kane & Lynch 2 - Dog Days (Japan)",
+          "serial": "BLJM-60252",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kane & Lynch 2 - Dog Days (USA) (En,Fr,Es)",
+          "serial": "BLUS-30383",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

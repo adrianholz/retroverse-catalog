@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0026559",
+  "title": "Sega Rally Championship",
+  "releases": [
+    {
+      "id": "RVR-0027223",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Sega Rally Championship (Europe) (Made in USA)",
+          "serial": "MK81207-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Rally Championship (Japan)",
+          "serial": "GS-9047",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Rally Championship (Japan) (Mihonban)",
+          "serial": "SGS-9047",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Rally Championship (Korea)",
+          "serial": "GS-9506J, MK-81207-08",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Rally Championship (USA)",
+          "serial": "80012, 81207",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039899",
+  "title": "Top Spin",
+  "releases": [
+    {
+      "id": "RVR-0040563",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Top Spin (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-53175",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Spin (USA) (En,Fr)",
+          "serial": "SLUS-21222",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

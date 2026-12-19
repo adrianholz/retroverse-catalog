@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0004156",
+  "title": "The Flintstones",
+  "year": 1995,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0004180",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Flintstones, The (Europe) (En,Fr,De,Es,It)",
+          "hash": "5bff107357bede12a3d2d4d2ca9b7488",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flintstones, The (USA) (En,Fr,De,Es,It)",
+          "hash": "c012d50635485789b5a31b1fa0d51af6",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007224",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Flintstones, The (USA, Europe)",
+          "hash": "f07ed24e96f84ce78787709f248263c8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

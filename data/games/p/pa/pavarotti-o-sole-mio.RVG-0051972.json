@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0051972",
+  "title": "Pavarotti - O Sole Mio",
+  "releases": [
+    {
+      "id": "RVR-0052774",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Pavarotti - O Sole Mio (Europe)",
+          "serial": "310-690-040-2, 310690040-2, 699-040-2, 813-0020, 815-0015, 817-0002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pavarotti - O Sole Mio (France)",
+          "serial": "812-0039",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pavarotti - O Sole Mio (Japan)",
+          "serial": "PCIM-00015",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pavarotti - O Sole Mio (USA)",
+          "serial": "310690040-2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pavarotti - O Sole Mio (USA) (Rev 1)",
+          "serial": "310690040-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

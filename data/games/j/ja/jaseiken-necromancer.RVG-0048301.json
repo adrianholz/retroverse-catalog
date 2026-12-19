@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0048301",
+  "title": "Jaseiken Necromancer",
+  "year": 1988,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0048976",
+      "system": "pcengine",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Jaseiken Necromancer (Japan)",
+          "hash": "6e6a1d3c2119b88c42d6cc516c71cdba",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jaseiken Necromancer (Japan) (Wii Virtual Console)",
+          "hash": "7a87aeb137a1744c7a1eceab4e785c56",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jaseiken Necromancer (World) (Ja) (Wii U Virtual Console)",
+          "hash": "3e7b7bda5fceacd670e9441c589811b5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0014108",
+  "title": "Guitar Hero - On Tour",
+  "releases": [
+    {
+      "id": "RVR-0014358",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Guitar Hero - On Tour (Europe) (Fr,De,Es,It)",
+          "serial": "YGHX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero - On Tour (Japan)",
+          "serial": "YGHJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero - On Tour (Korea)",
+          "serial": "YGHK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero - On Tour (USA) (En,Fr)",
+          "serial": "YGHE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero - On Tour (United Kingdom)",
+          "serial": "YGHP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

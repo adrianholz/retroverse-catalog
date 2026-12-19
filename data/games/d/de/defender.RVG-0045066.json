@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0045066",
+  "title": "Defender",
+  "releases": [
+    {
+      "id": "RVR-0045730",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Defender (Europe) (En,Fr,De,Es,It)",
+          "serial": "MW-006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Defender (USA)",
+          "serial": "MW-006",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

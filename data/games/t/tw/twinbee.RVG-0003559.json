@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0003559",
+  "title": "TwinBee",
+  "year": 1988,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0003570",
+      "system": "fds",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "TwinBee (Japan) (En) (Disk Writer)",
+          "hash": "087bc15b6c352f7b270b6ace0feecc2c",
+          "serial": "TWN",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0022585",
+      "system": "sg1000",
+      "versions": [
+        {
+          "name": "TwinBee (Taiwan) (Unl)",
+          "hash": "8c2c0d7e8415ae7b0c577cf947e89e78",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

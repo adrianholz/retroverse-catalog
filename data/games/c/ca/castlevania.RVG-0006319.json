@@ -1,0 +1,63 @@
+{
+  "id": "RVG-0006319",
+  "title": "Castlevania",
+  "year": 1999,
+  "developer": "Konami Computer Entertainment Kobe",
+  "releases": [
+    {
+      "id": "RVR-0006365",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Castlevania (Europe) (En,Fr,De)",
+          "hash": "57146b6cd8ee7d96b01a811f98a1ac61",
+          "serial": "ND3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania (USA)",
+          "hash": "1cc5cf3b4d29d8c3ade957648b529dc1",
+          "serial": "ND3E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania (USA) (Rev 1)",
+          "hash": "ce71d1ce0a2b6d597f72cb4fc08f5844",
+          "serial": "ND3E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania (USA) (Rev 2)",
+          "hash": "06b58673f7d31c56f8fe8186e86f6bd6",
+          "serial": "ND3E",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0010737",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Castlevania (Europe)",
+          "hash": "b7b0e7a5f8e8bd22ac9f5766d1acef56",
+          "serial": "AAMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania (Europe) (Castlevania Advance Collection)",
+          "hash": "4081d5667d931445a0a26153100e9fc3",
+          "serial": "AAMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania (Europe) (Virtual Console)",
+          "hash": "4da06e60c419238f114ca2c632a094c5",
+          "serial": "AAMP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

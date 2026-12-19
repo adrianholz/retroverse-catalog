@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011302",
+  "title": "Mat Hoffman's Pro BMX",
+  "developer": "HotGen",
+  "releases": [
+    {
+      "id": "RVR-0011541",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Mat Hoffman's Pro BMX (Europe) (Fr,De)",
+          "hash": "b169016486294d9d9eb61bbf96d30400",
+          "serial": "AHOX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mat Hoffman's Pro BMX (USA, Europe)",
+          "hash": "4f142c9621c9115d7107e7e6f02d99d3",
+          "serial": "AHOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

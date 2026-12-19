@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0049512",
+  "title": "Ski Run",
+  "year": 1983,
+  "releases": [
+    {
+      "id": "RVR-0050218",
+      "system": "atari2600",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Ski Run (Europe)",
+          "hash": "f10e3f45fb01416c87e5835ab270b53a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ski Run (USA)",
+          "hash": "5305f69fbf772fac4760cdcf87f1ab1f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

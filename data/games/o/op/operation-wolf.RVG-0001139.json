@@ -1,0 +1,53 @@
+{
+  "id": "RVG-0001139",
+  "title": "Operation Wolf",
+  "year": 1989,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0001139",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Operation Wolf (Europe)",
+          "hash": "37d534c969826f16d5b3dc49fdaecc93",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Operation Wolf (Japan)",
+          "hash": "213ad0c2cd373cb6b4ab062cd3d11775",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Operation Wolf (USA)",
+          "hash": "e0217323f8cfdf68addf46b66afecf88",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0022821",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Operation Wolf (Europe, Brazil) (En)",
+          "hash": "2ca2064302f51f724e1f2593369a0696",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0049045",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Operation Wolf (Japan)",
+          "hash": "14adf02dd3ab66f20f7b15c69588b777",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

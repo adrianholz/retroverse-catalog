@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0039420",
+  "title": "Spider-Man 3",
+  "releases": [
+    {
+      "id": "RVR-0040084",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Spider-Man 3 (Europe) (Fr,De,Es,It)",
+          "serial": "SLES-54724",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 3 (Europe, Australia)",
+          "serial": "SLES-54723",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 3 (Japan)",
+          "serial": "SLPS-25823",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 3 (Korea)",
+          "serial": "SLKA-25385",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 3 (USA) (v1.00)",
+          "serial": "SLUS-21617",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 3 (USA) (v1.02)",
+          "serial": "SLUS-21617",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 3 (USA) (v2.00)",
+          "serial": "SLUS-21552",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

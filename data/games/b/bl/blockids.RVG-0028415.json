@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028415",
+  "title": "Blockids",
+  "releases": [
+    {
+      "id": "RVR-0029079",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Blockids (Europe)",
+          "serial": "SLES-04003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blockids (Japan)",
+          "serial": "SLPS-00205",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blockids (Japan) (DX Pack)",
+          "serial": "SLPS-00206",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blockids (USA)",
+          "serial": "SLUS-01496",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

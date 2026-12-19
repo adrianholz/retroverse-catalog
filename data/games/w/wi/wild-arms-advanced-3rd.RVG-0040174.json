@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040174",
+  "title": "Wild Arms - Advanced 3rd",
+  "releases": [
+    {
+      "id": "RVR-0040838",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Wild Arms - Advanced 3rd (Japan) (Premium Box)",
+          "serial": "SCPS-15023",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wild Arms - Advanced 3rd (Japan) (v2.00)",
+          "serial": "SCPS-19323",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wild Arms - Advanced 3rd (Japan, Asia) (v1.04)",
+          "serial": "SCPS-15024, SCPS-19205, SCPS-55006",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

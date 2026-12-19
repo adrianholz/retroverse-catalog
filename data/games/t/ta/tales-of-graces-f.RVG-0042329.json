@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042329",
+  "title": "Tales of Graces f",
+  "releases": [
+    {
+      "id": "RVR-0042993",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Tales of Graces f (Europe) (En,Fr,De)",
+          "serial": "BLES-01617",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of Graces f (Japan, Korea)",
+          "serial": "BLJS-10093, BLKS-20255",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of Graces f (USA)",
+          "serial": "BLUS-30903",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

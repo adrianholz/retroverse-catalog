@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0032636",
+  "title": "Shockwave Assault",
+  "releases": [
+    {
+      "id": "RVR-0033300",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Shockwave Assault (Europe) (Disc 1) (Shockwave - Invasion Earth)",
+          "serial": "SLES-00071",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shockwave Assault (Europe) (Disc 2) (Shockwave - Operation Jumpgate)",
+          "serial": "SLES-10071",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shockwave Assault (USA) (Disc 1) (Shockwave - Invasion Earth)",
+          "serial": "SLUS-00028",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shockwave Assault (USA) (Disc 2) (Shockwave - Operation Jumpgate)",
+          "serial": "SLUS-00137",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015438",
+  "title": "Moon",
+  "releases": [
+    {
+      "id": "RVR-0015688",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Moon (Europe) (En,Fr,De,Es,It)",
+          "serial": "COOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Moon (USA)",
+          "serial": "COOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

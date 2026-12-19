@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0032827",
+  "title": "Skullmonkeys",
+  "releases": [
+    {
+      "id": "RVR-0033491",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Skullmonkeys (Europe)",
+          "serial": "SLES-01090",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skullmonkeys (France)",
+          "serial": "SLES-01091",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skullmonkeys (Germany)",
+          "serial": "SLES-01092",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skullmonkeys (USA)",
+          "serial": "SLUS-00601",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

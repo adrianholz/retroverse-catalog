@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0049877",
+  "title": "Super Circus AtariAge",
+  "releases": [
+    {
+      "id": "RVR-0050658",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Super Circus AtariAge (World) (NTSC) (Aftermarket) (Unl)",
+          "hash": "81cee326b99d6831de10a566e338bd25",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Circus AtariAge (World) (PAL) (Aftermarket) (Unl)",
+          "hash": "2d6c9658cf770a396a106195f81fcc21",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

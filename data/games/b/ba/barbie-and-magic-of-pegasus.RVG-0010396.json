@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010396",
+  "title": "Barbie and the Magic of Pegasus",
+  "year": 2005,
+  "developer": "WayForward Technologies",
+  "releases": [
+    {
+      "id": "RVR-0010619",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Barbie and the Magic of Pegasus (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "31628fe35cfe67066a003f045a32daae",
+          "serial": "BE5P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie and the Magic of Pegasus (USA)",
+          "hash": "c0f3e785f1d4a48fcb2b945291a033ef",
+          "serial": "BE5E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

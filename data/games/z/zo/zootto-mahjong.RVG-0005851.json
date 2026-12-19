@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005851",
+  "title": "Zootto Mahjong!",
+  "year": 1998,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0005897",
+      "system": "snes",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Zootto Mahjong! (Japan) (NP)",
+          "hash": "a990ae4416dd75f7c68c5db06425d648",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zootto Mahjong! (Japan) (Rev 1) (NP)",
+          "hash": "c61dfcd839b71b76d2fa773a9d519476",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

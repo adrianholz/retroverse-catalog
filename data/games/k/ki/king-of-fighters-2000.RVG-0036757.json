@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036757",
+  "title": "The King of Fighters 2000",
+  "releases": [
+    {
+      "id": "RVR-0037421",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "King of Fighters 2000, The (Japan)",
+          "serial": "SLPS-25156, SLPS-25429",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Fighters 2000, The (Korea)",
+          "serial": "SLKA-25045",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Fighters 2000, The (USA)",
+          "serial": "SLUS-20834",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

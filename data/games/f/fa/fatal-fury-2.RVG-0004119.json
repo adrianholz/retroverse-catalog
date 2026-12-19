@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0004119",
+  "title": "Fatal Fury 2",
+  "developer": "SNK",
+  "releases": [
+    {
+      "id": "RVR-0004142",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Fatal Fury 2 (Europe)",
+          "hash": "05f8e0cad9ee01a5b2570b6fdd949f95",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fatal Fury 2 (USA)",
+          "hash": "3e52a37d6c408634bad0f0d9b8562eba",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024214",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Fatal Fury 2 (USA, Korea) (En)",
+          "hash": "e5a4bbe296224c2d6e71079807dfd183",
+          "serial": "T-103046-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0003432",
+  "title": "Golf - Japan Course",
+  "year": 1987,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0003438",
+      "system": "fds",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Golf - Japan Course (Japan)",
+          "hash": "5538301297f13a4ca19f093630b3b0e4",
+          "serial": "GFJE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golf - Japan Course (Japan) (DV 2)",
+          "hash": "33dd52ae0c66e52e142b9dc07e06a449",
+          "serial": "GFJE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golf - Japan Course (Japan) (Prize Card)",
+          "hash": "55741f2ea46aadbbfa25fe7f1e07c77a",
+          "serial": "GSJE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

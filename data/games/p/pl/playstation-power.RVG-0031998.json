@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031998",
+  "title": "PlayStation Power",
+  "releases": [
+    {
+      "id": "RVR-0032662",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "PlayStation Power (Spain)",
+          "serial": "SLED-02040",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PlayStation Power (Spain) (GT Interactive)",
+          "serial": "SLED-01933",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PlayStation Power (Spain) (Virgin Interactive)",
+          "serial": "SLED-01989",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

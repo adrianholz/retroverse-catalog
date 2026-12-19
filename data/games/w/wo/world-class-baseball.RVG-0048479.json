@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048479",
+  "title": "World Class Baseball",
+  "year": 1989,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0049171",
+      "system": "pcengine",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "World Class Baseball (USA)",
+          "hash": "b125af2edd2f27e04e693b4b5112fed7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Class Baseball (USA, Europe) (Wii Virtual Console)",
+          "hash": "1298416a88fc063775fb165c3ad430a9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

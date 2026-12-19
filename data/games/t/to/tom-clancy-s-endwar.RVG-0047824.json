@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047824",
+  "title": "Tom Clancy's EndWar",
+  "releases": [
+    {
+      "id": "RVR-0048488",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Tom Clancy's EndWar (Japan)",
+          "serial": "US-2016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's EndWar (Poland, Russia) (Pl,Ru)",
+          "serial": "US-2016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's EndWar (World) (En,Fr,De,Es,It)",
+          "serial": "US-2016",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

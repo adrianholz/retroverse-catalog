@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0011415",
+  "title": "Monster Gate",
+  "year": 2002,
+  "releases": [
+    {
+      "id": "RVR-0011654",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Monster Gate (Japan)",
+          "hash": "ba1f2cd7d4eb41792103bf0a95fc0c09",
+          "serial": "ANFJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Gate (Japan) (Rev 1)",
+          "hash": "d0c7958ff085664e0b78e1378a85e39f",
+          "serial": "ANFJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

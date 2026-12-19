@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019969",
+  "title": "TMNT",
+  "releases": [
+    {
+      "id": "RVR-0020220",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "TMNT (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GYRP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TMNT (USA) (En,Fr,Es)",
+          "serial": "DL-DOL-GYRE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002000",
+  "title": "CNESS",
+  "releases": [
+    {
+      "id": "RVR-0002000",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "CNESS (World) (Aftermarket) (Unl)",
+          "hash": "cd77f21e2cc2addae726aa58bdb1f8e1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "CNESS (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "a8c2f8dc1e954e54887430143d79ca42",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019693",
+  "title": "Mortal Kombat - Deadly Alliance",
+  "releases": [
+    {
+      "id": "RVR-0019944",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Mortal Kombat - Deadly Alliance (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GMKP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat - Deadly Alliance (Germany) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GMKD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat - Deadly Alliance (USA)",
+          "serial": "DL-DOL-GMKE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat - Deadly Alliance (USA) (Rev 1)",
+          "serial": "DL-DOL-GMKE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

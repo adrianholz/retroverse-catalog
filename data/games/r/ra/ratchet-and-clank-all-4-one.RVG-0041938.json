@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041938",
+  "title": "Ratchet & Clank - All 4 One",
+  "releases": [
+    {
+      "id": "RVR-0042602",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Ratchet & Clank - All 4 One (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-01141",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratchet & Clank - All 4 One (Japan)",
+          "serial": "BCJS-30081",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratchet & Clank - All 4 One (Japan) (Taikenban)",
+          "serial": "BCJX-96008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratchet & Clank - All 4 One (UK)",
+          "serial": "BCES-01142",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratchet & Clank - All 4 One (USA, Brazil) (En,Fr,Es)",
+          "serial": "BCUS-90259, BCUS-98175",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

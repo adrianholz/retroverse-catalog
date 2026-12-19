@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012902",
+  "title": "Barbie as the Island Princess",
+  "releases": [
+    {
+      "id": "RVR-0013152",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Barbie as the Island Princess (Europe) (Fr,De,Es,It,Nl)",
+          "serial": "YBPX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie as the Island Princess (USA)",
+          "serial": "YBPE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie as the Island Princess (United Kingdom)",
+          "serial": "YBPP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

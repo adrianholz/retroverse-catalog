@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0035631",
+  "title": "Fight Club",
+  "releases": [
+    {
+      "id": "RVR-0036295",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Fight Club (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52718",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fight Club (USA)",
+          "serial": "SLUS-20857",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

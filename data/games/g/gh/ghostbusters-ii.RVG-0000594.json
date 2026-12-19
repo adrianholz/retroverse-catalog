@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000594",
+  "title": "Ghostbusters II",
+  "year": 1990,
+  "developer": "Imagineering",
+  "releases": [
+    {
+      "id": "RVR-0000594",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Ghostbusters II (Europe)",
+          "hash": "5bd2b0620293646a518255e15e1ab242",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghostbusters II (USA)",
+          "hash": "34831d40e08da527bc1b32f572c84561",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

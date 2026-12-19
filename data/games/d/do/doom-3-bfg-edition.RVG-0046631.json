@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0046631",
+  "title": "Doom 3 - BFG Edition",
+  "releases": [
+    {
+      "id": "RVR-0047295",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Doom 3 - BFG Edition (Europe)",
+          "serial": "BS-2033",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doom 3 - BFG Edition (Europe) (Fr,De,Es,It)",
+          "serial": "BS-2033",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doom 3 - BFG Edition (Japan) (En,Ja)",
+          "serial": "BS-2033",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doom 3 - BFG Edition (USA) (En,Fr,Es)",
+          "serial": "BS-2033",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

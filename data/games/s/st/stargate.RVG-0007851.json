@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007851",
+  "title": "Stargate",
+  "developer": "Probe Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0008021",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Stargate (Japan) (En) (Possible Proto)",
+          "hash": "d5b242aff7e2008950611082f0b4edb9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stargate (USA, Europe)",
+          "hash": "04bde16beda3f9d7cec4509a04a75946",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

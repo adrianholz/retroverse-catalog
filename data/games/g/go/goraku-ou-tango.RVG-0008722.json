@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0008722",
+  "title": "Goraku Ou Tango!",
+  "year": 2000,
+  "developer": "Mebius",
+  "releases": [
+    {
+      "id": "RVR-0008927",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Goraku Ou Tango! (Japan) (GB Compatible)",
+          "hash": "139334587db40e73f0cadcb06ca0ce61",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0051329",
+      "system": "wonderswan",
+      "versions": [
+        {
+          "name": "Goraku Ou Tango! (Japan) (Rev 2)",
+          "hash": "1adacf9cb5aa3eb5839a9e2c94933348",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

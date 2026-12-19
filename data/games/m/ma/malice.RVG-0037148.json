@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037148",
+  "title": "Malice",
+  "releases": [
+    {
+      "id": "RVR-0037812",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Malice (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52413",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Malice (USA)",
+          "serial": "SLUS-20358",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

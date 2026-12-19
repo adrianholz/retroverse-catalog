@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003739",
+  "title": "Bahamut Lagoon",
+  "year": 1996,
+  "developer": "Square",
+  "releases": [
+    {
+      "id": "RVR-0003754",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Bahamut Lagoon (Japan)",
+          "hash": "5254a985edc33928bb8535151a668080",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bahamut Lagoon (Japan) (Virtual Console)",
+          "hash": "5ea756e54f402fe03269a102cacb6b02",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

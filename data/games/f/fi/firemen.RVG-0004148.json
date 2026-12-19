@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0004148",
+  "title": "The Firemen",
+  "year": 1994,
+  "developer": "Human Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0004172",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Firemen, The (Europe) (En,Fr,De)",
+          "hash": "ac995ab6f5667be14eb6471458e491d3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Firemen, The (Japan)",
+          "hash": "79c9ffe304fa775ce3ec15270058f41b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Firemen, The (Japan) (2-27)",
+          "hash": "e17f5fdb0916a74d1d167b24ec6ea4aa",
+          "serial": "AFMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Firemen, The (Japan) (8-7)",
+          "hash": "3873e32061ba122f083d9d0757cf0c57",
+          "serial": "AFMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Firemen, The (USA) (Proto)",
+          "hash": "c5888542c2583d3f518e2c6db2140aad",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

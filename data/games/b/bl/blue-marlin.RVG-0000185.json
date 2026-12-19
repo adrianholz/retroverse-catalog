@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000185",
+  "title": "The Blue Marlin",
+  "year": 1991,
+  "developer": "Hot-B",
+  "releases": [
+    {
+      "id": "RVR-0000185",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Blue Marlin, The (Japan)",
+          "hash": "5ecc65025d3c21a001c13775e839caea",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blue Marlin, The (USA)",
+          "hash": "66cdb9c9ba8b2f609ce396195ef1c881",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

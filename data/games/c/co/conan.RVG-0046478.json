@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046478",
+  "title": "Conan",
+  "releases": [
+    {
+      "id": "RVR-0047142",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Conan (Germany)",
+          "serial": "TQ-2066",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Conan (Japan)",
+          "serial": "TQ-2081",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Conan (World) (En,Fr,De,Es,It)",
+          "serial": "TQ-2010",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

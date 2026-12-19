@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0012560",
+  "title": "1 vs 100",
+  "releases": [
+    {
+      "id": "RVR-0012810",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "1 vs 100 (Australia)",
+          "serial": "YJYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "1 vs 100 (USA)",
+          "serial": "CIOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

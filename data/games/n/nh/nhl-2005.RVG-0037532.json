@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037532",
+  "title": "NHL 2005",
+  "releases": [
+    {
+      "id": "RVR-0038196",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "NHL 2005 (Europe) (En,Fr,De,Sv,Fi)",
+          "serial": "SLES-52673",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 2005 (USA) (En,Fr)",
+          "serial": "SLUS-21001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

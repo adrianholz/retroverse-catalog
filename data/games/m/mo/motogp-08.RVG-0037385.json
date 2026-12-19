@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037385",
+  "title": "MotoGP 08",
+  "releases": [
+    {
+      "id": "RVR-0038049",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "MotoGP 08 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-55266",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotoGP 08 (USA)",
+          "serial": "SLUS-21811",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

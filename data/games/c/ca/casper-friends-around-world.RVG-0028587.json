@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028587",
+  "title": "Casper - Friends Around the World",
+  "releases": [
+    {
+      "id": "RVR-0029251",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Casper - Friends Around the World (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-03113",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Casper - Friends Around the World (Korea)",
+          "serial": "SLPM-88505",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Casper - Friends Around the World (USA)",
+          "serial": "SLUS-01245",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

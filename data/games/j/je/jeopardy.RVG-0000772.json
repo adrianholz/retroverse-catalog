@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000772",
+  "title": "Jeopardy!",
+  "year": 1988,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0000772",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Jeopardy! (USA)",
+          "hash": "7df3a1d9873bc450151ac820c708b339",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jeopardy! (USA) (Rev 1)",
+          "hash": "07e06df6c282a244f0a6db679b7c0c3c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

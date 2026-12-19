@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004241",
+  "title": "Gradius III",
+  "year": 1990,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0004268",
+      "system": "snes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Gradius III (Japan) (En)",
+          "hash": "059c8d6b72d95edb9fc619bee864ef3e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gradius III (USA)",
+          "hash": "ea30c4f341f6b7a6e290699460ba6c51",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

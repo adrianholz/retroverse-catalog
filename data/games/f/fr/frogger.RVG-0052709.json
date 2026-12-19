@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0052709",
+  "title": "Frogger",
+  "developer": "Parker Brothers",
+  "releases": [
+    {
+      "id": "RVR-0053600",
+      "system": "odyssey2",
+      "versions": [
+        {
+          "name": "Frogger (Brazil) (En)",
+          "hash": "893cec7b572160e81eab8a6dad37f7d3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Frogger (Europe)",
+          "hash": "88fb5e81bf58bc1195b31906ccebeff8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

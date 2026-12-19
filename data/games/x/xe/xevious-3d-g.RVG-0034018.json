@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034018",
+  "title": "Xevious 3D-G+",
+  "releases": [
+    {
+      "id": "RVR-0034682",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Xevious 3D-G+ (Europe)",
+          "serial": "SCES-00736",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xevious 3D-G+ (Japan)",
+          "serial": "SLPS-00750",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xevious 3D-G+ (USA)",
+          "serial": "SLUS-00461",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

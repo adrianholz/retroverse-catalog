@@ -1,0 +1,18 @@
+{
+  "id": "RVG-0049251",
+  "title": "Gamma-Attack",
+  "developer": "Gammation",
+  "releases": [
+    {
+      "id": "RVR-0049952",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Gamma-Attack (USA)",
+          "hash": "db971b6afc9d243f614ebf380af0ac60",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

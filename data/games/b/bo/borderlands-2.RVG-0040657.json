@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040657",
+  "title": "Borderlands 2",
+  "releases": [
+    {
+      "id": "RVR-0041321",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Borderlands 2 (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "BLES-01684",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Borderlands 2 (Japan)",
+          "serial": "BLJS-10190, BLJS-10251",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Borderlands 2 (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30982, BLUS-30982P2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

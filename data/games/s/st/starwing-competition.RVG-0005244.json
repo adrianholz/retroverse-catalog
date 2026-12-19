@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0005244",
+  "title": "Starwing - Competition",
+  "developer": "Nintendo EAD / Argonaut Software",
+  "releases": [
+    {
+      "id": "RVR-0005283",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Starwing - Competition (Europe) (Competition Cart)",
+          "hash": "01633ba7e39e0ded24bdc23e8ad80320",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Starwing - Competition (Germany) (Competition Cart)",
+          "hash": "9a668dce0a5589e7209949f441f0180e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

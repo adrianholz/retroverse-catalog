@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018651",
+  "title": "Persona Q2 - New Cinema Labyrinth",
+  "releases": [
+    {
+      "id": "RVR-0018902",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Persona Q2 - New Cinema Labyrinth (Europe) (En,Fr)",
+          "serial": "CTR-P-AQ2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Persona Q2 - New Cinema Labyrinth (Japan)",
+          "serial": "CTR-P-AQ2J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Persona Q2 - New Cinema Labyrinth (USA)",
+          "serial": "CTR-P-AQ2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021481",
+  "title": "Ninjabread Man",
+  "releases": [
+    {
+      "id": "RVR-0021732",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Ninjabread Man (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RNMX-EUR-1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninjabread Man (UK)",
+          "serial": "RVL-RNMP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninjabread Man (USA)",
+          "serial": "RVL-RNME-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

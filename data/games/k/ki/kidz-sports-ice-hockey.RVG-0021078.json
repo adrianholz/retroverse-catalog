@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021078",
+  "title": "Kidz Sports Ice Hockey",
+  "releases": [
+    {
+      "id": "RVR-0021329",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Kidz Sports Ice Hockey (Australia) (En,Fr,De,Es,It,Nl) (Rev 1)",
+          "serial": "RVL-RKIX-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kidz Sports Ice Hockey (Europe)",
+          "serial": "RVL-RKIP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kidz Sports Ice Hockey (USA)",
+          "serial": "RVL-RKIE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

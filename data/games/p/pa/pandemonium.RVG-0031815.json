@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031815",
+  "title": "Pandemonium!",
+  "releases": [
+    {
+      "id": "RVR-0032479",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Pandemonium! (Europe)",
+          "serial": "SLES-00526",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pandemonium! (USA)",
+          "serial": "SLUS-00232",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pandemonium! (USA) (Rev 1)",
+          "serial": "SLUS-00232",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

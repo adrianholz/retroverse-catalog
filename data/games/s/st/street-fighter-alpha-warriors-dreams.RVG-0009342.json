@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0009342",
+  "title": "Street Fighter Alpha - Warriors' Dreams",
+  "year": 2000,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0009562",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Street Fighter Alpha - Warriors' Dreams (Europe)",
+          "hash": "2ffa53b90351c9a3390ca1f848435239",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter Alpha - Warriors' Dreams (Europe) (Rev 1) (Proto)",
+          "hash": "762954c946381fcc210bb19962fbfa1f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter Alpha - Warriors' Dreams (Japan)",
+          "hash": "6acd649d8ab0ec4f26b8ca3930434264",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter Alpha - Warriors' Dreams (USA)",
+          "hash": "db1aeaa7135bd5707dbbccc427808cd7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

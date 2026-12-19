@@ -1,0 +1,51 @@
+{
+  "id": "RVG-0011541",
+  "title": "Pac-Man Collection",
+  "year": 2001,
+  "developer": "Mass Media",
+  "releases": [
+    {
+      "id": "RVR-0011780",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Pac-Man Collection (Europe)",
+          "hash": "3b0dae8cd1dd848fe201f7cbaf94ced1",
+          "serial": "APCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man Collection (Europe) (Virtual Console)",
+          "hash": "54db03f65d646ff884cc1ede2bf9f2e5",
+          "serial": "APCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man Collection (Japan) (En)",
+          "hash": "4ce8a88300a6d1efa22e34271c60fc64",
+          "serial": "APCJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man Collection (Japan) (En) (Virtual Console)",
+          "hash": "e963e1b70ddee0657a91f6d857c4e176",
+          "serial": "APCJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man Collection (USA)",
+          "hash": "ed4304cc4f5bac34adfaa750316784a8",
+          "serial": "APCE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man Collection (USA) (Virtual Console)",
+          "hash": "a8af304d0a9a60911018847cdea41eb8",
+          "serial": "APCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

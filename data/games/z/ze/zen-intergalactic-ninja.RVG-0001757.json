@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0001757",
+  "title": "Zen - Intergalactic Ninja",
+  "year": 1993,
+  "releases": [
+    {
+      "id": "RVR-0001757",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Zen - Intergalactic Ninja (Europe)",
+          "hash": "ec0cebca9fd2c95d7bde82a442bc3007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zen - Intergalactic Ninja (USA)",
+          "hash": "b1632c2ac1a75882eb0423906d06f0d9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

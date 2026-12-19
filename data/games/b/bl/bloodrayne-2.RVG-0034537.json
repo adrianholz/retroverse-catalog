@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034537",
+  "title": "BloodRayne 2",
+  "releases": [
+    {
+      "id": "RVR-0035201",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "BloodRayne 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53831",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BloodRayne 2 (Germany)",
+          "serial": "SLES-53832",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BloodRayne 2 (USA)",
+          "serial": "SLUS-20862",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

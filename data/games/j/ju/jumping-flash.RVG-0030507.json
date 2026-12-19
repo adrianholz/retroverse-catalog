@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030507",
+  "title": "Jumping Flash!",
+  "releases": [
+    {
+      "id": "RVR-0031171",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Jumping Flash! (Europe)",
+          "serial": "SCES-00003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jumping Flash! (Japan) (Europe-ban)",
+          "serial": "SCPS-10022",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jumping Flash! (USA)",
+          "serial": "SCUS-94103",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

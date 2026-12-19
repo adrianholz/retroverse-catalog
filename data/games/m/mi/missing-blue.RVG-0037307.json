@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037307",
+  "title": "Missing Blue",
+  "releases": [
+    {
+      "id": "RVR-0037971",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Missing Blue (Japan)",
+          "serial": "SLPS-25051, SLPS-25365",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Missing Blue (Japan) (Shokai Genteiban)",
+          "serial": "SLPS-25039",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

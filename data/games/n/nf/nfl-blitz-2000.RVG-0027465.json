@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027465",
+  "title": "NFL Blitz 2000",
+  "releases": [
+    {
+      "id": "RVR-0028129",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "NFL Blitz 2000 (Europe)",
+          "serial": "830-0052-50, T-9703D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NFL Blitz 2000 (USA)",
+          "serial": "T-9703N",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NFL Blitz 2000 (USA) (Rev 1)",
+          "serial": "T-9703N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

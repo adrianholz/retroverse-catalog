@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0007303",
+  "title": "The Jetsons - Robot Panic",
+  "year": 1992,
+  "developer": "Act Japan",
+  "releases": [
+    {
+      "id": "RVR-0007417",
+      "system": "gb",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Jetsons, The - Robot Panic (Japan) (Proto)",
+          "hash": "736608579d192dc138b07bbc1ce80158",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jetsons, The - Robot Panic (USA, Europe)",
+          "hash": "70cd582d3b1f15cb251620203d8b00c9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jetsons, The - Robot Panic (USA, Europe) (Rev 1)",
+          "hash": "d2e1d465d372f9ee4d115a2c9bd1c497",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

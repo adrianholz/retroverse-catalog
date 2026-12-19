@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048487",
+  "title": "Zero4 Champ",
+  "year": 1991,
+  "developer": "Media Rings",
+  "releases": [
+    {
+      "id": "RVR-0049179",
+      "system": "pcengine",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Zero4 Champ (Japan)",
+          "hash": "a755177ecfe1910928fa74d818a10e7c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zero4 Champ (Japan) (V1.5)",
+          "hash": "cf51006c86541b94e8305f456c4d47c5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027794",
+  "title": "UEFA Dream Soccer",
+  "releases": [
+    {
+      "id": "RVR-0028458",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "UEFA Dream Soccer (Europe) (En,Fr,De,Es)",
+          "serial": "952-0105-05, MK-51095-05",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UEFA Dream Soccer (France) (En,Fr,De,Es)",
+          "serial": "MK-51095-09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UEFA Dream Soccer (Germany) (En,Fr,De,Es)",
+          "serial": "MK-51095-18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UEFA Dream Soccer (Spain) (En,Fr,De,Es)",
+          "serial": "MK-51095-06",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0023561",
+  "title": "Burning Force",
+  "year": 1990,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0024007",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Burning Force (Europe)",
+          "hash": "623b2c54f05869ffb3aac936f4a4182a",
+          "serial": "MK-1029-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burning Force (Japan) (En)",
+          "hash": "62e665f85281a33fb17cecd27674684a",
+          "serial": "T-14023-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burning Force (USA)",
+          "hash": "da536d20ac0f0e3a62d9709078690032",
+          "serial": "T-14026-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burning Force (World) (Evercade)",
+          "hash": "95b9bfe4bd860f67897078672c558f3e",
+          "serial": "T-14026-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

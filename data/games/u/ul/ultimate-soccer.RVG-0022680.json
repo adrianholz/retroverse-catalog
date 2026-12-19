@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022680",
+  "title": "Ultimate Soccer",
+  "developer": "Rage Software",
+  "releases": [
+    {
+      "id": "RVR-0022949",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Ultimate Soccer (Europe, Brazil) (En,Fr,De,Es,It)",
+          "hash": "c2c9a7942adb055ef08671c03648ed06",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023743",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Ultimate Soccer (Japan, Europe, Brazil) (En,Fr,De,Es,It)",
+          "hash": "23ed27ebb1ed0f22610e132a3668f06b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032564",
+  "title": "Shadow Man",
+  "releases": [
+    {
+      "id": "RVR-0033228",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Shadow Man (Europe) (En,Fr,Es)",
+          "serial": "SLES-00947",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow Man (Italy)",
+          "serial": "SLES-02281",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow Man (USA)",
+          "serial": "SLUS-00895",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006403",
+  "title": "GT 64 - Championship Edition",
+  "year": 1998,
+  "developer": "Imagineer",
+  "releases": [
+    {
+      "id": "RVR-0006449",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "GT 64 - Championship Edition (Europe) (En,Fr,De)",
+          "hash": "628aa3cd492559b705488f634797e045",
+          "serial": "NGCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GT 64 - Championship Edition (USA)",
+          "hash": "fe81aa381719fada693d803bae7d5eb9",
+          "serial": "NGCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

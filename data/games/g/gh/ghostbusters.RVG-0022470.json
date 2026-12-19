@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0022470",
+  "title": "Ghostbusters",
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0022730",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Ghostbusters (USA, Europe, Brazil) (En)",
+          "hash": "dbae1ad6d3917a95b96d28bfc6f3f90a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024267",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Ghostbusters (Japan) (En,Ja)",
+          "hash": "270637399377cfe1b926ec5f664471f0",
+          "serial": "00004030-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghostbusters (USA, Europe) (En,Ja)",
+          "hash": "d73f3b9feac4734e9a391aa211a88159",
+          "serial": "00004030-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

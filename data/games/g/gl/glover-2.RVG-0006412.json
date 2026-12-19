@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0006412",
+  "title": "Glover 2",
+  "developer": "Interactive Studios",
+  "releases": [
+    {
+      "id": "RVR-0006458",
+      "system": "n64",
+      "versions": [
+        {
+          "name": "Glover 2 (USA) (Proto 1)",
+          "hash": "f59e3a7ed3454124680f3a16d38fc42f",
+          "serial": "NGVE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Glover 2 (USA) (Proto 2)",
+          "hash": "d06713b543022414a1a09261f0be42a6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

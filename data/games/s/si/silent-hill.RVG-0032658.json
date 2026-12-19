@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0032658",
+  "title": "Silent Hill",
+  "releases": [
+    {
+      "id": "RVR-0033322",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Silent Hill (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-01514",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill (Japan)",
+          "serial": "SLPM-86192",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill (Japan) (Rev 1)",
+          "serial": "SLPM-86192",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill (Japan) (Rev 2)",
+          "serial": "SLPM-86498, SLPM-87029",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill (USA)",
+          "serial": "SLUS-00707, SLUS-00707GHA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill (USA) (Trade Demo)",
+          "serial": "SLUS-80707",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

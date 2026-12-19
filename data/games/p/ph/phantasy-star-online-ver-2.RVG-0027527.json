@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027527",
+  "title": "Phantasy Star Online Ver. 2",
+  "releases": [
+    {
+      "id": "RVR-0028191",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Phantasy Star Online Ver. 2 (Europe) (En,Ja,Fr,De,Es)",
+          "serial": "952-0176-50, MK-51193-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star Online Ver. 2 (Japan) (En,Ja,Fr,De,Es)",
+          "serial": "HDR-0163",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star Online Ver. 2 (USA) (En,Ja,Fr,De,Es)",
+          "serial": "51193",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

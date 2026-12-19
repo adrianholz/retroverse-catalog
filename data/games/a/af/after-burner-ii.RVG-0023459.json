@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0023459",
+  "title": "After Burner II",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0023879",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "After Burner II (Japan) (En)",
+          "hash": "bcb26dc14405b4c909d46626f9eec01f",
+          "serial": "T-17013-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "After Burner II (USA, Europe)",
+          "hash": "75458e38c278f61c06dabacc744b5fe1",
+          "serial": "MK-1104-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

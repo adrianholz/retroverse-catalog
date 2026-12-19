@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008915",
+  "title": "Love Hina Pocket",
+  "year": 2000,
+  "developer": "Marvelous Interactive",
+  "releases": [
+    {
+      "id": "RVR-0009127",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Love Hina Pocket (Japan)",
+          "hash": "71a4659ae44b6594e75f98e013ce6853",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Love Hina Pocket (Japan) (Rev 1)",
+          "hash": "2fe07f1adac3654ccd544b176f31d5cc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

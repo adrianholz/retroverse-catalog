@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015304",
+  "title": "Meteos - Vs. Anasaze",
+  "releases": [
+    {
+      "id": "RVR-0015554",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Meteos - Vs. Anasaze (Europe) (DS Broadcast)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Meteos - Vs. Anasaze (Japan) (DS Broadcast)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Meteos - Vs. Anasaze (USA) (DS Broadcast)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0006691",
+  "title": "Tarzan",
+  "year": 2000,
+  "developer": "Eurocom Entertainment Software",
+  "releases": [
+    {
+      "id": "RVR-0006738",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Tarzan (Europe)",
+          "hash": "bd1de2fc1cf31096423563a40ecbf933",
+          "serial": "NTAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tarzan (France)",
+          "hash": "5d82e903f65341487ddc11af80ad607a",
+          "serial": "NTAF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tarzan (Germany)",
+          "hash": "df3cdd959e8c63b45f557fc197ce0e63",
+          "serial": "NTAD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tarzan (USA)",
+          "hash": "eae7e0ee5328ed9f13b9cf9990189928",
+          "serial": "NTAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

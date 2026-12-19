@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008454",
+  "title": "BattleTanx",
+  "year": 2000,
+  "developer": "Lucky Chicken Games, Inc.",
+  "releases": [
+    {
+      "id": "RVR-0008647",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "BattleTanx (Europe) (En,Fr,De)",
+          "hash": "4b146ce804a9b9c90467742508a67b5f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BattleTanx (USA)",
+          "hash": "4ca71b12d89a5bcfcc52095081ae9f51",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

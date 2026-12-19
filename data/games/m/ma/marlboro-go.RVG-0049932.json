@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049932",
+  "title": "Marlboro Go!",
+  "year": 1993,
+  "developer": "Digital Image",
+  "releases": [
+    {
+      "id": "RVR-0050718",
+      "system": "lynx",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Marlboro Go! (Europe) (Proto 1)",
+          "hash": "748bda71d1f8ee328b086ee21ac3c3f9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marlboro Go! (Europe) (Proto 2)",
+          "hash": "194a3eeb876d2b74cc480f4d337d79b3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

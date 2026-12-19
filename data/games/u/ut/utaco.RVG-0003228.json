@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003228",
+  "title": "Utaco",
+  "releases": [
+    {
+      "id": "RVR-0003228",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Utaco (World) (En,Ja,Es) (Aftermarket) (Unl)",
+          "hash": "046dc1c9e1965cf78f3a8a3e574fb6ca",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Utaco (World) (En,Ja,Es) (v1.1) (Aftermarket) (Unl)",
+          "hash": "1ecc94470eb6ccf2f7353fe145a7561d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042451",
+  "title": "Uncharted - Drake's Fortune",
+  "releases": [
+    {
+      "id": "RVR-0043115",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Uncharted - Drake's Fortune (Asia) (En,Zh,Ko)",
+          "serial": "BCAS-20024, BCAS-20079, BCKS-10084",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Uncharted - Drake's Fortune (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "BCES-00065",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Uncharted - Drake's Fortune (USA) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "BCUS-98103",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

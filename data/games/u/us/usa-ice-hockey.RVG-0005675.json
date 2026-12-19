@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005675",
+  "title": "USA Ice Hockey",
+  "year": 1993,
+  "developer": "Jaleco",
+  "releases": [
+    {
+      "id": "RVR-0005717",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "USA Ice Hockey (Japan) (En)",
+          "hash": "61df2fa790b7b4e0369e8739e6a09a7f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "USA Ice Hockey (Japan) (En) (Rev 1)",
+          "hash": "bd9bba9b7948cf5d746ace701b606b54",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

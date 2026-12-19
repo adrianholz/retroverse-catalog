@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010960",
+  "title": "Guranbo",
+  "year": 2001,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0011194",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Guranbo (Japan)",
+          "hash": "752ca5b3a76784e3261cb60af80a84e7",
+          "serial": "AIBJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guranbo (Japan) (Virtual Console)",
+          "hash": "32c54e1f584b3304d3dbaefdcde5aadf",
+          "serial": "AIBJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

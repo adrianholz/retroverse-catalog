@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0009223",
+  "title": "Resident Evil",
+  "releases": [
+    {
+      "id": "RVR-0009441",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Resident Evil (World) (Proto 1)",
+          "hash": "c3c3932d5471bc0028ade1cd7a102d43",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil (World) (Proto 2)",
+          "hash": "fd91d5d69c43f2f0406b3626d625b6e6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil (World) (Proto 3)",
+          "hash": "e1b6c14d96f1d6c636cb3fcf9a8abeb8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil (World) (Proto 4)",
+          "hash": "a026fad833d445bba31675be81904352",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0022434",
+  "title": "E-SWAT",
+  "developer": "Sanritsu",
+  "releases": [
+    {
+      "id": "RVR-0022693",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "E-SWAT (USA, Europe, Brazil) (En)",
+          "hash": "de328cde27324c8d591f740db0cb2866",
+          "source": "libretro-database"
+        },
+        {
+          "name": "E-SWAT (USA, Europe, Brazil) (En) (Rev A)",
+          "hash": "36a5339cef97d0a5757db4fd81b4abf3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

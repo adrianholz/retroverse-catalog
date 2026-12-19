@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0007733",
+  "title": "RoboCop",
+  "year": 1991,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0007895",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "RoboCop (Japan) (En)",
+          "hash": "4b248813c7f2317e55690b5c95f163b2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RoboCop (USA)",
+          "hash": "421a923ba483f65a967b8455500b8880",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RoboCop (USA, Europe) (Rev 1)",
+          "hash": "a477ac86be35d1fa70b708ad08dc88b8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

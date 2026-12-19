@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0035326",
+  "title": "Dragon Ball Z - Budokai",
+  "releases": [
+    {
+      "id": "RVR-0035990",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Dragon Ball Z - Budokai (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-51233",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Z - Budokai (USA)",
+          "serial": "SLUS-20591, SLUS-20591GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

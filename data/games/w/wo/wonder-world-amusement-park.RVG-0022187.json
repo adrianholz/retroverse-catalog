@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0022187",
+  "title": "Wonder World Amusement Park",
+  "releases": [
+    {
+      "id": "RVR-0022438",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Wonder World Amusement Park (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RWZX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wonder World Amusement Park (UK)",
+          "serial": "RVL-RWZP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wonder World Amusement Park (USA)",
+          "serial": "RVL-RWZE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

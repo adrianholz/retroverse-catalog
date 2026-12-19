@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033977",
+  "title": "Worms",
+  "releases": [
+    {
+      "id": "RVR-0034641",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Worms (Europe)",
+          "serial": "SLES-00119",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms (Japan)",
+          "serial": "SLPS-00547",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms (USA)",
+          "serial": "SLUS-00336",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

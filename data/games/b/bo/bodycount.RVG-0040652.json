@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040652",
+  "title": "Bodycount",
+  "releases": [
+    {
+      "id": "RVR-0041316",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Bodycount (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01314",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bodycount (USA) (En,Fr,Es)",
+          "serial": "BLUS-30562",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

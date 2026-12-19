@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0016049",
+  "title": "Plants vs. Zombies",
+  "releases": [
+    {
+      "id": "RVR-0016299",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Plants vs. Zombies (Australia)",
+          "serial": "BWBU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Plants vs. Zombies (Europe) (En,Fr,De,Es,It,Nl) (MSL)",
+          "serial": "BWBY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Plants vs. Zombies (Europe) (En,Fr,De,Es,It,Nl) (Rondomedia)",
+          "serial": "BWBX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Plants vs. Zombies (USA)",
+          "serial": "BWBE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Plants vs. Zombies (United Kingdom)",
+          "serial": "BWBP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

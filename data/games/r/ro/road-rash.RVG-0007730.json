@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0007730",
+  "title": "Road Rash",
+  "year": 1992,
+  "developer": "Electronic Arts",
+  "releases": [
+    {
+      "id": "RVR-0007892",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Road Rash (USA, Europe)",
+          "hash": "71af355cbf7b8c7fe30f509803bbced6",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024721",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Road Rash (Japan)",
+          "hash": "3428cf3bdb5aab0ebfcf0e380d4d1c5d",
+          "serial": "T-XXXXX-XX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Road Rash (USA, Europe)",
+          "hash": "543b64ccb26c18edc6c98c12b1302dc0",
+          "serial": "T-50116-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

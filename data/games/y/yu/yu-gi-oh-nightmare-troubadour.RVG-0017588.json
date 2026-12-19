@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0017588",
+  "title": "Yu-Gi-Oh! - Nightmare Troubadour",
+  "year": 2005,
+  "developer": "Konami Computer Entertainment Japan",
+  "releases": [
+    {
+      "id": "RVR-0017839",
+      "system": "nds",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Yu-Gi-Oh! - Nightmare Troubadour (Europe) (En,Fr,De,Es,It)",
+          "serial": "AYGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yu-Gi-Oh! - Nightmare Troubadour (USA)",
+          "serial": "AYGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

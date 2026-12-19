@@ -1,0 +1,65 @@
+{
+  "id": "RVG-0004591",
+  "title": "The Lost Vikings",
+  "year": 1993,
+  "developer": "Silicon & Synapse",
+  "releases": [
+    {
+      "id": "RVR-0004620",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Lost Vikings, The (Europe)",
+          "hash": "ef5177071bba689c0a90d2639854b7a5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lost Vikings, The (France) (En,Fr)",
+          "hash": "dbd58a2c35e4cda603b6238cda0dc6a0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lost Vikings, The (Germany)",
+          "hash": "402347c45af9310afa944cd2b88722cd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lost Vikings, The (Spain)",
+          "hash": "67e4617fc9c17572b7b27386a3f7e766",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lost Vikings, The (USA)",
+          "hash": "7c6990bbacc9e3202ba39c8f37d0bdbf",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024433",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Lost Vikings, The (Europe) (En,Fr,De)",
+          "hash": "44752b050421c4e51d1bee96b3fed44e",
+          "serial": "T-70226-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lost Vikings, The (USA)",
+          "hash": "a8dcb5476855a83702e2f49ebd4e2d57",
+          "serial": "T-125016-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lost Vikings, The (USA) (Rev 1)",
+          "hash": "8335ca918a503047fc9cde6a0b082308",
+          "serial": "T-119216-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

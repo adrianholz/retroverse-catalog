@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0046526",
+  "title": "Dark Souls",
+  "releases": [
+    {
+      "id": "RVR-0047190",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Dark Souls (Europe)",
+          "serial": "NM-2106",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Souls (Europe) (En,Fr,De,Es,It)",
+          "serial": "NM-2106",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Souls (Korea) (En,Zh,Ko)",
+          "serial": "NM-2106",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Souls (USA) (En,Fr,Es)",
+          "serial": "NM-2106",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Souls (USA) (En,Fr,Es) (Rev 1)",
+          "serial": "NM-2106",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

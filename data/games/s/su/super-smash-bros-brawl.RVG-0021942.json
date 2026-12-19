@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0021942",
+  "title": "Super Smash Bros. Brawl",
+  "releases": [
+    {
+      "id": "RVR-0022193",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Super Smash Bros. Brawl (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "RVL-RSBP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Smash Bros. Brawl (Europe, Australia) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "RVL-RSBP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Smash Bros. Brawl (USA) (Rev 1)",
+          "serial": "RVL-RSBE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Smash Bros. Brawl (USA, Canada) (Rev 2)",
+          "serial": "RVL-RSBE-USA-2, RVL-RSBE-USA-E0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

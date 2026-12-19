@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0014058",
+  "title": "Go, Diego, Go! - Safari Rescue",
+  "releases": [
+    {
+      "id": "RVR-0014308",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Go, Diego, Go! - Safari Rescue (Europe)",
+          "serial": "YEQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Go, Diego, Go! - Safari Rescue (Europe) (En,Fr)",
+          "serial": "YEQX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Go, Diego, Go! - Safari Rescue (Europe) (En,Fr,Nl)",
+          "serial": "YEQY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Go, Diego, Go! - Safari Rescue (USA)",
+          "serial": "YEQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

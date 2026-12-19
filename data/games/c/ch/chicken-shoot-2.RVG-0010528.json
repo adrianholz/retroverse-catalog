@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010528",
+  "title": "Chicken Shoot 2",
+  "year": 2005,
+  "developer": "FrontLine Studios",
+  "releases": [
+    {
+      "id": "RVR-0010757",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Chicken Shoot 2 (Europe) (En,Fr,De,Es,It)",
+          "hash": "21e76aea003b916a2beeddd5b71f8df5",
+          "serial": "B6GP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chicken Shoot 2 (USA)",
+          "hash": "4acb75f06293b30690e98740cf3e3f81",
+          "serial": "B6GE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

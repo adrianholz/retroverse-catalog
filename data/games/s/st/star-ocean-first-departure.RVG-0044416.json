@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044416",
+  "title": "Star Ocean - First Departure",
+  "releases": [
+    {
+      "id": "RVR-0045080",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Star Ocean - First Departure (Europe)",
+          "serial": "ULES-01154",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Ocean - First Departure (Japan, Korea)",
+          "serial": "UCKS-45081, ULJM-05290",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Ocean - First Departure (USA)",
+          "serial": "ULUS-10374",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

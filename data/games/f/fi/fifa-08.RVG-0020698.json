@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0020698",
+  "title": "FIFA 08",
+  "releases": [
+    {
+      "id": "RVR-0020949",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "FIFA 08 (Europe) (En,Nl)",
+          "serial": "RVL-RF8P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 08 (Europe) (Es,It)",
+          "serial": "RVL-RF8Y-EUT",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 08 (Europe) (Fr,De)",
+          "serial": "RVL-RF8X-EUU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 08 (Korea)",
+          "serial": "RVL-RF8K-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 08 (USA) (En,Es)",
+          "serial": "RVL-RF8E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

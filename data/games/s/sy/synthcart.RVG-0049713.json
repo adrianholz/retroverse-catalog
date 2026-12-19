@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0049713",
+  "title": "synthcart",
+  "releases": [
+    {
+      "id": "RVR-0050423",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "synthcart (Europe) (PAL) (Aftermarket) (Unl)",
+          "hash": "8b556c3d9ca8e5e6e665bd759b93ffae",
+          "source": "libretro-database"
+        },
+        {
+          "name": "synthcart (USA) (NTSC) (Aftermarket) (Unl)",
+          "hash": "2c2aea31b01c6126c1a43e10cacbfd58",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

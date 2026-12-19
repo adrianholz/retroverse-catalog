@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040149",
+  "title": "Warriors of Might and Magic",
+  "releases": [
+    {
+      "id": "RVR-0040813",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Warriors of Might and Magic (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50187",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warriors of Might and Magic (Japan)",
+          "serial": "SLPM-65132",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warriors of Might and Magic (USA)",
+          "serial": "SLUS-20006",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

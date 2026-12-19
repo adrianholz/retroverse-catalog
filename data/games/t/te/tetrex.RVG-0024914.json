@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024914",
+  "title": "TetreX",
+  "releases": [
+    {
+      "id": "RVR-0025565",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "TetreX (World) (Aftermarket) (Unl)",
+          "hash": "e3cb0de95f1b10b15aa13fed9a3be4e6",
+          "serial": "MK-0000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TetreX (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "34126ff3b2efb2b1a64805593e62a5e9",
+          "serial": "MK-0000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

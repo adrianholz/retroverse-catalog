@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0004331",
+  "title": "Hoshi no Kirby Super Deluxe",
+  "year": 1996,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0004359",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Hoshi no Kirby Super Deluxe (Japan)",
+          "hash": "8c4e1c308f4174fc506fecace989cc39",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hoshi no Kirby Super Deluxe (Japan) (Rev 1)",
+          "hash": "512711d3d095bf9718b6a996a85074d8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hoshi no Kirby Super Deluxe (Japan) (Rev 2)",
+          "hash": "d7b1247287d73713427b4e661a6c3613",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hoshi no Kirby Super Deluxe (Japan) (Rev 2) (Hoshi no Kirby - 20 Shuunen Special Collection)",
+          "hash": "6a6dc7bed9a55bfa7a5341d1df62cbcc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

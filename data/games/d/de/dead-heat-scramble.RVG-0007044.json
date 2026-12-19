@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007044",
+  "title": "Dead Heat Scramble",
+  "year": 1990,
+  "developer": "Copya System",
+  "releases": [
+    {
+      "id": "RVR-0007127",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Dead Heat Scramble (Japan) (En)",
+          "hash": "ff76e39f9ea003242f0adda707c953f7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Heat Scramble (USA)",
+          "hash": "c2212d75077638539d6af4673b4939e6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

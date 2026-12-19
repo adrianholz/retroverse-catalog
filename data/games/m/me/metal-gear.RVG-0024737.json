@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0024737",
+  "title": "Metal Gear",
+  "releases": [
+    {
+      "id": "RVR-0025387",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Metal Gear (World) (Aftermarket) (Unl)",
+          "hash": "af52dc45e702765fae7afb96a9930cd0",
+          "serial": "XXXXXXXX-XX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "c7086ec7bc21096c266eae0eb3b95e93",
+          "serial": "XXXXXXXX-XX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear (World) (v1.2) (Aftermarket) (Unl)",
+          "hash": "dcdff0b1ab5f502a6550bdca7c018636",
+          "serial": "XXXXXXXX-XX",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

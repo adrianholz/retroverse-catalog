@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0031534",
+  "title": "Nightmare Creatures",
+  "releases": [
+    {
+      "id": "RVR-0032198",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Nightmare Creatures (Europe)",
+          "serial": "SCES-00582",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nightmare Creatures (Germany)",
+          "serial": "SCES-00684",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nightmare Creatures (Japan)",
+          "serial": "SIPS-60027",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nightmare Creatures (USA)",
+          "serial": "SLUS-00582",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

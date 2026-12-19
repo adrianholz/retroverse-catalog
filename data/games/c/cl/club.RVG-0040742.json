@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040742",
+  "title": "The Club",
+  "releases": [
+    {
+      "id": "RVR-0041406",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Club, The (Europe) (En,Fr,Es,It)",
+          "serial": "BLES-00192",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Club, The (Korea) (En,Fr,Es,It)",
+          "serial": "BCKS-10043",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Club, The (Russia)",
+          "serial": "BLES-00193",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Club, The (USA) (En,Fr,Es,It)",
+          "serial": "BLUS-30108",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

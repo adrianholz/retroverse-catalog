@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016358",
+  "title": "Rayman DS",
+  "releases": [
+    {
+      "id": "RVR-0016608",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Rayman DS (Europe) (En,Fr,De,Es,It)",
+          "serial": "ARYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman DS (USA) (En,Fr,Es)",
+          "serial": "ARYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

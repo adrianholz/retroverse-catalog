@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0006220",
+  "title": "User Same Game",
+  "year": 1996,
+  "releases": [
+    {
+      "id": "RVR-0006266",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "User Same Game (Japan) (Data Pack)",
+          "hash": "417cac7b169d44e68346d2e5bfe874cc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "User Same Game (Japan) (Data Pack)",
+          "hash": "6bfc1aebbcdcb0617c2e702eda5d4c58",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

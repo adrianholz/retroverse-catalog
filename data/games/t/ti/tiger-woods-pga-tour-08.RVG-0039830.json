@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039830",
+  "title": "Tiger Woods PGA Tour 08",
+  "releases": [
+    {
+      "id": "RVR-0040494",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 08 (Europe, Australia) (En,Fr)",
+          "serial": "SLES-54867",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 08 (USA)",
+          "serial": "SLUS-21646",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

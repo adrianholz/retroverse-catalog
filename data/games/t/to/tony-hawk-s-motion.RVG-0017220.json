@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017220",
+  "title": "Tony Hawk's Motion",
+  "releases": [
+    {
+      "id": "RVR-0017471",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Tony Hawk's Motion (Europe)",
+          "serial": "CTWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Motion (USA)",
+          "serial": "CTWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

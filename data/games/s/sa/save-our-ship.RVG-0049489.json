@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049489",
+  "title": "Save Our Ship",
+  "developer": "TechnoVision",
+  "releases": [
+    {
+      "id": "RVR-0050195",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Save Our Ship (Europe)",
+          "hash": "01297d9b450455dd716db9658efb2fae",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Save Our Ship (USA)",
+          "hash": "49571b26f46620a85f93448359324c28",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

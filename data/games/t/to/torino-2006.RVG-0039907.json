@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039907",
+  "title": "Torino 2006",
+  "releases": [
+    {
+      "id": "RVR-0040571",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Torino 2006 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53901",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Torino 2006 (USA)",
+          "serial": "SLUS-21375",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

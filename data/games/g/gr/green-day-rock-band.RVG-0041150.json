@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041150",
+  "title": "Green Day - Rock Band",
+  "releases": [
+    {
+      "id": "RVR-0041814",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Green Day - Rock Band (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00787",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Green Day - Rock Band (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30350, BLUS-30573",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

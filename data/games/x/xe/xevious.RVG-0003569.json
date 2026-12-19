@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0003569",
+  "title": "Xevious",
+  "year": 1990,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0003580",
+      "system": "fds",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Xevious (Japan) (Disk Writer)",
+          "hash": "c02c267c6cb0d8e3a263ef2ff54dc1a5",
+          "serial": "XEV",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050600",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Xevious (Europe)",
+          "hash": "b1a9f196ce5f47ca8caf8fa7bc4ca46c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xevious (USA)",
+          "hash": "d7dc17379aa25e5ae3c14b9e780c6f6d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

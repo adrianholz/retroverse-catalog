@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0022502",
+  "title": "James Bond 007 - The Duel",
+  "year": 1993,
+  "developer": "The Kremlin",
+  "releases": [
+    {
+      "id": "RVR-0022763",
+      "system": "mastersystem",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "James Bond 007 - The Duel (Brazil) (En)",
+          "hash": "123a0199f0238a141a66d5746e63ed7e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "James Bond 007 - The Duel (Europe)",
+          "hash": "c52e496c497d427747769aaedfbb8dab",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023509",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "James Bond 007 - The Duel (Europe)",
+          "hash": "4190790937a1efaf2418917402b06e75",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

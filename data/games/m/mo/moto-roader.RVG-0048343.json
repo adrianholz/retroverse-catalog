@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048343",
+  "title": "Moto Roader",
+  "year": 1989,
+  "developer": "NCS Corporation",
+  "releases": [
+    {
+      "id": "RVR-0049021",
+      "system": "pcengine",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Moto Roader (Japan) (En)",
+          "hash": "6663e27f13af52f864f06781d1a00eb8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Moto Roader (USA)",
+          "hash": "1b10baf9f65c8339a507e382bda5ed44",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

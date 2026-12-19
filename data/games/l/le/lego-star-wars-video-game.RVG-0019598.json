@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019598",
+  "title": "LEGO Star Wars - The Video Game",
+  "releases": [
+    {
+      "id": "RVR-0019849",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "LEGO Star Wars - The Video Game (Europe)",
+          "serial": "DL-DOL-GL5P-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Star Wars - The Video Game (Europe) (Fr,De)",
+          "serial": "DL-DOL-GL5X-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Star Wars - The Video Game (USA)",
+          "serial": "DL-DOL-GL5E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

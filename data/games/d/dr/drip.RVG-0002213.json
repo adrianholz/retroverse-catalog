@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0002213",
+  "title": "Drip",
+  "releases": [
+    {
+      "id": "RVR-0002213",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Drip (World) (Proto 1) (Aftermarket) (Unl)",
+          "hash": "1f5cc642afad7940c4ee7816b9c329ae",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Drip (World) (Proto 2) (Aftermarket) (Unl)",
+          "hash": "0c5c901f2abb3ed977a85e8ae2c78dfd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Drip (World) (Proto 3) (Aftermarket) (Unl)",
+          "hash": "47935a92bf9f27d8455fd27b9215461f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Drip (World) (Proto 4) (Aftermarket) (Unl)",
+          "hash": "e7f326078ef8c5090a8694af6e0c98f2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

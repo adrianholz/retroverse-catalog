@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0023593",
+  "title": "Chuck Rock II - Son of Chuck",
+  "year": 1993,
+  "releases": [
+    {
+      "id": "RVR-0024048",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Chuck Rock II - Son of Chuck (Europe)",
+          "hash": "734cb71e8c88ef9c0560a233d2cbd19a",
+          "serial": "T-115016-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chuck Rock II - Son of Chuck (USA)",
+          "hash": "a9e607aed6b743ee42f9f9d25a49c881",
+          "serial": "T-115016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

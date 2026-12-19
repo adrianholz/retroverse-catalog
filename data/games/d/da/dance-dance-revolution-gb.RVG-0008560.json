@@ -1,0 +1,20 @@
+{
+  "id": "RVG-0008560",
+  "title": "Dance Dance Revolution GB",
+  "year": 2000,
+  "developer": "Now Production",
+  "releases": [
+    {
+      "id": "RVR-0008759",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Dance Dance Revolution GB (Japan)",
+          "hash": "c7cf1e919682b3ee613dd155cc12a15a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

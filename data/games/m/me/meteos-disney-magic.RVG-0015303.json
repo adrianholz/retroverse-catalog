@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015303",
+  "title": "Meteos - Disney Magic",
+  "releases": [
+    {
+      "id": "RVR-0015553",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Meteos - Disney Magic (Europe) (En,Fr,De,Es,It)",
+          "serial": "ADZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Meteos - Disney Magic (Japan)",
+          "serial": "ADZJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Meteos - Disney Magic (USA)",
+          "serial": "ADZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

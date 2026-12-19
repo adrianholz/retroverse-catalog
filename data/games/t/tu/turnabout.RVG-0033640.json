@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033640",
+  "title": "Turnabout",
+  "releases": [
+    {
+      "id": "RVR-0034304",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Turnabout (Europe)",
+          "serial": "SLES-04005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turnabout (USA)",
+          "serial": "SLUS-01499",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

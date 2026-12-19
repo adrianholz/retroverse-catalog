@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0038735",
+  "title": "Scarface - The World Is Yours",
+  "releases": [
+    {
+      "id": "RVR-0039399",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Scarface - The World Is Yours (Australia)",
+          "serial": "SLES-54534-ANZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scarface - The World Is Yours (Europe)",
+          "serial": "SLES-54271",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scarface - The World Is Yours (Europe) (En,Fr,Es,It)",
+          "serial": "SLES-54182",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scarface - The World Is Yours (Germany)",
+          "serial": "SLES-54183",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scarface - The World Is Yours (Russia)",
+          "serial": "SLES-54184",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scarface - The World Is Yours (USA)",
+          "serial": "SLUS-21111, SLUS-21111GH, SLUS-21492",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

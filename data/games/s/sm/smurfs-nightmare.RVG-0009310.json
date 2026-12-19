@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009310",
+  "title": "The Smurfs Nightmare",
+  "year": 1999,
+  "developer": "Bit Managers",
+  "releases": [
+    {
+      "id": "RVR-0009529",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Smurfs Nightmare, The (Europe) (En,Fr,De,Es)",
+          "hash": "5da63fe252b4cb3e17dd4986fb276690",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Smurfs Nightmare, The (USA)",
+          "hash": "20052c527795a4f332be14aff49d4d4b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

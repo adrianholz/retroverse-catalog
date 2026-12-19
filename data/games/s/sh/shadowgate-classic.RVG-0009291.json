@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0009291",
+  "title": "Shadowgate Classic",
+  "developer": "Infinite Ventures",
+  "releases": [
+    {
+      "id": "RVR-0009509",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Shadowgate Classic (Europe) (En,Fr,De,Es,Sv) (Rev 1) (GB Compatible)",
+          "hash": "90280833c156e2ca8e4eaa29adf369b2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadowgate Classic (USA, Europe) (En,Fr,De,Es,Sv) (GB Compatible)",
+          "hash": "9d79034c9b026f448f84f9898c6ccfd6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

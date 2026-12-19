@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0036560",
+  "title": "Jonny Moseley Mad Trix",
+  "releases": [
+    {
+      "id": "RVR-0037224",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Jonny Moseley Mad Trix (Europe)",
+          "serial": "SLES-50362",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jonny Moseley Mad Trix (Europe) (Es,It)",
+          "serial": "SLES-50620",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jonny Moseley Mad Trix (Europe) (Fr,De)",
+          "serial": "SLES-50619",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jonny Moseley Mad Trix (USA)",
+          "serial": "SLUS-20229",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

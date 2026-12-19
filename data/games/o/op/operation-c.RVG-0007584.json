@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007584",
+  "title": "Operation C",
+  "year": 1987,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0007727",
+      "system": "gb",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Operation C (USA)",
+          "hash": "c6effb3a51b36056411760d1ffe048f7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Operation C (World) (Contra Anniversary Collection)",
+          "hash": "a757dddda7b377c73cd8b7958b2115f6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

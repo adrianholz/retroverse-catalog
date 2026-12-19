@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011504",
+  "title": "Noddy - A Day in Toyland",
+  "year": 2006,
+  "developer": "Lucky Jump",
+  "releases": [
+    {
+      "id": "RVR-0011743",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Noddy - A Day in Toyland (Europe) (En,Fr,Es,It,Nl,Pt,Da)",
+          "hash": "59aee0a5bc39a0a026dcde89d6ccd4a4",
+          "serial": "BNKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Noddy - A Day in Toyland (USA) (En,Fr,Es)",
+          "hash": "fe8aac1a517af3ea89fd680536962ddf",
+          "serial": "BNKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046387",
+  "title": "Brutal Legend",
+  "releases": [
+    {
+      "id": "RVR-0047051",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Brutal Legend (Germany) (En,De,It)",
+          "serial": "EA-2245",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brutal Legend (Spain) (En,Es,It)",
+          "serial": "EA-2245",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brutal Legend (USA, Europe) (En,Fr,It)",
+          "serial": "EA-2245",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

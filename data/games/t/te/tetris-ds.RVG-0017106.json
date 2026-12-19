@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0017106",
+  "title": "Tetris DS",
+  "releases": [
+    {
+      "id": "RVR-0017356",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Tetris DS (Europe) (En,Fr,De,Es,It)",
+          "serial": "ATRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris DS (Japan)",
+          "serial": "ATRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris DS (Korea)",
+          "serial": "ATRK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris DS (USA) (Proto) (THQ)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris DS (USA, Australia)",
+          "serial": "ATRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

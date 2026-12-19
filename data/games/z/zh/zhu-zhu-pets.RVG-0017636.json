@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017636",
+  "title": "Zhu Zhu Pets",
+  "releases": [
+    {
+      "id": "RVR-0017887",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Zhu Zhu Pets (Europe)",
+          "serial": "BZZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zhu Zhu Pets (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "BZZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zhu Zhu Pets (USA)",
+          "serial": "BZZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

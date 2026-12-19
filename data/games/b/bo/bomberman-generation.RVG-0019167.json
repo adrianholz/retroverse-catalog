@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019167",
+  "title": "Bomberman Generation",
+  "releases": [
+    {
+      "id": "RVR-0019418",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Bomberman Generation (Europe) (En,Fr,De)",
+          "serial": "DL-DOL-GBGP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman Generation (Japan)",
+          "serial": "DL-DOL-GBGJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman Generation (USA)",
+          "serial": "DL-DOL-GBGE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman Generation (USA) (Rev 1)",
+          "serial": "DL-DOL-GBGE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

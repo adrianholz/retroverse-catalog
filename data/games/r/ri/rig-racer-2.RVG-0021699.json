@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021699",
+  "title": "Rig Racer 2",
+  "releases": [
+    {
+      "id": "RVR-0021950",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Rig Racer 2 (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RR2X-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rig Racer 2 (UK)",
+          "serial": "RVL-RR2P-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rig Racer 2 (USA)",
+          "serial": "RVL-RR2E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011349",
+  "title": "Megaman - Battle Network 4 - Blue Moon",
+  "developer": "Capcom Production Studio 2",
+  "releases": [
+    {
+      "id": "RVR-0011588",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Megaman - Battle Network 4 - Blue Moon (Europe)",
+          "hash": "6c653de4749981579252e59fcae956d5",
+          "serial": "B4BP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Megaman - Battle Network 4 - Blue Moon (Europe) (Virtual Console)",
+          "hash": "cd06fca8f11c9fbf1c89d067719cc7f6",
+          "serial": "B4BP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

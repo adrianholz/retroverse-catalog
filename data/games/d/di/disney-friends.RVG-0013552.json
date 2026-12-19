@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0013552",
+  "title": "Disney Friends",
+  "releases": [
+    {
+      "id": "RVR-0013802",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Disney Friends (Europe)",
+          "serial": "AXVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Friends (Germany)",
+          "serial": "AXVD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Friends (Italy)",
+          "serial": "AXVI",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Friends (Japan)",
+          "serial": "AXVJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Friends (Netherlands)",
+          "serial": "AXVH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Friends (USA)",
+          "serial": "AXVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

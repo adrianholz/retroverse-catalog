@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0032318",
+  "title": "Resident Evil",
+  "releases": [
+    {
+      "id": "RVR-0032982",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Resident Evil (Europe)",
+          "serial": "SLES-00200",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil (Europe) (EDC)",
+          "serial": "SLES-00200",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil (France)",
+          "serial": "SLES-00227",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil (France) (EDC)",
+          "serial": "SLES-00227",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil (Germany)",
+          "serial": "SLES-00228",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil (USA)",
+          "serial": "SLUS-00170",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

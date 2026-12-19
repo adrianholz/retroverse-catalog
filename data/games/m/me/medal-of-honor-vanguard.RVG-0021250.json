@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021250",
+  "title": "Medal of Honor - Vanguard",
+  "releases": [
+    {
+      "id": "RVR-0021501",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Medal of Honor - Vanguard (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RMVX-FRA, RVL-RMVX-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Vanguard (UK)",
+          "serial": "RVL-RMVP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Vanguard (USA)",
+          "serial": "RVL-RMVE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

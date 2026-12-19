@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0035909",
+  "title": "Ghost in the Shell - Stand Alone Complex",
+  "releases": [
+    {
+      "id": "RVR-0036573",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Ghost in the Shell - Stand Alone Complex (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53020",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghost in the Shell - Stand Alone Complex (USA)",
+          "serial": "SLUS-21006",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

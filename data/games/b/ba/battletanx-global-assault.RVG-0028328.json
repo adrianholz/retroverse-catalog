@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028328",
+  "title": "BattleTanx - Global Assault",
+  "releases": [
+    {
+      "id": "RVR-0028992",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "BattleTanx - Global Assault (Europe) (En,Es,It)",
+          "serial": "SLES-02774",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BattleTanx - Global Assault (Europe) (En,Fr,De)",
+          "serial": "SLES-02773",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BattleTanx - Global Assault (USA)",
+          "serial": "SLUS-01044",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029349",
+  "title": "Dungeon Creator",
+  "releases": [
+    {
+      "id": "RVR-0030013",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Dungeon Creator (Japan)",
+          "serial": "SLPS-00349",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dungeon Creator (Japan) (Disc 1)",
+          "serial": "SLPS-00370",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dungeon Creator (Japan) (Disc 2) (Memory Bank Disc)",
+          "serial": "SLPS-00371",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

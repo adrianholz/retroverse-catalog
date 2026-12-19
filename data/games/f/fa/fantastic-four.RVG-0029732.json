@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029732",
+  "title": "Fantastic Four",
+  "releases": [
+    {
+      "id": "RVR-0030396",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Fantastic Four (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-00548",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantastic Four (Japan)",
+          "serial": "SLPS-01034",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantastic Four (USA)",
+          "serial": "SLUS-00395",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

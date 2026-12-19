@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0026317",
+  "title": "NHL 97",
+  "releases": [
+    {
+      "id": "RVR-0026981",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "NHL 97 (Europe)",
+          "serial": "T-5016H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 97 (Germany)",
+          "serial": "T-5016H-18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 97 (Japan)",
+          "serial": "T-10620G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 97 (USA)",
+          "serial": "T-5016H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

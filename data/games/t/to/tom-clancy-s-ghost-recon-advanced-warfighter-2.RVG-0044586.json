@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0044586",
+  "title": "Tom Clancy's Ghost Recon - Advanced Warfighter 2",
+  "releases": [
+    {
+      "id": "RVR-0045250",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Tom Clancy's Ghost Recon - Advanced Warfighter 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00770",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon - Advanced Warfighter 2 (USA) (En,Fr,De,Es,It)",
+          "serial": "ULUS-10237, ULUS-10237GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

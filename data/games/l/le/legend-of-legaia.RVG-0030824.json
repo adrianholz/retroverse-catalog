@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0030824",
+  "title": "Legend of Legaia",
+  "releases": [
+    {
+      "id": "RVR-0031488",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Legend of Legaia (Europe)",
+          "serial": "SCES-01752",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Legaia (France)",
+          "serial": "SCES-01944",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Legaia (Germany)",
+          "serial": "SCES-01945",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Legaia (Italy)",
+          "serial": "SCES-01946",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Legaia (Spain)",
+          "serial": "SCES-01947",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Legaia (USA)",
+          "serial": "SCUS-94254",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

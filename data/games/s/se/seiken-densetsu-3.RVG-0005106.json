@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0005106",
+  "title": "Seiken Densetsu 3",
+  "year": 1995,
+  "releases": [
+    {
+      "id": "RVR-0005142",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Seiken Densetsu 3 (Japan)",
+          "hash": "58ebd7cbf28ceadc03aec4f448956a0b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Seiken Densetsu 3 (Japan) (Seiken Densetsu Collection)",
+          "hash": "2f766753e0848652d086df4837aa4423",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

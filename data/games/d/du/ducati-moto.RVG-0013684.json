@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013684",
+  "title": "Ducati Moto",
+  "releases": [
+    {
+      "id": "RVR-0013934",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Ducati Moto (Europe) (En,Fr,De,Es,It)",
+          "serial": "YDHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ducati Moto (USA)",
+          "serial": "YDHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

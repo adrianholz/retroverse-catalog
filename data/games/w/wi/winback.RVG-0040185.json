@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040185",
+  "title": "WinBack",
+  "releases": [
+    {
+      "id": "RVR-0040849",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "WinBack (Japan)",
+          "serial": "SLPM-62023, SLPM-62201, SLPM-62299, SLPM-62567",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WinBack (Korea)",
+          "serial": "SLPM-64502",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WinBack (Taiwan) (En,Ja,Zh)",
+          "serial": "SLPM-62163",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0043701",
+  "title": "Manhunt 2",
+  "releases": [
+    {
+      "id": "RVR-0044365",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Manhunt 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00756",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Manhunt 2 (USA, Canada)",
+          "serial": "ULUS-10280, ULUS-10280F",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

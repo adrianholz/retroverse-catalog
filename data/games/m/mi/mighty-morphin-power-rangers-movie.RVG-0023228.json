@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0023228",
+  "title": "Mighty Morphin Power Rangers - The Movie",
+  "year": 1995,
+  "developer": "Sims",
+  "releases": [
+    {
+      "id": "RVR-0023567",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Mighty Morphin Power Rangers - The Movie (USA, Europe, Brazil) (En)",
+          "hash": "f9acd8f01caa8d11150a53b37b435aa2",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024506",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Mighty Morphin Power Rangers - The Movie (Europe)",
+          "hash": "26fc4c87e79f3c30893012418df74a2d",
+          "serial": "MK-1578-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mighty Morphin Power Rangers - The Movie (USA)",
+          "hash": "bbf3c7bfad1e2110da1469c711949709",
+          "serial": "MK-1578-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

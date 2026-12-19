@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042835",
+  "title": "Call of Duty - Roads to Victory",
+  "releases": [
+    {
+      "id": "RVR-0043499",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Call of Duty - Roads to Victory (Europe) (En,Fr,Es,It)",
+          "serial": "ULES-00643",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Roads to Victory (Germany)",
+          "serial": "ULES-00644",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Roads to Victory (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "ULUS-10218",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

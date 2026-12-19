@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020887",
+  "title": "Harvest Moon - Tree of Tranquility",
+  "releases": [
+    {
+      "id": "RVR-0021138",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Harvest Moon - Tree of Tranquility (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-R84P-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harvest Moon - Tree of Tranquility (USA)",
+          "serial": "RVL-R84E-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harvest Moon - Tree of Tranquility (USA) (Rev 1)",
+          "serial": "RVL-R84E-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

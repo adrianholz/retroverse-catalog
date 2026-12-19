@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013876",
+  "title": "Final Fantasy XII - Revenant Wings",
+  "releases": [
+    {
+      "id": "RVR-0014126",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Final Fantasy XII - Revenant Wings (Europe) (En,Fr,De,Es,It)",
+          "serial": "AXFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy XII - Revenant Wings (Japan)",
+          "serial": "AXFJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy XII - Revenant Wings (USA)",
+          "serial": "AXFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

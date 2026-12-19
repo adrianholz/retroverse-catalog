@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0000014",
+  "title": "8 Eyes",
+  "year": 1988,
+  "developer": "Thinking Rabbit",
+  "releases": [
+    {
+      "id": "RVR-0000014",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "8 Eyes (Japan)",
+          "hash": "22b180b6060d45244a007f73da42d370",
+          "source": "libretro-database"
+        },
+        {
+          "name": "8 Eyes (USA)",
+          "hash": "b1680d0aa5416fc14cd256907f8add1f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "8 Eyes (USA, Europe) (Pixel Heart)",
+          "hash": "66e7c92302824d289c8f65acf7770b99",
+          "source": "libretro-database"
+        },
+        {
+          "name": "8 Eyes (World) (Digital)",
+          "hash": "b6d731ee3ff34e8b0b9f776329535c4d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

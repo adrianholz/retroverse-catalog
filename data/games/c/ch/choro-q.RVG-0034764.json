@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034764",
+  "title": "Choro Q",
+  "releases": [
+    {
+      "id": "RVR-0035428",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Choro Q (Europe)",
+          "serial": "SLES-53140",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Choro Q (USA)",
+          "serial": "SLUS-20930",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Choro Q (USA) (Trade Demo)",
+          "serial": "SLUS-28044",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

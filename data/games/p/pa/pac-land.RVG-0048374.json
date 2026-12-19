@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048374",
+  "title": "Pac-Land",
+  "year": 1989,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0049055",
+      "system": "pcengine",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Pac-Land (Japan) (En)",
+          "hash": "e77ad358d00d7e052a129fc232556ff1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Land (USA)",
+          "hash": "5cc45bfe5da979c51417e77bfe221a2b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

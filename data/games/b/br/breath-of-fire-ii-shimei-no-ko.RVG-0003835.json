@@ -1,0 +1,43 @@
+{
+  "id": "RVG-0003835",
+  "title": "Breath of Fire II - Shimei no Ko",
+  "year": 1994,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0003853",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Breath of Fire II - Shimei no Ko (Japan)",
+          "hash": "0ea349408473e47006fa2ad4471f4108",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Breath of Fire II - Shimei no Ko (Japan) (Rev 1)",
+          "hash": "9cfbb811463c24cbfb834941d1a73fff",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Breath of Fire II - Shimei no Ko (Japan) (Rev 1) (Virtual Console, Switch Online)",
+          "hash": "8690a2e361106de5fa21222f127774eb",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0010699",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Breath of Fire II - Shimei no Ko (Japan)",
+          "hash": "45fb38af8d17edd3bd14171d5fe3ab0e",
+          "serial": "AB2J",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

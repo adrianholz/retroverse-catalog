@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0021741",
+  "title": "SSX Blur",
+  "releases": [
+    {
+      "id": "RVR-0021992",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "SSX Blur (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RSXP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX Blur (Japan)",
+          "serial": "RVL-RSXJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX Blur (Korea)",
+          "serial": "RVL-RSXK-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX Blur (USA) (En,Fr)",
+          "serial": "RVL-RSXE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

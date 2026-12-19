@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003719",
+  "title": "Arcus Spirits",
+  "year": 1993,
+  "developer": "Wolf Team",
+  "releases": [
+    {
+      "id": "RVR-0003733",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Arcus Spirits (Japan)",
+          "hash": "1a4017d552b041f254e2e15bb6156450",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Arcus Spirits (USA) (Proto)",
+          "hash": "db313d0c844cf97d18075317ec9f7756",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

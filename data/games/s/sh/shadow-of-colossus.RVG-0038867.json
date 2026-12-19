@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038867",
+  "title": "Shadow of the Colossus",
+  "releases": [
+    {
+      "id": "RVR-0039531",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Shadow of the Colossus (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SCES-53326",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow of the Colossus (USA)",
+          "serial": "SCUS-97472",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026400",
+  "title": "Primal Rage",
+  "releases": [
+    {
+      "id": "RVR-0027064",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Primal Rage (Europe) (En,Fr,De,Es,It,Pt)",
+          "serial": "T-4802H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Primal Rage (Japan)",
+          "serial": "T-18614G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Primal Rage (USA)",
+          "serial": "T-4802H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0007846",
+  "title": "Star Trek - The Next Generation",
+  "developer": "Spectrum Holobyte",
+  "releases": [
+    {
+      "id": "RVR-0008016",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Star Trek - The Next Generation (Germany)",
+          "hash": "4d949294f3cda07f2d12e5f73e6caeaa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Trek - The Next Generation (Spain)",
+          "hash": "0d7ca0b0355f8eddc2846eaa8dac218c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Trek - The Next Generation (USA, Europe)",
+          "hash": "c9791e6cd453aeef19c722924521d381",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

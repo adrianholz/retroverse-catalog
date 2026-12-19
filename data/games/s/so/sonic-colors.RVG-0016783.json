@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016783",
+  "title": "Sonic Colors",
+  "releases": [
+    {
+      "id": "RVR-0017033",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Sonic Colors (Japan) (En,Ja,Fr,De,Es,It)",
+          "serial": "BXSJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Colors (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "BXSE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Colors (World) (Multiplayer) (DS Broadcast)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

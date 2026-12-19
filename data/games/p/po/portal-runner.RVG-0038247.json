@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038247",
+  "title": "Portal Runner",
+  "releases": [
+    {
+      "id": "RVR-0038911",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Portal Runner (Europe)",
+          "serial": "SLES-50263",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Portal Runner (Europe) (Fr,De,Es,It)",
+          "serial": "SLES-50444",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Portal Runner (USA)",
+          "serial": "SLUS-20003",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

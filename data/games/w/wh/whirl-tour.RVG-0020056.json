@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020056",
+  "title": "Whirl Tour",
+  "releases": [
+    {
+      "id": "RVR-0020307",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Whirl Tour (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GWUP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Whirl Tour (USA)",
+          "serial": "DL-DOL-GWUE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

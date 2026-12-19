@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042527",
+  "title": "White Knight Chronicles II",
+  "releases": [
+    {
+      "id": "RVR-0043191",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "White Knight Chronicles II (Europe) (En,Fr,De,Es,It)",
+          "serial": "BCES-01085",
+          "source": "libretro-database"
+        },
+        {
+          "name": "White Knight Chronicles II (UK)",
+          "serial": "BCES-01156",
+          "source": "libretro-database"
+        },
+        {
+          "name": "White Knight Chronicles II (USA) (En,Fr,Es)",
+          "serial": "BLUS-30784",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033064",
+  "title": "Street Fighter EX Plus Alpha",
+  "releases": [
+    {
+      "id": "RVR-0033728",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Street Fighter EX Plus Alpha (Europe)",
+          "serial": "SLES-00939",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter EX Plus Alpha (Japan)",
+          "serial": "SLPM-86041, SLPS-91088",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter EX Plus Alpha (USA)",
+          "serial": "SLUS-00548",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

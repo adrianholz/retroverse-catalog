@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034641",
+  "title": "Buzz! Junior - Jungle Party",
+  "releases": [
+    {
+      "id": "RVR-0035305",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Buzz! Junior - Jungle Party (Europe) (En,Sv,No,Da,Fi,Pl,Ru,El)",
+          "serial": "SCES-54220",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! Junior - Jungle Party (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt)",
+          "serial": "SCES-54219",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! Junior - Jungle Party (USA) (En,Fr,Es)",
+          "serial": "SCUS-97596, SCUS-97602",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

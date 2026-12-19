@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019505",
+  "title": "The Incredible Hulk - Ultimate Destruction",
+  "releases": [
+    {
+      "id": "RVR-0019756",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Incredible Hulk, The - Ultimate Destruction (Europe) (En,Es,It)",
+          "serial": "DL-DOL-GHUP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Incredible Hulk, The - Ultimate Destruction (France)",
+          "serial": "DL-DOL-GHUF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Incredible Hulk, The - Ultimate Destruction (USA)",
+          "serial": "DL-DOL-GHUE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

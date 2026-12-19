@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0023700",
+  "title": "El.Viento",
+  "year": 1991,
+  "developer": "Wolf Team",
+  "releases": [
+    {
+      "id": "RVR-0024177",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "El.Viento (Japan)",
+          "hash": "150e774ff1c31a76095a8bddf9975456",
+          "serial": "T-32063-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "El.Viento (USA)",
+          "hash": "6ddf640c2c5f91f12487d813b6257114",
+          "serial": "T-32063-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "El.Viento (World) (Evercade)",
+          "hash": "ee06e1e8446d34bc5f4aa4de019f34d3",
+          "serial": "T-32063-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "El.Viento (World) (Retro-Bit)",
+          "hash": "34f2abe8f13ca5a38e52b101a21a91c8",
+          "serial": "T-32063--00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

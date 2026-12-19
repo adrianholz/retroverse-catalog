@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042688",
+  "title": "Army of Two - The 40th Day",
+  "releases": [
+    {
+      "id": "RVR-0043352",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Army of Two - The 40th Day (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-01381",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Army of Two - The 40th Day (Japan)",
+          "serial": "ULJM-05849",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Army of Two - The 40th Day (USA)",
+          "serial": "ULUS-10472",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

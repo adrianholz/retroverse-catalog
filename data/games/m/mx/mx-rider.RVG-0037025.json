@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037025",
+  "title": "MX Rider",
+  "releases": [
+    {
+      "id": "RVR-0037689",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "MX Rider (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50132",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MX Rider (USA) (En,Fr,Es)",
+          "serial": "SLUS-20234",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

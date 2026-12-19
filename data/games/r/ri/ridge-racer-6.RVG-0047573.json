@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047573",
+  "title": "Ridge Racer 6",
+  "releases": [
+    {
+      "id": "RVR-0048237",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Ridge Racer 6 (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "NM-2003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ridge Racer 6 (Japan, Asia) (En,Ja,Fr,De,Es,It)",
+          "serial": "NM-2003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ridge Racer 6 (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "NM-2003",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

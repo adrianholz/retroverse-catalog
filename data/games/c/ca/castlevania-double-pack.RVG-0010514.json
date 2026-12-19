@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010514",
+  "title": "Castlevania Double Pack",
+  "year": 2006,
+  "developer": "Konami Computer Entertainment Tokyo",
+  "releases": [
+    {
+      "id": "RVR-0010743",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Castlevania Double Pack (Europe) (En,Fr,De)",
+          "hash": "c9f99ccdf29fe8f9b5dc52c3a84e95a3",
+          "serial": "BXKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania Double Pack (USA)",
+          "hash": "90d5887eaefd16478525478410155dec",
+          "serial": "BXKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

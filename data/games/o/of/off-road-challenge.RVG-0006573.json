@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006573",
+  "title": "Off Road Challenge",
+  "year": 1998,
+  "developer": "Avalanche Software",
+  "releases": [
+    {
+      "id": "RVR-0006619",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Off Road Challenge (Europe)",
+          "hash": "e96fecba52905db14addad7cfd61091f",
+          "serial": "NOFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Off Road Challenge (USA)",
+          "hash": "af7083fc0abcfd5a2c6a5e971453d831",
+          "serial": "NOFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

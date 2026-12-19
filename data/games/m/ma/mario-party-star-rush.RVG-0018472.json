@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0018472",
+  "title": "Mario Party - Star Rush",
+  "releases": [
+    {
+      "id": "RVR-0018723",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Mario Party - Star Rush (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru)",
+          "serial": "CTR-P-BAAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party - Star Rush (Japan)",
+          "serial": "CTR-P-BAAJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party - Star Rush (Korea)",
+          "serial": "CTR-P-BAAK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party - Star Rush (USA) (En,Fr,Es)",
+          "serial": "CTR-P-BAAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

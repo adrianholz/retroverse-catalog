@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037045",
+  "title": "Madden NFL 2002",
+  "releases": [
+    {
+      "id": "RVR-0037709",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Madden NFL 2002 (Europe, Australia)",
+          "serial": "SLES-50422",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 2002 (USA)",
+          "serial": "SLUS-20263",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

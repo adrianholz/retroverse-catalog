@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0008711",
+  "title": "Glocal Hexcite",
+  "year": 1998,
+  "developer": "Gu, Inc.",
+  "releases": [
+    {
+      "id": "RVR-0008916",
+      "system": "gbc",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Glocal Hexcite (Japan) (SGB Enhanced) (GB Compatible)",
+          "hash": "e019b0790ef6e7b2dd39afdbec8ba651",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0051327",
+      "system": "wonderswan",
+      "versions": [
+        {
+          "name": "Glocal Hexcite (Japan)",
+          "hash": "21744e51668ab1fca63e5b2a204c194d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

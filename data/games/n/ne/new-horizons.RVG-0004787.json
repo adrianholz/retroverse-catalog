@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0004787",
+  "title": "New Horizons",
+  "year": 1994,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0004817",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "New Horizons (USA)",
+          "hash": "6fe8db7c73bb14f322ca6045c2fde46a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024571",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "New Horizons (USA)",
+          "hash": "9ec6ceb468baee52cdede2595adc0f47",
+          "serial": "T-76126-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

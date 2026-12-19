@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040813",
+  "title": "Dead Rising 2 - Off the Record",
+  "releases": [
+    {
+      "id": "RVR-0041477",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dead Rising 2 - Off the Record (Europe) (En,Ja,Fr,Es,It,Ko)",
+          "serial": "BLES-01302",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Rising 2 - Off the Record (Japan)",
+          "serial": "BLJM-60341",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Rising 2 - Off the Record (USA) (En,Ja,Fr,Es,It,Ko)",
+          "serial": "BLUS-30763",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

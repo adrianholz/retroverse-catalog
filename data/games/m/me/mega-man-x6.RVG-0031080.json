@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0031080",
+  "title": "Mega Man X6",
+  "releases": [
+    {
+      "id": "RVR-0031744",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Mega Man X6 (Europe)",
+          "serial": "SLES-03778",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man X6 (Korea)",
+          "serial": "SLPM-88509",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man X6 (USA)",
+          "serial": "SLUS-01395",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man X6 (USA) (Rev 1)",
+          "serial": "SLUS-01395",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

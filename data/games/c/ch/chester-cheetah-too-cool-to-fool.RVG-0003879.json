@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0003879",
+  "title": "Chester Cheetah - Too Cool to Fool",
+  "year": 1992,
+  "developer": "Kaneko",
+  "releases": [
+    {
+      "id": "RVR-0003900",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Chester Cheetah - Too Cool to Fool (USA)",
+          "hash": "b9a3d2c89793e6a6a97010a08b8c05da",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024039",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Chester Cheetah - Too Cool to Fool (USA)",
+          "hash": "3ede93eaa945e70840631a2ad1f71bf6",
+          "serial": "T-33056-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

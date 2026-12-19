@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034491",
+  "title": "Beyond Good & Evil",
+  "releases": [
+    {
+      "id": "RVR-0035155",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Beyond Good & Evil (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-51917",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beyond Good & Evil (USA) (En,Fr,Es)",
+          "serial": "SLUS-20763",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

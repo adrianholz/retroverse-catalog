@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0047695",
+  "title": "The Simpsons Game",
+  "releases": [
+    {
+      "id": "RVR-0048359",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Simpsons Game, The (Asia)",
+          "serial": "EA-2057",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons Game, The (Europe) (En,No,Da,Fi)",
+          "serial": "EA-2057",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons Game, The (Europe) (Es,It)",
+          "serial": "EA-2057",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons Game, The (USA)",
+          "serial": "EA-2057",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

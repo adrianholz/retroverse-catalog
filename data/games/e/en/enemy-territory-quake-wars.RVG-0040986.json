@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040986",
+  "title": "Enemy Territory - Quake Wars",
+  "releases": [
+    {
+      "id": "RVR-0041650",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Enemy Territory - Quake Wars (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00184",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Enemy Territory - Quake Wars (Japan)",
+          "serial": "BLJS-10022",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Enemy Territory - Quake Wars (USA) (En,Fr)",
+          "serial": "BLUS-30132",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

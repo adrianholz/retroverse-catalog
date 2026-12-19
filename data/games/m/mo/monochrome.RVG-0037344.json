@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037344",
+  "title": "Monochrome",
+  "releases": [
+    {
+      "id": "RVR-0038008",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Monochrome (Japan)",
+          "serial": "SLPM-65682",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monochrome (Japan) (Shokai Genteiban)",
+          "serial": "SLPM-65681",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

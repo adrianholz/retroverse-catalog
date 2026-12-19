@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016580",
+  "title": "The Settlers",
+  "releases": [
+    {
+      "id": "RVR-0016830",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Settlers, The (Europe) (En,Fr,De,Es,It)",
+          "serial": "AUZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Settlers, The (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "AUZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Settlers, The (USA) (En,Fr,De,Es,It)",
+          "serial": "AUZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0006664",
+  "title": "SpaceStation Silicon Valley",
+  "year": 1998,
+  "developer": "DMA Design",
+  "releases": [
+    {
+      "id": "RVR-0006710",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "SpaceStation Silicon Valley (Europe) (En,Fr,De,Es,It,Nl,Pt)",
+          "hash": "fca7afcadcf5e5545a62919ba94dad18",
+          "serial": "NSVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SpaceStation Silicon Valley (Japan) (Proto)",
+          "hash": "e66ed1cc4ab95d0872bb2ebc49b206c4",
+          "serial": "NSVJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SpaceStation Silicon Valley (USA)",
+          "hash": "868b37d1b66d1d994e2bad4e218bf129",
+          "serial": "NSVE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SpaceStation Silicon Valley (USA) (Rev 1)",
+          "hash": "f1f1c5e2b895db63348bc738c0cdc645",
+          "serial": "NSVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024129",
+  "title": "Ranger X",
+  "year": 1993,
+  "developer": "GAU Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0024704",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Ranger X (Europe)",
+          "hash": "5f78d072f7e67972227d992d966a4879",
+          "serial": "MK-1076-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ranger X (USA)",
+          "hash": "4e8a318ba7f70b42816fbdafd2624bef",
+          "serial": "MK-1076-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

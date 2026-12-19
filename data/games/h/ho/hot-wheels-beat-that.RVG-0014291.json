@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014291",
+  "title": "Hot Wheels - Beat That!",
+  "releases": [
+    {
+      "id": "RVR-0014541",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Hot Wheels - Beat That! (Europe)",
+          "serial": "YHWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hot Wheels - Beat That! (Europe) (Fr,De,It)",
+          "serial": "YHWX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hot Wheels - Beat That! (USA)",
+          "serial": "YHWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

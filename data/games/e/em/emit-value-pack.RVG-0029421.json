@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029421",
+  "title": "Emit Value Pack",
+  "releases": [
+    {
+      "id": "RVR-0030085",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Emit Value Pack (Japan) (En,Ja) (Disc 1) (Vol. 1 - Toki no Maigo)",
+          "serial": "SLPS-00117",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Emit Value Pack (Japan) (En,Ja) (Disc 2) (Vol. 2 - Inochigake no Tabi)",
+          "serial": "SLPS-00118",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Emit Value Pack (Japan) (En,Ja) (Disc 3) (Vol. 3 - Watashi ni Sayonara wo)",
+          "serial": "SLPS-00119",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

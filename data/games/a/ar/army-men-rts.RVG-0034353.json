@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034353",
+  "title": "Army Men - RTS",
+  "releases": [
+    {
+      "id": "RVR-0035017",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Army Men - RTS (Europe)",
+          "serial": "SLES-50434",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Army Men - RTS (Europe) (Fr,De,Es,It)",
+          "serial": "SLES-50706",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Army Men - RTS (USA)",
+          "serial": "SLUS-20206",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

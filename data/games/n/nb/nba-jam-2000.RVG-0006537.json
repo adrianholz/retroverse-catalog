@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0006537",
+  "title": "NBA Jam 2000",
+  "year": 1999,
+  "releases": [
+    {
+      "id": "RVR-0006583",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "NBA Jam 2000 (Europe)",
+          "hash": "604feb17258044a3e6c3aa9d2c5b62f9",
+          "serial": "NJAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Jam 2000 (USA)",
+          "hash": "afecc9a2df7b1a66a6b7ab3aa8b4bd2e",
+          "serial": "NJAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

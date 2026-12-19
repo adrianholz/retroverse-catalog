@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026890",
+  "title": "WarCraft II - The Dark Saga",
+  "releases": [
+    {
+      "id": "RVR-0027554",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "WarCraft II - The Dark Saga (Europe) (En,Fr,De,Es,It)",
+          "serial": "T-5023H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WarCraft II - The Dark Saga (Japan)",
+          "serial": "T-10623G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WarCraft II - The Dark Saga (USA)",
+          "serial": "T-5023H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

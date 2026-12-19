@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0008796",
+  "title": "International Superstar Soccer 2000",
+  "developer": "Major A",
+  "releases": [
+    {
+      "id": "RVR-0009003",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "International Superstar Soccer 2000 (Europe)",
+          "hash": "c202f380d697a36347aa1fb628e89c4b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "International Superstar Soccer 2000 (USA)",
+          "hash": "344b42a5bf2f591c0ec86cae24238d6d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

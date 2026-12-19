@@ -1,0 +1,63 @@
+{
+  "id": "RVG-0003917",
+  "title": "Cool Spot",
+  "year": 1993,
+  "developer": "Virgin Interactive",
+  "releases": [
+    {
+      "id": "RVR-0003939",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Cool Spot (Europe)",
+          "hash": "cdc1a5d7cc32b4cb72879cbd54969080",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cool Spot (Japan)",
+          "hash": "96fdc424ea530dbf7c9c52e5a88d326e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cool Spot (USA)",
+          "hash": "f0d0e5294f70b037bdf1b619db41ebd4",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007102",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Cool Spot (Europe)",
+          "hash": "1ddff2c150456069776f8c79671cb9f7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cool Spot (USA)",
+          "hash": "27d7c8ae7cc36c1d5dfd8bd15df57e8d",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023416",
+      "system": "gamegear",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Cool Spot (Europe)",
+          "hash": "1ee49b56f0c349cc63eb0a60602f160e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cool Spot (USA)",
+          "hash": "7f55c7e4696a9ad316e57c3f14a77f39",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

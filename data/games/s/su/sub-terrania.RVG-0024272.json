@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0024272",
+  "title": "Sub-Terrania",
+  "year": 1994,
+  "developer": "Zyrinx",
+  "releases": [
+    {
+      "id": "RVR-0024876",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Sub-Terrania (Asia) (En)",
+          "hash": "160a5c43041904415aef38ba90838cc7",
+          "serial": "MK-1551-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sub-Terrania (Europe)",
+          "hash": "19d202d3dc41b74372cf6810989589ac",
+          "serial": "MK-1551-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sub-Terrania (USA)",
+          "hash": "d3bd3dc31b1903148c0ce92a98a6869a",
+          "serial": "MK-1551-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

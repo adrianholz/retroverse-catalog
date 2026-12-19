@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0043993",
+  "title": "PaRappa the Rapper",
+  "year": 2007,
+  "releases": [
+    {
+      "id": "RVR-0044657",
+      "system": "psp",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "PaRappa the Rapper (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "UCES-00775",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PaRappa the Rapper (Japan, Asia) (En,Ja)",
+          "serial": "UCAS-40135, UCJS-10046",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PaRappa the Rapper (USA)",
+          "serial": "UCUS-98702",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

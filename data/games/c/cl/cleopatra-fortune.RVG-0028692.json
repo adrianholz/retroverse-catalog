@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028692",
+  "title": "Cleopatra Fortune",
+  "releases": [
+    {
+      "id": "RVR-0029356",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Cleopatra Fortune (Europe)",
+          "serial": "SLES-03935",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cleopatra Fortune (Japan)",
+          "serial": "SLPS-03187",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

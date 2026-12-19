@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004677",
+  "title": "Metal Marines",
+  "year": 1993,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0004706",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Metal Marines (Europe)",
+          "hash": "9d69898691e9e6a434abb10afa2e8782",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Marines (USA)",
+          "hash": "643058311eb11c1e0e0947bb27c77d49",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Marines (World) (Evercade)",
+          "hash": "9292200f3102430d0bb1138e073ba364",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

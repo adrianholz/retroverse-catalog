@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011931",
+  "title": "Stuntman",
+  "year": 2003,
+  "developer": "Velez & Dubail",
+  "releases": [
+    {
+      "id": "RVR-0012179",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Stuntman (Europe) (En,Fr,De,Es,It)",
+          "hash": "dfd7387e205c01a4f044e3a1d4aaea68",
+          "serial": "AUXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stuntman (USA) (En,Fr,Es)",
+          "hash": "870aaedb84a214fa52b167a37c94b591",
+          "serial": "AUXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

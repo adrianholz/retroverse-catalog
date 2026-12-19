@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023752",
+  "title": "Forgotten Worlds",
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0024236",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Forgotten Worlds (World) (En,Ja)",
+          "hash": "c526426ebe919d4cd8fbb86157c0293e",
+          "serial": "00004016-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Forgotten Worlds (World) (En,Ja) (Rev A)",
+          "hash": "c4b93e3420db39c312c2b4ba2b2a493f",
+          "serial": "00004016-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

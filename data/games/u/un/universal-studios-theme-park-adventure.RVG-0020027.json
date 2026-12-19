@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020027",
+  "title": "Universal Studios Theme Park Adventure",
+  "releases": [
+    {
+      "id": "RVR-0020278",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Universal Studios Theme Park Adventure (Europe) (En,Fr,De,Es)",
+          "serial": "DL-DOL-GUSP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Universal Studios Theme Park Adventure (USA)",
+          "serial": "DL-DOL-GUSE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

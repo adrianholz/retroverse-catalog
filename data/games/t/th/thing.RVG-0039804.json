@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039804",
+  "title": "The Thing",
+  "releases": [
+    {
+      "id": "RVR-0040468",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Thing, The (Europe) (En,Fr,Es,It)",
+          "serial": "SLES-50975",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thing, The (Germany)",
+          "serial": "SLES-50976",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thing, The (USA)",
+          "serial": "SLUS-20371",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

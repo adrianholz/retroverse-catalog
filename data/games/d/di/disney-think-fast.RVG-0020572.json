@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0020572",
+  "title": "Disney Think Fast",
+  "releases": [
+    {
+      "id": "RVR-0020823",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Disney Think Fast (Europe)",
+          "serial": "RVL-RXDP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Think Fast (Europe) (Es,It)",
+          "serial": "RVL-RXDY-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Think Fast (Russia)",
+          "serial": "RVL-RXDR-RUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Think Fast (USA)",
+          "serial": "RVL-RXDE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

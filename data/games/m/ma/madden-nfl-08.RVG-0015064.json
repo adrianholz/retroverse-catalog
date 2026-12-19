@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015064",
+  "title": "Madden NFL 08",
+  "releases": [
+    {
+      "id": "RVR-0015314",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Madden NFL 08 (Europe)",
+          "serial": "A5UP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 08 (USA)",
+          "serial": "A5UE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

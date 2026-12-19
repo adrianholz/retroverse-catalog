@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034735",
+  "title": "Chain Dive",
+  "releases": [
+    {
+      "id": "RVR-0035399",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Chain Dive (Japan)",
+          "serial": "SCPS-15054",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chain Dive (Japan) (Taikenban)",
+          "serial": "PAPX-90232",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

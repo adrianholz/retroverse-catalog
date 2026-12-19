@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0034122",
+  "title": "007 - Nightfire",
+  "releases": [
+    {
+      "id": "RVR-0034786",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "007 - Nightfire (Asia)",
+          "serial": "SLAJ-25001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Nightfire (Europe) (De,Es)",
+          "serial": "SLES-51260",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Nightfire (Europe) (En,Fr,It,Nl,Sv)",
+          "serial": "SLES-51258",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Nightfire (Japan)",
+          "serial": "SLPM-65538, SLPM-66615, SLPS-25203",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Nightfire (Korea)",
+          "serial": "SLKA-25004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Nightfire (USA)",
+          "serial": "SLUS-20579",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

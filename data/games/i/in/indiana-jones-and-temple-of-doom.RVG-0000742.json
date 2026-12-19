@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000742",
+  "title": "Indiana Jones and the Temple of Doom",
+  "year": 1988,
+  "developer": "Tengen",
+  "releases": [
+    {
+      "id": "RVR-0000742",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Indiana Jones and the Temple of Doom (USA)",
+          "hash": "903d5d9e3cb33029821f5808865bc1e5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Indiana Jones and the Temple of Doom (USA) (Rev 1)",
+          "hash": "06022f6f366b5e0faac182a0c789d54e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

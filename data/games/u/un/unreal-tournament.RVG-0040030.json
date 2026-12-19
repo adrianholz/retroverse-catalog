@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040030",
+  "title": "Unreal Tournament",
+  "releases": [
+    {
+      "id": "RVR-0040694",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Unreal Tournament (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50074",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Unreal Tournament (USA)",
+          "serial": "SLUS-20034",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

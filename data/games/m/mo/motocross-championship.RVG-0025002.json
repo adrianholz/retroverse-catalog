@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025002",
+  "title": "Motocross Championship",
+  "year": 1995,
+  "developer": "Artech Studios",
+  "releases": [
+    {
+      "id": "RVR-0025657",
+      "system": "sega32x",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Motocross Championship (Europe)",
+          "hash": "6bc365808a00b8a640dd86ccb5a0ea24",
+          "serial": "MK-84600-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Motocross Championship (USA)",
+          "hash": "2c4a934985021624d48725b8d7b039e8",
+          "serial": "MK-84600-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

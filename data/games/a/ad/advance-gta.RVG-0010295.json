@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010295",
+  "title": "Advance GTA",
+  "year": 2001,
+  "developer": "MTO",
+  "releases": [
+    {
+      "id": "RVR-0010517",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Advance GTA (Japan) (En)",
+          "hash": "65fb37341bb23e897deaa49e17ee3bc0",
+          "serial": "AG7J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Advance GTA (Japan) (En) (Rev 1)",
+          "hash": "266da549741dbc9b9c902c113b13b4b6",
+          "serial": "AG7J",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

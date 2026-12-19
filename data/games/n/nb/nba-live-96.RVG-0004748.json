@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0004748",
+  "title": "NBA Live 96",
+  "year": 1995,
+  "releases": [
+    {
+      "id": "RVR-0004778",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "NBA Live 96 (Europe)",
+          "hash": "6e0dc79e19307e6961390553a79ab4cf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 96 (USA)",
+          "hash": "9299bd183eb84d5ae7a3661438002e31",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

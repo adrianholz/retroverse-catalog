@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001745",
+  "title": "Youkai Club",
+  "year": 1987,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0001745",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Youkai Club (Japan)",
+          "hash": "ab6a36e6cb684561ff64906a65077986",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Youkai Club (Japan) (Rev 1)",
+          "hash": "c87401b0d711091beae7beb19cb14961",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

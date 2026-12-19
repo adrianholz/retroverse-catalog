@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0005183",
+  "title": "The Smurfs Travel the World",
+  "year": 1995,
+  "developer": "Virtual Studio",
+  "releases": [
+    {
+      "id": "RVR-0005221",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Smurfs Travel the World, The (Europe) (En,Fr,De,Es)",
+          "hash": "5e2c747b0b106df325e3d5904db66615",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007971",
+      "system": "gb",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Smurfs Travel the World, The (Europe) (En,Fr,De,Es)",
+          "hash": "072e25973dc896758749c55d2698be88",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

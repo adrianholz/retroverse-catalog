@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011846",
+  "title": "The Sims - Bustin' Out",
+  "year": 2003,
+  "developer": "Griptonite Games",
+  "releases": [
+    {
+      "id": "RVR-0012094",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Sims, The - Bustin' Out (USA) (En,Fr,De,Es,It,Nl) (Rev 1)",
+          "hash": "eb73bdf597637bed97885296a68250df",
+          "serial": "ASIE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sims, The - Bustin' Out (USA, Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "e429ce307fe06dbcd7724552ff0339d7",
+          "serial": "ASIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

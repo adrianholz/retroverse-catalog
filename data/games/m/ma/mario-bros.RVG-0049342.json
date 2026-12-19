@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0049342",
+  "title": "Mario Bros.",
+  "year": 1983,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0050045",
+      "system": "atari2600",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Mario Bros. (USA)",
+          "hash": "e908611d99890733be31733a979c62d8",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050471",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Mario Bros. (USA)",
+          "hash": "d00dff571bfa57c7ff7880c3ce03b178",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Bros. (USA) (Alt)",
+          "hash": "0ad079027090c427e9d939bad318d846",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050563",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Mario Bros. (Europe)",
+          "hash": "d2e861306be78e44248bb71d7475d8a3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Bros. (USA)",
+          "hash": "431ca060201ee1f9eb49d44962874049",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

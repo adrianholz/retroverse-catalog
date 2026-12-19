@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025369",
+  "title": "Blackhole Assault",
+  "releases": [
+    {
+      "id": "RVR-0026033",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Blackhole Assault (Europe)",
+          "serial": "4405",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blackhole Assault (USA)",
+          "serial": "PN-6400",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

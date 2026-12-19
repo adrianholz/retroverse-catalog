@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0000028",
+  "title": "Advanced Dungeons & Dragons - Hillsfar",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0000028",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Advanced Dungeons & Dragons - Hillsfar (Japan)",
+          "hash": "8c30921b9328f4094acde55bbfaa0776",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Advanced Dungeons & Dragons - Hillsfar (USA)",
+          "hash": "b1c2df446373777bb72ee2337ced5792",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "RVG-0006479",
+  "title": "The Legend of Zelda - Ocarina of Time",
+  "year": 1998,
+  "developer": "Nintendo EAD",
+  "releases": [
+    {
+      "id": "RVR-0006525",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Legend of Zelda, The - Ocarina of Time (Europe) (En,Fr,De)",
+          "hash": "e040de91a74b61e3201db0e2323f768a",
+          "serial": "NZLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Ocarina of Time (Europe) (En,Fr,De) (Rev 1)",
+          "hash": "d714580dd74c2c033f5e1b6dc0aeac77",
+          "serial": "NZLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Ocarina of Time (Europe) (GameCube)",
+          "hash": "2c27b4e000e85fd78dbca551f1b1c965",
+          "serial": "NZLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Ocarina of Time (USA)",
+          "hash": "5bd1fe107bf8106b2ab6650abecd54d6",
+          "serial": "CZLE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Ocarina of Time (USA) (GameCube)",
+          "hash": "cd09029edcfb7c097ac01986a0f83d3f",
+          "serial": "CZLE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Ocarina of Time (USA) (LodgeNet)",
+          "hash": "74072c944a82c34190f412ee96a51b13",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Ocarina of Time (USA) (Rev 1)",
+          "hash": "721fdcc6f5f34be55c43a807f2a16af4",
+          "serial": "CZLE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Ocarina of Time (USA) (Rev 2)",
+          "hash": "57a9719ad547c516342e1a15d5c28c3d",
+          "serial": "CZLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

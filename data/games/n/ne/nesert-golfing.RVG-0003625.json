@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003625",
+  "title": "NESert Golfing",
+  "releases": [
+    {
+      "id": "RVR-0003636",
+      "system": "fds",
+      "versions": [
+        {
+          "name": "NESert Golfing (World) (Aftermarket) (Unl)",
+          "hash": "5fe8d15c7279b077ba7847baa7e95a30",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NESert Golfing (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "c3af62f622aa9c46d30fdf84edf93de6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

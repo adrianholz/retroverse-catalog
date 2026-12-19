@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020697",
+  "title": "F1 2009",
+  "releases": [
+    {
+      "id": "RVR-0020948",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "F1 2009 (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-R9FP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2009 (Japan)",
+          "serial": "RVL-R9FJ-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2009 (USA) (En,Fr,Es)",
+          "serial": "RVL-R9FE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

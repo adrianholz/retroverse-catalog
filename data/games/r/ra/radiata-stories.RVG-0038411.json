@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038411",
+  "title": "Radiata Stories",
+  "releases": [
+    {
+      "id": "RVR-0039075",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Radiata Stories (Japan)",
+          "serial": "SLPM-65800",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Radiata Stories (USA)",
+          "serial": "SLUS-21262",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

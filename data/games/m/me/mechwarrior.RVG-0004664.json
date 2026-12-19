@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0004664",
+  "title": "MechWarrior",
+  "year": 1993,
+  "developer": "Beam Software",
+  "releases": [
+    {
+      "id": "RVR-0004693",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "MechWarrior (Europe)",
+          "hash": "2c3b742c31ecfb1d7e316ed344d808c7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MechWarrior (France)",
+          "hash": "c320825e5ea7e4f1641071ad6524c727",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MechWarrior (Germany)",
+          "hash": "bb4ca7b4dca71c3b8dcae129f6072313",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MechWarrior (Italy)",
+          "hash": "6abe3f39c2f6f58986dd8665c1147aa1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MechWarrior (Spain)",
+          "hash": "ae1525bf00efecc378c86048d2fdba4f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MechWarrior (USA)",
+          "hash": "71516a3b67963cf91055a6c78566a1ba",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0043854",
+  "title": "NBA 2K10",
+  "year": 2009,
+  "releases": [
+    {
+      "id": "RVR-0044518",
+      "system": "psp",
+      "year": 2009,
+      "versions": [
+        {
+          "name": "NBA 2K10 (Europe)",
+          "serial": "ULES-01342",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K10 (Japan)",
+          "serial": "ULJS-00232",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K10 (USA)",
+          "serial": "ULUS-10474",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

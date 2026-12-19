@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010467",
+  "title": "Bratz",
+  "year": 2003,
+  "developer": "DC Studios",
+  "releases": [
+    {
+      "id": "RVR-0010691",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Bratz (Europe) (En,Fr,De,Es,It)",
+          "hash": "accb22e06c37f68b55d8fa34853f885b",
+          "serial": "A2RP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz (USA) (En,Fr,Es)",
+          "hash": "8b809080a689886e7877ec89eb82ae99",
+          "serial": "A2RE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

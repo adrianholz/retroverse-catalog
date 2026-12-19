@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0038511",
+  "title": "Ridge Racer V",
+  "releases": [
+    {
+      "id": "RVR-0039175",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Ridge Racer V (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-50000",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ridge Racer V (Japan)",
+          "serial": "SLPS-20001, SLPS-71502",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ridge Racer V (Japan) (Taikenban)",
+          "serial": "SLPM-60109",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ridge Racer V (USA)",
+          "serial": "SLUS-20002",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

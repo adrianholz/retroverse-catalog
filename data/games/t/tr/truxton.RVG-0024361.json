@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0024361",
+  "title": "Truxton",
+  "year": 1989,
+  "developer": "Toaplan",
+  "releases": [
+    {
+      "id": "RVR-0024988",
+      "system": "megadrive",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Truxton (World)",
+          "hash": "75a42b19e5503c72b21018699314db0b",
+          "serial": "G-4020-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Truxton (World) (Arcade Audio) (Mega Drive Mini 2, Genesis Mini 2)",
+          "hash": "264d4cffe87ded2478a0aabd76c9e3b6",
+          "serial": "G-4020-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Truxton (World) (Retro-Bit)",
+          "hash": "cd0b9a42fe596605ddef0fb92c4252ed",
+          "serial": "G-4020---00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

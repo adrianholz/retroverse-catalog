@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0052335",
+  "title": "BC's Quest for Tires",
+  "developer": "Sydney Development",
+  "releases": [
+    {
+      "id": "RVR-0053140",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "BC's Quest for Tires (Canada)",
+          "hash": "a1fa161de97e6084691f3bc6f5f46f55",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BC's Quest for Tires (USA)",
+          "hash": "737c5247b06a7af4f9c59f46791f3bc2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

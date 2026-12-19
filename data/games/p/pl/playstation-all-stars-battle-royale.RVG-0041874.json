@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041874",
+  "title": "PlayStation All-Stars Battle Royale",
+  "releases": [
+    {
+      "id": "RVR-0042538",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "PlayStation All-Stars Battle Royale (Asia)",
+          "serial": "BCAS-20253",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PlayStation All-Stars Battle Royale (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-01435",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PlayStation All-Stars Battle Royale (Japan) (En,Ja)",
+          "serial": "BCJS-30088",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PlayStation All-Stars Battle Royale (UK)",
+          "serial": "BCES-01436",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PlayStation All-Stars Battle Royale (USA) (En,Fr,Es,Pt)",
+          "serial": "BCUS-98472, XCUS-00003",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

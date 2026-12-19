@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023197",
+  "title": "Kawasaki Superbike Challenge",
+  "year": 1995,
+  "developer": "Teque",
+  "releases": [
+    {
+      "id": "RVR-0023523",
+      "system": "gamegear",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Kawasaki Superbike Challenge (Europe)",
+          "hash": "6d8c0f7f54a59c87fc5a8f279b72a922",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kawasaki Superbike Challenge (USA)",
+          "hash": "17715be2dfe0163a6b020435459242ac",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

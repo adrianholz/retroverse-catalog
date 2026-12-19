@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0011143",
+  "title": "King Kong - The Official Game of the Movie",
+  "releases": [
+    {
+      "id": "RVR-0011380",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "King Kong - The Official Game of the Movie (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "06de64363cfc09ab7e5bdf4b03bbf6ac",
+          "serial": "BKQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King Kong - The Official Game of the Movie (Europe) (En,Sv,No,Da,Fi)",
+          "hash": "94bdc794be9af6ec327e2df9394891fd",
+          "serial": "BKQX",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

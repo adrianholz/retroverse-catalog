@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027821",
+  "title": "WWF Attitude",
+  "releases": [
+    {
+      "id": "RVR-0028485",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "WWF Attitude (Germany)",
+          "serial": "T-8103D-18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF Attitude (USA)",
+          "serial": "T-8103N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

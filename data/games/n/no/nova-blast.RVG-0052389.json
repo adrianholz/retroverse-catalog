@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0052389",
+  "title": "Nova Blast",
+  "year": 1983,
+  "developer": "Imagic",
+  "releases": [
+    {
+      "id": "RVR-0053223",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Nova Blast (USA, Europe)",
+          "hash": "745067096d2dda2c62874b60bab4f625",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053389",
+      "system": "intellivision",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Nova Blast (USA, Europe)",
+          "hash": "74edfe78c836ac3844e7676bfe61efc5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

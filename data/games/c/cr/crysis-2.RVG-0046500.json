@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0046500",
+  "title": "Crysis 2",
+  "releases": [
+    {
+      "id": "RVR-0047164",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Crysis 2 (Europe) (De,Tr)",
+          "serial": "EA-2275",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crysis 2 (Europe) (Es,It)",
+          "serial": "EA-2275",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crysis 2 (Japan)",
+          "serial": "EA-2275",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crysis 2 (Russia) (Pl,Ru)",
+          "serial": "EA-2275",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crysis 2 (World) (En,Fr)",
+          "serial": "EA-2275",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

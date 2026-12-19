@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0023976",
+  "title": "Mig-29 Fighter Pilot",
+  "year": 1993,
+  "developer": "Domark",
+  "releases": [
+    {
+      "id": "RVR-0024502",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Mig-29 Fighter Pilot (Europe) (En,Fr,De,Es,It,Nl,Sv,Fi)",
+          "hash": "84fd44b42aa725c3a3132bca77b0a049",
+          "serial": "T-088026-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mig-29 Fighter Pilot (Japan)",
+          "hash": "db69170eaa55e68ca07933ceb308f0d0",
+          "serial": "T-48133-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mig-29 Fighter Pilot (USA)",
+          "hash": "e7ab4977ef73dd022efb810f5eaa75a1",
+          "serial": "T-088026-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042456",
+  "title": "Uncharted 3 - Drake's Deception",
+  "releases": [
+    {
+      "id": "RVR-0043120",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Uncharted 3 - Drake's Deception (Asia) (En,Zh,Ko)",
+          "serial": "BCAS-25009, BCKS-15010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Uncharted 3 - Drake's Deception (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,El,Cs,Tr)",
+          "serial": "BCES-01175/ANZ, BCES-01175/E, BCES-01175/EUR, BCES-01175/GER, BCES-01175/ITA, BCES-01175/RUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Uncharted 3 - Drake's Deception (UK)",
+          "serial": "BCES-01176",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Uncharted 3 - Drake's Deception (USA, Canada) (En,Fr,Es,Pt)",
+          "serial": "BCUS-98233, BCUS-98379",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

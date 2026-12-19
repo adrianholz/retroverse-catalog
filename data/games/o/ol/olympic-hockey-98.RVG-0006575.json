@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006575",
+  "title": "Olympic Hockey 98",
+  "year": 1998,
+  "developer": "Treyarch",
+  "releases": [
+    {
+      "id": "RVR-0006621",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Olympic Hockey 98 (Europe) (En,Fr,De,Es)",
+          "hash": "465dfd27ddab4f5488f4dadc09b7f938",
+          "serial": "NHNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Olympic Hockey 98 (Japan)",
+          "hash": "8a964671c5a4f4fc62787f1f25edd70d",
+          "serial": "NHNJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Olympic Hockey 98 (USA)",
+          "hash": "9c99c6d9ea98a960056c531cb78eb35b",
+          "serial": "NHNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

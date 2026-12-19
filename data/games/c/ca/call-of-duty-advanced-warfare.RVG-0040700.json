@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0040700",
+  "title": "Call of Duty - Advanced Warfare",
+  "releases": [
+    {
+      "id": "RVR-0041364",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Call of Duty - Advanced Warfare (Europe) (Pl,Ru)",
+          "serial": "BLES-02078",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Advanced Warfare (Europe, Asia) (En,Fr,De,Es,It)",
+          "serial": "BLAS-50768, BLES-02077",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Advanced Warfare (Japan) (Fukikaeban)",
+          "serial": "BLJM-61228",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Advanced Warfare (Japan) (Jimakuban)",
+          "serial": "BLJM-61227",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Advanced Warfare (UAE) (En,Ar)",
+          "serial": "BLES-02079",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Advanced Warfare (USA, Canada) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31466, BLUS-31466WF",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

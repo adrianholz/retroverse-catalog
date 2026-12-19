@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0029976",
+  "title": "Ghost in the Shell",
+  "releases": [
+    {
+      "id": "RVR-0030640",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Ghost in the Shell (Europe)",
+          "serial": "SCES-01050",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghost in the Shell (France)",
+          "serial": "SCES-01074",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghost in the Shell (Germany)",
+          "serial": "SCES-01075",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghost in the Shell (USA)",
+          "serial": "SLUS-00552",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

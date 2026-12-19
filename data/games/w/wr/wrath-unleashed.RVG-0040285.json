@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040285",
+  "title": "Wrath Unleashed",
+  "releases": [
+    {
+      "id": "RVR-0040949",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Wrath Unleashed (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52101",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wrath Unleashed (USA)",
+          "serial": "SLUS-20840",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

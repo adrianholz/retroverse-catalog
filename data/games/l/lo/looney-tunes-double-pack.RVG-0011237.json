@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0011237",
+  "title": "Looney Tunes Double Pack",
+  "year": 2005,
+  "releases": [
+    {
+      "id": "RVR-0011474",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Looney Tunes Double Pack (Europe)",
+          "hash": "60782a90b8d365bf0dbe723034f8b3da",
+          "serial": "BLNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Looney Tunes Double Pack (USA)",
+          "hash": "678cff8d9901d9c7abedb2272968a74e",
+          "serial": "BLNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

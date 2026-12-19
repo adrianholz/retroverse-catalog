@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0019273",
+  "title": "Disney-Pixar Cars",
+  "releases": [
+    {
+      "id": "RVR-0019524",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Disney-Pixar Cars (Europe)",
+          "serial": "DL-DOL-GKJP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars (France)",
+          "serial": "DL-DOL-GKJF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars (Germany)",
+          "serial": "DL-DOL-GKJD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars (Japan)",
+          "serial": "DL-DOL-GKJJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars (Netherlands)",
+          "serial": "DL-DOL-GKJH-HOL",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars (Spain)",
+          "serial": "DL-DOL-GKJS-ESP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars (USA)",
+          "serial": "DL-DOL-GKJE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

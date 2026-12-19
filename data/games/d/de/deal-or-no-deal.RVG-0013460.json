@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0013460",
+  "title": "Deal or No Deal",
+  "releases": [
+    {
+      "id": "RVR-0013710",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Deal or No Deal (Australia)",
+          "serial": "YLAU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Deal or No Deal (Germany)",
+          "serial": "YLAD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Deal or No Deal (Netherlands)",
+          "serial": "YLAH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Deal or No Deal (USA)",
+          "serial": "YDLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

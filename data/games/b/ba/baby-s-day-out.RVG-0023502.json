@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023502",
+  "title": "Baby's Day Out",
+  "year": 1994,
+  "developer": "Designer Software",
+  "releases": [
+    {
+      "id": "RVR-0023930",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Baby's Day Out (USA) (Proto 1)",
+          "hash": "1412b2ee0dcc0cd191edf1cc3c3631f6",
+          "serial": "TSNEAKE-RS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baby's Day Out (USA) (Proto 2)",
+          "hash": "4414423f27efd460b578833a270ee04c",
+          "serial": "T-112056-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

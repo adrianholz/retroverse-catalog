@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007912",
+  "title": "Teenage Mutant Ninja Turtles",
+  "year": 1990,
+  "developer": "Ultra Games",
+  "releases": [
+    {
+      "id": "RVR-0008089",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Teenage Mutant Ninja Turtles (Japan)",
+          "hash": "3e7d080982af3aedb9c7e9dc5486b468",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles (Japan) (Cowabunga Collection, The)",
+          "hash": "b990a1214b0c0c4f6eb079d80c8a9cbf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

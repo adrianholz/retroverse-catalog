@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0043851",
+  "title": "NBA 08",
+  "year": 2007,
+  "releases": [
+    {
+      "id": "RVR-0044515",
+      "system": "psp",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "NBA 08 (Asia)",
+          "serial": "UCAS-40181, UCKS-45070",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 08 (USA)",
+          "serial": "UCUS-98699",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

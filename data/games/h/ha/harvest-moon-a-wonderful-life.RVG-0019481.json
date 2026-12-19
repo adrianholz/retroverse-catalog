@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019481",
+  "title": "Harvest Moon - A Wonderful Life",
+  "releases": [
+    {
+      "id": "RVR-0019732",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Harvest Moon - A Wonderful Life (Europe)",
+          "serial": "DL-DOL-GYWP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harvest Moon - A Wonderful Life (Germany)",
+          "serial": "DL-DOL-GYWD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harvest Moon - A Wonderful Life (USA)",
+          "serial": "DL-DOL-GYWE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

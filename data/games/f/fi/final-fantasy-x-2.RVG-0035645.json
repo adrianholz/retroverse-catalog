@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0035645",
+  "title": "Final Fantasy X-2",
+  "releases": [
+    {
+      "id": "RVR-0036309",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Final Fantasy X-2 (Europe, Australia)",
+          "serial": "SLES-51815",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy X-2 (France)",
+          "serial": "SLES-51816",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy X-2 (Germany)",
+          "serial": "SLES-51817",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy X-2 (Italy)",
+          "serial": "SLES-51818",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy X-2 (Japan)",
+          "serial": "SLPM-66125, SLPS-25250",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy X-2 (Korea)",
+          "serial": "SLKA-25144",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy X-2 (Spain)",
+          "serial": "SLES-51819",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy X-2 (USA, Canada)",
+          "serial": "SLUS-20672, SLUS-20672GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

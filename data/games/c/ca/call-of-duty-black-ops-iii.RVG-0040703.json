@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040703",
+  "title": "Call of Duty - Black Ops III",
+  "releases": [
+    {
+      "id": "RVR-0041367",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Call of Duty - Black Ops III (Europe) (En,Fr,De,Es,It,Pl,Ru)",
+          "serial": "BLES-02166",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Black Ops III (Japan)",
+          "serial": "BCJS-35003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Black Ops III (UAE)",
+          "serial": "BLES-02168",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Black Ops III (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31527",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

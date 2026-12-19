@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0012721",
+  "title": "America's Next Top Model",
+  "releases": [
+    {
+      "id": "RVR-0012971",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "America's Next Top Model (Europe) (En,De)",
+          "serial": "C2MP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "America's Next Top Model (Europe) (En,Fr,Es,It)",
+          "serial": "YNLY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "America's Next Top Model (Europe) (En,Fr,Es,It,Sv,No,Da)",
+          "serial": "YNLZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "America's Next Top Model (USA)",
+          "serial": "C2ME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

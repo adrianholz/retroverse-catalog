@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0045491",
+  "title": "NBA Live 06",
+  "releases": [
+    {
+      "id": "RVR-0046155",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "NBA Live 06 (Europe) (En,De,It)",
+          "serial": "EA-122",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 06 (France)",
+          "serial": "EA-122",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 06 (Spain)",
+          "serial": "EA-122",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 06 (USA)",
+          "serial": "EA-122",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

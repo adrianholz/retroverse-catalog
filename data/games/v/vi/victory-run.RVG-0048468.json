@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048468",
+  "title": "Victory Run",
+  "year": 1987,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0049159",
+      "system": "pcengine",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Victory Run (USA)",
+          "hash": "bc4361c967514ef29293778ad748a6b7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Victory Run (USA, Europe) (Wii U Virtual Console)",
+          "hash": "3cce47219328affaf32282ec7b897011",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

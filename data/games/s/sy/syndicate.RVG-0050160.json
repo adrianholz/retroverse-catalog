@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0050160",
+  "title": "Syndicate",
+  "year": 1995,
+  "developer": "Bullfrog Productions",
+  "releases": [
+    {
+      "id": "RVR-0050950",
+      "system": "jaguar",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Syndicate (World)",
+          "hash": "69664d59a1f0ef3aaf924ff6a17e35ab",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Syndicate (World)",
+          "hash": "b81af314f10a547680e17d3797db0c81",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

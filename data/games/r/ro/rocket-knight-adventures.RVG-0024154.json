@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0024154",
+  "title": "Rocket Knight Adventures",
+  "year": 1993,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0024730",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Rocket Knight Adventures (Europe)",
+          "hash": "baf6d595dcdfd388f57c781e60160997",
+          "serial": "T-95046-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rocket Knight Adventures (Japan) (En)",
+          "hash": "6f0df6d8e82f0e05be3aec1d43b34b32",
+          "serial": "T-95063-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rocket Knight Adventures (USA)",
+          "hash": "ce0fde21d2c418b24c3d904e57df466e",
+          "serial": "T-95046-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

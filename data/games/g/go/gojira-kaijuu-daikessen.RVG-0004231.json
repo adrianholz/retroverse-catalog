@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004231",
+  "title": "Gojira - Kaijuu Daikessen",
+  "year": 1994,
+  "developer": "Alfa System",
+  "releases": [
+    {
+      "id": "RVR-0004258",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Gojira - Kaijuu Daikessen (Japan)",
+          "hash": "a8979138569ec2a9ecdba69334593ccc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gojira - Kaijuu Daikessen (Japan) (Rev 1)",
+          "hash": "811937245524e31d8413f18ee1d65444",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

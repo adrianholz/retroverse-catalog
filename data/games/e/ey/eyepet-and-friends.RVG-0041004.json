@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041004",
+  "title": "EyePet & Friends",
+  "releases": [
+    {
+      "id": "RVR-0041668",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "EyePet & Friends (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-00865/ITA, BCES-00865/POL",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EyePet & Friends (UK)",
+          "serial": "BCES-01491",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EyePet & Friends (USA) (En,Fr,Es,Pt)",
+          "serial": "BCUS-98235",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

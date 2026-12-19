@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0006641",
+  "title": "San Francisco Rush - Extreme Racing",
+  "year": 1997,
+  "releases": [
+    {
+      "id": "RVR-0006687",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "San Francisco Rush - Extreme Racing (Europe) (En,Fr,De)",
+          "hash": "81b1122ee15f7b50a341ae62e9c5716b",
+          "serial": "NSFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "San Francisco Rush - Extreme Racing (USA) (En,Fr,De)",
+          "hash": "f015fc28e1d62a36b4ebf4c79ca8f285",
+          "serial": "NSFE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "San Francisco Rush - Extreme Racing (USA) (En,Fr,De) (Rev 1)",
+          "hash": "5b127e6b090a0b3f68a114d4d89323d4",
+          "serial": "NSFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

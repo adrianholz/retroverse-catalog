@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0012753",
+  "title": "Animal Planet - Emergency Vets",
+  "releases": [
+    {
+      "id": "RVR-0013003",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Animal Planet - Emergency Vets (Europe) (En,Fr,De,Es,It)",
+          "serial": "C4VP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Animal Planet - Emergency Vets (USA) (En,Fr)",
+          "serial": "CAJE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

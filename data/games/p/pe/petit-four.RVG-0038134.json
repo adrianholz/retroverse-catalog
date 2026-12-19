@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038134",
+  "title": "Petit Four",
+  "releases": [
+    {
+      "id": "RVR-0038798",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Petit Four (Japan)",
+          "serial": "SLPM-66945",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Petit Four (Japan) (Genteiban)",
+          "serial": "SLPM-66944",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

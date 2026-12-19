@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024243",
+  "title": "Splatterhouse 3",
+  "year": 1993,
+  "developer": "Now Production",
+  "releases": [
+    {
+      "id": "RVR-0024844",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Splatterhouse 3 (USA)",
+          "hash": "8c2a9b15ba24b611c895efd49c175ebe",
+          "serial": "T-14086-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Splatterhouse 3 (World) (Evercade)",
+          "hash": "213ea4f6ca943feae9572dbb98440871",
+          "serial": "T-14086-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

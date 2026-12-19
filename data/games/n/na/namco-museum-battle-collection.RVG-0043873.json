@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043873",
+  "title": "Namco Museum Battle Collection",
+  "releases": [
+    {
+      "id": "RVR-0044537",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Namco Museum Battle Collection (Asia)",
+          "serial": "UCAS-40217",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum Battle Collection (Europe) (En,Fr,De,Es,It)",
+          "serial": "UCES-00116",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum Battle Collection (USA)",
+          "serial": "ULUS-10035",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

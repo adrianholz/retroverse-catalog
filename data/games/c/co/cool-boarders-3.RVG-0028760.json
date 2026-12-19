@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028760",
+  "title": "Cool Boarders 3",
+  "releases": [
+    {
+      "id": "RVR-0029424",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Cool Boarders 3 (Europe)",
+          "serial": "SCES-01615",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cool Boarders 3 (Japan)",
+          "serial": "SLPS-01698",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cool Boarders 3 (USA)",
+          "serial": "SCUS-94251",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

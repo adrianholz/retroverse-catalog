@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013140",
+  "title": "Cars - Race-O-Rama",
+  "releases": [
+    {
+      "id": "RVR-0013390",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Cars - Race-O-Rama (Europe) (En,Es,It)",
+          "serial": "B6OP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cars - Race-O-Rama (Europe) (Fr,De)",
+          "serial": "B6OX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cars - Race-O-Rama (USA) (En,Fr)",
+          "serial": "B6OE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0016850",
+  "title": "SpongeBob's Atlantis SquarePantis",
+  "releases": [
+    {
+      "id": "RVR-0017100",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "SpongeBob's Atlantis SquarePantis (Europe) (De,El)",
+          "serial": "AL3X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SpongeBob's Atlantis SquarePantis (Europe) (En,Fr)",
+          "serial": "AL3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SpongeBob's Atlantis SquarePantis (Europe) (Es,It)",
+          "serial": "AL3Y",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SpongeBob's Atlantis SquarePantis (USA)",
+          "serial": "AL3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

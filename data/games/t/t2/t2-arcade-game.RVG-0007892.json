@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007892",
+  "title": "T2 - The Arcade Game",
+  "year": 1994,
+  "developer": "LJN",
+  "releases": [
+    {
+      "id": "RVR-0008066",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "T2 - The Arcade Game (Japan) (En)",
+          "hash": "83f5da7271a970c28cb2a1f366e89616",
+          "source": "libretro-database"
+        },
+        {
+          "name": "T2 - The Arcade Game (USA, Europe)",
+          "hash": "43e26f216d50106a8fccbcc04cda0c29",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

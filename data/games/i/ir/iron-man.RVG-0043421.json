@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0043421",
+  "title": "Iron Man",
+  "year": 2008,
+  "releases": [
+    {
+      "id": "RVR-0044085",
+      "system": "psp",
+      "year": 2008,
+      "versions": [
+        {
+          "name": "Iron Man (Europe) (En,De,It)",
+          "serial": "ULES-01071",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Iron Man (Europe) (En,Fr,Es)",
+          "serial": "ULES-01070",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Iron Man (USA) (En,Fr,Es)",
+          "serial": "ULUS-10347",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

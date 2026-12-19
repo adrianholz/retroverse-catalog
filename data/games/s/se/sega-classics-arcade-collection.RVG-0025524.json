@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025524",
+  "title": "Sega Classics Arcade Collection",
+  "releases": [
+    {
+      "id": "RVR-0026188",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Sega Classics Arcade Collection (USA) (4-in-1)",
+          "serial": "4126",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Classics Arcade Collection (USA) (4-in-1) (Rev 2)",
+          "serial": "4126",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Classics Arcade Collection (USA) (5-in-1)",
+          "serial": "4126",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

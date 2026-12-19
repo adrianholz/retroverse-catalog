@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0005737",
+  "title": "Waterworld",
+  "year": 1995,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0005780",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Waterworld (Europe)",
+          "hash": "4790b8e21522275c00b98eec38335db1",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025040",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Waterworld (Europe) (Proto)",
+          "hash": "1b578a6a735966aa8ccfd677eaa3812a",
+          "serial": "T-8142650",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Waterworld (USA) (Sega Channel)",
+          "hash": "76b090a5576d688e846cad8c54844da2",
+          "serial": "T-164106-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

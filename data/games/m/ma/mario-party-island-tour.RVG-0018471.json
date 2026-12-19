@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0018471",
+  "title": "Mario Party - Island Tour",
+  "releases": [
+    {
+      "id": "RVR-0018722",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Mario Party - Island Tour (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru)",
+          "serial": "CTR-P-ATSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party - Island Tour (Japan)",
+          "serial": "CTR-P-ATSJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party - Island Tour (Korea)",
+          "serial": "CTR-P-ATSK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party - Island Tour (USA) (En,Fr,Es)",
+          "serial": "CTR-P-ATSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

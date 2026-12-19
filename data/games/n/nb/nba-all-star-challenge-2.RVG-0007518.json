@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007518",
+  "title": "NBA All-Star Challenge 2",
+  "year": 1993,
+  "developer": "Beam Software",
+  "releases": [
+    {
+      "id": "RVR-0007655",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "NBA All-Star Challenge 2 (Japan) (En)",
+          "hash": "6afac3034f2a07a58c1d08b69ed43b9b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA All-Star Challenge 2 (USA, Europe)",
+          "hash": "0a1ea6552eb8daf756824adb1f498559",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

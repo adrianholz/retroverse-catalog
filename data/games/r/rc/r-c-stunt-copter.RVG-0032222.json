@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0032222",
+  "title": "R-C Stunt Copter",
+  "releases": [
+    {
+      "id": "RVR-0032886",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "R-C Stunt Copter (Europe)",
+          "serial": "SLES-01459",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R-C Stunt Copter (France)",
+          "serial": "SLES-02141",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R-C Stunt Copter (Germany)",
+          "serial": "SLES-02140",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R-C Stunt Copter (Japan)",
+          "serial": "SLPM-86407",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R-C Stunt Copter (USA)",
+          "serial": "SLUS-00954",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

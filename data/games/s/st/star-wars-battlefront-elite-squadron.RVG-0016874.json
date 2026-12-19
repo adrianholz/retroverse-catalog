@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0016874",
+  "title": "Star Wars - Battlefront - Elite Squadron",
+  "releases": [
+    {
+      "id": "RVR-0017124",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Star Wars - Battlefront - Elite Squadron (Europe) (En,Fr)",
+          "serial": "CSWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Battlefront - Elite Squadron (Europe) (Es,It)",
+          "serial": "CSWX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Battlefront - Elite Squadron (Germany)",
+          "serial": "CSWD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Battlefront - Elite Squadron (USA) (En,Fr)",
+          "serial": "CSWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

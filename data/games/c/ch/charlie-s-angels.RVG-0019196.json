@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019196",
+  "title": "Charlie's Angels",
+  "releases": [
+    {
+      "id": "RVR-0019447",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Charlie's Angels (Europe) (En,Fr,De)",
+          "serial": "DL-DOL-GCGP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Charlie's Angels (USA) (En,Fr)",
+          "serial": "DL-DOL-GCGE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0046042",
+  "title": "Vexx",
+  "releases": [
+    {
+      "id": "RVR-0046706",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Vexx (Europe) (En,Fr,De,Es,It,Pt)",
+          "serial": "AC-005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vexx (USA)",
+          "serial": "AC-005",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

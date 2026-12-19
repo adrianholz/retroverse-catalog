@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0003440",
+  "title": "Hikari Shinwa - Palthena no Kagami",
+  "year": 1986,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0003448",
+      "system": "fds",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Hikari Shinwa - Palthena no Kagami (Japan)",
+          "hash": "46132bd343de7b172a430526353e7943",
+          "serial": "PTM",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hikari Shinwa - Palthena no Kagami (Japan) (Rev 1)",
+          "hash": "e3761242b3be50c25c6837b203100f75",
+          "serial": "PTM",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hikari Shinwa - Palthena no Kagami (Japan) (Rev 1) (Virtual Console)",
+          "hash": "962c031a7611e3a682e1bd3988a1c2f4",
+          "serial": "PTM",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

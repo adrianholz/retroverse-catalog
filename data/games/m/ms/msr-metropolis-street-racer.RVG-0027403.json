@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027403",
+  "title": "MSR - Metropolis Street Racer",
+  "releases": [
+    {
+      "id": "RVR-0028067",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "MSR - Metropolis Street Racer (Europe) (En,Fr,De,Es)",
+          "serial": "952-0042-50, MK-51022-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MSR - Metropolis Street Racer (Europe) (En,Fr,De,Es) (Rev A)",
+          "serial": "MK-51022-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MSR - Metropolis Street Racer (Europe) (En,Fr,De,Es) (Rev B)",
+          "serial": "MK-51022-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MSR - Metropolis Street Racer (USA)",
+          "serial": "51012",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

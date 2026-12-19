@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036365",
+  "title": "Indigo Prophecy",
+  "releases": [
+    {
+      "id": "RVR-0037029",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Indigo Prophecy (Korea)",
+          "serial": "SLKA-25309",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Indigo Prophecy (USA)",
+          "serial": "SLUS-21196",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

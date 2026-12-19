@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036594",
+  "title": "KOF - Maximum Impact",
+  "releases": [
+    {
+      "id": "RVR-0037258",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "KOF - Maximum Impact (Japan)",
+          "serial": "SLPS-25386",
+          "source": "libretro-database"
+        },
+        {
+          "name": "KOF - Maximum Impact (Korea)",
+          "serial": "SLKA-25186",
+          "source": "libretro-database"
+        },
+        {
+          "name": "KOF - Maximum Impact (USA)",
+          "serial": "SLUS-20923",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

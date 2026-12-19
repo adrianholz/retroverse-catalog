@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004676",
+  "title": "Metal Combat - Falcon's Revenge",
+  "year": 1993,
+  "developer": "Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0004705",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Metal Combat - Falcon's Revenge (Europe)",
+          "hash": "44a7735d6dceed9fb4eab61113daa410",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Combat - Falcon's Revenge (USA)",
+          "hash": "d4bc4f3cb46cc09d8db58f0ce0142646",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

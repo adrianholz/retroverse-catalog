@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0003377",
+  "title": "Bomberman",
+  "year": 1990,
+  "developer": "Hudson",
+  "releases": [
+    {
+      "id": "RVR-0003378",
+      "system": "fds",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Bomberman (Japan) (Disk Writer)",
+          "hash": "bbac7232e938af706f1409b7d6ccb666",
+          "serial": "BMD",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

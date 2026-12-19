@@ -1,0 +1,57 @@
+{
+  "id": "RVG-0033894",
+  "title": "Wild Arms",
+  "releases": [
+    {
+      "id": "RVR-0034558",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Wild Arms (Europe)",
+          "serial": "SCES-00321",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wild Arms (France)",
+          "serial": "SCES-01171",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wild Arms (Germany)",
+          "serial": "SCES-01172",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wild Arms (Italy)",
+          "serial": "SCES-01173",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wild Arms (Japan)",
+          "serial": "SCPS-10028",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wild Arms (Japan) (Rev 1)",
+          "serial": "SCPS-91038, SCPS-91306",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wild Arms (Japan) (Taikenban)",
+          "serial": "PCPX-96034",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wild Arms (Spain)",
+          "serial": "SCES-01174",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wild Arms (USA)",
+          "serial": "SCUS-94608",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

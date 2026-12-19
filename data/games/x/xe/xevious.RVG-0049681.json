@@ -1,0 +1,63 @@
+{
+  "id": "RVG-0049681",
+  "title": "Xevious",
+  "year": 1983,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050390",
+      "system": "atari2600",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Xevious (USA) (Proto) (1983-08-02)",
+          "hash": "c6688781f4ab844852f4e3352772289b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xevious (USA) (Proto) (1984-01-18)",
+          "hash": "af6f3e9718bccfcd8afb421f96561a34",
+          "serial": "CX2695",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050520",
+      "system": "atari5200",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Xevious (USA) (Proto) (1983-10-13)",
+          "hash": "a784fd37a90b25271409f8a84b54bfe4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xevious (USA) (Proto) (1983-11-15)",
+          "hash": "92eca7c283b90fdffc0e18b538cb6c2e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xevious (USA) (Proto) (1983-11-21)",
+          "hash": "d1a06c29235de5580c3ca2438d5ee69d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xevious (USA) (Proto) (1983-11-23)",
+          "hash": "1d29317b11a11619f972d89ce12ce0af",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xevious (USA) (Proto) (1984-01-04)",
+          "hash": "bfde4af393edd277021236f4274449ec",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xevious (USA) (Proto) (Unknown)",
+          "hash": "53d0fa90d913084677212a240c5affbd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

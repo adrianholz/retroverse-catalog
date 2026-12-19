@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019648",
+  "title": "Mario Party 7",
+  "releases": [
+    {
+      "id": "RVR-0019899",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Mario Party 7 (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GP7P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 7 (Japan)",
+          "serial": "DL-DOL-GP7J-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 7 (USA) (Rev 1)",
+          "serial": "DL-DOL-GP7E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

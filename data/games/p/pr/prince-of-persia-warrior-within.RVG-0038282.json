@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0038282",
+  "title": "Prince of Persia - Warrior Within",
+  "releases": [
+    {
+      "id": "RVR-0038946",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Prince of Persia - Warrior Within (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-52822",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia - Warrior Within (Japan)",
+          "serial": "SLPM-66002, SLPM-66673",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia - Warrior Within (Korea) (En,Fr,Es)",
+          "serial": "SLKA-25247",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia - Warrior Within (USA) (En,Fr,Es)",
+          "serial": "SLUS-21022",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

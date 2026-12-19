@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006643",
+  "title": "Scooby-Doo! - Classic Creep Capers",
+  "year": 2000,
+  "developer": "Terraglyph Interactive Studios",
+  "releases": [
+    {
+      "id": "RVR-0006689",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Scooby-Doo! - Classic Creep Capers (Europe)",
+          "hash": "3b6dd7b60437234895500beff28df6d6",
+          "serial": "NSYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scooby-Doo! - Classic Creep Capers (USA)",
+          "hash": "16cc6db10a56331b56f374b4fb254d5e",
+          "serial": "NSYE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scooby-Doo! - Classic Creep Capers (USA) (Rev 1)",
+          "hash": "01cd9938dae5dcdd4b264ae7f26c6d4d",
+          "serial": "NSYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

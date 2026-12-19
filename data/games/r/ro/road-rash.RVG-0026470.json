@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026470",
+  "title": "Road Rash",
+  "releases": [
+    {
+      "id": "RVR-0027134",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Road Rash (Europe)",
+          "serial": "T-5008H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Road Rash (Japan)",
+          "serial": "T-10609G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Road Rash (USA)",
+          "serial": "T-5008H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

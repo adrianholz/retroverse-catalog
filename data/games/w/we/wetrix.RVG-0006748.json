@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0006748",
+  "title": "Wetrix",
+  "year": 1998,
+  "developer": "Zed Two",
+  "releases": [
+    {
+      "id": "RVR-0006795",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Wetrix (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "a99e2cb6acef7a004961de5f6dfeeff0",
+          "serial": "NWTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wetrix (Japan)",
+          "hash": "e8997bf5662540b184fbf8277d260984",
+          "serial": "NWTJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wetrix (USA) (En,Fr,De,Es,It,Nl)",
+          "hash": "6e81d3056e409208e4af2d39a2ff0f03",
+          "serial": "NWTE",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0009708",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Wetrix (Europe) (En,Fr,De)",
+          "hash": "916d740fc366ecbf9e5626218e56562d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

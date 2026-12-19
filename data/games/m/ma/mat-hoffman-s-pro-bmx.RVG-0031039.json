@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0031039",
+  "title": "Mat Hoffman's Pro BMX",
+  "releases": [
+    {
+      "id": "RVR-0031703",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Mat Hoffman's Pro BMX (Europe, Australia)",
+          "serial": "SLES-03217",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mat Hoffman's Pro BMX (France)",
+          "serial": "SLES-03218",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mat Hoffman's Pro BMX (Germany)",
+          "serial": "SLES-03219",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mat Hoffman's Pro BMX (Japan)",
+          "serial": "SLPM-87119",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mat Hoffman's Pro BMX (USA)",
+          "serial": "SLUS-01113, SLUS-01113GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

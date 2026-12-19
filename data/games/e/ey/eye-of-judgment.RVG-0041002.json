@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041002",
+  "title": "The Eye of Judgment",
+  "releases": [
+    {
+      "id": "RVR-0041666",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Eye of Judgment, The (Asia)",
+          "serial": "BCAS-20021",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eye of Judgment, The (Europe) (En,Ja,Fr,De,Es,It,Zh)",
+          "serial": "BCES-00007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eye of Judgment, The (Japan)",
+          "serial": "BCJS-30007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eye of Judgment, The (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "BCUS-98133",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

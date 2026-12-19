@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041667",
+  "title": "Nail'd",
+  "releases": [
+    {
+      "id": "RVR-0042331",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Nail'd (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00914",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nail'd (Japan)",
+          "serial": "BLJM-60331",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nail'd (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30544",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

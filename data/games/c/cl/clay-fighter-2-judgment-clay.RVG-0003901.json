@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0003901",
+  "title": "Clay Fighter 2 - Judgment Clay",
+  "year": 1995,
+  "developer": "Interplay Productions",
+  "releases": [
+    {
+      "id": "RVR-0003922",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Clay Fighter 2 - Judgment Clay (Europe)",
+          "hash": "50909f84102dc99af61e9532dccc8cc7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Clay Fighter 2 - Judgment Clay (USA)",
+          "hash": "eb7d8986545e2e54f915e621f088ab31",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Clay Fighter 2 - Judgment Clay (World) (Evercade) (Fixed)",
+          "hash": "61ef3e3fa983c6ecc8621c66136dbd01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

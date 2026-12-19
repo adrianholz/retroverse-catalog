@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010512",
+  "title": "Castlevania - Circle of the Moon",
+  "year": 2001,
+  "developer": "Konami Computer Entertainment Kobe",
+  "releases": [
+    {
+      "id": "RVR-0010741",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Castlevania - Circle of the Moon (USA)",
+          "hash": "50a1089600603a94e15ecf287f8d5a1f",
+          "serial": "AAME",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania - Circle of the Moon (USA) (Castlevania Advance Collection)",
+          "hash": "87a1bd6577b6702f97a60fc55772ad74",
+          "serial": "AAME",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania - Circle of the Moon (USA) (Virtual Console)",
+          "hash": "2cc38305f62b337281663bad8c901cf9",
+          "serial": "AAME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

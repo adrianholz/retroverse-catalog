@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0007080",
+  "title": "Dr. Mario",
+  "releases": [
+    {
+      "id": "RVR-0007167",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Dr. Mario (World)",
+          "hash": "0281fd8061d82472e242954513805196",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dr. Mario (World) (Rev 1)",
+          "hash": "921bdff008475aa2c5344e1a0d110910",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

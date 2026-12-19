@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0005090",
+  "title": "Samurai Spirits",
+  "year": 1994,
+  "developer": "SNK",
+  "releases": [
+    {
+      "id": "RVR-0005126",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Samurai Spirits (Japan)",
+          "hash": "30e4e3f158da9a96232efba138196e89",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024748",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Samurai Spirits (Japan)",
+          "hash": "bbca32ba74536e859db9eda1a046fbd7",
+          "serial": "G-4127-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

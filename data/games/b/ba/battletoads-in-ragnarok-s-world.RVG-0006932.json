@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0006932",
+  "title": "Battletoads in Ragnarok's World",
+  "year": 1993,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0006991",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Battletoads in Ragnarok's World (Europe)",
+          "hash": "bc76c0516129c6791e4087f93f5d3c99",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battletoads in Ragnarok's World (USA)",
+          "hash": "4866ea7bdaa92c6986d4847209ebbd20",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

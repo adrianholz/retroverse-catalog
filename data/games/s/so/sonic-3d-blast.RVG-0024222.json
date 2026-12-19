@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024222",
+  "title": "Sonic 3D Blast",
+  "developer": "Traveller's Tales",
+  "releases": [
+    {
+      "id": "RVR-0024817",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Sonic 3D Blast (USA, Europe, Korea) (En)",
+          "hash": "50acbea2461d179b2bf11460a1cc6409",
+          "serial": "MK-1844-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic 3D Blast (USA, Europe, Korea) (En) (Mega Drive Mini 2, Genesis Mini 2)",
+          "hash": "de32701483d13aa30a5787dc20ae3d3f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

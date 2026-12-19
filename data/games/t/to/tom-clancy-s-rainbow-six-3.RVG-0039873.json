@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039873",
+  "title": "Tom Clancy's Rainbow Six 3",
+  "releases": [
+    {
+      "id": "RVR-0040537",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tom Clancy's Rainbow Six 3 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52288",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Rainbow Six 3 (Japan)",
+          "serial": "SLPM-65731",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Rainbow Six 3 (Korea)",
+          "serial": "SLKA-25173",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Rainbow Six 3 (USA)",
+          "serial": "SLUS-20883",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

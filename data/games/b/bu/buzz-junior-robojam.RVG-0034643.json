@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034643",
+  "title": "Buzz! Junior - RoboJam",
+  "releases": [
+    {
+      "id": "RVR-0035307",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Buzz! Junior - RoboJam (Europe) (En,Sv,No,Da,Fi,Pl,Ru,El)",
+          "serial": "SCES-54701",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! Junior - RoboJam (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt)",
+          "serial": "SCES-54676",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! Junior - RoboJam (USA) (En,Fr,Es)",
+          "serial": "SCUS-97597, SCUS-97634",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

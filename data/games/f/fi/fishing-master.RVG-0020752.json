@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020752",
+  "title": "Fishing Master",
+  "releases": [
+    {
+      "id": "RVR-0021003",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Fishing Master (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RTRP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fishing Master (USA)",
+          "serial": "RVL-RTRE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

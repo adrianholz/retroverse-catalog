@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005141",
+  "title": "Shinchou Kouki",
+  "year": 1993,
+  "developer": "Bit Town",
+  "releases": [
+    {
+      "id": "RVR-0005177",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Shinchou Kouki (Japan)",
+          "hash": "d7769774ca048383a910af5800994834",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shinchou Kouki (Japan) (Rev 1)",
+          "hash": "7b16e54a8048c07cbd0e66aaca753626",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

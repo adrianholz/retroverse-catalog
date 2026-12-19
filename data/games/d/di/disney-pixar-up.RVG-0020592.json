@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0020592",
+  "title": "Disney-Pixar Up",
+  "releases": [
+    {
+      "id": "RVR-0020843",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Disney-Pixar Up (Europe) (En,Fr)",
+          "serial": "RVL-RUQP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Up (Europe) (Fr,Nl)",
+          "serial": "RVL-RUQX-EUU-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Up (Italy)",
+          "serial": "RVL-RUQI-ITA-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Up (Spain)",
+          "serial": "RVL-RUQS-ESP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Up (USA) (En,Fr)",
+          "serial": "RVL-RUQE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

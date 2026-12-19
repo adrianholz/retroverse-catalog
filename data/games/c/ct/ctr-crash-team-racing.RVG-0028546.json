@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028546",
+  "title": "CTR - Crash Team Racing",
+  "releases": [
+    {
+      "id": "RVR-0029210",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "CTR - Crash Team Racing (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "SCES-02105",
+          "source": "libretro-database"
+        },
+        {
+          "name": "CTR - Crash Team Racing (Europe) (En,Fr,De,Es,It,Nl) (EDC)",
+          "serial": "SCES-02105/P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "CTR - Crash Team Racing (USA)",
+          "serial": "SCUS-94426, SCUS-94426CE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

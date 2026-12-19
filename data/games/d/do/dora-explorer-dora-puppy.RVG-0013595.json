@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013595",
+  "title": "Dora the Explorer - Dora Puppy",
+  "releases": [
+    {
+      "id": "RVR-0013845",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Dora the Explorer - Dora Puppy (Europe)",
+          "serial": "BDPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dora the Explorer - Dora Puppy (Europe) (En,Fr,Es,Nl)",
+          "serial": "BDPY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dora the Explorer - Dora Puppy (Europe) (En,Fr,Nl)",
+          "serial": "BDPX",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0029272",
+  "title": "Doko Demo Issho",
+  "releases": [
+    {
+      "id": "RVR-0029936",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Doko Demo Issho (Japan)",
+          "serial": "SCPS-10092, SCPS-10125",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doko Demo Issho (Japan) (Calpis Water Version)",
+          "serial": "SCPM-85006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doko Demo Issho (Japan) (Demo 1)",
+          "serial": "PCPX-96152",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doko Demo Issho (Japan) (Demo 2)",
+          "serial": "PAPX-90086",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doko Demo Issho (Japan) (Rev 1)",
+          "serial": "SCPS-10142, SCPS-91212",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

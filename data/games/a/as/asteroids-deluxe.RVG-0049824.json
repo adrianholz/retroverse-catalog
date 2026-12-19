@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0049824",
+  "title": "Asteroids Deluxe",
+  "releases": [
+    {
+      "id": "RVR-0050605",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Asteroids Deluxe (World) (NTSC) (Aftermarket) (Unl)",
+          "hash": "a65f79ad4a0bbdecd59d5f7eb3623fd7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asteroids Deluxe (World) (PAL) (Aftermarket) (Unl)",
+          "hash": "1baf41de200f26ec643625021290bec2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

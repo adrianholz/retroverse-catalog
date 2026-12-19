@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0003793",
+  "title": "BioMetal",
+  "year": 1993,
+  "developer": "Athena",
+  "releases": [
+    {
+      "id": "RVR-0003810",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "BioMetal (Europe)",
+          "hash": "43d393d1e6aeae259509dfea907dfb50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BioMetal (Japan) (En)",
+          "hash": "fd4cc301d2b5853091a84f2c6354bb23",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BioMetal (USA)",
+          "hash": "96b4e98c45b9b77b2641d7f81d77e890",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0049119",
+  "title": "Bump 'n' Jump",
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0049814",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Bump 'n' Jump (Europe)",
+          "hash": "9295570a141cdec18074c55dc7229d08",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bump 'n' Jump (USA)",
+          "hash": "ab2cfcaad3daaf673b2b14fdbb8dac33",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053147",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Bump 'n' Jump (USA, Europe)",
+          "hash": "d365cf7b774679842a9f99953b97ab0a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053313",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Bump 'n' Jump (USA, Europe)",
+          "hash": "ed0d27c9494c8e06aefa45ab5640f1f7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

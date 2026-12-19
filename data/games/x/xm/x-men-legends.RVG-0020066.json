@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020066",
+  "title": "X-Men Legends",
+  "releases": [
+    {
+      "id": "RVR-0020317",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "X-Men Legends (Europe)",
+          "serial": "DL-DOL-GXLP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Men Legends (Europe) (En,Fr,De)",
+          "serial": "DL-DOL-GXLX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Men Legends (USA)",
+          "serial": "DL-DOL-GXLE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041019",
+  "title": "FIFA 09",
+  "releases": [
+    {
+      "id": "RVR-0041683",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "FIFA 09 (Europe) (Fr,De,Es,It,Pt,Pl,Ru,Cs,Hu)",
+          "serial": "BLES-00315",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 09 (Europe, Australia) (En,Nl,Sv,No,Da)",
+          "serial": "BLES-00314",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 09 (Korea) (En,Ko)",
+          "serial": "BLKS-20101",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 09 (USA, Asia) (En,Fr,Es)",
+          "serial": "BLAS-50071, BLUS-30176",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

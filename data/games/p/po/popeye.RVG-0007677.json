@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007677",
+  "title": "Popeye",
+  "developer": "Sigma Enterprises",
+  "releases": [
+    {
+      "id": "RVR-0007834",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Popeye (Japan) (En)",
+          "hash": "55a2ca284b3b42f6c55d59f9e11c196c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Popeye (USA) (Proto)",
+          "hash": "615c8d01fed90d40d6bf00a873dfdb71",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

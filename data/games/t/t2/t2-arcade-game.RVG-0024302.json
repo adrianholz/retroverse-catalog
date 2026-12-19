@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024302",
+  "title": "T2 - The Arcade Game",
+  "year": 1994,
+  "developer": "Arena Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0024910",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "T2 - The Arcade Game (Japan) (En)",
+          "hash": "a8116b3d4cb98089cfa78fe4a7f9e5bb",
+          "serial": "T-081023-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "T2 - The Arcade Game (USA, Europe)",
+          "hash": "3c2666bcc3c42a4218e46c5aba2bca15",
+          "serial": "T-081156-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

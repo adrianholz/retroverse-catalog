@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031444",
+  "title": "NanoTek Warrior",
+  "releases": [
+    {
+      "id": "RVR-0032108",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NanoTek Warrior (Europe)",
+          "serial": "SLES-00329",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NanoTek Warrior (Japan)",
+          "serial": "SLPS-00835",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NanoTek Warrior (USA)",
+          "serial": "SLUS-00325",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

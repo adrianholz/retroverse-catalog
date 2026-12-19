@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0019902",
+  "title": "Shrek 2",
+  "releases": [
+    {
+      "id": "RVR-0020153",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Shrek 2 (Europe)",
+          "serial": "DL-DOL-G3RP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shrek 2 (Europe) (Rev 1)",
+          "serial": "DL-DOL-G3RP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shrek 2 (France)",
+          "serial": "DL-DOL-G3RF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shrek 2 (Germany)",
+          "serial": "DL-DOL-G3RD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shrek 2 (Sweden)",
+          "serial": "DL-DOL-G3RM-SWE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shrek 2 (USA)",
+          "serial": "DL-DOL-G3RE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

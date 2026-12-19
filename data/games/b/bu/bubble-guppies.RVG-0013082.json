@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013082",
+  "title": "Bubble Guppies",
+  "releases": [
+    {
+      "id": "RVR-0013332",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Bubble Guppies (Europe)",
+          "serial": "TBGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubble Guppies (USA)",
+          "serial": "TBGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

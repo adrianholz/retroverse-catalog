@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019260",
+  "title": "Disney's Hide & Sneak",
+  "releases": [
+    {
+      "id": "RVR-0019511",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Disney's Hide & Sneak (Europe) (En,Fr,De)",
+          "serial": "DL-DOL-GHVP-EUR, DL-DOL-GHVP-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's Hide & Sneak (USA) (Rev 1)",
+          "serial": "DL-DOL-GHVE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

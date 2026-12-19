@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0034945",
+  "title": "Cy Girls",
+  "releases": [
+    {
+      "id": "RVR-0035609",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Cy Girls (Europe) (En,De,It) (Aska Disc)",
+          "serial": "SLES-82021",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cy Girls (Europe) (En,De,It) (Ice Disc)",
+          "serial": "SLES-82020",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cy Girls (Europe) (En,Fr,Es) (Aska Disc)",
+          "serial": "SLES-82019",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cy Girls (Europe) (En,Fr,Es) (Ice Disc)",
+          "serial": "SLES-82018",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cy Girls (USA) (Disc 1) (Ice)",
+          "serial": "SLUS-20697",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cy Girls (USA) (Disc 2) (Aska)",
+          "serial": "SLUS-20854",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

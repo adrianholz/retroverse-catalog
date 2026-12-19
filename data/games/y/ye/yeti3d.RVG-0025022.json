@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0025022",
+  "title": "Yeti3D",
+  "releases": [
+    {
+      "id": "RVR-0025686",
+      "system": "sega32x",
+      "versions": [
+        {
+          "name": "Yeti3D (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "47704b908f3efc013bc29bd7205baaa0",
+          "serial": "MK-0000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yeti3D (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "ddd354f912f296dde725c90721bb73fa",
+          "serial": "MK-0000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

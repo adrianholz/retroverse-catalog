@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0045779",
+  "title": "Rocky",
+  "releases": [
+    {
+      "id": "RVR-0046443",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Rocky (Europe) (En,Fr,De,Es,It)",
+          "serial": "RA-007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rocky (USA)",
+          "serial": "US-020",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

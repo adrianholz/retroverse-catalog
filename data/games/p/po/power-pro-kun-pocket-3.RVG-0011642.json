@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011642",
+  "title": "Power Pro Kun Pocket 3",
+  "year": 2001,
+  "developer": "Diamond Head",
+  "releases": [
+    {
+      "id": "RVR-0011884",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Power Pro Kun Pocket 3 (Japan)",
+          "hash": "d8635a000fffb777f91137993d439ee3",
+          "serial": "AP3J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Pro Kun Pocket 3 (Japan) (Rev 1)",
+          "hash": "22b69c5c0108766be33ad23340f387e2",
+          "serial": "AP3J",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

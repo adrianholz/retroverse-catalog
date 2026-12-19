@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040058",
+  "title": "Vampire Night",
+  "releases": [
+    {
+      "id": "RVR-0040722",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Vampire Night (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SCES-50411",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vampire Night (Japan, Asia)",
+          "serial": "SCPS-55003, SLPS-25077, SLPS-73412",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vampire Night (USA)",
+          "serial": "SLUS-20221",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

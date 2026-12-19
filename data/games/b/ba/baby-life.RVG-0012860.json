@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0012860",
+  "title": "Baby Life",
+  "releases": [
+    {
+      "id": "RVR-0013110",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Baby Life (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CBMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baby Life (USA) (En,Fr,Es)",
+          "serial": "CBME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

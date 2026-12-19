@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006395",
+  "title": "Flying Dragon",
+  "year": 1998,
+  "developer": "Culture Brain",
+  "releases": [
+    {
+      "id": "RVR-0006441",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Flying Dragon (Europe)",
+          "hash": "add115aad0ab7d33bfd243936d809178",
+          "serial": "NFDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flying Dragon (USA)",
+          "hash": "272b359d8f8ac48acbf053c262f422e4",
+          "serial": "NFDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

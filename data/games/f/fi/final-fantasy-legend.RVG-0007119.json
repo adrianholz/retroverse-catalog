@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007119",
+  "title": "The Final Fantasy Legend",
+  "year": 1990,
+  "developer": "Square",
+  "releases": [
+    {
+      "id": "RVR-0007216",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Final Fantasy Legend, The (USA)",
+          "hash": "d5c27ff8cb1b69cb56df4ff170e2baf0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy Legend, The (World) (Collection of SaGa)",
+          "hash": "11922d8a4f3c5bd68acdc18f0579ea57",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

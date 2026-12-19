@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0012499",
+  "title": "T&E Virtual Golf",
+  "year": 1995,
+  "developer": "Technical Engineering Support",
+  "releases": [
+    {
+      "id": "RVR-0012749",
+      "system": "virtualboy",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "T&E Virtual Golf (Japan)",
+          "hash": "c1dc0852af217146f93d701e1da233d4",
+          "serial": "VVGJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

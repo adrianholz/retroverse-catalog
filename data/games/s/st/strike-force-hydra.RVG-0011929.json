@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011929",
+  "title": "Strike Force Hydra",
+  "year": 2003,
+  "developer": "Awesome",
+  "releases": [
+    {
+      "id": "RVR-0012177",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Strike Force Hydra (Europe)",
+          "hash": "468fba45dbd02710705e3fdbddb3a6df",
+          "serial": "AFHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Strike Force Hydra (USA)",
+          "hash": "531b1f6688e0c646b23f78d4019dd42e",
+          "serial": "AFHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027642",
+  "title": "Sega Rally 2",
+  "releases": [
+    {
+      "id": "RVR-0028306",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Sega Rally 2 (Europe)",
+          "serial": "MK-51019-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Rally 2 (Europe) (Rev 1)",
+          "serial": "950-0013-50, MK-51019-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Rally 2 (Japan)",
+          "serial": "HDR-0010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Rally 2 (USA)",
+          "serial": "51019",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

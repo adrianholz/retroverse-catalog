@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019493",
+  "title": "Hot Wheels - Velocity X",
+  "releases": [
+    {
+      "id": "RVR-0019744",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Hot Wheels - Velocity X (Europe)",
+          "serial": "DL-DOL-GHWP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hot Wheels - Velocity X (USA)",
+          "serial": "DL-DOL-GHWE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

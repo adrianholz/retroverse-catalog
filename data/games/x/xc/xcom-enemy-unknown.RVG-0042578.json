@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042578",
+  "title": "XCOM - Enemy Unknown",
+  "releases": [
+    {
+      "id": "RVR-0043242",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "XCOM - Enemy Unknown (Europe) (Pl,Ru)",
+          "serial": "BLES-01712",
+          "source": "libretro-database"
+        },
+        {
+          "name": "XCOM - Enemy Unknown (Europe, Australia) (En,Fr,De,Es,It,Ko)",
+          "serial": "BLES-01711",
+          "source": "libretro-database"
+        },
+        {
+          "name": "XCOM - Enemy Unknown (USA, Asia) (En,Fr,De,Es,It)",
+          "serial": "BLAS-50353, BLKS-20285, BLUS-30943, BLUS-30943P3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

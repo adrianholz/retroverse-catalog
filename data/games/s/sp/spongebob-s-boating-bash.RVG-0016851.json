@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016851",
+  "title": "SpongeBob's Boating Bash",
+  "releases": [
+    {
+      "id": "RVR-0017101",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "SpongeBob's Boating Bash (Europe) (En,De) (NDSi Enhanced)",
+          "serial": "VBVV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SpongeBob's Boating Bash (Europe) (En,Es) (NDSi Enhanced)",
+          "serial": "VBVS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SpongeBob's Boating Bash (USA) (NDSi Enhanced)",
+          "serial": "VBVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

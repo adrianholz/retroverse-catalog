@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0001300",
+  "title": "Royal Blood",
+  "year": 1991,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0001300",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Royal Blood (Japan)",
+          "hash": "fc605a9cebdcc89e63a84b59e377cd85",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024738",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Royal Blood (Japan)",
+          "hash": "69f4c1571e21499007fecf4de5d741e3",
+          "serial": "T-76063-10",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

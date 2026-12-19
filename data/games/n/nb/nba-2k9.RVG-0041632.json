@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041632",
+  "title": "NBA 2K9",
+  "releases": [
+    {
+      "id": "RVR-0042296",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "NBA 2K9 (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00384",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K9 (Japan) (En,Fr,De,Es,It)",
+          "serial": "BLJS-10048",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K9 (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30197",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

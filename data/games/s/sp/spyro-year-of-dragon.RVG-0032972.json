@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0032972",
+  "title": "Spyro - Year of the Dragon",
+  "releases": [
+    {
+      "id": "RVR-0033636",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Spyro - Year of the Dragon (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-02835",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spyro - Year of the Dragon (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "SCES-02835",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spyro - Year of the Dragon (USA)",
+          "serial": "SCUS-94467",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spyro - Year of the Dragon (USA) (Rev 1)",
+          "serial": "SCUS-94467, SCUS-94467CE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

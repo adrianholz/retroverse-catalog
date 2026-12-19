@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023004",
+  "title": "Sky Jaguar",
+  "year": 1984,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0023280",
+      "system": "mastersystem",
+      "year": 1984,
+      "versions": [
+        {
+          "name": "Sky Jaguar (Korea) (En) (HiCom) (Unl)",
+          "hash": "19a825bd9210ce0ff84cb883c750e7fc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sky Jaguar (Korea) (En) (Samsung) (Unl)",
+          "hash": "836d0b4c9ab9296cc78a5f8e2cb375d7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

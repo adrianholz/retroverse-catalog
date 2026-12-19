@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0005187",
+  "title": "Soccer Kid",
+  "year": 1993,
+  "developer": "Yanoman Games",
+  "releases": [
+    {
+      "id": "RVR-0005225",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Soccer Kid (Europe) (En,Fr,De,Es,It)",
+          "hash": "5f0b2eb58fbda7f2ed56e9de5d3d7d64",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soccer Kid (Japan)",
+          "hash": "8ecfead4b959813a34d1dbd00e872f4d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soccer Kid (World) (En,Fr,De,Es,It) (Evercade)",
+          "hash": "4bb3a4d4652af58b02810b9b9fdbe98d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soccer Kid (World) (En,Fr,De,Es,It) (GOG)",
+          "hash": "e5cddf4252578c0be35440959e696b24",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

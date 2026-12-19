@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0005290",
+  "title": "Super Battletank 2",
+  "year": 1994,
+  "developer": "Absolute Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0005329",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Super Battletank 2 (Europe)",
+          "hash": "3d6015059dc440bbf9e0df73273dd066",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Battletank 2 (Japan)",
+          "hash": "8361d12eb3ccd015935cbde23b63bff7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Battletank 2 (Spain)",
+          "hash": "1f174967bc26c977e33dd2ab8648c3b9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Battletank 2 (USA)",
+          "hash": "fbd68ca78fefc85cc5ac3e78148dacdc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

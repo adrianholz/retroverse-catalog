@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0005119",
+  "title": "Shaq-Fu",
+  "year": 1994,
+  "developer": "Delphine Software International",
+  "releases": [
+    {
+      "id": "RVR-0005155",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Shaq-Fu (Europe)",
+          "hash": "72ea79d6da4349eefff22e5d990ba368",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shaq-Fu (USA)",
+          "hash": "9ad77707da7c7e4913a1644b3b6cdfd8",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024774",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Shaq-Fu (USA, Europe)",
+          "hash": "72b5848612f80d14bc51807f8c7e239e",
+          "serial": "T-50876-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0052547",
+  "title": "Super Pro Football",
+  "developer": "Realtime Associates",
+  "releases": [
+    {
+      "id": "RVR-0053432",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Super Pro Football (USA)",
+          "hash": "64a2772852b1796be8554a39301bf255",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Pro Football (USA) (Revision)",
+          "hash": "3f050f4d2a6e976201e17910eb8c1a29",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

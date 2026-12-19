@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005666",
+  "title": "Tuff E Nuff",
+  "year": 1993,
+  "developer": "Jaleco",
+  "releases": [
+    {
+      "id": "RVR-0005708",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Tuff E Nuff (Europe)",
+          "hash": "d442a95e842a44f89248a9132c870b2e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tuff E Nuff (USA)",
+          "hash": "050d9d0cfc04dce72d96c75ee15330f5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

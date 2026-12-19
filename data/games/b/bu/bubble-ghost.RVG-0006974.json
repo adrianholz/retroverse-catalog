@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0006974",
+  "title": "Bubble Ghost",
+  "year": 1990,
+  "developer": "Ere Informatique",
+  "releases": [
+    {
+      "id": "RVR-0007042",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Bubble Ghost (Japan) (En)",
+          "hash": "e4ba52d3c6d5cd7aad2d3c398c9b7a0e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubble Ghost (USA, Europe)",
+          "hash": "7f970d79f06cfb4270dea4b051277098",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

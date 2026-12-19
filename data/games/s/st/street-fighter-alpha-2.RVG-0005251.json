@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005251",
+  "title": "Street Fighter Alpha 2",
+  "year": 1996,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0005290",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Street Fighter Alpha 2 (Europe)",
+          "hash": "dd7cb317bc987c2fd52de2a764a2250b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter Alpha 2 (USA)",
+          "hash": "aa3c90fa7d89eb3dc3389a9436bd0cf8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter Alpha 2 (USA) (Capcom Town)",
+          "hash": "c806acb3fe969b90a7789498175a1029",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021187",
+  "title": "Madden NFL 09 - All-Play",
+  "releases": [
+    {
+      "id": "RVR-0021438",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Madden NFL 09 - All-Play (Europe)",
+          "serial": "RVL-RFLP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 09 - All-Play (USA)",
+          "serial": "RVL-RFLE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 09 - All-Play (USA) (Rev 1)",
+          "serial": "RVL-RFLE-USA-1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

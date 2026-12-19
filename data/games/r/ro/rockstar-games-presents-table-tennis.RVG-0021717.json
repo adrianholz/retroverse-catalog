@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021717",
+  "title": "Rockstar Games Presents Table Tennis",
+  "releases": [
+    {
+      "id": "RVR-0021968",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Rockstar Games Presents Table Tennis (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RT3P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockstar Games Presents Table Tennis (Japan)",
+          "serial": "RVL-RT3J-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockstar Games Presents Table Tennis (USA)",
+          "serial": "RVL-RT3E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

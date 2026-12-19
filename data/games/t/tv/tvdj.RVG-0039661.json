@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039661",
+  "title": "TVDJ",
+  "releases": [
+    {
+      "id": "RVR-0040325",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "TVDJ (Japan)",
+          "serial": "SCPS-15002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TVDJ (Japan) (Taikenban)",
+          "serial": "PAPX-90204",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031905",
+  "title": "Pizza Hut Demo 01",
+  "releases": [
+    {
+      "id": "RVR-0032569",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Pizza Hut Demo 01 (Europe)",
+          "serial": "SCED-02520",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pizza Hut Demo 01 (France)",
+          "serial": "SCED-02833",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

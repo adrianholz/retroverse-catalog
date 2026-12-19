@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011686",
+  "title": "Racing Gears Advance",
+  "year": 2004,
+  "developer": "Orbital Media",
+  "releases": [
+    {
+      "id": "RVR-0011928",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Racing Gears Advance (Europe) (En,Fr,De,Es,It)",
+          "hash": "072f378e3ae2d271f384b886be067031",
+          "serial": "BRAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Racing Gears Advance (USA)",
+          "hash": "1dac1484f1d66158b1cfae3da7c79af9",
+          "serial": "BRAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

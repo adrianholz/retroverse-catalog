@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0046272",
+  "title": "Armored Core V",
+  "releases": [
+    {
+      "id": "RVR-0046936",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Armored Core V (Asia) (En,Zh,Ko)",
+          "serial": "NM-2132",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core V (Europe) (En,Fr,De,Es,It)",
+          "serial": "NM-2131",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core V (Japan)",
+          "serial": "FS-2015",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core V (USA) (En,Fr,Es)",
+          "serial": "NM-2127",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

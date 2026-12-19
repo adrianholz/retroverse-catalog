@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047329",
+  "title": "Need for Speed - Carbon - Collector's Edition",
+  "releases": [
+    {
+      "id": "RVR-0047993",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Need for Speed - Carbon - Collector's Edition (Europe)",
+          "serial": "EA-2028",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Carbon - Collector's Edition (Korea) (En,Zh)",
+          "serial": "EA-2028",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Carbon - Collector's Edition (USA) (En,Es)",
+          "serial": "EA-2028",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

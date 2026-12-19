@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0038501",
+  "title": "Return to Castle Wolfenstein - Operation Resurrection",
+  "releases": [
+    {
+      "id": "RVR-0039165",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Return to Castle Wolfenstein - Operation Resurrection (Europe)",
+          "serial": "SLES-51449",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Return to Castle Wolfenstein - Operation Resurrection (France)",
+          "serial": "SLES-51450",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Return to Castle Wolfenstein - Operation Resurrection (Spain)",
+          "serial": "SLES-51522",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Return to Castle Wolfenstein - Operation Resurrection (USA)",
+          "serial": "SLUS-20297",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

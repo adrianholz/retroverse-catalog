@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0049629",
+  "title": "Time Pilot",
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0050336",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Time Pilot (USA)",
+          "hash": "fc2104dd2dadf9a6176c1c1c8f87ced9",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053277",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Time Pilot (USA, Europe)",
+          "hash": "91c7b5d4ea94092f6e18da4775656d4b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

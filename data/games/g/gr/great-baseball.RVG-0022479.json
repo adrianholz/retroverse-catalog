@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022479",
+  "title": "Great Baseball",
+  "year": 1985,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022739",
+      "system": "mastersystem",
+      "year": 1985,
+      "versions": [
+        {
+          "name": "Great Baseball (Japan) (En)",
+          "hash": "94ca79d4eb2709ad98b850d33728a045",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Great Baseball (USA, Europe)",
+          "hash": "1d126c6ac8e4d7b612e9db3d56d9e78e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

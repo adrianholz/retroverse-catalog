@@ -1,0 +1,49 @@
+{
+  "id": "RVG-0004925",
+  "title": "Pinocchio",
+  "year": 1995,
+  "developer": "Virgin Interactive",
+  "releases": [
+    {
+      "id": "RVR-0004958",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Pinocchio (Europe)",
+          "hash": "65e80e5269cc964531289c7577ad92d5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pinocchio (Japan)",
+          "hash": "b33958cf8cf078e804ece42871dc5907",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pinocchio (USA)",
+          "hash": "085aef23df7c45e5eab8209345ece4ca",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024649",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Pinocchio (Europe)",
+          "hash": "99fa6ab3d399e4cff74bb6ff79727efe",
+          "serial": "T-239026-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pinocchio (USA)",
+          "hash": "bace0d15220dcfc8b8a3efb6668e45ba",
+          "serial": "T-239026-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

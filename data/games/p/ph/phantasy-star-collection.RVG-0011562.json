@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011562",
+  "title": "Phantasy Star Collection",
+  "year": 2002,
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0011802",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Phantasy Star Collection (Europe)",
+          "hash": "6c36961dc125f8507c941888640a0272",
+          "serial": "AYCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star Collection (USA)",
+          "hash": "af7e218eb4a7f28f1887b3504647854e",
+          "serial": "AYCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

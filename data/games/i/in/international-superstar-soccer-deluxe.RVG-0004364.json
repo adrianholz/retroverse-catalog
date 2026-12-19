@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0004364",
+  "title": "International Superstar Soccer Deluxe",
+  "year": 1995,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0004392",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "International Superstar Soccer Deluxe (Europe)",
+          "hash": "51da200d9c04bb26c3c3e55796d84f0c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "International Superstar Soccer Deluxe (USA)",
+          "hash": "345ddedcd63412b9373dabb67c11fc05",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024330",
+      "system": "megadrive",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "International Superstar Soccer Deluxe (Europe, Brazil) (En)",
+          "hash": "494d00e7c0a3ee5448e6b82fa091bac8",
+          "serial": "T-95196-50",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

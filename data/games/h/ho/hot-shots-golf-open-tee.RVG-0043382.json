@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0043382",
+  "title": "Hot Shots Golf - Open Tee",
+  "year": 2005,
+  "releases": [
+    {
+      "id": "RVR-0044046",
+      "system": "psp",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Hot Shots Golf - Open Tee (Asia)",
+          "serial": "UCAS-40133",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hot Shots Golf - Open Tee (USA) (v1.00)",
+          "serial": "UCUS-98614",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hot Shots Golf - Open Tee (USA) (v2.00)",
+          "serial": "UCUS-98614, UCUS-98614GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

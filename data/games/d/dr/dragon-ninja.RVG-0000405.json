@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000405",
+  "title": "Dragon Ninja",
+  "year": 1989,
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0000405",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Dragon Ninja (Japan)",
+          "hash": "f8fe57c05f67653ad9bef95ce8e43091",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ninja (Japan) (Rev 1)",
+          "hash": "8c3549fc7bebeb3243b9027c1a620c7f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

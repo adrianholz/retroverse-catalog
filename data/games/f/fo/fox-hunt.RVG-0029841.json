@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029841",
+  "title": "Fox Hunt",
+  "releases": [
+    {
+      "id": "RVR-0030505",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Fox Hunt (USA) (Disc 1)",
+          "serial": "SLUS-00101",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fox Hunt (USA) (Disc 2)",
+          "serial": "SLUS-00175",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fox Hunt (USA) (Disc 3)",
+          "serial": "SLUS-00176",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

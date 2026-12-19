@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023179",
+  "title": "Hook",
+  "year": 1993,
+  "developer": "Spidersoft Limited",
+  "releases": [
+    {
+      "id": "RVR-0023497",
+      "system": "gamegear",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Hook (Europe)",
+          "hash": "ce8bf6e6baec621d9cc8302f2b0565b4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hook (USA)",
+          "hash": "5b0659fc95d81f10400bc449c2da251b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

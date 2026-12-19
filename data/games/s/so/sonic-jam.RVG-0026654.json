@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0026654",
+  "title": "Sonic Jam",
+  "releases": [
+    {
+      "id": "RVR-0027318",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Sonic Jam (Europe)",
+          "serial": "MK81079-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Jam (Japan)",
+          "serial": "GS-9147",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Jam (Japan) (Rev A)",
+          "serial": "GS-9200",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Jam (USA)",
+          "serial": "81079",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0017442",
+  "title": "Wario - Master of Disguise",
+  "releases": [
+    {
+      "id": "RVR-0017693",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Wario - Master of Disguise (Europe) (En,Fr,De,Es,It)",
+          "serial": "AWAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wario - Master of Disguise (Europe) (En,Fr,De,Es,It) (Wii U Virtual Console)",
+          "serial": "WUP-N-DALP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wario - Master of Disguise (USA)",
+          "serial": "AWAE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wario - Master of Disguise (USA) (Wii U Virtual Console)",
+          "serial": "WUP-N-DALE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

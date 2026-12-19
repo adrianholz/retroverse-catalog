@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011448",
+  "title": "Ms. Pac-Man - Maze Madness",
+  "year": 2004,
+  "developer": "Full Fat",
+  "releases": [
+    {
+      "id": "RVR-0011687",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Ms. Pac-Man - Maze Madness (Europe) (En,Fr,De,Es,It)",
+          "hash": "2330d9d78363285a7a59a844cfe4e506",
+          "serial": "BPCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ms. Pac-Man - Maze Madness (USA)",
+          "hash": "279af1b9d55efdcea19593a42f8ce23d",
+          "serial": "BPCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

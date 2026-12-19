@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027945",
+  "title": "3D Lemmings",
+  "releases": [
+    {
+      "id": "RVR-0028609",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "3D Lemmings (Europe)",
+          "serial": "SCES-00009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "3D Lemmings (Japan)",
+          "serial": "SIPS-60002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "3D Lemmings (USA)",
+          "serial": "SCUS-94601",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

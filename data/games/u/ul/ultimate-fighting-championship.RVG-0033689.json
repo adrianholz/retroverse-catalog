@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033689",
+  "title": "Ultimate Fighting Championship",
+  "releases": [
+    {
+      "id": "RVR-0034353",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Ultimate Fighting Championship (Europe)",
+          "serial": "SLES-02903",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Fighting Championship (USA)",
+          "serial": "SLUS-01143",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Fighting Championship (USA) (Trade Demo)",
+          "serial": "SLUS-81143",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

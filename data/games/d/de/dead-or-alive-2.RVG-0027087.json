@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0027087",
+  "title": "Dead or Alive 2",
+  "releases": [
+    {
+      "id": "RVR-0027751",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Dead or Alive 2 (Europe)",
+          "serial": "952-0073-50, T-8116D-13, T-8116D-50, T-8116D-59",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead or Alive 2 (Japan)",
+          "serial": "T-3602M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead or Alive 2 (Japan) (Shokai Genteiban)",
+          "serial": "T-3601M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead or Alive 2 (Japan) (Taikenban)",
+          "serial": "610-7913",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead or Alive 2 (USA)",
+          "serial": "T-3601N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

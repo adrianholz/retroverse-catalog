@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012152",
+  "title": "WarioWare, Inc. - Mega Microgame$!",
+  "year": 2003,
+  "developer": "Nintendo R&D1",
+  "releases": [
+    {
+      "id": "RVR-0012402",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "WarioWare, Inc. - Mega Microgame$! (USA)",
+          "hash": "a2d26dc774cec9a0b47388a5dd727b03",
+          "serial": "AZWE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WarioWare, Inc. - Mega Microgame$! (USA) (Virtual Console)",
+          "hash": "212cd9b15124251d8b08602d607c7865",
+          "serial": "AZWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

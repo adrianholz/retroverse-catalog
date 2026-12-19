@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042494",
+  "title": "WWE All Stars",
+  "releases": [
+    {
+      "id": "RVR-0043158",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "WWE All Stars (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00995",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE All Stars (Japan)",
+          "serial": "BLJM-60365",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE All Stars (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30588",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

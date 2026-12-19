@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036865",
+  "title": "Kya - Dark Lineage",
+  "releases": [
+    {
+      "id": "RVR-0037529",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Kya - Dark Lineage (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51473",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kya - Dark Lineage (USA)",
+          "serial": "SLUS-20440",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kya - Dark Lineage (USA) (Trade Demo)",
+          "serial": "SLUS---28037",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005417",
+  "title": "Super Loopz",
+  "year": 1994,
+  "developer": "Graffiti",
+  "releases": [
+    {
+      "id": "RVR-0005456",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Super Loopz (Europe) (Proto)",
+          "hash": "a1f3a46b20c084f1dc688aabd3d605bf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Loopz (Japan) (En)",
+          "hash": "3f8a4c4ac29a36a47b2c2cd8c5388a1c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

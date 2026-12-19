@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035159",
+  "title": "Devil May Cry 3 - Dante's Awakening",
+  "releases": [
+    {
+      "id": "RVR-0035823",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Devil May Cry 3 - Dante's Awakening (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53038",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Devil May Cry 3 - Dante's Awakening (Europe) (En,Fr,De,Es,It) (Special Edition)",
+          "serial": "SLES-54186",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Devil May Cry 3 - Dante's Awakening (USA) (En,Ja) (Special Edition)",
+          "serial": "SLUS-20216P3, SLUS-21361, SLUS-21361GH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Devil May Cry 3 - Dante's Awakening (USA) (En,Ja,Ko)",
+          "serial": "SLUS-20964",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

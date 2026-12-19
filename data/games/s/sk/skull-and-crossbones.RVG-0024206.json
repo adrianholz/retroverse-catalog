@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0024206",
+  "title": "Skull & Crossbones",
+  "releases": [
+    {
+      "id": "RVR-0024798",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Skull & Crossbones (USA) (Demo 1)",
+          "hash": "ef1247a7ee8f3a63d4efaa51979addbc",
+          "serial": "XXXXXXXX-XX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skull & Crossbones (USA) (Demo 2)",
+          "hash": "03e24050e83db2d99f1b51e412d94c00",
+          "serial": "XXXXXXXX-XX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skull & Crossbones (USA) (Demo 3)",
+          "hash": "72a4f5ddb0fc105dfe7ffb28ba4ec36e",
+          "serial": "XXXXXXXX-XX",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

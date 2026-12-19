@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040985",
+  "title": "Enemy Front",
+  "releases": [
+    {
+      "id": "RVR-0041649",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Enemy Front (Europe) (En,Fr,De,Es,It,Pl,Ru)",
+          "serial": "BLES-01654",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Enemy Front (Germany)",
+          "serial": "BLES-01655",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Enemy Front (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-30996F",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

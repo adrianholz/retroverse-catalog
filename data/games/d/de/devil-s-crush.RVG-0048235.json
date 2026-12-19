@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048235",
+  "title": "Devil's Crush",
+  "year": 1990,
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0048904",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Devil's Crush (USA)",
+          "hash": "92fbe89d4c87bf283dbfbeac69a64e6e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Devil's Crush (USA, Europe) (Wii U Virtual Console)",
+          "hash": "469d79940731a034d26b3899ee434bbb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

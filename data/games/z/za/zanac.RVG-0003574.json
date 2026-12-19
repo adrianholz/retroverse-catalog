@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0003574",
+  "title": "Zanac",
+  "year": 1986,
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0003585",
+      "system": "fds",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Zanac (AI) (Japan)",
+          "hash": "27c2ce4fd60739b39bb6f30c1ab558f0",
+          "serial": "ZAN",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

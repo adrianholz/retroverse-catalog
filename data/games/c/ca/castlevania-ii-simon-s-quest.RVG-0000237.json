@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0000237",
+  "title": "Castlevania II - Simon's Quest",
+  "year": 1988,
+  "releases": [
+    {
+      "id": "RVR-0000237",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Castlevania II - Simon's Quest (Europe)",
+          "hash": "aeecc7f69b7e511bc6024dd84f6e9eee",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania II - Simon's Quest (USA)",
+          "hash": "755f9086b0567243b3ce25cc8a6dfd17",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania II - Simon's Quest (World) (Castlevania Anniversary Collection)",
+          "hash": "645061e7fce2ed9d6f66fa612fef35df",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania II - Simon's Quest (World) (Konami Collector's Series)",
+          "hash": "65431aa08fcb3eac9922bd227e62090e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

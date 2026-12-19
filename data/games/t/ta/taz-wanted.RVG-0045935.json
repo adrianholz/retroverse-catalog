@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045935",
+  "title": "Taz - Wanted",
+  "releases": [
+    {
+      "id": "RVR-0046599",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Taz - Wanted (Europe) (En,Fr,De,Es,It)",
+          "serial": "IG-013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Taz - Wanted (Korea) (En,Fr,De,Es,It)",
+          "serial": "IG-013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Taz - Wanted (USA)",
+          "serial": "IG-013",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

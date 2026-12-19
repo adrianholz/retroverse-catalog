@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027462",
+  "title": "NFL 2K",
+  "releases": [
+    {
+      "id": "RVR-0028126",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "NFL 2K (Japan)",
+          "serial": "HDR-0058, HDR-0141",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NFL 2K (USA)",
+          "serial": "51003",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010852",
+  "title": "Fire Emblem - Rekka no Ken",
+  "year": 2003,
+  "developer": "Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0011085",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Fire Emblem - Rekka no Ken (Japan)",
+          "hash": "9485f273f4e97e9e8f21966407f2e782",
+          "serial": "AE7J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fire Emblem - Rekka no Ken (Japan) (Virtual Console)",
+          "hash": "dc3829497236a88a3595561440230354",
+          "serial": "AE7J",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

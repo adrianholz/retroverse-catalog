@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0012063",
+  "title": "Top Gear Rally",
+  "year": 2003,
+  "developer": "Tantalus",
+  "releases": [
+    {
+      "id": "RVR-0012313",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Top Gear Rally (Europe) (En,Fr,De,Es,It)",
+          "hash": "8d8d61533ee0ebf56ab63ed4bebf1ccd",
+          "serial": "BTGX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Gear Rally (Japan)",
+          "hash": "2e368f0e94916e946554b8f3ade01ca5",
+          "serial": "AYEJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Gear Rally (USA)",
+          "hash": "53750c05649f7344a5e2fc62c6172c48",
+          "serial": "BTGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035610",
+  "title": "Fantastic Four - Rise of the Silver Surfer",
+  "releases": [
+    {
+      "id": "RVR-0036274",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Fantastic Four - Rise of the Silver Surfer (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-54616",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantastic Four - Rise of the Silver Surfer (Europe, Australia) (En,It)",
+          "serial": "SLES-54776",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantastic Four - Rise of the Silver Surfer (USA)",
+          "serial": "SLUS-21544",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

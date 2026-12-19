@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042265",
+  "title": "Soulcalibur V",
+  "releases": [
+    {
+      "id": "RVR-0042929",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Soulcalibur V (Europe, Australia) (En,Ja,Fr,De,Es,It,Ru)",
+          "serial": "BLES-01250",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur V (Japan)",
+          "serial": "BLJS-10115",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur V (USA) (En,Ja,Fr,De,Es,It,Ru)",
+          "serial": "BLUS-30736",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

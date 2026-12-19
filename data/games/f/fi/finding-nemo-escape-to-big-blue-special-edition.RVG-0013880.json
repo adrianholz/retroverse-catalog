@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0013880",
+  "title": "Finding Nemo - Escape to the Big Blue - Special Edition",
+  "releases": [
+    {
+      "id": "RVR-0014130",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Finding Nemo - Escape to the Big Blue - Special Edition (Europe) (En,Es)",
+          "serial": "TFNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Finding Nemo - Escape to the Big Blue - Special Edition (Europe) (Fr,De,It,Nl)",
+          "serial": "TFNY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Finding Nemo - Escape to the Big Blue - Special Edition (USA)",
+          "serial": "TFNE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Finding Nemo - Escape to the Big Blue - Special Edition (USA) (En,Fr,Es) (Rev 1)",
+          "serial": "TFNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

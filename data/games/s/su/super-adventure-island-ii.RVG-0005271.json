@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005271",
+  "title": "Super Adventure Island II",
+  "year": 1995,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0005310",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Super Adventure Island II (Europe)",
+          "hash": "c9a0d73751e068fa48269728efe027e7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Adventure Island II (USA)",
+          "hash": "b4e732b3d742af1791605bcd7aa4a1c4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

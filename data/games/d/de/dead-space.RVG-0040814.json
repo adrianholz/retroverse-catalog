@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040814",
+  "title": "Dead Space",
+  "releases": [
+    {
+      "id": "RVR-0041478",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dead Space (Europe) (En,Pl,Ru,Cs,Hu)",
+          "serial": "BLES-00308",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Space (Europe) (Es,It)",
+          "serial": "BLES-00310",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Space (Europe) (Fr,De)",
+          "serial": "BLES-00309",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Space (USA, Asia) (En,Fr,Es)",
+          "serial": "BLAS-50072, BLKS-20087, BLUS-30177, BLUS-30177GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

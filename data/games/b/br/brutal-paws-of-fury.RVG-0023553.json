@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023553",
+  "title": "Brutal - Paws of Fury",
+  "year": 1994,
+  "developer": "Imagitec Design",
+  "releases": [
+    {
+      "id": "RVR-0023997",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Brutal - Paws of Fury (Europe) (En,Fr,De)",
+          "hash": "4c261cd950ad2ec2740a55ac5b3c64fc",
+          "serial": "T-83136-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brutal - Paws of Fury (USA)",
+          "hash": "00da204408d65c6d8890cf46a6de22c6",
+          "serial": "T-83136-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

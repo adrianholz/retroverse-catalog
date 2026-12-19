@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020376",
+  "title": "Carnival Games",
+  "releases": [
+    {
+      "id": "RVR-0020627",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Carnival Games (USA)",
+          "serial": "RVL-RCGE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Carnival Games (USA) (Rev 1)",
+          "serial": "RVL-RCGE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Carnival Games (USA) (Rev 2)",
+          "serial": "RVL-RCGE-USA-B1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

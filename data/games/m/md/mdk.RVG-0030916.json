@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0030916",
+  "title": "MDK",
+  "releases": [
+    {
+      "id": "RVR-0031580",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "MDK (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-00599",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MDK (France) (En,Fr) (PlayMag Demo)",
+          "serial": "SLED-01069",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MDK (Japan)",
+          "serial": "SCPS-10052",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MDK (USA)",
+          "serial": "SLUS-00426",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

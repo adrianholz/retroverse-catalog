@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0049562",
+  "title": "Stampede",
+  "year": 1981,
+  "developer": "Activision",
+  "releases": [
+    {
+      "id": "RVR-0050269",
+      "system": "atari2600",
+      "year": 1981,
+      "versions": [
+        {
+          "name": "Stampede (USA)",
+          "hash": "21d7334e406c2407e69dbddd7cec3583",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053424",
+      "system": "intellivision",
+      "year": 1982,
+      "versions": [
+        {
+          "name": "Stampede (USA, Europe)",
+          "hash": "e39a9065388384cf439dc1484013d993",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

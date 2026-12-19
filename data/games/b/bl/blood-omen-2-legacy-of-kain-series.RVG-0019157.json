@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019157",
+  "title": "Blood Omen 2 - The Legacy of Kain Series",
+  "releases": [
+    {
+      "id": "RVR-0019408",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Blood Omen 2 - The Legacy of Kain Series (Europe)",
+          "serial": "DL-DOL-GO2P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blood Omen 2 - The Legacy of Kain Series (France)",
+          "serial": "DL-DOL-GO2F-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blood Omen 2 - The Legacy of Kain Series (Germany)",
+          "serial": "DL-DOL-GO2D-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blood Omen 2 - The Legacy of Kain Series (USA)",
+          "serial": "DL-DOL-GO2E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

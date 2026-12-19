@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001719",
+  "title": "Wizards & Warriors",
+  "year": 1987,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0001719",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Wizards & Warriors (Europe)",
+          "hash": "5be7b2ba22150b1077590d3b15b4c562",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wizards & Warriors (USA)",
+          "hash": "4b326be45681af67bd37df8ff18d1acd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wizards & Warriors (USA) (Rev 1)",
+          "hash": "6c772338511c4be83fa8df3aadd10cd7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

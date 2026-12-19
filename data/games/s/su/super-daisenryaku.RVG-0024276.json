@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024276",
+  "title": "Super Daisenryaku",
+  "year": 1989,
+  "developer": "Systemsoft",
+  "releases": [
+    {
+      "id": "RVR-0024881",
+      "system": "megadrive",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Super Daisenryaku (Japan)",
+          "hash": "91d40557943ca9a2dd085292fc40e03a",
+          "serial": "00004501-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Daisenryaku (Japan) (Rev A)",
+          "hash": "0fd4f2492a5c550d47a143546bae6e92",
+          "serial": "00004501-02",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

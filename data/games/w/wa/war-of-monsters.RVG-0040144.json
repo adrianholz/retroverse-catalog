@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040144",
+  "title": "War of the Monsters",
+  "releases": [
+    {
+      "id": "RVR-0040808",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "War of the Monsters (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-51224",
+          "source": "libretro-database"
+        },
+        {
+          "name": "War of the Monsters (Korea)",
+          "serial": "SCKA-20003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "War of the Monsters (USA)",
+          "serial": "SCUS-97197",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

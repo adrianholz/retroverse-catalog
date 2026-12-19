@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0024745",
+  "title": "Miniplanets",
+  "developer": "Sik",
+  "releases": [
+    {
+      "id": "RVR-0025395",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Miniplanets (World) (v1.2) (Aftermarket) (Unl)",
+          "hash": "3ec9c76756fd0cd2cde792ce5ae33afd",
+          "serial": "SIK-MINI-02",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Miniplanets (World) (v1.3) (Aftermarket) (Unl)",
+          "hash": "b9d6441165975395b689925ae95ec044",
+          "serial": "SIK-MINI-03",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

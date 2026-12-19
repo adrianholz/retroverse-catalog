@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0015300",
+  "title": "Metal Slug 7",
+  "releases": [
+    {
+      "id": "RVR-0015550",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Metal Slug 7 (Europe) (En,Fr,De,Es,It)",
+          "serial": "YM7P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Slug 7 (Japan)",
+          "serial": "YM7J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Slug 7 (Korea)",
+          "serial": "YM7K",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Slug 7 (USA)",
+          "serial": "YM7E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Slug 7 (USA) (Video)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

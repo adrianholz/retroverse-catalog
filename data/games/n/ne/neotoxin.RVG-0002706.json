@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002706",
+  "title": "Neotoxin",
+  "releases": [
+    {
+      "id": "RVR-0002706",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Neotoxin (World) (Proto 1) (Aftermarket) (Unl)",
+          "hash": "307e1471a4d465dd9e10cc46c67afea4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Neotoxin (World) (Proto 2) (Aftermarket) (Unl)",
+          "hash": "1b8b0c8d7fc31c78e5ed6a520c1a30ff",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

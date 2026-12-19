@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0001566",
+  "title": "Tennis",
+  "releases": [
+    {
+      "id": "RVR-0001566",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Tennis (Europe)",
+          "hash": "492a13fd1cb8e4333bc249f223351d5e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tennis (Japan, USA) (En)",
+          "hash": "32a5e44b320ae588f560196e49ba13c6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tennis (Japan, USA) (En) (Animal Crossing)",
+          "hash": "cbb2c477a37b28517e330d1c562049f8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tennis (USA) (e-Reader)",
+          "hash": "42b78931347bf28895a8758cf40f10f0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

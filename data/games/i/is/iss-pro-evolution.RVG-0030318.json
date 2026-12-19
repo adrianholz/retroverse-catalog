@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0030318",
+  "title": "ISS Pro Evolution",
+  "releases": [
+    {
+      "id": "RVR-0030982",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "ISS Pro Evolution (Asia)",
+          "serial": "SCPS-45497",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ISS Pro Evolution (Europe) (En,Fr,De)",
+          "serial": "SLES-02095",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ISS Pro Evolution (Europe) (En,Fr,De) (EDC)",
+          "serial": "SLES-02095-P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ISS Pro Evolution (Europe) (Es,It)",
+          "serial": "SLES-02424",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ISS Pro Evolution (USA)",
+          "serial": "SLUS-01014",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

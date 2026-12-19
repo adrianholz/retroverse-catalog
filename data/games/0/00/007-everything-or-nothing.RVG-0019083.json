@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019083",
+  "title": "007 - Everything or Nothing",
+  "releases": [
+    {
+      "id": "RVR-0019334",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "007 - Everything or Nothing (Europe) (En,It,Nl,Sv)",
+          "serial": "DL-DOL-GENP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Everything or Nothing (Japan)",
+          "serial": "DL-DOL-GENJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Everything or Nothing (USA)",
+          "serial": "DL-DOL-GENE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

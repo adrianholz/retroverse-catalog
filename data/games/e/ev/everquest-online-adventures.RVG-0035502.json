@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035502",
+  "title": "EverQuest - Online Adventures",
+  "releases": [
+    {
+      "id": "RVR-0036166",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "EverQuest - Online Adventures (Europe)",
+          "serial": "SCES-51648",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EverQuest - Online Adventures (Europe) (En,Fr,De)",
+          "serial": "SCES-51725",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EverQuest - Online Adventures (USA)",
+          "serial": "SLUS-20470",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

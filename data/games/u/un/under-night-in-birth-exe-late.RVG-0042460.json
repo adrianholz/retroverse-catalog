@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042460",
+  "title": "Under Night In-Birth - Exe-Late",
+  "releases": [
+    {
+      "id": "RVR-0043124",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Under Night In-Birth - Exe-Late (Europe)",
+          "serial": "BLES-02127",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Under Night In-Birth - Exe-Late (Japan)",
+          "serial": "BLJS-10269",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Under Night In-Birth - Exe-Late (USA)",
+          "serial": "BLUS-31490",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

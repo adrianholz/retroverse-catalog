@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004846",
+  "title": "Oscar",
+  "year": 1996,
+  "developer": "Flair Software",
+  "releases": [
+    {
+      "id": "RVR-0004877",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Oscar (Europe)",
+          "hash": "447d7b149f1838deedab1873a9cda1d6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Oscar (USA)",
+          "hash": "9cbba211206b477e31a45c3c2a122708",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

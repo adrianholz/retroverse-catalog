@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041971",
+  "title": "Resident Evil 5",
+  "releases": [
+    {
+      "id": "RVR-0042635",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Resident Evil 5 (Asia, Korea) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLAS-50102, BLKS-20117",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 5 (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLES-00485",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 5 (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLUS-30270, BLUS-30270GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

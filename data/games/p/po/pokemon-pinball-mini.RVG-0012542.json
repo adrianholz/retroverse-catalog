@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0012542",
+  "title": "Pokemon Pinball Mini",
+  "releases": [
+    {
+      "id": "RVR-0012792",
+      "system": "pokemini",
+      "versions": [
+        {
+          "name": "Pokemon Pinball Mini (Japan)",
+          "hash": "842551cdd9e0cafdf2a6a57159d5bbc8",
+          "serial": "MPBJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Pinball Mini (USA, Europe)",
+          "hash": "086ec88930aa624a09d470858ccc9911",
+          "serial": "MPBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

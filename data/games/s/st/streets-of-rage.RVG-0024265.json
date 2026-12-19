@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024265",
+  "title": "Streets of Rage",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0024868",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Streets of Rage (World) (En,Ja)",
+          "hash": "569cfec15813294a8f0cf88cccc8c151",
+          "serial": "00001019-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Streets of Rage (World) (En,Ja) (Rev A)",
+          "hash": "59a3b22a1899461dceba50d1ade88d3a",
+          "serial": "00001019-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

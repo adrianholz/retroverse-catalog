@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032221",
+  "title": "R",
+  "releases": [
+    {
+      "id": "RVR-0032885",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "R (Japan)",
+          "serial": "SLPS-02047",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R (Japan) (Disc 1) (Shokai Genteiban)",
+          "serial": "SLPS-02045",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R (Japan) (Disc 2) (Photo Album) (Shokai Genteiban)",
+          "serial": "SLPS-02046",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

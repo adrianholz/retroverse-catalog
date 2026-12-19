@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037375",
+  "title": "Mortal Kombat - Deadly Alliance",
+  "releases": [
+    {
+      "id": "RVR-0038039",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Mortal Kombat - Deadly Alliance (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-50717",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat - Deadly Alliance (Germany) (En,Fr,De,Es,It)",
+          "serial": "SLES-51439",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat - Deadly Alliance (USA)",
+          "serial": "SLUS-20423, SLUS-20423GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

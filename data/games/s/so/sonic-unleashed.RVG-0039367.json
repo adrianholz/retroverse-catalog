@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039367",
+  "title": "Sonic Unleashed",
+  "releases": [
+    {
+      "id": "RVR-0040031",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Sonic Unleashed (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-55380",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Unleashed (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "SLUS-21846",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

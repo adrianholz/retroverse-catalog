@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0019662",
+  "title": "Medal of Honor - Frontline",
+  "releases": [
+    {
+      "id": "RVR-0019913",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Medal of Honor - Frontline (Europe)",
+          "serial": "DL-DOL-GMFP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Frontline (Germany)",
+          "serial": "DL-DOL-GMFD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Frontline (Italy)",
+          "serial": "DL-DOL-GMFI-ITA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Frontline (Spain)",
+          "serial": "DL-DOL-GMFS-ESP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Frontline (USA)",
+          "serial": "DL-DOL-GMFE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037038",
+  "title": "Madden NFL 08",
+  "releases": [
+    {
+      "id": "RVR-0037702",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Madden NFL 08 (Europe, Australia)",
+          "serial": "SLES-54812",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 08 (Japan)",
+          "serial": "SLPM-66837",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 08 (USA)",
+          "serial": "SLUS-21638",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

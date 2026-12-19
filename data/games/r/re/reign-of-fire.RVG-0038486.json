@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038486",
+  "title": "Reign of Fire",
+  "releases": [
+    {
+      "id": "RVR-0039150",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Reign of Fire (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50873",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Reign of Fire (Korea)",
+          "serial": "SLKA-25011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Reign of Fire (USA)",
+          "serial": "SLUS-20556",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

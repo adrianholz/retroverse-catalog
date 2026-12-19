@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0043644",
+  "title": "MLB",
+  "releases": [
+    {
+      "id": "RVR-0044308",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "MLB (Korea)",
+          "serial": "UCKS-45010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MLB (USA)",
+          "serial": "UCUS-98605",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

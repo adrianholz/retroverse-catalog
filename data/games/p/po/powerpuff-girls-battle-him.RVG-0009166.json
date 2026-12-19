@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0009166",
+  "title": "The Powerpuff Girls - Battle Him",
+  "year": 2001,
+  "developer": "Sennari Interactive",
+  "releases": [
+    {
+      "id": "RVR-0009382",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Powerpuff Girls, The - Battle Him (Europe)",
+          "hash": "86d769e211c85c1ac956c4556e77f8f3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Powerpuff Girls, The - Battle Him (USA)",
+          "hash": "565b748f3ee16464bebde853770d39d2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Powerpuff Girls, The - Battle Him (USA) (Rev 1)",
+          "hash": "57bcde64a3005d4aad8df640f2b5f07c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

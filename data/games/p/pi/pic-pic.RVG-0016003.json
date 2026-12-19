@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016003",
+  "title": "Pic Pic",
+  "releases": [
+    {
+      "id": "RVR-0016253",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Pic Pic (Europe)",
+          "serial": "YPXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pic Pic (France)",
+          "serial": "YPXF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pic Pic (Italy)",
+          "serial": "YPXI",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

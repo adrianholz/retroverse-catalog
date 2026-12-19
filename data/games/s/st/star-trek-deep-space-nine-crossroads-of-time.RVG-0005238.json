@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005238",
+  "title": "Star Trek - Deep Space Nine - Crossroads of Time",
+  "year": 1995,
+  "developer": "Novotrade International",
+  "releases": [
+    {
+      "id": "RVR-0005277",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Star Trek - Deep Space Nine - Crossroads of Time (Europe)",
+          "hash": "485635b7bf2b4f337bcf2b654690763d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Trek - Deep Space Nine - Crossroads of Time (USA)",
+          "hash": "7eee6e99e418e59c97ce9329a8464532",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

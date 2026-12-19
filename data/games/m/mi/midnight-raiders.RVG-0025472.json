@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025472",
+  "title": "Midnight Raiders",
+  "releases": [
+    {
+      "id": "RVR-0026136",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Midnight Raiders (Europe)",
+          "serial": "4439-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midnight Raiders (USA)",
+          "serial": "4439",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015995",
+  "title": "Phineas and Ferb - Across the 2nd Dimension",
+  "releases": [
+    {
+      "id": "RVR-0016245",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Phineas and Ferb - Across the 2nd Dimension (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BZFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phineas and Ferb - Across the 2nd Dimension (Europe) (En,Sv,Da)",
+          "serial": "BZFX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phineas and Ferb - Across the 2nd Dimension (USA) (En,Fr,Es)",
+          "serial": "B5VE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022661",
+  "title": "Superman - The Man of Steel",
+  "developer": "Graftgold",
+  "releases": [
+    {
+      "id": "RVR-0022929",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Superman - The Man of Steel (Europe, Brazil) (En)",
+          "hash": "dc1541e54da2376781e3691784befaa9",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023717",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Superman - The Man of Steel (Europe)",
+          "hash": "1adf05e9ac786d9b46bb8d2b8043669d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009498",
+  "title": "Woody Woodpecker",
+  "year": 2001,
+  "developer": "Dreamcatcher",
+  "releases": [
+    {
+      "id": "RVR-0009720",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Woody Woodpecker (Europe) (En,Fr,De,Es,It)",
+          "hash": "f66b21af086612f0f26448e63aa7a9fd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Woody Woodpecker (USA)",
+          "hash": "2a26b9d248bf62788e23aa897e8e355c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

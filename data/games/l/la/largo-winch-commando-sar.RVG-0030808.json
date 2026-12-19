@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030808",
+  "title": "Largo Winch - Commando SAR",
+  "releases": [
+    {
+      "id": "RVR-0031472",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Largo Winch - Commando SAR (Europe) (En,De,Es,It)",
+          "serial": "SLES-03688",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Largo Winch - Commando SAR (France)",
+          "serial": "SLES-03687",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Largo Winch - Commando SAR (USA)",
+          "serial": "SLUS-01441",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

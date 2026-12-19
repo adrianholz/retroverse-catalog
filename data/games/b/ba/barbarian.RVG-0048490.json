@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0048490",
+  "title": "Barbarian",
+  "releases": [
+    {
+      "id": "RVR-0049182",
+      "system": "pcengine",
+      "versions": [
+        {
+          "name": "Barbarian (World) (Amiga 500) (Aftermarket) (Unl)",
+          "hash": "b9106d1ff43db1a5f8d6412cb2d8bc94",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbarian (World) (Amstrad CPC) (Aftermarket) (Unl)",
+          "hash": "72effc4876108125a9fe9876f01689ea",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbarian (World) (Atari ST) (Aftermarket) (Unl)",
+          "hash": "f4af6f9cdf01349901a2ffaa4a59e244",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbarian (World) (Commodore 64) (Aftermarket) (Unl)",
+          "hash": "eb7761d3250eb7497f6153a19c3b9e32",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbarian (World) (ZX Spectrum) (Aftermarket) (Unl)",
+          "hash": "751165b44d86d487657312a7d78efde2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

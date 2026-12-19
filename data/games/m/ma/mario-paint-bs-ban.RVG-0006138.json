@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0006138",
+  "title": "Mario Paint - BS Ban",
+  "year": 1997,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0006184",
+      "system": "snes",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Mario Paint - BS Ban (Japan) (6-4)",
+          "hash": "b7a3a52806804deb16dced42ca70b84f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Paint - BS Ban (Japan) (8-14)",
+          "hash": "251a62720e5d29e6b32e71e42c52317e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

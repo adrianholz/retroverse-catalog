@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0014923",
+  "title": "Legend of the Guardians - The Owls of Ga'Hoole",
+  "releases": [
+    {
+      "id": "RVR-0015173",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Legend of the Guardians - The Owls of Ga'Hoole (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CUAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of the Guardians - The Owls of Ga'Hoole (USA) (En,Fr,Es,Pt)",
+          "serial": "CUAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

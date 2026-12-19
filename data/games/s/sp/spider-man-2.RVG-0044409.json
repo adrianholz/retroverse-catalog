@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0044409",
+  "title": "Spider-Man 2",
+  "releases": [
+    {
+      "id": "RVR-0045073",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Spider-Man 2 (Europe)",
+          "serial": "ULES-00022",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 2 (Europe) (Fr,De,Es,It)",
+          "serial": "ULES-00023",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 2 (Japan)",
+          "serial": "ULJM-05102",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 2 (USA)",
+          "serial": "ULUS-10015",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

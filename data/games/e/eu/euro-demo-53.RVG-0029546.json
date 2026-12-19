@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029546",
+  "title": "Euro Demo 53",
+  "releases": [
+    {
+      "id": "RVR-0030210",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Euro Demo 53 (Europe, Australia)",
+          "serial": "SCED-01827",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 53 (France)",
+          "serial": "SCED-02657",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

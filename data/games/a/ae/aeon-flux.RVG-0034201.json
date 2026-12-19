@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034201",
+  "title": "Aeon Flux",
+  "releases": [
+    {
+      "id": "RVR-0034865",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Aeon Flux (Europe)",
+          "serial": "SLES-53956",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aeon Flux (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-54169",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aeon Flux (USA)",
+          "serial": "SLUS-21205",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

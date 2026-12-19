@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0009296",
+  "title": "Shantae",
+  "year": 2002,
+  "developer": "Wayforward",
+  "releases": [
+    {
+      "id": "RVR-0009515",
+      "system": "gbc",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Shantae (USA)",
+          "hash": "028c4262dbb49f4fc462a6eb3e514d72",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shantae (World) (GBA Enhanced) (Switch)",
+          "hash": "09aac34623fe99c7068192c9e24858aa",
+          "serial": "B3AE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shantae (World) (Limited Run Games)",
+          "hash": "ec11bd38c10913047913eab36b06c2a0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shantae (World) (Switch)",
+          "hash": "02ace5228e56b419ee31b8202179e868",
+          "serial": "B3AE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

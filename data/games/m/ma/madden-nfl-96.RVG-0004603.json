@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004603",
+  "title": "Madden NFL 96",
+  "year": 1995,
+  "developer": "Electronic Arts",
+  "releases": [
+    {
+      "id": "RVR-0004632",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Madden NFL 96 (USA)",
+          "hash": "58caadda4254884a65ae3db95394aa9a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 96 (USA) (Sample)",
+          "hash": "f8d8d5d48bb35286ade572fe1e57417c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

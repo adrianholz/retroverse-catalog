@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008390",
+  "title": "Alice in Wonderland",
+  "year": 2000,
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0008582",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Alice in Wonderland (Europe) (En,Fr,De,Es)",
+          "hash": "265de745b9b6c8e84e02acbf80d0428e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alice in Wonderland (USA, Australia)",
+          "hash": "0ed5b9ffe7ad90d819cac810d05b669c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

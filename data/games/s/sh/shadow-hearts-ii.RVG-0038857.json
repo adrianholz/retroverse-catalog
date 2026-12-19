@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0038857",
+  "title": "Shadow Hearts II",
+  "releases": [
+    {
+      "id": "RVR-0039521",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Shadow Hearts II (Europe, Australia) (En,Fr,De) (Disc 1)",
+          "serial": "SLES-82030",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow Hearts II (Europe, Australia) (En,Fr,De) (Disc 2)",
+          "serial": "SLES-82031",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow Hearts II (Japan) (Disc 1)",
+          "serial": "SLPS-25334",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow Hearts II (Japan) (Disc 1) (Gentei DX Pack)",
+          "serial": "SLPS-25317",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow Hearts II (Japan) (Disc 2)",
+          "serial": "SLPS-25335",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow Hearts II (Japan) (Disc 2) (Gentei DX Pack)",
+          "serial": "SLPS-25318",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow Hearts II (Japan) (Furokuban)",
+          "serial": "SLPM-60219",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow Hearts II (Japan) (Taikenban)",
+          "serial": "SLPM-60214, SLPM-60226",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

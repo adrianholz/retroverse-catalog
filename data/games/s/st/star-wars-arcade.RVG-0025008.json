@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0025008",
+  "title": "Star Wars Arcade",
+  "year": 1994,
+  "developer": "LucasArts",
+  "releases": [
+    {
+      "id": "RVR-0025669",
+      "system": "sega32x",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Star Wars Arcade (Europe)",
+          "hash": "bfaa6fd031490c26e25f3d59d9c37497",
+          "serial": "MK-84508-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars Arcade (Japan)",
+          "hash": "f6e8648a6ced9017c9f0bf0ca544f17f",
+          "serial": "MK-84508-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars Arcade (USA)",
+          "hash": "ae3a42c6297ef25c6018a209fda0194e",
+          "serial": "MK-84508-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

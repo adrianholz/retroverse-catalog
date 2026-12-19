@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038628",
+  "title": "SNK Arcade Classics Vol. 1",
+  "releases": [
+    {
+      "id": "RVR-0039292",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "SNK Arcade Classics Vol. 1 (Europe)",
+          "serial": "SLES-55232",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SNK Arcade Classics Vol. 1 (Korea)",
+          "serial": "SLKA-25424",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SNK Arcade Classics Vol. 1 (USA)",
+          "serial": "SLUS-21724",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

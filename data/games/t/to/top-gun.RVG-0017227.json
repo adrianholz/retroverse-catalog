@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017227",
+  "title": "Top Gun",
+  "releases": [
+    {
+      "id": "RVR-0017478",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Top Gun (Europe)",
+          "serial": "APGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Gun (Japan)",
+          "serial": "APGJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Gun (USA)",
+          "serial": "APGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

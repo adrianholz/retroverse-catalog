@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017459",
+  "title": "What's Cooking - Jamie Oliver",
+  "releases": [
+    {
+      "id": "RVR-0017710",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "What's Cooking - Jamie Oliver (Europe) (En,Fr,De,Es,It)",
+          "serial": "YCVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "What's Cooking - Jamie Oliver (USA) (En,Fr,Es)",
+          "serial": "YCVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

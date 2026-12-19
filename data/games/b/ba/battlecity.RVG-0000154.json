@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0000154",
+  "title": "BattleCity",
+  "releases": [
+    {
+      "id": "RVR-0000154",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "BattleCity (Japan) (En)",
+          "hash": "a41a8a46771160e97ee5967365c07c83",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BattleCity (World) (Namcot Collection, Namco Museum Archives Vol 2)",
+          "hash": "7a93a3c417dd3275e3e7392397f64c90",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BattleCity (World) (Star Fox - Assault)",
+          "hash": "3e6c7d4455f80ef7a907bc28a7a70ba9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0001447",
+  "title": "Star Luster",
+  "releases": [
+    {
+      "id": "RVR-0001447",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Star Luster (Japan) (En)",
+          "hash": "69a18f44736e7160d34f3a610f3a9c3c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Luster (Japan) (En) (Namco Anthology 1)",
+          "hash": "022047d3b1728d6e42b4bc23aee58d31",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Luster (Japan) (En) (Namcot Collection)",
+          "hash": "408423d59e46dd07871f243623f44c9b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Luster (Japan) (En) (Virtual Console)",
+          "hash": "b50657267d67c5f46fd77737b0d5bdd5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Luster (World) (Evercade)",
+          "hash": "9ab8f87563ac40f20ab11e9301324d79",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Luster (World) (Star Fox - Assault)",
+          "hash": "b52cb774cebc1b9e36d90e89f9211131",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

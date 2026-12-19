@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033813",
+  "title": "Vs.",
+  "releases": [
+    {
+      "id": "RVR-0034477",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Vs. (Europe)",
+          "serial": "SLES-01104",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vs. (USA)",
+          "serial": "SLUS-00513",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045388",
+  "title": "Madden NFL 2004",
+  "releases": [
+    {
+      "id": "RVR-0046052",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Madden NFL 2004 (Europe)",
+          "serial": "EA-054",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 2004 (USA)",
+          "serial": "EA-054",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 2004 (USA) (Rev 1)",
+          "serial": "EA-054",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

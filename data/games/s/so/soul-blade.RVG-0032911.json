@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032911",
+  "title": "Soul Blade",
+  "releases": [
+    {
+      "id": "RVR-0033575",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Soul Blade (Europe)",
+          "serial": "SCES-00577",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soul Blade (USA)",
+          "serial": "SLUS-00240",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soul Blade (USA) (Rev 1)",
+          "serial": "SLUS-00240",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

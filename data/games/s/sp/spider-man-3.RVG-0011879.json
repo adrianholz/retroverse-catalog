@@ -1,0 +1,51 @@
+{
+  "id": "RVG-0011879",
+  "title": "Spider-Man 3",
+  "year": 2007,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0012127",
+      "system": "gba",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "Spider-Man 3 (Europe)",
+          "hash": "228fca59cbdcff493f207271411e15a5",
+          "serial": "BI3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 3 (France)",
+          "hash": "7c970129793c2987574cbba45e12871b",
+          "serial": "BI3F",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 3 (Germany)",
+          "hash": "98f96e81826945fad686b08fe7d10e0c",
+          "serial": "BI3D",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 3 (Italy)",
+          "hash": "337b64f47229b4284df404a69e9d17ae",
+          "serial": "BI3I",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 3 (Spain)",
+          "hash": "8557791a1f72183a1ab451df4ad032b9",
+          "serial": "BI3S",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 3 (USA)",
+          "hash": "7d2c4f995b82825aa63fe224733d769b",
+          "serial": "BI3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

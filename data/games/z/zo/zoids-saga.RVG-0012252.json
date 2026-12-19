@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012252",
+  "title": "Zoids Saga",
+  "year": 2001,
+  "developer": "Amedio",
+  "releases": [
+    {
+      "id": "RVR-0012502",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Zoids Saga (Japan)",
+          "hash": "36545c66bf7abdbced2b294a7dd8d419",
+          "serial": "ATZJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zoids Saga (Japan) (Rev 1)",
+          "hash": "1793a537f75831900b1131b8bcaba63d",
+          "serial": "ATZJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

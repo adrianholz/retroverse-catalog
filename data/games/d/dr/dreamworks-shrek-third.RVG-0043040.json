@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043040",
+  "title": "DreamWorks Shrek the Third",
+  "releases": [
+    {
+      "id": "RVR-0043704",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "DreamWorks Shrek the Third (Europe)",
+          "serial": "ULES-00812",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Shrek the Third (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "ULES-00813",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Shrek the Third (USA)",
+          "serial": "ULUS-10248",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

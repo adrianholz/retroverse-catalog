@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041661",
+  "title": "NHL 2K10",
+  "releases": [
+    {
+      "id": "RVR-0042325",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "NHL 2K10 (Europe) (En,Fr,De,Sv,Fi)",
+          "serial": "BLES-00654",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 2K10 (Japan)",
+          "serial": "BLJS-10065",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 2K10 (USA) (En,Fr)",
+          "serial": "BLUS-30438",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

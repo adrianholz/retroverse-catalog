@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0006747",
+  "title": "Wayne Gretzky's 3D Hockey",
+  "year": 1996,
+  "releases": [
+    {
+      "id": "RVR-0006794",
+      "system": "n64",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Wayne Gretzky's 3D Hockey (Europe) (En,Fr,De,Es)",
+          "hash": "319816aaa30e512827be7b7f81f80d86",
+          "serial": "NWGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wayne Gretzky's 3D Hockey (Japan)",
+          "hash": "61e637b542d5df178040454075c28e19",
+          "serial": "NWGJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wayne Gretzky's 3D Hockey (USA)",
+          "hash": "6df0d6259261d0096c90bbc6aa037d8e",
+          "serial": "NWGE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wayne Gretzky's 3D Hockey (USA) (Rev 1)",
+          "hash": "04e650b7742a69dae98f125d1b492d78",
+          "serial": "NWGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

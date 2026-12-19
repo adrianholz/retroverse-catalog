@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006514",
+  "title": "Mickey's Speedway USA",
+  "year": 2000,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0006560",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Mickey's Speedway USA (Europe) (En,Fr,De,Es,It)",
+          "hash": "5ba3dc37860c08a209f24286b8dfec8c",
+          "serial": "NMLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mickey's Speedway USA (USA)",
+          "hash": "0bf64427cf68e49c70e9ec2c9d815209",
+          "serial": "NMLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

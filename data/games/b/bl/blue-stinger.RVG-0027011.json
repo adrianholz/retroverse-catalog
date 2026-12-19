@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0027011",
+  "title": "Blue Stinger",
+  "releases": [
+    {
+      "id": "RVR-0027675",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Blue Stinger (Europe)",
+          "serial": "T-13001D-05, T-13001D-58",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blue Stinger (France)",
+          "serial": "T-13001D-09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blue Stinger (Germany)",
+          "serial": "T-13001D-18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blue Stinger (Japan)",
+          "serial": "HDR-0003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blue Stinger (USA)",
+          "serial": "T-13001N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

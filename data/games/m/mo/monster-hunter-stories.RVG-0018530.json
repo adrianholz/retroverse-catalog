@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0018530",
+  "title": "Monster Hunter Stories",
+  "releases": [
+    {
+      "id": "RVR-0018781",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Monster Hunter Stories (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CTR-P-AAHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Hunter Stories (Japan)",
+          "serial": "CTR-P-AAHJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Hunter Stories (Japan) (Rev 1)",
+          "serial": "CTR-P-AAHJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Hunter Stories (USA)",
+          "serial": "CTR-P-AAHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

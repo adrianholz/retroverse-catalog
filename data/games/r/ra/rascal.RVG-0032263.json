@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032263",
+  "title": "Rascal",
+  "releases": [
+    {
+      "id": "RVR-0032927",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Rascal (Europe)",
+          "serial": "SLES-00858",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rascal (USA)",
+          "serial": "SLUS-00542",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

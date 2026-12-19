@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027773",
+  "title": "Tomb Raider - The Last Revelation",
+  "releases": [
+    {
+      "id": "RVR-0028437",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Tomb Raider - The Last Revelation (Europe)",
+          "serial": "T-36804D-05, T-36804D-47",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider - The Last Revelation (Italy)",
+          "serial": "T-36804D-13",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider - The Last Revelation (Spain)",
+          "serial": "T-36804D-06",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider - The Last Revelation (USA)",
+          "serial": "T-36806N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

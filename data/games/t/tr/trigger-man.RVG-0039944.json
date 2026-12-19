@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039944",
+  "title": "Trigger Man",
+  "releases": [
+    {
+      "id": "RVR-0040608",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Trigger Man (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53076",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Trigger Man (USA)",
+          "serial": "SLUS-20931",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

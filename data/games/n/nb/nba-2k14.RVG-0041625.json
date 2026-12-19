@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041625",
+  "title": "NBA 2K14",
+  "releases": [
+    {
+      "id": "RVR-0042289",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "NBA 2K14 (Europe) (En,Ja,Fr,De,Es,It,Zh)",
+          "serial": "BLES-01920",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K14 (Japan) (En,Ja,Fr,De,Es,It,Zh)",
+          "serial": "BLJS-10232",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K14 (World) (En,Ja,Fr,De,Es,It,Zh)",
+          "serial": "BLAS-50641, BLUS-31204, BLUS-31204SA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

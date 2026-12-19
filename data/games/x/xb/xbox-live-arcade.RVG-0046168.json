@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046168",
+  "title": "Xbox Live Arcade",
+  "releases": [
+    {
+      "id": "RVR-0046832",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Xbox Live Arcade (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko)",
+          "serial": "MS-200",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xbox Live Arcade (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko) (Alt)",
+          "serial": "MS-200",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xbox Live Arcade (World) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko) (Rev 1)",
+          "serial": "MS-200",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

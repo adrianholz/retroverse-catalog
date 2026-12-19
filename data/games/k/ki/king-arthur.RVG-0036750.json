@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036750",
+  "title": "King Arthur",
+  "releases": [
+    {
+      "id": "RVR-0037414",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "King Arthur (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52861",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King Arthur (USA)",
+          "serial": "SLUS-21046",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

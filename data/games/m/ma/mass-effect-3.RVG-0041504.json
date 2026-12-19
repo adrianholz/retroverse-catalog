@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041504",
+  "title": "Mass Effect 3",
+  "releases": [
+    {
+      "id": "RVR-0042168",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Mass Effect 3 (Europe) (En,Ja,Fr,De,Es,It,Pl,Ru)",
+          "serial": "BLES-01462",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mass Effect 3 (Japan) (En,Ja,Fr,De,Es,It,Pl,Ru)",
+          "serial": "BLJM-60427",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mass Effect 3 (USA, Asia) (En,Ja,Fr,De,Es,It,Pl,Ru)",
+          "serial": "BLAS-50550, BLUS-30853, BLUS-30853P3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

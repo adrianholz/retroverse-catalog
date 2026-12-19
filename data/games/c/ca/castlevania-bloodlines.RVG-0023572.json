@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0023572",
+  "title": "Castlevania - Bloodlines",
+  "year": 1994,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0024022",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Castlevania - Bloodlines (USA)",
+          "hash": "0f04fc1b5bf8c9a887abcf14ce96b0cd",
+          "serial": "T-95076-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania - Bloodlines (USA) (Castlevania Anniversary Collection)",
+          "hash": "2ff7cc859cb2d09293d0ca53706ab3c9",
+          "serial": "T-95076-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania - Bloodlines (USA, Europe) (Switch Online)",
+          "hash": "ea2a505ad668012dfdf72091d64f5a79",
+          "serial": "T-95076-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

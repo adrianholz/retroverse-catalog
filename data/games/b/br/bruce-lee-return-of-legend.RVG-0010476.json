@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010476",
+  "title": "Bruce Lee - Return of the Legend",
+  "year": 2003,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0010704",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Bruce Lee - Return of the Legend (Europe) (En,Fr,De,Es,It)",
+          "hash": "bd34635cf119a77c121bbf005b3ddfbe",
+          "serial": "ALEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bruce Lee - Return of the Legend (USA)",
+          "hash": "73d90562373b2b0882354986aabdd61f",
+          "serial": "ALEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

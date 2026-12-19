@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0022009",
+  "title": "Tiger Woods PGA Tour 10",
+  "releases": [
+    {
+      "id": "RVR-0022260",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 10 (Europe)",
+          "serial": "RVL-R9OP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 10 (Korea)",
+          "serial": "RVL-R9OK-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 10 (USA) (Rev 1)",
+          "serial": "RVL-R9OE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

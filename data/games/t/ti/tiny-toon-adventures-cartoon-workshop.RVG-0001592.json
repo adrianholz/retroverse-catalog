@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001592",
+  "title": "Tiny Toon Adventures - Cartoon Workshop",
+  "releases": [
+    {
+      "id": "RVR-0001592",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Tiny Toon Adventures - Cartoon Workshop (Europe)",
+          "hash": "a959641073d04d08cb40c6493b9b382c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiny Toon Adventures - Cartoon Workshop (USA)",
+          "hash": "690aabe65dcb8bb52f4d974e837ebf33",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

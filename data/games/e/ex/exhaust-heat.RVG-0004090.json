@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004090",
+  "title": "Exhaust Heat",
+  "year": 1992,
+  "developer": "Seta",
+  "releases": [
+    {
+      "id": "RVR-0004113",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Exhaust Heat (Europe)",
+          "hash": "4e0b85bc923d71205c903f7e2ec5c7ed",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Exhaust Heat (Japan) (En)",
+          "hash": "c54c7d62548698620e779aeaabf1a164",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

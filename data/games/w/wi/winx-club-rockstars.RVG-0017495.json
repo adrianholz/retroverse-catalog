@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0017495",
+  "title": "Winx Club - Rockstars",
+  "releases": [
+    {
+      "id": "RVR-0017746",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Winx Club - Rockstars (Europe) (En,Es)",
+          "serial": "BW3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Winx Club - Rockstars (France)",
+          "serial": "BW3F",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Winx Club - Rockstars (Germany)",
+          "serial": "BW3D",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Winx Club - Rockstars (Italy)",
+          "serial": "BW3I",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

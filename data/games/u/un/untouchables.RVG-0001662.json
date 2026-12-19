@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0001662",
+  "title": "The Untouchables",
+  "year": 1991,
+  "developer": "Special FX Software",
+  "releases": [
+    {
+      "id": "RVR-0001662",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Untouchables, The (Japan)",
+          "hash": "5d4b82090fd752dd80a96397c3ec3e5e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Untouchables, The (USA)",
+          "hash": "65b1bb3791d28f22e173d35df82e292b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Untouchables, The (USA) (Rev 1)",
+          "hash": "257dc9acad2381eee2841c838f4cce39",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Untouchables, The (USA) (Rev 2)",
+          "hash": "dfa55bcaa9d2d3cf12acfb819b315745",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

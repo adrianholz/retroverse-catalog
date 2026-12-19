@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039791",
+  "title": "Test Drive",
+  "releases": [
+    {
+      "id": "RVR-0040455",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Test Drive (USA) (v1.00)",
+          "serial": "SLUS-20213",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Test Drive (USA) (v2.00)",
+          "serial": "SLUS-20213, SLUS-20213GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

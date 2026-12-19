@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007402",
+  "title": "Lunar Chase",
+  "developer": "Argonaut Software",
+  "releases": [
+    {
+      "id": "RVR-0007533",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Lunar Chase (USA) (Proto 1)",
+          "hash": "9bfa774d2474d63fdacdbe951573375a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lunar Chase (USA) (Proto 2)",
+          "hash": "db24c76ac8d32cd23ce3a00519ba874f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

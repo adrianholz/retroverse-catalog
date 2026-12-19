@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011542",
+  "title": "Pac-Man Pinball Advance",
+  "year": 2005,
+  "developer": "Human Soft",
+  "releases": [
+    {
+      "id": "RVR-0011781",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Pac-Man Pinball Advance (Europe) (En,Fr,De,Es,It)",
+          "hash": "30e7a35f23b2259b65844a667191c556",
+          "serial": "BP8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man Pinball Advance (USA)",
+          "hash": "4d7b955b9c19b13d1d776e35ce007f78",
+          "serial": "BP8E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

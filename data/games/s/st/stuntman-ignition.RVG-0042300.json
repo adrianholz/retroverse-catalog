@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042300",
+  "title": "Stuntman - Ignition",
+  "releases": [
+    {
+      "id": "RVR-0042964",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Stuntman - Ignition (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00135",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stuntman - Ignition (Japan)",
+          "serial": "BLJM-60052",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stuntman - Ignition (Korea)",
+          "serial": "BLKS-20011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stuntman - Ignition (USA)",
+          "serial": "BLUS-30073",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

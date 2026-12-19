@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041156",
+  "title": "Guilty Gear Xrd - Revelator",
+  "releases": [
+    {
+      "id": "RVR-0041820",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Guilty Gear Xrd - Revelator (Europe) (En,Ja)",
+          "serial": "BLES-02232",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear Xrd - Revelator (Japan)",
+          "serial": "BLJS-10329, BLJS-10334",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear Xrd - Revelator (USA) (En,Ja)",
+          "serial": "BLUS-31588",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

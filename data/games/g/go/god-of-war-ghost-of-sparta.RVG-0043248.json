@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0043248",
+  "title": "God of War - Ghost of Sparta",
+  "releases": [
+    {
+      "id": "RVR-0043912",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "God of War - Ghost of Sparta (Asia) (En,Zh,Ko)",
+          "serial": "UCAS-40323, UCKS-45161",
+          "source": "libretro-database"
+        },
+        {
+          "name": "God of War - Ghost of Sparta (Europe) (En,Pl,Ru)",
+          "serial": "UCES-01473",
+          "source": "libretro-database"
+        },
+        {
+          "name": "God of War - Ghost of Sparta (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "UCES-01401",
+          "source": "libretro-database"
+        },
+        {
+          "name": "God of War - Ghost of Sparta (USA) (En,Fr,Es)",
+          "serial": "UCUS-98737",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

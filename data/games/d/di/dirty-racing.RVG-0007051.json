@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007051",
+  "title": "Dirty Racing",
+  "year": 1993,
+  "developer": "Gremlin Interactive",
+  "releases": [
+    {
+      "id": "RVR-0007138",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Dirty Racing (Europe) (Proto)",
+          "hash": "6e3fa61e265eff43bdc928d59b2938c1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dirty Racing (Japan)",
+          "hash": "b2023017774d88ffe82a7d1b0af52c12",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

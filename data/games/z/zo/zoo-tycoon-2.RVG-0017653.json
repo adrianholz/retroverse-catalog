@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017653",
+  "title": "Zoo Tycoon 2",
+  "releases": [
+    {
+      "id": "RVR-0017904",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Zoo Tycoon 2 (Japan)",
+          "serial": "YZTJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zoo Tycoon 2 (Korea)",
+          "serial": "YZTK",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

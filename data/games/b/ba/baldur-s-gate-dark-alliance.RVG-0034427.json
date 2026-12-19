@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0034427",
+  "title": "Baldur's Gate - Dark Alliance",
+  "releases": [
+    {
+      "id": "RVR-0035091",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Baldur's Gate - Dark Alliance (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-50672, SLES-50672ANZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baldur's Gate - Dark Alliance (Japan)",
+          "serial": "SLPS-25291",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baldur's Gate - Dark Alliance (Japan) (Genteiban)",
+          "serial": "SLPS-25139",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baldur's Gate - Dark Alliance (USA)",
+          "serial": "SLUS-20035, SLUS-20035GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

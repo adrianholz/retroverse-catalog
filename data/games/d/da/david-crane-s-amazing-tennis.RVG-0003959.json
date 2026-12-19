@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0003959",
+  "title": "David Crane's Amazing Tennis",
+  "year": 1992,
+  "developer": "Imagineering",
+  "releases": [
+    {
+      "id": "RVR-0003982",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "David Crane's Amazing Tennis (Europe)",
+          "hash": "ce45efdc78995f4a2d2a440e1e4a0543",
+          "source": "libretro-database"
+        },
+        {
+          "name": "David Crane's Amazing Tennis (USA)",
+          "hash": "8efb09a5a3e58da063572821f3ff9219",
+          "source": "libretro-database"
+        },
+        {
+          "name": "David Crane's Amazing Tennis (USA) (Arcade)",
+          "hash": "615dde4571a954a41e9dfd23a561a2f4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005260",
+  "title": "Stunt Race FX",
+  "year": 1994,
+  "developer": "Argonaut Software",
+  "releases": [
+    {
+      "id": "RVR-0005299",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Stunt Race FX (Europe)",
+          "hash": "4f5449c5a1db9eced78a9573affffed9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stunt Race FX (USA) (Rev 1)",
+          "hash": "128b316a74caf17fdc216b3ab46d4a9a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

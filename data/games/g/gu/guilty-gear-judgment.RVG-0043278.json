@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0043278",
+  "title": "Guilty Gear Judgment",
+  "releases": [
+    {
+      "id": "RVR-0043942",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Guilty Gear Judgment (Europe)",
+          "serial": "ULES-00574",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear Judgment (Japan)",
+          "serial": "ULJM-05397",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear Judgment (Korea)",
+          "serial": "ULKS-46102",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear Judgment (USA)",
+          "serial": "ULUS-10104",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

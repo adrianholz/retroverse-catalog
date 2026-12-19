@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028197",
+  "title": "Assault Rigs",
+  "releases": [
+    {
+      "id": "RVR-0028861",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Assault Rigs (Europe)",
+          "serial": "SLES-00093",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Assault Rigs (Japan)",
+          "serial": "SLPS-00512",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Assault Rigs (USA)",
+          "serial": "SCUS-94405",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

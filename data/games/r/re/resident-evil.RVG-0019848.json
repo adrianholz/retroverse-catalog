@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019848",
+  "title": "Resident Evil",
+  "releases": [
+    {
+      "id": "RVR-0020099",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Resident Evil (Europe) (En,Fr,De,Es,It) (Disc 1)",
+          "serial": "DL-DOL-GBIP-0-EUR, DL-DOL-GBIP-0-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil (Europe) (En,Fr,De,Es,It) (Disc 2)",
+          "serial": "DL-DOL-GBIP-1-EUR, DL-DOL-GBIP-1-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil (USA) (Disc 1)",
+          "serial": "DL-DOL-GBIE-0-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil (USA) (Disc 2)",
+          "serial": "DL-DOL-GBIE-1-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

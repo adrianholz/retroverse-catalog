@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037454",
+  "title": "NBA 2K3",
+  "releases": [
+    {
+      "id": "RVR-0038118",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "NBA 2K3 (Europe)",
+          "serial": "SLES-51340",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K3 (Japan)",
+          "serial": "SLPM-65269",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K3 (USA)",
+          "serial": "SLUS-20476",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

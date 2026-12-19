@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043768",
+  "title": "Midnight Club 3 - DUB Edition",
+  "releases": [
+    {
+      "id": "RVR-0044432",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Midnight Club 3 - DUB Edition (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00108",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midnight Club 3 - DUB Edition (USA) (v1.00)",
+          "serial": "ULUS-10021",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midnight Club 3 - DUB Edition (USA) (v2.02)",
+          "serial": "ULUS-10021, ULUS-10021GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

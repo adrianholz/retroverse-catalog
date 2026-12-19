@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011321",
+  "title": "Medarot G - Kabuto",
+  "year": 2002,
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0011560",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Medarot G - Kabuto (Japan)",
+          "hash": "6f9802a7094757a4e535f763ff9b7de4",
+          "serial": "AGHJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medarot G - Kabuto (Japan) (Virtual Console)",
+          "hash": "40c8453a2289ff974114ebb0f3db4f1a",
+          "serial": "AGHJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

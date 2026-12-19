@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006305",
+  "title": "Bomberman 64",
+  "year": 1997,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0006351",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Bomberman 64 (Europe)",
+          "hash": "b68f49aa8f6f7499184ac6b7b8570f2b",
+          "serial": "NBMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman 64 (USA)",
+          "hash": "093058ece14c8cc1a887b2087eb5cfe9",
+          "serial": "NBME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

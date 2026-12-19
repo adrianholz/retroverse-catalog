@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024307",
+  "title": "Target Earth",
+  "year": 1990,
+  "developer": "NCS",
+  "releases": [
+    {
+      "id": "RVR-0024916",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Target Earth (USA)",
+          "hash": "ae816c5017578267060fd4733586cba7",
+          "serial": "T-25046-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Target Earth (USA, Europe) (Switch Online)",
+          "hash": "109cec8f208a5a99f09b3f878c5d735d",
+          "serial": "T-25046-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

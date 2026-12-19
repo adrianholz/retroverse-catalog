@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039814",
+  "title": "Thomas & Friends - A Day at the Races",
+  "releases": [
+    {
+      "id": "RVR-0040478",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Thomas & Friends - A Day at the Races (Europe)",
+          "serial": "SLES-54668",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thomas & Friends - A Day at the Races (Europe) (En,Fr,It,Nl)",
+          "serial": "SLES-54985",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thomas & Friends - A Day at the Races (Europe) (Fr,De)",
+          "serial": "SLES-54863",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thomas & Friends - A Day at the Races (Europe) (Sv,No,Da,Fi)",
+          "serial": "SLES-54861",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

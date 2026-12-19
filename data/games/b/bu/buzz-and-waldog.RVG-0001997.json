@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001997",
+  "title": "Buzz & Waldog",
+  "releases": [
+    {
+      "id": "RVR-0001997",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Buzz & Waldog (USA) (Proto 1) (Unl)",
+          "hash": "8893fa9acacea08986399a1dd97cb8db",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz & Waldog (USA) (Proto 2) (Unl)",
+          "hash": "bde4c741b8c9fef1f2204e47fc7aef1d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020574",
+  "title": "Disney Tron - Evolution - Battle Grids",
+  "releases": [
+    {
+      "id": "RVR-0020825",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Disney Tron - Evolution - Battle Grids (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-STRP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Tron - Evolution - Battle Grids (USA) (En,Fr,Es)",
+          "serial": "RVL-STRE-USA-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Tron - Evolution - Battle Grids (USA) (En,Fr,Es) (Championship Edition)",
+          "serial": "RVL-STRX-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

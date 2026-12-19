@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0052517",
+  "title": "Pac-Man",
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0053393",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Pac-Man (USA) (Atarisoft)",
+          "hash": "c264a2375467aae2ad5c21f4476e8904",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man (USA) (INTV Corp.)",
+          "hash": "8cd6023881ab241b3216d38c89f1d088",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

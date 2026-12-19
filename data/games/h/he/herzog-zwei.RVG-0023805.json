@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023805",
+  "title": "Herzog Zwei",
+  "year": 1989,
+  "developer": "Technosoft",
+  "releases": [
+    {
+      "id": "RVR-0024300",
+      "system": "megadrive",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Herzog Zwei (Japan)",
+          "hash": "cf5984ce943babe3e8551ee0e9b771a8",
+          "serial": "T-18023-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Herzog Zwei (USA, Europe)",
+          "hash": "e812002daafb264fc2ab1dff9bd06ac2",
+          "serial": "MK-1400-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

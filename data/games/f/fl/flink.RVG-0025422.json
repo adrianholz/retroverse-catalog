@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025422",
+  "title": "Flink",
+  "releases": [
+    {
+      "id": "RVR-0026086",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Flink (Europe) (En,Fr,De,Es,Nl)",
+          "serial": "T-113055-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flink (USA) (En,Fr,De,Es,Nl)",
+          "serial": "T-23055",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

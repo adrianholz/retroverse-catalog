@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006342",
+  "title": "CyberTiger",
+  "year": 2000,
+  "developer": "Saffire",
+  "releases": [
+    {
+      "id": "RVR-0006388",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "CyberTiger (Europe)",
+          "hash": "8c4a4cd472d610cda5459b3a92f21d30",
+          "serial": "NT4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "CyberTiger (USA)",
+          "hash": "88072f30d4f9cf384b2b3a0300649218",
+          "serial": "NT4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

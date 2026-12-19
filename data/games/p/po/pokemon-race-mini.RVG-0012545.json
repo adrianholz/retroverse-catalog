@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0012545",
+  "title": "Pokemon Race Mini",
+  "releases": [
+    {
+      "id": "RVR-0012795",
+      "system": "pokemini",
+      "versions": [
+        {
+          "name": "Pokemon Race Mini (Japan)",
+          "hash": "8b50be4cf91a6a3268f5be5e67120056",
+          "serial": "MRCJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Race Mini (Japan) (Preview)",
+          "hash": "c8450d0975c7d64f955e527c617f1b6d",
+          "serial": "MRCJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

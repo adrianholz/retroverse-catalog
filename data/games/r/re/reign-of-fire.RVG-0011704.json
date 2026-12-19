@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011704",
+  "title": "Reign of Fire",
+  "year": 2002,
+  "developer": "Crawfish Interactive",
+  "releases": [
+    {
+      "id": "RVR-0011947",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Reign of Fire (Europe) (En,Fr,De,Es,It)",
+          "hash": "241e85ad00eaf8cf43499eeb437cf009",
+          "serial": "AR9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Reign of Fire (USA) (En,Fr,De,Es,It)",
+          "hash": "97e46f72ce3ccdaa76bee1eb60342bc7",
+          "serial": "AR9E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

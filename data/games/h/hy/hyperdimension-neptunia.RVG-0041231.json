@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041231",
+  "title": "Hyperdimension Neptunia",
+  "releases": [
+    {
+      "id": "RVR-0041895",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Hyperdimension Neptunia (Europe)",
+          "serial": "BLES-01178",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hyperdimension Neptunia (USA)",
+          "serial": "BLUS-30701",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0008068",
+  "title": "Zool - Ninja of the 'Nth' Dimension",
+  "year": 1993,
+  "developer": "Gremlin Graphics Software",
+  "releases": [
+    {
+      "id": "RVR-0008257",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Zool - Ninja of the 'Nth' Dimension (Europe)",
+          "hash": "1425bc943f215cba23f1ec8c4bc22bbc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zool - Ninja of the 'Nth' Dimension (USA)",
+          "hash": "52700ea227c3a31f170ccbc6a052a7a8",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023775",
+      "system": "gamegear",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Zool - Ninja of the 'Nth' Dimension (Europe)",
+          "hash": "3c200f229978af32c223bccd65428426",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zool - Ninja of the 'Nth' Dimension (USA)",
+          "hash": "db7dc3e8f0d46f0396af99a87ff0489f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037046",
+  "title": "Madden NFL 2003",
+  "releases": [
+    {
+      "id": "RVR-0037710",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Madden NFL 2003 (Europe, Australia)",
+          "serial": "SLES-51154",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 2003 (USA)",
+          "serial": "SLUS-20529",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

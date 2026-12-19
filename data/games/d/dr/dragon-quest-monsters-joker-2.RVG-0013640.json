@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013640",
+  "title": "Dragon Quest Monsters - Joker 2",
+  "releases": [
+    {
+      "id": "RVR-0013890",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Dragon Quest Monsters - Joker 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "CJRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Quest Monsters - Joker 2 (Japan)",
+          "serial": "CJRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Quest Monsters - Joker 2 (USA) (En,Fr,De,Es,It)",
+          "serial": "CJRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

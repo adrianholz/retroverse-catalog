@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038502",
+  "title": "Rez",
+  "releases": [
+    {
+      "id": "RVR-0039166",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Rez (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-50501",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rez (Japan) (En,Ja)",
+          "serial": "SLPM-62100, SLPM-62101, SLPM-74006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rez (USA) (En,Fr,De,Es,It)",
+          "serial": "SLUS-20344",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

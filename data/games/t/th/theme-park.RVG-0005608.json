@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005608",
+  "title": "Theme Park",
+  "year": 1995,
+  "developer": "Bullfrog Prodcutions",
+  "releases": [
+    {
+      "id": "RVR-0005648",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Theme Park (Europe) (En,Fr,De)",
+          "hash": "b1a4a4696e579168d5b1b6e2c8ba8440",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Theme Park (Japan)",
+          "hash": "83bbf12f62263b718704fba61cf75e29",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

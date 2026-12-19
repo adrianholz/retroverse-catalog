@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004164",
+  "title": "Frantic Flea",
+  "year": 1996,
+  "developer": "Haus Teknikka",
+  "releases": [
+    {
+      "id": "RVR-0004188",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Frantic Flea (Europe)",
+          "hash": "9d14e9bbfa16c9718a9339703646f626",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Frantic Flea (USA)",
+          "hash": "0eff399b3e236585c9d962e2ab8433ce",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

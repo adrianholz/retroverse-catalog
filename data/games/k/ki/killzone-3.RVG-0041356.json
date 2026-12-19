@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041356",
+  "title": "Killzone 3",
+  "releases": [
+    {
+      "id": "RVR-0042020",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Killzone 3 (Asia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko,Pl,Ru,Tr)",
+          "serial": "BCAS-25008, BCKS-15006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killzone 3 (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko,Pl,Ru,Tr)",
+          "serial": "BCES-01007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killzone 3 (Japan) (En,Ja)",
+          "serial": "BCJS-37003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killzone 3 (USA, Brazil) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko,Pl,Ru,Tr)",
+          "serial": "BCUS-98234, BCUS-98234TR, BCUS-98286SA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

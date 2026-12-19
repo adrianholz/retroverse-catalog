@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001128",
+  "title": "North & South",
+  "year": 1990,
+  "developer": "Kemco",
+  "releases": [
+    {
+      "id": "RVR-0001128",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "North & South (Europe)",
+          "hash": "544ad8da8787b641d2776fdaea04b3bc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "North and South (USA)",
+          "hash": "1b33aa2d2abda7aeab09c98f7d7f19f4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

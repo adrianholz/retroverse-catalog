@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004038",
+  "title": "Dragon View",
+  "year": 1994,
+  "developer": "Infogrames",
+  "releases": [
+    {
+      "id": "RVR-0004061",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Dragon View (USA)",
+          "hash": "0ddd927709d83149122e5ae1d9a1aa1a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon View (USA) (Limited Run Games)",
+          "hash": "2777da6ef530c25134dca7cd872c9df3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon View (World) (Evercade)",
+          "hash": "d84a416783c094a5985c5163519718a5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

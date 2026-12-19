@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043825",
+  "title": "MotorStorm - Arctic Edge",
+  "releases": [
+    {
+      "id": "RVR-0044489",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "MotorStorm - Arctic Edge (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,El)",
+          "serial": "UCES-01250",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotorStorm - Arctic Edge (Korea) (En,Ko)",
+          "serial": "UCKS-45124",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotorStorm - Arctic Edge (USA) (En,Fr,De,Es,It,Nl,Pt,Ru)",
+          "serial": "UCUS-98743",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

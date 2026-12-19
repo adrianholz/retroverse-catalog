@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003335",
+  "title": "Zhanguo Sichuan Sheng",
+  "releases": [
+    {
+      "id": "RVR-0003335",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Zhanguo Sichuan Sheng (Taiwan) (En) (C&E) (Unl)",
+          "hash": "a0f73a764c05c72530d41d820ea3bfb0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zhanguo Sichuan Sheng (Taiwan) (En) (Idea-Tek) (Unl)",
+          "hash": "6096934190985da3a430df74db6e6c62",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011013",
+  "title": "Hikaru no Go",
+  "year": 2001,
+  "developer": "Konami Computer Entertainment Japan",
+  "releases": [
+    {
+      "id": "RVR-0011249",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Hikaru no Go (Japan)",
+          "hash": "889fbc49115ce1f21e89490e0a2fe457",
+          "serial": "AHKJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hikaru no Go (Japan) (Rev 1)",
+          "hash": "a0451dbc9fabbd40a86b76c30e60794a",
+          "serial": "AHKJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

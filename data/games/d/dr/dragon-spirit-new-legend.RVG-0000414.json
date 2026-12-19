@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0000414",
+  "title": "Dragon Spirit - The New Legend",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0000414",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Dragon Spirit - The New Legend (USA)",
+          "hash": "3d012f801c162c7f0ca97d516c25bcd6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Spirit - The New Legend (World) (Evercade)",
+          "hash": "76173ff37e081751d6285af7bb34e401",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Spirit - The New Legend (World) (Namco Museum Archives Vol 1)",
+          "hash": "08619e0943193efae055377b9192590b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

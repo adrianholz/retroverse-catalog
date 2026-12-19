@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006485",
+  "title": "MRC - Multi-Racing Championship",
+  "year": 1997,
+  "developer": "Genki",
+  "releases": [
+    {
+      "id": "RVR-0006531",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "MRC - Multi-Racing Championship (Europe) (En,Fr,De)",
+          "hash": "0054b7fc0c2acbed650efe727cdba472",
+          "serial": "NMRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MRC - Multi-Racing Championship (Japan)",
+          "hash": "8e18064a2c4b3ec15a20c3d676644b3a",
+          "serial": "NMRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MRC - Multi-Racing Championship (USA)",
+          "hash": "fc61d60f2c6fe4610f70ce4949a7a062",
+          "serial": "NMRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016672",
+  "title": "SimCity DS",
+  "releases": [
+    {
+      "id": "RVR-0016922",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "SimCity DS (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "AC3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimCity DS (Korea)",
+          "serial": "AC3K",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimCity DS (USA) (En,Fr,De,Es,It,Nl)",
+          "serial": "AC3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

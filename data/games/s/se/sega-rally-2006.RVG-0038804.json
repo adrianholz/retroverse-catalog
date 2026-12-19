@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038804",
+  "title": "Sega Rally 2006",
+  "releases": [
+    {
+      "id": "RVR-0039468",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Sega Rally 2006 (Japan)",
+          "serial": "SLPM-66212",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Rally 2006 (Japan) (Taikenban)",
+          "serial": "SLPM-61137",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Rally 2006 (Korea)",
+          "serial": "SLKA-25362",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

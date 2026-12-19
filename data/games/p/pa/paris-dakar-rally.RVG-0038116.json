@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038116",
+  "title": "Paris-Dakar Rally",
+  "releases": [
+    {
+      "id": "RVR-0038780",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Paris-Dakar Rally (Europe)",
+          "serial": "SLES-50212",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Paris-Dakar Rally (USA)",
+          "serial": "SLUS-20324",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

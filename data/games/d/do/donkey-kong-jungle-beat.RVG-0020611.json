@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020611",
+  "title": "Donkey Kong Jungle Beat",
+  "releases": [
+    {
+      "id": "RVR-0020862",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Donkey Kong Jungle Beat (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "RVL-R49P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong Jungle Beat (Japan)",
+          "serial": "RVL-R49J-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong Jungle Beat (USA) (En,Fr,Es)",
+          "serial": "RVL-R49E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

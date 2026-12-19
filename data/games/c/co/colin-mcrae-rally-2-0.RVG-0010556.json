@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0010556",
+  "title": "Colin McRae Rally 2.0",
+  "year": 2002,
+  "releases": [
+    {
+      "id": "RVR-0010785",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Colin McRae Rally 2.0 (Europe) (En,Fr,De)",
+          "hash": "e366059f44f224bf4639a16dc0a9c6c4",
+          "serial": "ACMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Colin McRae Rally 2.0 (USA) (En,Fr,De)",
+          "hash": "6d0aef7b4a8ab01db3c27284df771a81",
+          "serial": "ACME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

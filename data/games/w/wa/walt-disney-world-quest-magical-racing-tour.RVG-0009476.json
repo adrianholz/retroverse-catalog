@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009476",
+  "title": "Walt Disney World Quest - Magical Racing Tour",
+  "year": 2000,
+  "developer": "Crystal Dynamics",
+  "releases": [
+    {
+      "id": "RVR-0009697",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Walt Disney World Quest - Magical Racing Tour (Europe) (Fr,De,Es)",
+          "hash": "3ccf696ddc0e2ed66c26c2ff2cb9e12a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Walt Disney World Quest - Magical Racing Tour (USA, Europe)",
+          "hash": "31e1af241f91ca3b9c165431258a4312",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

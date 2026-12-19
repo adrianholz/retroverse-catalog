@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0009347",
+  "title": "Super Breakout",
+  "year": 1998,
+  "developer": "Morning Star Multimedia",
+  "releases": [
+    {
+      "id": "RVR-0009567",
+      "system": "gbc",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Super Breakout (Europe) (En,Fr,De,Es,It,Nl) (GB Compatible)",
+          "hash": "3383c2754015c4da7b5295a28ac09739",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Breakout (USA) (GB Compatible)",
+          "hash": "9b8869fa36562a32edec76717632875e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Breakout (World) (ModRetro Chromatic)",
+          "hash": "34711fafc58e711702e2ff8c30648c19",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038876",
+  "title": "ShellShock - Nam '67",
+  "releases": [
+    {
+      "id": "RVR-0039540",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "ShellShock - Nam '67 (Europe)",
+          "serial": "SLES-51981",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ShellShock - Nam '67 (Europe) (Fr,Es,It)",
+          "serial": "SLES-51982",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ShellShock - Nam '67 (USA)",
+          "serial": "SLUS-20828, SLUS-20828F",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

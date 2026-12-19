@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0030017",
+  "title": "Gran Turismo",
+  "releases": [
+    {
+      "id": "RVR-0030681",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Gran Turismo (Europe) (En,Fr,De,Es,It) (EDC)",
+          "serial": "SCES-00984-P/GER, SCES-00984-T",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gran Turismo (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SCES-00984",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gran Turismo (Japan) (Taikenban)",
+          "serial": "PAPX-90026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gran Turismo (Japan) (Tentou Shiyuudai-you Disc)",
+          "serial": "PCPX-96096",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gran Turismo (Japan) (Test Drive Disc)",
+          "serial": "PCPX-96085, PCPX-96088",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gran Turismo (Japan, Asia)",
+          "serial": "SCPS-10045, SCPS-45147, SCPS-45149, SCPS-91128, SCPS-91301",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gran Turismo (USA)",
+          "serial": "SCUS-94194",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gran Turismo (USA) (Rev 1)",
+          "serial": "SCUS-94194",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

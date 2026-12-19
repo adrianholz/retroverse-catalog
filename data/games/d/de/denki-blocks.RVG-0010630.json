@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010630",
+  "title": "Denki Blocks!",
+  "year": 2002,
+  "developer": "Doki Denki Studios",
+  "releases": [
+    {
+      "id": "RVR-0010859",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Denki Blocks! (Europe) (En,Fr,De,Es,It)",
+          "hash": "2ae643e7a49f5044cdc9413d86b8d538",
+          "serial": "ADBP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Denki Blocks! (Japan)",
+          "hash": "b152f47bf277560ecc1054ae8981a775",
+          "serial": "ADBJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Denki Blocks! (USA) (En,Es)",
+          "hash": "8b7a6c21e2619dbfb5064c76d074f582",
+          "serial": "ADBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

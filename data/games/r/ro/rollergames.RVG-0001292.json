@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001292",
+  "title": "Rollergames",
+  "year": 1990,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0001292",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Rollergames (Europe)",
+          "hash": "65afb527e85f2fcd054b1fd5cb529e10",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rollergames (USA)",
+          "hash": "fc6a9ae75920ed499ff69587cd091ca5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

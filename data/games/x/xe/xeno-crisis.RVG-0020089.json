@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020089",
+  "title": "Xeno Crisis",
+  "releases": [
+    {
+      "id": "RVR-0020340",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Xeno Crisis (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt) (Unl)",
+          "serial": "BB-BMP-GCRP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xeno Crisis (Japan) (En,Ja,Fr,De,Es,It,Nl,Pt) (Unl)",
+          "serial": "BB-BMP-GCRJ-JPN",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

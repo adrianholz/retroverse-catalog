@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0012805",
+  "title": "Art Academy",
+  "releases": [
+    {
+      "id": "RVR-0013055",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Art Academy (Europe) (En,Fr,De,Es,It) (NDSi Enhanced)",
+          "serial": "VAAV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Art Academy (USA) (En,Fr,Es) (NDSi Enhanced)",
+          "serial": "VAAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

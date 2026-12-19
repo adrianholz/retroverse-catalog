@@ -1,0 +1,55 @@
+{
+  "id": "RVG-0015056",
+  "title": "Madagascar",
+  "year": 2005,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0015306",
+      "system": "nds",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Madagascar (Europe)",
+          "serial": "AMGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madagascar (France)",
+          "serial": "AMGF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madagascar (Germany)",
+          "serial": "AMGD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madagascar (Italy)",
+          "serial": "AMGI",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madagascar (Japan)",
+          "serial": "AMGJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madagascar (Netherlands)",
+          "serial": "AMGH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madagascar (Spain)",
+          "serial": "AMGS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madagascar (USA)",
+          "serial": "AMGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

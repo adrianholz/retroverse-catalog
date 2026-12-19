@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015701",
+  "title": "New International Track & Field",
+  "releases": [
+    {
+      "id": "RVR-0015951",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "New International Track & Field (Europe) (En,Fr,De,Es,It)",
+          "serial": "AFEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New International Track & Field (Korea)",
+          "serial": "AFEK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New International Track & Field (USA) (En,Fr,De,Es,It)",
+          "serial": "AFEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

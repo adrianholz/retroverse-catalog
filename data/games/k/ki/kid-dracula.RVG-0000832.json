@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0000832",
+  "title": "Kid Dracula",
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0000832",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Kid Dracula (World) (Castlevania Anniversary Collection)",
+          "hash": "5631eae8bc0845bb3b6876ad95832b4f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007455",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Kid Dracula (USA, Europe)",
+          "hash": "24a6b4457a511cc667e9ac25417401ab",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0034346",
+  "title": "Armored Core 2 - Another Age",
+  "releases": [
+    {
+      "id": "RVR-0035010",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Armored Core 2 - Another Age (Asia)",
+          "serial": "SCPS-55024",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core 2 - Another Age (China)",
+          "serial": "SCCS-40011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core 2 - Another Age (Europe)",
+          "serial": "SLES-50905",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core 2 - Another Age (Japan)",
+          "serial": "SLPS-25040, SLPS-73411",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core 2 - Another Age (USA)",
+          "serial": "SLUS-20249",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049123",
+  "title": "Cakewalk",
+  "developer": "CommaVid",
+  "releases": [
+    {
+      "id": "RVR-0049819",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Cakewalk (Europe)",
+          "hash": "0060a89b4c956b9c703a59b181cb3018",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cakewalk (USA)",
+          "hash": "7f6533386644c7d6358f871666c86e79",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

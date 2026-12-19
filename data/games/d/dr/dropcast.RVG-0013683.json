@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013683",
+  "title": "Dropcast",
+  "releases": [
+    {
+      "id": "RVR-0013933",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Dropcast (Europe) (En,Fr,De,Es)",
+          "serial": "CDPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dropcast (USA)",
+          "serial": "CDPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

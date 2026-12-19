@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011191",
+  "title": "Kurukuru Kururin",
+  "year": 2001,
+  "developer": "Eighting",
+  "releases": [
+    {
+      "id": "RVR-0011428",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Kurukuru Kururin (Europe)",
+          "hash": "48f3bc6bf59c34f057bd98b29fd7b848",
+          "serial": "AKRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kurukuru Kururin (Japan)",
+          "hash": "db7d06d0be0b06c4a73bcf614e81c588",
+          "serial": "AKRJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

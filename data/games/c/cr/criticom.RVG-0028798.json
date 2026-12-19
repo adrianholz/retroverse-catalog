@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028798",
+  "title": "Criticom",
+  "releases": [
+    {
+      "id": "RVR-0029462",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Criticom (Europe)",
+          "serial": "SLES-00196",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Criticom (USA)",
+          "serial": "SLUS-00046",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

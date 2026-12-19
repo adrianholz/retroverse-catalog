@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042253",
+  "title": "Soldier of Fortune - Payback",
+  "releases": [
+    {
+      "id": "RVR-0042917",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Soldier of Fortune - Payback (Australia)",
+          "serial": "BLES-00190",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soldier of Fortune - Payback (Europe)",
+          "serial": "BLES-00189",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soldier of Fortune - Payback (USA)",
+          "serial": "BLUS-30105",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

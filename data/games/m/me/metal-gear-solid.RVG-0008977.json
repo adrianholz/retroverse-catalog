@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008977",
+  "title": "Metal Gear Solid",
+  "year": 2000,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0009192",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Metal Gear Solid (Europe) (En,Fr,De,Es,It)",
+          "hash": "7971c95ad9745fe20df52e03cd52f636",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Solid (USA)",
+          "hash": "f6dd1b1e5747412b9e5f25376c972d5a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

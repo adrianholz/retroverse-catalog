@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041509",
+  "title": "Max Payne 3",
+  "releases": [
+    {
+      "id": "RVR-0042173",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Max Payne 3 (Europe) (En,Fr,De,Es,It,Ru)",
+          "serial": "BLES-00942",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Max Payne 3 (Germany) (En,De)",
+          "serial": "BLES-01656",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Max Payne 3 (Japan)",
+          "serial": "BLJM-60463",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Max Payne 3 (USA, Asia) (En,Fr,Es)",
+          "serial": "BLAS-50460, BLKS-20352, BLUS-30557",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

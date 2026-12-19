@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0023763",
+  "title": "Galaxy Force II",
+  "year": 1991,
+  "developer": "AM R&D Dept. #2",
+  "releases": [
+    {
+      "id": "RVR-0024249",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Galaxy Force II (Japan) (En)",
+          "hash": "00f475ac5e7a5c2f753bb14ef62a9d98",
+          "serial": "T-68013-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Galaxy Force II (Japan) (En) (Virtual Console)",
+          "hash": "8dcca2a996b9570e4d79ad7405c44269",
+          "serial": "T-68013-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Galaxy Force II (USA, Europe) (Rev B)",
+          "hash": "9fa0649fcb53963a432812254ccb4f02",
+          "serial": "T-68013-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Galaxy Force II (USA, Europe) (SEGA Classic Collection)",
+          "hash": "6e1abadd32cd010905711791d46c03e3",
+          "serial": "T-68013-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

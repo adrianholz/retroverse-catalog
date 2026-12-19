@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0012209",
+  "title": "Yu-Gi-Oh! - The Eternal Duelist Soul",
+  "year": 2002,
+  "developer": "Konami Computer Entertainment Japan",
+  "releases": [
+    {
+      "id": "RVR-0012459",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Yu-Gi-Oh! - The Eternal Duelist Soul (USA)",
+          "hash": "ec3f000ffde5754cb164a05d2d6f9053",
+          "serial": "AY5E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yu-Gi-Oh! - The Eternal Duelist Soul (USA) (Early Days Collection)",
+          "hash": "b7fae231ea1950fda67f8daa481debca",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

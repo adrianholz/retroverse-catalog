@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0049724",
+  "title": "Black Belt",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050438",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Black Belt (USA) (Proto 1)",
+          "hash": "6ac790f7d076372d2571b345db5b7026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Black Belt (USA) (Proto 2)",
+          "hash": "172ea05a7ad7f20d4af0610d186eccb8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Black Belt (USA) (Proto 3)",
+          "hash": "428f76e23cb0a499b396824ce0ff70e7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

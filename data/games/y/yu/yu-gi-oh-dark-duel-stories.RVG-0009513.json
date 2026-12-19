@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009513",
+  "title": "Yu-Gi-Oh! - Dark Duel Stories",
+  "year": 2002,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0009735",
+      "system": "gbc",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Yu-Gi-Oh! - Dark Duel Stories (Europe)",
+          "hash": "036b4944895082f5895a475f4ced3bfb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yu-Gi-Oh! - Dark Duel Stories (USA)",
+          "hash": "c30add585d87114288ff8e3726c5381b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0022615",
+  "title": "Shinobi",
+  "year": 1988,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022882",
+      "system": "mastersystem",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Shinobi (Japan, Brazil) (En)",
+          "hash": "789b285290688cbd0a786f888f9dada1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shinobi (USA, Europe, Brazil) (En) (Rev 1)",
+          "hash": "3dd2c025185e19ac9bf1ed16b695c629",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023668",
+      "system": "gamegear",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Shinobi (World) (Rev A)",
+          "hash": "8fa7438dec1403f2e9d7b1ca60b29f1a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shinobi (World) (Rev A) (Virtual Console)",
+          "hash": "a0c373a38ec4271ac42ec99afa2a6be3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

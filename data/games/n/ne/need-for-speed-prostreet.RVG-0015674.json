@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0015674",
+  "title": "Need for Speed - ProStreet",
+  "releases": [
+    {
+      "id": "RVR-0015924",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Need for Speed - ProStreet (Europe) (En,Fr,De,Es,It)",
+          "serial": "YNPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "YNPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (Korea)",
+          "serial": "YNPK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (USA) (En,Fr,De,Es,It)",
+          "serial": "YNPE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (USA) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "YNPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

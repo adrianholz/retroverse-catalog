@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032188",
+  "title": "Puyo Puyo Sun - Ketteiban",
+  "releases": [
+    {
+      "id": "RVR-0032852",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Puyo Puyo Sun - Ketteiban (Japan)",
+          "serial": "SLPS-01080",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puyo Puyo Sun - Ketteiban (Japan) (Rerelease)",
+          "serial": "SLPM-87213",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puyo Puyo Sun - Ketteiban (Japan) (Rev 1)",
+          "serial": "SLPS-01080, SLPS-91224",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

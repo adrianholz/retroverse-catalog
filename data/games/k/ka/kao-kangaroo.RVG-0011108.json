@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011108",
+  "title": "KAO the Kangaroo",
+  "year": 2001,
+  "developer": "Titus Interactive Studio",
+  "releases": [
+    {
+      "id": "RVR-0011345",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "KAO the Kangaroo (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "f9d25044142e0492f09c5e60a8da0509",
+          "serial": "AKKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "KAO the Kangaroo (USA) (En,Fr,De,Es,It,Nl)",
+          "hash": "c6926d0bbbdbed3372e6fc01c81cd52b",
+          "serial": "AKKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

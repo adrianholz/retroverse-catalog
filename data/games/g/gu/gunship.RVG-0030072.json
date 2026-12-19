@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030072",
+  "title": "Gunship",
+  "releases": [
+    {
+      "id": "RVR-0030736",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Gunship (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-00027",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gunship (Japan)",
+          "serial": "SLPS-00495",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gunship (USA)",
+          "serial": "SLUS-00313",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

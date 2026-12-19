@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0039003",
+  "title": "Silent Scope 3",
+  "releases": [
+    {
+      "id": "RVR-0039667",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Silent Scope 3 (Asia) (En,Ja)",
+          "serial": "SLPM-62246",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Scope 3 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51157",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Scope 3 (Japan)",
+          "serial": "SLPM-62230",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Scope 3 (Korea) (En,Ko)",
+          "serial": "SLPM-64552",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Scope 3 (USA) (En,Ja,Es)",
+          "serial": "SLUS-20514",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

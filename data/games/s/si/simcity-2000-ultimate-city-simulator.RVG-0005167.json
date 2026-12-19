@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005167",
+  "title": "SimCity 2000 - The Ultimate City Simulator",
+  "year": 1995,
+  "developer": "Maxis Software",
+  "releases": [
+    {
+      "id": "RVR-0005205",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "SimCity 2000 - The Ultimate City Simulator (Europe)",
+          "hash": "682162ccc126631bcf107427e0bcfa30",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimCity 2000 - The Ultimate City Simulator (Japan)",
+          "hash": "4f180781114d34b2b12155a2d3c0ecaa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimCity 2000 - The Ultimate City Simulator (USA)",
+          "hash": "09ef10b675ab713072be7f4470d78ef3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

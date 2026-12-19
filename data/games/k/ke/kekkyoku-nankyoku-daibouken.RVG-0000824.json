@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000824",
+  "title": "Kekkyoku Nankyoku Daibouken",
+  "year": 1985,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0000824",
+      "system": "nes",
+      "year": 1985,
+      "versions": [
+        {
+          "name": "Kekkyoku Nankyoku Daibouken (Japan)",
+          "hash": "31e504ba213ebff173bf851b45c535c4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kekkyoku Nankyoku Daibouken (Japan) (Rev 1)",
+          "hash": "b6b3fff0a3cb226294c0cd1f255a2db7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

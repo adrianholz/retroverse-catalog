@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0003396",
+  "title": "Electrician",
+  "year": 1986,
+  "developer": "Synapse Software Corporation",
+  "releases": [
+    {
+      "id": "RVR-0003400",
+      "system": "fds",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Electrician (Japan)",
+          "hash": "858c75bac6e034cee44afe665c23069f",
+          "serial": "ELC",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0044895",
+  "title": "BloodRayne",
+  "releases": [
+    {
+      "id": "RVR-0045559",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "BloodRayne (Europe) (En,Fr,Es,It)",
+          "serial": "VV-033",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BloodRayne (USA)",
+          "serial": "MJ-001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

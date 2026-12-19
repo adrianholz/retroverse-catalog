@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0050380",
+  "title": "Pachi-Slot Aruze Oukoku Pocket - e-CUP",
+  "year": 2001,
+  "developer": "Aruze Corp",
+  "releases": [
+    {
+      "id": "RVR-0051171",
+      "system": "ngpc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Pachi-Slot Aruze Oukoku Pocket - e-CUP (Japan) (v03)",
+          "hash": "e590485361586f739cd4ef9cb7bae391",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pachi-Slot Aruze Oukoku Pocket - e-CUP (Japan) (v04)",
+          "hash": "0dbeba28e62ece2e9b08c62890650ff5",
+          "serial": "0112",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

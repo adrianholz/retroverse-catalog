@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015737",
+  "title": "Nintendo DS Browser",
+  "releases": [
+    {
+      "id": "RVR-0015987",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Nintendo DS Browser (Japan)",
+          "serial": "UBRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nintendo DS Browser (Japan) (Rev 1)",
+          "serial": "UBRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nintendo DS Browser (USA, Europe) (En,Fr,De,Es,It)",
+          "serial": "UBRP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011734",
+  "title": "Rockman EXE 4.5 - Real Operation",
+  "year": 2004,
+  "developer": "Capcom Production Studio 2",
+  "releases": [
+    {
+      "id": "RVR-0011978",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Rockman EXE 4.5 - Real Operation (Japan)",
+          "hash": "0f82bb24585c9ec64e99394c9d316315",
+          "serial": "BR4J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman EXE 4.5 - Real Operation (Japan) (Virtual Console)",
+          "hash": "97c3b138b9797675dfb2135118347992",
+          "serial": "BR4J",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

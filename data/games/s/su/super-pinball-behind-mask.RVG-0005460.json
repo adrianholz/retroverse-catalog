@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0005460",
+  "title": "Super Pinball - Behind the Mask",
+  "year": 1994,
+  "developer": "KAZe",
+  "releases": [
+    {
+      "id": "RVR-0005499",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Super Pinball - Behind the Mask (Europe)",
+          "hash": "7431452f094a12e6ba0ab97deff27fd9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Pinball - Behind the Mask (Japan) (En)",
+          "hash": "1a94f6e6dc7e76f1c8307eadeec0e784",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Pinball - Behind the Mask (Japan) (En)",
+          "hash": "65d6d86e9723b71905e956641abf86c8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Pinball - Behind the Mask (USA)",
+          "hash": "bba4b5494fee0bc353ea691804b4991f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Pinball - Behind the Mask (USA) (Rev 1)",
+          "hash": "d284dc925876c60491e769a0ffc40210",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

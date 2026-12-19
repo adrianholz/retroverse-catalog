@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011733",
+  "title": "Rockman EXE 4 - Tournament Red Sun",
+  "year": 2004,
+  "developer": "Capcom Production Studio 2",
+  "releases": [
+    {
+      "id": "RVR-0011977",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Rockman EXE 4 - Tournament Red Sun (Japan)",
+          "hash": "60f4b5b05656dc3760a3eab6ced61e31",
+          "serial": "B4WJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman EXE 4 - Tournament Red Sun (Japan) (Rev 1)",
+          "hash": "a2492ca979c2c616ad38e81e5dc3e655",
+          "serial": "B4WJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman EXE 4 - Tournament Red Sun (Japan) (Rev 1) (Virtual Console)",
+          "hash": "58ef389491ad50b30ac508319440f685",
+          "serial": "B4WJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

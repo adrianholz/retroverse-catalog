@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0043265",
+  "title": "Grand Theft Auto - Vice City Stories",
+  "releases": [
+    {
+      "id": "RVR-0043929",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Grand Theft Auto - Vice City Stories (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00502",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - Vice City Stories (Germany)",
+          "serial": "ULES-00503",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - Vice City Stories (Japan)",
+          "serial": "ULJM-05297, ULJM-05395",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - Vice City Stories (Japan) (Rockstar Classics)",
+          "serial": "ULJM-05884",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - Vice City Stories (USA)",
+          "serial": "ULUS-10160, ULUS-10160GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

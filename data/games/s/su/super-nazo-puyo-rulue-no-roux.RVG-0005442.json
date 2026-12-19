@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0005442",
+  "title": "Super Nazo Puyo - Rulue no Roux",
+  "year": 1995,
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0005481",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Super Nazo Puyo - Rulue no Roux (Japan)",
+          "hash": "bf4658e6ab66ec4f5388e17d63b33157",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Nazo Puyo - Rulue no Roux (Japan) (10-20)",
+          "hash": "208f7b30cd26f49540988084aedb8041",
+          "serial": "ANQJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Nazo Puyo - Rulue no Roux (Japan) (4-4)",
+          "hash": "9b1f1436be089d3266161f5e1a516cbf",
+          "serial": "ANQJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

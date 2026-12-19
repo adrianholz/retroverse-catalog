@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0011167",
+  "title": "Konami Wai Wai Racing Advance",
+  "year": 2001,
+  "releases": [
+    {
+      "id": "RVR-0011404",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Konami Wai Wai Racing Advance (Japan)",
+          "hash": "d7010827ec2382c727b9aa565e842abe",
+          "serial": "AKWJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Konami Wai Wai Racing Advance (Japan) (Virtual Console)",
+          "hash": "ddce88b0ee51535fb422babffb1b3c6c",
+          "serial": "AKWJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

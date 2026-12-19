@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0022617",
+  "title": "The Simpsons - Bart vs. The Space Mutants",
+  "developer": "Arc Developments",
+  "releases": [
+    {
+      "id": "RVR-0022884",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Simpsons, The - Bart vs. The Space Mutants (Europe, Brazil) (En)",
+          "hash": "26df4404950cb8da47235833c0c101c6",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024794",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Simpsons, The - Bart vs. the Space Mutants (USA, Europe)",
+          "hash": "447ecc45d56903738fb21c0fdce477ab",
+          "serial": "T-081026-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons, The - Bart vs. the Space Mutants (USA, Europe) (Rev A)",
+          "hash": "b87cb990d9238f252a4dd89077aa180e",
+          "serial": "T-081026-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

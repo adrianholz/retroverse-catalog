@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041418",
+  "title": "Lollipop Chainsaw",
+  "releases": [
+    {
+      "id": "RVR-0042082",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Lollipop Chainsaw (Europe) (En,Fr,De,Es,It,Pt,Ru)",
+          "serial": "BLES-01525",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lollipop Chainsaw (Japan)",
+          "serial": "BLJS-10168",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lollipop Chainsaw (USA) (En,Fr,De,Es,It,Ru)",
+          "serial": "BLUS-30917",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

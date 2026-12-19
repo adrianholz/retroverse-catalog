@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011946",
+  "title": "Super Dodge Ball Advance",
+  "year": 2001,
+  "developer": "Million",
+  "releases": [
+    {
+      "id": "RVR-0012194",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Super Dodge Ball Advance (Europe)",
+          "hash": "b4863030186e7e1da0a6009dada06cd5",
+          "serial": "ADFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Dodge Ball Advance (USA)",
+          "hash": "816db888cae935e71a74a4ae6c461bee",
+          "serial": "ADFE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Dodge Ball Advance (USA) (Rev 1)",
+          "hash": "091ea9b529fcc8e05b87091e21f749c4",
+          "serial": "ADFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

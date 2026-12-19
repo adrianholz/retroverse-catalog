@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0036878",
+  "title": "LEGO Star Wars - The Video Game",
+  "releases": [
+    {
+      "id": "RVR-0037542",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "LEGO Star Wars - The Video Game (Europe) (En,Fr,De,Es,It,Nl,Da)",
+          "serial": "SLES-53194",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Star Wars - The Video Game (Japan)",
+          "serial": "SLPS-20423",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Star Wars - The Video Game (USA) (v1.01)",
+          "serial": "SLUS-21083",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Star Wars - The Video Game (USA) (v2.00)",
+          "serial": "SLUS-21083GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

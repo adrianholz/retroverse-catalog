@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010720",
+  "title": "Drome Racers",
+  "year": 2003,
+  "developer": "Möbius Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0010951",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Drome Racers (Europe) (En,Fr,De,Da)",
+          "hash": "585a0f57c4db96b18dbf15f9c0c2fa6f",
+          "serial": "AOEX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Drome Racers (USA)",
+          "hash": "9f39a0635363f9e534a4b48c64d52322",
+          "serial": "AOEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

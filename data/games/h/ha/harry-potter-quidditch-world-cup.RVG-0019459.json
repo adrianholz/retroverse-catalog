@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019459",
+  "title": "Harry Potter - Quidditch World Cup",
+  "releases": [
+    {
+      "id": "RVR-0019710",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Harry Potter - Quidditch World Cup (Europe) (En,Nl,Sv)",
+          "serial": "DL-DOL-GQWP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter - Quidditch World Cup (Europe) (Fr,De,Es,It)",
+          "serial": "DL-DOL-GQWX-EUU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter - Quidditch World Cup (Japan)",
+          "serial": "DL-DOL-GQWJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter - Quidditch World Cup (USA) (En,Fr,Es)",
+          "serial": "DL-DOL-GQWE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

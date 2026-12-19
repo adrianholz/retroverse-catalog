@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0005100",
+  "title": "Scooby-Doo Mystery",
+  "year": 1995,
+  "developer": "Sunsoft",
+  "releases": [
+    {
+      "id": "RVR-0005136",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Scooby-Doo Mystery (USA)",
+          "hash": "9d180decdc39239518f56c36b4102b21",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024757",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Scooby-Doo Mystery (USA)",
+          "hash": "f27ea503631e67c05860926099d97f7a",
+          "serial": "T-81526-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

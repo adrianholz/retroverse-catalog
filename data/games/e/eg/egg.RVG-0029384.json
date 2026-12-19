@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029384",
+  "title": "Egg",
+  "releases": [
+    {
+      "id": "RVR-0030048",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Egg (Japan)",
+          "serial": "SLPS-01121",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Egg (Japan) (Major Wave)",
+          "serial": "SLPM-86543",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

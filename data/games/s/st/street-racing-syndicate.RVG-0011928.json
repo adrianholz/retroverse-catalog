@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011928",
+  "title": "Street Racing Syndicate",
+  "year": 2005,
+  "developer": "Raylight Studios",
+  "releases": [
+    {
+      "id": "RVR-0012176",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Street Racing Syndicate (Europe) (En,Fr,De,Es,It)",
+          "hash": "9b8016741dad6774241ccc78571df4da",
+          "serial": "BCZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Racing Syndicate (USA)",
+          "hash": "3edf62c20e5c70401c3fa78ef6489055",
+          "serial": "BCZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

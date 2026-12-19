@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004128",
+  "title": "Final Fantasy IV",
+  "year": 1991,
+  "developer": "Square",
+  "releases": [
+    {
+      "id": "RVR-0004152",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Final Fantasy IV (Japan)",
+          "hash": "5cdc56ba9f5f23e412af09f11ed47f83",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy IV (Japan) (Rev 1)",
+          "hash": "a2959ad8c1ff5f2719264ab4c7e40464",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy IV (Japan) (Rev 1) (Virtual Console)",
+          "hash": "ed88ce12ed821bb91f5e1626eff0ce58",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

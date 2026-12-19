@@ -1,0 +1,41 @@
+{
+  "id": "RVG-0004757",
+  "title": "NFL Football",
+  "year": 1993,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0004787",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "NFL Football (Europe)",
+          "hash": "c609a3102896a71f6aeea37129f81fc7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NFL Football (Japan) (En)",
+          "hash": "7ea711e169b14961932ec5fa715cd476",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NFL Football (USA)",
+          "hash": "a95da08bb65079b75cffd45a8ed19317",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007659",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "NFL Football (USA)",
+          "hash": "20e16379b6667ab17c512780bd9ae757",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0016820",
+  "title": "Spider-Man - Battle for New York",
+  "releases": [
+    {
+      "id": "RVR-0017070",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Spider-Man - Battle for New York (Europe)",
+          "serial": "AC9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - Battle for New York (Germany)",
+          "serial": "AC9D",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - Battle for New York (Italy)",
+          "serial": "AC9I",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - Battle for New York (Spain)",
+          "serial": "AC9S",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - Battle for New York (USA)",
+          "serial": "AC9E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

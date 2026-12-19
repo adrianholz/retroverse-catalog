@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040614",
+  "title": "BioShock Infinite - The Complete Edition",
+  "releases": [
+    {
+      "id": "RVR-0041278",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "BioShock Infinite - The Complete Edition (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01705/COL",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BioShock Infinite - The Complete Edition (Japan)",
+          "serial": "BLJS-10298",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BioShock Infinite - The Complete Edition (USA)",
+          "serial": "BLUS-31497",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

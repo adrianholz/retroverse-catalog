@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0000004",
+  "title": "1942",
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0000004",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "1942 (Japan, USA) (En)",
+          "hash": "0b66fdf88964235c434daff62837af60",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008568",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "1942 (USA, Europe)",
+          "hash": "a31652b6d1e7fc647c4af7b9dfe05ff5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

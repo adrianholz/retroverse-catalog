@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0004784",
+  "title": "New 3D Golf Simulation - Harukanaru Augusta",
+  "year": 1991,
+  "developer": "T&E Soft",
+  "releases": [
+    {
+      "id": "RVR-0004814",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "New 3D Golf Simulation - Harukanaru Augusta (Japan)",
+          "hash": "ec9817453fee64bbe1e0fc1260459a80",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New 3D Golf Simulation - Harukanaru Augusta (Japan) (Rev 1)",
+          "hash": "a54bf529f445f207c8bb88fd8474d88a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024568",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "New 3D Golf Simulation - Harukanaru Augusta (Japan)",
+          "hash": "91d104e111acc53206df5f816e4813fe",
+          "serial": "T-114033-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

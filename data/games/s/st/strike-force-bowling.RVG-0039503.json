@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039503",
+  "title": "Strike Force Bowling",
+  "releases": [
+    {
+      "id": "RVR-0040167",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Strike Force Bowling (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53172",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Strike Force Bowling (USA)",
+          "serial": "SLUS-20846",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

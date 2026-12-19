@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016126",
+  "title": "Pokemon Conquest",
+  "releases": [
+    {
+      "id": "RVR-0016376",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Pokemon Conquest (Europe) (NDSi Enhanced)",
+          "serial": "VPYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Conquest (USA, Australia) (NDSi Enhanced)",
+          "serial": "VPYT",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Conquest (USA, Australia) (Rev 1) (NDSi Enhanced)",
+          "serial": "VPYT",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

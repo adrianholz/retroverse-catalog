@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0007937",
+  "title": "Titus the Fox",
+  "year": 2000,
+  "developer": "Titus",
+  "releases": [
+    {
+      "id": "RVR-0008118",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Titus the Fox (USA, Europe)",
+          "hash": "63811bc7f768c0de33fb2c4c702e9533",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0009625",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Titus the Fox (Europe) (GB Compatible)",
+          "hash": "3b2f918967698c3eef1f04ef7cd5601a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Titus the Fox (USA) (GB Compatible)",
+          "hash": "3f45aaeb406c50d03fc6984908fcbfa5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

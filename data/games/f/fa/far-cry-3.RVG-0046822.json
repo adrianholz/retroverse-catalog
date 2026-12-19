@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046822",
+  "title": "Far Cry 3",
+  "releases": [
+    {
+      "id": "RVR-0047486",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Far Cry 3 (Europe, Asia) (En,Pl,Ru)",
+          "serial": "US-2188",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Far Cry 3 (Japan) (En,Ja)",
+          "serial": "US-2188",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Far Cry 3 (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)",
+          "serial": "US-2188",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

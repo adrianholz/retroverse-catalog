@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001191",
+  "title": "Platoon",
+  "year": 1988,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0001191",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Platoon (USA)",
+          "hash": "7cc63e45bf43ef396e8b1ea5aeb52e17",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Platoon (USA) (Rev 1)",
+          "hash": "7a14ee33709175e0c62007f218dbb7db",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

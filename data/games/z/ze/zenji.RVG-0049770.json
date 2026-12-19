@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0049770",
+  "title": "Zenji",
+  "developer": "Activision",
+  "releases": [
+    {
+      "id": "RVR-0050522",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Zenji (USA)",
+          "hash": "77beee345b4647563e20fd896231bd47",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053292",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Zenji (USA)",
+          "hash": "5595dc8acc25f51aaed0d72bbb96e68b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

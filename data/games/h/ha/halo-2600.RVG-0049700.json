@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049700",
+  "title": "Halo 2600",
+  "year": 2010,
+  "developer": "Ed Fries",
+  "releases": [
+    {
+      "id": "RVR-0050410",
+      "system": "atari2600",
+      "year": 2010,
+      "versions": [
+        {
+          "name": "Halo 2600 (Europe) (PAL) (Aftermarket) (Unl)",
+          "hash": "48dc69b885fc07ca3beb7f8a2c12170c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Halo 2600 (World) (Aftermarket) (Unl)",
+          "hash": "4afa7f377eae1cafb4265c68f73f2718",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

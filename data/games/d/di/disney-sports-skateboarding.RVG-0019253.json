@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019253",
+  "title": "Disney Sports - Skateboarding",
+  "releases": [
+    {
+      "id": "RVR-0019504",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Disney Sports - Skateboarding (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GDXP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Sports - Skateboarding (Japan)",
+          "serial": "DL-DOL-GDXJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Sports - Skateboarding (USA)",
+          "serial": "DL-DOL-GDXE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

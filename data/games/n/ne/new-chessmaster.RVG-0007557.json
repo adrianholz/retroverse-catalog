@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007557",
+  "title": "The New Chessmaster",
+  "year": 1998,
+  "developer": "Altron",
+  "releases": [
+    {
+      "id": "RVR-0007696",
+      "system": "gb",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "New Chessmaster, The (Japan) (En,Ja)",
+          "hash": "25b34ebece0e2c54baf9dee4f5845292",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New Chessmaster, The (USA, Europe)",
+          "hash": "f395f7b8ce24e6da365b843adf7d763e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

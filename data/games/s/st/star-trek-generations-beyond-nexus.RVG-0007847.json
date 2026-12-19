@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007847",
+  "title": "Star Trek Generations - Beyond the Nexus",
+  "year": 1994,
+  "developer": "Imagineering",
+  "releases": [
+    {
+      "id": "RVR-0008017",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Star Trek Generations - Beyond the Nexus (Europe) (SGB Enhanced)",
+          "hash": "1897e54ca0af5f6c83fdb92ae6d02e2f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Trek Generations - Beyond the Nexus (USA) (SGB Enhanced)",
+          "hash": "eca9fe803d60ff7f1b8a740a1accc63b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

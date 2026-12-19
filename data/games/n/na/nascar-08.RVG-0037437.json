@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037437",
+  "title": "NASCAR 08",
+  "releases": [
+    {
+      "id": "RVR-0038101",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "NASCAR 08 (Europe, Australia)",
+          "serial": "SLES-54813",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NASCAR 08 (USA)",
+          "serial": "SLUS-21639",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

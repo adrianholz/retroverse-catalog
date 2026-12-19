@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0022460",
+  "title": "GP Rider",
+  "year": 1994,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022719",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "GP Rider (Europe, Brazil) (En)",
+          "hash": "1af1cdf8d40c305f936e72b51cb4740d",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023474",
+      "system": "gamegear",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "GP Rider (Japan) (En)",
+          "hash": "6427d14da2501e16da16930622ee8846",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GP Rider (World)",
+          "hash": "6fa101fb69da89a922b1b99f36e515bc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

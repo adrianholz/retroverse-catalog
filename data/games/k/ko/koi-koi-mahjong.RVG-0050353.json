@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0050353",
+  "title": "Koi Koi Mahjong",
+  "year": 2000,
+  "developer": "Visco",
+  "releases": [
+    {
+      "id": "RVR-0051144",
+      "system": "ngpc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Koi Koi Mahjong (Japan) (v08)",
+          "hash": "24b2ae1057a7286f68d727ca9357147b",
+          "serial": "0091",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Koi Koi Mahjong (Japan) (v0B)",
+          "hash": "05ab35ed7be398072cae34783aa6751a",
+          "serial": "0091",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

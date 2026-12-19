@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033727",
+  "title": "V-Tennis",
+  "releases": [
+    {
+      "id": "RVR-0034391",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "V-Tennis (Europe)",
+          "serial": "SLES-00285",
+          "source": "libretro-database"
+        },
+        {
+          "name": "V-Tennis (Japan)",
+          "serial": "SLPS-00103",
+          "source": "libretro-database"
+        },
+        {
+          "name": "V-Tennis (USA)",
+          "serial": "SLUS-00218",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

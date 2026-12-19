@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025753",
+  "title": "Crimewave",
+  "releases": [
+    {
+      "id": "RVR-0026417",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Crimewave (Europe) (En,Fr,De,Es,It)",
+          "serial": "T-8807H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crimewave (Japan)",
+          "serial": "T-7018G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crimewave (USA)",
+          "serial": "T-8807H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

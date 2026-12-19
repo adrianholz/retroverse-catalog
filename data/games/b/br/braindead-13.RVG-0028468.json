@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028468",
+  "title": "BrainDead 13",
+  "releases": [
+    {
+      "id": "RVR-0029132",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "BrainDead 13 (Japan) (Disc 1)",
+          "serial": "SLPS-00514",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BrainDead 13 (Japan) (Disc 2)",
+          "serial": "SLPS-00515",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BrainDead 13 (USA) (Disc 1)",
+          "serial": "SLUS-00083",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BrainDead 13 (USA) (Disc 2)",
+          "serial": "SLUS-00171",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

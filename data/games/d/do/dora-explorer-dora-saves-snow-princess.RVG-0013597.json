@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0013597",
+  "title": "Dora the Explorer - Dora Saves the Snow Princess",
+  "releases": [
+    {
+      "id": "RVR-0013847",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Dora the Explorer - Dora Saves the Snow Princess (Europe)",
+          "serial": "CDWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dora the Explorer - Dora Saves the Snow Princess (Europe) (En,Fr,Nl)",
+          "serial": "CDWX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dora the Explorer - Dora Saves the Snow Princess (Europe) (Sv,No,Da)",
+          "serial": "CDWY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dora the Explorer - Dora Saves the Snow Princess (USA)",
+          "serial": "CDRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

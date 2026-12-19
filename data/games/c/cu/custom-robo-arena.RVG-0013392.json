@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013392",
+  "title": "Custom Robo Arena",
+  "releases": [
+    {
+      "id": "RVR-0013642",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Custom Robo Arena (Europe) (En,Fr,De,Es,It)",
+          "serial": "ACLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Custom Robo Arena (USA)",
+          "serial": "ACLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

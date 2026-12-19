@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0008417",
+  "title": "Atlantis - The Lost Empire",
+  "year": 2001,
+  "developer": "Eurocom",
+  "releases": [
+    {
+      "id": "RVR-0008610",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Atlantis - The Lost Empire (Europe) (En,Es,It)",
+          "hash": "e24141ed6fc94b149bbf43b4bd9658e8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Atlantis - The Lost Empire (Europe) (Fr,De,Nl)",
+          "hash": "c046f62bb3baf1f8398f5e3fb93dd82a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Atlantis - The Lost Empire (USA, Europe)",
+          "hash": "5aab47cf957c82c969bbc0a93232f883",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

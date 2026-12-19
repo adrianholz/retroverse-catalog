@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049109",
+  "title": "Bowling",
+  "year": 1978,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0049804",
+      "system": "atari2600",
+      "year": 1978,
+      "versions": [
+        {
+          "name": "Bowling (Europe)",
+          "hash": "969b968383d9f0e9d8ffd1056bcaef49",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bowling (USA)",
+          "hash": "c9b7afad3bfd922e006a6bfc1d4f3fe7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

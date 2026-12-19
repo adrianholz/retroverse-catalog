@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044373",
+  "title": "Smash Court Tennis 3",
+  "releases": [
+    {
+      "id": "RVR-0045037",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Smash Court Tennis 3 (Europe) (En,Fr,De,Es,It)",
+          "serial": "UCES-00758",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Smash Court Tennis 3 (Japan, Korea) (En,Ja,Fr,De,Es,It)",
+          "serial": "UCKS-45051, ULJS-00098",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Smash Court Tennis 3 (USA)",
+          "serial": "ULUS-10269",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

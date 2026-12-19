@@ -1,0 +1,56 @@
+{
+  "id": "RVG-0022436",
+  "title": "Ecco - The Tides of Time",
+  "year": 1994,
+  "developer": "Novotrade",
+  "releases": [
+    {
+      "id": "RVR-0022695",
+      "system": "mastersystem",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Ecco - The Tides of Time (Brazil)",
+          "hash": "fe58b4b23d58386cad7111fd522cbf75",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023444",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Ecco - The Tides of Time (USA, Europe, Brazil) (En)",
+          "hash": "8f8cbaef1a8e1becfcc7f07b134a3d83",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024173",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Ecco - The Tides of Time (Europe) (En,Fr,De,Es)",
+          "hash": "e138c4df98a14625b64aff0f0f435801",
+          "serial": "MK-1553-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ecco - The Tides of Time (USA)",
+          "hash": "3b28a4ddddb6ff6ea3bfb3c8b117522a",
+          "serial": "MK-1553-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ecco - The Tides of Time (USA) (Sega Channel)",
+          "hash": "abc37a97271deacc3427d2a2a9a7c7e5",
+          "serial": "MK-1553-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

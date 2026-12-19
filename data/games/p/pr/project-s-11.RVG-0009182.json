@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009182",
+  "title": "Project S-11",
+  "year": 2000,
+  "developer": "Paragon 5",
+  "releases": [
+    {
+      "id": "RVR-0009398",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Project S-11 (USA)",
+          "hash": "8fe6340c822daa9cb07c7d8ab8509751",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Project S-11 (World) (ModRetro Chromatic)",
+          "hash": "37c7edf380ae97b688bfd4868debd2e8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

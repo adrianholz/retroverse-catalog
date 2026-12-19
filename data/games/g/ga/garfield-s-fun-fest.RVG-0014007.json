@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0014007",
+  "title": "Garfield's Fun Fest",
+  "releases": [
+    {
+      "id": "RVR-0014257",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Garfield's Fun Fest (Europe) (En,Fr,De,Es,It)",
+          "serial": "CGFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Garfield's Fun Fest (USA)",
+          "serial": "CGFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

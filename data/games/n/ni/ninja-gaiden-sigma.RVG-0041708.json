@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041708",
+  "title": "Ninja Gaiden Sigma",
+  "releases": [
+    {
+      "id": "RVR-0042372",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Ninja Gaiden Sigma (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00072",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Gaiden Sigma (Japan, Asia) (En,Ja)",
+          "serial": "BCAS-20040, BCKS-10013, BLJM-55046, BLJS-10005, BLJS-50003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Gaiden Sigma (USA) (En,Ja)",
+          "serial": "BLUS-30036, BLUS-30036GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

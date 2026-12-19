@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0008061",
+  "title": "Zen - Intergalactic Ninja",
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0008250",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Zen - Intergalactic Ninja (Europe)",
+          "hash": "5f855203b56886fcb88c54692144c553",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zen - Intergalactic Ninja (USA)",
+          "hash": "a517826d1cc3984a141f0f08d3ad72ee",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

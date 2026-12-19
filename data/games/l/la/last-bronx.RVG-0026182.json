@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0026182",
+  "title": "Last Bronx",
+  "releases": [
+    {
+      "id": "RVR-0026846",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Last Bronx (Europe)",
+          "serial": "MK81078-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Last Bronx (Japan) (Disc 1) (Arcade Disc)",
+          "serial": "GS-9152",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Last Bronx (Japan) (Disc 2) (Special Disc)",
+          "serial": "GS-9152",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Last Bronx (USA)",
+          "serial": "81078",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

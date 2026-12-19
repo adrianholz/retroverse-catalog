@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019109",
+  "title": "Animal Crossing",
+  "releases": [
+    {
+      "id": "RVR-0019360",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Animal Crossing (Australia)",
+          "serial": "DL-DOL-GAFU-AUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Animal Crossing (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GAFP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Animal Crossing (USA, Canada)",
+          "serial": "DL-DOL-GAFE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

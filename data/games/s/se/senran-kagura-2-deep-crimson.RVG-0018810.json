@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018810",
+  "title": "Senran Kagura 2 - Deep Crimson",
+  "releases": [
+    {
+      "id": "RVR-0019061",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Senran Kagura 2 - Deep Crimson (Europe)",
+          "serial": "CTR-P-BNUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Senran Kagura 2 - Deep Crimson (Korea)",
+          "serial": "CTR-P-BNUK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Senran Kagura 2 - Deep Crimson (USA)",
+          "serial": "CTR-P-BNUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

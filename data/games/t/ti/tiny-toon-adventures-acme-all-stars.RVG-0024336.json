@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024336",
+  "title": "Tiny Toon Adventures - ACME All-Stars",
+  "year": 1994,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0024958",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Tiny Toon Adventures - ACME All-Stars (Europe) (En,Fr,De)",
+          "hash": "abddd42b2548e9b708991f689d726c9a",
+          "serial": "T-95146-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiny Toon Adventures - ACME All-Stars (USA, Korea) (En)",
+          "hash": "1def1d7dbe4ab6b9e1fc90093292de6a",
+          "serial": "T-95146-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

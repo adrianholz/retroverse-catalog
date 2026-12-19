@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0031684",
+  "title": "Olympic Soccer",
+  "releases": [
+    {
+      "id": "RVR-0032348",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Olympic Soccer (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-00113",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Olympic Soccer (Germany)",
+          "serial": "SLES-00294",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Olympic Soccer (Japan)",
+          "serial": "SLPS-00523",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Olympic Soccer (USA)",
+          "serial": "SLUS-00156",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

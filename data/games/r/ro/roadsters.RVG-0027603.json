@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027603",
+  "title": "Roadsters",
+  "releases": [
+    {
+      "id": "RVR-0028267",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Roadsters (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "T-22901D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Roadsters (USA)",
+          "serial": "T-22901N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

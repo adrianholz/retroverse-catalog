@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024345",
+  "title": "Tommy Lasorda Baseball",
+  "year": 1989,
+  "releases": [
+    {
+      "id": "RVR-0024969",
+      "system": "megadrive",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Tommy Lasorda Baseball (USA)",
+          "hash": "1d4e55cb51b89942e12d27f9794122c2",
+          "serial": "00004006-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tommy Lasorda Baseball (USA) (Rev A)",
+          "hash": "9edf4e2024d5bba29748b580930a1ea4",
+          "serial": "00004006-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

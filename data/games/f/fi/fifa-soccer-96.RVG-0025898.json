@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025898",
+  "title": "FIFA Soccer 96",
+  "releases": [
+    {
+      "id": "RVR-0026562",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "FIFA Soccer 96 (Europe) (En,Fr,De,Es,It,Sv)",
+          "serial": "T-5003H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Soccer 96 (Japan)",
+          "serial": "T-10606G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Soccer 96 (USA) (En,Fr,De,Es,It,Sv)",
+          "serial": "T-5003H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

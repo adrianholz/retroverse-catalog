@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049081",
+  "title": "Backgammon",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0049776",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Backgammon (Europe)",
+          "hash": "85b1bca93e69f13905107cc802a02470",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Backgammon (USA)",
+          "hash": "8556b42aa05f94bc29ff39c39b11bff4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

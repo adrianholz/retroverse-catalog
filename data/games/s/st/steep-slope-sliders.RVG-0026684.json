@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026684",
+  "title": "Steep Slope Sliders",
+  "releases": [
+    {
+      "id": "RVR-0027348",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Steep Slope Sliders (Europe)",
+          "serial": "MK81128-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Steep Slope Sliders (Japan)",
+          "serial": "T-9112G, T-9116G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Steep Slope Sliders (USA)",
+          "serial": "81128",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

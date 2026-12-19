@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017117",
+  "title": "Theme Park",
+  "releases": [
+    {
+      "id": "RVR-0017367",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Theme Park (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "A8QP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Theme Park (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "A8QE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

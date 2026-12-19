@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013014",
+  "title": "Bob the Builder - Festival of Fun",
+  "releases": [
+    {
+      "id": "RVR-0013264",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Bob the Builder - Festival of Fun (Europe) (En,Es)",
+          "serial": "YBBZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bob the Builder - Festival of Fun (Europe) (En,Fr,De,Nl)",
+          "serial": "YBBP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bob the Builder - Festival of Fun (Europe) (En,Pt,No,Da,Fi)",
+          "serial": "YBBY",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

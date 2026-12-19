@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011205",
+  "title": "The Legend of Spyro - A New Beginning",
+  "year": 2006,
+  "developer": "Krome Studios",
+  "releases": [
+    {
+      "id": "RVR-0011442",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Legend of Spyro, The - A New Beginning (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "4445a111ace93ec2920a1eb1dd5accab",
+          "serial": "B3YP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Spyro, The - A New Beginning (USA)",
+          "hash": "15fb7bb864e9876537890af774b43dbf",
+          "serial": "B3YE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

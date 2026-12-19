@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038859",
+  "title": "Shadow Man - 2econd Coming",
+  "releases": [
+    {
+      "id": "RVR-0039523",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Shadow Man - 2econd Coming (Europe) (En,Fr,Es,It)",
+          "serial": "SLES-50446",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow Man - 2econd Coming (Germany)",
+          "serial": "SLES-50608",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow Man - 2econd Coming (USA)",
+          "serial": "SLUS-20413",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

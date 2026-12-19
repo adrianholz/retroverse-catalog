@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011903",
+  "title": "Spyro - Season of Ice",
+  "year": 2001,
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0012151",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Spyro - Season of Ice (Europe) (En,Fr,De,Es,It)",
+          "hash": "02ca69d4ca90bc8da7ca48d59bb0035d",
+          "serial": "ASYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spyro - Season of Ice (USA)",
+          "hash": "76aad0726be3ac24f3c5a7a8e64379d3",
+          "serial": "ASYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

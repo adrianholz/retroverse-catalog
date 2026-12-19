@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0001594",
+  "title": "Tiny Toon Adventures 2 - Trouble in Wackyland",
+  "year": 1993,
+  "releases": [
+    {
+      "id": "RVR-0001594",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Tiny Toon Adventures 2 - Trouble in Wackyland (Europe)",
+          "hash": "f0b8e0a15774ffeb5449fa5dd311d0f8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiny Toon Adventures 2 - Trouble in Wackyland (USA)",
+          "hash": "ec0db0f12d557ec105b4a3c3fc93f3ef",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

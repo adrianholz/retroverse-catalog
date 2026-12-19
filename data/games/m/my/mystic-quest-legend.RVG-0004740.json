@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0004740",
+  "title": "Mystic Quest Legend",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0004770",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Mystic Quest Legend (Europe)",
+          "hash": "92461cd3f1a72b8beb32ebab98057b76",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mystic Quest Legend (France)",
+          "hash": "a5356b9bad50d4a9191bc1fe50316b5b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mystic Quest Legend (Germany)",
+          "hash": "10cfe4f746a8bf3dd54c1e61c67f61d1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

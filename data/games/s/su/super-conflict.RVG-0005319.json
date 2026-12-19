@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005319",
+  "title": "Super Conflict",
+  "year": 1993,
+  "developer": "Tokai Engineering",
+  "releases": [
+    {
+      "id": "RVR-0005358",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Super Conflict (Europe)",
+          "hash": "f49dfb1b3ad3945c57201eb720d156d6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Conflict (USA)",
+          "hash": "aafed29677c46ec6511d29e8b5a39a43",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

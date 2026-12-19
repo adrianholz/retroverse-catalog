@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0043054",
+  "title": "Dynasty Warriors",
+  "releases": [
+    {
+      "id": "RVR-0043718",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Dynasty Warriors (Europe)",
+          "serial": "ULES-00026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dynasty Warriors (France)",
+          "serial": "ULES-00118",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dynasty Warriors (Germany)",
+          "serial": "ULES-00119",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dynasty Warriors (USA)",
+          "serial": "ULUS-10004",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

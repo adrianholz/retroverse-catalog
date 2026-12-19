@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001274",
+  "title": "Rockin' Kats",
+  "year": 1991,
+  "developer": "Atlus",
+  "releases": [
+    {
+      "id": "RVR-0001274",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Rockin' Kats (Europe)",
+          "hash": "d25ea57f0dfa04fe0916d6ad74274acf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockin' Kats (USA)",
+          "hash": "ef9502bbc4b7698603aa8410e3dccf1c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

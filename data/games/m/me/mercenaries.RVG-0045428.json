@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0045428",
+  "title": "Mercenaries",
+  "releases": [
+    {
+      "id": "RVR-0046092",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Mercenaries (Europe) (Es,It)",
+          "serial": "LA-021",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mercenaries (France)",
+          "serial": "LA-021",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mercenaries (Germany)",
+          "serial": "LA-021",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mercenaries (USA, Europe)",
+          "serial": "LA-021",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

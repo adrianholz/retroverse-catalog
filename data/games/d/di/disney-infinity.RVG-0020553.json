@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020553",
+  "title": "Disney Infinity",
+  "releases": [
+    {
+      "id": "RVR-0020804",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Disney Infinity (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-SQIP-EUR-E0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Infinity (Scandinavia) (En,Sv,No,Da,Fi)",
+          "serial": "RVL-SQIY-SCN-E0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Infinity (USA) (En,Fr,Es,Pt)",
+          "serial": "RVL-SQIE-USA-E0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

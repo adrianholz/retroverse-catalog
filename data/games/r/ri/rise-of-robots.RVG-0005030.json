@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005030",
+  "title": "Rise of the Robots",
+  "year": 1994,
+  "developer": "Mirage Technologies",
+  "releases": [
+    {
+      "id": "RVR-0005064",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Rise of the Robots (Europe)",
+          "hash": "b99c62007547882829c4553c89e34821",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rise of the Robots (Japan) (En)",
+          "hash": "a107a7d1313ee5c19f5e28da009e47f2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rise of the Robots (USA)",
+          "hash": "db35a37e7b84d4168171c49e6cb9d827",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

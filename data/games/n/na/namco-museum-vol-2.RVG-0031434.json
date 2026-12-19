@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0031434",
+  "title": "Namco Museum Vol. 2",
+  "releases": [
+    {
+      "id": "RVR-0032098",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Namco Museum Vol. 2 (Europe)",
+          "serial": "SCES-00267",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum Vol. 2 (Japan)",
+          "serial": "SLPS-00210, SLPS-91159",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum Vol. 2 (Japan) (Gentei Box)",
+          "serial": "SLPS-00209",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum Vol. 2 (USA)",
+          "serial": "SLUS-00216",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

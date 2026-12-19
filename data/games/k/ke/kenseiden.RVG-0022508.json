@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022508",
+  "title": "Kenseiden",
+  "year": 1988,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022770",
+      "system": "mastersystem",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Kenseiden (Japan)",
+          "hash": "f4c3327b0f92e09b21f59e90fd273c2f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kenseiden (USA, Europe, Brazil) (En)",
+          "hash": "6ae8f011701608ae8b765a26eb0b7ce1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

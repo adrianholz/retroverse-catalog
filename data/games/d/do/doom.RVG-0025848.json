@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025848",
+  "title": "Doom",
+  "releases": [
+    {
+      "id": "RVR-0026512",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Doom (Europe) (R)",
+          "serial": "T-25406H-50, T-25406H-51",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doom (Japan)",
+          "serial": "T-18610G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doom (USA)",
+          "serial": "T-25405H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

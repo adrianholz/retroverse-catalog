@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0046273",
+  "title": "Army of Two",
+  "releases": [
+    {
+      "id": "RVR-0046937",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Army of Two (Europe) (En,Fr,De,Es,It)",
+          "serial": "EA-2124",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Army of Two (Japan)",
+          "serial": "EA-2127",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Army of Two (Korea) (En,Ko)",
+          "serial": "EA-2127",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Army of Two (USA)",
+          "serial": "EA-2040",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004017",
+  "title": "Down the World - Mervil's Ambition",
+  "year": 1994,
+  "developer": "ASCII Corporation",
+  "releases": [
+    {
+      "id": "RVR-0004040",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Down the World - Mervil's Ambition (Japan)",
+          "hash": "f72d2187295b9803e29e810cbd2c78da",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Down the World - Mervil's Ambition (Japan) (Auto Demo)",
+          "hash": "575f8eac8e976357113ea433d27a7cf4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

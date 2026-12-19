@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045541",
+  "title": "Need for Speed - Hot Pursuit 2",
+  "releases": [
+    {
+      "id": "RVR-0046205",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Need for Speed - Hot Pursuit 2 (Europe) (En,Fr,De)",
+          "serial": "EA-040",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Hot Pursuit 2 (Korea)",
+          "serial": "EA-040",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Hot Pursuit 2 (USA)",
+          "serial": "EA-040",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

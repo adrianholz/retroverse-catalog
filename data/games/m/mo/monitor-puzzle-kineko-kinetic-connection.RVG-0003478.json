@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003478",
+  "title": "The Monitor Puzzle Kineko - Kinetic Connection",
+  "year": 1986,
+  "developer": "Tamtex",
+  "releases": [
+    {
+      "id": "RVR-0003486",
+      "system": "fds",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Monitor Puzzle Kineko, The - Kinetic Connection (Japan)",
+          "hash": "762aa5c2093344491e95b36c1e6b9166",
+          "serial": "KIN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monitor Puzzle Kineko, The - Kinetic Connection (Japan) (Rev 1) (Possible Proto)",
+          "hash": "91119c607d6422c23466fc6d34c4145a",
+          "serial": "KIN",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

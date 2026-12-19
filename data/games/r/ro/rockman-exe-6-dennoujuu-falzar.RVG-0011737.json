@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011737",
+  "title": "Rockman EXE 6 - Dennoujuu Falzar",
+  "year": 2005,
+  "developer": "Capcom Production Studio 2",
+  "releases": [
+    {
+      "id": "RVR-0011981",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Rockman EXE 6 - Dennoujuu Falzar (Japan)",
+          "hash": "0e3ed3a6cc2f201897c58cb31d43a35f",
+          "serial": "BR6J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman EXE 6 - Dennoujuu Falzar (Japan) (Virtual Console)",
+          "hash": "866719fa99283d111b0ff914a7685999",
+          "serial": "BR6J",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

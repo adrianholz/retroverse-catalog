@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0001241",
+  "title": "Radac Tailor-Made",
+  "developer": "Tokyo Shoseki",
+  "releases": [
+    {
+      "id": "RVR-0001241",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Radac Tailor-Made (Japan)",
+          "hash": "35602bdbc7d406e707502960fa0d675b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Radac Tailor-Made (Japan) (Rev 1) (Possible Proto)",
+          "hash": "7e9c2307f647c31f9970ca0381000e00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

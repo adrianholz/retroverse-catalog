@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027240",
+  "title": "F355 Challenge",
+  "releases": [
+    {
+      "id": "RVR-0027904",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "F355 Challenge (Japan)",
+          "serial": "HDR-0100",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F355 Challenge (Japan) (Taikenban)",
+          "serial": "610-7899",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

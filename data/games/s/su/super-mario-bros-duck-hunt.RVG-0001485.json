@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001485",
+  "title": "Super Mario Bros. + Duck Hunt",
+  "year": 1988,
+  "developer": "Nintendo R&D4 / Nintendo R&D1 / Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0001485",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Super Mario Bros. + Duck Hunt (Europe, Asia) (En)",
+          "hash": "cfdb8c306f3f78dceee6adf8e7fb9785",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. + Duck Hunt (USA)",
+          "hash": "d821fb982ce47299fdb08a027ec0b8be",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

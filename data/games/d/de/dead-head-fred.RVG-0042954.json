@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0042954",
+  "title": "Dead Head Fred",
+  "year": 2007,
+  "releases": [
+    {
+      "id": "RVR-0043618",
+      "system": "psp",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "Dead Head Fred (Europe)",
+          "serial": "ULES-00902",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Head Fred (Europe) (Fr,De,Es,It)",
+          "serial": "ULES-00903",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Head Fred (USA)",
+          "serial": "ULUS-10288",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

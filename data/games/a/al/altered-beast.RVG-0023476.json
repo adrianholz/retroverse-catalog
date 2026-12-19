@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0023476",
+  "title": "Altered Beast",
+  "releases": [
+    {
+      "id": "RVR-0023897",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Altered Beast (Japan, USA) (En) (Rev 1)",
+          "hash": "1351733931c06014e45f091d25a92e29",
+          "serial": "00054002-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Altered Beast (USA, Europe) (Rev 2)",
+          "hash": "2ed5293e46abe1e74edeb96da0e7a618",
+          "serial": "00054002-02",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

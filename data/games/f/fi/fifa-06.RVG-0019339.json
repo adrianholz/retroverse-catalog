@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0019339",
+  "title": "FIFA 06",
+  "releases": [
+    {
+      "id": "RVR-0019590",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "FIFA 06 (Europe)",
+          "serial": "DL-DOL-GF6P-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 06 (France)",
+          "serial": "DL-DOL-GF6F-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 06 (Germany)",
+          "serial": "DL-DOL-GF6D-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 06 (Italy)",
+          "serial": "DL-DOL-GF6I-ITA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 06 (Netherlands)",
+          "serial": "DL-DOL-GF6H-HOL",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 06 (Spain)",
+          "serial": "DL-DOL-GF6S-ESP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

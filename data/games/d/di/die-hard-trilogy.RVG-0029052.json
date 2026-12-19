@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0029052",
+  "title": "Die Hard Trilogy",
+  "releases": [
+    {
+      "id": "RVR-0029716",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Die Hard Trilogy (Europe) (En,Fr,De,Es,It,Sv)",
+          "serial": "SLES-00445",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Die Hard Trilogy (Japan)",
+          "serial": "SLPS-00585",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Die Hard Trilogy (USA)",
+          "serial": "SLUS-00119",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Die Hard Trilogy (USA) (Rev 1)",
+          "serial": "SLUS-00119",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042260",
+  "title": "Sonic the Hedgehog",
+  "releases": [
+    {
+      "id": "RVR-0042924",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Sonic the Hedgehog (Europe) (En,Ja,Fr,De,Es,It) (v01.01)",
+          "serial": "BLES-00028",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic the Hedgehog (Europe) (En,Ja,Fr,De,Es,It) (v02.01)",
+          "serial": "BLES-00028",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic the Hedgehog (Japan)",
+          "serial": "BLJM-60006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic the Hedgehog (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLUS-30008",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

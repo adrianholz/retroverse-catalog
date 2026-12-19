@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021115",
+  "title": "The Legend of Spyro - Dawn of the Dragon",
+  "releases": [
+    {
+      "id": "RVR-0021366",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Legend of Spyro, The - Dawn of the Dragon (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RO8P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Spyro, The - Dawn of the Dragon (Scandinavia) (En,Sv,No,Da,Fi)",
+          "serial": "RVL-RO8X-SCN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Spyro, The - Dawn of the Dragon (USA) (En,Fr,Es)",
+          "serial": "RVL-RO8E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

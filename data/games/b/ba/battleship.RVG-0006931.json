@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0006931",
+  "title": "Battleship",
+  "developer": "Pack In Video",
+  "releases": [
+    {
+      "id": "RVR-0006989",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Battleship (USA, Europe)",
+          "hash": "d4f7ade01af0818a79bc809cf96118bb",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008648",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Battleship (USA, Europe) (GB Compatible)",
+          "hash": "fd1f17aa8c4b5c2963db8b0444673a3d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

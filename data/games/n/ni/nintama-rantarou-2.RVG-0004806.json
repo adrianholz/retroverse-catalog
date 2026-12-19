@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0004806",
+  "title": "Nintama Rantarou 2",
+  "year": 1996,
+  "developer": "Culture Brain",
+  "releases": [
+    {
+      "id": "RVR-0004836",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Nintama Rantarou 2 (Japan)",
+          "hash": "c20298abcf7890dac0399c88eece767d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nintama Rantarou 2 (Japan) (1-29)",
+          "hash": "b8cc5f0abc96b97debdf08b8c58a6626",
+          "serial": "A2NJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nintama Rantarou 2 (Japan) (3-15)",
+          "hash": "cf178cfb9351bcf8dafa94df0d35d2e6",
+          "serial": "A2NJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nintama Rantarou 2 (Japan) (3-22)",
+          "hash": "ecdfb2a7d02b30db1d455ff5a104e4e3",
+          "serial": "A2NJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

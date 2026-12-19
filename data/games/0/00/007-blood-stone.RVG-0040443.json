@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040443",
+  "title": "007 - Blood Stone",
+  "releases": [
+    {
+      "id": "RVR-0041107",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "007 - Blood Stone (Europe) (En,Fr,De)",
+          "serial": "BLES-01017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Blood Stone (Japan)",
+          "serial": "BLJM-60301",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Blood Stone (USA) (En,Fr)",
+          "serial": "BLUS-30289",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

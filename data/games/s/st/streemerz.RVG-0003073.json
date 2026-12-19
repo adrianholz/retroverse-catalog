@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003073",
+  "title": "Streemerz",
+  "releases": [
+    {
+      "id": "RVR-0003073",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Streemerz (World) (Aftermarket) (Unl)",
+          "hash": "af6be7231d4328b21aaaf224e1f2a0a6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Streemerz (World) (En) (v1.1) (Aftermarket) (Unl)",
+          "hash": "31115a66085f2ec11ef7d49ae2ac3666",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Streemerz (World) (Fr) (v1.1) (Aftermarket) (Unl)",
+          "hash": "b82922dffda2fe8c01fecf9552f8a5db",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011173",
+  "title": "Kong - The Animated Series",
+  "year": 2002,
+  "developer": "Planet Interactive",
+  "releases": [
+    {
+      "id": "RVR-0011410",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Kong - The Animated Series (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "c1ac1f6979a4cc6b66c1c5515c191bc1",
+          "serial": "AKQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kong - The Animated Series (USA) (En,Fr,De,Es,It,Nl)",
+          "hash": "78141df5f1af636a7f8225d15b14fc31",
+          "serial": "AKQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

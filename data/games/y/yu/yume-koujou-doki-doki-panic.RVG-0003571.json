@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003571",
+  "title": "Yume Koujou - Doki Doki Panic",
+  "year": 1987,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0003582",
+      "system": "fds",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Yume Koujou - Doki Doki Panic (Japan) (DV 1)",
+          "hash": "8bbb37133ffbc3189bef2625665956e0",
+          "serial": "DRM",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yume Koujou - Doki Doki Panic (Japan) (DV 2)",
+          "hash": "dde8a651a7a57d58f1a0e6ad576f99c5",
+          "serial": "DRM",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

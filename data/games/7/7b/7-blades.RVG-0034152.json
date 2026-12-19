@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034152",
+  "title": "7 Blades",
+  "releases": [
+    {
+      "id": "RVR-0034816",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "7 Blades (Europe) (En,Fr,De)",
+          "serial": "SLES-50109",
+          "source": "libretro-database"
+        },
+        {
+          "name": "7 Blades (Japan)",
+          "serial": "SLPM-65008, SLPM-65057",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0026304",
+  "title": "Myst",
+  "releases": [
+    {
+      "id": "RVR-0026968",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Myst (Europe) (En,Fr,De,Es)",
+          "serial": "MK81081-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myst (Japan)",
+          "serial": "T-1501G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myst (Japan) (Rev A)",
+          "serial": "T-1501G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myst (Korea)",
+          "serial": "T-26801H-08",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myst (Taiwan)",
+          "serial": "T-26801H-16",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myst (USA)",
+          "serial": "T-8101H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

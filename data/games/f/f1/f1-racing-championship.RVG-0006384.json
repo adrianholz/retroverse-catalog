@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006384",
+  "title": "F1 Racing Championship",
+  "year": 2000,
+  "developer": "Ubi Soft Shanghai",
+  "releases": [
+    {
+      "id": "RVR-0006430",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "F1 Racing Championship (Brazil) (En,Fr)",
+          "hash": "44d5f87127053a21db120bd108b7ac0c",
+          "serial": "NFRE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 Racing Championship (Europe) (En,Fr,De,Es,It)",
+          "hash": "9581fc6ceac86dc8a2aee4053043e422",
+          "serial": "NFRP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

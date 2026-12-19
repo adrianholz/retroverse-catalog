@@ -1,0 +1,55 @@
+{
+  "id": "RVG-0000890",
+  "title": "The Legend of Zelda",
+  "year": 1987,
+  "developer": "Nintendo R&D4",
+  "releases": [
+    {
+      "id": "RVR-0000890",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Legend of Zelda, The (Europe)",
+          "hash": "260bde0d5a9c9ada8318a7336589ef39",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The (Europe) (Rev 1)",
+          "hash": "78bf2c2b43d16f9828838ce00ba91edf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The (Europe) (Rev 1) (Virtual Console)",
+          "hash": "2d49378e85523d8f851d528317efbb7a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The (USA)",
+          "hash": "d9a1631d5c32d35594b9484862a26cba",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The (USA) (Rev 1)",
+          "hash": "d3f453931146e95b04a31647de80fdab",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The (USA) (Rev 1) (Animal Crossing)",
+          "hash": "5f37d85ba0f296bd471cd674d63cb640",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The (USA) (Rev 1) (Virtual Console)",
+          "hash": "1248db36d2ec08d1e3b80ed42e8b9f3b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The (USA) (Zelda Collection)",
+          "hash": "0b32851acecf93212b198e074c5e59bc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

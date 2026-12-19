@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019315",
+  "title": "DreamWorks Shark Tale",
+  "releases": [
+    {
+      "id": "RVR-0019566",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "DreamWorks Shark Tale (Europe)",
+          "serial": "DL-DOL-G9TP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Shark Tale (Italy)",
+          "serial": "DL-DOL-G9TI-ITA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Shark Tale (Japan)",
+          "serial": "DL-DOL-G9TJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Shark Tale (USA)",
+          "serial": "DL-DOL-G9TE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034131",
+  "title": "18 Wheeler - American Pro Trucker",
+  "releases": [
+    {
+      "id": "RVR-0034795",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "18 Wheeler - American Pro Trucker (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-50214",
+          "source": "libretro-database"
+        },
+        {
+          "name": "18 Wheeler - American Pro Trucker (Japan)",
+          "serial": "SLPM-62211",
+          "source": "libretro-database"
+        },
+        {
+          "name": "18 Wheeler - American Pro Trucker (USA)",
+          "serial": "SLUS-20210",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

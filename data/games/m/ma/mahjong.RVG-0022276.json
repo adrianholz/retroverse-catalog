@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022276",
+  "title": "Mahjong",
+  "year": 1983,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022529",
+      "system": "sg1000",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Mahjong (Japan)",
+          "hash": "d9da8a32bd3b18881dfa2b469c85944e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mahjong (Japan) (Rev 1)",
+          "hash": "1dbb5c85962c2110ffe35ec536f96329",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

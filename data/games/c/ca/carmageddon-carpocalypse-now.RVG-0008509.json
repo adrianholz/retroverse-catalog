@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0008509",
+  "title": "Carmageddon - Carpocalypse Now",
+  "developer": "Aqua Pacific",
+  "releases": [
+    {
+      "id": "RVR-0008705",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Carmageddon - Carpocalypse Now (Germany)",
+          "hash": "4a58b26ef9624192afe5542f790cdb01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Carmageddon - Carpocalypse Now (USA, Europe) (En,Fr,Es,It)",
+          "hash": "f73c5cc4935ede64f5b2d62754c90262",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

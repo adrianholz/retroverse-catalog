@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0007392",
+  "title": "Lock n' Chase",
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0007522",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Lock n' Chase (World)",
+          "hash": "8bb31f539e8999d5c4e9449fe1befad6",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050032",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Lock 'n' Chase (USA)",
+          "hash": "71464c54da46adae9447926fdbfc1abe",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lock'N'Chase (Europe)",
+          "hash": "493e90602a4434b117c91c95e73828d1",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053368",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Lock 'N' Chase (USA, Europe)",
+          "hash": "ccde49cb2450992495156477eff59e14",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

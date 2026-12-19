@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0004602",
+  "title": "Madden NFL 95",
+  "year": 1994,
+  "developer": "High Score Productions",
+  "releases": [
+    {
+      "id": "RVR-0004631",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Madden NFL 95 (Europe)",
+          "hash": "6a966d433ed26b0cdf2e55b2d34be748",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 95 (USA)",
+          "hash": "592f4c8dc4aaf84857154c63e9a533ab",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024443",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Madden NFL 95 (USA, Europe)",
+          "hash": "52b7e1ce6ae02a5b5c178d4df865b1dd",
+          "serial": "T-50926-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0000319",
+  "title": "Daisenryaku",
+  "year": 1988,
+  "developer": "Systemsoft",
+  "releases": [
+    {
+      "id": "RVR-0000319",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Daisenryaku (Japan)",
+          "hash": "a39c9c13e5a32138ba5aec87a5bb6955",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007122",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Daisenryaku (Japan)",
+          "hash": "8f4262923e4a4a9c4f5074841bdce103",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

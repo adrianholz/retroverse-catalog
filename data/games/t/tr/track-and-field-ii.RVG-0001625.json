@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001625",
+  "title": "Track & Field II",
+  "year": 1989,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0001625",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Track & Field II (Europe)",
+          "hash": "ae233a5ff570e664adfbba502c67488e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Track & Field II (USA)",
+          "hash": "4621bb73db9d6fa48d9edf9e806d7555",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Track & Field II (USA) (Rev 1)",
+          "hash": "3b0a18329c99345e62a2442a4cb102ba",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

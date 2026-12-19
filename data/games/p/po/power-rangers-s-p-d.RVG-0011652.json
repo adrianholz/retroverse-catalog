@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0011652",
+  "title": "Power Rangers S.P.D.",
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0011894",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Power Rangers S.P.D. (Europe) (En,Es,It)",
+          "hash": "e284d5c93a8e6a3dd4f3587f0836aa4c",
+          "serial": "BRDY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Rangers S.P.D. (Europe) (En,Fr,De)",
+          "hash": "5871ed8e3984e4353f892761b4920ad5",
+          "serial": "BRDX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Rangers S.P.D. (USA, Europe)",
+          "hash": "2892a0fcefc0c183bf725b0a2540a83a",
+          "serial": "BRDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

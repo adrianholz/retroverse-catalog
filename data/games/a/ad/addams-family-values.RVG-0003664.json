@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0003664",
+  "title": "Addams Family Values",
+  "year": 1995,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0003675",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Addams Family Values (Europe) (En,Fr,De)",
+          "hash": "4a34ab48cc89b871d7b3e4c15fedf2b6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Addams Family Values (USA) (En,Fr,De)",
+          "hash": "7e52067e9cb3e6a190272a9d1d75a9af",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023867",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Addams Family Values (Europe) (En,Fr,De)",
+          "hash": "e33d811ef2ad7c6c826b2668415ab678",
+          "serial": "T-164046-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Addams Family Values (USA) (Proto)",
+          "hash": "b7976919f5c2b58002b8e248e522618e",
+          "serial": "T-XXXXXX-XX",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

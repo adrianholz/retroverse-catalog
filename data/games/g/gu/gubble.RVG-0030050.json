@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030050",
+  "title": "Gubble",
+  "releases": [
+    {
+      "id": "RVR-0030714",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Gubble (Europe)",
+          "serial": "SLES-03208",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gubble (Japan)",
+          "serial": "SLPS-01537",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gubble (USA)",
+          "serial": "SLUS-01466",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

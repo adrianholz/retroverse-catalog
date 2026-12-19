@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011624",
+  "title": "Pokemon - Version Saphir",
+  "year": 2003,
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0011866",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Pokemon - Version Saphir (France)",
+          "hash": "2e6e9e3b87f99f04a1ac44b01bfa6ecd",
+          "serial": "AXPF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - Version Saphir (France) (Rev 1)",
+          "hash": "c59c79d8bfacd27a1c3fafda2bd801d0",
+          "serial": "AXPF",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

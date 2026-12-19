@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003826",
+  "title": "Brandish",
+  "year": 1994,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0003844",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Brandish (Japan)",
+          "hash": "934d5ac523e4cc829d67931f915b2284",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brandish (USA)",
+          "hash": "90bb70c75f0000492f99725de54c264f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049210",
+  "title": "Enduro",
+  "developer": "Activision",
+  "releases": [
+    {
+      "id": "RVR-0049911",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Enduro (Europe)",
+          "hash": "6a82b8ecc663f371b19076d99f46c598",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Enduro (USA)",
+          "hash": "94b92a882f6dbaa6993a46e2dcc58402",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

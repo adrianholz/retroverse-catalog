@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038067",
+  "title": "Pac-Man World 3",
+  "releases": [
+    {
+      "id": "RVR-0038731",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Pac-Man World 3 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53959",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man World 3 (USA)",
+          "serial": "SLUS-21219P3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

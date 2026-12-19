@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042390",
+  "title": "Tomb Raider - Underworld",
+  "releases": [
+    {
+      "id": "RVR-0043054",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Tomb Raider - Underworld (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BLES-00409",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider - Underworld (Japan)",
+          "serial": "BLJS-10044",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider - Underworld (USA) (En,Fr,De,Es,It,Nl) (FW3.50)",
+          "serial": "BCUS-90143NFR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider - Underworld (USA, Asia) (En,Fr,De,Es,It,Nl) (FW2.42)",
+          "serial": "BLAS-50087, BLKS-20097, BLUS-30224",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

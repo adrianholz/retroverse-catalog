@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0004841",
+  "title": "Operation Europe - Path to Victory 1939-45",
+  "year": 1994,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0004872",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Operation Europe - Path to Victory 1939-45 (USA)",
+          "hash": "0eee67af3d35a1654c2343911fe529a1",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024592",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Operation Europe - Path to Victory 1939-45 (USA)",
+          "hash": "347c270e2a50ca62777dae5a01aa693e",
+          "serial": "T-76096-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0004747",
+  "title": "NBA Live 95",
+  "year": 1994,
+  "developer": "Hitmen Productions",
+  "releases": [
+    {
+      "id": "RVR-0004777",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "NBA Live 95 (Europe)",
+          "hash": "32fb4e765c4bfe354403154c92b70db7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 95 (Japan)",
+          "hash": "50427975c0f5833f10a7ff02a5de3c61",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 95 (USA)",
+          "hash": "86021f9150c5a03e00d7f9e688a5a981",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024533",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "NBA Live 95 (USA, Europe)",
+          "hash": "c997ae89f3417f5b3e702c84cf1275c4",
+          "serial": "T-50936-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

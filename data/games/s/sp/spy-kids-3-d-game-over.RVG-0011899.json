@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011899",
+  "title": "Spy Kids 3-D - Game Over",
+  "year": 2003,
+  "developer": "Digital Anvil",
+  "releases": [
+    {
+      "id": "RVR-0012147",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Spy Kids 3-D - Game Over (Europe)",
+          "hash": "8c2a7e2605a29f88349e9a91fb773557",
+          "serial": "AV3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spy Kids 3-D - Game Over (USA)",
+          "hash": "087a7620a5c7b7f69e09fd3b97a68c2f",
+          "serial": "AV3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

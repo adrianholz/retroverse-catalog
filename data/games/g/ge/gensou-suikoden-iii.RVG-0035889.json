@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035889",
+  "title": "Gensou Suikoden III",
+  "releases": [
+    {
+      "id": "RVR-0036553",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Gensou Suikoden III (Japan) (Gensou Suikoden-sai Hakkou Kinen)",
+          "serial": "SLPM-68505",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gensou Suikoden III (Japan) (Shokai Genteiban)",
+          "serial": "SLPM-65073",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gensou Suikoden III (Japan) (v1.02)",
+          "serial": "SLPM-65074",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gensou Suikoden III (Japan) (v2.01)",
+          "serial": "SLPM-65305, SLPM-65694",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

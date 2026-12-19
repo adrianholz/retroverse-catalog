@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0036030",
+  "title": "GrimGrimoire",
+  "releases": [
+    {
+      "id": "RVR-0036694",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "GrimGrimoire (Europe) (En,Ja)",
+          "serial": "SLES-54897",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GrimGrimoire (Japan) (Shokai Seisanban)",
+          "serial": "SLPS-25771",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GrimGrimoire (Japan, Korea)",
+          "serial": "SLKA-25405, SLPS-25772, SLPS-25884",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GrimGrimoire (USA) (En,Ja)",
+          "serial": "SLUS-21604",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

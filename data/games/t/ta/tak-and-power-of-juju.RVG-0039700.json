@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039700",
+  "title": "Tak and the Power of Juju",
+  "releases": [
+    {
+      "id": "RVR-0040364",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tak and the Power of Juju (Europe)",
+          "serial": "SLES-52011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tak and the Power of Juju (Korea)",
+          "serial": "SLKA-25142",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tak and the Power of Juju (USA)",
+          "serial": "SLUS-20519, SLUS-20519GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

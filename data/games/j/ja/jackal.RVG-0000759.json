@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000759",
+  "title": "Jackal",
+  "year": 1988,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0000759",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Jackal (USA)",
+          "hash": "c6c17bf18a51718859f9bd6aacb7ef58",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jackal (World) (Konami Collector's Series)",
+          "hash": "e6b649085123443ad6ca16d27c792c9b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

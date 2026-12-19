@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0003748",
+  "title": "Barkley Shut Up and Jam!",
+  "year": 1994,
+  "developer": "Accolade",
+  "releases": [
+    {
+      "id": "RVR-0003763",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Barkley Shut Up and Jam! (Europe)",
+          "hash": "7537f4b1bb522c1b65b2a623bbe3982a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barkley Shut Up and Jam! (USA)",
+          "hash": "c153b93d685c7f9afabcde953b97b211",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023940",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Barkley Shut Up and Jam! (USA, Europe)",
+          "hash": "2b27a61cdae4492044bd273c5807de75",
+          "serial": "T-119066-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

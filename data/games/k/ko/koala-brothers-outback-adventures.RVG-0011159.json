@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011159",
+  "title": "Koala Brothers - Outback Adventures",
+  "year": 2006,
+  "developer": "Sirius Games",
+  "releases": [
+    {
+      "id": "RVR-0011396",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Koala Brothers - Outback Adventures (Europe) (En,Fr,De,Es,It,Nl,Pt,Da)",
+          "hash": "116db73b6b497253e887e4ee46b4fe3c",
+          "serial": "BAKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Koala Brothers - Outback Adventures (USA) (En,Fr,De,Es,It,Nl,Pt,Da)",
+          "hash": "56ae7f3683083a70fd36eb509e68845f",
+          "serial": "BAKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

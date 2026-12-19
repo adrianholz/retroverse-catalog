@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0009906",
+  "title": "My Friendly Little Island",
+  "releases": [
+    {
+      "id": "RVR-0010128",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "My Friendly Little Island (World) (Aftermarket) (Unl)",
+          "hash": "6145649e6fa0e5c741fd4916f740e755",
+          "source": "libretro-database"
+        },
+        {
+          "name": "My Friendly Little Island (World) (GB Showdown) (GB Compatible) (Aftermarket) (Unl)",
+          "hash": "807c2f4a7698ee02ee06169a9e3423d9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

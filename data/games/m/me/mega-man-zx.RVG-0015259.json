@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015259",
+  "title": "Mega Man ZX",
+  "releases": [
+    {
+      "id": "RVR-0015509",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Mega Man ZX (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "ARZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man ZX (USA)",
+          "serial": "ARZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

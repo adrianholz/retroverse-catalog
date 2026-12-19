@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0000986",
+  "title": "Metal Gear",
+  "year": 1987,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0000986",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Metal Gear (Europe)",
+          "hash": "8d67bbeb5b9a845bfa6cf0b2fcb15522",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear (Japan)",
+          "hash": "3481de7a6d662d5bfde2771f487fc135",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear (Japan) (Metal Gear Solid Collection)",
+          "hash": "21176d37a339ba60e5c02a395e7fc771",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear (USA)",
+          "hash": "9ce6af110eeac2eb1ba8db803d15391b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear (USA) (Metal Gear Solid Collection)",
+          "hash": "cfb4f8f5687897718d50563f798e6c7b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

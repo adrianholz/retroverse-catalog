@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028309",
+  "title": "Battle Arena Toshinden",
+  "releases": [
+    {
+      "id": "RVR-0028973",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Battle Arena Toshinden (Europe)",
+          "serial": "SCES-00002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battle Arena Toshinden (USA)",
+          "serial": "SCUS-94003, SCUS-94200",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

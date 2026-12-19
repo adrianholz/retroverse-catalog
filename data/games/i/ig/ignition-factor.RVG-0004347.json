@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004347",
+  "title": "The Ignition Factor",
+  "year": 1995,
+  "developer": "Jaleco",
+  "releases": [
+    {
+      "id": "RVR-0004375",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Ignition Factor, The (USA)",
+          "hash": "06e616e05363fb24d54409d12cda7a35",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ignition Factor, The (World) (Evercade)",
+          "hash": "d8400975534fcf3f83b64bb461f3379a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

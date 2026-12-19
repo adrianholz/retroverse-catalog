@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039552",
+  "title": "Super PickUps",
+  "releases": [
+    {
+      "id": "RVR-0040216",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Super PickUps (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-54818",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super PickUps (USA)",
+          "serial": "SLUS-21450",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

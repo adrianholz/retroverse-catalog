@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0012978",
+  "title": "Big Mutha Truckers",
+  "releases": [
+    {
+      "id": "RVR-0013228",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Big Mutha Truckers (Europe) (En,Fr,De,Es,It)",
+          "serial": "AMUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Big Mutha Truckers (USA)",
+          "serial": "AMUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

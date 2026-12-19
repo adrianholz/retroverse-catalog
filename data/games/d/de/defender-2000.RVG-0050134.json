@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0050134",
+  "title": "Defender 2000",
+  "year": 1996,
+  "developer": "Llamasoft",
+  "releases": [
+    {
+      "id": "RVR-0050922",
+      "system": "jaguar",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Defender 2000 (World)",
+          "hash": "673a6f954126b22fd0d9759dd56c6650",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Defender 2000 (World)",
+          "hash": "939f2446e70d8b26f17b21e065aa7a30",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

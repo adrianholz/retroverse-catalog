@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0052699",
+  "title": "Cosmic Conflict",
+  "year": 1978,
+  "developer": "Magnavox",
+  "releases": [
+    {
+      "id": "RVR-0053589",
+      "system": "odyssey2",
+      "year": 1978,
+      "versions": [
+        {
+          "name": "Cosmic Conflict (Europe)",
+          "hash": "43dcdd77fb09d69e9a65b874cd5f13fa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cosmic Conflict (Europe)",
+          "hash": "9da67f2e5d6c898699cbeeb51738e1fb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cosmic Conflict (Europe) (Alt)",
+          "hash": "0fc7ded34df6578680590559bfc2d636",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cosmic Conflict (USA)",
+          "hash": "86ac9daf92ecf01996c56f1e75d558bd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

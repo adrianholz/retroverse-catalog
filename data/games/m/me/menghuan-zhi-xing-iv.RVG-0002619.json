@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002619",
+  "title": "Menghuan Zhi Xing IV",
+  "releases": [
+    {
+      "id": "RVR-0002619",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Menghuan Zhi Xing IV (China) (Zh-Hans) (Unl)",
+          "hash": "6d96a64af64064f51820829c341541d1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Menghuan Zhi Xing IV (China) (Zh-Hant) (Unl)",
+          "hash": "abd6e788dcf834b3a90b73e3607b8df9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

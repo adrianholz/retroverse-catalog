@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007451",
+  "title": "Metal Masters",
+  "developer": "Bit Managers",
+  "releases": [
+    {
+      "id": "RVR-0007584",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Metal Masters (USA)",
+          "hash": "680c8fbb0bc15c850121ef2c929df177",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Masters (World) (Limited Run Games)",
+          "hash": "cbd881ea82beb95ab599a0418b22635a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

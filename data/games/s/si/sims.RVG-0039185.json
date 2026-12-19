@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0039185",
+  "title": "The Sims",
+  "releases": [
+    {
+      "id": "RVR-0039849",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Sims, The (Asia)",
+          "serial": "SLPM-62240",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sims, The (Europe) (En,Fr,De,Es,It,Nl,Sv,Da)",
+          "serial": "SLES-51257",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sims, The (Japan)",
+          "serial": "SLPM-65479, SLPM-66516",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sims, The (Korea)",
+          "serial": "SLPM-64540",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sims, The (USA)",
+          "serial": "SLUS-20573, SLUS-20573GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

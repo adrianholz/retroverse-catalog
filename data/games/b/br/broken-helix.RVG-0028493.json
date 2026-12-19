@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0028493",
+  "title": "Broken Helix",
+  "releases": [
+    {
+      "id": "RVR-0029157",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Broken Helix (Europe)",
+          "serial": "SLES-00873",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Broken Helix (Germany)",
+          "serial": "SLES-00962",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Broken Helix (Japan)",
+          "serial": "SLPM-86065",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Broken Helix (USA)",
+          "serial": "SLUS-00289",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Broken Helix (USA) (Rev 1)",
+          "serial": "SLUS-00289•",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

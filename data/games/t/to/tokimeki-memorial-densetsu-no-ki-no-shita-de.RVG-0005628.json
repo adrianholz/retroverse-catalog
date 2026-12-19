@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005628",
+  "title": "Tokimeki Memorial - Densetsu no Ki no Shita de",
+  "year": 1996,
+  "developer": "Konami Computer Entertainment Osaka",
+  "releases": [
+    {
+      "id": "RVR-0005670",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Tokimeki Memorial - Densetsu no Ki no Shita de (Japan)",
+          "hash": "cdca5978f74062b38b5fde8c54c833ca",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tokimeki Memorial - Densetsu no Ki no Shita de (Japan) (Rev 1)",
+          "hash": "cd36eb8982de4bf8369deb9f2f23e590",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

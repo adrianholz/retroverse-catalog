@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033303",
+  "title": "TOCA 2 Touring Cars",
+  "releases": [
+    {
+      "id": "RVR-0033967",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "TOCA 2 Touring Cars (Europe) (En,Fr,De)",
+          "serial": "SLES-01542",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TOCA 2 Touring Cars (Europe) (En,Fr,De) (Rev 1)",
+          "serial": "SLES-01542, SLES-015422",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TOCA 2 Touring Cars (Europe) (Es,It)",
+          "serial": "SLES-01547",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

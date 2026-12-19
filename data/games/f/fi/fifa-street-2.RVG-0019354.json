@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019354",
+  "title": "FIFA Street 2",
+  "releases": [
+    {
+      "id": "RVR-0019605",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "FIFA Street 2 (Europe) (En,Fr,De)",
+          "serial": "DL-DOL-GFYP-EUR, DL-DOL-GFYP-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Street 2 (USA) (En,Es)",
+          "serial": "DL-DOL-GFYE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

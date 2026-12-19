@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011297",
+  "title": "Mario vs. Donkey Kong",
+  "year": 2004,
+  "developer": "Nintendo Software Technology",
+  "releases": [
+    {
+      "id": "RVR-0011536",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Mario vs. Donkey Kong (Europe) (En,Fr,De,Es,It)",
+          "hash": "a3dca1a3167cb855aacdca650c4ce39f",
+          "serial": "BM5P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario vs. Donkey Kong (Japan)",
+          "hash": "665f0fd0df241841961123ecf2ca73ba",
+          "serial": "BM5J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario vs. Donkey Kong (USA, Australia)",
+          "hash": "ceda12928a686878795def3b413ccfc2",
+          "serial": "BM5E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

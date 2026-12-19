@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0003928",
+  "title": "CutThroat Island",
+  "year": 1996,
+  "releases": [
+    {
+      "id": "RVR-0003951",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "CutThroat Island (Europe)",
+          "hash": "0f9f6529750accd0aa3705af863a4ea7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "CutThroat Island (USA)",
+          "hash": "669f9147ab96a16f07e93ca9f18ef779",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

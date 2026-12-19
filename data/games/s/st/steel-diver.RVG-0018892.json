@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018892",
+  "title": "Steel Diver",
+  "releases": [
+    {
+      "id": "RVR-0019143",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Steel Diver (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-ASDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Steel Diver (Japan)",
+          "serial": "CTR-P-ASDJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Steel Diver (USA) (En,Fr,Es)",
+          "serial": "CTR-P-ASDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

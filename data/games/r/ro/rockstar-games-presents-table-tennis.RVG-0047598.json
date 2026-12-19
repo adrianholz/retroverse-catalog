@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047598",
+  "title": "Rockstar Games Presents Table Tennis",
+  "releases": [
+    {
+      "id": "RVR-0048262",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Rockstar Games Presents Table Tennis (Asia)",
+          "serial": "TT-2015",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockstar Games Presents Table Tennis (Japan) (En,Ja)",
+          "serial": "TT-2015",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockstar Games Presents Table Tennis (USA, Europe) (En,Fr,De,Es,It)",
+          "serial": "TT-2015",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

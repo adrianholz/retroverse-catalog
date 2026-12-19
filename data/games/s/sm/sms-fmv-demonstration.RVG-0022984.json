@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0022984",
+  "title": "SMS FMV Demonstration",
+  "releases": [
+    {
+      "id": "RVR-0023260",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "SMS FMV Demonstration (World) (Auto Demo) (4x2 Version) (Aftermarket) (Unl)",
+          "hash": "5f9f6f7c8942982991cbceb2c2a04d9b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SMS FMV Demonstration (World) (Auto Demo) (Aftermarket) (Unl)",
+          "hash": "9f531a5b7cb74cdf06971ebab88d7524",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

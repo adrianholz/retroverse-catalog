@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036686",
+  "title": "Kelly Slater's Pro Surfer",
+  "releases": [
+    {
+      "id": "RVR-0037350",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Kelly Slater's Pro Surfer (Europe)",
+          "serial": "SLES-51200",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kelly Slater's Pro Surfer (Europe) (En,Fr,De)",
+          "serial": "SLES-51201",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kelly Slater's Pro Surfer (USA)",
+          "serial": "SLUS-20334",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

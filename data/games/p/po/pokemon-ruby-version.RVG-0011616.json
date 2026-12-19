@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011616",
+  "title": "Pokemon - Ruby Version",
+  "year": 2003,
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0011858",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Pokemon - Ruby Version (USA, Europe)",
+          "hash": "53d1a2027ab49df34a689faa1fb14726",
+          "serial": "AXVE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - Ruby Version (USA, Europe) (Rev 1)",
+          "hash": "e0503182a2e699678bcf25a6897a24d6",
+          "serial": "AXVE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - Ruby Version (USA, Europe) (Rev 2)",
+          "hash": "3e1b2065b3837c14ffbd03fe205fdfd7",
+          "serial": "AXVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

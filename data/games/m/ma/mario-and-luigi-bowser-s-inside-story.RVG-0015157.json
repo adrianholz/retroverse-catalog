@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015157",
+  "title": "Mario & Luigi - Bowser's Inside Story",
+  "releases": [
+    {
+      "id": "RVR-0015407",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Mario & Luigi - Bowser's Inside Story (Europe) (En,Fr,De,Es,It)",
+          "serial": "CLJP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario & Luigi - Bowser's Inside Story (USA) (En,Fr,Es)",
+          "serial": "CLJE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario & Luigi - Bowser's Inside Story (USA) (Video)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

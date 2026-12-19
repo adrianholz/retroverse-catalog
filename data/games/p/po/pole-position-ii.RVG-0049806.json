@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049806",
+  "title": "Pole Position II",
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0050579",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Pole Position II (Europe)",
+          "hash": "865457e0e0f48253b08f77b9e18f93b2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pole Position II (USA)",
+          "hash": "584582bb09ee8122e7fc09dc7d1ed813",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

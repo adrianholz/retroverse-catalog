@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049928",
+  "title": "Loopz",
+  "year": 1992,
+  "developer": "Audiogenic Software",
+  "releases": [
+    {
+      "id": "RVR-0050714",
+      "system": "lynx",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Loopz (USA) (v0.04) (Proto) (1992-09-16)",
+          "hash": "2d9b5d1fe7c868371357f42dbbf75131",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Loopz (USA) (v0.06) (Proto) (1992-11-05)",
+          "hash": "8399c8fba48ba1a4389a96e75838dc49",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

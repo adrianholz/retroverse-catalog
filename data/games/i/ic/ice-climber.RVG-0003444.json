@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0003444",
+  "title": "Ice Climber",
+  "year": 1988,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0003452",
+      "system": "fds",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Ice Climber (Japan) (En) (Disk Writer)",
+          "hash": "6110c726ee6bb2768caa35dd77d1f025",
+          "serial": "ICD",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

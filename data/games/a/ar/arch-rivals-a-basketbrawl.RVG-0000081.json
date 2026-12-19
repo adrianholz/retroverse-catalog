@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0000081",
+  "title": "Arch Rivals - A Basketbrawl!",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0000081",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Arch Rivals - A Basketbrawl! (Europe)",
+          "hash": "699c164543d88b317e7fd94b65ae2158",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Arch Rivals - A Basketbrawl! (USA)",
+          "hash": "f2b2be3dfc30ee297fb62ee68fc56893",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

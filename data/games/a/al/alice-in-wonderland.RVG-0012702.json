@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0012702",
+  "title": "Alice in Wonderland",
+  "releases": [
+    {
+      "id": "RVR-0012952",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Alice in Wonderland (Europe) (En,Fr,De,Es,It,Nl) (NDSi Enhanced)",
+          "serial": "VALV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alice in Wonderland (USA) (En,Fr,Es) (NDSi Enhanced)",
+          "serial": "VALE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

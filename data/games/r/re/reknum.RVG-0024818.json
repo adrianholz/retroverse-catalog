@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024818",
+  "title": "Reknum",
+  "releases": [
+    {
+      "id": "RVR-0025468",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Reknum (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "61d4c311b579788cd0b2b00f93a7cf91",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Reknum (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "c247cef6e030377534ece7b2dc8fe90f",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

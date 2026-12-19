@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020322",
+  "title": "Brunswick Pro Bowling",
+  "releases": [
+    {
+      "id": "RVR-0020573",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Brunswick Pro Bowling (Europe)",
+          "serial": "RVL-RBPP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brunswick Pro Bowling (USA)",
+          "serial": "RVL-RBPE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

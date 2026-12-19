@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0036702",
+  "title": "Kessen III",
+  "releases": [
+    {
+      "id": "RVR-0037366",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Kessen III (Europe)",
+          "serial": "SLES-53119",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kessen III (France)",
+          "serial": "SLES-53120",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kessen III (Germany)",
+          "serial": "SLES-53121",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kessen III (Japan) (Taikenban)",
+          "serial": "SLPM-61103",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kessen III (Japan, Asia)",
+          "serial": "SLAJ-25057, SLPM-65781, SLPM-74223, SLPM-74231",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kessen III (USA)",
+          "serial": "SLUS-21119",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

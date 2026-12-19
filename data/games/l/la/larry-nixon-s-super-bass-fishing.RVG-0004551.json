@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004551",
+  "title": "Larry Nixon's Super Bass Fishing",
+  "year": 1994,
+  "developer": "American Softworks",
+  "releases": [
+    {
+      "id": "RVR-0004580",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Larry Nixon's Super Bass Fishing (Japan)",
+          "hash": "d7b05e982c6c881dc62931e5184770a0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Larry Nixon's Super Bass Fishing (Japan) (Rev 1)",
+          "hash": "54952c59741a0c3b6accd627f5d3452c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

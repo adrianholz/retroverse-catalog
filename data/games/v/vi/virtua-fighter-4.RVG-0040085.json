@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040085",
+  "title": "Virtua Fighter 4",
+  "releases": [
+    {
+      "id": "RVR-0040749",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Virtua Fighter 4 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-50759",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter 4 (Japan, Asia)",
+          "serial": "SLPM-62130, SLPM-62158",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter 4 (USA)",
+          "serial": "SLUS-20323, SLUS-20323GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

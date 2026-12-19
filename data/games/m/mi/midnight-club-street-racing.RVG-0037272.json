@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0037272",
+  "title": "Midnight Club - Street Racing",
+  "releases": [
+    {
+      "id": "RVR-0037936",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Midnight Club - Street Racing (Europe)",
+          "serial": "SLES-50054",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midnight Club - Street Racing (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50071",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midnight Club - Street Racing (Japan)",
+          "serial": "SLPS-20068",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midnight Club - Street Racing (USA)",
+          "serial": "SLUS-20063, SLUS-20063GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

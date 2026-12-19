@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009339",
+  "title": "Star Wars Episode I - Obi-Wan's Adventures",
+  "year": 2000,
+  "developer": "HotGen Ltd.",
+  "releases": [
+    {
+      "id": "RVR-0009559",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Star Wars Episode I - Obi-Wan's Adventures (Europe) (En,Fr,De,Es,It)",
+          "hash": "b9cf2cc6ff8cbe94cb58ffa958475ab8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars Episode I - Obi-Wan's Adventures (USA)",
+          "hash": "484eeb83ad00353272767485eca59ea5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

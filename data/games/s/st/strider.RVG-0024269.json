@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0024269",
+  "title": "Strider",
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0024872",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Strider (USA) (Sega Channel)",
+          "hash": "a3fd696520629671b0dac8681ed116ab",
+          "serial": "00001112-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Strider (USA, Europe)",
+          "hash": "fcab622a6e56f7e9b1e0907ab5a630df",
+          "serial": "00001112-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Strider (USA, Europe) (Virtual Console)",
+          "hash": "1f7b353c9591c71aaf786d20d1cb43f5",
+          "serial": "00001112-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

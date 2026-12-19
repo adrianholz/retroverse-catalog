@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0050931",
+  "title": "D",
+  "releases": [
+    {
+      "id": "RVR-0051733",
+      "system": "3do",
+      "versions": [
+        {
+          "name": "D (Germany) (Disc 1)",
+          "serial": "FZ-SG2353",
+          "source": "libretro-database"
+        },
+        {
+          "name": "D (Germany) (Disc 2)",
+          "serial": "FZ-SG2353",
+          "source": "libretro-database"
+        },
+        {
+          "name": "D (USA, Europe) (Disc 1)",
+          "serial": "FZ-SE2353, FZ-SM2353",
+          "source": "libretro-database"
+        },
+        {
+          "name": "D (USA, Europe) (Disc 2)",
+          "serial": "FZ-SE2353, FZ-SM2353",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044997",
+  "title": "Colin McRae Rally 2005",
+  "releases": [
+    {
+      "id": "RVR-0045661",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Colin McRae Rally 2005 (Asia)",
+          "serial": "CM-043",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Colin McRae Rally 2005 (Europe) (En,Fr,De,Es,It)",
+          "serial": "CM-043",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Colin McRae Rally 2005 (USA)",
+          "serial": "CM-043",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011005",
+  "title": "Hey Arnold! - The Movie",
+  "year": 2002,
+  "developer": "Altron",
+  "releases": [
+    {
+      "id": "RVR-0011241",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Hey Arnold! - The Movie (Europe) (En,Fr,De)",
+          "hash": "3023f8b53d90af1320f5b686f0f7b868",
+          "serial": "AAEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hey Arnold! - The Movie (USA)",
+          "hash": "a234f8b94fafc111ab29f235361baf50",
+          "serial": "AAEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

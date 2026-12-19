@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0008484",
+  "title": "Bomberman Quest",
+  "year": 1998,
+  "developer": "Hudson",
+  "releases": [
+    {
+      "id": "RVR-0008679",
+      "system": "gbc",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Bomberman Quest (Europe) (En,Fr,De) (SGB Enhanced) (GB Compatible)",
+          "hash": "e6f36322946499f2f55b724c3db916cd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman Quest (Japan) (SGB Enhanced) (GB Compatible)",
+          "hash": "632793107d6a279a2f38236955353906",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman Quest (USA) (SGB Enhanced) (GB Compatible)",
+          "hash": "ad358f284c3303db01212016ed3944d5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

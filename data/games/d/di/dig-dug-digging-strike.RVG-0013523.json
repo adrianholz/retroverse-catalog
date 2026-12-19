@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013523",
+  "title": "Dig Dug - Digging Strike",
+  "releases": [
+    {
+      "id": "RVR-0013773",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Dig Dug - Digging Strike (Europe)",
+          "serial": "ADDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dig Dug - Digging Strike (Japan)",
+          "serial": "ADDJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dig Dug - Digging Strike (USA)",
+          "serial": "ADDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

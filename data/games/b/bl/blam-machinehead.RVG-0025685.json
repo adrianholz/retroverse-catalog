@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0025685",
+  "title": "Blam! Machinehead",
+  "releases": [
+    {
+      "id": "RVR-0026349",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Blam! Machinehead (Europe)",
+          "serial": "T-11505H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blam! Machinehead (France)",
+          "serial": "T-11505H-09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blam! Machinehead (Germany)",
+          "serial": "T-11505H-18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blam! Machinehead (Japan)",
+          "serial": "T-7015G",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037697",
+  "title": "Nickelodeon The SpongeBob SquarePants Movie",
+  "releases": [
+    {
+      "id": "RVR-0038361",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Nickelodeon The SpongeBob SquarePants Movie (Europe) (Fr,Nl)",
+          "serial": "SLES-52896",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon The SpongeBob SquarePants Movie (Europe, Australia)",
+          "serial": "SLES-52895",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon The SpongeBob SquarePants Movie (USA)",
+          "serial": "SLUS-20904, SLUS-20904GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

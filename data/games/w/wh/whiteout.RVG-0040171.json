@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040171",
+  "title": "Whiteout",
+  "releases": [
+    {
+      "id": "RVR-0040835",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Whiteout (Europe) (En,Fr,De)",
+          "serial": "SLES-51451",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Whiteout (USA)",
+          "serial": "SLUS-20599",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

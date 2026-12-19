@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0010547",
+  "title": "Classic NES Series - Metroid",
+  "year": 2005,
+  "developer": "Nintendo R&D1",
+  "releases": [
+    {
+      "id": "RVR-0010776",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Classic NES Series - Metroid (USA, Europe)",
+          "hash": "7aa3d0f0c73456c7500f1628767eceb7",
+          "serial": "FMRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

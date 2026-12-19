@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011776",
+  "title": "The Scorpion King - Sword of Osiris",
+  "year": 2002,
+  "developer": "WayForward Technologies",
+  "releases": [
+    {
+      "id": "RVR-0012022",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Scorpion King, The - Sword of Osiris (Europe) (En,Fr,De,Es,It)",
+          "hash": "bf8fac941521947c92ba860d570927c4",
+          "serial": "ASZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scorpion King, The - Sword of Osiris (USA)",
+          "hash": "8620aeb89f00dd3e3c2a500ba75ce2de",
+          "serial": "ASZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

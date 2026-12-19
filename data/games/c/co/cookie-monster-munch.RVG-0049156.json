@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049156",
+  "title": "Cookie Monster Munch",
+  "developer": "Children's Computer Workshop",
+  "releases": [
+    {
+      "id": "RVR-0049854",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Cookie Monster Munch (Europe)",
+          "hash": "798b8921276eec9e332dfcb47a2dbb17",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cookie Monster Munch (USA)",
+          "hash": "57c5b351d4de021785cf8ed8191a195c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

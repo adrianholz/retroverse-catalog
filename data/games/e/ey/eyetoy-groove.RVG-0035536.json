@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035536",
+  "title": "EyeToy - Groove",
+  "releases": [
+    {
+      "id": "RVR-0036200",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "EyeToy - Groove (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "SCES-51895",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EyeToy - Groove (Korea)",
+          "serial": "SCKA-20024, SCKA-24012",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EyeToy - Groove (USA)",
+          "serial": "SCUS-97345, SCUS-97400",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

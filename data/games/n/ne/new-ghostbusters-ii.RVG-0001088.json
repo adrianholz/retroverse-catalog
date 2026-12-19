@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001088",
+  "title": "New Ghostbusters II",
+  "year": 1990,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0001088",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "New Ghostbusters II (Europe)",
+          "hash": "4f544268850f91f13734a044f87038cc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New Ghostbusters II (Japan) (En)",
+          "hash": "2f45a3bdcb0f77348e7429b19b30815e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New Ghostbusters II (USA) (Proto)",
+          "hash": "5fa9e007c7a2ef77cb87af7a8504d619",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

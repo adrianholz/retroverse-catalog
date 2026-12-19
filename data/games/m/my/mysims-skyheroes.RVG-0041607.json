@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041607",
+  "title": "MySims SkyHeroes",
+  "releases": [
+    {
+      "id": "RVR-0042271",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "MySims SkyHeroes (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BLES-00936",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MySims SkyHeroes (Germany) (En,Fr,De,Es,It,Nl)",
+          "serial": "BLES-01088",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MySims SkyHeroes (USA) (En,Fr,De,Es,It,Nl)",
+          "serial": "BLUS-30520",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

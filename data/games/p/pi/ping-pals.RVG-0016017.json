@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0016017",
+  "title": "Ping Pals",
+  "releases": [
+    {
+      "id": "RVR-0016267",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Ping Pals (France)",
+          "serial": "APPF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ping Pals (Germany)",
+          "serial": "APPD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ping Pals (USA)",
+          "serial": "APPE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ping Pals (United Kingdom)",
+          "serial": "APPP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

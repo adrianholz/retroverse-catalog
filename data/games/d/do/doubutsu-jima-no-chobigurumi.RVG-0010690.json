@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010690",
+  "title": "Doubutsu-jima no Chobigurumi",
+  "year": 2003,
+  "developer": "AI",
+  "releases": [
+    {
+      "id": "RVR-0010920",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Doubutsu-jima no Chobigurumi (Japan)",
+          "hash": "830d34040be2289d156228addc5972dd",
+          "serial": "A8DJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doubutsu-jima no Chobigurumi (Japan) (Rev 1)",
+          "hash": "46ed4e547f7b96a029c345870ce42380",
+          "serial": "A8DJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

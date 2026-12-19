@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004446",
+  "title": "Jungle Strike",
+  "year": 1993,
+  "developer": "Gremlin Interactive",
+  "releases": [
+    {
+      "id": "RVR-0004474",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Jungle Strike (Europe)",
+          "hash": "555b87d479701e22a3f88e4969b5c877",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jungle Strike (USA)",
+          "hash": "ff1044ad900a70dc2fd91abdd67ce1c6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

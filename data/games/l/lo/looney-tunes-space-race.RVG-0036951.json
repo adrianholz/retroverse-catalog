@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036951",
+  "title": "Looney Tunes - Space Race",
+  "releases": [
+    {
+      "id": "RVR-0037615",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Looney Tunes - Space Race (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-50487",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Looney Tunes - Space Race (USA) (En,Fr,Es)",
+          "serial": "SLUS-20352",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0036855",
+  "title": "Kunoichi",
+  "releases": [
+    {
+      "id": "RVR-0037519",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Kunoichi (Asia)",
+          "serial": "SLAJ-25031",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kunoichi (Japan)",
+          "serial": "SLPM-65447",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kunoichi (Japan) (Taikenban)",
+          "serial": "SLPM-61059",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kunoichi (Korea)",
+          "serial": "SLKA-25135",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

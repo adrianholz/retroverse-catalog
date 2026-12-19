@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0005091",
+  "title": "Sangokushi Eiketsuden",
+  "year": 1995,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0005127",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Sangokushi Eiketsuden (Japan)",
+          "hash": "62c4dcb5215b80f92b79f71bdce68366",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sangokushi Eiketsuden (Japan) (Rev 1)",
+          "hash": "095bc90d5a35570b7ad74eac6d24ca37",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0012010",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Sangokushi - Eiketsuden (Japan)",
+          "hash": "76cccc133899422854687e672f335cbd",
+          "serial": "B3EJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

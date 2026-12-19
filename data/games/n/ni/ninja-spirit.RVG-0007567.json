@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007567",
+  "title": "Ninja Spirit",
+  "year": 1993,
+  "developer": "Bits Studios",
+  "releases": [
+    {
+      "id": "RVR-0007708",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Ninja Spirit (Europe) (Proto)",
+          "hash": "794c58249c77f3b43012592bd386ad52",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Spirit (USA) (Proto)",
+          "hash": "4d82905d5f9b2b3a7add5269e3133c1d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0005580",
+  "title": "Tecmo Super Bowl II - Special Edition",
+  "year": 1994,
+  "developer": "Tecmo",
+  "releases": [
+    {
+      "id": "RVR-0005620",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Tecmo Super Bowl II - Special Edition (Japan) (En)",
+          "hash": "1ade0779ea025cd86bb0c3005a01e8f7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tecmo Super Bowl II - Special Edition (USA)",
+          "hash": "2a97ade8005ecd2edd0c91439b3d4b94",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024926",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Tecmo Super Bowl II - Special Edition (Japan) (En)",
+          "hash": "9397e3b6ba68933c7450b269ca6ecca8",
+          "serial": "T-36043-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tecmo Super Bowl II - Special Edition (USA)",
+          "hash": "b8e1a73da8e21b47049149ebb0b55de4",
+          "serial": "T-36056-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

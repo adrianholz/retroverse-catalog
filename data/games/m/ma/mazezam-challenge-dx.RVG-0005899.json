@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0005899",
+  "title": "MazezaM Challenge DX",
+  "developer": "Alekmaul",
+  "releases": [
+    {
+      "id": "RVR-0005945",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "MazezaM Challenge DX (World) (En,Fr) (v2.1) (NTSC) (Aftermarket) (Unl)",
+          "hash": "f0d5dbe570dce081a12cb323a244a68c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MazezaM Challenge DX (World) (En,Fr) (v2.1) (PAL) (Aftermarket) (Unl)",
+          "hash": "68dbcea87801c7ebdde961668f5b5ea1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

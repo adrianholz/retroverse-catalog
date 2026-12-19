@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034117",
+  "title": "0 Story",
+  "releases": [
+    {
+      "id": "RVR-0034781",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "0 Story (Japan) (Disc 1)",
+          "serial": "SLPM-65002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "0 Story (Japan) (Disc 2)",
+          "serial": "SLPM-65003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "0 Story (Japan) (Taikenban)",
+          "serial": "SLPM-60101",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

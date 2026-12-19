@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011744",
+  "title": "Rugrats - Castle Capers",
+  "developer": "Software Creations",
+  "releases": [
+    {
+      "id": "RVR-0011988",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Rugrats - Castle Capers (USA, Europe)",
+          "hash": "01529e7a20314ab1479ab2b91ccfcf49",
+          "serial": "ARGE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rugrats - Castle Capers (World) (Retro Rewind Collection)",
+          "hash": "e8733c4db3b7cc3cd85db3183859723d",
+          "serial": "ARGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

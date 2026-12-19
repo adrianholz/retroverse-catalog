@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041035",
+  "title": "FIFA 18 - Legacy Edition",
+  "releases": [
+    {
+      "id": "RVR-0041699",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "FIFA 18 - Legacy Edition (Europe) (En,Fr,De,Es,It,Nl,Pl,Ru)",
+          "serial": "BLES-02250",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 18 - Legacy Edition (Japan)",
+          "serial": "BLJM-61355",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 18 - Legacy Edition (USA) (En,Fr,Es)",
+          "serial": "BLUS-31610",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

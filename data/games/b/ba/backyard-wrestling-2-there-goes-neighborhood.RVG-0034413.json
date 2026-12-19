@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034413",
+  "title": "Backyard Wrestling 2 - There Goes the Neighborhood",
+  "releases": [
+    {
+      "id": "RVR-0035077",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Backyard Wrestling 2 - There Goes the Neighborhood (Europe)",
+          "serial": "SLES-52686",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Backyard Wrestling 2 - There Goes the Neighborhood (Japan)",
+          "serial": "SLPS-25493",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Backyard Wrestling 2 - There Goes the Neighborhood (USA)",
+          "serial": "SLUS-21043",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033123",
+  "title": "Super Pang Collection",
+  "releases": [
+    {
+      "id": "RVR-0033787",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Super Pang Collection (Europe)",
+          "serial": "SLES-00043",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Pang Collection (Japan)",
+          "serial": "SLPM-87408, SLPS-00360",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

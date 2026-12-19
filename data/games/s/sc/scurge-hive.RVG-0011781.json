@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011781",
+  "title": "Scurge - Hive",
+  "year": 2006,
+  "developer": "Orbital Studios",
+  "releases": [
+    {
+      "id": "RVR-0012027",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Scurge - Hive (Europe) (En,Fr,De,Es,It)",
+          "hash": "777aae9f6cb431fa3f2654bd1e3b1ef0",
+          "serial": "BHVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scurge - Hive (USA) (En,Fr,Es)",
+          "hash": "2cd38e2e2d2bbc3eeee2833b8667e962",
+          "serial": "BHVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

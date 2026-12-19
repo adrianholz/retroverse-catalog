@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000593",
+  "title": "Ghostbusters",
+  "year": 1986,
+  "developer": "Bits Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0000593",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Ghostbusters (Japan)",
+          "hash": "10a63f364fb292ed2d6406f495cfc812",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghostbusters (USA)",
+          "hash": "734c4ff66aa541b202c2b2c51cab4bbb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

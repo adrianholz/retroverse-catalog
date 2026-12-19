@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005622",
+  "title": "Tiny Toon Adventures - Buster Busts Loose!",
+  "year": 1993,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0005664",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Tiny Toon Adventures - Buster Busts Loose! (Europe)",
+          "hash": "634a1209c90063589551349717ca1ef0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiny Toon Adventures - Buster Busts Loose! (Spain)",
+          "hash": "c8ebc624d2bccbf3eb3f46c434a24cb8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiny Toon Adventures - Buster Busts Loose! (USA)",
+          "hash": "68e83fe143a01ea5a68bbdfc17a34a2d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

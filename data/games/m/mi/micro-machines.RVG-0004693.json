@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004693",
+  "title": "Micro Machines",
+  "year": 1994,
+  "developer": "Merit Studios",
+  "releases": [
+    {
+      "id": "RVR-0004722",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Micro Machines (Europe)",
+          "hash": "02061638a5e74746fd24e5aa9c1f1f60",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Micro Machines (USA)",
+          "hash": "b447b20f378bff1342338c5c1acc0e53",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0010912",
+  "title": "Garfield - The Search for Pooky",
+  "year": 2005,
+  "developer": "InterActive Vision Games",
+  "releases": [
+    {
+      "id": "RVR-0011146",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Garfield - The Search for Pooky (Europe) (En,Fr,De,Es,It) (Rev 2)",
+          "hash": "42322e4ffcb66a6acfe340642bdc8705",
+          "serial": "BGOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Garfield - The Search for Pooky (Europe) (En,Fr,De,It)",
+          "hash": "85cc314417d8f96798248507629eaa8b",
+          "serial": "BGOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Garfield - The Search for Pooky (Europe) (En,Fr,De,It) (Rev 1)",
+          "hash": "54aecbd6193fa4306c371916f00ff6c6",
+          "serial": "BGOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Garfield - The Search for Pooky (USA) (En,Fr,De,Es,It)",
+          "hash": "cd27477e70b529b736746185b882100e",
+          "serial": "BGOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

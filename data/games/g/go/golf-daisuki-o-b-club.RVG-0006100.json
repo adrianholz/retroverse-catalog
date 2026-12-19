@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0006100",
+  "title": "Golf Daisuki! O.B. Club",
+  "year": 1997,
+  "developer": "Nippon Computer Systems Corp.",
+  "releases": [
+    {
+      "id": "RVR-0006146",
+      "system": "snes",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Golf Daisuki! O.B. Club (Japan) (4-3)",
+          "hash": "b3dee44295839f44bafc1ce82f9da1f0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golf Daisuki! O.B. Club (Japan) (4-6)",
+          "hash": "64cc98482de6fab9b750464b5f2a3d35",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

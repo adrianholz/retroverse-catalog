@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0051609",
+  "title": "Face Kitchen",
+  "releases": [
+    {
+      "id": "RVR-0052411",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Face Kitchen (Europe)",
+          "serial": "811-0002, 814-0051",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Face Kitchen (Europe) (Rev 1)",
+          "serial": "814-0051",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

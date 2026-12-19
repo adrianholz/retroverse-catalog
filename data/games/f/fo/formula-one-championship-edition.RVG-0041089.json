@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041089",
+  "title": "Formula One - Championship Edition",
+  "releases": [
+    {
+      "id": "RVR-0041753",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Formula One - Championship Edition (Asia)",
+          "serial": "BCAS-20009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula One - Championship Edition (Europe, Australia) (En,Fr,De,Es,It,Pt,Fi)",
+          "serial": "BCES-00005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula One - Championship Edition (Japan)",
+          "serial": "BCJS-30005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula One - Championship Edition (USA)",
+          "serial": "BCUS-98142",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

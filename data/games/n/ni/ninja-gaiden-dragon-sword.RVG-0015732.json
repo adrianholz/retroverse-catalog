@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0015732",
+  "title": "Ninja Gaiden - Dragon Sword",
+  "releases": [
+    {
+      "id": "RVR-0015982",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Ninja Gaiden - Dragon Sword (Europe) (En,Fr,De,Es,It)",
+          "serial": "YNGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Gaiden - Dragon Sword (Japan)",
+          "serial": "YNGJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Gaiden - Dragon Sword (Korea)",
+          "serial": "YNGK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Gaiden - Dragon Sword (USA)",
+          "serial": "YNGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

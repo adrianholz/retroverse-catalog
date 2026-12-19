@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0022507",
+  "title": "Jurassic Park",
+  "year": 1993,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022768",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Jurassic Park (Europe, Brazil) (En)",
+          "hash": "b05014defe8d0c3d0ad6f67851ca15d7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023520",
+      "system": "gamegear",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Jurassic Park (Japan)",
+          "hash": "5797a3efc5bd691a29cd52e8315da9b9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park (USA, Europe, Brazil) (En)",
+          "hash": "a3158baab261c5ddbcd4328d01e33a94",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000765",
+  "title": "James Bond Jr",
+  "year": 1991,
+  "developer": "Eurocom",
+  "releases": [
+    {
+      "id": "RVR-0000765",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "James Bond Jr (Europe)",
+          "hash": "702a85d220709d4339ad5c0b9d3c4eef",
+          "source": "libretro-database"
+        },
+        {
+          "name": "James Bond Jr (USA)",
+          "hash": "7829fa414b587d9eef1bb01c1a0d12ec",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

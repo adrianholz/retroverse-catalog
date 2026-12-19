@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0023872",
+  "title": "Jurassic Park",
+  "year": 1993,
+  "developer": "Tec Toy",
+  "releases": [
+    {
+      "id": "RVR-0024380",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Jurassic Park (Europe)",
+          "hash": "d60d4f1a43f4beb1e5a108a8611e560e",
+          "serial": "MK-1056-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park (Europe) (Sega Channel)",
+          "hash": "39cefbb0b13c0265bc6a7c60801c67b3",
+          "serial": "MK-1056-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park (Japan) (En)",
+          "hash": "161b4f3d69d02e9ca4a1937595d2d1ba",
+          "serial": "MK-1056-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park (USA)",
+          "hash": "fee5032759c495abc72e405c63c90e1f",
+          "serial": "MK-1056-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park (USA) (Sega Channel)",
+          "hash": "af1a954438afa382ff2325ce1a886fc3",
+          "serial": "MK-1056-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

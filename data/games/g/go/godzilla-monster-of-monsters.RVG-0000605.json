@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0000605",
+  "title": "Godzilla - Monster of Monsters!",
+  "year": 1989,
+  "releases": [
+    {
+      "id": "RVR-0000605",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Godzilla - Monster of Monsters! (Europe)",
+          "hash": "cad1f1e422a087586afcd1bd4f97c66b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Godzilla - Monster of Monsters! (USA)",
+          "hash": "ceed379ad9dbcc75ccae5db3268c3d84",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008877",
+  "title": "LEGO Alpha Team",
+  "year": 2000,
+  "developer": "Climax Studios",
+  "releases": [
+    {
+      "id": "RVR-0009086",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "LEGO Alpha Team (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)",
+          "hash": "e041a65713ac7070c9d16cb6501e1a6e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Alpha Team (USA)",
+          "hash": "e79ce8c2b2e9ea0c0907cfbfadaa8744",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

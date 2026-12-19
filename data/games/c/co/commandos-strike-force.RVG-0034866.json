@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034866",
+  "title": "Commandos - Strike Force",
+  "releases": [
+    {
+      "id": "RVR-0035530",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Commandos - Strike Force (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52768",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Commandos - Strike Force (Japan)",
+          "serial": "SLPM-66492",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Commandos - Strike Force (USA) (En,Fr,Es)",
+          "serial": "SLUS-21103",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

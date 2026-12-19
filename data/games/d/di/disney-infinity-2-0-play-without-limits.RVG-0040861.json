@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040861",
+  "title": "Disney Infinity 2.0 - Play Without Limits",
+  "releases": [
+    {
+      "id": "RVR-0041525",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Disney Infinity 2.0 - Play Without Limits (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BLES-02064",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Infinity 2.0 - Play Without Limits (Europe) (En,Pl,Ru,Ar)",
+          "serial": "BLES-02066/RUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Infinity 2.0 - Play Without Limits (Germany)",
+          "serial": "BLES-02100",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Infinity 2.0 - Play Without Limits (Scandinavia) (En,Sv,No,Da,Fi)",
+          "serial": "BLES-02065",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

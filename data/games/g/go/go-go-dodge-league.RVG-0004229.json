@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004229",
+  "title": "Go! Go! Dodge League",
+  "year": 1993,
+  "developer": "Mebio Software",
+  "releases": [
+    {
+      "id": "RVR-0004255",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Go! Go! Dodge League (Japan)",
+          "hash": "6d08044c3f407679ab69523100868529",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Go! Go! Dodge League (Japan) (Rev 1)",
+          "hash": "8cb900956009cbb50803760f30c57e48",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0002637",
+  "title": "Micro Machines",
+  "releases": [
+    {
+      "id": "RVR-0002637",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Micro Machines (Europe) (Unl)",
+          "hash": "544d3812ac8510c919552b8ae3ba32f3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Micro Machines (USA) (Unl) (Unfixed)",
+          "hash": "1628053be16b3c36250694e677fede2d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Micro Machines (USA) (v1.1) (Unl)",
+          "hash": "46a92436a4899fd3adc2f5097cdaa5dd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Micro Machines (USA, Europe) (Aladdin Compact Cartridge, Plug-Thru) (Unl)",
+          "hash": "1a9dd4d395d4cae369c586bfd4afff82",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

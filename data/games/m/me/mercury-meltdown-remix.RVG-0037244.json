@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037244",
+  "title": "Mercury Meltdown Remix",
+  "releases": [
+    {
+      "id": "RVR-0037908",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Mercury Meltdown Remix (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-54432",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mercury Meltdown Remix (USA)",
+          "serial": "SLUS-21548",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

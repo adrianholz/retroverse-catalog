@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002886",
+  "title": "Retropia",
+  "releases": [
+    {
+      "id": "RVR-0002886",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Retropia (World) (En) (Aftermarket) (Unl)",
+          "hash": "f9d724763c76b1d470358033fa674313",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Retropia (World) (Pt-BR) (Aftermarket) (Unl)",
+          "hash": "c04a308206ccbee2258f70dbc2960690",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

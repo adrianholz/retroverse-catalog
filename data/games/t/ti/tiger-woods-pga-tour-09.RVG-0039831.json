@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039831",
+  "title": "Tiger Woods PGA Tour 09",
+  "releases": [
+    {
+      "id": "RVR-0040495",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 09 (Europe, Australia)",
+          "serial": "SLES-55218",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 09 (USA)",
+          "serial": "SLUS-21772",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

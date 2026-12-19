@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003467",
+  "title": "Madou Senki - Deep Dungeon",
+  "year": 1986,
+  "developer": "Hummingbird Soft",
+  "releases": [
+    {
+      "id": "RVR-0003475",
+      "system": "fds",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Madou Senki - Deep Dungeon (Japan)",
+          "hash": "d8927b0fceef207487b6f4ddb9d87eab",
+          "serial": "DPD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madou Senki - Deep Dungeon (Japan) (Rev 1)",
+          "hash": "88d9ab9ed750e198c6d0696a5ddb1f1d",
+          "serial": "DPD",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

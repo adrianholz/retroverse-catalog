@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005219",
+  "title": "Speedy Gonzales - Los Gatos Bandidos",
+  "year": 1995,
+  "developer": "Sunsoft",
+  "releases": [
+    {
+      "id": "RVR-0005258",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Speedy Gonzales - Los Gatos Bandidos (USA)",
+          "hash": "b96f969d7a5be96151331f04d7cb36d2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Speedy Gonzales - Los Gatos Bandidos (USA) (Rev 1)",
+          "hash": "a8c26fa9951d764d958fcb1beebe5089",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

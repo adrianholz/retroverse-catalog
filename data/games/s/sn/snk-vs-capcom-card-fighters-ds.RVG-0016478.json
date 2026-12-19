@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0016478",
+  "title": "SNK vs. Capcom - Card Fighters DS",
+  "releases": [
+    {
+      "id": "RVR-0016728",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "SNK vs. Capcom - Card Fighters DS (Europe) (En,Fr,De,Es,It)",
+          "serial": "AVSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SNK vs. Capcom - Card Fighters DS (Japan)",
+          "serial": "AVSJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SNK vs. Capcom - Card Fighters DS (USA)",
+          "serial": "AVSE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SNK vs. Capcom - Card Fighters DS (USA) (Rev 1)",
+          "serial": "AVSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

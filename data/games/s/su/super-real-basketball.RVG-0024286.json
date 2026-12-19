@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024286",
+  "title": "Super Real Basketball",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0024891",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Super Real Basketball (Europe)",
+          "hash": "877df60e0d09958b2e3e28df9773e8af",
+          "serial": "MK-1201-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Real Basketball (Japan, Korea) (En)",
+          "hash": "50576153aa8102d02b122210ffaff07f",
+          "serial": "G-4021-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

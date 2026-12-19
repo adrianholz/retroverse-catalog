@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024387",
+  "title": "Vermilion",
+  "year": 1989,
+  "releases": [
+    {
+      "id": "RVR-0025018",
+      "system": "megadrive",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Vermilion (Japan)",
+          "hash": "5def9f18e261692490fd53c1adafcc91",
+          "serial": "00005502-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vermilion (Japan) (Mega Drive Mini)",
+          "hash": "873e78eccbc92ea9844f7ea0388cd3e4",
+          "serial": "00005502-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

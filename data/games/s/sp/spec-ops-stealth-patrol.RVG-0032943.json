@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032943",
+  "title": "Spec Ops - Stealth Patrol",
+  "releases": [
+    {
+      "id": "RVR-0033607",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Spec Ops - Stealth Patrol (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-00844",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spec Ops - Stealth Patrol (USA)",
+          "serial": "SLUS-01131",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

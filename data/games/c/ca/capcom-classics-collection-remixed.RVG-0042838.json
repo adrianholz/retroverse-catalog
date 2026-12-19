@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0042838",
+  "title": "Capcom Classics Collection Remixed",
+  "year": 2006,
+  "releases": [
+    {
+      "id": "RVR-0043502",
+      "system": "psp",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Capcom Classics Collection Remixed (Asia)",
+          "serial": "UCAS-40199, ULAS-42053",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Capcom Classics Collection Remixed (Europe)",
+          "serial": "ULES-00347",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Capcom Classics Collection Remixed (USA)",
+          "serial": "ULUS-10097",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

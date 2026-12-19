@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0000970",
+  "title": "Mega Man",
+  "year": 1987,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0000970",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Mega Man (Europe)",
+          "hash": "e1542de8784b93492fd7686f56f30376",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man (USA)",
+          "hash": "4de82cfceadbf1a5e693b669b1221107",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man (USA) (Capcom Town)",
+          "hash": "8f9cd74bf09c8d82fa94eaea53f4993c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man (USA) (Virtual Console)",
+          "hash": "4ab808b69f5f8e728348e782e1244b55",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man (World) (Evercade)",
+          "hash": "fd6e54ae129ead21b28b252d432eda2b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man (World) (Mega Man Legacy Collection)",
+          "hash": "f26a4de87f10552fde0ab93c3069d24c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

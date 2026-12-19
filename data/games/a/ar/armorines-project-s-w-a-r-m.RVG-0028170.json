@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028170",
+  "title": "Armorines - Project S.W.A.R.M.",
+  "releases": [
+    {
+      "id": "RVR-0028834",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Armorines - Project S.W.A.R.M. (Europe) (En,Fr,Es,It)",
+          "serial": "SLES-02617",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armorines - Project S.W.A.R.M. (Germany)",
+          "serial": "SLES-02726",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armorines - Project S.W.A.R.M. (Japan)",
+          "serial": "SLPM-86502",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armorines - Project S.W.A.R.M. (USA)",
+          "serial": "SLUS-01022",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

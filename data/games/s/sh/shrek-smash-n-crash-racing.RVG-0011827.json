@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011827",
+  "title": "Shrek - Smash n' Crash Racing",
+  "year": 2006,
+  "developer": "Torus Games",
+  "releases": [
+    {
+      "id": "RVR-0012075",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Shrek - Smash n' Crash Racing (Europe) (En,Fr,De,Es,It)",
+          "hash": "b7bd37b2b39b8aaad6f297423db2d2a2",
+          "serial": "B4IP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shrek - Smash n' Crash Racing (USA)",
+          "hash": "b13292b1d67976f9abf8a318743e88d5",
+          "serial": "B4IE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

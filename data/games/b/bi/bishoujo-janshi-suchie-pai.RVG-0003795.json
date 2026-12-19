@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003795",
+  "title": "Bishoujo Janshi Suchie-Pai",
+  "year": 1993,
+  "developer": "Jaleco",
+  "releases": [
+    {
+      "id": "RVR-0003812",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Bishoujo Janshi Suchie-Pai (Japan)",
+          "hash": "d54e6670c2b1db0016f4577afda8f5b9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bishoujo Janshi Suchie-Pai (Japan) (Rev 1)",
+          "hash": "ef9b2dd5575383c999c240e17b484561",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

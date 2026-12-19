@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0000426",
+  "title": "DuckTales",
+  "year": 1989,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0000426",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "DuckTales (Europe)",
+          "hash": "9b2ced323c57547145f516c66850d8d1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DuckTales (USA)",
+          "hash": "b480855fff883b20ba403a2009a7f13c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DuckTales (World) (The Disney Afternoon Collection)",
+          "hash": "1f295e4f228663234441b14f01a7eeb1",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007180",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "DuckTales (Europe)",
+          "hash": "ca7a62e5e14aafd813bc806d0cf54117",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DuckTales (Japan)",
+          "hash": "9057925ed2531251d494f76d3b8bb471",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DuckTales (USA)",
+          "hash": "785441d3d75913393807b10b3194dc48",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

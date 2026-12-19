@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010383",
+  "title": "Baldur's Gate - Dark Alliance",
+  "year": 2003,
+  "developer": "Magic Pockets",
+  "releases": [
+    {
+      "id": "RVR-0010606",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Baldur's Gate - Dark Alliance (Europe) (En,Fr,De,Es,It)",
+          "hash": "b8151c67817f126b56eca07c0b6aec11",
+          "serial": "BGDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baldur's Gate - Dark Alliance (USA)",
+          "hash": "13fd90ae7070ba25c2ce4223b8f51a1e",
+          "serial": "BGDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

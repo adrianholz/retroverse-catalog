@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027751",
+  "title": "Tee Off",
+  "releases": [
+    {
+      "id": "RVR-0028415",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Tee Off (Europe)",
+          "serial": "T-8108D-05, T-8108D-18, T-8108D-59",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tee Off (USA)",
+          "serial": "T-8108N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

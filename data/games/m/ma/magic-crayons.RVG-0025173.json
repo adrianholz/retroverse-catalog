@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0025173",
+  "title": "Magic Crayons",
+  "releases": [
+    {
+      "id": "RVR-0025837",
+      "system": "pico",
+      "versions": [
+        {
+          "name": "Magic Crayons (USA)",
+          "hash": "fb8b1cc2f2fbb7554e341af5f768b114",
+          "serial": "MK-49026-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magic Crayons (United Kingdom, Sweden) (En)",
+          "hash": "78dcd821661d08ec4eb9ead7183c461a",
+          "serial": "MK-49026-05",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

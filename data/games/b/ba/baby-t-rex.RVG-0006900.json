@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0006900",
+  "title": "Baby T-Rex",
+  "developer": "Beam Software",
+  "releases": [
+    {
+      "id": "RVR-0006957",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Baby T-Rex (Europe)",
+          "hash": "b9df0bb1f84333a1e5ab4af563525cdc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baby T-Rex (World) (ModRetro Chromatic)",
+          "hash": "238adf39ca47985c51263a926347e058",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baby T-Rex (World) (v1.1) (ModRetro Chromatic)",
+          "hash": "6659211f9c05fefa30ff923ccac49069",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

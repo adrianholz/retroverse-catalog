@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007728",
+  "title": "Riddick Bowe Boxing",
+  "year": 1994,
+  "developer": "Equilibrium",
+  "releases": [
+    {
+      "id": "RVR-0007890",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Riddick Bowe Boxing (Europe)",
+          "hash": "7fc2dadd7ae98064febaa30a0d35112f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Riddick Bowe Boxing (USA)",
+          "hash": "f72ba137f679bde064e2e4e644c69b22",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034438",
+  "title": "Baroque",
+  "releases": [
+    {
+      "id": "RVR-0035102",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Baroque (Europe)",
+          "serial": "SLES-55216",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baroque (Japan)",
+          "serial": "SLPM-66747",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baroque (USA)",
+          "serial": "SLUS-21714",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

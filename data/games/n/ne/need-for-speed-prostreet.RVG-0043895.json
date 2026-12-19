@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0043895",
+  "title": "Need for Speed - ProStreet",
+  "year": 2008,
+  "releases": [
+    {
+      "id": "RVR-0044559",
+      "system": "psp",
+      "year": 2008,
+      "versions": [
+        {
+          "name": "Need for Speed - ProStreet (Asia)",
+          "serial": "ULAS-42129",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (Europe)",
+          "serial": "ULES-01019",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "ULES-01020",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (Japan)",
+          "serial": "ULJM-05308, ULJM-05443",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (USA)",
+          "serial": "ULUS-10331",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

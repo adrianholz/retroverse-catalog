@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0005313",
+  "title": "Super Castlevania IV",
+  "year": 1991,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0005352",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Super Castlevania IV (Europe)",
+          "hash": "01f888e1d1ade840944fffd223e1f013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Castlevania IV (Europe) (Virtual Console)",
+          "hash": "950509f057d5d1cd067ff5b8827ceab7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Castlevania IV (USA)",
+          "hash": "094f035993e9724647b61ddcba1e9a7a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Castlevania IV (USA) (Castlevania Anniversary Collection)",
+          "hash": "d4fcb5e9baa54b1de17bc26129099df3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Castlevania IV (USA) (Virtual Console)",
+          "hash": "85249be926946974bd22ffe39d373bd9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

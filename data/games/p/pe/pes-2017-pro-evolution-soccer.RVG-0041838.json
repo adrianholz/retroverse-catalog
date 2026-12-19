@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041838",
+  "title": "PES 2017 - Pro Evolution Soccer",
+  "releases": [
+    {
+      "id": "RVR-0042502",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "PES 2017 - Pro Evolution Soccer (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Ru,El,Tr)",
+          "serial": "BLES-02237",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2017 - Pro Evolution Soccer (UAE) (En,Ar)",
+          "serial": "BLES-02238",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2017 - Pro Evolution Soccer (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31598",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

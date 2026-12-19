@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0013779",
+  "title": "Emily the Strange - Strangerous",
+  "releases": [
+    {
+      "id": "RVR-0014029",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Emily the Strange - Strangerous (Europe) (En,De) (VESP) (NDSi Enhanced)",
+          "serial": "VESP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Emily the Strange - Strangerous (Europe) (En,Fr) (VESV) (NDSi Enhanced)",
+          "serial": "VESV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Emily the Strange - Strangerous (Europe) (En,Fr) (VESX) (NDSi Enhanced)",
+          "serial": "VESX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Emily the Strange - Strangerous (USA) (NDSi Enhanced)",
+          "serial": "VESE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

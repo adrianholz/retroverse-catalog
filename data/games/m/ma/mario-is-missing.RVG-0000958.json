@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000958",
+  "title": "Mario is Missing!",
+  "year": 1993,
+  "developer": "Radical Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0000958",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Mario is Missing! (Europe)",
+          "hash": "02700d099d7ad85bb9d7a6898450da42",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario is Missing! (USA)",
+          "hash": "a6a1bf2399b9225acdcb4b7690994bcd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

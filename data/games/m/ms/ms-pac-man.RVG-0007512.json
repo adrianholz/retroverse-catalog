@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007512",
+  "title": "Ms. Pac-Man",
+  "year": 1993,
+  "developer": "Midway",
+  "releases": [
+    {
+      "id": "RVR-0007648",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Ms. Pac-Man (Europe)",
+          "hash": "5cfa323ad8d8e4a6d50022d5c64b46fd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ms. Pac-Man (USA)",
+          "hash": "ffa8642a18781fbe79df436a761a9775",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

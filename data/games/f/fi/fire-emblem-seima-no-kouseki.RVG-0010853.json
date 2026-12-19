@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010853",
+  "title": "Fire Emblem - Seima no Kouseki",
+  "year": 2004,
+  "developer": "Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0011086",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Fire Emblem - Seima no Kouseki (Japan)",
+          "hash": "607e314dbe861a2dbe444052ba32c4b5",
+          "serial": "BE8J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fire Emblem - Seima no Kouseki (Japan) (Virtual Console)",
+          "hash": "38ad394329f52e5d58297b7249e732fe",
+          "serial": "BE8J",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

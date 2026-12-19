@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0000380",
+  "title": "Double Dragon II - The Revenge",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0000380",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Double Dragon II - The Revenge (Europe)",
+          "hash": "7e994118c35b576410bf8da7ae3ebdd8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Double Dragon II - The Revenge (Japan)",
+          "hash": "eee2f54ddf66907ce9cc366f125a74c3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Double Dragon II - The Revenge (USA)",
+          "hash": "b7876cfd30d1830a397834d256f5efab",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Double Dragon II - The Revenge (USA) (Rev 1)",
+          "hash": "b2f092f2cbb17456109a4df0468fcdd5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Double Dragon II - The Revenge (World) (Evercade)",
+          "hash": "ff86b6529a76b49d2cb3efd9f079fde7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

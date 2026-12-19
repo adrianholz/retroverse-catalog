@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015150",
+  "title": "MapleStory DS",
+  "releases": [
+    {
+      "id": "RVR-0015400",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "MapleStory DS (Japan)",
+          "serial": "YMPJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MapleStory DS (Korea)",
+          "serial": "YMPK",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

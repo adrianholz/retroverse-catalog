@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0013873",
+  "title": "Final Fantasy IV",
+  "developer": "Matrix Software / Square Enix",
+  "releases": [
+    {
+      "id": "RVR-0014123",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Final Fantasy IV (Europe) (En,Fr,De,Es,It)",
+          "serial": "YF4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy IV (Japan)",
+          "serial": "YF4J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy IV (USA) (En,Fr,Es)",
+          "serial": "YF4E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy IV (USA) (Video)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

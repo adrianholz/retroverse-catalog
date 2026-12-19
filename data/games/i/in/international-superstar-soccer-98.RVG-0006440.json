@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006440",
+  "title": "International Superstar Soccer '98",
+  "year": 1998,
+  "developer": "Konami Computer Entertainment Osaka",
+  "releases": [
+    {
+      "id": "RVR-0006486",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "International Superstar Soccer '98 (Europe)",
+          "hash": "34489365b550f32c97337d86d52d8c84",
+          "serial": "NWSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "International Superstar Soccer '98 (USA)",
+          "hash": "7dcc05b98e2fa690b478808ebbad5d1a",
+          "serial": "NWSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041973",
+  "title": "Resident Evil 6",
+  "releases": [
+    {
+      "id": "RVR-0042637",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Resident Evil 6 (Europe, Australia) (En,Fr,De,Es,It,Pt,Pl,Ru)",
+          "serial": "BLES-01465",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 6 (Germany) (En,Fr,De,Es,It,Pt,Pl,Ru)",
+          "serial": "BLES-01683",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 6 (USA, Asia) (En,Fr,De,Es,It,Pt,Pl,Ru)",
+          "serial": "BLAS-50485, BLKS-20391, BLUS-30855, BLUS-30855GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0042169",
+  "title": "SingStar",
+  "releases": [
+    {
+      "id": "RVR-0042833",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "SingStar (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "BCES-00011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar (France) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "BCES-00031",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar (Germany) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "BCES-00030/GER",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar (Norway) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "BCES-00051",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar (Spain) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "BCES-00032",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar (USA) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "BCUS-98151, BCUS-98161",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

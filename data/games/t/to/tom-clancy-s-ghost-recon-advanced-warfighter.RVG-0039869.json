@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039869",
+  "title": "Tom Clancy's Ghost Recon - Advanced Warfighter",
+  "releases": [
+    {
+      "id": "RVR-0040533",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tom Clancy's Ghost Recon - Advanced Warfighter (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53763",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon - Advanced Warfighter (Japan)",
+          "serial": "SLPM-66808",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon - Advanced Warfighter (Korea)",
+          "serial": "SLKA-25344",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon - Advanced Warfighter (USA)",
+          "serial": "SLUS-21422",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

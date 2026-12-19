@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012116",
+  "title": "Uno - Free Fall",
+  "year": 2007,
+  "developer": "Black Lantern Studios",
+  "releases": [
+    {
+      "id": "RVR-0012366",
+      "system": "gba",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "Uno - Free Fall (Europe) (En,Fr,De,Es,It)",
+          "hash": "214b56eca30b048860579598e935c06a",
+          "serial": "BUIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Uno - Free Fall (USA)",
+          "hash": "6ea2c5e69ef027c80c54a6b231706fab",
+          "serial": "BUIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

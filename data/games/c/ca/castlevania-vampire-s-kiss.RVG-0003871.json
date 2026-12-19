@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003871",
+  "title": "Castlevania - Vampire's Kiss",
+  "year": 1996,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0003890",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Castlevania - Vampire's Kiss (Europe)",
+          "hash": "a62d08afd924004f11341f06a80d5f4a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania - Vampire's Kiss (Europe) (Castlevania Advance Collection)",
+          "hash": "d4110cb12d297fba1eed539797978405",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

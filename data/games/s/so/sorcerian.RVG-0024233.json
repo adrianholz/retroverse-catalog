@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024233",
+  "title": "Sorcerian",
+  "year": 1990,
+  "developer": "Nihon Falcom",
+  "releases": [
+    {
+      "id": "RVR-0024828",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Sorcerian (Japan)",
+          "hash": "7bfc9a076f70ab4e3ca46f7af14376da",
+          "serial": "00054504-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sorcerian (Japan) (Rev 1) (Virtual Console)",
+          "hash": "363b4eb3952fdfad444419f7d4b4a1f5",
+          "serial": "00054504-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

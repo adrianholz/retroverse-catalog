@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037611",
+  "title": "NeoGeo Battle Coliseum",
+  "releases": [
+    {
+      "id": "RVR-0038275",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "NeoGeo Battle Coliseum (Europe, Australia)",
+          "serial": "SLES-54395",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NeoGeo Battle Coliseum (Japan)",
+          "serial": "SLPS-25737",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NeoGeo Battle Coliseum (USA)",
+          "serial": "SLUS-21708",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

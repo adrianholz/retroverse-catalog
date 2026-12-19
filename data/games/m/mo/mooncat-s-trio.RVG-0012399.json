@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0012399",
+  "title": "Mooncat's Trio",
+  "releases": [
+    {
+      "id": "RVR-0012649",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Mooncat's Trio (World) (Aftermarket) (Unl)",
+          "hash": "c3d670914b052c6e7fafc5649b725afd",
+          "serial": "MCAT",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mooncat's Trio (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "acf293978ed129b02591bbcbf3fc0f07",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mooncat's Trio (World) (v1.2) (Aftermarket) (Unl)",
+          "hash": "52591860ccfefcbfa46f152417d9c004",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

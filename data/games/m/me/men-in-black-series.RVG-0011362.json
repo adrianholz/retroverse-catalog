@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011362",
+  "title": "Men in Black - The Series",
+  "year": 2002,
+  "developer": "David A. Palmer Productions",
+  "releases": [
+    {
+      "id": "RVR-0011601",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Men in Black - The Series (Europe)",
+          "hash": "59a449254974f537c73fb10ed5246cfa",
+          "serial": "AMIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Men in Black - The Series (USA)",
+          "hash": "7a7d4faca339a80bf99e96df67c9ff24",
+          "serial": "AMIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

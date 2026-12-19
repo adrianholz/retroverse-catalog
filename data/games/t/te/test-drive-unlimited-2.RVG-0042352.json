@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042352",
+  "title": "Test Drive Unlimited 2",
+  "releases": [
+    {
+      "id": "RVR-0043016",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Test Drive Unlimited 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00884",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Test Drive Unlimited 2 (Japan)",
+          "serial": "BLJM-60460",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Test Drive Unlimited 2 (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30527",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0038634",
+  "title": "SOCOM II - U.S. Navy SEALs",
+  "releases": [
+    {
+      "id": "RVR-0039298",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "SOCOM II - U.S. Navy SEALs (Australia) (En,Fr,De,Es,It)",
+          "serial": "SCES-52306",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SOCOM II - U.S. Navy SEALs (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-51904",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SOCOM II - U.S. Navy SEALs (Japan)",
+          "serial": "SCPS-15065",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SOCOM II - U.S. Navy SEALs (Korea) (v1.01)",
+          "serial": "SCKA-20020",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SOCOM II - U.S. Navy SEALs (Korea) (v2.00)",
+          "serial": "SCKA-20053",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SOCOM II - U.S. Navy SEALs (USA)",
+          "serial": "SCUS-97275, SCUS-97275GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

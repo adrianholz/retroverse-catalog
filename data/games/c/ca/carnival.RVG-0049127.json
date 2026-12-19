@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0049127",
+  "title": "Carnival",
+  "developer": "Sega",
+  "releases": [
+    {
+      "id": "RVR-0049823",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Carnival (Europe)",
+          "hash": "de29e46dbea003c3c09c892d668b9413",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Carnival (USA)",
+          "hash": "028024fb8e5e5f18ea586652f9799c96",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053153",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Carnival (USA, Europe)",
+          "hash": "f44e87fd71785824ac2ffb9927337886",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053316",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Carnival (USA, Europe)",
+          "hash": "28ef20b81fd9eac68a19fbfcae5dab9a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

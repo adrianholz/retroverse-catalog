@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003680",
+  "title": "Air Cavalry",
+  "year": 1995,
+  "developer": "Synergistic Software",
+  "releases": [
+    {
+      "id": "RVR-0003692",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Air Cavalry (Europe)",
+          "hash": "444a1ca2373fd295248c18b42e2e3079",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Air Cavalry (USA)",
+          "hash": "b8fa02456b70f529afa265b2ba3d189f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039810",
+  "title": "This Is Football 2004",
+  "releases": [
+    {
+      "id": "RVR-0040474",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "This Is Football 2004 (Belgium) (Fr,Nl)",
+          "serial": "SCES-51610",
+          "source": "libretro-database"
+        },
+        {
+          "name": "This Is Football 2004 (Europe) (En,Es,Pt,Ar)",
+          "serial": "SCES-51613/ENG",
+          "source": "libretro-database"
+        },
+        {
+          "name": "This Is Football 2004 (Europe) (En,No)",
+          "serial": "SCES-51612",
+          "source": "libretro-database"
+        },
+        {
+          "name": "This Is Football 2004 (Europe) (Fr,De,It,Nl)",
+          "serial": "SCES-51611",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

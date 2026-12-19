@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0005901",
+  "title": "Mega Man",
+  "releases": [
+    {
+      "id": "RVR-0005947",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Mega Man (World) (REV-B) (NES Conversion) (Aftermarket) (Unl)",
+          "hash": "91d048159ad11bb3ee06bc090a6bdb06",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man (World) (REV-D) (NES Conversion) (Aftermarket) (Unl)",
+          "hash": "2f4aaa8ab4b302a0bdfad80d43ce4aa7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man (World) (REV-E) (NES Conversion) (Aftermarket) (Unl)",
+          "hash": "9cffe28de58ab928dff2f287d253014e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

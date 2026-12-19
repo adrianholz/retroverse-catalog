@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040187",
+  "title": "WinBack 2 - Project Poseidon",
+  "releases": [
+    {
+      "id": "RVR-0040851",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "WinBack 2 - Project Poseidon (Japan)",
+          "serial": "SLPM-55113, SLPM-66431",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WinBack 2 - Project Poseidon (Korea)",
+          "serial": "SLKA-25380",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WinBack 2 - Project Poseidon (USA)",
+          "serial": "SLUS-20947",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

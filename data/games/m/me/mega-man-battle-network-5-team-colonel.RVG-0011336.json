@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0011336",
+  "title": "Mega Man - Battle Network 5 - Team Colonel",
+  "year": 2005,
+  "developer": "Capcom Production Studio 2",
+  "releases": [
+    {
+      "id": "RVR-0011575",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Mega Man - Battle Network 5 - Team Colonel (USA)",
+          "hash": "68d79f7c8f41f7c8009f3b85119cb1c6",
+          "serial": "BRKE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man - Battle Network 5 - Team Colonel (USA) (Virtual Console)",
+          "hash": "759281beed4bfa975262fd49028efebb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

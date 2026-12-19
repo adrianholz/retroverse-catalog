@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043605",
+  "title": "Lara Croft Tomb Raider - Legend",
+  "releases": [
+    {
+      "id": "RVR-0044269",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Lara Croft Tomb Raider - Legend (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00283",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lara Croft Tomb Raider - Legend (Japan) (En,Ja)",
+          "serial": "ULJM-05180",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lara Croft Tomb Raider - Legend (USA) (En,Fr,De,Es,It)",
+          "serial": "ULUS-10110",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

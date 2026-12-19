@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013366",
+  "title": "Crazy Machines",
+  "releases": [
+    {
+      "id": "RVR-0013616",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Crazy Machines (Europe) (En,De)",
+          "serial": "CRZX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crazy Machines (Europe) (En,Fr,De,Es,It)",
+          "serial": "CRZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crazy Machines (USA)",
+          "serial": "CRZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

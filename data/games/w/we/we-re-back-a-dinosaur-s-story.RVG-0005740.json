@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005740",
+  "title": "We're Back! - A Dinosaur's Story",
+  "year": 1993,
+  "developer": "Visual Concepts",
+  "releases": [
+    {
+      "id": "RVR-0005783",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "We're Back! - A Dinosaur's Story (Europe)",
+          "hash": "923e065eee6bec22f923f9d524ff9894",
+          "source": "libretro-database"
+        },
+        {
+          "name": "We're Back! - A Dinosaur's Story (USA)",
+          "hash": "8a693a871eb6034c00a4dbf752d55289",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

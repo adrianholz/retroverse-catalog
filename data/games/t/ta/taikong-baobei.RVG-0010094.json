@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0010094",
+  "title": "Taikong Baobei",
+  "releases": [
+    {
+      "id": "RVR-0010316",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Taikong Baobei (Taiwan) (Li Cheng) (Unl)",
+          "hash": "b3e63b970dd30375664a119fa80e9382",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Taikong Baobei (Taiwan) (Sintax) (Unl)",
+          "hash": "8190d7454206e1b8966c9b074eabc359",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

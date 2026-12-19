@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0000027",
+  "title": "Advanced Dungeons & Dragons - Heroes of the Lance",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0000027",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Advanced Dungeons & Dragons - Heroes of the Lance (Japan)",
+          "hash": "6922d92ce10967a8703c1c6e40719c19",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Advanced Dungeons & Dragons - Heroes of the Lance (USA)",
+          "hash": "4f46d1de7d0afba7c04361e499748382",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

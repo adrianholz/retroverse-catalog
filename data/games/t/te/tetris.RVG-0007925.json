@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0007925",
+  "title": "Tetris",
+  "year": 1989,
+  "releases": [
+    {
+      "id": "RVR-0008103",
+      "system": "gb",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Tetris (Japan) (En)",
+          "hash": "084f1e457749cdec86183189bd88ce69",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris (World) (Rev 1)",
+          "hash": "982ed5d2b12a0377eb14bcdc4123744e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

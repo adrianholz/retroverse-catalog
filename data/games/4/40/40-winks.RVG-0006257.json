@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0006257",
+  "title": "40 Winks",
+  "year": 1999,
+  "developer": "Eurocom Entertainment Software",
+  "releases": [
+    {
+      "id": "RVR-0006303",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "40 Winks (Europe) (En,Es,It) (Proto) (1999-10-07)",
+          "hash": "0a5acfea0c7cf68ae25202040d5ad1eb",
+          "serial": "N4WX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "40 Winks (Europe) (En,Fr,Es) (Piko Interactive)",
+          "hash": "b470b6bb0c0be834ff357eb2d6ae9724",
+          "serial": "N4WZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "40 Winks (USA) (Piko Interactive)",
+          "hash": "b88c172ed14f4acb43c4a352d71cc640",
+          "serial": "N4WE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "40 Winks (USA) (Proto) (2000-01-10)",
+          "hash": "8c3e4fe5f6b2d37c66a71097e8b1c72a",
+          "serial": "N4WZ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

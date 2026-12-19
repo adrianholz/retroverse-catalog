@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0031347",
+  "title": "NBA Live 98",
+  "releases": [
+    {
+      "id": "RVR-0032011",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NBA Live 98 (Europe) (En,Es,It)",
+          "serial": "SLES-00906",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 98 (France)",
+          "serial": "SLES-00951",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 98 (Germany)",
+          "serial": "SLES-00952",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 98 (Japan)",
+          "serial": "SLPS-01296",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 98 (USA)",
+          "serial": "SLUS-00523",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

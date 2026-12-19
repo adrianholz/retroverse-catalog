@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029775",
+  "title": "Final Fantasy Tactics",
+  "releases": [
+    {
+      "id": "RVR-0030439",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Final Fantasy Tactics (Japan)",
+          "serial": "SLPS-00770",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy Tactics (Japan) (Rev 1)",
+          "serial": "SLPM-87392, SLPS-00770, SLPS-02768, SLPS-91435",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy Tactics (USA)",
+          "serial": "SCUS-94221",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

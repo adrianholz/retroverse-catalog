@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0029681",
+  "title": "FIFA Football 2005",
+  "releases": [
+    {
+      "id": "RVR-0030345",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "FIFA Football 2005 (Europe) (En,Nl)",
+          "serial": "SLES-04165",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Football 2005 (France)",
+          "serial": "SLES-04166",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Football 2005 (Germany)",
+          "serial": "SLES-04168/GER",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Football 2005 (Italy)",
+          "serial": "SLES-04167",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Football 2005 (Spain)",
+          "serial": "SLES-04169",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

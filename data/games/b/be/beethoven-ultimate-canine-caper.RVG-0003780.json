@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003780",
+  "title": "Beethoven - The Ultimate Canine Caper!",
+  "year": 1993,
+  "developer": "Riedel Software Productions",
+  "releases": [
+    {
+      "id": "RVR-0003797",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Beethoven - The Ultimate Canine Caper! (Europe)",
+          "hash": "76fa6fdc5d0e0a52839d8548301644f1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beethoven - The Ultimate Canine Caper! (USA)",
+          "hash": "4adfa292778a82285d80554ea6ed3497",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

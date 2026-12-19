@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046668",
+  "title": "DreamWorks Shrek the Third",
+  "releases": [
+    {
+      "id": "RVR-0047332",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "DreamWorks Shrek the Third (Europe) (De,Es)",
+          "serial": "AV-2024",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Shrek the Third (Europe) (Fr,Nl)",
+          "serial": "AV-2024",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Shrek the Third (USA)",
+          "serial": "AV-2024",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

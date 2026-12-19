@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0031405",
+  "title": "NHL 97",
+  "releases": [
+    {
+      "id": "RVR-0032069",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NHL 97 (Europe)",
+          "serial": "SLES-00492",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 97 (Germany)",
+          "serial": "SLES-00533",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 97 (Japan)",
+          "serial": "SLPS-00861",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 97 (USA)",
+          "serial": "SLUS-00030",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

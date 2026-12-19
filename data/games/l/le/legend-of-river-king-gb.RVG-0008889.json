@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008889",
+  "title": "Legend of the River King GB",
+  "year": 2000,
+  "developer": "Victor Interactive",
+  "releases": [
+    {
+      "id": "RVR-0009099",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Legend of the River King GB (Europe) (SGB Enhanced) (GB Compatible)",
+          "hash": "cb5fe636114fcb0925d08ceced82dc23",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of the River King GB (Germany) (SGB Enhanced) (GB Compatible)",
+          "hash": "c74c40b7da1a54568f4d5ccd3eb56090",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

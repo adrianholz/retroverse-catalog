@@ -1,0 +1,43 @@
+{
+  "id": "RVG-0004980",
+  "title": "Putty Squad",
+  "year": 1994,
+  "developer": "System 3 Software",
+  "releases": [
+    {
+      "id": "RVR-0005014",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Putty Squad (Europe)",
+          "hash": "27a26ed8b125a68508af6549be26cd0e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Putty Squad (USA) (Proto)",
+          "hash": "a10ba42b909fe0cd46d5606f3538e310",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024682",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Putty Squad (Europe) (Proto 1)",
+          "hash": "082d5f9a2a721fd7e58dd9643dececbb",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Putty Squad (Europe) (Proto 2)",
+          "hash": "59ba4979fa766ed6a765c7064c6265dd",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

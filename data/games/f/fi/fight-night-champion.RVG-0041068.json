@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041068",
+  "title": "Fight Night Champion",
+  "releases": [
+    {
+      "id": "RVR-0041732",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Fight Night Champion (Europe) (En,Fr,De)",
+          "serial": "BLES-01039",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fight Night Champion (Japan)",
+          "serial": "BLJM-60445",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fight Night Champion (USA) (En,Fr)",
+          "serial": "BLUS-30608, BLUS-30608GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0024081",
+  "title": "Phantasy Star III - Generations of Doom",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0024644",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Phantasy Star III - Generations of Doom (Brazil)",
+          "hash": "43b322e74938969b6736c620f9fa6fc3",
+          "serial": "MK-1303-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star III - Generations of Doom (USA, Europe) (SEGA Classic Collection)",
+          "hash": "ea7f5732cc220f46960aa2b0f691aa4e",
+          "serial": "1303-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star III - Generations of Doom (USA, Europe, Korea) (En)",
+          "hash": "82c7bc027685cc8fc6c9e077beb1a75a",
+          "serial": "1303-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

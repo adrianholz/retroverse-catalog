@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011011",
+  "title": "High Heat Major League Baseball 2003",
+  "year": 2002,
+  "developer": "Möbius Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0011247",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "High Heat Major League Baseball 2003 (Japan) (En)",
+          "hash": "b433dca158d3bc3d73cb0ba6e831b258",
+          "serial": "AHXJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "High Heat Major League Baseball 2003 (USA)",
+          "hash": "22d31d959de4e87160ba308c95386799",
+          "serial": "AHHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

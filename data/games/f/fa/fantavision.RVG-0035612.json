@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035612",
+  "title": "Fantavision",
+  "releases": [
+    {
+      "id": "RVR-0036276",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Fantavision (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-50002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantavision (Japan)",
+          "serial": "SCPS-11002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantavision (Japan) (Taikenban)",
+          "serial": "PAPX-90201, PCPX-96302",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantavision (USA)",
+          "serial": "SCUS-97105",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

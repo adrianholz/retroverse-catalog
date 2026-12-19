@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006698",
+  "title": "Tom and Jerry in Fists of Furry",
+  "year": 2000,
+  "developer": "VIS Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0006745",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Tom and Jerry in Fists of Furry (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "46be5d00682fcc1f7fc0fba507e8e5c1",
+          "serial": "NTJP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom and Jerry in Fists of Furry (USA)",
+          "hash": "a63a9af85be8bb47c1741b8a37115354",
+          "serial": "NTJE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

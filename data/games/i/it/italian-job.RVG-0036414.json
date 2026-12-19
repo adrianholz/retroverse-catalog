@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036414",
+  "title": "The Italian Job",
+  "releases": [
+    {
+      "id": "RVR-0037078",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Italian Job, The (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51761",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Italian Job, The (USA)",
+          "serial": "SLUS-20784",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002048",
+  "title": "Chocoblip",
+  "releases": [
+    {
+      "id": "RVR-0002048",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Chocoblip (World) (Demo 1) (NESDev 2020-21) (Aftermarket) (Unl)",
+          "hash": "2eb016c4112245f208c761050e2c4cee",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chocoblip (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "3a3dc6dc3db50c5cf76b0a372b666e9a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

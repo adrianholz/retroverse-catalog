@@ -1,0 +1,54 @@
+{
+  "id": "RVG-0003676",
+  "title": "Aero the Acro-Bat 2",
+  "year": 1994,
+  "developer": "Iguana Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0003688",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Aero the Acro-Bat 2 (Europe)",
+          "hash": "8cdae9f521e26ebecdff4148ad3d0c88",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aero the Acro-Bat 2 (Japan) (Switch)",
+          "hash": "d84c5c88f49dabf80a871414416d1dae",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aero the Acro-Bat 2 (USA)",
+          "hash": "85b449f98af752e3255a256b6a89bb16",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aero the Acro-Bat 2 (USA) (Switch)",
+          "hash": "99fb6203d5d8843a8d5f9614cb8ff82c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023876",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Aero the Acro-Bat 2 (Europe)",
+          "hash": "a5197857252c9c58fea12b36337d5673",
+          "serial": "T-15166-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aero the Acro-Bat 2 (USA)",
+          "hash": "7b8cdc053e9e12168ee8fb1da316a77c",
+          "serial": "T-15166-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

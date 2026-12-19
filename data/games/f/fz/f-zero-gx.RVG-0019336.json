@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019336",
+  "title": "F-Zero GX",
+  "releases": [
+    {
+      "id": "RVR-0019587",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "F-Zero GX (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GFZP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-Zero GX (Japan)",
+          "serial": "DL-DOL-GFZJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-Zero GX (Korea)",
+          "serial": "DL-DOL-GFZE-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-Zero GX (USA)",
+          "serial": "DL-DOL-GFZE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

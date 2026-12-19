@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006725",
+  "title": "V-Rally Edition 99",
+  "year": 1998,
+  "developer": "Eden Studios",
+  "releases": [
+    {
+      "id": "RVR-0006772",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "V-Rally Edition 99 (Europe) (En,Fr,De)",
+          "hash": "dcac12eb5832d4a489188330eb9ec387",
+          "serial": "NVLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "V-Rally Edition 99 (Japan)",
+          "hash": "8541d7a8737be09c52d4ec1274de2a91",
+          "serial": "NVYJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "V-Rally Edition 99 (USA)",
+          "hash": "0c3448a9d85300acb9c5556f27a84b23",
+          "serial": "NVLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

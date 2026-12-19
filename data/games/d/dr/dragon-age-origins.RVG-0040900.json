@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040900",
+  "title": "Dragon Age - Origins",
+  "releases": [
+    {
+      "id": "RVR-0041564",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dragon Age - Origins (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "BLES-00699",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Age - Origins (Japan)",
+          "serial": "BLJS-10103, BLJS-50019",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Age - Origins (UK)",
+          "serial": "BLES-00730",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Age - Origins (USA, Asia) (En,Fr,De,Es,It)",
+          "serial": "BLAS-50150, BLUS-30415",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

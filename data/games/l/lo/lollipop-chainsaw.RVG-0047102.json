@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047102",
+  "title": "Lollipop Chainsaw",
+  "releases": [
+    {
+      "id": "RVR-0047766",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Lollipop Chainsaw (Japan)",
+          "serial": "VW-2000",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lollipop Chainsaw (Japan) (En,Ja) (Premium Edition)",
+          "serial": "VW-2000",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lollipop Chainsaw (USA, Europe) (En,Fr,De,Es,It,Pt,Ru)",
+          "serial": "VW-2000",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

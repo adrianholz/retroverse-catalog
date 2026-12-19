@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014232",
+  "title": "Hidden Mysteries - Titanic",
+  "releases": [
+    {
+      "id": "RVR-0014482",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Hidden Mysteries - Titanic (Europe) (En,Fr,Nl)",
+          "serial": "BTZX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hidden Mysteries - Titanic (Germany)",
+          "serial": "BTZD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hidden Mysteries - Titanic (United Kingdom)",
+          "serial": "BTZP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

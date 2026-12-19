@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0008578",
+  "title": "Densha de Go! 2",
+  "year": 2000,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0008777",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Densha de Go! 2 (Japan)",
+          "hash": "ab58102005b510a2d905ed7de9d6267a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0051311",
+      "system": "wonderswan",
+      "versions": [
+        {
+          "name": "Densha de Go! 2 (Japan)",
+          "hash": "eec79ad5bb634a90b9d020415046e921",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

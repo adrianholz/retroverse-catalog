@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0012196",
+  "title": "Yoshi Sample",
+  "releases": [
+    {
+      "id": "RVR-0012446",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Yoshi Sample (Japan) (En) (SDK 3.0) (Tech Demo)",
+          "hash": "5b60a8135aa25e5f10578ebff120a9d8",
+          "serial": "AGBJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yoshi Sample (Japan) (En) (Tech Demo)",
+          "hash": "d4a4550a42646e58df0445756e004d8e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

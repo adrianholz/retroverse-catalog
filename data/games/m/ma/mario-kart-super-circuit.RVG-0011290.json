@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0011290",
+  "title": "Mario Kart - Super Circuit",
+  "year": 2001,
+  "developer": "Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0011529",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Mario Kart - Super Circuit (Europe)",
+          "hash": "f99fb545ac65126e9956a7718c30d6a3",
+          "serial": "AMKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Kart - Super Circuit (Europe) (Virtual Console)",
+          "hash": "dad3fd70cc43107e381285dcb5313d1b",
+          "serial": "AMKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Kart - Super Circuit (USA)",
+          "hash": "784a036ff1aae709e90167186639b75e",
+          "serial": "AMKE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Kart - Super Circuit (USA) (Proto) (Netcard)",
+          "hash": "d838c57b19062d67a408244b33e1cfa9",
+          "serial": "AMKE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Kart - Super Circuit (USA) (Virtual Console)",
+          "hash": "534033fe98697b1cfb9336d718bc7421",
+          "serial": "AMKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

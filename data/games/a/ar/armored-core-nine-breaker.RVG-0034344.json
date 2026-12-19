@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0034344",
+  "title": "Armored Core - Nine Breaker",
+  "releases": [
+    {
+      "id": "RVR-0035008",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Armored Core - Nine Breaker (Europe)",
+          "serial": "SLES-53819",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core - Nine Breaker (Japan)",
+          "serial": "SLPS-25408",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core - Nine Breaker (Korea)",
+          "serial": "SCKA-20047",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core - Nine Breaker (USA)",
+          "serial": "SLUS-21200",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

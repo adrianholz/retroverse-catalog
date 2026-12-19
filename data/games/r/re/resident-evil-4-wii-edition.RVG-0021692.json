@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021692",
+  "title": "Resident Evil 4 - Wii Edition",
+  "releases": [
+    {
+      "id": "RVR-0021943",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Resident Evil 4 - Wii Edition (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RB4P-AUS, RVL-RB4P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 4 - Wii Edition (Germany) (En,Fr,De,Es,It)",
+          "serial": "RVL-RB4X-EUU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 4 - Wii Edition (USA)",
+          "serial": "RVL-RB4E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0000889",
+  "title": "The Legend of Robin Hood",
+  "releases": [
+    {
+      "id": "RVR-0000889",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Legend of Robin Hood, The (USA) (Proto 1)",
+          "hash": "b4593b9e95484ba5edb956463e9afe53",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Robin Hood, The (USA) (Proto 2)",
+          "hash": "941238f29e46674797ff78f912d401e8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

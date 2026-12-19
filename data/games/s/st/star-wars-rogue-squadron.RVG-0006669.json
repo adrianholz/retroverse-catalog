@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0006669",
+  "title": "Star Wars - Rogue Squadron",
+  "year": 1998,
+  "developer": "Factor 5",
+  "releases": [
+    {
+      "id": "RVR-0006715",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Star Wars - Rogue Squadron (Europe) (En,Fr,De)",
+          "hash": "7f919d2e35cbe561e139ae8fe93aca86",
+          "serial": "NRSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Rogue Squadron (Europe) (En,Fr,De) (Rev 1)",
+          "hash": "a9dd498e6a28f55311ce4ef057e164b8",
+          "serial": "NRSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Rogue Squadron (USA)",
+          "hash": "47cac4e2a6309458342f21a9018ffbf0",
+          "serial": "NRSE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Rogue Squadron (USA) (LodgeNet)",
+          "hash": "9adbbb596860db244490eb77e53a8df6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Rogue Squadron (USA) (Rev 1)",
+          "hash": "2e458d7cc355d7918493b0e0362c9a20",
+          "serial": "NRSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

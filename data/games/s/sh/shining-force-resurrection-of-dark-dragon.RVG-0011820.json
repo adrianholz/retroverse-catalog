@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011820",
+  "title": "Shining Force - Resurrection of the Dark Dragon",
+  "year": 2004,
+  "developer": "Amusement Vision",
+  "releases": [
+    {
+      "id": "RVR-0012068",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Shining Force - Resurrection of the Dark Dragon (Europe) (En,Fr,De,Es,It)",
+          "hash": "17a986af456ed994f556f23c330666a8",
+          "serial": "AF5P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shining Force - Resurrection of the Dark Dragon (USA)",
+          "hash": "6a1b056d8a006e069466c08c69de56c0",
+          "serial": "AF5E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

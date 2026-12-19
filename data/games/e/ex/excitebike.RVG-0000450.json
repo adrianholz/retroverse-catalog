@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0000450",
+  "title": "Excitebike",
+  "releases": [
+    {
+      "id": "RVR-0000450",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Excitebike (Europe)",
+          "hash": "16c66d6ee6827ff49e3a2efbf4b66c5a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Excitebike (Europe) (Virtual Console)",
+          "hash": "b08d041b0d0962c6fedca901e6046dec",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Excitebike (Japan, USA) (En)",
+          "hash": "9b0727e0adb0a7b4f94e072b7cf28a5a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Excitebike (Japan, USA) (En) (Animal Crossing)",
+          "hash": "2bf3976d15ec25a756846465a16b064c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Excitebike (Japan, USA) (En) (Virtual Console, Classic Mini)",
+          "hash": "c73d271317f1613a3b568c145891ad7e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Excitebike (USA) (e-Reader)",
+          "hash": "eebc11d4473181900e221947214d4d65",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Excitebike (World) (Switch Online)",
+          "hash": "15e2782419fe3390bcf49a983a93cbe8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

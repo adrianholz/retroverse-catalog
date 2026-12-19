@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0021273",
+  "title": "Michael Jackson - The Experience",
+  "releases": [
+    {
+      "id": "RVR-0021524",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Michael Jackson - The Experience (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-SMOP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Michael Jackson - The Experience (Europe) (En,Fr,De,Es,It) (Special Edition)",
+          "serial": "RVL-SMOY-EUU-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Michael Jackson - The Experience (Japan)",
+          "serial": "RVL-SMOJ-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Michael Jackson - The Experience (USA) (En,Fr,Es)",
+          "serial": "RVL-SMOE-USA-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Michael Jackson - The Experience (USA) (En,Fr,Es) (Walmart)",
+          "serial": "RVL-SMOX-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

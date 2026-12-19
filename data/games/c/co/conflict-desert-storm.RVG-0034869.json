@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034869",
+  "title": "Conflict - Desert Storm",
+  "releases": [
+    {
+      "id": "RVR-0035533",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Conflict - Desert Storm (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-50902",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Conflict - Desert Storm (Italy)",
+          "serial": "SLES-50901",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Conflict - Desert Storm (USA)",
+          "serial": "SLUS-20549, SLUS-20549GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

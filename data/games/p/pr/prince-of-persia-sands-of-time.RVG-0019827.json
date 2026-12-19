@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019827",
+  "title": "Prince of Persia - The Sands of Time",
+  "releases": [
+    {
+      "id": "RVR-0020078",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Prince of Persia - The Sands of Time (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GPTP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia - The Sands of Time (USA) (En,Fr,Es)",
+          "serial": "DL-DOL-GPTE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia - The Sands of Time (USA) (En,Fr,Es) (Rev 1)",
+          "serial": "DL-DOL-GPTE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

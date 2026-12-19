@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034291",
+  "title": "The Ant Bully",
+  "releases": [
+    {
+      "id": "RVR-0034955",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Ant Bully, The (Europe) (En,Fr)",
+          "serial": "SLES-54178",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ant Bully, The (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-54152",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ant Bully, The (USA) (En,Fr)",
+          "serial": "SLUS-21415P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

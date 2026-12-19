@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045471",
+  "title": "Myst III - Exile",
+  "releases": [
+    {
+      "id": "RVR-0046135",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Myst III - Exile (Europe) (En,Fr,De,Es,It)",
+          "serial": "US-017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myst III - Exile (Japan)",
+          "serial": "MP-001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myst III - Exile (USA)",
+          "serial": "US-017",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

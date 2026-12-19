@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0000595",
+  "title": "Ghosts'n Goblins",
+  "year": 1986,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0000595",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Ghosts'n Goblins (USA)",
+          "hash": "8c3c9b041392f8ef06f6b0c7432c589c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghosts'n Goblins (USA) (Capcom Town)",
+          "hash": "cef6291e234219c3cba6850269799b7a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008912",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Ghosts'n Goblins (USA, Europe) (GB Compatible)",
+          "hash": "9b846e9a4eb6b80cdbc8e6c82f2b9e9e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

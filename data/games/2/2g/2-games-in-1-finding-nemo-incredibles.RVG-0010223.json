@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0010223",
+  "title": "2 Games in 1 - Finding Nemo + The Incredibles",
+  "developer": "Vicarious Visions / Helixe",
+  "releases": [
+    {
+      "id": "RVR-0010445",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "2 Games in 1 - Finding Nemo + The Incredibles (Europe)",
+          "hash": "e46d84fc7d150d0e9a378b788a6b5c92",
+          "serial": "BINP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "2 Games in 1 - Finding Nemo + The Incredibles (Europe) (Fr,Nl)",
+          "hash": "fe2f3e4d3b15c8776c45fd7ef060df89",
+          "serial": "BINX",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

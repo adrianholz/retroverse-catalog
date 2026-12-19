@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0006895",
+  "title": "Attack of the Killer Tomatoes",
+  "year": 1993,
+  "developer": "Imagineering",
+  "releases": [
+    {
+      "id": "RVR-0006952",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Attack of the Killer Tomatoes (Japan)",
+          "hash": "ba556891321dbbc8dce857ca2cf7d417",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Attack of the Killer Tomatoes (USA, Europe)",
+          "hash": "3910ce6b44b689a06889693771ded6dc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

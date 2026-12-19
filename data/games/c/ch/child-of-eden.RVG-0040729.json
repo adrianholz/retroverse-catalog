@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040729",
+  "title": "Child of Eden",
+  "releases": [
+    {
+      "id": "RVR-0041393",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Child of Eden (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01114",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Child of Eden (Japan)",
+          "serial": "BLJM-60336",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Child of Eden (USA) (En,Fr,Es)",
+          "serial": "BLUS-30669",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

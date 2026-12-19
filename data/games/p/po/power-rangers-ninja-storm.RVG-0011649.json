@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011649",
+  "title": "Power Rangers - Ninja Storm",
+  "year": 2003,
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0011891",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Power Rangers - Ninja Storm (Europe) (En,Fr,De)",
+          "hash": "f0d1a7bb650ea304b9af7bfc1567a19b",
+          "serial": "BPWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Rangers - Ninja Storm (USA)",
+          "hash": "b9c2fad1c168bfd5d0b5a6930e4e1ad2",
+          "serial": "BPWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

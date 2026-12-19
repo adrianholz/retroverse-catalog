@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021682",
+  "title": "Reload",
+  "releases": [
+    {
+      "id": "RVR-0021933",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Reload (Australia)",
+          "serial": "RVL-STDU-AUS-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Reload (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-S2RP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Reload (USA)",
+          "serial": "RVL-STDE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

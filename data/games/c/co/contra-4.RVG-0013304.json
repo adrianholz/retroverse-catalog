@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0013304",
+  "title": "Contra 4",
+  "year": 2007,
+  "developer": "WayForward Technologies",
+  "releases": [
+    {
+      "id": "RVR-0013554",
+      "system": "nds",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "Contra 4 (Europe) (Proto)",
+          "serial": "AIPE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Contra 4 (USA)",
+          "serial": "YCTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

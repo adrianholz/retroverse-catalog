@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049893",
+  "title": "Batman Returns",
+  "year": 1992,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050674",
+      "system": "lynx",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Batman Returns (USA, Europe)",
+          "hash": "6e9bbff3c7b66d3ec0411ffbe0e41dfd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman Returns (USA, Europe) (Rev 1) (Proto)",
+          "hash": "d81f2e2f8584052eb2eb2f8324671c82",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

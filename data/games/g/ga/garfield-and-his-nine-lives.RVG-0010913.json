@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010913",
+  "title": "Garfield and His Nine Lives",
+  "year": 2006,
+  "developer": "Lucky Jump",
+  "releases": [
+    {
+      "id": "RVR-0011147",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Garfield and His Nine Lives (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "5969f2b6f8f15afedcdb695fd3554133",
+          "serial": "BG9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Garfield and His Nine Lives (USA) (En,Fr,Es)",
+          "hash": "d8d8a330e5471faef5b527b18aa24ad2",
+          "serial": "BG9E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

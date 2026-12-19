@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039891",
+  "title": "Tony Hawk's Proving Ground",
+  "releases": [
+    {
+      "id": "RVR-0040555",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tony Hawk's Proving Ground (Europe)",
+          "serial": "SLES-54963",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Proving Ground (Europe) (Fr,De,Es,It)",
+          "serial": "SLES-54964",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Proving Ground (USA)",
+          "serial": "SLUS-21616",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

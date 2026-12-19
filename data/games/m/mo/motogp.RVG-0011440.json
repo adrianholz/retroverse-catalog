@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011440",
+  "title": "MotoGP",
+  "year": 2002,
+  "developer": "Visual Impact",
+  "releases": [
+    {
+      "id": "RVR-0011679",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "MotoGP (Europe) (En,Fr,De,Es,It)",
+          "hash": "fc221b4371061c27cbf6a8b08db82543",
+          "serial": "AM4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotoGP (Japan) (En)",
+          "hash": "c436d71315c3ccc51c9289c74129fe2d",
+          "serial": "AM4J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotoGP (USA) (En,Fr,De,Es,It)",
+          "hash": "be8e21f13e5b27d49ed097605c42f49b",
+          "serial": "AM4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

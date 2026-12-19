@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045083",
+  "title": "Disney's The Haunted Mansion",
+  "releases": [
+    {
+      "id": "RVR-0045747",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Disney's The Haunted Mansion (Europe) (En,Fr,De,Es,It)",
+          "serial": "TM-013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's The Haunted Mansion (UK)",
+          "serial": "TM-013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's The Haunted Mansion (USA)",
+          "serial": "TM-013",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

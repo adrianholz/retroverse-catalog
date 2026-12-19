@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016342",
+  "title": "Ragnarok DS",
+  "releases": [
+    {
+      "id": "RVR-0016592",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Ragnarok DS (Korea)",
+          "serial": "YRBK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ragnarok DS (USA)",
+          "serial": "YRBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

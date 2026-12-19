@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022695",
+  "title": "World Class Leaderboard",
+  "developer": "Tiertex",
+  "releases": [
+    {
+      "id": "RVR-0022965",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "World Class Leaderboard (Europe, Brazil) (En)",
+          "hash": "dd04608b2b64f11dd9dc4f7db7972650",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023762",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "World Class Leaderboard (USA, Europe)",
+          "hash": "13f72acfea47587f9aa9f655bf98653c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

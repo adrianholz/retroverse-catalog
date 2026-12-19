@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037520",
+  "title": "NFL Street",
+  "releases": [
+    {
+      "id": "RVR-0038184",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "NFL Street (Europe)",
+          "serial": "SLES-52025",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NFL Street (USA)",
+          "serial": "SLUS-20841",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

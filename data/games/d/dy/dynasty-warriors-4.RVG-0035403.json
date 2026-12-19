@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0035403",
+  "title": "Dynasty Warriors 4",
+  "releases": [
+    {
+      "id": "RVR-0036067",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Dynasty Warriors 4 (Europe)",
+          "serial": "SLES-51661",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dynasty Warriors 4 (France)",
+          "serial": "SLES-51662",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dynasty Warriors 4 (Germany)",
+          "serial": "SLES-51663",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dynasty Warriors 4 (Italy)",
+          "serial": "SLES-51664",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dynasty Warriors 4 (Spain)",
+          "serial": "SLES-51665",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dynasty Warriors 4 (USA)",
+          "serial": "SLUS-20653GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

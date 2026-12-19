@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028586",
+  "title": "Casper",
+  "releases": [
+    {
+      "id": "RVR-0029250",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Casper (Europe) (En,Fr,De)",
+          "serial": "SLES-00045",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Casper (USA)",
+          "serial": "SLUS-00162",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

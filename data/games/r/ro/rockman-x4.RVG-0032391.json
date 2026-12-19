@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032391",
+  "title": "Rockman X4",
+  "releases": [
+    {
+      "id": "RVR-0033055",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Rockman X4 (Japan)",
+          "serial": "SLPM-87315, SLPS-00902, SLPS-91106",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman X4 (Japan) (Special Limited Pack)",
+          "serial": "SLPS-00901",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

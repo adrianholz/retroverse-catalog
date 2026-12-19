@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0026860",
+  "title": "Virtua Fighter Remix",
+  "releases": [
+    {
+      "id": "RVR-0027524",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Virtua Fighter Remix (Europe)",
+          "serial": "MK81083-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter Remix (Japan) (6M)",
+          "serial": "GS-9039",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter Remix (Japan) (SegaNet)",
+          "serial": "GS-7103",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter Remix (Korea)",
+          "serial": "GS-9503J, MK-81023-08",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter Remix (USA)",
+          "serial": "81023, 81027, 81028",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

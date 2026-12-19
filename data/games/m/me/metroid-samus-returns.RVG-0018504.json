@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018504",
+  "title": "Metroid - Samus Returns",
+  "releases": [
+    {
+      "id": "RVR-0018755",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Metroid - Samus Returns (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CTR-P-A9AP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid - Samus Returns (Japan)",
+          "serial": "CTR-P-A9AJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid - Samus Returns (USA) (En,Fr,Es)",
+          "serial": "CTR-P-A9AE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005792",
+  "title": "X-Kaliber 2097",
+  "year": 1994,
+  "developer": "Athena",
+  "releases": [
+    {
+      "id": "RVR-0005836",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "X-Kaliber 2097 (Europe)",
+          "hash": "78cde7862908bb0f7f525381f8dbf30c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Kaliber 2097 (USA)",
+          "hash": "babbdcd3be4f6b4806e129e0740aefce",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

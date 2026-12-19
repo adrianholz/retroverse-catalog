@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0025545",
+  "title": "Sol-Feace",
+  "releases": [
+    {
+      "id": "RVR-0026209",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Sol-Feace (Europe)",
+          "serial": "4130",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sol-Feace (Japan)",
+          "serial": "T-32024",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sol-Feace (USA)",
+          "serial": "4130",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sol-Feace (USA) (Rev 2)",
+          "serial": "4130",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

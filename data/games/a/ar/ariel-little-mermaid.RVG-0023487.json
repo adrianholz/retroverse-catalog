@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0023487",
+  "title": "Ariel - The Little Mermaid",
+  "releases": [
+    {
+      "id": "RVR-0023912",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Ariel - The Little Mermaid (USA) (Sega Channel)",
+          "hash": "fc2500f8a436e84a063e2b32707db1e3",
+          "serial": "MK-1041-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ariel - The Little Mermaid (USA, Europe)",
+          "hash": "4916ade6b213b1f56864239db56fef0d",
+          "serial": "MK-1041-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

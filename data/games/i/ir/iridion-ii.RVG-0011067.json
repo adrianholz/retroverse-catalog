@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011067",
+  "title": "Iridion II",
+  "year": 2003,
+  "developer": "Shin'en Multimedia",
+  "releases": [
+    {
+      "id": "RVR-0011304",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Iridion II (Europe) (En,Fr,De)",
+          "hash": "ba5048bbfb02ebe3874b8ce1b6318ce4",
+          "serial": "AI2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Iridion II (USA)",
+          "hash": "553e8c9a80190617ec13fa2a06487f2d",
+          "serial": "AI2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

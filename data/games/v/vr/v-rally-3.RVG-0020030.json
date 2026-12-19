@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020030",
+  "title": "V-Rally 3",
+  "releases": [
+    {
+      "id": "RVR-0020281",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "V-Rally 3 (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GV3P-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "V-Rally 3 (Japan) (En,Ja,Fr,De,Es,It)",
+          "serial": "DL-DOL-GV3J-JPN",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "RVG-0000644",
+  "title": "Gun.Smoke",
+  "year": 1988,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0000644",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Gun.Smoke (Europe)",
+          "hash": "f92df93c9d4c9428fe28e410d05c3569",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gun.Smoke (USA)",
+          "hash": "20291670aa8d77217fbc0c7dcdc45250",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0003444",
+      "system": "fds",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Gun.Smoke (Japan)",
+          "hash": "1900dbf7a3b329c5b84578341dd89d4d",
+          "serial": "GUN",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023141",
+      "system": "mastersystem",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Gun.Smoke (Korea) (En) (Unl)",
+          "hash": "0feb4d1c2483baf591dea34da58ff9c6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

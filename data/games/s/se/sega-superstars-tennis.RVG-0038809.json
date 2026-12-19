@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038809",
+  "title": "Sega Superstars Tennis",
+  "releases": [
+    {
+      "id": "RVR-0039473",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Sega Superstars Tennis (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-54946",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Superstars Tennis (USA) (En,Fr,De,Es,It)",
+          "serial": "SLUS-21733",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019646",
+  "title": "Mario Party 5",
+  "releases": [
+    {
+      "id": "RVR-0019897",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Mario Party 5 (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GP5P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 5 (Japan)",
+          "serial": "DL-DOL-GP5J-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 5 (Korea)",
+          "serial": "DL-DOL-GP5W-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 5 (USA)",
+          "serial": "DL-DOL-GP5E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

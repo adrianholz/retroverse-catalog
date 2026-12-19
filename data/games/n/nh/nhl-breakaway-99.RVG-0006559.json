@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006559",
+  "title": "NHL Breakaway 99",
+  "year": 1998,
+  "developer": "Iguana West",
+  "releases": [
+    {
+      "id": "RVR-0006605",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "NHL Breakaway 99 (Europe)",
+          "hash": "4ba95aa97ecfee36051ebe0a9024eee8",
+          "serial": "NH9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL Breakaway 99 (USA)",
+          "hash": "af1d07679014760b88923a4827658caf",
+          "serial": "NH9E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

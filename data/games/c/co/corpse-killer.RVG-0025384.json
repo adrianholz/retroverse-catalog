@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0025384",
+  "title": "Corpse Killer",
+  "releases": [
+    {
+      "id": "RVR-0026048",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Corpse Killer (Europe)",
+          "serial": "T-162055-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Corpse Killer (Europe) (Mega-CD 32X)",
+          "serial": "T-16201F-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Corpse Killer (USA)",
+          "serial": "T162055",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Corpse Killer (USA) (Sega CD 32X)",
+          "serial": "T-16201F",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033525",
+  "title": "Tom and Jerry in House Trap",
+  "releases": [
+    {
+      "id": "RVR-0034189",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tom and Jerry in House Trap (Europe) (En,Fr,De,Es,It,Nl,Da)",
+          "serial": "SLES-03181",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom and Jerry in House Trap (Japan)",
+          "serial": "SLPM-87034",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom and Jerry in House Trap (USA)",
+          "serial": "SLUS-01191",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

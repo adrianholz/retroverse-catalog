@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020795",
+  "title": "Game Party",
+  "releases": [
+    {
+      "id": "RVR-0021046",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Game Party (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "RVL-RGXP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Game Party (USA)",
+          "serial": "RVL-RGXE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Game Party (USA) (Rev 1)",
+          "serial": "RVL-RGXE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

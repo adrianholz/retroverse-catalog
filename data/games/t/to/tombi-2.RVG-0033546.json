@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033546",
+  "title": "Tombi! 2",
+  "releases": [
+    {
+      "id": "RVR-0034210",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tombi! 2 (Europe)",
+          "serial": "SCES-02147",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tombi! 2 (France)",
+          "serial": "SCES-02684",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tombi! 2 (Germany)",
+          "serial": "SCES-02685",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tombi! 2 (Italy)",
+          "serial": "SCES-02686",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

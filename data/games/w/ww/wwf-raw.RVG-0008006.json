@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0008006",
+  "title": "WWF Raw",
+  "developer": "Realtime Associates",
+  "releases": [
+    {
+      "id": "RVR-0008192",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "WWF Raw (USA, Europe)",
+          "hash": "6d2ab72fc3f632493a04fd432508067d",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023749",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "WWF Raw (USA, Europe)",
+          "hash": "d810e851ad60ed5ba50b6246c2ce12f2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

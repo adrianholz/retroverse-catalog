@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007369",
+  "title": "Konchuu Hakase",
+  "year": 1998,
+  "developer": "Ocarina System",
+  "releases": [
+    {
+      "id": "RVR-0007492",
+      "system": "gb",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Konchuu Hakase (Japan) (Rev 1) (SGB Enhanced)",
+          "hash": "f60fd654e4998e42b1aa53845a584220",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Konchuu Hakase (Japan) (SGB Enhanced)",
+          "hash": "0ded2a31627c29a285637aae52b51427",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

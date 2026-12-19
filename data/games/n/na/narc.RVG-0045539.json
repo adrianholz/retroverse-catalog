@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0045539",
+  "title": "Narc",
+  "releases": [
+    {
+      "id": "RVR-0046203",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Narc (Europe) (En,Fr,De,Es,It)",
+          "serial": "MW-036",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Narc (USA)",
+          "serial": "MW-036",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

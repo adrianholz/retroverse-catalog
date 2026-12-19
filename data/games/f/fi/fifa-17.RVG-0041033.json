@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041033",
+  "title": "FIFA 17",
+  "releases": [
+    {
+      "id": "RVR-0041697",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "FIFA 17 (Brazil) (En,Pt)",
+          "serial": "BLUS-31594",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 17 (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Pl,Ru)",
+          "serial": "BLES-02233",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 17 (Japan)",
+          "serial": "BLJM-61340, BLJM-61358",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 17 (USA) (En,Fr,Es)",
+          "serial": "BLUS-31593",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

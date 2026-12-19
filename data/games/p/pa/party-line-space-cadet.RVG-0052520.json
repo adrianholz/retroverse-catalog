@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0052520",
+  "title": "Party Line - Space Cadet",
+  "year": 1982,
+  "developer": "Mattel Electronics",
+  "releases": [
+    {
+      "id": "RVR-0053396",
+      "system": "intellivision",
+      "year": 1982,
+      "versions": [
+        {
+          "name": "Party Line - Space Cadet (USA) (Proto)",
+          "hash": "976c2cc2329565aa078e51ea97c7a76c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Party Line - Space Cadet (USA) (Proto) (Intellivision Lives!)",
+          "hash": "a67416f1d3344346d833d214a8862dfb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

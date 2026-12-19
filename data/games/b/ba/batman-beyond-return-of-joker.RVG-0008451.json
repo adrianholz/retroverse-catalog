@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008451",
+  "title": "Batman Beyond - Return of the Joker",
+  "year": 2000,
+  "developer": "Kemco",
+  "releases": [
+    {
+      "id": "RVR-0008644",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Batman Beyond - Return of the Joker (Japan) (NP)",
+          "hash": "cdf275a96518efd2236f0bbb5321c0e3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman Beyond - Return of the Joker (USA)",
+          "hash": "dd9e7c40f202f2c3963930e195d75f4d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

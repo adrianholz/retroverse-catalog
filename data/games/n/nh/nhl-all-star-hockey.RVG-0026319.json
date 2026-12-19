@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0026319",
+  "title": "NHL All-Star Hockey",
+  "releases": [
+    {
+      "id": "RVR-0026983",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "NHL All-Star Hockey (Europe)",
+          "serial": "MK81102-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL All-Star Hockey (USA) (2S)",
+          "serial": "81102",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

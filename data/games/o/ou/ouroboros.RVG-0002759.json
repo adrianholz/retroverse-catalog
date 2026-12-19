@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002759",
+  "title": "Ouroboros",
+  "releases": [
+    {
+      "id": "RVR-0002759",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Ouroboros (World) (1JAM-Loop) (Aftermarket) (Unl)",
+          "hash": "df546f0c207036a5ea61177c776ce509",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ouroboros (World) (Ludum Dare 47) (Aftermarket) (Unl)",
+          "hash": "3f5be7f48a2c6b2773b2e2992b33d95a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

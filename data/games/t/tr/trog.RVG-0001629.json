@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001629",
+  "title": "Trog!",
+  "year": 1991,
+  "developer": "Bally Midway",
+  "releases": [
+    {
+      "id": "RVR-0001629",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Trog! (Europe)",
+          "hash": "af5f6503c12d6f05f2d7c141a37797f0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Trog! (USA)",
+          "hash": "993632b235d7d969207cdd273ff7533a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

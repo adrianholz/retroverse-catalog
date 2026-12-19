@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024138",
+  "title": "Richard Scarry's Busytown",
+  "year": 1993,
+  "developer": "Novotrade",
+  "releases": [
+    {
+      "id": "RVR-0024713",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Richard Scarry's Busytown (USA)",
+          "hash": "06ddc929a7bf834c40344ac83a4acc97",
+          "serial": "MK-1552-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Richard Scarry's Busytown (USA) (Sega Channel)",
+          "hash": "ce511a6745fea78c2a26050d65c9bd57",
+          "serial": "MK-1552-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

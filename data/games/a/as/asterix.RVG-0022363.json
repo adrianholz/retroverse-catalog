@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022363",
+  "title": "Asterix",
+  "year": 1991,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022619",
+      "system": "mastersystem",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Asterix (Europe, Brazil) (En,Fr)",
+          "hash": "0feb52e9b0a8cd378fb38902eb4b4100",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asterix (Europe, Brazil) (En,Fr) (Rev 1)",
+          "hash": "6831e9afe139fedb13c81a54926b3c0d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

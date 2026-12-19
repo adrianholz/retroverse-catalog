@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006298",
+  "title": "Bio F.R.E.A.K.S.",
+  "year": 1998,
+  "developer": "Saffire",
+  "releases": [
+    {
+      "id": "RVR-0006344",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Bio F.R.E.A.K.S. (Europe)",
+          "hash": "42672ba5e98cd21d7f3e3745e69038dd",
+          "serial": "NBFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bio F.R.E.A.K.S. (USA)",
+          "hash": "b90ab8f7605d971cc7a6d9ba5e67d1af",
+          "serial": "NBFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

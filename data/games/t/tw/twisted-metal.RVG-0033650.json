@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033650",
+  "title": "Twisted Metal",
+  "releases": [
+    {
+      "id": "RVR-0034314",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Twisted Metal (Europe)",
+          "serial": "SCES-00061",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Twisted Metal (Japan)",
+          "serial": "SIPS-60007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Twisted Metal (USA)",
+          "serial": "SCUS-94304",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

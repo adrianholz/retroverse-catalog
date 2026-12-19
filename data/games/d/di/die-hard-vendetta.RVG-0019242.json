@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019242",
+  "title": "Die Hard - Vendetta",
+  "releases": [
+    {
+      "id": "RVR-0019493",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Die Hard - Vendetta (Europe) (En,Fr)",
+          "serial": "DL-DOL-GDIP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Die Hard - Vendetta (Europe) (Es,It)",
+          "serial": "DL-DOL-GDIY-EUU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Die Hard - Vendetta (Germany) (En,De)",
+          "serial": "DL-DOL-GDIX-EUB",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Die Hard - Vendetta (USA)",
+          "serial": "DL-DOL-GDIE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

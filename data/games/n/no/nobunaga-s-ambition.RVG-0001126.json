@@ -1,0 +1,56 @@
+{
+  "id": "RVG-0001126",
+  "title": "Nobunaga's Ambition",
+  "year": 1989,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0001126",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Nobunaga's Ambition (USA)",
+          "hash": "aad319732327bd12bc808d7d51c16554",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0004850",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Nobunaga's Ambition (USA)",
+          "hash": "e4d7ca6333e7a05acfd409b169f1a1c2",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007716",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Nobunaga's Ambition (USA)",
+          "hash": "7cc78ea5dbc099e8f89849a11a08c38e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024584",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Nobunaga's Ambition (USA)",
+          "hash": "ce78da1bf01f315899deb913beba757a",
+          "serial": "T-76076-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

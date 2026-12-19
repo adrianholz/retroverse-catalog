@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049145",
+  "title": "Codebreaker",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0049841",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Codebreaker (Europe)",
+          "hash": "a47e26096de6f6487bf5dd2d1cced294",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Codebreaker (USA)",
+          "hash": "5846b1d34c296bf7afc2fa05bbc16e98",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

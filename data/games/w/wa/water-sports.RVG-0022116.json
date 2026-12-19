@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0022116",
+  "title": "Water Sports",
+  "releases": [
+    {
+      "id": "RVR-0022367",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Water Sports (France) (En,Fr)",
+          "serial": "RVL-SSWP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Water Sports (Germany)",
+          "serial": "RVL-SSWD-NOE-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Water Sports (USA)",
+          "serial": "RVL-SSWE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039234",
+  "title": "SingStar Party",
+  "releases": [
+    {
+      "id": "RVR-0039898",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "SingStar Party (Europe, Australia)",
+          "serial": "SCES-52826",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar Party (Germany)",
+          "serial": "SCES-52829/GER",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar Party (Italy)",
+          "serial": "SCES-52827",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar Party (Spain)",
+          "serial": "SCES-52830",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

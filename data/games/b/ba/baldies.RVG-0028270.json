@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028270",
+  "title": "Baldies",
+  "releases": [
+    {
+      "id": "RVR-0028934",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Baldies (Europe)",
+          "serial": "SLES-04091",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baldies (USA)",
+          "serial": "SLUS-01567",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

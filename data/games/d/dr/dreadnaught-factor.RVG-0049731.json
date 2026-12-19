@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0049731",
+  "title": "The Dreadnaught Factor",
+  "year": 1983,
+  "developer": "Cheshire Engineering",
+  "releases": [
+    {
+      "id": "RVR-0050451",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Dreadnaught Factor, The (USA)",
+          "hash": "159ccaa564fc2472afd1f06665ec6d19",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053337",
+      "system": "intellivision",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Dreadnaught Factor, The (USA)",
+          "hash": "5da863a6bb5cab4e6e3b0b422124b789",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020151",
+  "title": "Alvin and the Chipmunks - The Squeakquel",
+  "releases": [
+    {
+      "id": "RVR-0020402",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Alvin and the Chipmunks - The Squeakquel (Europe) (En,Fr,De)",
+          "serial": "RVL-SAVX-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alvin and the Chipmunks - The Squeakquel (USA)",
+          "serial": "RVL-SAVE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004988",
+  "title": "R-Type III - The Third Lightning",
+  "year": 1993,
+  "developer": "Jaleco",
+  "releases": [
+    {
+      "id": "RVR-0005022",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "R-Type III - The Third Lightning (Japan) (En)",
+          "hash": "e5cb261f53bca5a8bf70ec05c2a9e3db",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R-Type III - The Third Lightning (Japan) (En) (Virtual Console)",
+          "hash": "6ac566248ad240b18d745e949b256cae",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006422",
+  "title": "Hercules - The Legendary Journeys",
+  "year": 2000,
+  "developer": "Player 1",
+  "releases": [
+    {
+      "id": "RVR-0006468",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Hercules - The Legendary Journeys (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "1546877fd85c00a83515005727e5fda5",
+          "serial": "NHCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hercules - The Legendary Journeys (USA)",
+          "hash": "6bbd8c42f6ef8f5b9541d6f4db657dd7",
+          "serial": "NHCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

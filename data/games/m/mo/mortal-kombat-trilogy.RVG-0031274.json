@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0031274",
+  "title": "Mortal Kombat Trilogy",
+  "releases": [
+    {
+      "id": "RVR-0031938",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Mortal Kombat Trilogy (Europe)",
+          "serial": "SLES-00528",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat Trilogy (Europe) (Midway Classics)",
+          "serial": "SLES-02509",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat Trilogy (Japan)",
+          "serial": "SLPS-00791",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat Trilogy (USA)",
+          "serial": "SLUS-00330",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat Trilogy (USA) (Rev 1)",
+          "serial": "SLUS-00330",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

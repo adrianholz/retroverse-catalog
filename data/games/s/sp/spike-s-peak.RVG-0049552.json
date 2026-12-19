@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049552",
+  "title": "Spike's Peak",
+  "developer": "Xonox",
+  "releases": [
+    {
+      "id": "RVR-0050258",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Spike's Peak (Europe)",
+          "hash": "9bb136b62521c67ac893213e01dd338f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spike's Peak (USA)",
+          "hash": "a4e885726af9d97b12bb5a36792eab63",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

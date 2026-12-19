@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0009127",
+  "title": "Pocket Puyo Puyo-n",
+  "year": 1991,
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0009342",
+      "system": "gbc",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Pocket Puyo Puyo-n (Japan)",
+          "hash": "aef66e8a7c75323ae0981ff5a20722a4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Puyo Puyo-n (Japan) (Rev 1)",
+          "hash": "a456d96b9c3ed51cdf58369fc1f07880",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Puyo Puyo-n (Japan) (Rev 2)",
+          "hash": "75b4f10c02a6797ab77a3a9a8f6ee237",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

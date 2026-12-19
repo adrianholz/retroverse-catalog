@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0001288",
+  "title": "Roger Clemens' MVP Baseball",
+  "year": 1991,
+  "developer": "Flying Edge",
+  "releases": [
+    {
+      "id": "RVR-0001288",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Roger Clemens' MVP Baseball (USA)",
+          "hash": "bb0b6b8f55350668f8e5c0ca76261807",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Roger Clemens' MVP Baseball (USA) (Rev 1)",
+          "hash": "c5cfedcfdc36a1a85e3af9e321b0ef69",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024732",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Roger Clemens' MVP Baseball (USA)",
+          "hash": "a239fd7609f4da6ab8c0795409358c8d",
+          "serial": "T-81106-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

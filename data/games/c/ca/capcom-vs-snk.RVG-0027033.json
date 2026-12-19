@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027033",
+  "title": "Capcom vs. SNK",
+  "releases": [
+    {
+      "id": "RVR-0027697",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Capcom vs. SNK (Europe)",
+          "serial": "T-7017D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Capcom vs. SNK (USA)",
+          "serial": "T-1218N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

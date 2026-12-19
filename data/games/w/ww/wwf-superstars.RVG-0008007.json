@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0008007",
+  "title": "WWF Superstars",
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0008193",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "WWF Superstars (Japan)",
+          "hash": "3d08d0dbe1fa865e3d2e87578cced5f5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF Superstars (USA, Europe)",
+          "hash": "ba544265b8d949cf35984cd23af63da8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

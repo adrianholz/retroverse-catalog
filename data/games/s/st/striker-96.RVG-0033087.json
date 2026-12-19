@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033087",
+  "title": "Striker 96",
+  "releases": [
+    {
+      "id": "RVR-0033751",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Striker 96 (Europe)",
+          "serial": "SLES-00023",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Striker 96 (Europe) (Rev 1)",
+          "serial": "SLES-00023.",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Striker 96 (USA)",
+          "serial": "SLUS-00210",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

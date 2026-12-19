@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0012227",
+  "title": "Yu-Gi-Oh! Duel Monsters International 2",
+  "releases": [
+    {
+      "id": "RVR-0012477",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Yu-Gi-Oh! Duel Monsters International 2 (Japan) (En,Ja)",
+          "hash": "026fbee1949b8508f7ef3f9f92cb1f74",
+          "serial": "BYIJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yu-Gi-Oh! Duel Monsters International 2 (Japan) (En,Ja) (Early Days Collection)",
+          "hash": "89e81c6a30d524fce703eea4e3ee1e61",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

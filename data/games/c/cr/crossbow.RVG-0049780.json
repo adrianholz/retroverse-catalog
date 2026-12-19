@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049780",
+  "title": "Crossbow",
+  "year": 1988,
+  "developer": "Exidy, Inc.",
+  "releases": [
+    {
+      "id": "RVR-0050539",
+      "system": "atari7800",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Crossbow (Europe)",
+          "hash": "63db371d67a98daec547b2abd5e7aa95",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crossbow (USA)",
+          "hash": "a94e4560b6ad053a1c24e096f1262ebf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

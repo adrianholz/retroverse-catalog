@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0024281",
+  "title": "Super Hydlide",
+  "year": 1989,
+  "developer": "Seismic",
+  "releases": [
+    {
+      "id": "RVR-0024886",
+      "system": "megadrive",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Super Hydlide (Europe)",
+          "hash": "6ba8d8f9d7bbdd3064bc093f22aa7c0a",
+          "serial": "MK-1311-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Hydlide (Japan)",
+          "hash": "9c86376aabd8035036c9c7c416a9ec75",
+          "serial": "T-20013-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Hydlide (USA)",
+          "hash": "bc8ffce6de6406116d49f8b5e3ed77ab",
+          "serial": "T-35016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024240",
+  "title": "Speedball 2 - Brutal Deluxe",
+  "year": 1991,
+  "developer": "Image Works",
+  "releases": [
+    {
+      "id": "RVR-0024837",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Speedball 2 - Brutal Deluxe (USA)",
+          "hash": "ae982c9a1de304ada59b089603c7bd9c",
+          "serial": "T-69026-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Speedball 2 - Brutal Deluxe (World) (Evercade)",
+          "hash": "992cca7742636d7ee419a785ace5967a",
+          "serial": "T-69026-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

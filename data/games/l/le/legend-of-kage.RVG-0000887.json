@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000887",
+  "title": "The Legend of Kage",
+  "year": 1987,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0000887",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Legend of Kage, The (USA)",
+          "hash": "716ecb8f3af4acd9ab3b6838b1e97a81",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Kage, The (USA) (Virtual Console)",
+          "hash": "23f96c850326f6717a95ba482a897b82",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

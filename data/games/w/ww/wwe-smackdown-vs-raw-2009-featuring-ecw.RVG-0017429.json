@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017429",
+  "title": "WWE SmackDown vs Raw 2009 Featuring ECW",
+  "releases": [
+    {
+      "id": "RVR-0017680",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "WWE SmackDown vs Raw 2009 Featuring ECW (Europe) (En,Fr,De,Es,It)",
+          "serial": "YW9X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown vs Raw 2009 Featuring ECW (USA) (En,Fr)",
+          "serial": "CW9E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown vs Raw 2009 Featuring ECW (United Kingdom)",
+          "serial": "YW9P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

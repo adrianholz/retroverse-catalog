@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027735",
+  "title": "Super Runabout - San Francisco Edition",
+  "releases": [
+    {
+      "id": "RVR-0028399",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Super Runabout - San Francisco Edition (Europe)",
+          "serial": "952-0121-50, T-7014D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Runabout - San Francisco Edition (Japan)",
+          "serial": "T-22102M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Runabout - San Francisco Edition (USA)",
+          "serial": "T-12511N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025434",
+  "title": "Heimdall",
+  "releases": [
+    {
+      "id": "RVR-0026098",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Heimdall (Japan)",
+          "serial": "T-60054",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heimdall (USA)",
+          "serial": "T-60145",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

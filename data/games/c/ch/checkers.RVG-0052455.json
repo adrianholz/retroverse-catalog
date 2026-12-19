@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0052455",
+  "title": "Checkers",
+  "developer": "APh Technological Consulting",
+  "releases": [
+    {
+      "id": "RVR-0053319",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Checkers (USA, Europe)",
+          "hash": "a545aba4376a318b58c98415bf023214",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Checkers (USA, Europe) (Intellivision Lives!)",
+          "hash": "8122bb07816acdcb3f0a037b72f02142",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

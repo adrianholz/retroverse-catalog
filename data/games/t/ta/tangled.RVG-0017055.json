@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017055",
+  "title": "Tangled",
+  "releases": [
+    {
+      "id": "RVR-0017305",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Tangled (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "B6TP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tangled (Europe) (En,Sv,No,Da)",
+          "serial": "B6TX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tangled (USA) (En,Fr,Es)",
+          "serial": "B6TE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "RVG-0011714",
+  "title": "Riviera - Yakusoku no Chi Riviera",
+  "year": 2004,
+  "developer": "Sting Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0011957",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Riviera - Yakusoku no Chi Riviera (Japan)",
+          "hash": "865b424538c65f2e5a96255408752eef",
+          "serial": "BREJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Riviera - Yakusoku no Chi Riviera (Japan) (Rev 1)",
+          "hash": "e131f08b70001f4c979cf4d64f806192",
+          "serial": "BREJ",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0051565",
+      "system": "wonderswancolor",
+      "versions": [
+        {
+          "name": "Riviera - Yakusoku no Chi Riviera (Japan)",
+          "hash": "3e62a6b6af656fcac225cd02446acb9d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Riviera - Yakusoku no Chi Riviera (Japan) (Rev 1)",
+          "hash": "b1832d4e48ba931adbfaf2ed35314fe0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

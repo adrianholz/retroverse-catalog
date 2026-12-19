@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032171",
+  "title": "Psychic Force",
+  "releases": [
+    {
+      "id": "RVR-0032835",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Psychic Force (Europe)",
+          "serial": "SLES-00629",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Psychic Force (Japan)",
+          "serial": "SLPM-86616, SLPS-00520",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Psychic Force (USA)",
+          "serial": "SLUS-00419",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

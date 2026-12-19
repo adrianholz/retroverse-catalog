@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0043013",
+  "title": "Dissidia Final Fantasy",
+  "releases": [
+    {
+      "id": "RVR-0043677",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Dissidia Final Fantasy (Asia)",
+          "serial": "UCAS-40274",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dissidia Final Fantasy (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-01270",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dissidia Final Fantasy (Japan)",
+          "serial": "ULJM-05262, ULJM-05405, ULJM-05760",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dissidia Final Fantasy (Korea)",
+          "serial": "UCKS-45107",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dissidia Final Fantasy (Russia)",
+          "serial": "UCES-01229",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dissidia Final Fantasy (USA)",
+          "serial": "ULUS-10437",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

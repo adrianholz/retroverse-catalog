@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048356",
+  "title": "Neutopia - Frey no Shou",
+  "year": 1989,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0049034",
+      "system": "pcengine",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Neutopia - Frey no Shou (Japan)",
+          "hash": "08ae173878d8a3783fa35e80c99a5dc4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Neutopia - Frey no Shou (Japan) (Wii U Virtual Console)",
+          "hash": "beb525f6156db1e617569e6082adab3c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

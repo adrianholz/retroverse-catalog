@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019978",
+  "title": "Teenage Mutant Ninja Turtles",
+  "releases": [
+    {
+      "id": "RVR-0020229",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Teenage Mutant Ninja Turtles (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GTFP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles (USA)",
+          "serial": "DL-DOL-GTFE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

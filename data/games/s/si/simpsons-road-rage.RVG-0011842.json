@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011842",
+  "title": "The Simpsons - Road Rage",
+  "developer": "Altron",
+  "releases": [
+    {
+      "id": "RVR-0012090",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Simpsons, The - Road Rage (Europe) (En,Fr,De,Es,It)",
+          "hash": "d3a5a53a283de179f8b65b0b5b90d413",
+          "serial": "A4AX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons, The - Road Rage (USA, Europe)",
+          "hash": "8f0fdaeda361783ee74abd980b418388",
+          "serial": "A4AE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

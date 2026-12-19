@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016760",
+  "title": "The Smurfs",
+  "releases": [
+    {
+      "id": "RVR-0017010",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Smurfs, The (Europe) (En,Fr)",
+          "serial": "BZUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Smurfs, The (USA) (En,Fr)",
+          "serial": "BZUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

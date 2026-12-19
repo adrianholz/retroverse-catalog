@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028327",
+  "title": "BattleSport",
+  "releases": [
+    {
+      "id": "RVR-0028991",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "BattleSport (Europe)",
+          "serial": "SLES-00628",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BattleSport (USA)",
+          "serial": "SLUS-00389",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

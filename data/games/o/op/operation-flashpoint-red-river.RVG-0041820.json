@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041820",
+  "title": "Operation Flashpoint - Red River",
+  "releases": [
+    {
+      "id": "RVR-0042484",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Operation Flashpoint - Red River (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01171",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Operation Flashpoint - Red River (Japan) (En,Ja)",
+          "serial": "BLJM-60361, BLJM-60477",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Operation Flashpoint - Red River (USA) (En,Fr,Es)",
+          "serial": "BLUS-30704",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

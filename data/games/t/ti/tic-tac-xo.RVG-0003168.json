@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003168",
+  "title": "Tic-Tac XO",
+  "releases": [
+    {
+      "id": "RVR-0003168",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Tic-Tac XO (World) (Robert L Bryant) (Aftermarket) (Unl)",
+          "hash": "f9941423feb2f3f7382b826cae7cfadd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tic-Tac XO (World) (Sly Dog Studios) (Aftermarket) (Unl)",
+          "hash": "059347bd1328b478c9afad51085249db",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

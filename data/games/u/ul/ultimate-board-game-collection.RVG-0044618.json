@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0044618",
+  "title": "Ultimate Board Game Collection",
+  "year": 2007,
+  "releases": [
+    {
+      "id": "RVR-0045282",
+      "system": "psp",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "Ultimate Board Game Collection (Asia) (En,Fr,De,Es,It)",
+          "serial": "UCAS-40238",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Board Game Collection (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-01017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Board Game Collection (USA)",
+          "serial": "ULUS-10254",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

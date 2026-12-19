@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0006490",
+  "title": "Madden NFL 2002",
+  "year": 2001,
+  "developer": "Budcat",
+  "releases": [
+    {
+      "id": "RVR-0006536",
+      "system": "n64",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Madden NFL 2002 (USA)",
+          "hash": "ad0f2ec565d7575fb37512bc8df8a092",
+          "serial": "N2ME",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0011498",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Madden NFL 2002 (USA)",
+          "hash": "d20405dfb7b446fbeb365a5cc11233c3",
+          "serial": "A2ME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0022537",
+  "title": "Michael Jackson's Moonwalker",
+  "developer": "ARC",
+  "releases": [
+    {
+      "id": "RVR-0022799",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Michael Jackson's Moonwalker (USA) (Auto Demo)",
+          "hash": "6c8bd1f777647558f7771222d524dbd3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Michael Jackson's Moonwalker (USA, Europe, Brazil) (En)",
+          "hash": "aa3bc8467e80a6aaab02051818ecb035",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

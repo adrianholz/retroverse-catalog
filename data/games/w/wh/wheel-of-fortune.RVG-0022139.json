@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0022139",
+  "title": "Wheel of Fortune",
+  "releases": [
+    {
+      "id": "RVR-0022390",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Wheel of Fortune (Europe, Australia)",
+          "serial": "RVL-SFTP-UKV-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wheel of Fortune (USA)",
+          "serial": "RVL-SFTE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

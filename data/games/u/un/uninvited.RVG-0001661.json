@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001661",
+  "title": "Uninvited",
+  "year": 1991,
+  "developer": "Seika Corporation",
+  "releases": [
+    {
+      "id": "RVR-0001661",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Uninvited (USA)",
+          "hash": "b58849a42ca5e7e980b884b2d8351900",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Uninvited (World) (8-bit Adventure Anthology - Volume I)",
+          "hash": "fb61d73fb59849df7411b88f22e240bf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

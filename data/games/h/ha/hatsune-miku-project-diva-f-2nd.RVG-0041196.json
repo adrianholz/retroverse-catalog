@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041196",
+  "title": "Hatsune Miku - Project Diva F 2nd",
+  "releases": [
+    {
+      "id": "RVR-0041860",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Hatsune Miku - Project Diva F 2nd (Asia)",
+          "serial": "BLAS-50723",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hatsune Miku - Project Diva F 2nd (Europe, Australia)",
+          "serial": "BLES-02029",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hatsune Miku - Project Diva F 2nd (Japan)",
+          "serial": "BLJM-61079",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hatsune Miku - Project Diva F 2nd (USA)",
+          "serial": "BLUS-31431",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

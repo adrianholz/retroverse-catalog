@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028620",
+  "title": "Cheesy",
+  "releases": [
+    {
+      "id": "RVR-0029284",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Cheesy (Europe) (En,Fr)",
+          "serial": "SLES-00053",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cheesy (Japan)",
+          "serial": "SLPS-00893",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023973",
+  "title": "Micro Machines - Turbo Tournament 96",
+  "year": 1995,
+  "developer": "Supersonic Software",
+  "releases": [
+    {
+      "id": "RVR-0024498",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Micro Machines - Turbo Tournament 96 (Europe) (J-Cart)",
+          "hash": "3af236e164e601cfeb6d8bf5461561b2",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Micro Machines - Turbo Tournament 96 (Europe) (Rev 1) (J-Cart)",
+          "hash": "618a52d7fbd8bfaa5e61d2129c8b8790",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0003376",
+  "title": "Bio Miracle Bokutte Upa",
+  "year": 1988,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0003377",
+      "system": "fds",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Bio Miracle Bokutte Upa (Japan)",
+          "hash": "57a1e7555064c2dbe3e2e6a82785d9f9",
+          "serial": "BOK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bio Miracle Bokutte Upa (Japan) (3DS Virtual Console)",
+          "hash": "7d466e0d92a4d82fb8a8fc288c2130b8",
+          "serial": "BOK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bio Miracle Bokutte Upa (Japan) (Wii and Wii U Virtual Console)",
+          "hash": "727fbbf8dc67dcb24fb363f3343c961d",
+          "serial": "BOK",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

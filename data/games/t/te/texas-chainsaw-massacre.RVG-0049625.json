@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049625",
+  "title": "The Texas Chainsaw Massacre",
+  "developer": "VSS",
+  "releases": [
+    {
+      "id": "RVR-0050332",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Texas Chainsaw Massacre, The (USA)",
+          "hash": "5eeb81292992e057b290a5cd196f155d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Texas Chainsaw Massacre, The (USA) (Proto)",
+          "hash": "2d15b092e8350912ec4b2e5e750fa1c6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

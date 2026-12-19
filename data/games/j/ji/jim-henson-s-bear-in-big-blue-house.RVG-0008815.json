@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008815",
+  "title": "Jim Henson's Bear in the Big Blue House",
+  "year": 2002,
+  "developer": "DC Studios",
+  "releases": [
+    {
+      "id": "RVR-0009022",
+      "system": "gbc",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Jim Henson's Bear in the Big Blue House (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "82880772ebd67b839c497dfe4308a0a0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jim Henson's Bear in the Big Blue House (USA) (En,Fr,De,Es,It,Nl)",
+          "hash": "afe51a74c6967711ddd263e3998b7afd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

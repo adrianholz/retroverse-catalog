@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0004563",
+  "title": "Lemmings",
+  "year": 1991,
+  "developer": "Sunsoft",
+  "releases": [
+    {
+      "id": "RVR-0004592",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Lemmings (Europe)",
+          "hash": "a702074d3315bbc5081eccba932ecad1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lemmings (Japan) (En)",
+          "hash": "644c8fd1471b348c05deff0db4e0aa7e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lemmings (Japan) (En)",
+          "hash": "aff500ae36d63bb253fd36e8300cc812",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lemmings (USA)",
+          "hash": "283c2e794c1eae82a31dfac608e76222",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lemmings (USA) (Rev 1)",
+          "hash": "ecf0db12f88db32c4a129ff11af7f73d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

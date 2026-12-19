@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018779",
+  "title": "Rune Factory 4",
+  "releases": [
+    {
+      "id": "RVR-0019030",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Rune Factory 4 (Japan)",
+          "serial": "CTR-P-AR4J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rune Factory 4 (Japan) (Rev 1)",
+          "serial": "CTR-P-AR4J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rune Factory 4 (USA)",
+          "serial": "CTR-P-AR4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042637",
+  "title": "After Burner - Black Falcon",
+  "releases": [
+    {
+      "id": "RVR-0043301",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "After Burner - Black Falcon (Europe) (En,Fr,De,Es,It) (ULES-00753)",
+          "serial": "ULES-00753",
+          "source": "libretro-database"
+        },
+        {
+          "name": "After Burner - Black Falcon (Europe) (En,Fr,De,Es,It) (ULES-00785)",
+          "serial": "ULES-00785",
+          "source": "libretro-database"
+        },
+        {
+          "name": "After Burner - Black Falcon (USA) (En,Fr,De,Es,It)",
+          "serial": "ULUS-10244",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

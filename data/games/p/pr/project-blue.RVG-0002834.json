@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0002834",
+  "title": "Project Blue",
+  "releases": [
+    {
+      "id": "RVR-0002834",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Project Blue (World) (Demo 1) (NESDev 2017) (Aftermarket) (Unl)",
+          "hash": "6320348828f0744891fbc475f1d1a957",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Project Blue (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "ece4fb6334d5cbf0b4a546ee30335d01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Project Blue (World) (Demo 3) (Recalbox) (Aftermarket) (Unl)",
+          "hash": "f61cdb54a240043617ebae6f69692864",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Project Blue (World) (Demo 4) (Aftermarket) (Unl)",
+          "hash": "606a167180112501267840c49a380c42",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022697",
+  "title": "World Cup USA 94",
+  "developer": "Tiertex",
+  "releases": [
+    {
+      "id": "RVR-0022967",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "World Cup USA 94 (Europe, Brazil) (En,Fr,De,Es,It,Nl,Pt,Sv)",
+          "hash": "aa8ddf472a9b0c4b26f91ab13fbc66de",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023763",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "World Cup USA 94 (USA, Europe, Brazil) (En,Fr,De,Es,It,Nl,Pt,Sv)",
+          "hash": "d95d381c6affb8345ee5457655e393d1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

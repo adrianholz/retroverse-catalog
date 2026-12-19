@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026845",
+  "title": "Virtua Fighter",
+  "releases": [
+    {
+      "id": "RVR-0027509",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Virtua Fighter (Europe) (Made in USA)",
+          "serial": "MK81005-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter (Japan)",
+          "serial": "GS-9001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter (USA)",
+          "serial": "81005",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

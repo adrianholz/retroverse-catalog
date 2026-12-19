@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037364",
+  "title": "Monster Lab",
+  "releases": [
+    {
+      "id": "RVR-0038028",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Monster Lab (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-55169",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Lab (USA) (En,Fr,De,Es,It)",
+          "serial": "SLUS-21838",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

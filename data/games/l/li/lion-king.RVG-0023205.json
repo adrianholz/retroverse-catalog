@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0023205",
+  "title": "The Lion King",
+  "year": 1994,
+  "developer": "Syrox Developments, Ltd.",
+  "releases": [
+    {
+      "id": "RVR-0023536",
+      "system": "gamegear",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Lion King, The (Europe)",
+          "hash": "b2405427e53fc2e358ea199619154fc9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lion King, The (Japan)",
+          "hash": "81e5a88e8268a1b5730245a36fac812f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lion King, The (USA, Brazil) (En)",
+          "hash": "62328f27bcda54d1882a265bf8378688",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

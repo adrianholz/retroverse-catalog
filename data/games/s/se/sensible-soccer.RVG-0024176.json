@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024176",
+  "title": "Sensible Soccer",
+  "year": 1994,
+  "developer": "Sensible Software",
+  "releases": [
+    {
+      "id": "RVR-0024763",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Sensible Soccer (Europe) (En,Fr,De,It)",
+          "hash": "f6fcf5843786bd44f8df6b648661a437",
+          "serial": "T-93076-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sensible Soccer (World) (En,Fr,De,It) (Evercade)",
+          "hash": "2bb6c0c17e9c0b9ba3769909556a55a6",
+          "serial": "T-93076-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

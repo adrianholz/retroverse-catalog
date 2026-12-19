@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0024250",
+  "title": "Star Mobile",
+  "releases": [
+    {
+      "id": "RVR-0024851",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Star Mobile (Japan) (Mega Drive Mini 2, Genesis Mini 2)",
+          "hash": "fbb375915dab3fa48c5f2ada7a31588f",
+          "serial": "XXXXXXXX-XX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Mobile (Japan) (Proto)",
+          "hash": "431aa9b45b67a26f766b65bf13cdb1e0",
+          "serial": "XXXXXXXX-XX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Mobile (USA, Europe) (Mega Drive Mini 2, Genesis Mini 2)",
+          "hash": "b44c1bb75a4bf3d340e2dccf65e91d0e",
+          "serial": "XXXXXXXX-XX",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

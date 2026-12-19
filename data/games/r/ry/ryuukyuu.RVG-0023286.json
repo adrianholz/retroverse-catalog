@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0023286",
+  "title": "Ryuukyuu",
+  "year": 1990,
+  "developer": "FACE",
+  "releases": [
+    {
+      "id": "RVR-0023651",
+      "system": "gamegear",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Ryuukyuu (Japan)",
+          "hash": "5a43e20c816435a080a601b0ddacaa44",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0049088",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Ryuukyuu (Japan)",
+          "hash": "9cd3662c5386b6f45a9744be79c7fcc5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

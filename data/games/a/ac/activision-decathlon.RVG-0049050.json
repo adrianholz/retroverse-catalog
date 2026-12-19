@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0049050",
+  "title": "The Activision Decathlon",
+  "year": 1983,
+  "developer": "Activision",
+  "releases": [
+    {
+      "id": "RVR-0049745",
+      "system": "atari2600",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Activision Decathlon, The (Europe)",
+          "hash": "883258dcd68cefc6cd4d40b1185116dc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Activision Decathlon, The (France)",
+          "hash": "ede4ab11ca346bd023b2c21d941e0c50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Activision Decathlon, The (USA)",
+          "hash": "525f2dfc8b21b0186cff2568e0509bfc",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050426",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Activision Decathlon, The (USA)",
+          "hash": "45f8841269313736489180c8ec3e9588",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053133",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Activision Decathlon, The (USA)",
+          "hash": "db88c443599a57c1f436f146b632caa7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

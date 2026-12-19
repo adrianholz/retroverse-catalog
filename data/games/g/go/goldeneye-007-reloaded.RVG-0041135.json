@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041135",
+  "title": "GoldenEye 007 - Reloaded",
+  "releases": [
+    {
+      "id": "RVR-0041799",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "GoldenEye 007 - Reloaded (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01292",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GoldenEye 007 - Reloaded (USA) (En,Fr)",
+          "serial": "BLUS-30755, BLUS-90262",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

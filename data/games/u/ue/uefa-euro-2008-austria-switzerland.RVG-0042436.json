@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042436",
+  "title": "UEFA Euro 2008 - Austria-Switzerland",
+  "releases": [
+    {
+      "id": "RVR-0043100",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "UEFA Euro 2008 - Austria-Switzerland (Asia)",
+          "serial": "BLAS-50052, BLKS-20070",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UEFA Euro 2008 - Austria-Switzerland (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Ru)",
+          "serial": "BLES-00227",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UEFA Euro 2008 - Austria-Switzerland (USA) (En,Fr)",
+          "serial": "BLUS-30114",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

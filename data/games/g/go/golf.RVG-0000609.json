@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0000609",
+  "title": "Golf",
+  "year": 1984,
+  "releases": [
+    {
+      "id": "RVR-0000609",
+      "system": "nes",
+      "year": 1984,
+      "versions": [
+        {
+          "name": "Golf (Europe)",
+          "hash": "9e7755aede0e78954d83d03a87274ccd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golf (Europe) (Animal Crossing)",
+          "hash": "269c6569e703a65c00611cdf5752e7d0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golf (Japan) (En)",
+          "hash": "7915989354f8b96e10aa4a6d0e163c55",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golf (Japan) (En) (Animal Crossing)",
+          "hash": "9603d477aa153eb361378ca8ff8be5dc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golf (USA) (e-Reader)",
+          "hash": "a6bc75fa9b94e357b1781d7a7d4e2b7e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golf (USA, Asia) (En)",
+          "hash": "f0d94f25db202c935cd8f1cdde10a0aa",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

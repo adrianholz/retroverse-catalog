@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040547",
+  "title": "Assassin's Creed - Rogue",
+  "releases": [
+    {
+      "id": "RVR-0041211",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Assassin's Creed - Rogue (Europe) (En,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl)",
+          "serial": "BLES-02061",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Assassin's Creed - Rogue (Europe) (En,Ru,Ar)",
+          "serial": "BLES-02062",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Assassin's Creed - Rogue (Japan) (En,Ja)",
+          "serial": "BLJM-61208, BLJM-61334",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Assassin's Creed - Rogue (USA, Brazil) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31465, BLUS-31465SA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

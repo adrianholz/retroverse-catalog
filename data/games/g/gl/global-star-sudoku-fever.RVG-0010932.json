@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010932",
+  "title": "Global Star - Sudoku Fever",
+  "year": 2006,
+  "developer": "Global Star Software",
+  "releases": [
+    {
+      "id": "RVR-0011166",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Global Star - Sudoku Fever (Europe) (En,Fr,De,Es,It)",
+          "hash": "926bebf30f7fecd6b9fa30cfd353dfee",
+          "serial": "B3ZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Global Star - Sudoku Fever (USA)",
+          "hash": "836d614be32cd350de5e05a175db6da7",
+          "serial": "B3ZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025872",
+  "title": "Earthworm Jim 2",
+  "releases": [
+    {
+      "id": "RVR-0026536",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Earthworm Jim 2 (Europe)",
+          "serial": "T-7019H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Earthworm Jim 2 (Japan) (2M)",
+          "serial": "T-10304G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Earthworm Jim 2 (USA)",
+          "serial": "T-13203H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

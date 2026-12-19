@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011694",
+  "title": "Rayman - Raving Rabbids",
+  "year": 2006,
+  "developer": "Visual Impact",
+  "releases": [
+    {
+      "id": "RVR-0011936",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Rayman - Raving Rabbids (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "9630eae3565e47174448d3380850c7a9",
+          "serial": "BQ3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman - Raving Rabbids (USA) (En,Fr,Es)",
+          "hash": "e51af95bf10261e95814527f05aaddd0",
+          "serial": "BQ3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

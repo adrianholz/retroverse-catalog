@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0000715",
+  "title": "Ice Climber",
+  "year": 1985,
+  "releases": [
+    {
+      "id": "RVR-0000715",
+      "system": "nes",
+      "year": 1985,
+      "versions": [
+        {
+          "name": "Ice Climber (Japan) (En)",
+          "hash": "f19cca57b6d350454c64149db8242419",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ice Climber (USA) (e-Reader)",
+          "hash": "8c1b261dfefee35a1af18e49f92973cf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ice Climber (USA, Europe, Asia) (En)",
+          "hash": "c9c94df2ebb19bd6d717b2cfbf977574",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

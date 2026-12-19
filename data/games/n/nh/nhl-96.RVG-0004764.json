@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0004764",
+  "title": "NHL 96",
+  "year": 1995,
+  "developer": "High Score Productions",
+  "releases": [
+    {
+      "id": "RVR-0004794",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "NHL 96 (Europe)",
+          "hash": "cff67a517f479b64189c0a248d3c3d8d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 96 (Europe) (Sample)",
+          "hash": "230a14ac538832b685ea7e65a9558b1f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 96 (USA)",
+          "hash": "5558aa840d9f842b7a6c97b26c80c244",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024556",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "NHL 96 (USA, Europe)",
+          "hash": "89e7e0fbe8db82b1f2dd7beafcc4e7fb",
+          "serial": "T-172036-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040916",
+  "title": "Dragon's Crown",
+  "releases": [
+    {
+      "id": "RVR-0041580",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dragon's Crown (Asia) (Zh,Ko)",
+          "serial": "BCAS-20298, BCAS-20335",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon's Crown (Europe)",
+          "serial": "BLES-01950",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon's Crown (Japan)",
+          "serial": "BLJM-61041",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon's Crown (USA, Asia)",
+          "serial": "BCAS-20290, BLUS-30767",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

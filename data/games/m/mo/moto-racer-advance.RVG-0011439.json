@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011439",
+  "title": "Moto Racer Advance",
+  "year": 2002,
+  "developer": "Adeline Software",
+  "releases": [
+    {
+      "id": "RVR-0011678",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Moto Racer Advance (Europe) (En,Fr,De,Es,It)",
+          "hash": "d3b2ab65c92e18df21788c4b30128041",
+          "serial": "A9MP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Moto Racer Advance (USA) (En,Fr,De,Es,It)",
+          "hash": "77fdfc944c31ccb0270c73e801cc20b0",
+          "serial": "A9ME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

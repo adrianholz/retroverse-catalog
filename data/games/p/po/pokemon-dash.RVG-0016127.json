@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0016127",
+  "title": "Pokemon Dash",
+  "year": 2005,
+  "developer": "Ambrella",
+  "releases": [
+    {
+      "id": "RVR-0016377",
+      "system": "nds",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Pokemon Dash (Europe) (En,Fr,De,Es,It)",
+          "serial": "APDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Dash (Japan)",
+          "serial": "APDJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Dash (Korea)",
+          "serial": "APDK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Dash (USA)",
+          "serial": "APDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

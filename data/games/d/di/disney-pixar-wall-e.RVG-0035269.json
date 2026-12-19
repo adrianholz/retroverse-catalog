@@ -1,0 +1,57 @@
+{
+  "id": "RVG-0035269",
+  "title": "Disney-Pixar WALL-E",
+  "releases": [
+    {
+      "id": "RVR-0035933",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Disney-Pixar WALL-E (Australia)",
+          "serial": "SLES-55184/ANZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar WALL-E (Europe) (En,Es,Pt)",
+          "serial": "SLES-55186",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar WALL-E (Europe) (En,Fr)",
+          "serial": "SLES-55185",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar WALL-E (Europe) (Fr,Nl)",
+          "serial": "SLES-55187",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar WALL-E (Europe) (It,El)",
+          "serial": "SLES-55195",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar WALL-E (Poland) (Pl,Cs)",
+          "serial": "SLES-55196",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar WALL-E (Russia)",
+          "serial": "SLES-55193",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar WALL-E (Scandinavia) (En,Sv,No,Da)",
+          "serial": "SLES-55194",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar WALL-E (USA) (En,Fr,Es)",
+          "serial": "SLUS-21736",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

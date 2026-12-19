@@ -1,0 +1,41 @@
+{
+  "id": "RVG-0049069",
+  "title": "Artillery Duel",
+  "year": 1983,
+  "developer": "Xonox",
+  "releases": [
+    {
+      "id": "RVR-0049764",
+      "system": "atari2600",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Artillery Duel (Europe)",
+          "hash": "589c73bbcd77db798cb92a992b4c06c3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Artillery Duel (USA)",
+          "hash": "c77c35a6fc3c0f12bf9e8bae48cba54b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Artillery Duel (USA) (Alt)",
+          "hash": "d341d39774277cee6a1d378a013f92ac",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053139",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Artillery Duel (USA)",
+          "hash": "fabbbf6dfcb0628fa33b476750a492f8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

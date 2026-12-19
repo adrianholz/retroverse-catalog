@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0000836",
+  "title": "Kid Niki - Radical Ninja",
+  "year": 1987,
+  "releases": [
+    {
+      "id": "RVR-0000836",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Kid Niki - Radical Ninja (USA)",
+          "hash": "119f54174359d9c2ab8e4ec2c1836be2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kid Niki - Radical Ninja (USA) (Rev 1)",
+          "hash": "669faa38f33b875a4f32f3e0dbf77ada",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

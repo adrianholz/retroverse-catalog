@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011554",
+  "title": "Peter Pan - The Motion Picture Event",
+  "year": 2003,
+  "developer": "Saffire",
+  "releases": [
+    {
+      "id": "RVR-0011793",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Peter Pan - The Motion Picture Event (Europe) (En,Fr,De,Es,It)",
+          "hash": "07826e89f368fdcfe22590d578b63b4b",
+          "serial": "BPTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Peter Pan - The Motion Picture Event (USA)",
+          "hash": "fc7542ef483c03eb22000837c38bfc1d",
+          "serial": "BPTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

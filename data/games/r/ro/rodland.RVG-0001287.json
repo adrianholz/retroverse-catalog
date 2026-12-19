@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0001287",
+  "title": "Rodland",
+  "year": 1993,
+  "developer": "Jaleco",
+  "releases": [
+    {
+      "id": "RVR-0001287",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Rodland (Europe)",
+          "hash": "0de9520f38cd7b1e59cc285ad57c3852",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007906",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Rodland (Europe)",
+          "hash": "e4fcc98cf30ab2db7d3c08f322667be1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

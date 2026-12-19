@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032424",
+  "title": "SD Gundam - GGeneration",
+  "releases": [
+    {
+      "id": "RVR-0033088",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "SD Gundam - GGeneration (Japan)",
+          "serial": "SLPS-01560",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SD Gundam - GGeneration (Japan) (Rev 1)",
+          "serial": "SLPS-01560, SLPS-91133",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SD Gundam - GGeneration (Premium Disc) (Japan)",
+          "serial": "SLPS-01561",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

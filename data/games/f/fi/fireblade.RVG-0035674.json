@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035674",
+  "title": "FireBlade",
+  "releases": [
+    {
+      "id": "RVR-0036338",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "FireBlade (Europe)",
+          "serial": "SLES-50716",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FireBlade (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50995",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FireBlade (USA)",
+          "serial": "SLUS-20198",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

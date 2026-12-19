@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023950",
+  "title": "Mega Bomberman",
+  "year": 1994,
+  "developer": "Westone",
+  "releases": [
+    {
+      "id": "RVR-0024473",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Mega Bomberman (Europe, Korea) (En)",
+          "hash": "5a94b1e8792bb3572db92c2019d99377",
+          "serial": "MK-1573-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Bomberman (USA)",
+          "hash": "514f6cad98f5f632d680983a050fffc4",
+          "serial": "MK-1573-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

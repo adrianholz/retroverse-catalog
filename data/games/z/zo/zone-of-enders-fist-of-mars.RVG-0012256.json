@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012256",
+  "title": "Zone of the Enders - The Fist of Mars",
+  "year": 2002,
+  "developer": "WinkySoft",
+  "releases": [
+    {
+      "id": "RVR-0012506",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Zone of the Enders - The Fist of Mars (Europe) (En,Fr,De)",
+          "hash": "55b8193f7a2e96d6af029e2411fe22cb",
+          "serial": "AZEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zone of the Enders - The Fist of Mars (USA)",
+          "hash": "b9c0646696297fb21cfad315c434cc2a",
+          "serial": "AZEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

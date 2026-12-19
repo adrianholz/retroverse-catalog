@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010465",
+  "title": "Boulder Dash EX",
+  "year": 2003,
+  "developer": "Nobilis",
+  "releases": [
+    {
+      "id": "RVR-0010689",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Boulder Dash EX (Europe) (En,Fr,De)",
+          "hash": "70ed2328306fa863bf144b7fdcdbfdfd",
+          "serial": "ABDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Boulder Dash EX (Japan)",
+          "hash": "3cc5e954f8adc6d313c44da31e3f8a5c",
+          "serial": "ABDJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Boulder Dash EX (USA)",
+          "hash": "8653d5731f4effd21e435b9a274023a4",
+          "serial": "ABDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

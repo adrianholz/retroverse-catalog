@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022272",
+  "title": "Home Mahjong",
+  "year": 1984,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022525",
+      "system": "sg1000",
+      "year": 1984,
+      "versions": [
+        {
+          "name": "Home Mahjong (Japan)",
+          "hash": "d7322428a4fb49ac593f80f30d3c7bd3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Home Mahjong (Japan) (Rev 1)",
+          "hash": "33c4b489f61086c10e9f713519ddc7bc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

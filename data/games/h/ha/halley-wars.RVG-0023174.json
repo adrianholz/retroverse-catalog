@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023174",
+  "title": "Halley Wars",
+  "year": 1991,
+  "developer": "ITL",
+  "releases": [
+    {
+      "id": "RVR-0023492",
+      "system": "gamegear",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Halley Wars (Japan) (En)",
+          "hash": "9b26a17f41f2f0dc508d0815945e2634",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Halley Wars (USA, Europe, Brazil) (En)",
+          "hash": "1ef93397c3c6d2049b0701d69255a22b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

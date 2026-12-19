@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027325",
+  "title": "Hydro Thunder",
+  "releases": [
+    {
+      "id": "RVR-0027989",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Hydro Thunder (Europe)",
+          "serial": "T-9702D-51",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hydro Thunder (USA)",
+          "serial": "T-9702N",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hydro Thunder (USA) (Rev 1)",
+          "serial": "T-9702N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

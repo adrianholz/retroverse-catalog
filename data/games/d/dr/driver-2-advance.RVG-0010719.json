@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010719",
+  "title": "Driver 2 Advance",
+  "year": 2002,
+  "developer": "Sennari Interactive",
+  "releases": [
+    {
+      "id": "RVR-0010950",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Driver 2 Advance (Europe) (En,Fr,De,Es,It)",
+          "hash": "dc99bcca77ec59c109576b867ab2b3ea",
+          "serial": "ADUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Driver 2 Advance (USA)",
+          "hash": "beab4156e466e97dc7f0b16948d371b7",
+          "serial": "ADUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

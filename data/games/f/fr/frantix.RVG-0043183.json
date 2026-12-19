@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043183",
+  "title": "Frantix",
+  "releases": [
+    {
+      "id": "RVR-0043847",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Frantix (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00175",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Frantix (Korea)",
+          "serial": "ULKS-46039",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Frantix (USA)",
+          "serial": "ULUS-10039",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

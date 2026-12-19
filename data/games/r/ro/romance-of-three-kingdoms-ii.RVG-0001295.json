@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0001295",
+  "title": "Romance of the Three Kingdoms II",
+  "year": 1991,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0001295",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Romance of the Three Kingdoms II (USA)",
+          "hash": "e5eaa4ac9bfd692c135fc1df58f0f271",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0005084",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Romance of the Three Kingdoms II (USA)",
+          "hash": "014e13bbf8de8b987dd2a8d597424a90",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024736",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Romance of the Three Kingdoms II (USA)",
+          "hash": "e2bc92714f45c1e2b168a41ca09cc7f4",
+          "serial": "T-76016-10",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

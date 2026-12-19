@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005329",
+  "title": "Super Double Dragon",
+  "year": 1992,
+  "developer": "Tecmo",
+  "releases": [
+    {
+      "id": "RVR-0005368",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Super Double Dragon (Europe)",
+          "hash": "a749634233fcbcf77ccb1df28b985ea8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Double Dragon (USA)",
+          "hash": "38129cf359c7bc93a82358fa305b07ae",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

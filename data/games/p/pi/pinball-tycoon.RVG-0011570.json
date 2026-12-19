@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011570",
+  "title": "Pinball Tycoon",
+  "year": 2003,
+  "developer": "Ignition Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0011810",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Pinball Tycoon (Europe)",
+          "hash": "4fb2b65a3388a137a681530ec11494e7",
+          "serial": "A2TP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pinball Tycoon (USA)",
+          "hash": "e0adff6ebe33cd13b57a7041f14599d8",
+          "serial": "A2TE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

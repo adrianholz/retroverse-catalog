@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019133",
+  "title": "Batman - Dark Tomorrow",
+  "releases": [
+    {
+      "id": "RVR-0019384",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Batman - Dark Tomorrow (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "DL-DOL-GBMP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman - Dark Tomorrow (Japan)",
+          "serial": "DL-DOL-GBMJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman - Dark Tomorrow (USA) (Rev 1)",
+          "serial": "DL-DOL-GBME-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

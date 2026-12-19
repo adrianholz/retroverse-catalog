@@ -1,0 +1,54 @@
+{
+  "id": "RVG-0022629",
+  "title": "Space Harrier",
+  "year": 1995,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022897",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Space Harrier (Europe)",
+          "hash": "dde5d7a2694e6917bafab185594a267e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Harrier (Japan, USA) (En)",
+          "hash": "b2e5047df186af7c02da17f1b285ae4f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023691",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Space Harrier (World)",
+          "hash": "cd3809b8d6d32144c45de8e102623aa0",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025666",
+      "system": "sega32x",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Space Harrier (Europe)",
+          "hash": "4619e328e1719bee165941d891c08d81",
+          "serial": "MK-84505-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Harrier (Japan, USA) (En)",
+          "hash": "6180e973f678bfc96705e8be4e0783f1",
+          "serial": "MK-84505-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

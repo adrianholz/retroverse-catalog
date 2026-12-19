@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0007180",
+  "title": "George Foreman's KO Boxing",
+  "developer": "Sims",
+  "releases": [
+    {
+      "id": "RVR-0007281",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "George Foreman's KO Boxing (USA, Europe)",
+          "hash": "8a4245cbeb1d6400b4cb586790400b60",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0022727",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "George Foreman's KO Boxing (Europe, Brazil) (En)",
+          "hash": "31cf051d130a64e211d3ccb37c5653f7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023485",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "George Foreman's KO Boxing (USA, Europe)",
+          "hash": "c5d2aadb57d9827a24c69a80014b4ecf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

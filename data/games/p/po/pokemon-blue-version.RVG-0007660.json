@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0007660",
+  "title": "Pokemon - Blue Version",
+  "year": 1998,
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0007816",
+      "system": "gb",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Pokemon - Blue Version (USA, Europe) (Debug) (SGB Enhanced)",
+          "hash": "10f440169e3f32c35880c9dcc813e6a2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - Blue Version (USA, Europe) (SGB Enhanced)",
+          "hash": "50927e843568814f7ed45ec4f944bd8b",
+          "serial": "APEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

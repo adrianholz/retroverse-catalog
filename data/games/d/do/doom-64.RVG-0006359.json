@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0006359",
+  "title": "Doom 64",
+  "year": 1997,
+  "developer": "Midway Studios San Diego",
+  "releases": [
+    {
+      "id": "RVR-0006405",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Doom 64 (Europe)",
+          "hash": "190ccca6526dc4a1f611e3b40f5131c0",
+          "serial": "NDMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doom 64 (Japan)",
+          "hash": "06f15ef2228c1b1147c41dccaa07d9de",
+          "serial": "NDMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doom 64 (USA)",
+          "hash": "b67748b64a2cc7efd2f3ad4504561e0e",
+          "serial": "NDME",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doom 64 (USA) (Rev 1)",
+          "hash": "1b1378bb9ee819f740550f566745af73",
+          "serial": "NDME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

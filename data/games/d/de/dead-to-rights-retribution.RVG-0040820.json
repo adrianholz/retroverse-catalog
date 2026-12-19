@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040820",
+  "title": "Dead to Rights - Retribution",
+  "releases": [
+    {
+      "id": "RVR-0041484",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dead to Rights - Retribution (Europe) (En,Fr,Es,It)",
+          "serial": "BLES-00824",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead to Rights - Retribution (Japan)",
+          "serial": "BLJS-10082",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead to Rights - Retribution (USA) (En,Fr,Es,It)",
+          "serial": "BLUS-30278",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

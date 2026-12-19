@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041310",
+  "title": "Journey Collector's Edition",
+  "releases": [
+    {
+      "id": "RVR-0041974",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Journey Collector's Edition (Asia) (En,Zh)",
+          "serial": "BCAS-20247",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Journey Collector's Edition (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-01740",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Journey Collector's Edition (USA)",
+          "serial": "BCUS-98377",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

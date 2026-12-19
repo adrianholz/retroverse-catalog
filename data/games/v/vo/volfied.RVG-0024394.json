@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0024394",
+  "title": "Volfied",
+  "year": 1989,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0025026",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Volfied (Japan) (En)",
+          "hash": "9746b03a917b3e26f054992c8babc940",
+          "serial": "T-11103",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0049163",
+      "system": "pcengine",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Volfied (Japan) (En)",
+          "hash": "998cfe18bf12b235462d21eb6d80c25f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

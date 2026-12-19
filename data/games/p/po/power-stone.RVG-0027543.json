@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027543",
+  "title": "Power Stone",
+  "releases": [
+    {
+      "id": "RVR-0028207",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Power Stone (Europe)",
+          "serial": "T-36801D-61, T-36801D-64",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Stone (Japan)",
+          "serial": "T-1201M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Stone (Japan) (Tentou Taikenban)",
+          "serial": "610-7115",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Stone (USA)",
+          "serial": "T-1201N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

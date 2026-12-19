@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011486",
+  "title": "Need for Speed - Porsche Unleashed",
+  "year": 2004,
+  "developer": "Pocketeers",
+  "releases": [
+    {
+      "id": "RVR-0011725",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Need for Speed - Porsche Unleashed (Europe) (En,Fr,De,Es,It)",
+          "hash": "c6a927c20fbb7b5b1570f9e6c804b54b",
+          "serial": "AZFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Porsche Unleashed (USA)",
+          "hash": "7406c224589f1a2f57feff5eb3c177c3",
+          "serial": "AZFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032884",
+  "title": "Sonata",
+  "releases": [
+    {
+      "id": "RVR-0033548",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Sonata (Japan) (Disc 1)",
+          "serial": "SLPS-01843",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonata (Japan) (Disc 2)",
+          "serial": "SLPS-01844",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonata (Japan) (Profile Disc)",
+          "serial": "SLPM-80318",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

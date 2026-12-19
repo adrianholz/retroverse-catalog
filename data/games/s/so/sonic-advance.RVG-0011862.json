@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0011862",
+  "title": "Sonic Advance",
+  "year": 2001,
+  "developer": "Dimps / Sonic Team",
+  "releases": [
+    {
+      "id": "RVR-0012110",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Sonic Advance (Europe) (En,Ja,Fr,De,Es)",
+          "hash": "93a2f28339858e955e4f17060e038bcd",
+          "serial": "ASOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Advance (Japan) (En,Ja)",
+          "hash": "b62f11b1d014d5c5c2dd703676cb443d",
+          "serial": "ASOJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Advance (Japan) (En,Ja) (Rev 1)",
+          "hash": "9e02f1c9f26f40905d43188b2bd2d98e",
+          "serial": "ASOJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Advance (Japan) (En,Ja) (Rev 1) (Virtual Console)",
+          "hash": "d2bc5687ac40a62f74daf3fb219644e5",
+          "serial": "ASOJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Advance (USA) (En,Ja)",
+          "hash": "49ecc8ef1988e7ae81fbda1b4cf71eed",
+          "serial": "ASOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0002273",
+  "title": "The Fantastic Adventures of Dizzy",
+  "releases": [
+    {
+      "id": "RVR-0002273",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Fantastic Adventures of Dizzy, The (Europe) (En,Fr,De) (Unl)",
+          "hash": "60718c4d23e2c63770e271d78104a92d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantastic Adventures of Dizzy, The (USA) (Aladdin Compact Cartridge) (Unl)",
+          "hash": "8c8e0f565257835befb2fd727049b413",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantastic Adventures of Dizzy, The (USA) (Unl)",
+          "hash": "6d737d70286a700c2f0352f22d95b688",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

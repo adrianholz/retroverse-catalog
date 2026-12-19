@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012802",
+  "title": "Arkanoid DS",
+  "releases": [
+    {
+      "id": "RVR-0013052",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Arkanoid DS (Europe) (En,Fr,De,Es,It)",
+          "serial": "YAAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Arkanoid DS (Japan)",
+          "serial": "YAAJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Arkanoid DS (USA) (En,Fr,De,Es,It)",
+          "serial": "YAAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

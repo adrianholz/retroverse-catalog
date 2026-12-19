@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013118",
+  "title": "Camp Rock - The Final Jam",
+  "releases": [
+    {
+      "id": "RVR-0013368",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Camp Rock - The Final Jam (Europe) (En,Fr,De,Es,It,Nl) (NDSi Enhanced)",
+          "serial": "VCMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Camp Rock - The Final Jam (Europe) (En,Sv,No,Da) (NDSi Enhanced)",
+          "serial": "VCMV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Camp Rock - The Final Jam (USA) (En,Fr,Es) (NDSi Enhanced)",
+          "serial": "VCME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

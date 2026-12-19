@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007383",
+  "title": "Legend of the River King GB",
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0007511",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Legend of the River King GB (Australia) (SGB Enhanced)",
+          "hash": "55ad8dd2a99a840f3726600380b44315",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of the River King GB (USA) (SGB Enhanced)",
+          "hash": "e54042d63d3671719b95d311731c02e4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

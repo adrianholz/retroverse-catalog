@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0051232",
+  "title": "Alice in Wonderland",
+  "releases": [
+    {
+      "id": "RVR-0052034",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Alice in Wonderland (Europe)",
+          "serial": "690-065-2, 810-0014",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alice in Wonderland (Netherlands)",
+          "serial": "814-0036",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alice in Wonderland (USA)",
+          "serial": "310690065-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

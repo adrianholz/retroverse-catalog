@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022583",
+  "title": "R.C. Grand Prix",
+  "developer": "Absolute Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0022849",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "R.C. Grand Prix (USA, Europe, Brazil) (En)",
+          "hash": "b30e60b91960a0f2a89fc133410770df",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023641",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "R.C. Grand Prix (USA)",
+          "hash": "d087b25d96f3f3e9338b0b5ec4fc2aa5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

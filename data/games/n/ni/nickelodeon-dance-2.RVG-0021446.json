@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021446",
+  "title": "Nickelodeon Dance 2",
+  "releases": [
+    {
+      "id": "RVR-0021697",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Nickelodeon Dance 2 (Australia)",
+          "serial": "RVL-SU2P-UKV-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Dance 2 (Europe) (En,Fr,Es,Nl)",
+          "serial": "RVL-SU2X-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Dance 2 (USA)",
+          "serial": "RVL-SU2E-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

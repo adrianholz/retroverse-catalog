@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020050",
+  "title": "Wallace & Gromit in Project Zoo",
+  "releases": [
+    {
+      "id": "RVR-0020301",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Wallace & Gromit in Project Zoo (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GWLX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wallace & Gromit in Project Zoo (UK)",
+          "serial": "DL-DOL-GWLP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wallace & Gromit in Project Zoo (USA)",
+          "serial": "DL-DOL-GWLE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

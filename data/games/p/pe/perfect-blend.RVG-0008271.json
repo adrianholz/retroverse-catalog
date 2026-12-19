@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0008271",
+  "title": "Perfect Blend",
+  "releases": [
+    {
+      "id": "RVR-0008461",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Perfect Blend (World) (v0.9) (Aftermarket) (Unl)",
+          "hash": "ffb546c576fdbb14c2c62409ff53943d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Perfect Blend (World) (v0.9) (Bugfix) (Aftermarket) (Unl)",
+          "hash": "57e9f964e17ebbdbf929968cbb42cf62",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

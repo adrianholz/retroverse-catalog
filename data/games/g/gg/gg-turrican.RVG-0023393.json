@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0023393",
+  "title": "GG Turrican",
+  "releases": [
+    {
+      "id": "RVR-0023805",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "GG Turrican (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "31c3b01106796cd8efc1699712d1b271",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GG Turrican (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "880f8daea46ebd93caad2f4d4cd4a3d1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

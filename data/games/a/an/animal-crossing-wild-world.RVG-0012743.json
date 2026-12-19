@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0012743",
+  "title": "Animal Crossing - Wild World",
+  "year": 2006,
+  "developer": "Nintendo EAD",
+  "releases": [
+    {
+      "id": "RVR-0012993",
+      "system": "nds",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Animal Crossing - Wild World (Europe) (En,Fr,De,Es,It)",
+          "serial": "ADMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Animal Crossing - Wild World (Europe) (En,Fr,De,Es,It) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Animal Crossing - Wild World (USA)",
+          "serial": "ADME",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Animal Crossing - Wild World (USA) (Rev 1)",
+          "serial": "ADME",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Animal Crossing - Wild World (USA) (Rev 1) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

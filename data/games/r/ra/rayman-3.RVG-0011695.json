@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0011695",
+  "title": "Rayman 3",
+  "year": 2003,
+  "releases": [
+    {
+      "id": "RVR-0011937",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Rayman 3 (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)",
+          "hash": "14d8dddf41901b02db25a04ab587664b",
+          "serial": "AYZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman 3 (USA) (En,Fr,Es)",
+          "hash": "a8c8ff92a6b366fc0e363eb80201c367",
+          "serial": "AYZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

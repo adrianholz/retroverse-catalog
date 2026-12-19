@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003183",
+  "title": "Toobin'",
+  "releases": [
+    {
+      "id": "RVR-0003183",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Toobin' (Korea) (En) (Supercom) (Unl)",
+          "hash": "fcbd7f25ceac4877e839f9264b4a82c8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toobin' (USA) (Unl)",
+          "hash": "6d87b3cb41d36eba79e6e5cc3a6666f1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047596",
+  "title": "Rocksmith",
+  "releases": [
+    {
+      "id": "RVR-0048260",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Rocksmith (USA)",
+          "serial": "US-2163",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rocksmith (USA) (En,Fr,Es) (Best Buy Edition)",
+          "serial": "US-2163",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rocksmith (World) (En,Ja,Fr,De,Es,It,Nl) (Guitar and Bass)",
+          "serial": "US-2163",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

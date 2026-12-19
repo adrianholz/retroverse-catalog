@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0044128",
+  "title": "Puzzle Quest - Challenge of the Warlords",
+  "releases": [
+    {
+      "id": "RVR-0044792",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Puzzle Quest - Challenge of the Warlords (Europe)",
+          "serial": "ULES-00720",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puzzle Quest - Challenge of the Warlords (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00909",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puzzle Quest - Challenge of the Warlords (USA)",
+          "serial": "ULUS-10225",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puzzle Quest - Challenge of the Warlords (USA) (Trade Demo)",
+          "serial": "ULUS-80018",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

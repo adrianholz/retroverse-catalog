@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0009218",
+  "title": "Razor Freestyle Scooter",
+  "year": 2001,
+  "developer": "Crawfish Interactive",
+  "releases": [
+    {
+      "id": "RVR-0009435",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Razor Freestyle Scooter (USA)",
+          "hash": "79f6386969a59d4974aece5dc7ed1f3f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0011943",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Razor Freestyle Scooter (USA)",
+          "hash": "180a4c25cb809435f85f7fb81bc2495f",
+          "serial": "ARFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

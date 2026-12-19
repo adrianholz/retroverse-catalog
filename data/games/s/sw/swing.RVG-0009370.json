@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0009370",
+  "title": "Swing",
+  "releases": [
+    {
+      "id": "RVR-0009590",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Swing (Europe) (En,Fr,De,Es,It) (Proto)",
+          "hash": "7106845f7e0dca5abf221bd5765b587e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Swing (Germany)",
+          "hash": "c53d2f538f6a5f421c87f935a42aa912",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

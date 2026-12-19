@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0035950",
+  "title": "The Godfather",
+  "releases": [
+    {
+      "id": "RVR-0036614",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Godfather, The (Europe) (En,Nl,Pt,Sv,Da,Pl)",
+          "serial": "SLES-53967",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Godfather, The (Japan)",
+          "serial": "SLPM-66710, SLPM-66966",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "RVG-0000704",
+  "title": "Hudson Hawk",
+  "year": 1991,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0000704",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Hudson Hawk (Europe)",
+          "hash": "be218dbeec8b912e3907d03295b0b0e6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hudson Hawk (Japan)",
+          "hash": "a1d820dff01afd96d0f773b785007ac4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hudson Hawk (USA)",
+          "hash": "34db58de82a102c28619f650014d7aec",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007366",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Hudson Hawk (Europe) (Proto)",
+          "hash": "d736b55291d7dae4d9c3f1e74fbff0da",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hudson Hawk (Japan)",
+          "hash": "2f53a8739acac44fe6400dfdaed01a81",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hudson Hawk (USA)",
+          "hash": "9c1efb1bd07fd91765f680e7e9bc44f1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

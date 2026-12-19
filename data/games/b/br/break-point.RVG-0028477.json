@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028477",
+  "title": "Break Point",
+  "releases": [
+    {
+      "id": "RVR-0029141",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Break Point (Europe) (En,Fr)",
+          "serial": "SLES-00258",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Break Point (Japan)",
+          "serial": "SLPM-86044",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

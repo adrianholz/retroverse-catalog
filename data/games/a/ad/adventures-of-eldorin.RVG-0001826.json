@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0001826",
+  "title": "Adventures of Eldorin",
+  "releases": [
+    {
+      "id": "RVR-0001826",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Adventures of Eldorin (World) (Aftermarket) (Unl)",
+          "hash": "64ef44a033a9f7ac6bd12c08b14f46c3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Adventures of Eldorin (World) (Demo 1) (Byte-Off 2019) (Aftermarket) (Unl)",
+          "hash": "657848e93dc0e66ba906b57c7246d590",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Adventures of Eldorin (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "9840a30fc31079f917545dc32112cfff",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

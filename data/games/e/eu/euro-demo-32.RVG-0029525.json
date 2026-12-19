@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029525",
+  "title": "Euro Demo 32",
+  "releases": [
+    {
+      "id": "RVR-0030189",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Euro Demo 32 (Europe, Australia)",
+          "serial": "SCED-00828",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 32 (France)",
+          "serial": "SCED-01852",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

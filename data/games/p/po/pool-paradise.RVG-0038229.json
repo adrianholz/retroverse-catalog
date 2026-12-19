@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038229",
+  "title": "Pool Paradise",
+  "releases": [
+    {
+      "id": "RVR-0038893",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Pool Paradise (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52246",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pool Paradise (USA)",
+          "serial": "SLUS-20987",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

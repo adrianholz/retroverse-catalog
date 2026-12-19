@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010657",
+  "title": "Disney Sports - Soccer",
+  "year": 2002,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0010886",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Disney Sports - Soccer (Japan)",
+          "hash": "f71bb7305c4aa4ff83d83d949add1126",
+          "serial": "A6DJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Sports - Soccer (USA)",
+          "hash": "496e1d4c049692f0ace43ec3eefc708e",
+          "serial": "A6DE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

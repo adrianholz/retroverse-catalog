@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011738",
+  "title": "Rockman EXE 6 - Dennoujuu Gregar",
+  "year": 2005,
+  "developer": "Capcom Production Studio 2",
+  "releases": [
+    {
+      "id": "RVR-0011982",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Rockman EXE 6 - Dennoujuu Gregar (Japan)",
+          "hash": "053cf73404dcc39be7cbd77c8e833150",
+          "serial": "BR5J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman EXE 6 - Dennoujuu Gregar (Japan) (Virtual Console)",
+          "hash": "de2f2ca8f0d03a8a2e14258dac2581fd",
+          "serial": "BR5J",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

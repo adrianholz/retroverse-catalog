@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0007950",
+  "title": "Total Carnage",
+  "year": 2005,
+  "developer": "Midway",
+  "releases": [
+    {
+      "id": "RVR-0008131",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Total Carnage (USA, Europe)",
+          "hash": "6e8ea043087f4ca441866b03389575e2",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0051089",
+      "system": "jaguar",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Total Carnage (World) (Aftermarket) (Unl)",
+          "hash": "5f14d7c3da4e0f26f736158ffb95ce05",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Total Carnage (World) (Aftermarket) (Unl)",
+          "hash": "6a49fe73b5855c374fe6102dc972d22b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006480",
+  "title": "The Legend of Zelda - Ocarina of Time - Master Quest",
+  "year": 2003,
+  "developer": "Nintendo EAD",
+  "releases": [
+    {
+      "id": "RVR-0006526",
+      "system": "n64",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Legend of Zelda, The - Ocarina of Time - Master Quest (Europe) (En,Fr,De) (Zelda Collection)",
+          "hash": "1618403427e4344a57833043db5ce3c3",
+          "serial": "NZLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Ocarina of Time - Master Quest (Europe) (GameCube) (Debug)",
+          "hash": "09ae099051bdf6377d482d1944171dfc",
+          "serial": "NZLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Ocarina of Time - Master Quest (USA) (GameCube)",
+          "hash": "da35577fe54579f6a266931cc75f512d",
+          "serial": "CZLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027636",
+  "title": "Sega Bass Fishing",
+  "releases": [
+    {
+      "id": "RVR-0028300",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Sega Bass Fishing (Europe)",
+          "serial": "950-0012-50, MK-51006-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Bass Fishing (USA)",
+          "serial": "51006",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

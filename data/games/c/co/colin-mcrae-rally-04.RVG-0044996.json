@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044996",
+  "title": "Colin McRae Rally 04",
+  "releases": [
+    {
+      "id": "RVR-0045660",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Colin McRae Rally 04 (Asia)",
+          "serial": "CM-016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Colin McRae Rally 04 (Europe) (En,Fr,De,Es,It)",
+          "serial": "CM-016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Colin McRae Rally 04 (USA) (En,Fr,De,Es,It)",
+          "serial": "CM-016",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

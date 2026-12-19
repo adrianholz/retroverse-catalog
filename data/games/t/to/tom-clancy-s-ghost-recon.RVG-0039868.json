@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0039868",
+  "title": "Tom Clancy's Ghost Recon",
+  "releases": [
+    {
+      "id": "RVR-0040532",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tom Clancy's Ghost Recon (Europe) (En,Fr,Es,It)",
+          "serial": "SLES-51181",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon (Germany)",
+          "serial": "SLES-51182",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon (Japan)",
+          "serial": "SLPM-65244, SLPM-65954",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon (Korea)",
+          "serial": "SLKA-25031",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon (USA)",
+          "serial": "SLUS-20613, SLUS-20613GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

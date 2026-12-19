@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049782",
+  "title": "F-18 Hornet",
+  "developer": "Absolute Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0050547",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "F-18 Hornet (Europe)",
+          "hash": "e7709da8e49d3767301947a0a0b9d2e6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-18 Hornet (USA)",
+          "hash": "2251a6a0f3aec84cc0aff66fc9fa91e8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

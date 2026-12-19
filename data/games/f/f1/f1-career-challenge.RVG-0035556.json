@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0035556",
+  "title": "F1 Career Challenge",
+  "releases": [
+    {
+      "id": "RVR-0036220",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "F1 Career Challenge (Asia) (En,Fr,De)",
+          "serial": "SLAJ-15004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 Career Challenge (Europe, Australia) (En,Fr,De,It)",
+          "serial": "SLES-51584",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 Career Challenge (Japan)",
+          "serial": "SLPS-20295",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 Career Challenge (Korea) (En,Fr,De)",
+          "serial": "SLKA-15019",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 Career Challenge (USA) (En,Fr,De)",
+          "serial": "SLUS-20693",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

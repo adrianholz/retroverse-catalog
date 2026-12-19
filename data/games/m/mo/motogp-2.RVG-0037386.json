@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037386",
+  "title": "MotoGP 2",
+  "releases": [
+    {
+      "id": "RVR-0038050",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "MotoGP 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-50409",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotoGP 2 (Japan)",
+          "serial": "SLPS-20155",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotoGP 2 (USA)",
+          "serial": "SLUS-20285",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

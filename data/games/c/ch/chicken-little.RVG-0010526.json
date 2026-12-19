@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010526",
+  "title": "Chicken Little",
+  "year": 2005,
+  "developer": "Avalanche Software",
+  "releases": [
+    {
+      "id": "RVR-0010755",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Chicken Little (Japan)",
+          "hash": "a06268ee41dfe596990c1916a6ea0eca",
+          "serial": "BCHJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chicken Little (USA, Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "a64cd7fa9c84da61a4a358c321f248df",
+          "serial": "BCHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

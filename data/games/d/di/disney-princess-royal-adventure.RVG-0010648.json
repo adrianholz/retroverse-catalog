@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010648",
+  "title": "Disney Princess - Royal Adventure",
+  "year": 2006,
+  "developer": "Human Soft",
+  "releases": [
+    {
+      "id": "RVR-0010877",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Disney Princess - Royal Adventure (Europe) (En,Fr,De)",
+          "hash": "669fbbd100f67d864a2028be1217719d",
+          "serial": "BQNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Princess - Royal Adventure (USA)",
+          "hash": "76cdc3ec8b886f378ebc6de368399220",
+          "serial": "BQNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

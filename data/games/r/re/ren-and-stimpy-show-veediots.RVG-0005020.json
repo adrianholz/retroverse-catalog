@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005020",
+  "title": "The Ren & Stimpy Show - Veediots!",
+  "year": 1993,
+  "developer": "Imagineering",
+  "releases": [
+    {
+      "id": "RVR-0005054",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Ren & Stimpy Show, The - Veediots! (Europe)",
+          "hash": "f8b616f1efc3938ce4697b24e2c92188",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ren & Stimpy Show, The - Veediots! (USA)",
+          "hash": "104b810086ff026d92bb271d11d2dae6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

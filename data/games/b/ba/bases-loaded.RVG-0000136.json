@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0000136",
+  "title": "Bases Loaded",
+  "year": 1988,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0000136",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Bases Loaded (USA) (No EXP chip)",
+          "hash": "5e7ee5189148d51db90752b16b92100e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bases Loaded (USA) (Rev 1)",
+          "hash": "886de19635fea502b194a1abb287bc18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bases Loaded (USA) (Rev 2)",
+          "hash": "018aca63220b93506076f4784a27c0b8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bases Loaded (World) (Evercade)",
+          "hash": "8eb34a9ba1bd608dd223ac7d814eea59",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0006972",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Bases Loaded (USA)",
+          "hash": "c1c084439399dc1541ee555bcabb7700",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

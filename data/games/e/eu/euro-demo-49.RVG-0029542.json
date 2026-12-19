@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0029542",
+  "title": "Euro Demo 49",
+  "releases": [
+    {
+      "id": "RVR-0030206",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Euro Demo 49 (Europe, Australia)",
+          "serial": "SCED-01823",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 49 (France)",
+          "serial": "SCED-02653",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 49 (Italy)",
+          "serial": "SCED-02229",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 49 (Spain)",
+          "serial": "SCED-02230",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

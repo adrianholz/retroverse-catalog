@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0038869",
+  "title": "Shadow the Hedgehog",
+  "releases": [
+    {
+      "id": "RVR-0039533",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Shadow the Hedgehog (Europe, Australia) (En,Ja,Fr,De,Es,It)",
+          "serial": "SLES-53542",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow the Hedgehog (Japan) (En,Ja,Fr,De,Es,It)",
+          "serial": "SLPM-66166",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow the Hedgehog (Korea) (En,Ja,Fr,De,Es,It)",
+          "serial": "SLKA-25335",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow the Hedgehog (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "SLUS-21261, SLUS-21261GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0046585",
+  "title": "Dishonored",
+  "releases": [
+    {
+      "id": "RVR-0047249",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Dishonored (Europe)",
+          "serial": "BS-2019",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dishonored (Europe) (Fr,De,Es,It)",
+          "serial": "BS-2019",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dishonored (Europe) (Pl,Ru,Cs,Hu)",
+          "serial": "BS-2019",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dishonored (Japan) (En,Ja)",
+          "serial": "BS-2019",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dishonored (USA) (En,Fr,Es)",
+          "serial": "BS-2019",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

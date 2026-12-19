@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0008428",
+  "title": "Babe and Friends",
+  "developer": "Aqua Pacific",
+  "releases": [
+    {
+      "id": "RVR-0008621",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Babe and Friends (Europe) (En,Fr,De,Es,It) (GB Compatible)",
+          "hash": "146bc8912c207c200535b84c5acfb06a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Babe and Friends (USA) (GB Compatible)",
+          "hash": "5423b2d603c9d4381594aa3d68441a69",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

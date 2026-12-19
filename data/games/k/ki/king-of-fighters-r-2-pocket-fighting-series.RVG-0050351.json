@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0050351",
+  "title": "King of Fighters R-2 - Pocket Fighting Series",
+  "year": 1999,
+  "developer": "SNK",
+  "releases": [
+    {
+      "id": "RVR-0051142",
+      "system": "ngpc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "King of Fighters R-2 - Pocket Fighting Series (Japan) (En,Ja) (Demo 1)",
+          "hash": "ff89d298a437d6d442a3efdfd8820888",
+          "serial": "9004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Fighters R-2 - Pocket Fighting Series (Japan) (En,Ja) (Demo 2)",
+          "hash": "a0290f929c2b1970832002ba0505a644",
+          "serial": "9006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Fighters R-2 - Pocket Fighting Series (World) (En,Ja)",
+          "hash": "269ee4a53a63ec36f996fd9d205513ae",
+          "serial": "0023",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

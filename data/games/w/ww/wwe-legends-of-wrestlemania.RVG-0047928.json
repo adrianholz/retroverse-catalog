@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047928",
+  "title": "WWE Legends of WrestleMania",
+  "releases": [
+    {
+      "id": "RVR-0048592",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "WWE Legends of WrestleMania (Europe) (En,Fr,De,Es,It)",
+          "serial": "TQ-2104",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE Legends of WrestleMania (Japan) (En,Ja)",
+          "serial": "TQ-2104",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE Legends of WrestleMania (USA) (En,Fr)",
+          "serial": "TQ-2104",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0006454",
+  "title": "Jikkyou G1 Stable",
+  "year": 1999,
+  "releases": [
+    {
+      "id": "RVR-0006500",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Jikkyou G1 Stable (Japan)",
+          "hash": "878d8a26fd02fdb08200464cb6f566ef",
+          "serial": "NGSJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jikkyou G1 Stable (Japan) (Rev 1)",
+          "hash": "482bdd39ad2574b943db780b12a9bdfb",
+          "serial": "NGSJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

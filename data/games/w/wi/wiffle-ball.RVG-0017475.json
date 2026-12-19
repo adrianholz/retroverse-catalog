@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017475",
+  "title": "Wiffle Ball",
+  "releases": [
+    {
+      "id": "RVR-0017726",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Wiffle Ball (Europe) (En,Fr,De,Es,It)",
+          "serial": "AWBP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wiffle Ball (USA)",
+          "serial": "AWBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

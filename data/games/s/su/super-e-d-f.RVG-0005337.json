@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005337",
+  "title": "Super E.D.F.",
+  "year": 1991,
+  "developer": "Jaleco",
+  "releases": [
+    {
+      "id": "RVR-0005376",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Super E.D.F. (Japan) (En)",
+          "hash": "935c5b4e37904435042b3ee17a77950d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super E.D.F. (Japan) (En)",
+          "hash": "ab09f131dc565a9f2d4258cf52f27d2e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super E.D.F. (Japan) (En) (Switch Online)",
+          "hash": "e1d8fa655bb6216db6653c96d3307b75",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

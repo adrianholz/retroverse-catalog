@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000309",
+  "title": "Crystalis",
+  "year": 1990,
+  "developer": "SNK",
+  "releases": [
+    {
+      "id": "RVR-0000309",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Crystalis (USA)",
+          "hash": "dda34025966a23ae854d7947a3177f57",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crystalis (USA, Europe) (SNK 40th Anniversary Collection)",
+          "hash": "235934f9b4603ad336968ec667f0ad44",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

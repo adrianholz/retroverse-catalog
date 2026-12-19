@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0044069",
+  "title": "PoPoLoCrois",
+  "releases": [
+    {
+      "id": "RVR-0044733",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "PoPoLoCrois (Europe)",
+          "serial": "ULES-00291",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PoPoLoCrois (USA)",
+          "serial": "ULUS-10018",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

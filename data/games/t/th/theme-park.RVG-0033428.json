@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033428",
+  "title": "Theme Park",
+  "releases": [
+    {
+      "id": "RVR-0034092",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Theme Park (Europe) (En,Fr,De,Es,Sv)",
+          "serial": "SLES-00072",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Theme Park (Japan)",
+          "serial": "SLPS-00175",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Theme Park (Japan) (Rev 1)",
+          "serial": "SLPS-91013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Theme Park (USA)",
+          "serial": "SLUS-00017",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

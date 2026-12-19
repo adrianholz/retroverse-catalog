@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040850",
+  "title": "Disgaea 4 - A Promise Unforgotten",
+  "releases": [
+    {
+      "id": "RVR-0041514",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Disgaea 4 - A Promise Unforgotten (Asia)",
+          "serial": "BCAS-20185",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disgaea 4 - A Promise Unforgotten (Europe) (En,Fr)",
+          "serial": "BLES-01225",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disgaea 4 - A Promise Unforgotten (USA)",
+          "serial": "BLUS-30727",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

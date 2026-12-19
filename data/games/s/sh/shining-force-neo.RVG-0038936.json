@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038936",
+  "title": "Shining Force Neo",
+  "releases": [
+    {
+      "id": "RVR-0039600",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Shining Force Neo (Japan)",
+          "serial": "SLPM-65908",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shining Force Neo (USA)",
+          "serial": "SLUS-21206",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

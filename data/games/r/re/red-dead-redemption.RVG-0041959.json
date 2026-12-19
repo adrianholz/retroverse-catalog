@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041959",
+  "title": "Red Dead Redemption",
+  "releases": [
+    {
+      "id": "RVR-0042623",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Red Dead Redemption (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "BLES-00680",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Dead Redemption (Japan)",
+          "serial": "BLJM-60265",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Dead Redemption (USA, Asia) (En,Fr,De,Es,It)",
+          "serial": "BLAS-50203, BLUS-30418",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

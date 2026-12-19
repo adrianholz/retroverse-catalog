@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0039939",
+  "title": "Transformers - The Game",
+  "releases": [
+    {
+      "id": "RVR-0040603",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Transformers - The Game (Europe)",
+          "serial": "SLES-54755",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Transformers - The Game (Europe) (De,It)",
+          "serial": "SLES-54757",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Transformers - The Game (Europe) (Fr,Es)",
+          "serial": "SLES-54756",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Transformers - The Game (Japan)",
+          "serial": "SLPS-25834",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Transformers - The Game (Korea)",
+          "serial": "SLKA-25375",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Transformers - The Game (USA)",
+          "serial": "SLUS-21602, SLUS-21602GHP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

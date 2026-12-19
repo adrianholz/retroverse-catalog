@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034132",
+  "title": "187 - Ride or Die",
+  "releases": [
+    {
+      "id": "RVR-0034796",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "187 - Ride or Die (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-52276",
+          "source": "libretro-database"
+        },
+        {
+          "name": "187 - Ride or Die (Korea) (En,Fr,Es)",
+          "serial": "SLKA-25322",
+          "source": "libretro-database"
+        },
+        {
+          "name": "187 - Ride or Die (USA) (En,Fr,Es)",
+          "serial": "SLUS-21116",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

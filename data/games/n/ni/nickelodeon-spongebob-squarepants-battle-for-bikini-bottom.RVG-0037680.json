@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037680",
+  "title": "Nickelodeon SpongeBob SquarePants - Battle for Bikini Bottom",
+  "releases": [
+    {
+      "id": "RVR-0038344",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Nickelodeon SpongeBob SquarePants - Battle for Bikini Bottom (Europe) (v2.00)",
+          "serial": "SLES-51968",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon SpongeBob SquarePants - Battle for Bikini Bottom (Europe, Australia) (v1.01)",
+          "serial": "SLES-51968",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon SpongeBob SquarePants - Battle for Bikini Bottom (USA)",
+          "serial": "SLUS-20680, SLUS-20680GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

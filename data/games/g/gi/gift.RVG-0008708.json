@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0008708",
+  "title": "Gift",
+  "year": 2001,
+  "developer": "Cryo Interactive",
+  "releases": [
+    {
+      "id": "RVR-0008913",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Gift (Europe)",
+          "hash": "75b4faffd8e9c0277b911d1d0e6ece6a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gift (Europe) (Rev 1) (Proto)",
+          "hash": "0f3161b9427b5540ff20f0d793a5d047",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gift (Europe) (Sample)",
+          "hash": "bcf3e2445346b4ef40c1278b4b46408c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

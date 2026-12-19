@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0003753",
+  "title": "Batman - Revenge of the Joker",
+  "year": 1991,
+  "developer": "Ringler Studios",
+  "releases": [
+    {
+      "id": "RVR-0003768",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Batman - Revenge of the Joker (USA) (Proto)",
+          "hash": "ac85c4f7a23eb02b87a9900e6538b84c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023946",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Batman - Revenge of the Joker (USA)",
+          "hash": "6c31495e2f75c4643837558488b03947",
+          "serial": "T-015046-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0009160",
+  "title": "Potbound",
+  "year": 2022,
+  "releases": [
+    {
+      "id": "RVR-0009376",
+      "system": "gbc",
+      "year": 2022,
+      "versions": [
+        {
+          "name": "Potbound (World) (Proto) (GB Compatible)",
+          "hash": "90e6f6d8989d241d386bb1c021687099",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Potbound (World) (Proto) (GBJam 10) (GB Compatible)",
+          "hash": "7efce91cccc497e6cd816508ddec3437",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

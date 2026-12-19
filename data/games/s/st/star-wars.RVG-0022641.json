@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0022641",
+  "title": "Star Wars",
+  "year": 1993,
+  "developer": "Tiertex",
+  "releases": [
+    {
+      "id": "RVR-0022909",
+      "system": "mastersystem",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Star Wars (Europe, Brazil) (En)",
+          "hash": "2012a00d2ef01285e7bf077f78e975f5",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023701",
+      "system": "gamegear",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Star Wars (USA, Europe)",
+          "hash": "5330216b69cfd046abcc209cbc22d07e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars (USA, Europe) (Rev 1)",
+          "hash": "b1b543a313bf406d1cd049ac84b31f26",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

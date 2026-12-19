@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019911",
+  "title": "The Sims",
+  "releases": [
+    {
+      "id": "RVR-0020162",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Sims, The (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GCIP-EUR, DL-DOL-GCIP-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sims, The (Japan)",
+          "serial": "DL-DOL-G4PJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sims, The (USA)",
+          "serial": "DL-DOL-GCIE-USA-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

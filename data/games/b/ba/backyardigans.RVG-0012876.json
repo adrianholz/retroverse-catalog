@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0012876",
+  "title": "The Backyardigans",
+  "releases": [
+    {
+      "id": "RVR-0013126",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Backyardigans, The (Europe)",
+          "serial": "BBYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Backyardigans, The (USA)",
+          "serial": "BBYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

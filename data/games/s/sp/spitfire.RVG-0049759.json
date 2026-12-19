@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0049759",
+  "title": "Spitfire",
+  "year": 1982,
+  "releases": [
+    {
+      "id": "RVR-0050504",
+      "system": "atari5200",
+      "year": 1982,
+      "versions": [
+        {
+          "name": "Spitfire (USA) (Proto) (1982-12-05)",
+          "hash": "cd1c3f732c3432c4a642732182b1ea30",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spitfire (USA) (Proto) (1983-09-30)",
+          "hash": "de5f43da7c0a5536aab9b70f67654dd0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spitfire (USA) (Proto) (1983-10-13)",
+          "hash": "456d5c5ccc4e5adc4e3d7fc7deac732d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spitfire (USA) (Proto) (1983-11-03)",
+          "hash": "221d943b1043f5bdf2b0f25282183404",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

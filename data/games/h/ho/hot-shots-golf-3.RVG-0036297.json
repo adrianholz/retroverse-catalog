@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036297",
+  "title": "Hot Shots Golf 3",
+  "releases": [
+    {
+      "id": "RVR-0036961",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Hot Shots Golf 3 (Korea)",
+          "serial": "SCKA-20035, SCPS-56007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hot Shots Golf 3 (USA) (v1.01)",
+          "serial": "SCUS-97130",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hot Shots Golf 3 (USA) (v2.00)",
+          "serial": "SCUS-97130",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

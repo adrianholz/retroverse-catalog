@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048182",
+  "title": "Ballistix",
+  "year": 1991,
+  "developer": "Reflections Interactive",
+  "releases": [
+    {
+      "id": "RVR-0048846",
+      "system": "pcengine",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Ballistix (Japan) (En)",
+          "hash": "6de6635138b034e133720d11279b8ea7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ballistix (USA)",
+          "hash": "9610910760ed0c034961866ceb7d4e23",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

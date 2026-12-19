@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000904",
+  "title": "Little Ninja Brothers",
+  "year": 1990,
+  "developer": "Culture Brain",
+  "releases": [
+    {
+      "id": "RVR-0000904",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Little Ninja Brothers (Europe)",
+          "hash": "f1064c5b1a51cc5d11064bc47496529e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Little Ninja Brothers (USA)",
+          "hash": "a25f3cae44cabbbb4b4e36f07ff53645",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

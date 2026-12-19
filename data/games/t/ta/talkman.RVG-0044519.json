@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0044519",
+  "title": "TalkMan",
+  "releases": [
+    {
+      "id": "RVR-0045183",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "TalkMan (Europe, Australia) (En,Ja,Fr,De,Es,It)",
+          "serial": "UCES-00254",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TalkMan (Japan) (Soft Tantaiban)",
+          "serial": "UCJS-18018",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TalkMan (Japan, Asia) (En,Ja,Zh,Ko) (Microphone Doukonban)",
+          "serial": "UCAS-40039, UCJS-10009, UCJS-18017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TalkMan (Korea) (En,Ja,Zh,Ko)",
+          "serial": "UCKS-45012",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

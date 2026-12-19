@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005064",
+  "title": "S.O.S - Sink or Swim",
+  "year": 1994,
+  "developer": "Zeppelin Games",
+  "releases": [
+    {
+      "id": "RVR-0005100",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "S.O.S - Sink or Swim (Europe)",
+          "hash": "a21fd960d4a729175e0129e3aef1a046",
+          "source": "libretro-database"
+        },
+        {
+          "name": "S.O.S - Sink or Swim (USA)",
+          "hash": "0544fe7544b823f3f4886622c06b1021",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

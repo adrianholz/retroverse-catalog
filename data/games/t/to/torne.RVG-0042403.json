@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042403",
+  "title": "Torne",
+  "releases": [
+    {
+      "id": "RVR-0043067",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Torne (Japan) (v01.00)",
+          "serial": "BCJB-95006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Torne (Japan) (v01.10)",
+          "serial": "BCJB-95006.",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Torne (Japan) (v02.00)",
+          "serial": "BCJB-95006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Torne (Japan) (v04.00)",
+          "serial": "BCJB-95013, BCJD-89908",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

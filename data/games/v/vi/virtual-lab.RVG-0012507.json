@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0012507",
+  "title": "Virtual Lab",
+  "year": 1995,
+  "developer": "Nacoty",
+  "releases": [
+    {
+      "id": "RVR-0012757",
+      "system": "virtualboy",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Virtual Lab (Japan)",
+          "hash": "1cec316aca8827fdf99c685a1ee49dbc",
+          "serial": "VJVJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

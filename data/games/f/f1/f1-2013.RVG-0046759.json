@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046759",
+  "title": "F1 2013",
+  "releases": [
+    {
+      "id": "RVR-0047423",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "F1 2013 (Brazil) (En,Pt)",
+          "serial": "CM-2127",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2013 (Japan) (En,Ja)",
+          "serial": "CM-2127",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2013 (USA, Europe) (En,Fr,De,Es,It,Pl,Ru)",
+          "serial": "CM-2127",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0020048",
+  "title": "WWE WrestleMania XIX",
+  "releases": [
+    {
+      "id": "RVR-0020299",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "WWE WrestleMania XIX (Europe, Australia)",
+          "serial": "DL-DOL-GW9P-EUR, DL-DOL-GW9P-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE WrestleMania XIX (Japan)",
+          "serial": "DL-DOL-GW9J-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE WrestleMania XIX (Korea)",
+          "serial": "DL-DOL-GW9E-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE WrestleMania XIX (USA)",
+          "serial": "DL-DOL-GW9E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

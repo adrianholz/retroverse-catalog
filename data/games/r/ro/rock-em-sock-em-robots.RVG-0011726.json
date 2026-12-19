@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011726",
+  "title": "Rock'em Sock'em Robots",
+  "year": 2005,
+  "developer": "Full Fat",
+  "releases": [
+    {
+      "id": "RVR-0011969",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Rock'em Sock'em Robots (Europe) (En,Fr,De,Es,It)",
+          "hash": "5539d5a40407f017fe2999663fe919d5",
+          "serial": "BR7P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rock'em Sock'em Robots (USA)",
+          "hash": "567b56a215ff295aca69ac85c4f08273",
+          "serial": "BR7E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

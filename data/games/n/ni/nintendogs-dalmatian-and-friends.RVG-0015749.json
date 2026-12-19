@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015749",
+  "title": "Nintendogs - Dalmatian & Friends",
+  "releases": [
+    {
+      "id": "RVR-0015999",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Nintendogs - Dalmatian & Friends (Europe) (En,Fr,De,Es,It)",
+          "serial": "AD7P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nintendogs - Dalmatian & Friends (USA, Australia) (En,Fr,Es)",
+          "serial": "AD7E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "RVG-0004442",
+  "title": "Judge Dredd",
+  "year": 1995,
+  "developer": "Probe Software",
+  "releases": [
+    {
+      "id": "RVR-0004470",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Judge Dredd (Europe)",
+          "hash": "b4d347a526c7839bb8136b6c5ffd868c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Judge Dredd (Japan) (En)",
+          "hash": "afe686fecff3888e2fc9dd22e0cb37db",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Judge Dredd (USA)",
+          "hash": "ce0dd38e1ab7752fd736d526788b5bd1",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023516",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Judge Dredd (USA, Europe)",
+          "hash": "cfda45de60237ee360d4c40a1404cfca",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024374",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Judge Dredd (World)",
+          "hash": "2ef10c0e326f830d9f1fd61de928f958",
+          "serial": "T-81306-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

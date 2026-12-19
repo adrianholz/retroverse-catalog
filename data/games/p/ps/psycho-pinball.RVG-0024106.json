@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0024106",
+  "title": "Psycho Pinball",
+  "year": 1994,
+  "developer": "Codemasters",
+  "releases": [
+    {
+      "id": "RVR-0024677",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Psycho Pinball (Europe) (En,Fr,De,Es,It)",
+          "hash": "0eccde610ac934ce95cd5f10e11d0bc9",
+          "serial": "T-120086-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Psycho Pinball (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "hash": "9712e35060274df553ab793b0cf71fdc",
+          "serial": "T-120086-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Psycho Pinball (World) (Evercade)",
+          "hash": "8d6297f234a590460271baffeb7e313b",
+          "serial": "T-120086-50",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

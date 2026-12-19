@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0052719",
+  "title": "Jumping Acrobats",
+  "year": 1981,
+  "developer": "Magnavox",
+  "releases": [
+    {
+      "id": "RVR-0053610",
+      "system": "odyssey2",
+      "year": 1981,
+      "versions": [
+        {
+          "name": "Jumping Acrobats (Europe)",
+          "hash": "e36fe0511f92b1ce3fb4c0f438356520",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jumping Acrobats (Europe) (Alt)",
+          "hash": "8d7691607aa2dfd994ac098a0dfed416",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

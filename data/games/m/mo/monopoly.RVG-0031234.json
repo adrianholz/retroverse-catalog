@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0031234",
+  "title": "Monopoly",
+  "releases": [
+    {
+      "id": "RVR-0031898",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Monopoly (Europe) (En,Fr,De,Es,Nl)",
+          "serial": "SLES-00945",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monopoly (Europe) (En,Fr,De,Es,Nl) (Rev 1)",
+          "serial": "SLES-00945-, SLES-00945-P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monopoly (Japan)",
+          "serial": "SLPS-00741, SLPS-01682",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monopoly (USA)",
+          "serial": "SLUS-00507",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

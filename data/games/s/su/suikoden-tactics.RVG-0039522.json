@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039522",
+  "title": "Suikoden Tactics",
+  "releases": [
+    {
+      "id": "RVR-0040186",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Suikoden Tactics (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53769",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Suikoden Tactics (USA)",
+          "serial": "SLUS-21245",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

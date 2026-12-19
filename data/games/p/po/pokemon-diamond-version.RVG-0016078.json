@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0016078",
+  "title": "Pokemon - Diamond Version",
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0016328",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Pokemon - Diamond Version (Europe) (Rev 5)",
+          "serial": "ADAE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - Diamond Version (USA, Australia) (Rev 5)",
+          "serial": "ADAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

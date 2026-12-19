@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027778",
+  "title": "Tony Hawk's Pro Skater 2",
+  "releases": [
+    {
+      "id": "RVR-0028442",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Tony Hawk's Pro Skater 2 (Europe)",
+          "serial": "T-13008D-05",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 2 (Germany)",
+          "serial": "T-13008D-18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 2 (USA)",
+          "serial": "T-13006N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

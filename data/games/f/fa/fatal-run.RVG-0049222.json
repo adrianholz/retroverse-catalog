@@ -1,0 +1,46 @@
+{
+  "id": "RVG-0049222",
+  "title": "Fatal Run",
+  "year": 1990,
+  "developer": "Sculptured Software",
+  "releases": [
+    {
+      "id": "RVR-0049923",
+      "system": "atari2600",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Fatal Run (Europe)",
+          "hash": "074ec425ec20579e64a7ded592155d48",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fatal Run (Europe) (Alt)",
+          "hash": "8a159ee58b2f0a54805162984b0f07e5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fatal Run (USA)",
+          "hash": "85470dcb7989e5e856f36b962d815537",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050548",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Fatal Run (Europe)",
+          "hash": "23505651ac2e47f3637152066c3aa62f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fatal Run (USA)",
+          "hash": "d25d5d19188e9f149977c49eb0367cd1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

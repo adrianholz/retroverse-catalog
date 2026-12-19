@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0049644",
+  "title": "Tutankham",
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0050352",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Tutankham (USA)",
+          "hash": "085322bae40d904f53bdcc56df0593fc",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053280",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Tutankham (USA)",
+          "hash": "79db029b4e77bc2752ab97bd4df03428",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053449",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Tutankham (USA, Europe)",
+          "hash": "be9e56495af99f3f29ef3bc3b0a51fd4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

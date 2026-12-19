@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0046891",
+  "title": "The Godfather II",
+  "releases": [
+    {
+      "id": "RVR-0047555",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Godfather II, The (Europe) (En,Nl,Pl,Ru)",
+          "serial": "EA-2150",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Godfather II, The (Europe) (Es,It)",
+          "serial": "EA-2150",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Godfather II, The (Europe) (Fr,De)",
+          "serial": "EA-2150",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Godfather II, The (Japan)",
+          "serial": "EA-2150",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Godfather II, The (USA) (En,Fr)",
+          "serial": "EA-2150",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

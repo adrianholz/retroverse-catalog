@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005305",
+  "title": "Super Bombliss",
+  "year": 1995,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0005344",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Super Bombliss (Japan) (En)",
+          "hash": "e195d69e284590cef196af9bcc72fc0a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Bombliss (Japan) (SoundLink)",
+          "hash": "8323dc670b8ca0a7451916e50c2e4204",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

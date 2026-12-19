@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042997",
+  "title": "Disney Tron - Evolution",
+  "releases": [
+    {
+      "id": "RVR-0043661",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Disney Tron - Evolution (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "ULES-01494",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Tron - Evolution (Russia)",
+          "serial": "ULES-01495",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Tron - Evolution (USA) (En,Fr,Es)",
+          "serial": "ULUS-10548",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

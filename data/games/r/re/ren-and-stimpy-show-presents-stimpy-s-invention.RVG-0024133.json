@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0024133",
+  "title": "The Ren & Stimpy Show Presents - Stimpy's Invention",
+  "year": 1993,
+  "developer": "BlueSky Software",
+  "releases": [
+    {
+      "id": "RVR-0024708",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Ren & Stimpy Show Presents, The - Stimpy's Invention (Europe)",
+          "hash": "5fc7887bfeeb3b9678a69c57386b68ba",
+          "serial": "MK-1068-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ren & Stimpy Show Presents, The - Stimpy's Invention (Europe) (Sega Channel)",
+          "hash": "886ec763da1e6d9fc9984b0e42e81b9b",
+          "serial": "MK-1068-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ren & Stimpy Show Presents, The - Stimpy's Invention (USA)",
+          "hash": "f50133162dad167e273bdb906c11a38b",
+          "serial": "MK-1068-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

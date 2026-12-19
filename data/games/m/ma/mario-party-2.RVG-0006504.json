@@ -1,0 +1,51 @@
+{
+  "id": "RVG-0006504",
+  "title": "Mario Party 2",
+  "year": 1999,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0006550",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Mario Party 2 (Europe) (En,Fr,De,Es,It)",
+          "hash": "f70112b652b0ee4856af83f4e8005c31",
+          "serial": "NMWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 2 (Europe) (En,Fr,De,Es,It) (Wii Virtual Console)",
+          "hash": "4a834d275abf14a6255aa11be81e339d",
+          "serial": "NMWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 2 (Japan)",
+          "hash": "f23e4cd437465f3e725262253cf3ea59",
+          "serial": "NMWJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 2 (Japan) (Wii Virtual Console)",
+          "hash": "9e25ffe8fb0931f67b4e42c5f74ecbc0",
+          "serial": "NMWJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 2 (USA)",
+          "hash": "04840612a35ece222afdb2dfbf926409",
+          "serial": "NMWE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 2 (USA) (Wii Virtual Console)",
+          "hash": "54765a3b1dcc6eb3c29c1891958da5e2",
+          "serial": "NMWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

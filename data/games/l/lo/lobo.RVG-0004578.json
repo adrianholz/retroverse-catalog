@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0004578",
+  "title": "Lobo",
+  "year": 1996,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0004607",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Lobo (USA) (Proto)",
+          "hash": "a3705f0c8e23167994c72e6a411d75dd",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024431",
+      "system": "megadrive",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Lobo (USA) (Proto)",
+          "hash": "0a9cc02ee4ee9f0d8d1009b3de989db1",
+          "serial": "T-83126-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lobo (USA) (Proto) (Alt)",
+          "hash": "b0091b0ec36782ef36ee0bd6205e337b",
+          "serial": "T-83126-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

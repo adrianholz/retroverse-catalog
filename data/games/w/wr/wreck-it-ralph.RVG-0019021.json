@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019021",
+  "title": "Wreck-It Ralph",
+  "releases": [
+    {
+      "id": "RVR-0019272",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Wreck-It Ralph (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "serial": "CTR-P-AWRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wreck-It Ralph (Europe) (En,Fr,De,Es,It,Nl,Sv) (Rev 1)",
+          "serial": "CTR-P-AWRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wreck-It Ralph (USA) (En,Fr)",
+          "serial": "CTR-P-AWRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

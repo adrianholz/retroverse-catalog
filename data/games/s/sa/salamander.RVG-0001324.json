@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0001324",
+  "title": "Salamander",
+  "year": 1987,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0001324",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Salamander (Japan)",
+          "hash": "532b5ba0c407a9a92a53838fa8e08bab",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0049092",
+      "system": "pcengine",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Salamander (Japan) (En)",
+          "hash": "3c60a87ef4f90b20e149330e26253f4d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Salamander (Japan) (En) (PC Engine Mini)",
+          "hash": "7a374a4c6fbc2678e7a7536679c1292a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Salamander (World) (Wii U Virtual Console)",
+          "hash": "c580c62cb6227291bb56e144d50552b7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

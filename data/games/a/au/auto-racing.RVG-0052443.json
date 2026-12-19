@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0052443",
+  "title": "Auto Racing",
+  "developer": "APh Technological Consulting",
+  "releases": [
+    {
+      "id": "RVR-0053302",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Auto Racing (World) (Car-Relative Steering)",
+          "hash": "97e865e173d137cf5576d080268f7df5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Auto Racing (World) (Screen-Relative Steering)",
+          "hash": "bc1dcf0ae7724a273713a1f8f2d7df2c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

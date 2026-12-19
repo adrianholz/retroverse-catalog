@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010394",
+  "title": "Barbie Software - Groovy Games",
+  "year": 2002,
+  "developer": "Dice",
+  "releases": [
+    {
+      "id": "RVR-0010617",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Barbie Software - Groovy Games (Europe) (En,Fr,De,Es,It)",
+          "hash": "44c77bcf2a866a1a76cf46bd979b64a4",
+          "serial": "AVBP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie Software - Groovy Games (USA)",
+          "hash": "c1b8fbfc0f67a1f8e0c60543167b7dba",
+          "serial": "AVBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007444",
+  "title": "Mega Man V",
+  "year": 1994,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0007577",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Mega Man V (Europe) (SGB Enhanced)",
+          "hash": "b53fe06db30ab689153135990354dd5a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man V (USA) (SGB Enhanced)",
+          "hash": "ceb17d831b410d91aa41bf2819cbed82",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

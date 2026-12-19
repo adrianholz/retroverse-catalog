@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029515",
+  "title": "Euro Demo 22",
+  "releases": [
+    {
+      "id": "RVR-0030179",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Euro Demo 22 (Europe)",
+          "serial": "SCED-00818",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 22 (France)",
+          "serial": "SCED-01115",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

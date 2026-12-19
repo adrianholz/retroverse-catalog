@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015895",
+  "title": "Pawly Pets - My Vet Practice",
+  "releases": [
+    {
+      "id": "RVR-0016145",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Pawly Pets - My Vet Practice (Europe) (En,Es,It)",
+          "serial": "AQVW",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pawly Pets - My Vet Practice (Europe) (En,Fr,De)",
+          "serial": "AQVZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pawly Pets - My Vet Practice (United Kingdom)",
+          "serial": "AQVX",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

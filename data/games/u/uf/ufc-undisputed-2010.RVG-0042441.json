@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042441",
+  "title": "UFC Undisputed 2010",
+  "releases": [
+    {
+      "id": "RVR-0043105",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "UFC Undisputed 2010 (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00842",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UFC Undisputed 2010 (Japan)",
+          "serial": "BLJM-67007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UFC Undisputed 2010 (USA, Asia) (En,Fr)",
+          "serial": "BLAS-55006, BLKS-25005, BLUS-30483",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

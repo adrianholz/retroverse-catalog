@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005033",
+  "title": "Road Riot 4WD",
+  "year": 1992,
+  "developer": "Equilibrium",
+  "releases": [
+    {
+      "id": "RVR-0005067",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Road Riot 4WD (Europe)",
+          "hash": "b432bf3fafbad88cab13b62b120f0179",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Road Riot 4WD (USA)",
+          "hash": "f9f9dda0c2fa908e2ed377c8549b1674",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

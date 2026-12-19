@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0028284",
+  "title": "Barbie - Race & Ride",
+  "releases": [
+    {
+      "id": "RVR-0028948",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Barbie - Race & Ride (Europe)",
+          "serial": "SCES-02365",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie - Race & Ride (Germany)",
+          "serial": "SCES-02367",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie - Race & Ride (Italy)",
+          "serial": "SCES-02368",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie - Race & Ride (Spain)",
+          "serial": "SCES-02369",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie - Race & Ride (USA)",
+          "serial": "SLUS-00981",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044800",
+  "title": "007 - Nightfire",
+  "releases": [
+    {
+      "id": "RVR-0045464",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "007 - Nightfire (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "serial": "EA-038",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Nightfire (Korea)",
+          "serial": "EA-038",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Nightfire (USA)",
+          "serial": "EA-038",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

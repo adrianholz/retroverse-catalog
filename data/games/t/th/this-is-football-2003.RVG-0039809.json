@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039809",
+  "title": "This Is Football 2003",
+  "releases": [
+    {
+      "id": "RVR-0040473",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "This Is Football 2003 (Belgium) (Fr,Nl)",
+          "serial": "SCES-51041",
+          "source": "libretro-database"
+        },
+        {
+          "name": "This Is Football 2003 (Europe)",
+          "serial": "SCES-51179",
+          "source": "libretro-database"
+        },
+        {
+          "name": "This Is Football 2003 (Europe) (En,Fr,De,Es,It,Nl,Pt)",
+          "serial": "SCES-51039",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

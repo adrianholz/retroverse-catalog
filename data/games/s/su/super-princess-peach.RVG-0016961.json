@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016961",
+  "title": "Super Princess Peach",
+  "releases": [
+    {
+      "id": "RVR-0017211",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Super Princess Peach (Europe) (En,Fr,De,Es,It)",
+          "serial": "ASPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Princess Peach (Japan)",
+          "serial": "ASPJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Princess Peach (USA)",
+          "serial": "ASPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0010874",
+  "title": "Frogger's Adventures 2 - The Lost Wand",
+  "year": 2002,
+  "releases": [
+    {
+      "id": "RVR-0011108",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Frogger's Adventures 2 - The Lost Wand (Europe) (En,Fr,De,Es,It)",
+          "hash": "fd3690a50be799b40f00bc8989229c07",
+          "serial": "AFBP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Frogger's Adventures 2 - The Lost Wand (USA) (En,Es)",
+          "hash": "0c508e4785e89f25f5a746cba838ed4b",
+          "serial": "AFBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

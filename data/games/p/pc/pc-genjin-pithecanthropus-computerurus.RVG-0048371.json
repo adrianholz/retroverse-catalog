@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048371",
+  "title": "PC Genjin - Pithecanthropus Computerurus",
+  "year": 1989,
+  "developer": "Atlus",
+  "releases": [
+    {
+      "id": "RVR-0049052",
+      "system": "pcengine",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "PC Genjin - Pithecanthropus Computerurus (Japan)",
+          "hash": "0e997fd6e47e9212a90b0a137d65283d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PC Genjin - Pithecanthropus Computerurus (Japan) (Wii U Virtual Console)",
+          "hash": "b4535afdce61f812b3718e1966899068",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

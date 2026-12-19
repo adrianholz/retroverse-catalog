@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0006544",
+  "title": "NBA in the Zone '98",
+  "year": 1998,
+  "releases": [
+    {
+      "id": "RVR-0006590",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "NBA in the Zone '98 (Japan)",
+          "hash": "4c7a2f4881eaca75dc2fc36673ae2a20",
+          "serial": "NBAJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA in the Zone '98 (USA)",
+          "hash": "bbb48be198089a26050c84fe5b7b8bd5",
+          "serial": "NBAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049445",
+  "title": "Q-bert",
+  "developer": "Western Technologies",
+  "releases": [
+    {
+      "id": "RVR-0050150",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Q-bert (Europe)",
+          "hash": "8b40a9ca1cfcd14822e2547eaa9df5c1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Q-bert (USA)",
+          "hash": "484b0076816a104875e00467d431c2d2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

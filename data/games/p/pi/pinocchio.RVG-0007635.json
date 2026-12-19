@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007635",
+  "title": "Pinocchio",
+  "developer": "NMS Software",
+  "releases": [
+    {
+      "id": "RVR-0007789",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Pinocchio (Europe)",
+          "hash": "37f2e18c9c015c6578ef3dd404dafe26",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pinocchio (USA)",
+          "hash": "97fecf5ab824825b781771a40e1c60bf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

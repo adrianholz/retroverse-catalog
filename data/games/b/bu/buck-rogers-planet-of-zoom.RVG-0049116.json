@@ -1,0 +1,50 @@
+{
+  "id": "RVG-0049116",
+  "title": "Buck Rogers - Planet of Zoom",
+  "developer": "Sega",
+  "releases": [
+    {
+      "id": "RVR-0049811",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Buck Rogers - Planet of Zoom (Europe)",
+          "hash": "cd88ef1736497288c4533bcca339f881",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buck Rogers - Planet of Zoom (USA)",
+          "hash": "1cf59fc7b11cdbcefe931e41641772f6",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050442",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Buck Rogers - Planet of Zoom (USA)",
+          "hash": "a074a1ff0a16d1e034ee314b85fa41e9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buck Rogers - Planet of Zoom (USA) (Alt)",
+          "hash": "f345dd189879f8d13e4c8c5737279fa3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053146",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Buck Rogers - Planet of Zoom (USA, Europe)",
+          "hash": "d032d6e0a34d427f7885e88d308f8d92",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042484",
+  "title": "WRC 4 - FIA World Rally Championship",
+  "releases": [
+    {
+      "id": "RVR-0043148",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "WRC 4 - FIA World Rally Championship (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01874",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WRC 4 - FIA World Rally Championship (Japan)",
+          "serial": "BLJM-61195",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WRC 4 - FIA World Rally Championship (USA) (En,Fr,Es)",
+          "serial": "BLUS-31509",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

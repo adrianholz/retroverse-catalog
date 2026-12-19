@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0026307",
+  "title": "NASCAR 98",
+  "releases": [
+    {
+      "id": "RVR-0026971",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "NASCAR 98 (Europe)",
+          "serial": "T-5028H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NASCAR 98 (France)",
+          "serial": "T-5028H-09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NASCAR 98 (Germany)",
+          "serial": "T-5028H-18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NASCAR 98 (USA)",
+          "serial": "T-5028H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

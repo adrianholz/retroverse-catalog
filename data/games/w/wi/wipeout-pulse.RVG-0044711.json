@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044711",
+  "title": "Wipeout Pulse",
+  "releases": [
+    {
+      "id": "RVR-0045375",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Wipeout Pulse (Asia) (En,Fr,De,Es,It)",
+          "serial": "UCAS-40179, UCKS-45078",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wipeout Pulse (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "UCES-00465",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wipeout Pulse (USA) (En,Fr,De,Es,It)",
+          "serial": "UCUS-98712",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010529",
+  "title": "Chinmoku no Iseki - Estpolis Gaiden",
+  "year": 2002,
+  "developer": "Atelier Double",
+  "releases": [
+    {
+      "id": "RVR-0010758",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Chinmoku no Iseki - Estpolis Gaiden (Japan)",
+          "hash": "de794ca5b1d1892fbc8bfae8c6f2441b",
+          "serial": "AGDJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chinmoku no Iseki - Estpolis Gaiden (Japan) (Virtual Console)",
+          "hash": "7b002b8b76e19bfa13e4fd999f9cf9e4",
+          "serial": "AGDJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

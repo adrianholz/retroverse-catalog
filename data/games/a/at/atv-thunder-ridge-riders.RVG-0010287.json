@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010287",
+  "title": "ATV - Thunder Ridge Riders",
+  "year": 2006,
+  "developer": "SkyRiver Studios",
+  "releases": [
+    {
+      "id": "RVR-0010509",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "ATV - Thunder Ridge Riders (Europe) (En,Fr,De,Es,It)",
+          "hash": "7a0a429dc61a06bbaf62d867910e50cb",
+          "serial": "B3BP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ATV - Thunder Ridge Riders (USA)",
+          "hash": "c741f6e950240d0d66aeb60e81fae12d",
+          "serial": "B3BE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

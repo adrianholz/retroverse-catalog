@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0044054",
+  "title": "Platypus",
+  "year": 2006,
+  "releases": [
+    {
+      "id": "RVR-0044718",
+      "system": "psp",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Platypus (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-01029",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Platypus (USA)",
+          "serial": "ULUS-10203",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

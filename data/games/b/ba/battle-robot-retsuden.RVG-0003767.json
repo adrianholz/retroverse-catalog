@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003767",
+  "title": "Battle Robot Retsuden",
+  "year": 1995,
+  "developer": "Winky Soft",
+  "releases": [
+    {
+      "id": "RVR-0003783",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Battle Robot Retsuden (Japan)",
+          "hash": "59fcf472170aad6bebfdd13e5caa5961",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battle Robot Retsuden (Japan) (Rev 1)",
+          "hash": "16d81f2df4d6cf7969c2dfbd0e66e500",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022545",
+  "title": "Mortal Kombat",
+  "developer": "Probe Software",
+  "releases": [
+    {
+      "id": "RVR-0022809",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Mortal Kombat (Europe, Brazil) (En)",
+          "hash": "a429ed37b51cc9f46c943f968d88e29f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023571",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Mortal Kombat (USA, Europe)",
+          "hash": "f9971dc9d78214f94856f6e886b1c8c2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

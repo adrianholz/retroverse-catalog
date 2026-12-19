@@ -1,0 +1,54 @@
+{
+  "id": "RVG-0004730",
+  "title": "Mr. Nutz",
+  "year": 1994,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0004760",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Mr. Nutz (Europe) (En,Fr)",
+          "hash": "42c1e03dd4fba66f7d9cd74664adf4a9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Nutz (Japan) (En)",
+          "hash": "1b3cbae181b43a1b5c692baedf2b3dde",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Nutz (USA) (En,Fr)",
+          "hash": "f5889db38b2152fde80258c3a89f6a83",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007647",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Mr. Nutz (Europe)",
+          "hash": "7db13139bc32e2aadb732d610f4c1604",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024517",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Mr. Nutz (Europe)",
+          "hash": "00ee0a02b8794b32584ea1aabadd4580",
+          "serial": "T-164016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

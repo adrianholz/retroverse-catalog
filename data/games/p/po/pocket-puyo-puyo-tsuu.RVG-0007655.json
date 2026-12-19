@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007655",
+  "title": "Pocket Puyo Puyo Tsuu",
+  "year": 1996,
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0007811",
+      "system": "gb",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Pocket Puyo Puyo Tsuu (Japan) (Rev 1) (SGB Enhanced) (NP)",
+          "hash": "8abc199792edadfc3f42822b33c912d8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Puyo Puyo Tsuu (Japan) (SGB Enhanced)",
+          "hash": "296cb17655e184bb65c1cd2a3bc68d8a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

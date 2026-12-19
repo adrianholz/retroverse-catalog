@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0042095",
+  "title": "Sengoku Basara - Samurai Heroes",
+  "releases": [
+    {
+      "id": "RVR-0042759",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Sengoku Basara - Samurai Heroes (Asia)",
+          "serial": "BLAS-50250",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sengoku Basara - Samurai Heroes (USA, Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00832, BLUS-30492",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

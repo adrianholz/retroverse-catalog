@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019091",
+  "title": "18 Wheeler - American Pro Trucker",
+  "releases": [
+    {
+      "id": "RVR-0019342",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "18 Wheeler - American Pro Trucker (Europe) (En,Fr,De,Es)",
+          "serial": "DL-DOL-GWEP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "18 Wheeler - American Pro Trucker (Japan)",
+          "serial": "DL-DOL-GWEJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "18 Wheeler - American Pro Trucker (USA)",
+          "serial": "DL-DOL-GWEE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

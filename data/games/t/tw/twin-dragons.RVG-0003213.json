@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003213",
+  "title": "Twin Dragons",
+  "releases": [
+    {
+      "id": "RVR-0003213",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Twin Dragons (World) (Demo 1) (NESDev 2016) (Aftermarket) (Unl)",
+          "hash": "1f4088bff272da5dea5fb9e730b48e03",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Twin Dragons (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "ff1705fae6f89fbf17ef9e3844740c7f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Twin Dragons (World) (Demo 3) (Aftermarket) (Unl)",
+          "hash": "cf4232f73d020f1e848e993361dda137",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

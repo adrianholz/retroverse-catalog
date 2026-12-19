@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000167",
+  "title": "Bigfoot",
+  "year": 1990,
+  "developer": "Beam Software",
+  "releases": [
+    {
+      "id": "RVR-0000167",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Bigfoot (Europe)",
+          "hash": "3ea537fca51d2bfb0bb94c04f43b7729",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bigfoot (USA)",
+          "hash": "1ea0a3e552583db9ca7c35a97e8c7176",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

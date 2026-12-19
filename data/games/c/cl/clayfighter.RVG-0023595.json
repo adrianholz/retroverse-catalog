@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023595",
+  "title": "ClayFighter",
+  "year": 1994,
+  "developer": "Visual Concepts",
+  "releases": [
+    {
+      "id": "RVR-0024050",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "ClayFighter (Europe)",
+          "hash": "98191aadab9bf8d02e8a6e3be1f73a36",
+          "serial": "T-125036-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ClayFighter (USA)",
+          "hash": "c7a12f405a2120594254fce61ea0c516",
+          "serial": "T-125036-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

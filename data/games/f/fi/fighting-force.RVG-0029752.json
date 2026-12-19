@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0029752",
+  "title": "Fighting Force",
+  "releases": [
+    {
+      "id": "RVR-0030416",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Fighting Force (Europe) (En,Fr,De)",
+          "serial": "SLES-00731",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighting Force (Europe) (En,Fr,De) (EDC)",
+          "serial": "SLES-00731",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighting Force (USA)",
+          "serial": "SLUS-00433",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighting Force (USA) (Rev 1)",
+          "serial": "SLUS-00433",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighting Force (USA) (Rev 1) (EDC)",
+          "serial": "SLUS-00433",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighting Force (USA) (Rev 2)",
+          "serial": "SLUS-00433",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

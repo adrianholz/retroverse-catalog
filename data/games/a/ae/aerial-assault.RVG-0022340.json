@@ -1,0 +1,41 @@
+{
+  "id": "RVG-0022340",
+  "title": "Aerial Assault",
+  "year": 1990,
+  "developer": "Sanritsu Denki",
+  "releases": [
+    {
+      "id": "RVR-0022595",
+      "system": "mastersystem",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Aerial Assault (Europe, Brazil) (En)",
+          "hash": "0713f2e55a1eea0d9e2fb7044740261b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aerial Assault (USA, Brazil) (En)",
+          "hash": "8b603c931418a3680b8723861f55a7b5",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023361",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Aerial Assault (World)",
+          "hash": "b6fb54e60f8992daaa35e98a712ff2cb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aerial Assault (World) (Rev 1)",
+          "hash": "f1dee7875668c536f0434217a67ba2f4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

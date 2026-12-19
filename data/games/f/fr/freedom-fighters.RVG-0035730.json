@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0035730",
+  "title": "Freedom Fighters",
+  "releases": [
+    {
+      "id": "RVR-0036394",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Freedom Fighters (Europe)",
+          "serial": "SLES-51467",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Freedom Fighters (France)",
+          "serial": "SLES-51468",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Freedom Fighters (Germany)",
+          "serial": "SLES-51469",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Freedom Fighters (Italy)",
+          "serial": "SLES-51470",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Freedom Fighters (Japan)",
+          "serial": "SLPM-65548, SLPM-65803",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Freedom Fighters (Spain)",
+          "serial": "SLES-51471",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Freedom Fighters (USA)",
+          "serial": "SLUS-20658",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

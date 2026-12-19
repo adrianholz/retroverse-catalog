@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041546",
+  "title": "Minna no Golf 5",
+  "releases": [
+    {
+      "id": "RVR-0042210",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Minna no Golf 5 (Japan) (Taikenban)",
+          "serial": "BLJX-94003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Minna no Golf 5 (Japan) (v02.00)",
+          "serial": "BCJS-70020",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Minna no Golf 5 (Japan, Asia) (v01.01)",
+          "serial": "BCAS-20019, BCJB-95001, BCJS-30011, BCJS-70005",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

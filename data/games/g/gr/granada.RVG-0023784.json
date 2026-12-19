@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0023784",
+  "title": "Granada",
+  "developer": "Wolf Team",
+  "releases": [
+    {
+      "id": "RVR-0024277",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Granada (Japan, USA) (En)",
+          "hash": "9e215cea722159b321a2eac544573f0d",
+          "serial": "T-32023-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Granada (Japan, USA) (En) (Rev A)",
+          "hash": "93a809c145d5dacc8d8e33a27fdcfb9a",
+          "serial": "T-32023-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Granada (World) (Evercade)",
+          "hash": "fafbe5ae128ab3e28d1269993656a035",
+          "serial": "T-32023-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

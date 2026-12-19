@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027354",
+  "title": "Jet Set Radio",
+  "releases": [
+    {
+      "id": "RVR-0028018",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Jet Set Radio (Europe) (En,Fr,De,Es)",
+          "serial": "952-0101-50, MK-51058-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jet Set Radio (Japan)",
+          "serial": "HDR-0078",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

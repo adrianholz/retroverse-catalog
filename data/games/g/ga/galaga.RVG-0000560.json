@@ -1,0 +1,59 @@
+{
+  "id": "RVG-0000560",
+  "title": "Galaga",
+  "year": 1986,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0000560",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Galaga (Europe)",
+          "hash": "7810f70fc3c17226a5365ef64283df0d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Galaga (Japan) (En)",
+          "hash": "c90d652840d02c8eca799b3799bad6f7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Galaga (World) (Namcot Collection, Namco Museum Archives Vol 2)",
+          "hash": "41e7df3c534c1a952b08397b11bf94fc",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0003431",
+      "system": "fds",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Galaga (Japan) (Disk Writer)",
+          "hash": "c9c41539fe24999fb75a90e32034af47",
+          "serial": "GAG",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050552",
+      "system": "atari7800",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Galaga (Europe)",
+          "hash": "f5dc7dc8e38072d3d65bd90a660148ce",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Galaga (USA)",
+          "hash": "fb8d803b328b2e442548f7799cfa9a4a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

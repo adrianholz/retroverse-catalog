@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003243",
+  "title": "Vigilante Ninja II",
+  "releases": [
+    {
+      "id": "RVR-0003243",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Vigilante Ninja II (World) (Aftermarket) (Unl)",
+          "hash": "fe67146618c658df6f02e4a190b1f439",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vigilante Ninja II (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "2a9438d820680762e39f5097c0b5a648",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vigilante Ninja II (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "5644b34786a862d627b2aa5aa1340afe",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

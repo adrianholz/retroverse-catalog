@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027206",
+  "title": "ECW Hardcore Revolution",
+  "releases": [
+    {
+      "id": "RVR-0027870",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "ECW Hardcore Revolution (Europe)",
+          "serial": "T-8116D-05, T-8116D-13, T-8116D-59",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ECW Hardcore Revolution (Germany)",
+          "serial": "T-8116D-05",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ECW Hardcore Revolution (USA)",
+          "serial": "T-8112N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010905",
+  "title": "Game & Watch Gallery 4",
+  "year": 2002,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0011139",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Game & Watch Gallery 4 (USA)",
+          "hash": "89bd27cd7228736d9c00461abd20c208",
+          "serial": "AQWE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Game & Watch Gallery 4 (USA) (Virtual Console)",
+          "hash": "acfd5c0223a5719665d464d72b6d1b33",
+          "serial": "AQWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

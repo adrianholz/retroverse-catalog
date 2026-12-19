@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042400",
+  "title": "Top Spin 3",
+  "releases": [
+    {
+      "id": "RVR-0043064",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Top Spin 3 (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00276",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Spin 3 (Japan)",
+          "serial": "BLJS-10052",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Spin 3 (USA) (En,Fr,Es)",
+          "serial": "BLUS-30157",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

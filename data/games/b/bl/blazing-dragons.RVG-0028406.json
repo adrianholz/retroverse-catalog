@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028406",
+  "title": "Blazing Dragons",
+  "releases": [
+    {
+      "id": "RVR-0029070",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Blazing Dragons (Europe)",
+          "serial": "SLES-00247",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blazing Dragons (France)",
+          "serial": "SLES-00305",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blazing Dragons (Germany)",
+          "serial": "SLES-00306",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blazing Dragons (USA)",
+          "serial": "SLUS-00100",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0014475",
+  "title": "Ivy the Kiwi",
+  "releases": [
+    {
+      "id": "RVR-0014725",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Ivy the Kiwi (Europe) (En,Fr,De,Es,It)",
+          "serial": "BIVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ivy the Kiwi (USA) (En,Fr,Es)",
+          "serial": "BIVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

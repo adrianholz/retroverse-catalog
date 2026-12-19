@@ -1,0 +1,62 @@
+{
+  "id": "RVG-0000625",
+  "title": "Gradius",
+  "year": 1986,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0000625",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Gradius (Europe)",
+          "hash": "cd8cf02f03eaf13fd61ed3cef9a7ebd6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gradius (Japan)",
+          "hash": "dce09b5052897b78ca7f9370568cb0c2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gradius (Japan) (En) (ArchiMENdes Hen)",
+          "hash": "40c601ffc9b78ac8bb1b25dc6ed45ef1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gradius (Japan) (En) (FamicomBox)",
+          "hash": "0fcb7a26b30f597f4a279e06242c6ccf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gradius (USA)",
+          "hash": "49c0ffbd6fca692e7c567b4d72ae0847",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0048954",
+      "system": "pcengine",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Gradius (Japan) (En)",
+          "hash": "16fe78b1630a790bee6755e3c850a366",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gradius (Japan) (En) (PC Engine Mini)",
+          "hash": "a4eb0e9a1626387273fafb9f01332f7d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gradius (World) (Wii U Virtual Console)",
+          "hash": "e4275f5b3de32a19711d8f466e5d12c2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

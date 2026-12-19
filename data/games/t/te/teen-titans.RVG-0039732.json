@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039732",
+  "title": "Teen Titans",
+  "releases": [
+    {
+      "id": "RVR-0040396",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Teen Titans (Europe)",
+          "serial": "SLES-54431",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teen Titans (France) (En,Fr)",
+          "serial": "SLES-54430",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teen Titans (USA)",
+          "serial": "SLUS-21183",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

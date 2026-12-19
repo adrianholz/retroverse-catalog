@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013872",
+  "title": "Final Fantasy III",
+  "releases": [
+    {
+      "id": "RVR-0014122",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Final Fantasy III (Europe) (En,Fr,De,Es,It)",
+          "serial": "AFFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy III (Japan)",
+          "serial": "AFFJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy III (USA)",
+          "serial": "AFFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

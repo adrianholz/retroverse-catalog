@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023085",
+  "title": "Alien Syndrome",
+  "year": 1992,
+  "developer": "Sims",
+  "releases": [
+    {
+      "id": "RVR-0023364",
+      "system": "gamegear",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Alien Syndrome (Europe)",
+          "hash": "6c29fc1bae1051774e9a83098f55bd4e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien Syndrome (Japan) (En)",
+          "hash": "df495096e2d7ff9e2c13945e2a2bacba",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

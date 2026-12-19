@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0050070",
+  "title": "Puyo Puyo",
+  "releases": [
+    {
+      "id": "RVR-0050858",
+      "system": "lynx",
+      "versions": [
+        {
+          "name": "Puyo Puyo (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "01954e4cd4dee6e8f912a5a964ef4b17",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puyo Puyo (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "79aa9f10e4ca6a711b82d20d3eed8a27",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

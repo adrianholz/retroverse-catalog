@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049645",
+  "title": "Universal Chaos",
+  "developer": "Exidy",
+  "releases": [
+    {
+      "id": "RVR-0050353",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Universal Chaos (Europe)",
+          "hash": "e020f612255e266a8a6a9795a4df0c0f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Universal Chaos (USA)",
+          "hash": "81a010abdba1a640f7adf7f84e13d307",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

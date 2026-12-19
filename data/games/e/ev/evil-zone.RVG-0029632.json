@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029632",
+  "title": "Evil Zone",
+  "releases": [
+    {
+      "id": "RVR-0030296",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Evil Zone (Europe)",
+          "serial": "SLES-01903",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Evil Zone (USA)",
+          "serial": "SLUS-00855",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

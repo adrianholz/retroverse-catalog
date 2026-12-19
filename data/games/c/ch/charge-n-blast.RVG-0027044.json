@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027044",
+  "title": "Charge 'N Blast",
+  "releases": [
+    {
+      "id": "RVR-0027708",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Charge 'N Blast (Europe)",
+          "serial": "T-44902D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Charge 'N Blast (Japan)",
+          "serial": "T-4402M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Charge 'N Blast (USA)",
+          "serial": "T-15127N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044589",
+  "title": "Tom Clancy's Splinter Cell - Essentials",
+  "releases": [
+    {
+      "id": "RVR-0045253",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Tom Clancy's Splinter Cell - Essentials (Europe) (En,Fr,De,Es,It) (v2.00)",
+          "serial": "ULES-00281",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell - Essentials (Europe, Australia) (En,Fr,De,Es,It) (v1.02)",
+          "serial": "ULES-00281",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell - Essentials (USA)",
+          "serial": "ULUS-10070",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

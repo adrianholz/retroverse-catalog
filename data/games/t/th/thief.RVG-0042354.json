@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042354",
+  "title": "Thief",
+  "releases": [
+    {
+      "id": "RVR-0043018",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Thief (Europe) (En,Fr,De,Es,It,Pl,Ru)",
+          "serial": "BLES-01982",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thief (Japan) (En,Ja)",
+          "serial": "BLJM-61178",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thief (USA, Korea) (En,Fr,Es)",
+          "serial": "BLKS-20472, BLUS-30801",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

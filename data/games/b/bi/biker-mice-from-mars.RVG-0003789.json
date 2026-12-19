@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0003789",
+  "title": "Biker Mice from Mars",
+  "year": 1994,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0003806",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Biker Mice from Mars (Europe)",
+          "hash": "125822f25af8fa7ce219e9e6e503f144",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Biker Mice from Mars (Europe) (Sample)",
+          "hash": "5030293a09d3b8f3146184590d8c44ae",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Biker Mice from Mars (USA)",
+          "hash": "a1f47d45a9e5f93b3f10057d1d0e1469",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019652",
+  "title": "Mario Tennis GC",
+  "releases": [
+    {
+      "id": "RVR-0019903",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Mario Tennis GC (Japan)",
+          "serial": "DL-DOL-GOMJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Tennis GC (Japan) (Rev 1)",
+          "serial": "DL-DOL-GOMJ-JPN",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

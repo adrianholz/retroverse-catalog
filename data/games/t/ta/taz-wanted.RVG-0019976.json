@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019976",
+  "title": "Taz - Wanted",
+  "releases": [
+    {
+      "id": "RVR-0020227",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Taz - Wanted (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GTWP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Taz - Wanted (USA) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GTWE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

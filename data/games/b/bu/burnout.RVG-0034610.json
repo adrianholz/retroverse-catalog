@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034610",
+  "title": "Burnout",
+  "releases": [
+    {
+      "id": "RVR-0035274",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Burnout (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50445",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout (USA)",
+          "serial": "SLUS-20307",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout (USA) (Trade Demo)",
+          "serial": "SLUS-28006",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

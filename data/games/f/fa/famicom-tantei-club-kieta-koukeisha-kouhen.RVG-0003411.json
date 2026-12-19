@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003411",
+  "title": "Famicom Tantei Club - Kieta Koukeisha - Kouhen",
+  "year": 1988,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0003415",
+      "system": "fds",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Famicom Tantei Club - Kieta Koukeisha - Kouhen (Japan)",
+          "hash": "9a37c64b86f851a010431c76e2b360fe",
+          "serial": "TC2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Famicom Tantei Club - Kieta Koukeisha - Kouhen (Japan) (3DS Virtual Console)",
+          "hash": "5489e099a7d8802c397a55f349a8c162",
+          "serial": "TC2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

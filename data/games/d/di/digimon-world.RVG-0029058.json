@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0029058",
+  "title": "Digimon World",
+  "releases": [
+    {
+      "id": "RVR-0029722",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Digimon World (Europe)",
+          "serial": "SLES-02914",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Digimon World (France)",
+          "serial": "SLES-03435",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Digimon World (Germany)",
+          "serial": "SLES-03434",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Digimon World (Italy)",
+          "serial": "SLES-03437",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Digimon World (Spain)",
+          "serial": "SLES-03436",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Digimon World (USA)",
+          "serial": "SLUS-01032, SLUS-01032GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

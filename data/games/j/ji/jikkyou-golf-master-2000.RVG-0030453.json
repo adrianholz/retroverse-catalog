@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030453",
+  "title": "Jikkyou Golf Master 2000",
+  "releases": [
+    {
+      "id": "RVR-0031117",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Jikkyou Golf Master 2000 (Japan)",
+          "serial": "SLPM-86464",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jikkyou Golf Master 2000 (Japan) (Rev 1)",
+          "serial": "SLPM-86736",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jikkyou Golf Master 2000 (Japan) (Taikenban)",
+          "serial": "SLPM-80551",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

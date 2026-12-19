@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0000421",
+  "title": "Dragon's Lair",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0000421",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Dragon's Lair (Europe)",
+          "hash": "f92bd9ade4753cba85e4f5ad6e210446",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon's Lair (Japan) (En)",
+          "hash": "e310e8e2a625cd71a698540cb529e2bc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon's Lair (USA)",
+          "hash": "7bb417bc023f48cf6184d9bc6b7e87f5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

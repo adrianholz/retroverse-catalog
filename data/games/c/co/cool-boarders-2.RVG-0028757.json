@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028757",
+  "title": "Cool Boarders 2",
+  "releases": [
+    {
+      "id": "RVR-0029421",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Cool Boarders 2 (Europe)",
+          "serial": "SCES-00992",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cool Boarders 2 (USA)",
+          "serial": "SCUS-94358",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

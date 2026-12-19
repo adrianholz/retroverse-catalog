@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033822",
+  "title": "WWF Attitude",
+  "releases": [
+    {
+      "id": "RVR-0034486",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "WWF Attitude (Europe)",
+          "serial": "SLES-01980",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF Attitude (Germany)",
+          "serial": "SLES-02255",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF Attitude (USA)",
+          "serial": "SLUS-00831",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

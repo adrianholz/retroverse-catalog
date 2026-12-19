@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0023750",
+  "title": "The Flintstones",
+  "year": 1993,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0024233",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Flintstones, The (Europe)",
+          "hash": "cdccd5fe37bea01b51a4dc15ade35167",
+          "serial": "MK-1088-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flintstones, The (Japan)",
+          "hash": "a161b33377258252018326c91cf8b7ed",
+          "serial": "T-11173-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flintstones, The (USA) (En-US,En-GB,Fr,De,Es,It) (Ocean) (Sega Channel)",
+          "hash": "27eb1bcbc8fe09f113d038255138d04d",
+          "serial": "06001-TF-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flintstones, The (USA) (Taito)",
+          "hash": "60ea3535c8a939d26ded83bde0f4809d",
+          "serial": "T-11116-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

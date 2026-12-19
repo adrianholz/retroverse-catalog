@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011436",
+  "title": "Mortal Kombat Advance",
+  "year": 2001,
+  "developer": "Virtucraft",
+  "releases": [
+    {
+      "id": "RVR-0011675",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Mortal Kombat Advance (Europe)",
+          "hash": "2b560846665f5afd8b55405933ded4c1",
+          "serial": "AM5P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat Advance (USA)",
+          "hash": "031c29c70dc451c121219816cfbbb527",
+          "serial": "AM5E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048355",
+  "title": "Neutopia",
+  "year": 1989,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0049033",
+      "system": "pcengine",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Neutopia (USA)",
+          "hash": "eb0789088fc70be42b2f994c1b66be21",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Neutopia (USA, Europe) (Wii U Virtual Console)",
+          "hash": "6c521ec727a175fba00ec0b6f21e3a0d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

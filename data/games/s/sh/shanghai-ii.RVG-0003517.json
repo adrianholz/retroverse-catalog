@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0003517",
+  "title": "Shanghai II",
+  "releases": [
+    {
+      "id": "RVR-0003527",
+      "system": "fds",
+      "versions": [
+        {
+          "name": "Shanghai II (Japan) (Proto) (Dragon Layout)",
+          "hash": "c0d701ce73b0bf40a35eb23f6cfd25fe",
+          "serial": "ILE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shanghai II (Japan) (Proto) (Scorpion Layout)",
+          "hash": "4e900efb7ca2beba4e2a85dfcff421c0",
+          "serial": "ILE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

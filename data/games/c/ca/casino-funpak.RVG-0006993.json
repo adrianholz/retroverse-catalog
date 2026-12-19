@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0006993",
+  "title": "Casino FunPak",
+  "developer": "Beam Software",
+  "releases": [
+    {
+      "id": "RVR-0007063",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Casino FunPak (USA, Europe)",
+          "hash": "7a60b2dca975ecd7166fd390cb9e3238",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023401",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Casino FunPak (USA)",
+          "hash": "3072b95caff526a8a7a7b7f9a23f9383",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020359",
+  "title": "Cake Mania - In the Mix!",
+  "releases": [
+    {
+      "id": "RVR-0020610",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Cake Mania - In the Mix! (Europe) (En,Fr,De)",
+          "serial": "RVL-R72P-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cake Mania - In the Mix! (USA)",
+          "serial": "RVL-R72E-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cake Mania - In the Mix! (USA) (Rev 1)",
+          "serial": "RVL-R72E-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

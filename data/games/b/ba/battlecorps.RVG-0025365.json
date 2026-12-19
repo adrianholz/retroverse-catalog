@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025365",
+  "title": "Battlecorps",
+  "releases": [
+    {
+      "id": "RVR-0026029",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Battlecorps (Europe) (En,Fr,De,Es)",
+          "serial": "T-115045-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battlecorps (Japan)",
+          "serial": "T-60194",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battlecorps (USA)",
+          "serial": "T-115045",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

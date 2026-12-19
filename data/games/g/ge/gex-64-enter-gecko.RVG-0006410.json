@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006410",
+  "title": "Gex 64 - Enter the Gecko",
+  "year": 1998,
+  "developer": "Realtime Associates",
+  "releases": [
+    {
+      "id": "RVR-0006456",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Gex 64 - Enter the Gecko (Europe)",
+          "hash": "5bba457e286d250101ce274e0e58080d",
+          "serial": "NX2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gex 64 - Enter the Gecko (USA)",
+          "hash": "47f9d900c97ece154bb40a9c6dccd3fd",
+          "serial": "NX2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0003841",
+  "title": "Bubsy II",
+  "year": 1994,
+  "developer": "Accolade",
+  "releases": [
+    {
+      "id": "RVR-0003859",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Bubsy II (Europe)",
+          "hash": "4b6ef2ffc7eec225065689204b1f8e78",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubsy II (USA)",
+          "hash": "cf5c2ca9af502a0f12cf9504fb0e748a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubsy II (World) (Steam)",
+          "hash": "b7dcd461c6c7e97e4254daf0888b27c3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubsy II (World) (The Purrfect Collection)",
+          "hash": "bf457c617fe0fa2ede2c51afe011a28c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024000",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Bubsy II (USA, Europe)",
+          "hash": "87352883152efc168d1950cc0bbc73ab",
+          "serial": "T-119136-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubsy II (World) (The Purrfect Collection)",
+          "hash": "dbc476a44579ae16799d5d52cffb48bb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

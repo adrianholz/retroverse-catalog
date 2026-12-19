@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0022706",
+  "title": "Zillion",
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022976",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Zillion (Europe, Brazil) (En) (Rev 2)",
+          "hash": "de62e3fd5411f78dd9d0958eec85bcce",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zillion (Japan, Europe) (En)",
+          "hash": "8de18c864fc9379c27d7430c1f209eeb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zillion (USA, Europe) (Rev 1)",
+          "hash": "d4bf9e7bcf9a48da53785d2ae7bc4270",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010629",
+  "title": "Demon Driver - Time to Burn Rubber!",
+  "year": 2003,
+  "developer": "AIA",
+  "releases": [
+    {
+      "id": "RVR-0010858",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Demon Driver - Time to Burn Rubber! (Europe)",
+          "hash": "0da9790131eb40950b8cea5e84f38953",
+          "serial": "A9AP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Demon Driver - Time to Burn Rubber! (USA)",
+          "hash": "6129c86f94b5c7ed3c725cf2af593e56",
+          "serial": "A9AE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

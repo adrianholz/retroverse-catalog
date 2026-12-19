@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0004701",
+  "title": "Mighty Morphin Power Rangers - The Movie",
+  "year": 1995,
+  "releases": [
+    {
+      "id": "RVR-0004730",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Mighty Morphin Power Rangers - The Movie (Europe)",
+          "hash": "6312f48f6fd194b7eeb1f948b1ece8c3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mighty Morphin Power Rangers - The Movie (USA)",
+          "hash": "f184e696c1fb1c984e530f504eebd234",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

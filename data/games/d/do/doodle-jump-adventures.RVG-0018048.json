@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018048",
+  "title": "Doodle Jump Adventures",
+  "releases": [
+    {
+      "id": "RVR-0018299",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Doodle Jump Adventures (Europe) (En,Fr,De,It,Nl)",
+          "serial": "CTR-P-AEGZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doodle Jump Adventures (USA)",
+          "serial": "CTR-P-AEGE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doodle Jump Adventures (United Kingdom)",
+          "serial": "CTR-P-AEGP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

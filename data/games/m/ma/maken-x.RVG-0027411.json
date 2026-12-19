@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027411",
+  "title": "Maken X",
+  "releases": [
+    {
+      "id": "RVR-0028075",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Maken X (Europe) (En,Fr,De,Es)",
+          "serial": "MK-51050-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Maken X (Japan)",
+          "serial": "T-14401M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Maken X (USA)",
+          "serial": "51050",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

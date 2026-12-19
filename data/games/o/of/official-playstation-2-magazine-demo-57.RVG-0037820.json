@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037820",
+  "title": "Official PlayStation 2 Magazine Demo 57",
+  "releases": [
+    {
+      "id": "RVR-0038484",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Official PlayStation 2 Magazine Demo 57 (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SCED-53228",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official PlayStation 2 Magazine Demo 57 (Germany) (En,De)",
+          "serial": "SCED-53159",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official PlayStation 2 Magazine Demo 57 (UK) (En,Fr,De,Es,It)",
+          "serial": "SCED-53160",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

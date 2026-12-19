@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006345",
+  "title": "Dark Rift",
+  "year": 1997,
+  "developer": "Kronos Digital Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0006391",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Dark Rift (Europe)",
+          "hash": "4242fde5b74f22aaf5746459e126121f",
+          "serial": "NDKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Rift (USA)",
+          "hash": "ecb170ebbfda0e932c07524040bcc36c",
+          "serial": "NDKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

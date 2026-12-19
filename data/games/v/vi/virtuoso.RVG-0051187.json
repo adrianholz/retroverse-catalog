@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0051187",
+  "title": "Virtuoso",
+  "releases": [
+    {
+      "id": "RVR-0051989",
+      "system": "3do",
+      "versions": [
+        {
+          "name": "Virtuoso (Japan)",
+          "serial": "IM-TS9501",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtuoso (USA)",
+          "serial": "DE1900",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

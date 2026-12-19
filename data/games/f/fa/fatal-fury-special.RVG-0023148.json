@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023148",
+  "title": "Fatal Fury Special",
+  "year": 1994,
+  "developer": "Aspect",
+  "releases": [
+    {
+      "id": "RVR-0023460",
+      "system": "gamegear",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Fatal Fury Special (Europe)",
+          "hash": "68a033d75e20600787f2fc031c1dd1e3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fatal Fury Special (USA)",
+          "hash": "4292c099f98cc0c6d03025f0729f64df",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0044894",
+  "title": "Blood Wake",
+  "releases": [
+    {
+      "id": "RVR-0045558",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Blood Wake (Europe) (En,Fr,De,Es,It)",
+          "serial": "MS-016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blood Wake (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "MS-016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blood Wake (Korea)",
+          "serial": "MS-016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blood Wake (USA)",
+          "serial": "MS-016",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

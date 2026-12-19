@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040165",
+  "title": "Whiplash",
+  "releases": [
+    {
+      "id": "RVR-0040829",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Whiplash (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51958",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Whiplash (USA)",
+          "serial": "SLUS-20684",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

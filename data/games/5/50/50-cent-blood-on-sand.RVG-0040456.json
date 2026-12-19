@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040456",
+  "title": "50 Cent - Blood on the Sand",
+  "releases": [
+    {
+      "id": "RVR-0041120",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "50 Cent - Blood on the Sand (Europe) (En,Fr,De)",
+          "serial": "BLES-00472",
+          "source": "libretro-database"
+        },
+        {
+          "name": "50 Cent - Blood on the Sand (Japan)",
+          "serial": "BLJS-10056",
+          "source": "libretro-database"
+        },
+        {
+          "name": "50 Cent - Blood on the Sand (USA) (En,Fr)",
+          "serial": "BLUS-30256",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041076",
+  "title": "Final Fantasy XIII-2",
+  "releases": [
+    {
+      "id": "RVR-0041740",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Final Fantasy XIII-2 (Asia) (En,Zh,Ko)",
+          "serial": "BCAS-20223, BCAS-20224, BCAS-20283, BCKS-10207",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy XIII-2 (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "BLES-01269",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy XIII-2 (Japan)",
+          "serial": "BLJB-93504, BLJM-60382, BLJM-61073",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy XIII-2 (USA, Canada) (En,Fr,Es)",
+          "serial": "BLUS-30776",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

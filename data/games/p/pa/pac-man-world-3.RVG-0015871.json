@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015871",
+  "title": "Pac-Man World 3",
+  "releases": [
+    {
+      "id": "RVR-0016121",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Pac-Man World 3 (Europe)",
+          "serial": "APWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man World 3 (USA)",
+          "serial": "APWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

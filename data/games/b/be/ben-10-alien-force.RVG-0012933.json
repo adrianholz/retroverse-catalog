@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012933",
+  "title": "Ben 10 - Alien Force",
+  "releases": [
+    {
+      "id": "RVR-0013183",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Ben 10 - Alien Force (Europe) (En,Fr,De,Es,It)",
+          "serial": "CBQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ben 10 - Alien Force (USA) (En,Fr,De,Es,It)",
+          "serial": "CBQE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ben 10 - Alien Force (USA) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "CBQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

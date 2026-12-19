@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0005897",
+  "title": "MazezaM",
+  "releases": [
+    {
+      "id": "RVR-0005943",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "MazezaM (World) (Proto 1) (Aftermarket) (Unl)",
+          "hash": "09108e115a03436fb5dd53cf1d924ea8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MazezaM (World) (Proto 2) (Aftermarket) (Unl)",
+          "hash": "a49e76a5c336d267a00e3981355850d6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

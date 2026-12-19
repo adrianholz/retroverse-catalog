@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0024441",
+  "title": "X-Men 2 - Clone Wars",
+  "developer": "Headgames",
+  "releases": [
+    {
+      "id": "RVR-0025084",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "X-Men 2 - Clone Wars (USA) (Sega Channel)",
+          "hash": "e4036cd76c83a7e28441197ae7aa5222",
+          "serial": "MK-1550-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Men 2 - Clone Wars (USA, Europe)",
+          "hash": "b687660446f6e49dfd465cd0ef9f0bc3",
+          "serial": "MK-1550-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0022122",
+  "title": "We Love Golf!",
+  "releases": [
+    {
+      "id": "RVR-0022373",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "We Love Golf! (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RWGP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "We Love Golf! (Japan)",
+          "serial": "RVL-RWGJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "We Love Golf! (USA) (En,Fr,Es)",
+          "serial": "RVL-RWGE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029346",
+  "title": "The Dukes of Hazzard - Racing for Home",
+  "releases": [
+    {
+      "id": "RVR-0030010",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Dukes of Hazzard, The - Racing for Home (Europe)",
+          "serial": "SLES-02343",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dukes of Hazzard, The - Racing for Home (USA)",
+          "serial": "SLUS-00859",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dukes of Hazzard, The - Racing for Home (USA) (Rev 1)",
+          "serial": "SLUS-00859, SLUS-00859GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

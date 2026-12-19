@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040269",
+  "title": "World Soccer Winning Eleven 9",
+  "releases": [
+    {
+      "id": "RVR-0040933",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "World Soccer Winning Eleven 9 (Japan)",
+          "serial": "SLPM-66009, SLPM-66255",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Soccer Winning Eleven 9 (Korea)",
+          "serial": "SLKA-25298",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Soccer Winning Eleven 9 (USA) (En,Es)",
+          "serial": "SLUS-21220",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0003406",
+  "title": "Famicom Grand Prix II - 3D Hot Rally",
+  "year": 1988,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0003410",
+      "system": "fds",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Famicom Grand Prix II - 3D Hot Rally (Japan) (DV 5) (Famicom 3D System)",
+          "hash": "d253950e2b8603bb101a80f11b026d79",
+          "serial": "TDRE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Famicom Grand Prix II - 3D Hot Rally (Japan) (DV 7) (Famicom 3D System)",
+          "hash": "b0dd747afca81796b09bdb1555cbad6e",
+          "serial": "TDRE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Famicom Grand Prix II - 3D Hot Rally (Japan) (DV 8) (Disk Writer) (Famicom 3D System)",
+          "hash": "6e578c64b129f5f84d5d38632bc06123",
+          "serial": "TDRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013660",
+  "title": "Drawn to Life - The Next Chapter",
+  "releases": [
+    {
+      "id": "RVR-0013910",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Drawn to Life - The Next Chapter (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BDRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Drawn to Life - The Next Chapter (USA) (En,Fr)",
+          "serial": "BDRE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Drawn to Life - The Next Chapter (USA) (En,Fr) (Rev 1)",
+          "serial": "BDRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

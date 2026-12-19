@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0036958",
+  "title": "The Lord of the Rings - The Return of the King",
+  "releases": [
+    {
+      "id": "RVR-0037622",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Lord of the Rings, The - The Return of the King (Asia)",
+          "serial": "SLAJ-25019",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lord of the Rings, The - The Return of the King (Europe) (En,Nl,Pt,Sv,Pl)",
+          "serial": "SLES-52017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lord of the Rings, The - The Return of the King (Korea)",
+          "serial": "SLKA-25098",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lord of the Rings, The - The Return of the King (USA)",
+          "serial": "SLUS-20770",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

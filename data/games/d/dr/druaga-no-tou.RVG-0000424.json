@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000424",
+  "title": "Druaga no Tou",
+  "year": 1985,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0000424",
+      "system": "nes",
+      "year": 1985,
+      "versions": [
+        {
+          "name": "Druaga no Tou (Japan)",
+          "hash": "cb9df087de3200d3721c60e3bfc4c43a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Druaga no Tou (World) (Namcot Collection, Namco Museum Archives Vol 1)",
+          "hash": "cc59b7b4df78dfa9cde8b8a1db69aa3b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027295",
+  "title": "Gunbird 2",
+  "releases": [
+    {
+      "id": "RVR-0027959",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Gunbird 2 (Europe)",
+          "serial": "T-7018D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gunbird 2 (Japan)",
+          "serial": "T-1213M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gunbird 2 (USA)",
+          "serial": "T-1214N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

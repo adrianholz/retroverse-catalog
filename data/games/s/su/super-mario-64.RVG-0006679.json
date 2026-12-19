@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0006679",
+  "title": "Super Mario 64",
+  "year": 1996,
+  "developer": "Nintendo EAD",
+  "releases": [
+    {
+      "id": "RVR-0006726",
+      "system": "n64",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Super Mario 64 (Europe) (En,Fr,De)",
+          "hash": "45676429ef6b90e65b517129b700308e",
+          "serial": "NSMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario 64 (Japan)",
+          "hash": "85d61f5525af708c9f1e84dce6dc10e9",
+          "serial": "NSMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario 64 (Japan) (Rev 3) (Shindou Edition)",
+          "hash": "2d727c3278aa232d94f2fb45aec4d303",
+          "serial": "NSMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario 64 (USA)",
+          "hash": "20b854b239203baf6c961b850a4a51a2",
+          "serial": "NSME",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario 64 (USA) (LodgeNet)",
+          "hash": "5c653198036c372df77289da22f790b8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

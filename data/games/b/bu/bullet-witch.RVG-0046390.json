@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046390",
+  "title": "Bullet Witch",
+  "releases": [
+    {
+      "id": "RVR-0047054",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Bullet Witch (Europe) (En,Fr,De,Es,It)",
+          "serial": "IG-2011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bullet Witch (Japan, Asia)",
+          "serial": "CA-2001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bullet Witch (USA) (En,Fr,De,Es,It)",
+          "serial": "IG-2011",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

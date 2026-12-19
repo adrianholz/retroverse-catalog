@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0010103",
+  "title": "Tazz",
+  "year": 2022,
+  "releases": [
+    {
+      "id": "RVR-0010325",
+      "system": "gbc",
+      "year": 2022,
+      "versions": [
+        {
+          "name": "Tazz (World) (2022-10-13) (Aftermarket) (Unl)",
+          "hash": "cf0dd6ce83aa648a1aa1e6dc7c3846f8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tazz (World) (2022-10-17) (Aftermarket) (Unl)",
+          "hash": "434dcfae5fdcf6f8f8ed466cdc88cc2f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

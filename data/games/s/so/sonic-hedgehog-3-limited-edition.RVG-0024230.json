@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0024230",
+  "title": "Sonic The Hedgehog 3 Limited Edition",
+  "developer": "Sega Technical Institute",
+  "releases": [
+    {
+      "id": "RVR-0024825",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Sonic The Hedgehog 3 Limited Edition (Japan) (En) (Proto 1)",
+          "hash": "332e7f919b3f49c05b0a977b25af6c26",
+          "serial": "MK-1079-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic The Hedgehog 3 Limited Edition (Japan) (En) (Proto 2)",
+          "hash": "07b35dcc19166dad91e9487031bfac88",
+          "serial": "MK-1079-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

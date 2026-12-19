@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032396",
+  "title": "Rogue Trip - Vacation 2012",
+  "releases": [
+    {
+      "id": "RVR-0033060",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Rogue Trip - Vacation 2012 (Europe)",
+          "serial": "SLES-01417",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rogue Trip - Vacation 2012 (USA)",
+          "serial": "SLUS-00643",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rogue Trip - Vacation 2012 (USA) (Trade Demo)",
+          "serial": "SLUS-80643",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

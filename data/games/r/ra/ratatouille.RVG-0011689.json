@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0011689",
+  "title": "Ratatouille",
+  "year": 2007,
+  "developer": "Helixe",
+  "releases": [
+    {
+      "id": "RVR-0011931",
+      "system": "gba",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "Ratatouille (Australia, Greece) (En)",
+          "hash": "877d6658ae7e469b946f44a1f7c0980f",
+          "serial": "BNLU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratatouille (Europe) (En,It,Sv,No,Da)",
+          "hash": "ddebbf0f61891b4e26448ae672ccc8e4",
+          "serial": "BNLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratatouille (Europe) (Es,Pt)",
+          "hash": "663bae5c5eb52177530b339441d48baf",
+          "serial": "BNLY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratatouille (Europe) (Fr,De,Nl)",
+          "hash": "75119296de2c0024af1ae9c5542ab80a",
+          "serial": "BNLX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratatouille (USA)",
+          "hash": "e669167a9a053a9d19bf92aa2a2cb2f3",
+          "serial": "BNLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

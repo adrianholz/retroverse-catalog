@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010469",
+  "title": "Bratz - Forever Diamondz",
+  "year": 2006,
+  "developer": "Barking Lizard Technologies",
+  "releases": [
+    {
+      "id": "RVR-0010693",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Bratz - Forever Diamondz (Europe) (En,Fr,Es,It)",
+          "hash": "016fe71584c04d4b8725aafd3cbdac9c",
+          "serial": "BXFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - Forever Diamondz (Germany)",
+          "hash": "5cd8df1c60618ce05bb26302defb0b7b",
+          "serial": "BXFD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - Forever Diamondz (USA)",
+          "hash": "afbd8a5d314391d9731692cc1131dc6c",
+          "serial": "BXFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

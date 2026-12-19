@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008879",
+  "title": "LEGO Racers",
+  "year": 2000,
+  "developer": "Climax Studios",
+  "releases": [
+    {
+      "id": "RVR-0009088",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "LEGO Racers (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)",
+          "hash": "0e13c1506562050ab39bc7d0fcd41ecf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Racers (USA) (En,Fr,Es)",
+          "hash": "a2d07e7da188092c88ef6d9fd2e5eaa4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

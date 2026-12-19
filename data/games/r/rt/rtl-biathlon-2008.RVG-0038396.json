@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038396",
+  "title": "RTL Biathlon 2008",
+  "releases": [
+    {
+      "id": "RVR-0039060",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "RTL Biathlon 2008 (Europe)",
+          "serial": "SLES-54938",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RTL Biathlon 2008 (Germany) (En,De)",
+          "serial": "SLES-54937",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RTL Biathlon 2008 (USA) (En,Fr)",
+          "serial": "SLUS-21711",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

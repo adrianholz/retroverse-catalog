@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027067",
+  "title": "Crazy Taxi",
+  "releases": [
+    {
+      "id": "RVR-0027731",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Crazy Taxi (Europe) (En,Ja)",
+          "serial": "952-0031-50, MK-51035-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crazy Taxi (Japan)",
+          "serial": "HDR-0053",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crazy Taxi (USA) (En,Ja)",
+          "serial": "51035",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

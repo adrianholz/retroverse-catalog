@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0000355",
+  "title": "Dig Dug II - Trouble in Paradise",
+  "year": 1989,
+  "releases": [
+    {
+      "id": "RVR-0000355",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Dig Dug II - Trouble in Paradise (USA)",
+          "hash": "328b2c34d156e1c310495aebb7bf987c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dig Dug II - Trouble in Paradise (USA, Europe) (Virtual Console)",
+          "hash": "d62e3a8de9682fe5866df8d99f534bb2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dig Dug II - Trouble in Paradise (World) (Evercade)",
+          "hash": "b84b25be647dfea0a255335b63029aa3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

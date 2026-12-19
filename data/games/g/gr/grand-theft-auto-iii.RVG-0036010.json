@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0036010",
+  "title": "Grand Theft Auto III",
+  "releases": [
+    {
+      "id": "RVR-0036674",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Grand Theft Auto III (Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-50793",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto III (Europe) (En,Fr,De,Es,It) (v1.40)",
+          "serial": "SLES-50330",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto III (Europe, Australia) (En,Fr,De,Es,It) (v1.60)",
+          "serial": "SLES-50330, SLES-503302",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto III (Japan)",
+          "serial": "SLPM-65382, SLPM-65760, SLPM-66789",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto III (Japan) (Rockstar Classics)",
+          "serial": "SLPM-55293",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto III (USA, Canada)",
+          "serial": "SLUS-20062, SLUS-20062GH, SLUS-20062P3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

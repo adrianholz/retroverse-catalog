@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0007711",
+  "title": "Racing Damashii",
+  "year": 1991,
+  "developer": "Irem",
+  "releases": [
+    {
+      "id": "RVR-0007873",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Racing Damashii (Japan)",
+          "hash": "cf4e3f4ee5df2d68e978826ae564e1da",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0049084",
+      "system": "pcengine",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Racing Damashii (Japan)",
+          "hash": "b0267ecb483472dac6e3f9f97f625a99",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

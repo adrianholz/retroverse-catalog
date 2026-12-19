@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0000635",
+  "title": "Gremlins 2 - The New Batch",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0000635",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Gremlins 2 - The New Batch (Europe)",
+          "hash": "404a7eedd0b9348eab4a06e412b49ead",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gremlins 2 - The New Batch (USA)",
+          "hash": "845dca95ab1008e045e2eb965e61556c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

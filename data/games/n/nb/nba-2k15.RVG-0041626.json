@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041626",
+  "title": "NBA 2K15",
+  "releases": [
+    {
+      "id": "RVR-0042290",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "NBA 2K15 (Europe) (En,Ja,Fr,De,Es,It,Zh)",
+          "serial": "BLES-02067",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K15 (Japan) (En,Ja,Fr,De,Es,It,Zh)",
+          "serial": "BLJS-10287",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K15 (USA) (En,Ja,Fr,De,Es,It,Zh)",
+          "serial": "BLUS-31456",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

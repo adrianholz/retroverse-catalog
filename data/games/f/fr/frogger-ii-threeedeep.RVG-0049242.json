@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0049242",
+  "title": "Frogger II - Threeedeep!",
+  "developer": "Parker Brothers",
+  "releases": [
+    {
+      "id": "RVR-0049943",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Frogger II - Threeedeep! (USA)",
+          "hash": "27c6a2ca16ad7d814626ceea62fa8fb4",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050455",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Frogger II - Threeedeep! (USA)",
+          "hash": "d8636222c993ca71ca0904c8d89c4411",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053185",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Frogger II - ThreeeDeep! (USA)",
+          "hash": "48f68ea0446584dc330f8be85f660194",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

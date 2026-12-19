@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021729",
+  "title": "Rune Factory - Frontier",
+  "releases": [
+    {
+      "id": "RVR-0021980",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Rune Factory - Frontier (Europe) (En,Fr,De)",
+          "serial": "RVL-RUFP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rune Factory - Frontier (Japan)",
+          "serial": "RVL-RUFJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rune Factory - Frontier (USA)",
+          "serial": "RVL-RUFE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

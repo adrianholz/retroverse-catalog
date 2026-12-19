@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031432",
+  "title": "Namco Museum Encore",
+  "releases": [
+    {
+      "id": "RVR-0032096",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Namco Museum Encore (Japan)",
+          "serial": "SLPS-01050",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum Encore (Japan) (Shokai Gentei Special Box)",
+          "serial": "SLPS-00765",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum Encore (Japan) (Shokai Gentei Special Box) (Rev 1)",
+          "serial": "SLPS-91163",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

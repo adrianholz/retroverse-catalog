@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023896",
+  "title": "LHX Attack Chopper",
+  "year": 1993,
+  "developer": "Electronic Arts",
+  "releases": [
+    {
+      "id": "RVR-0024408",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "LHX Attack Chopper (Japan)",
+          "hash": "98522160b9f62470bf2597d98f5e6964",
+          "serial": "T-106153-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LHX Attack Chopper (USA, Europe)",
+          "hash": "605cf449c578869cb229cd38c0499da5",
+          "serial": "T-50416-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

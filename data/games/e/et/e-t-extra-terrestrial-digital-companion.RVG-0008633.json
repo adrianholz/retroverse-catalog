@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0008633",
+  "title": "E.T. - The Extra-Terrestrial - Digital Companion",
+  "developer": "Powerhead Games",
+  "releases": [
+    {
+      "id": "RVR-0008836",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "E.T. - The Extra-Terrestrial - Digital Companion (Europe) (Proto)",
+          "hash": "688228b6718f9220f6e11db58a29220b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "E.T. - The Extra-Terrestrial - Digital Companion (USA)",
+          "hash": "51091a6d773823b8731240676d9d25cf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

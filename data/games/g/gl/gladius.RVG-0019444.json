@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019444",
+  "title": "Gladius",
+  "releases": [
+    {
+      "id": "RVR-0019695",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Gladius (Europe) (En,Es,It)",
+          "serial": "DL-DOL-GLSP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gladius (France)",
+          "serial": "DL-DOL-GLSF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gladius (Germany)",
+          "serial": "DL-DOL-GLSD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gladius (USA)",
+          "serial": "DL-DOL-GLSE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

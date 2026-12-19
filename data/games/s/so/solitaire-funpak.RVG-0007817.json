@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0007817",
+  "title": "Solitaire FunPak",
+  "developer": "Beam Software",
+  "releases": [
+    {
+      "id": "RVR-0007985",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Solitaire FunPak (USA, Europe)",
+          "hash": "78da1015ca2b5b4e83f7aea41214e779",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023677",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Solitaire FunPak (USA)",
+          "hash": "ce368041fa0ebe6ecd7ffcc6b404c593",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

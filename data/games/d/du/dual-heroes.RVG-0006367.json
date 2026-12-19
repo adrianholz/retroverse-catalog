@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006367",
+  "title": "Dual Heroes",
+  "year": 1997,
+  "developer": "Produce!",
+  "releases": [
+    {
+      "id": "RVR-0006413",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Dual Heroes (Europe)",
+          "hash": "f120fadb52b414eb4fb7d13092ac3cdb",
+          "serial": "NDHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dual Heroes (Japan)",
+          "hash": "e7652ed5ceceb5b1bc14495c58546d1c",
+          "serial": "NDHJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dual Heroes (USA)",
+          "hash": "923d65e69f51858c697e0e5759cd038b",
+          "serial": "NDHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

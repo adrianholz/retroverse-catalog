@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041860",
+  "title": "Persona 5",
+  "releases": [
+    {
+      "id": "RVR-0042524",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Persona 5 (Europe)",
+          "serial": "BLES-02247",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Persona 5 (Japan)",
+          "serial": "BLJM-61346",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Persona 5 (USA)",
+          "serial": "BLUS-31604",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

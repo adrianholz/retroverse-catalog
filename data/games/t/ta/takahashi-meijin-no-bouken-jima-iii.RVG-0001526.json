@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0001526",
+  "title": "Takahashi Meijin no Bouken-jima III",
+  "year": 1992,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0001526",
+      "system": "nes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Takahashi Meijin no Bouken-jima III (Japan)",
+          "hash": "85863eb979c6bb44154d942a69edb09a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008075",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Takahashi Meijin no Bouken-jima III (Japan)",
+          "hash": "a291dd1f541fac1d57019e4a3d0ffd08",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

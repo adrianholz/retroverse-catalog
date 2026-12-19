@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0008816",
+  "title": "Jim Henson's Muppets",
+  "year": 2000,
+  "developer": "Tarantula Studios",
+  "releases": [
+    {
+      "id": "RVR-0009023",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Jim Henson's Muppets (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "hash": "3d24f9e876df8c50573c00119d395b73",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jim Henson's Muppets (Europe) (En,Fr,De,Es,It,Nl,Sv) (GB Compatible)",
+          "hash": "9dcf58ce7c379a01c3288975e90624f3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jim Henson's Muppets (USA)",
+          "hash": "3a70f79e33ed4ea546d0ba41a7f2ef25",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

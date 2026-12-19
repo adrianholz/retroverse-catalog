@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0020287",
+  "title": "The Black Eyed Peas Experience",
+  "releases": [
+    {
+      "id": "RVR-0020538",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Black Eyed Peas Experience, The (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-SEPP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Black Eyed Peas Experience, The (Europe, Australia) (En,Fr,De,Es,It) (Special Edition)",
+          "serial": "RVL-SEPX-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Black Eyed Peas Experience, The (USA) (En,Fr,Es)",
+          "serial": "RVL-SEPE-USA-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Black Eyed Peas Experience, The (USA) (En,Fr,Es) (Limited Edition)",
+          "serial": "RVL-SEPZ-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

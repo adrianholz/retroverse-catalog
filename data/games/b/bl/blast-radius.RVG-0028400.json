@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028400",
+  "title": "Blast Radius",
+  "releases": [
+    {
+      "id": "RVR-0029064",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Blast Radius (Europe)",
+          "serial": "SLES-01169",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blast Radius (France)",
+          "serial": "SLES-01192",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blast Radius (USA)",
+          "serial": "SLUS-00642",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

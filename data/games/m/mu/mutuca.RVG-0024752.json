@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024752",
+  "title": "Mutuca",
+  "releases": [
+    {
+      "id": "RVR-0025402",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Mutuca (World) (Proto 1) (Aftermarket) (Unl)",
+          "hash": "2e6af48837311e6ed3a9067029ee5579",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mutuca (World) (Pt) (Proto 2) (Aftermarket) (Unl)",
+          "hash": "46358ae28eef2e18b943007096863dfa",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

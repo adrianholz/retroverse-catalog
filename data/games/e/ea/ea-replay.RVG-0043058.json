@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0043058",
+  "title": "EA Replay",
+  "releases": [
+    {
+      "id": "RVR-0043722",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "EA Replay (Europe) (En,De,Es,It,Nl)",
+          "serial": "ULES-00592",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EA Replay (USA)",
+          "serial": "ULUS-10140",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

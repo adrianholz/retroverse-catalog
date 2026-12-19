@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042357",
+  "title": "Tiger Woods PGA Tour 08",
+  "releases": [
+    {
+      "id": "RVR-0043021",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 08 (Asia)",
+          "serial": "BLAS-50020",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 08 (Europe)",
+          "serial": "BLES-00105",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 08 (France)",
+          "serial": "BLES-00111",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 08 (USA)",
+          "serial": "BLUS-30053",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

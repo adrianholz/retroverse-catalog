@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0018563",
+  "title": "Nano Assault",
+  "releases": [
+    {
+      "id": "RVR-0018814",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Nano Assault (Japan)",
+          "serial": "CTR-P-AN3J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nano Assault (USA)",
+          "serial": "CTR-P-AN3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

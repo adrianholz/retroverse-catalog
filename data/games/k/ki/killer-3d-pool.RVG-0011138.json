@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011138",
+  "title": "Killer 3D Pool",
+  "year": 2005,
+  "developer": "Gravity-i",
+  "releases": [
+    {
+      "id": "RVR-0011375",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Killer 3D Pool (Europe) (En,Fr,De,Es,It)",
+          "hash": "e698ff3702ff76c42fc8d0bb80154d22",
+          "serial": "B3LP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killer 3D Pool (USA)",
+          "hash": "16bf8504460b72db612adc0e17831221",
+          "serial": "B3LE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

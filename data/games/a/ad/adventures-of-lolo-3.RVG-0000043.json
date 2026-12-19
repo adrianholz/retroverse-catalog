@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000043",
+  "title": "Adventures of Lolo 3",
+  "year": 1991,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0000043",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Adventures of Lolo 3 (Europe)",
+          "hash": "b34e53a328a30887d82f25bb6a4d3852",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Adventures of Lolo 3 (USA)",
+          "hash": "dc79b80fad740bafd7f485dd5d413740",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040311",
+  "title": "XII Stag",
+  "releases": [
+    {
+      "id": "RVR-0040975",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "XII Stag (Europe)",
+          "serial": "SLES-51704",
+          "source": "libretro-database"
+        },
+        {
+          "name": "XII Stag (Japan)",
+          "serial": "SLPM-62318",
+          "source": "libretro-database"
+        },
+        {
+          "name": "XII Stag (Korea)",
+          "serial": "SLKA-15011",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

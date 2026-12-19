@@ -1,0 +1,50 @@
+{
+  "id": "RVG-0004904",
+  "title": "Phalanx",
+  "year": 1992,
+  "developer": "Kemco",
+  "releases": [
+    {
+      "id": "RVR-0004937",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Phalanx (Europe)",
+          "hash": "0630d7d38baee90a849a77722d54c395",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phalanx (USA)",
+          "hash": "6261db3e834e245f99fb2072fc97fde7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0011801",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Phalanx (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "bc15f4e82a86854175442d32218e2b14",
+          "serial": "APXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phalanx (Japan)",
+          "hash": "c79aa5315644d3463c91f2dd7fa08202",
+          "serial": "APXJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phalanx (USA)",
+          "hash": "6e2fc7fc2915afb2c0f3a833c62f4c20",
+          "serial": "APXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

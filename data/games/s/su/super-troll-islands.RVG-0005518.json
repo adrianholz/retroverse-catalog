@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005518",
+  "title": "Super Troll Islands",
+  "year": 1994,
+  "developer": "Millennium Interactive",
+  "releases": [
+    {
+      "id": "RVR-0005557",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Super Troll Islands (Europe)",
+          "hash": "ce48a03f3c521e07beac2caa5517a605",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Troll Islands (USA)",
+          "hash": "c8e1660e62581092da3b2e85c62c7537",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

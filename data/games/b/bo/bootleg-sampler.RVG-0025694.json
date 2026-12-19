@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0025694",
+  "title": "Bootleg Sampler",
+  "releases": [
+    {
+      "id": "RVR-0026358",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Bootleg Sampler (Europe) (Made in EU, Made in Japan)",
+          "serial": "610-6165",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bootleg Sampler (Europe) (Made in USA)",
+          "serial": "610-6165",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bootleg Sampler (USA)",
+          "serial": "81031",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bootleg Sampler (USA) (8S, 9S, 17S)",
+          "serial": "81031",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bootleg Sampler (USA) (Rev A) (2S)",
+          "serial": "81031",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

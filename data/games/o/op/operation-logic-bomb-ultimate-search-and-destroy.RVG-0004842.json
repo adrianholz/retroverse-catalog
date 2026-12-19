@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004842",
+  "title": "Operation Logic Bomb - The Ultimate Search & Destroy",
+  "year": 1993,
+  "developer": "Jaleco",
+  "releases": [
+    {
+      "id": "RVR-0004873",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Operation Logic Bomb - The Ultimate Search & Destroy (Europe)",
+          "hash": "dc4127b47dc79c99c960d06cd4364912",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Operation Logic Bomb - The Ultimate Search & Destroy (USA)",
+          "hash": "b0344723a1a2af7ff4fe9d46e57d2180",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Operation Logic Bomb - The Ultimate Search & Destroy (World) (Evercade)",
+          "hash": "7c62792386d797856e3e79bd3b2d013c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

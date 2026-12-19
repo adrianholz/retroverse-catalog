@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025455",
+  "title": "Lunar - Eternal Blue",
+  "releases": [
+    {
+      "id": "RVR-0026119",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Lunar - Eternal Blue (Japan)",
+          "serial": "T-45074",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lunar - Eternal Blue (Japan) (Rev A)",
+          "serial": "T-45074",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lunar - Eternal Blue (USA)",
+          "serial": "T-127045",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

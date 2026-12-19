@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0001020",
+  "title": "Mississippi Satsujin Jiken",
+  "year": 1986,
+  "releases": [
+    {
+      "id": "RVR-0001020",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Mississippi Satsujin Jiken (Japan)",
+          "hash": "f6e0211f2aba2b8f554cb9cb5e526914",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mississippi Satsujin Jiken (Japan) (Rev 1)",
+          "hash": "caeaaa15f0f1806499903df85eeff84b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

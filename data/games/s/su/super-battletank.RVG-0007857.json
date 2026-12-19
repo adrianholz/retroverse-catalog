@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007857",
+  "title": "Super Battletank",
+  "year": 1994,
+  "developer": "Imagineering",
+  "releases": [
+    {
+      "id": "RVR-0008029",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Super Battletank (Europe)",
+          "hash": "fcc37bc406eef113b046f564a9d2a449",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Battletank (USA)",
+          "hash": "85b010930ccbb4a7e1bd2adaadcf00a5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

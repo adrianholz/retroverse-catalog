@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041408",
+  "title": "Lightning Returns - Final Fantasy XIII",
+  "releases": [
+    {
+      "id": "RVR-0042072",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Lightning Returns - Final Fantasy XIII (Asia) (Zh,Ko)",
+          "serial": "BCAS-20279",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lightning Returns - Final Fantasy XIII (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "BLES-01811",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lightning Returns - Final Fantasy XIII (Japan)",
+          "serial": "BLJM-60558",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lightning Returns - Final Fantasy XIII (USA) (En,Fr,Es)",
+          "serial": "BLUS-31164",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

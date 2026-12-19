@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013869",
+  "title": "Final Fantasy Crystal Chronicles - Ring of Fates",
+  "releases": [
+    {
+      "id": "RVR-0014119",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Final Fantasy Crystal Chronicles - Ring of Fates (Europe) (En,Fr,De,Es)",
+          "serial": "AFXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy Crystal Chronicles - Ring of Fates (Japan)",
+          "serial": "AFXJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy Crystal Chronicles - Ring of Fates (USA) (En,Es)",
+          "serial": "AFXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

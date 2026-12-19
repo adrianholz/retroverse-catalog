@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005535",
+  "title": "Super Widget",
+  "year": 1993,
+  "developer": "Atlus",
+  "releases": [
+    {
+      "id": "RVR-0005574",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Super Widget (Europe)",
+          "hash": "16e0bf4765143cf6e1cbfc53ec7d9f66",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Widget (USA)",
+          "hash": "618abbf00946b60da33971199cab5bad",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

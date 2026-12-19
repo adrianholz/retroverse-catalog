@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0022547",
+  "title": "Mortal Kombat II",
+  "developer": "Probe Software",
+  "releases": [
+    {
+      "id": "RVR-0022811",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Mortal Kombat II (Europe, Brazil) (En)",
+          "hash": "c60f62f13a60bc585822bfd2d68ba75c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023574",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Mortal Kombat II (World)",
+          "hash": "159256f5a372f2e409ecb343a3946001",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025655",
+      "system": "sega32x",
+      "versions": [
+        {
+          "name": "Mortal Kombat II (Europe)",
+          "hash": "9d258d11fe1e4cac2c1aab370c35e57a",
+          "serial": "T-08101B-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat II (Japan, USA) (En)",
+          "hash": "a95c0e7c1d35fd42cd2e3eb7b06cb6d0",
+          "serial": "T-08101B-50",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

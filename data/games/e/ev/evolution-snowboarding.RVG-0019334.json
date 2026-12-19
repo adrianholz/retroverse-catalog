@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019334",
+  "title": "Evolution Snowboarding",
+  "releases": [
+    {
+      "id": "RVR-0019585",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Evolution Snowboarding (Europe) (En,Fr,De)",
+          "serial": "DL-DOL-GEBP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Evolution Snowboarding (USA)",
+          "serial": "DL-DOL-GEBE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0008918",
+  "title": "Lufia - The Legend Returns",
+  "developer": "Neverland Co., Ltd.",
+  "releases": [
+    {
+      "id": "RVR-0009131",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Lufia - The Legend Returns (Europe) (En,De)",
+          "hash": "1ff9b71a347a7deed87bcedeb7c5ea70",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lufia - The Legend Returns (USA)",
+          "hash": "a00012533e76649f4e7e1b7aa5a9ee07",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

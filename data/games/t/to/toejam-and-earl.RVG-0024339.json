@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024339",
+  "title": "ToeJam & Earl",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0024961",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "ToeJam & Earl (Japan, Europe) (En) (Rev A)",
+          "hash": "72dc91fd2c5528b384f082a38db9ddda",
+          "serial": "MK-1020-02",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ToeJam & Earl (USA, Europe, Korea) (En)",
+          "hash": "0a6af20d9c5b3ec4e23c683f083b92cd",
+          "serial": "MK-1020-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

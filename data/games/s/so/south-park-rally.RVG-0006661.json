@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006661",
+  "title": "South Park Rally",
+  "year": 2000,
+  "developer": "Tantalus Media",
+  "releases": [
+    {
+      "id": "RVR-0006707",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "South Park Rally (Europe)",
+          "hash": "c33fa02791077a71b0afe1cfed47c180",
+          "serial": "NPRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "South Park Rally (USA)",
+          "hash": "1c494719032ff99382b167c43fb11762",
+          "serial": "NPRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

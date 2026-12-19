@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013813",
+  "title": "Exit DS",
+  "releases": [
+    {
+      "id": "RVR-0014063",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Exit DS (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "YEXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Exit DS (USA) (En,Fr,De,Es,It)",
+          "serial": "YEXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

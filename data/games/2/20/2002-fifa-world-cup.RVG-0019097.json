@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0019097",
+  "title": "2002 FIFA World Cup",
+  "releases": [
+    {
+      "id": "RVR-0019348",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "2002 FIFA World Cup (Europe)",
+          "serial": "DL-DOL-GFSP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "2002 FIFA World Cup (Europe) (Fr,Nl)",
+          "serial": "DL-DOL-GFSX-FAH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "2002 FIFA World Cup (France)",
+          "serial": "DL-DOL-GFSF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "2002 FIFA World Cup (Germany)",
+          "serial": "DL-DOL-GFSD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "2002 FIFA World Cup (Japan)",
+          "serial": "DL-DOL-GFIJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "2002 FIFA World Cup (Japan) (Jitsuen-you Sample)",
+          "serial": "DL-DOL-DFIJ-DIS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "2002 FIFA World Cup (USA)",
+          "serial": "DL-DOL-GFIE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

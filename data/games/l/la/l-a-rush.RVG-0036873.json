@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036873",
+  "title": "L.A. Rush",
+  "releases": [
+    {
+      "id": "RVR-0037537",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "L.A. Rush (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-53419",
+          "source": "libretro-database"
+        },
+        {
+          "name": "L.A. Rush (USA)",
+          "serial": "SLUS-21112",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

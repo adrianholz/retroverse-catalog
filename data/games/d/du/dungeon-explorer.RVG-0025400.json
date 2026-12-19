@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025400",
+  "title": "Dungeon Explorer",
+  "releases": [
+    {
+      "id": "RVR-0026064",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Dungeon Explorer (Europe)",
+          "serial": "T-143025-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dungeon Explorer (USA)",
+          "serial": "4657",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019266",
+  "title": "Disney's Party",
+  "releases": [
+    {
+      "id": "RVR-0019517",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Disney's Party (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GMTP-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's Party (USA)",
+          "serial": "DL-DOL-GMTE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

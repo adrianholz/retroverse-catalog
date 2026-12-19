@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0042621",
+  "title": "AKB1-149 - Ren'ai Sousenkyo",
+  "releases": [
+    {
+      "id": "RVR-0043285",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "AKB1-149 - Ren'ai Sousenkyo (Japan) (Data Install Senyou Disc)",
+          "serial": "ULJS-00531, ULJS-00533",
+          "source": "libretro-database"
+        },
+        {
+          "name": "AKB1-149 - Ren'ai Sousenkyo (Japan) (Game Disc)",
+          "serial": "ULJS-00530, ULJS-00532",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

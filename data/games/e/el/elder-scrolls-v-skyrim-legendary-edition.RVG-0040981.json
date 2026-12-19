@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0040981",
+  "title": "The Elder Scrolls V - Skyrim - Legendary Edition",
+  "releases": [
+    {
+      "id": "RVR-0041645",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Elder Scrolls V, The - Skyrim - Legendary Edition (Asia)",
+          "serial": "BLAS-50624",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Elder Scrolls V, The - Skyrim - Legendary Edition (Europe) (Fr,De,Es,It)",
+          "serial": "BLES-01886",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Elder Scrolls V, The - Skyrim - Legendary Edition (Europe, Australia)",
+          "serial": "BLES-01885",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Elder Scrolls V, The - Skyrim - Legendary Edition (Japan)",
+          "serial": "BLJM-61086",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Elder Scrolls V, The - Skyrim - Legendary Edition (USA) (En,Fr,Es)",
+          "serial": "BLUS-31202, BLUS-31202GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0003969",
+  "title": "Demon's Crest",
+  "year": 1994,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0003992",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Demon's Crest (Europe)",
+          "hash": "d8470882550b0d229039a02f691949fb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Demon's Crest (USA)",
+          "hash": "e990ae600a8326eda25489bdddffca55",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Demon's Crest (USA, Europe) (Switch Online)",
+          "hash": "1a2f726d3d1d906ff8856df51a023494",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

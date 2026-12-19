@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0009131",
+  "title": "Pokemon - Crystal Version",
+  "year": 2001,
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0009346",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Pokemon - Crystal Version (Australia)",
+          "hash": "8931758738e8a662c88910fd2d33d365",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - Crystal Version (USA)",
+          "hash": "9f2922b235a5eeb78d65594e82ef5dde",
+          "serial": "BYTE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - Crystal Version (USA, Europe) (Rev 1)",
+          "hash": "301899b8087289a6436b0a241fbbb474",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

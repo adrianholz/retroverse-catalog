@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042846",
+  "title": "Castlevania - The Dracula X Chronicles",
+  "releases": [
+    {
+      "id": "RVR-0043510",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Castlevania - The Dracula X Chronicles (Asia)",
+          "serial": "ULAS-42118, ULKS-46155",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania - The Dracula X Chronicles (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00841",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania - The Dracula X Chronicles (USA)",
+          "serial": "ULUS-10277, ULUS-10277GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

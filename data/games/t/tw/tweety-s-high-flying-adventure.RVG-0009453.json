@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0009453",
+  "title": "Tweety's High-Flying Adventure",
+  "year": 2000,
+  "developer": "Kemco",
+  "releases": [
+    {
+      "id": "RVR-0009674",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Tweety's High-Flying Adventure (Europe) (En,Es,It)",
+          "hash": "acfa3540921a88cae136da1040ca2302",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tweety's High-Flying Adventure (Europe) (En,Fr,De)",
+          "hash": "304c2fe8ef1d9ae537004e3465814b4a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tweety's High-Flying Adventure (USA)",
+          "hash": "57db65568f3c4a523960cd5b35096481",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

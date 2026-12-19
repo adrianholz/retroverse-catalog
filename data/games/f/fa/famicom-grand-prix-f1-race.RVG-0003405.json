@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003405",
+  "title": "Famicom Grand Prix - F1 Race",
+  "year": 1987,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0003409",
+      "system": "fds",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Famicom Grand Prix - F1 Race (Japan)",
+          "hash": "aea1094ea6d91e486f11f33da5117ec4",
+          "serial": "FRGE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Famicom Grand Prix - F1 Race (Japan) (DV 1) (Disk Writer)",
+          "hash": "44936b51ebad3a715f8f2b226df9e7cb",
+          "serial": "FRGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

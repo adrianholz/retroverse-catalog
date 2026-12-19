@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0001268",
+  "title": "RoboCop 3",
+  "year": 1992,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0001268",
+      "system": "nes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "RoboCop 3 (Europe)",
+          "hash": "28a8a08c58220399a03f7bff62bb9e69",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RoboCop 3 (USA)",
+          "hash": "7492ea7116258971c1c71c95ebe0d6ca",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0005069",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "RoboCop 3 (Europe)",
+          "hash": "920e484c3c90fb73d83b885ce96ba53c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RoboCop 3 (USA)",
+          "hash": "cfbd78608d84c42bbc6b7d553dd858a0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RoboCop 3 (USA) (Arcade)",
+          "hash": "fd9e698cfe6ab156cc37695e41b2ccfa",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

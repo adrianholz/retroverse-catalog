@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042263",
+  "title": "Sorcery",
+  "releases": [
+    {
+      "id": "RVR-0042927",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Sorcery (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-00819",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sorcery (Korea) (En,Zh,Ko)",
+          "serial": "BCKS-10216",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sorcery (UK)",
+          "serial": "BCES-01027",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sorcery (USA) (En,Fr,Es)",
+          "serial": "BCUS-98203",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

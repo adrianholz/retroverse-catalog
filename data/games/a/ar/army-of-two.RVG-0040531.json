@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040531",
+  "title": "Army of Two",
+  "releases": [
+    {
+      "id": "RVR-0041195",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Army of Two (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00168",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Army of Two (Japan)",
+          "serial": "BLJM-60069, BLJM-60142",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Army of Two (USA, Canada)",
+          "serial": "BLUS-30057",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

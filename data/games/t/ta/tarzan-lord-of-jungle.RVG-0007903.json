@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0007903",
+  "title": "Tarzan - Lord of the Jungle",
+  "developer": "Eurocom",
+  "releases": [
+    {
+      "id": "RVR-0008079",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Tarzan - Lord of the Jungle (USA, Europe)",
+          "hash": "3485e210e798df389e4ffc1270f86382",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023730",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Tarzan - Lord of the Jungle (Europe)",
+          "hash": "d4a4bfd64544c362cc0212ce5e404331",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

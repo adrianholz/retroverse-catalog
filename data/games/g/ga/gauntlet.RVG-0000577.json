@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0000577",
+  "title": "Gauntlet",
+  "year": 1988,
+  "developer": "Tengen",
+  "releases": [
+    {
+      "id": "RVR-0000577",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Gauntlet (USA)",
+          "hash": "fd7321183afd8a0de24cb65b1d6263aa",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024258",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Gauntlet (Japan) (En,Ja)",
+          "hash": "9aad96cc5364d2289f470b75c59907a5",
+          "serial": "T-48123-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

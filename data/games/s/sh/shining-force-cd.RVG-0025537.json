@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025537",
+  "title": "Shining Force CD",
+  "releases": [
+    {
+      "id": "RVR-0026201",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Shining Force CD (Europe)",
+          "serial": "4656-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shining Force CD (Japan)",
+          "serial": "G-6036",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shining Force CD (USA) (5R, 6R)",
+          "serial": "4656",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

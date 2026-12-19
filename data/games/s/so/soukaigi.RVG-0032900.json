@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032900",
+  "title": "Soukaigi",
+  "releases": [
+    {
+      "id": "RVR-0033564",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Soukaigi (Japan) (Disc 1)",
+          "serial": "SLPS-01291",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soukaigi (Japan) (Disc 2)",
+          "serial": "SLPS-01292",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soukaigi (Japan) (Disc 3)",
+          "serial": "SLPS-01293",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

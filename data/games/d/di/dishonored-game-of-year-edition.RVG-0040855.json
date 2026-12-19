@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0040855",
+  "title": "Dishonored - Game of the Year Edition",
+  "releases": [
+    {
+      "id": "RVR-0041519",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dishonored - Game of the Year Edition (Europe)",
+          "serial": "BLES-01924",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dishonored - Game of the Year Edition (Europe) (Fr,De,Es,It)",
+          "serial": "BLES-01925",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dishonored - Game of the Year Edition (Europe) (Pl,Ru,Cs,Hu)",
+          "serial": "BLES-01926",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dishonored - Game of the Year Edition (Japan)",
+          "serial": "BLJM-61114",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dishonored - Game of the Year Edition (USA) (En,Fr,Es)",
+          "serial": "BLUS-41038, BLUS-41038GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017575",
+  "title": "Yoshi Island DS",
+  "releases": [
+    {
+      "id": "RVR-0017826",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Yoshi Island DS (Japan)",
+          "serial": "AYWJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yoshi Island DS (Japan) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAEJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

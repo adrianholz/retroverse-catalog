@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037844",
+  "title": "Official PlayStation 2 Magazine Demo 78",
+  "releases": [
+    {
+      "id": "RVR-0038508",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Official PlayStation 2 Magazine Demo 78 (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SCED-54403",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official PlayStation 2 Magazine Demo 78 (France) (En,Fr,De,Es,It)",
+          "serial": "SCED-54480",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official PlayStation 2 Magazine Demo 78 (Germany) (En,De)",
+          "serial": "SCED-54057",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

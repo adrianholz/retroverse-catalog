@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0000818",
+  "title": "Karate Champ",
+  "year": 1986,
+  "developer": "SAS Sakata",
+  "releases": [
+    {
+      "id": "RVR-0000818",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Karate Champ (USA)",
+          "hash": "a3797bdcd85ee2914ead0f116c86d528",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Karate Champ (USA) (Rev 1)",
+          "hash": "d89c774e0688b1baead6530e20638ea5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Karate Champ (World) (Evercade)",
+          "hash": "9f812e36f94425951eea12a1686d8473",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

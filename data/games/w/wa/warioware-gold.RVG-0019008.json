@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019008",
+  "title": "WarioWare Gold",
+  "releases": [
+    {
+      "id": "RVR-0019259",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "WarioWare Gold (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-AWXA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WarioWare Gold (USA)",
+          "serial": "CTR-P-AWXA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WarioWare Gold (USA) (Rev 1)",
+          "serial": "CTR-P-AWXA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029675",
+  "title": "FIFA 97",
+  "releases": [
+    {
+      "id": "RVR-0030339",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "FIFA 97 (Europe) (En,Fr,De,Es,It,Sv)",
+          "serial": "SLES-00504",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 97 (France) (En,Fr,De,Es,It,Sv)",
+          "serial": "SLES-00505",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 97 (Germany) (En,Fr,De,Es,It,Sv)",
+          "serial": "SLES-00506",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

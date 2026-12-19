@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0039294",
+  "title": "SkyGunner",
+  "releases": [
+    {
+      "id": "RVR-0039958",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "SkyGunner (Japan)",
+          "serial": "SCPS-11006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SkyGunner (Japan) (Taikenban)",
+          "serial": "PAPX-90218",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SkyGunner (Japan) (Tentou-you Taikenban)",
+          "serial": "PCPX-96321",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SkyGunner (USA)",
+          "serial": "SLUS-20384",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SkyGunner (USA) (Trade Demo)",
+          "serial": "SLUS-28008",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

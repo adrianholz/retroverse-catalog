@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0027984",
+  "title": "Ace Combat 2",
+  "releases": [
+    {
+      "id": "RVR-0028648",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Ace Combat 2 (Europe)",
+          "serial": "SCES-00699",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ace Combat 2 (France)",
+          "serial": "SCES-00901",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ace Combat 2 (Germany)",
+          "serial": "SCES-00902",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ace Combat 2 (Japan)",
+          "serial": "SLPS-00830",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ace Combat 2 (Japan) (Rev 1)",
+          "serial": "SLPS-00830, SLPS-91146",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ace Combat 2 (USA)",
+          "serial": "SLUS-00404",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

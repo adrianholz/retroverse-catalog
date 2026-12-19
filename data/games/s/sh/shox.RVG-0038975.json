@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038975",
+  "title": "Shox",
+  "releases": [
+    {
+      "id": "RVR-0039639",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Shox (Asia)",
+          "serial": "SLPM-62226",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shox (Korea)",
+          "serial": "SLPM-64524",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shox (USA) (En,Fr,Es)",
+          "serial": "SLUS-20533",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

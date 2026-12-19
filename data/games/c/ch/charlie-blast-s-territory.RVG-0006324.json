@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006324",
+  "title": "Charlie Blast's Territory",
+  "year": 1999,
+  "developer": "Realtime Associates",
+  "releases": [
+    {
+      "id": "RVR-0006370",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Charlie Blast's Territory (Europe)",
+          "hash": "dd53e1f83e8789d23df6af942ffef236",
+          "serial": "NCBP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Charlie Blast's Territory (USA)",
+          "hash": "747e76d50dc3c06fd35e146129706a60",
+          "serial": "NCBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

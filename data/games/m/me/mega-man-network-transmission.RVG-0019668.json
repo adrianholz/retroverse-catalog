@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019668",
+  "title": "Mega Man Network Transmission",
+  "releases": [
+    {
+      "id": "RVR-0019919",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Mega Man Network Transmission (Europe)",
+          "serial": "DL-DOL-GREP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man Network Transmission (USA)",
+          "serial": "DL-DOL-GREE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

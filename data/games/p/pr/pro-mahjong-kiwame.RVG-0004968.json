@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004968",
+  "title": "Pro Mahjong Kiwame",
+  "year": 1993,
+  "developer": "Athena",
+  "releases": [
+    {
+      "id": "RVR-0005001",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Pro Mahjong Kiwame (Japan)",
+          "hash": "dcf3cb1a84792c42a00b406aa98ef177",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pro Mahjong Kiwame (Japan) (Rev 1)",
+          "hash": "28b8e576c413402e2fc99b6e77907414",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

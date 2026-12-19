@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0013659",
+  "title": "Drawn to Life - SpongeBob SquarePants Edition",
+  "releases": [
+    {
+      "id": "RVR-0013909",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Drawn to Life - SpongeBob SquarePants Edition (Europe) (En,Fr,De,It,Nl)",
+          "serial": "CDLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Drawn to Life - SpongeBob SquarePants Edition (Europe) (En,Sv,No,Da,Fi)",
+          "serial": "CDLX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Drawn to Life - SpongeBob SquarePants Edition (Greece) (En,El)",
+          "serial": "CDLG",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Drawn to Life - SpongeBob SquarePants Edition (USA) (En,Fr)",
+          "serial": "CDLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

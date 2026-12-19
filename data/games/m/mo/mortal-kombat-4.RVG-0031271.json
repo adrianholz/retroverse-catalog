@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031271",
+  "title": "Mortal Kombat 4",
+  "releases": [
+    {
+      "id": "RVR-0031935",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Mortal Kombat 4 (Europe)",
+          "serial": "SLES-01349",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat 4 (USA)",
+          "serial": "SLUS-00605",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

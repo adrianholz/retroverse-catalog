@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039512",
+  "title": "The Suffering",
+  "releases": [
+    {
+      "id": "RVR-0040176",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Suffering, The (Europe) (En,Es,It)",
+          "serial": "SLES-52439",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Suffering, The (Europe) (En,Fr,De)",
+          "serial": "SLES-51693",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Suffering, The (Germany)",
+          "serial": "SLES-52531",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Suffering, The (USA)",
+          "serial": "SLUS-20636",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

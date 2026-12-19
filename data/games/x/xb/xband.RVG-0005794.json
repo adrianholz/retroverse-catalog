@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005794",
+  "title": "XBAND",
+  "year": 1994,
+  "developer": "Catapult Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0005838",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "XBAND (Japan)",
+          "hash": "4e725a5fa1f005f6ce71da0a0c7e0d4d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "XBAND (USA) (v1.0.1)",
+          "hash": "580b6f738cd9d3cfea514b20c4cbb440",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0010699",
+  "title": "Dragon Ball - Advanced Adventure",
+  "developer": "Dimps",
+  "releases": [
+    {
+      "id": "RVR-0010929",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Dragon Ball - Advanced Adventure (Europe) (En,Fr,De,Es,It)",
+          "hash": "cb14df09ea41694532a9327510bb28c1",
+          "serial": "BDVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball - Advanced Adventure (USA)",
+          "hash": "442bab94b7b3ba7e4a8799d18de52731",
+          "serial": "BDVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

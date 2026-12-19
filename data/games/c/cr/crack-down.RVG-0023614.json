@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0023614",
+  "title": "Crack Down",
+  "releases": [
+    {
+      "id": "RVR-0024071",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Crack Down (Europe)",
+          "hash": "d8da9b0ac3f479a339677b2b5a02be8e",
+          "serial": "G-4024-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crack Down (Japan) (En)",
+          "hash": "45479878d32cd32af5ffa29a6263605c",
+          "serial": "G-4024-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crack Down (USA)",
+          "hash": "f0a0a4e19e9f962afb304fbcadd8f101",
+          "serial": "T-47046-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

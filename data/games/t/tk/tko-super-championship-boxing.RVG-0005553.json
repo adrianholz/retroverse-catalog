@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005553",
+  "title": "TKO Super Championship Boxing",
+  "year": 1992,
+  "developer": "Sting Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0005592",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "TKO Super Championship Boxing (Europe)",
+          "hash": "64ce2b4355bc57aa2dd0db73882ac87b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TKO Super Championship Boxing (USA)",
+          "hash": "ce4c0781255c881e57fa370ecffb776f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TKO Super Championship Boxing (USA) (Sample)",
+          "hash": "cfdcd6a8ede7eeb243b2facf6344aaa8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0046155",
+  "title": "Xbox Demo Disk Version 5.0",
+  "releases": [
+    {
+      "id": "RVR-0046819",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Xbox Demo Disk Version 5.0 (Europe) (En,Fr,De,Es,It)",
+          "serial": "XK-005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xbox Demo Disk Version 5.0 (Germany)",
+          "serial": "XK-005",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0000371",
+  "title": "Donkey Kong Jr.",
+  "releases": [
+    {
+      "id": "RVR-0000371",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Donkey Kong Jr. (Japan) (En)",
+          "hash": "7fe7719330f5a50d4e0f4995ce5649d3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong Jr. (USA) (Rev 1) (e-Reader)",
+          "hash": "9452ab9edf8ec276c57713abb00a458c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong Jr. (World) (Rev 1)",
+          "hash": "8b7c1e5b55a9e5fa23e895df2d682914",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong Jr. (World) (Rev 1) (Animal Crossing)",
+          "hash": "6631ceac1aaef8efb063a34da86bacb1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

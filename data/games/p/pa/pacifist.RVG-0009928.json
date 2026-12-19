@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0009928",
+  "title": "The Pacifist",
+  "releases": [
+    {
+      "id": "RVR-0010150",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Pacifist, The (World) (GB Compatible) (Aftermarket) (Unl)",
+          "hash": "f23a400ac0ac9c33fffb464a82ee9ba9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pacifist, The (World) (GB Showdown) (GB Compatible) (Aftermarket) (Unl)",
+          "hash": "b8ce3f17001f042e55c8803f0e04cc74",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

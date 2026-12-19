@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041366",
+  "title": "Kung Fu Rider",
+  "releases": [
+    {
+      "id": "RVR-0042030",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Kung Fu Rider (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-00908",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kung Fu Rider (Korea)",
+          "serial": "BCKS-10141",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kung Fu Rider (UK)",
+          "serial": "BCES-01029",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kung Fu Rider (USA) (En,Fr,Es,Pt)",
+          "serial": "BCUS-98270",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

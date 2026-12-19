@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0000522",
+  "title": "Final Fantasy III",
+  "year": 1990,
+  "developer": "Square",
+  "releases": [
+    {
+      "id": "RVR-0000522",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Final Fantasy III (Japan)",
+          "hash": "45a7d02ed0dc92665a30da1d9b4af35d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy III (Japan) (3DS Virtual Console)",
+          "hash": "1613b804016b614992ba9f9bdecbc5c0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy III (Japan) (Wii U Virtual Console)",
+          "hash": "ba423f490392dde4af66e7f0cae76133",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy III (Japan) (Wii Virtual Console)",
+          "hash": "2705a22fcc816d2422599c974ad3de6d",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0004151",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Final Fantasy III (USA)",
+          "hash": "e986575b98300f721ce27c180264d890",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy III (USA) (Rev 1)",
+          "hash": "544311e104805e926083acf29ec664da",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

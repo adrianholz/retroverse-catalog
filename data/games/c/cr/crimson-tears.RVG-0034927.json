@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034927",
+  "title": "Crimson Tears",
+  "releases": [
+    {
+      "id": "RVR-0035591",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Crimson Tears (Europe) (En,Fr,De)",
+          "serial": "SLES-52534",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crimson Tears (Japan)",
+          "serial": "SLPM-65575",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crimson Tears (USA)",
+          "serial": "SLUS-20948",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

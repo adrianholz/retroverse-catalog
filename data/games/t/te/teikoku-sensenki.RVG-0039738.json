@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039738",
+  "title": "Teikoku Sensenki",
+  "releases": [
+    {
+      "id": "RVR-0040402",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Teikoku Sensenki (Japan)",
+          "serial": "SLPM-66518, SLPS-25436",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teikoku Sensenki (Japan) (Shokai Genteiban)",
+          "serial": "SLPS-25433",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

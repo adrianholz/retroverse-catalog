@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0006507",
+  "title": "Mario Tennis",
+  "year": 2000,
+  "developer": "Camelot Software Planning",
+  "releases": [
+    {
+      "id": "RVR-0006553",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Mario Tennis (Europe)",
+          "hash": "fff9b3e22abb9b60215dafb13ad5a4de",
+          "serial": "NM8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Tennis (Europe) (Wii Virtual Console)",
+          "hash": "d40fb0e87996af902eff9c194027fc3b",
+          "serial": "NM8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Tennis (USA)",
+          "hash": "759358fad1ed5ae31dcb2001a07f2fe5",
+          "serial": "NM8E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Tennis (USA) (LodgeNet)",
+          "hash": "dfb78505e91a874662618d8c1076a58b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Tennis (USA) (Wii Virtual Console)",
+          "hash": "4731025e850faf8c0500dc04e1a3bff2",
+          "serial": "NM8E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

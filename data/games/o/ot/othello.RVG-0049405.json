@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049405",
+  "title": "Othello",
+  "year": 1980,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050109",
+      "system": "atari2600",
+      "year": 1980,
+      "versions": [
+        {
+          "name": "Othello (Europe)",
+          "hash": "00e19ebf9d0817ccfb057e262be1e5af",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Othello (USA)",
+          "hash": "55949cb7884f9db0f8dfcf8707c7e5cb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040147",
+  "title": "Warriors Orochi",
+  "releases": [
+    {
+      "id": "RVR-0040811",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Warriors Orochi (Europe)",
+          "serial": "SLES-54875",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warriors Orochi (France)",
+          "serial": "SLES-54876",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warriors Orochi (Germany)",
+          "serial": "SLES-54877",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warriors Orochi (USA)",
+          "serial": "SLUS-21662",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

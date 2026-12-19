@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0003485",
+  "title": "Nazo no Murasamejou",
+  "year": 1986,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0003493",
+      "system": "fds",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Nazo no Murasamejou (Japan)",
+          "hash": "fa04b0b2d99d560e7076198ab72a15d3",
+          "serial": "NMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nazo no Murasamejou (Japan) (GameCube)",
+          "hash": "5527076b402459560f37f0b7aab929ea",
+          "serial": "NMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nazo no Murasamejou (Japan) (Wii and Wii U Virtual Console)",
+          "hash": "ca6cd31ef133561ccab809e601a97fb5",
+          "serial": "NMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nazo no Murasamejou (World) (Ja) (3DS Virtual Console)",
+          "hash": "79cd5b28438f0c1857c1029820b768ba",
+          "serial": "NMJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

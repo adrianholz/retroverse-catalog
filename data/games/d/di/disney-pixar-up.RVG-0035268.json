@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0035268",
+  "title": "Disney-Pixar Up",
+  "releases": [
+    {
+      "id": "RVR-0035932",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Disney-Pixar Up (Europe)",
+          "serial": "SLES-55522",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Up (Europe) (Fr,Nl)",
+          "serial": "SLES-55524",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Up (Italy)",
+          "serial": "SLES-55531",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Up (Spain)",
+          "serial": "SLES-55523",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Up (USA) (En,Fr)",
+          "serial": "SLUS-21864",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

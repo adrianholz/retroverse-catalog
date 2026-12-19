@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039495",
+  "title": "Street Fighter EX3",
+  "releases": [
+    {
+      "id": "RVR-0040159",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Street Fighter EX3 (Europe)",
+          "serial": "SLES-50072",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter EX3 (Japan)",
+          "serial": "SLPS-20003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter EX3 (Japan) (Taikenban)",
+          "serial": "SLPM-60105",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter EX3 (USA)",
+          "serial": "SLUS-20130",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

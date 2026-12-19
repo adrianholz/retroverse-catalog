@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0000104",
+  "title": "Babel no Tou",
+  "releases": [
+    {
+      "id": "RVR-0000104",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Babel no Tou (Japan) (En)",
+          "hash": "8c8f77e2931dacd577642031772d20fa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Babel no Tou (Japan) (En) (Namcot Collection)",
+          "hash": "54a5543c660b4c0252380d2408026b75",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Babel no Tou (Japan) (En) (Rev 1) (Namcot Collection)",
+          "hash": "0b18a9a76f8b5a9524a0a2cb6c00d157",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

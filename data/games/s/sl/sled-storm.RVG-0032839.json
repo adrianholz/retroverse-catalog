@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032839",
+  "title": "Sled Storm",
+  "releases": [
+    {
+      "id": "RVR-0033503",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Sled Storm (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-02194",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sled Storm (USA, Canada)",
+          "serial": "SLUS-00955, SLUS-00955CE, SLUS-00955GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007501",
+  "title": "Mortal Kombat & Mortal Kombat II",
+  "developer": "Probe Software",
+  "releases": [
+    {
+      "id": "RVR-0007636",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Mortal Kombat & Mortal Kombat II (Japan) (En)",
+          "hash": "eb8a2ee6284c53c81329479feaa28a7f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat & Mortal Kombat II (USA, Europe)",
+          "hash": "cf1f58ab72112716d3c615a553b2f481",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

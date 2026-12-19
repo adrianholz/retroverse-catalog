@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0009905",
+  "title": "Musical Notes",
+  "year": 2023,
+  "releases": [
+    {
+      "id": "RVR-0010127",
+      "system": "gbc",
+      "year": 2023,
+      "versions": [
+        {
+          "name": "Musical Notes (World) (2023-05-19) (Aftermarket) (Unl)",
+          "hash": "faf6768ebd1b7a72783a2c30fd3eca17",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Musical Notes (World) (2023-05-27) (Aftermarket) (Unl)",
+          "hash": "5c010c6c3243380db1c64e9c01d1b982",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

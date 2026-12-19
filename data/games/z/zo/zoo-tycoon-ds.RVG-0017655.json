@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0017655",
+  "title": "Zoo Tycoon DS",
+  "releases": [
+    {
+      "id": "RVR-0017906",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Zoo Tycoon DS (Europe) (En,Fr)",
+          "serial": "AZTX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zoo Tycoon DS (Europe) (Fr,De)",
+          "serial": "AZTY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zoo Tycoon DS (USA)",
+          "serial": "AZTE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zoo Tycoon DS (United Kingdom)",
+          "serial": "AZTP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

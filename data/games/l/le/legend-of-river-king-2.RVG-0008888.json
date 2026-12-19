@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0008888",
+  "title": "Legend of the River King 2",
+  "developer": "Victor Interactive",
+  "releases": [
+    {
+      "id": "RVR-0009098",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Legend of the River King 2 (Europe) (SGB Enhanced) (GB Compatible)",
+          "hash": "052cd45a69af16f025a545b29bc8f450",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of the River King 2 (USA) (SGB Enhanced) (GB Compatible)",
+          "hash": "3519c45ce55aad2f0565513723c90672",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

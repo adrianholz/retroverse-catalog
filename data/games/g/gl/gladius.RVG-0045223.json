@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0045223",
+  "title": "Gladius",
+  "releases": [
+    {
+      "id": "RVR-0045887",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Gladius (Europe) (En,Es,It)",
+          "serial": "LA-008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gladius (France)",
+          "serial": "LA-008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gladius (Germany)",
+          "serial": "LA-008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gladius (USA)",
+          "serial": "LA-008",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033411",
+  "title": "Test Drive 6",
+  "releases": [
+    {
+      "id": "RVR-0034075",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Test Drive 6 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-02752",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Test Drive 6 (USA)",
+          "serial": "SLUS-00839",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

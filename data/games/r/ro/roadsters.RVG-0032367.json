@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032367",
+  "title": "Roadsters",
+  "releases": [
+    {
+      "id": "RVR-0033031",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Roadsters (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-02326",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Roadsters (USA)",
+          "serial": "SLUS-01024",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

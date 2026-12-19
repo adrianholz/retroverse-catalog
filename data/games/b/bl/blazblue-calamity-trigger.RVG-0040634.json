@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040634",
+  "title": "BlazBlue - Calamity Trigger",
+  "releases": [
+    {
+      "id": "RVR-0041298",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "BlazBlue - Calamity Trigger (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)",
+          "serial": "BLES-00820",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BlazBlue - Calamity Trigger (Japan, Korea)",
+          "serial": "BCKS-10078, BLJM-60157, BLJM-60213",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BlazBlue - Calamity Trigger (USA) (En,Ja,Zh,Ko)",
+          "serial": "BLUS-30392",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

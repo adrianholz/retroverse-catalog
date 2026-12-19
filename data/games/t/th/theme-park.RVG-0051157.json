@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0051157",
+  "title": "Theme Park",
+  "releases": [
+    {
+      "id": "RVR-0051959",
+      "system": "3do",
+      "versions": [
+        {
+          "name": "Theme Park (Europe) (En,Fr)",
+          "serial": "E286DCXD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Theme Park (Japan)",
+          "serial": "FZ-SJ1666",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022637",
+  "title": "Spider-Man - Return of the Sinister Six",
+  "developer": "B.I.T.S.",
+  "releases": [
+    {
+      "id": "RVR-0022905",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Spider-Man - Return of the Sinister Six (Europe, Brazil) (En)",
+          "hash": "094628b6dd0342253594b0adb0777c7b",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023693",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Spider-Man - Return of the Sinister Six (USA, Europe)",
+          "hash": "aba3b030ca9c78288f74ddd02c7ab5ab",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

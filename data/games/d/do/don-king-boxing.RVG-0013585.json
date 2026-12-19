@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013585",
+  "title": "Don King Boxing",
+  "releases": [
+    {
+      "id": "RVR-0013835",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Don King Boxing (Europe) (En,Fr,De,Es,It)",
+          "serial": "YWKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Don King Boxing (USA) (En,Fr,De,Es,It)",
+          "serial": "YWKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

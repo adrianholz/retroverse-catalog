@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024322",
+  "title": "Teenage Mutant Ninja Turtles - The Hyperstone Heist",
+  "year": 1992,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0024936",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA)",
+          "hash": "30ede62c8efe3e046e5409758b091eb6",
+          "serial": "T-95016-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA) (Cowabunga Collection, The)",
+          "hash": "b212833cd8dd8ba42c7ba069d6eb7b25",
+          "serial": "T-95016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

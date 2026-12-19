@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001255",
+  "title": "Renegade",
+  "year": 1988,
+  "developer": "Technos Japan Corp.",
+  "releases": [
+    {
+      "id": "RVR-0001255",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Renegade (USA)",
+          "hash": "e2f9958f0f9cdef551c5328fad855d33",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Renegade (USA) (Virtual Console)",
+          "hash": "0a2fa595ee741d4f16f8e963d1bdeff7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Renegade (World) (Evercade)",
+          "hash": "7d8a3349160061e79c6a95eb5df130df",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

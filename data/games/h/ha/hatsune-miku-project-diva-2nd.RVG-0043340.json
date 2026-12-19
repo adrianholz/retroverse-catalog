@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0043340",
+  "title": "Hatsune Miku - Project Diva 2nd",
+  "year": 2010,
+  "releases": [
+    {
+      "id": "RVR-0044004",
+      "system": "psp",
+      "year": 2010,
+      "versions": [
+        {
+          "name": "Hatsune Miku - Project Diva 2nd (Japan)",
+          "serial": "ULJM-05681",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hatsune Miku - Project Diva 2nd (Japan) (Okaidokuban)",
+          "serial": "ULJM-05952",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

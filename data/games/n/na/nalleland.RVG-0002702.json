@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002702",
+  "title": "Nalleland",
+  "releases": [
+    {
+      "id": "RVR-0002702",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Nalleland (World) (v0.3.4) (NESDev 2019) (Aftermarket) (Unl)",
+          "hash": "4902ed2d4fea7a45c46e53608624bcc6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nalleland (World) (v0.4.0) (Aftermarket) (Unl)",
+          "hash": "584597f874cf9beed9e4b72c48a512f8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

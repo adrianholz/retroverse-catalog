@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0032958",
+  "title": "Spider - The Video Game",
+  "releases": [
+    {
+      "id": "RVR-0033622",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Spider - The Video Game (Europe)",
+          "serial": "SLES-00117",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider - The Video Game (France)",
+          "serial": "SLES-00681",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider - The Video Game (Germany)",
+          "serial": "SLES-00682",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider - The Video Game (Japan)",
+          "serial": "SLPS-00852",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider - The Video Game (USA)",
+          "serial": "SLUS-00230",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

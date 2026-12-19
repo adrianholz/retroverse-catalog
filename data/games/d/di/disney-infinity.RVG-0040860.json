@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0040860",
+  "title": "Disney Infinity",
+  "releases": [
+    {
+      "id": "RVR-0041524",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Disney Infinity (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BLES-01842",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Infinity (Europe) (En,Pl,Ru,Ar)",
+          "serial": "BLES-01843/RUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Infinity (Scandinavia) (En,Sv,No,Da,Fi)",
+          "serial": "BLES-01844",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Infinity (USA) (En,Fr,Es,Pt) (v01.01)",
+          "serial": "BLUS-30977",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Infinity (USA) (En,Fr,Es,Pt) (v02.00)",
+          "serial": "BLUS-30977",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

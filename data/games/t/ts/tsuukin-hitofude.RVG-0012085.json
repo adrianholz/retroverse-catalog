@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012085",
+  "title": "Tsuukin Hitofude",
+  "year": 2005,
+  "developer": "Mitchell Corporation",
+  "releases": [
+    {
+      "id": "RVR-0012335",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Tsuukin Hitofude (Japan)",
+          "hash": "68c38c871cb58802077d3ac695113f15",
+          "serial": "BIIJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tsuukin Hitofude (Japan) (Virtual Console)",
+          "hash": "e38706415aeef12402ea38b8f1f8e0e0",
+          "serial": "BIIJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

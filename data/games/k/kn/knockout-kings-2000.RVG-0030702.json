@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030702",
+  "title": "Knockout Kings 2000",
+  "releases": [
+    {
+      "id": "RVR-0031366",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Knockout Kings 2000 (Europe)",
+          "serial": "SLES-02322",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Knockout Kings 2000 (France)",
+          "serial": "SLES-02323",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Knockout Kings 2000 (USA)",
+          "serial": "SLUS-00993",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

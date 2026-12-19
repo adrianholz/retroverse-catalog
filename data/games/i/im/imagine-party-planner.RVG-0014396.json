@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0014396",
+  "title": "Imagine - Party Planner",
+  "releases": [
+    {
+      "id": "RVR-0014646",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Imagine - Party Planner (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BPMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Imagine - Party Planner (USA) (En,Fr,De,Es,It,Nl)",
+          "serial": "BPME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041531",
+  "title": "Metal Gear Solid V - Ground Zeroes",
+  "releases": [
+    {
+      "id": "RVR-0042195",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Metal Gear Solid V - Ground Zeroes (Europe) (En,Ja,Fr,De,Es,It,Pt,Ru)",
+          "serial": "BLES-01971",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Solid V - Ground Zeroes (Japan) (En,Ja)",
+          "serial": "BLJM-61135",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Solid V - Ground Zeroes (USA) (En,Ja,Fr,De,Es,It,Pt,Ru)",
+          "serial": "BLUS-31369",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

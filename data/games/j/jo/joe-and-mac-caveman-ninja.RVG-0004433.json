@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0004433",
+  "title": "Joe & Mac - Caveman Ninja",
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0004461",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Joe & Mac - Caveman Ninja (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "dca9b3fcc00e3f7b1868c4207dabec7b",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007424",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Joe & Mac - Caveman Ninja (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "hash": "341b155413d2253886d8f188625cc1c3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

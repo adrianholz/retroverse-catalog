@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000952",
+  "title": "Mappy Kids",
+  "year": 1989,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0000952",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Mappy Kids (Japan)",
+          "hash": "a20a7432482e98f165833a9280b2754d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mappy Kids (World) (Evercade)",
+          "hash": "4e710af5f30fc8611f6930e2b829ebeb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

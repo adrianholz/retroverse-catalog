@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011566",
+  "title": "Piglet's Big Game",
+  "year": 2003,
+  "developer": "Doki Denki",
+  "releases": [
+    {
+      "id": "RVR-0011806",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Piglet's Big Game (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "e524b9c64a98cdc79cf88cbdea5ee39a",
+          "serial": "A9NX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Piglet's Big Game (USA)",
+          "hash": "7aa675f783554e6734239df89e2b7cbe",
+          "serial": "A9NE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

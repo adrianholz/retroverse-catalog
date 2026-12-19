@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042227",
+  "title": "Skate 2",
+  "releases": [
+    {
+      "id": "RVR-0042891",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Skate 2 (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BLES-00461",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skate 2 (Germany)",
+          "serial": "BLES-00489",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skate 2 (Japan)",
+          "serial": "BLJM-60201",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skate 2 (USA) (En,Fr)",
+          "serial": "BLUS-30253",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

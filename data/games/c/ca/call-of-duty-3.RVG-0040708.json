@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0040708",
+  "title": "Call of Duty 3",
+  "releases": [
+    {
+      "id": "RVR-0041372",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Call of Duty 3 (Europe)",
+          "serial": "BLES-00016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 3 (Europe) (Fr,Es,It)",
+          "serial": "BLES-00021/PLAT",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 3 (Germany)",
+          "serial": "BLES-00017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 3 (Japan)",
+          "serial": "BLJM-60027",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 3 (USA)",
+          "serial": "BLUS-30012, BLUS-30012GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

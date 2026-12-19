@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023642",
+  "title": "Dashin' Desperadoes",
+  "year": 1993,
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0024104",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Dashin' Desperadoes (Europe) (Proto)",
+          "hash": "b1225f6afcb23597e665b32a2c463ed0",
+          "serial": "T-13093-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dashin' Desperadoes (USA)",
+          "hash": "e57518fc56217d300c0d3a49271991c3",
+          "serial": "T-13066-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

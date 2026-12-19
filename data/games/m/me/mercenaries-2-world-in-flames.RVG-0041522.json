@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041522",
+  "title": "Mercenaries 2 - World in Flames",
+  "releases": [
+    {
+      "id": "RVR-0042186",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Mercenaries 2 - World in Flames (Europe) (En,Fr,De,Es,It,Ru)",
+          "serial": "BLES-00323",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mercenaries 2 - World in Flames (Germany) (En,De)",
+          "serial": "BLES-00328",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mercenaries 2 - World in Flames (Japan)",
+          "serial": "BLJM-60101",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mercenaries 2 - World in Flames (USA) (En,Fr,De,Es,It,Ru)",
+          "serial": "BCUS-90142, BLUS-30056",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

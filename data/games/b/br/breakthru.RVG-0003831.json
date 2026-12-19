@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0003831",
+  "title": "BreakThru!",
+  "year": 1994,
+  "developer": "Zoo Corporation",
+  "releases": [
+    {
+      "id": "RVR-0003849",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "BreakThru! (USA)",
+          "hash": "269025c5eb1c97f7effc613762ee06cf",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007038",
+      "system": "gb",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "BreakThru! (USA)",
+          "hash": "797580a91cf9dc710c37f5af04dbbca5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

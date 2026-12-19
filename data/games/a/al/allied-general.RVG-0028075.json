@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028075",
+  "title": "Allied General",
+  "releases": [
+    {
+      "id": "RVR-0028739",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Allied General (Europe)",
+          "serial": "SLES-00417",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Allied General (Japan) (En,Ja)",
+          "serial": "SLPS-00843",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Allied General (USA)",
+          "serial": "SLUS-00303",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

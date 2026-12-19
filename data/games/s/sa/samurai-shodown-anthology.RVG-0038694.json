@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038694",
+  "title": "Samurai Shodown Anthology",
+  "releases": [
+    {
+      "id": "RVR-0039358",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Samurai Shodown Anthology (Europe)",
+          "serial": "SLES-55292",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Samurai Shodown Anthology (USA, Canada)",
+          "serial": "SLUS-21629",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

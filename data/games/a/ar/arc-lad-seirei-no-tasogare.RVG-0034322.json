@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034322",
+  "title": "Arc the Lad - Seirei no Tasogare",
+  "releases": [
+    {
+      "id": "RVR-0034986",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Arc the Lad - Seirei no Tasogare (China)",
+          "serial": "SCCS-40007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Arc the Lad - Seirei no Tasogare (Japan) (Premium Box)",
+          "serial": "SCPS-15040",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Arc the Lad - Seirei no Tasogare (Japan, Asia)",
+          "serial": "SCAJ-20019, SCPS-15041",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

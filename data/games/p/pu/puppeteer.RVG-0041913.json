@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041913",
+  "title": "Puppeteer",
+  "releases": [
+    {
+      "id": "RVR-0042577",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Puppeteer (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,Tr)",
+          "serial": "BCES-00935",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puppeteer (Japan) (En,Ja)",
+          "serial": "BCJS-30078",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puppeteer (Japan) (Rehearsal-ban)",
+          "serial": "BCJX-96010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puppeteer (UK)",
+          "serial": "BCES-01289",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puppeteer (USA) (En,Fr,Es,Pt)",
+          "serial": "BCUS-98227",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027826",
+  "title": "Web Browser",
+  "releases": [
+    {
+      "id": "RVR-0028490",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Web Browser (USA)",
+          "serial": "51027",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Web Browser (USA) (Rev A)",
+          "serial": "51027",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

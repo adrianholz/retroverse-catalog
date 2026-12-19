@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011475",
+  "title": "Napoleon",
+  "year": 2001,
+  "developer": "Genki",
+  "releases": [
+    {
+      "id": "RVR-0011714",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Napoleon (Japan)",
+          "hash": "4e9d8454de262002a97dbedbda524731",
+          "serial": "ANPJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Napoleon (Japan) (Virtual Console)",
+          "hash": "ed509e5168598ad8e4784a56d79bd6a1",
+          "serial": "ANPJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

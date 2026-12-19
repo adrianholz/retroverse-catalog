@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0041513",
+  "title": "Medal of Honor",
+  "releases": [
+    {
+      "id": "RVR-0042177",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Medal of Honor (Asia)",
+          "serial": "BLAS-50239",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor (Austria, Switzerland) (En,De)",
+          "serial": "BLES-01107",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor (Europe) (En,Fr,De,Es,It,Pl,Ru)",
+          "serial": "BLES-00860",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor (France) (En,Fr)",
+          "serial": "BLES-01106",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor (Germany) (En,De)",
+          "serial": "BLES-01067",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor (Japan)",
+          "serial": "BLJM-60275",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor (UK)",
+          "serial": "BLES-01108",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor (USA, Korea) (En,Fr)",
+          "serial": "BLKS-20217, BLUS-30436LE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

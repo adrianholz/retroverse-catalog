@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0005970",
+  "title": "AK LIVE Hit Gang",
+  "year": 1995,
+  "releases": [
+    {
+      "id": "RVR-0006016",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "AK LIVE Hit Gang (Japan) (Magazine)",
+          "hash": "d37b64585e38e90dceec8dbb8e02a082",
+          "source": "libretro-database"
+        },
+        {
+          "name": "AK LIVE Hit Gang (Japan) (SoundLink Magazine)",
+          "hash": "c42a728a58c4907984cb4e93593f9b91",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

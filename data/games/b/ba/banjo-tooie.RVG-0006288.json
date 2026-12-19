@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006288",
+  "title": "Banjo-Tooie",
+  "year": 2000,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0006334",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Banjo-Tooie (Australia)",
+          "hash": "61b5c5c3e5e1a81e5d37072c01b39b76",
+          "serial": "NB7U",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Banjo-Tooie (Europe) (En,Fr,De,Es)",
+          "hash": "8b2e56f18421a67bca861427453a1e19",
+          "serial": "NB7P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Banjo-Tooie (USA)",
+          "hash": "40e98faa24ac3ebe1d25cb5e5ddf49e4",
+          "serial": "NB7E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

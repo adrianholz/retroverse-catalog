@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023147",
+  "title": "Fantasy Zone",
+  "year": 1991,
+  "developer": "Sanritsu Denki",
+  "releases": [
+    {
+      "id": "RVR-0023459",
+      "system": "gamegear",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Fantasy Zone (Japan, Europe) (En)",
+          "hash": "4c6c42493b5af22540e6c2014d2c367a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantasy Zone (USA, Brazil) (En)",
+          "hash": "9c314c791ad0a98cda6bd7d39c0a2774",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0005813",
+  "title": "Young Merlin",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0005859",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Young Merlin (Europe)",
+          "hash": "20d12565abe667a0624004c134f79065",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Young Merlin (USA)",
+          "hash": "b2c941607e09ab246b5cb110756ddb9a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

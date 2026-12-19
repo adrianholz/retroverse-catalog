@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033560",
+  "title": "Top Gun - Fire at Will!",
+  "releases": [
+    {
+      "id": "RVR-0034224",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Top Gun - Fire at Will! (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-00352",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Gun - Fire at Will! (Japan)",
+          "serial": "SLPS-00665",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Gun - Fire at Will! (USA)",
+          "serial": "SLUS-00032",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

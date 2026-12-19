@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0007831",
+  "title": "Spirou",
+  "developer": "Bit Managers",
+  "releases": [
+    {
+      "id": "RVR-0008001",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Spirou (Europe) (En,Fr,De,Es) (SGB Enhanced)",
+          "hash": "5aa012cf540a5267d6adea6659764441",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023695",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Spirou (Europe) (Proto)",
+          "hash": "301d4f56cd84c1f905819bcc3df33329",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

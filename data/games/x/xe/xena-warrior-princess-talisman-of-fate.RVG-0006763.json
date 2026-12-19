@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006763",
+  "title": "Xena - Warrior Princess - The Talisman of Fate",
+  "year": 1999,
+  "developer": "Saffire",
+  "releases": [
+    {
+      "id": "RVR-0006810",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Xena - Warrior Princess - The Talisman of Fate (Europe)",
+          "hash": "ec2bcb1b7fc7d068be1f39e79e49a842",
+          "serial": "NXFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xena - Warrior Princess - The Talisman of Fate (USA)",
+          "hash": "1ac234649d28f09e82c0d11abb17f03b",
+          "serial": "NXFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044401",
+  "title": "Space Invaders Extreme",
+  "releases": [
+    {
+      "id": "RVR-0045065",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Space Invaders Extreme (Europe, Australia) (En,Ja,Fr,De,Es,It)",
+          "serial": "ULES-01078",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Invaders Extreme (Japan, Asia)",
+          "serial": "UCAS-40194, ULJM-05315",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Invaders Extreme (USA) (En,Fr,De,Es,It)",
+          "serial": "ULUS-10346",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

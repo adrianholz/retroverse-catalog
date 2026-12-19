@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0051773",
+  "title": "James Brown - Non Stop Hit Machine",
+  "releases": [
+    {
+      "id": "RVR-0052575",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "James Brown - Non Stop Hit Machine (Europe)",
+          "serial": "810-0028, 811-0006, 816-0024",
+          "source": "libretro-database"
+        },
+        {
+          "name": "James Brown - Non Stop Hit Machine (Japan)",
+          "serial": "PCIM-00030",
+          "source": "libretro-database"
+        },
+        {
+          "name": "James Brown - Non Stop Hit Machine (USA)",
+          "serial": "310-690-194-2, 310690194-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000011",
+  "title": "4 Nin Uchi Mahjong",
+  "year": 1984,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0000011",
+      "system": "nes",
+      "year": 1984,
+      "versions": [
+        {
+          "name": "4 Nin Uchi Mahjong (Japan)",
+          "hash": "32eecc96b3e1eeecde1c079869dba63a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "4 Nin Uchi Mahjong (Japan) (Rev 1)",
+          "hash": "b6a80df3985843b31b55f7af6d1d4546",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

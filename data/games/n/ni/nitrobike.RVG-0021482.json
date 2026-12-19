@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021482",
+  "title": "Nitrobike",
+  "releases": [
+    {
+      "id": "RVR-0021733",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Nitrobike (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RNRP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nitrobike (Japan)",
+          "serial": "RVL-RNRJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nitrobike (USA) (En,Fr,Es)",
+          "serial": "RVL-RNRE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

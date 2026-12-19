@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0050148",
+  "title": "NBA Jam - Tournament Edition",
+  "year": 1996,
+  "developer": "High Voltage Software",
+  "releases": [
+    {
+      "id": "RVR-0050938",
+      "system": "jaguar",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "NBA Jam - Tournament Edition (USA, Europe)",
+          "hash": "a302ef18eedcb6c07dd7ea139c849eb7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Jam - Tournament Edition (USA, Europe)",
+          "hash": "b56b6cab16dc4e70f356dd0e0cb192c7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

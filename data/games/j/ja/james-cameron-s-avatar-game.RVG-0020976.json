@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020976",
+  "title": "James Cameron's Avatar - The Game",
+  "releases": [
+    {
+      "id": "RVR-0021227",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "James Cameron's Avatar - The Game (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-R5VX-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "James Cameron's Avatar - The Game (UK)",
+          "serial": "RVL-R5VP-UKV-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "James Cameron's Avatar - The Game (USA) (En,Fr,Es)",
+          "serial": "RVL-R5VE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

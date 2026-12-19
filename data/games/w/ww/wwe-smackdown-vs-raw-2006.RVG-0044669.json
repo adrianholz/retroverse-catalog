@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044669",
+  "title": "WWE SmackDown vs. Raw 2006",
+  "releases": [
+    {
+      "id": "RVR-0045333",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "WWE SmackDown vs. Raw 2006 (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00227",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown vs. Raw 2006 (Korea)",
+          "serial": "ULKS-46057",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown vs. Raw 2006 (USA)",
+          "serial": "ULUS-10050",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

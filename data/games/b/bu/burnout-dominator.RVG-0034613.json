@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0034613",
+  "title": "Burnout Dominator",
+  "releases": [
+    {
+      "id": "RVR-0035277",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Burnout Dominator (Asia)",
+          "serial": "SLAJ-25094",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout Dominator (Europe)",
+          "serial": "SLES-54681",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout Dominator (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-54627",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout Dominator (Japan)",
+          "serial": "SLPM-55036, SLPM-66739",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout Dominator (Korea)",
+          "serial": "SLKA-25260",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout Dominator (USA, Canada)",
+          "serial": "SLUS-21596, SLUS-21596P3F, SLUS-27013F",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

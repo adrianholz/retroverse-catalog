@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0047144",
+  "title": "Mafia II",
+  "releases": [
+    {
+      "id": "RVR-0047808",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Mafia II (Europe) (En,De,It)",
+          "serial": "TT-2022",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mafia II (Europe) (Pl,Ru,Cs)",
+          "serial": "TT-2173",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mafia II (Europe) (Pl,Ru,Cs) (Add-On Content Disc)",
+          "serial": "TT-2185",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mafia II (Japan)",
+          "serial": "TT-2174",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mafia II (UK, Australia)",
+          "serial": "TT-2022",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mafia II (USA, Europe) (En,Fr,De,Es,It) (Add-On Content Disc)",
+          "serial": "TT-2188",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mafia II (USA, Europe) (En,Fr,Es)",
+          "serial": "TT-2022",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

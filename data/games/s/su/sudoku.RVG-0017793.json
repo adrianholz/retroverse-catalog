@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017793",
+  "title": "Sudoku",
+  "releases": [
+    {
+      "id": "RVR-0018044",
+      "system": "dsi",
+      "versions": [
+        {
+          "name": "Sudoku (Europe, Australia) (Rev 1)",
+          "serial": "K4DV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sudoku (USA) (Rev 1)",
+          "serial": "K4DE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

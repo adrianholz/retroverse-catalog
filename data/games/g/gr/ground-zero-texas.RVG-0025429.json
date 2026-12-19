@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0025429",
+  "title": "Ground Zero Texas",
+  "releases": [
+    {
+      "id": "RVR-0026093",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Ground Zero Texas (Europe) (Disc 1)",
+          "serial": "T-93145-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ground Zero Texas (Europe) (Disc 2)",
+          "serial": "T-93145-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ground Zero Texas (USA) (Disc 1)",
+          "serial": "T-93145",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ground Zero Texas (USA) (Disc 2)",
+          "serial": "T-93145",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

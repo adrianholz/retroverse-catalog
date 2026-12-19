@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034562",
+  "title": "Bonus Demo 10",
+  "releases": [
+    {
+      "id": "RVR-0035226",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Bonus Demo 10 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCED-53515",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bonus Demo 10 (Old) (Europe)",
+          "serial": "SCED-53514",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bonus Demo 10 (You) (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCED-53513",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0020360",
+  "title": "Call of Duty - Black Ops",
+  "releases": [
+    {
+      "id": "RVR-0020611",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Call of Duty - Black Ops (Canada)",
+          "serial": "RVL-SC7Z-CAN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Black Ops (France)",
+          "serial": "RVL-SC7F-FRA-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Black Ops (Germany)",
+          "serial": "RVL-SC7D-NOE-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Black Ops (Italy)",
+          "serial": "RVL-SC7I-ITA-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Black Ops (Spain)",
+          "serial": "RVL-SC7S-ESP-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Black Ops (UK)",
+          "serial": "RVL-SC7P-UKV-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Black Ops (USA)",
+          "serial": "RVL-SC7E-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

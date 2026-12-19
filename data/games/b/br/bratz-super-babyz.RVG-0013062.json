@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013062",
+  "title": "Bratz - Super Babyz",
+  "releases": [
+    {
+      "id": "RVR-0013312",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Bratz - Super Babyz (Europe) (De,Es)",
+          "serial": "YBYX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - Super Babyz (Europe) (En,Fr)",
+          "serial": "YBYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - Super Babyz (USA)",
+          "serial": "YBYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

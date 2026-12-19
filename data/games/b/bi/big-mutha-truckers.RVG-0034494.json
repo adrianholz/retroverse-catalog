@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034494",
+  "title": "Big Mutha Truckers",
+  "releases": [
+    {
+      "id": "RVR-0035158",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Big Mutha Truckers (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51355, SLES-513552, SLES-513553",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Big Mutha Truckers (USA)",
+          "serial": "SLUS-20291, SLUS-20605",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

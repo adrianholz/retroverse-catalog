@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0050919",
+  "title": "Burning Soldier",
+  "releases": [
+    {
+      "id": "RVR-0051721",
+      "system": "3do",
+      "versions": [
+        {
+          "name": "Burning Soldier (Canada)",
+          "serial": "FZ-SC0401",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burning Soldier (Europe)",
+          "serial": "FZ-SE0401",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burning Soldier (Japan)",
+          "serial": "FZ-JJ9DS-PV, FZ-SJ0402",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burning Soldier (USA, Korea)",
+          "serial": "FZ-SM0401, GDT-GA-051",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

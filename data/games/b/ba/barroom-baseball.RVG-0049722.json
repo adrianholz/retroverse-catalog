@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049722",
+  "title": "Barroom Baseball",
+  "year": 1983,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050434",
+      "system": "atari5200",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Barroom Baseball (USA) (Proto 1)",
+          "hash": "e3fbad9d967cec0d8756d9c07346a8fb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barroom Baseball (USA) (Proto 2) (1983-11-21)",
+          "hash": "d6a949e968e79e7b1f9ec9d9bba04dea",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

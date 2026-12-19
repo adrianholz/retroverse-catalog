@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0003814",
+  "title": "The Blues Brothers",
+  "year": 1993,
+  "developer": "Titus France",
+  "releases": [
+    {
+      "id": "RVR-0003831",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Blues Brothers, The (Europe)",
+          "hash": "5818b4ddc461070dbd12207d95f341d5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blues Brothers, The (Japan) (En)",
+          "hash": "31e4b7ae3c269859d93357cd241c0bd0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blues Brothers, The (USA)",
+          "hash": "80eba5229ad4118906fbe1404fde5af8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

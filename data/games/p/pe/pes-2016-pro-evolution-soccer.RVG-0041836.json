@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041836",
+  "title": "PES 2016 - Pro Evolution Soccer",
+  "releases": [
+    {
+      "id": "RVR-0042500",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "PES 2016 - Pro Evolution Soccer (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Ru,El,Tr)",
+          "serial": "BLES-02187",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2016 - Pro Evolution Soccer (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31564",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

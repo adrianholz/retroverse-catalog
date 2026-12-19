@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019231",
+  "title": "Dark Summit",
+  "releases": [
+    {
+      "id": "RVR-0019482",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Dark Summit (Europe) (En,Fr,De)",
+          "serial": "DL-DOL-GDSP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Summit (USA)",
+          "serial": "DL-DOL-GDSE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

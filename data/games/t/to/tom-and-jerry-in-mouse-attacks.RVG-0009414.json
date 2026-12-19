@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0009414",
+  "title": "Tom and Jerry in - Mouse Attacks!",
+  "year": 2000,
+  "developer": "Warthog",
+  "releases": [
+    {
+      "id": "RVR-0009635",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Tom and Jerry in - Mouse Attacks! (Europe) (En,Fr,De,Es,It,Nl,Da)",
+          "hash": "e43684f551fd471b7dd2d694748cdde1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom and Jerry in - Mouse Attacks! (USA)",
+          "hash": "7a826122ccc3818dce9a8e8db6d77edb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom and Jerry in - Mouse Attacks! (USA) (Rev 1)",
+          "hash": "2d0f5d19ea73ccb9cfec6398eb2f70b8",
+          "serial": "BTQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

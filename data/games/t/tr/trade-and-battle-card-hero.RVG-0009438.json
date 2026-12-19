@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009438",
+  "title": "Trade & Battle Card Hero",
+  "year": 2000,
+  "developer": "Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0009659",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Trade & Battle Card Hero (Japan) (Rev 1) (3DS Virtual Console) (SGB Enhanced) (GB Compatible)",
+          "hash": "cd9448b31bfcf7c14be4782e874ebff3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Trade & Battle Card Hero (Japan) (SGB Enhanced) (GB Compatible)",
+          "hash": "92d36245a65305a209700608971b0597",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

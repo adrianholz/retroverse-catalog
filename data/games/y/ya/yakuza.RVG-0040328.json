@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040328",
+  "title": "Yakuza",
+  "releases": [
+    {
+      "id": "RVR-0040992",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Yakuza (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-54171",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yakuza (USA)",
+          "serial": "SLUS-21348",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041027",
+  "title": "FIFA 13",
+  "releases": [
+    {
+      "id": "RVR-0041691",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "FIFA 13 (Brazil) (En,Pt)",
+          "serial": "BLUS-31050",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 13 (Europe) (En,Ar)",
+          "serial": "BLES-01677",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 13 (Europe, Asia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Pl,Ru,Cs,Hu)",
+          "serial": "BLAS-50514, BLES-01676",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

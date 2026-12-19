@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0026308",
+  "title": "NBA Action",
+  "releases": [
+    {
+      "id": "RVR-0026972",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "NBA Action (Europe)",
+          "serial": "MK81103-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Action (USA)",
+          "serial": "81103",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

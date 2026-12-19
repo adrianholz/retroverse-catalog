@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040180",
+  "title": "Wild Arms 5",
+  "releases": [
+    {
+      "id": "RVR-0040844",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Wild Arms 5 (Europe) (En,Fr,It)",
+          "serial": "SLES-54972",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wild Arms 5 (USA)",
+          "serial": "SLUS-21615",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

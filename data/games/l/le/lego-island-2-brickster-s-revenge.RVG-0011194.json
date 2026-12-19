@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011194",
+  "title": "LEGO Island 2 - The Brickster's Revenge",
+  "year": 2001,
+  "developer": "Silicon Dreams Studio",
+  "releases": [
+    {
+      "id": "RVR-0011431",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "LEGO Island 2 - The Brickster's Revenge (Europe) (En,Fr,De,Es,It,Nl,Sv,Da)",
+          "hash": "ef13adffd0dc94ed7e417c253e78244d",
+          "serial": "AL2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Island 2 - The Brickster's Revenge (USA) (En,Fr)",
+          "hash": "4f6cff217f4941ee1c7e8d8cd082a477",
+          "serial": "AL2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

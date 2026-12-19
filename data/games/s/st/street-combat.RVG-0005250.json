@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005250",
+  "title": "Street Combat",
+  "year": 1993,
+  "developer": "Irem",
+  "releases": [
+    {
+      "id": "RVR-0005289",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Street Combat (Europe) (Possible Proto)",
+          "hash": "625b94ac4d17839b5c6262a4b08c87ba",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Combat (USA)",
+          "hash": "15ad65e39686a928793dbf2d482164c1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

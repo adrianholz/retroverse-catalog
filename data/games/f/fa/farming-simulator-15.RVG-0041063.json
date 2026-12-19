@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041063",
+  "title": "Farming Simulator 15",
+  "releases": [
+    {
+      "id": "RVR-0041727",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Farming Simulator 15 (Europe) (En,Fr,De,Es,It,Nl,Pt,Pl)",
+          "serial": "BLES-02108",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Farming Simulator 15 (Japan)",
+          "serial": "BLJM-61312",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Farming Simulator 15 (USA) (En,Fr,De,Es,It,Nl,Pt,Pl)",
+          "serial": "BLUS-31498",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

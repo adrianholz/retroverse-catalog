@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019828",
+  "title": "Prince of Persia - The Two Thrones",
+  "releases": [
+    {
+      "id": "RVR-0020079",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Prince of Persia - The Two Thrones (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "DL-DOL-GKMP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia - The Two Thrones (USA) (En,Fr,Es)",
+          "serial": "DL-DOL-GKME-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

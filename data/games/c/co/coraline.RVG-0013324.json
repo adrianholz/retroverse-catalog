@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013324",
+  "title": "Coraline",
+  "releases": [
+    {
+      "id": "RVR-0013574",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Coraline (Europe) (En,Fr,De,Es,It)",
+          "serial": "CRLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Coraline (USA) (En,Fr,Es)",
+          "serial": "CRLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

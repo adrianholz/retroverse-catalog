@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0007703",
+  "title": "Q-bert for Game Boy",
+  "releases": [
+    {
+      "id": "RVR-0007864",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Q-bert for Game Boy (Japan)",
+          "hash": "1c1911e4a8d299fcc5df4180f33b69e6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Q-bert for Game Boy (USA, Europe)",
+          "hash": "514688df17c1f7bcf978a13c83d0c22c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

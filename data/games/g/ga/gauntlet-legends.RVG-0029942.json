@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0029942",
+  "title": "Gauntlet Legends",
+  "releases": [
+    {
+      "id": "RVR-0030606",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Gauntlet Legends (Europe)",
+          "serial": "SLES-02791",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gauntlet Legends (France)",
+          "serial": "SLES-02931",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gauntlet Legends (Germany)",
+          "serial": "SLES-02932",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gauntlet Legends (USA)",
+          "serial": "SLUS-00624",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gauntlet Legends (USA) (Trade Demo)",
+          "serial": "SLUS-80624",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

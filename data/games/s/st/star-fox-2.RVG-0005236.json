@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0005236",
+  "title": "Star Fox 2",
+  "developer": "Nintendo EAD / Argonaut Software",
+  "releases": [
+    {
+      "id": "RVR-0005275",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Star Fox 2 (Japan) (Classic Mini, Switch Online)",
+          "hash": "e7de4068dd0577ec5567783739839a76",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Fox 2 (USA, Europe) (Classic Mini, Switch Online)",
+          "hash": "7d66769f53cb3fb7f5c73044876db240",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

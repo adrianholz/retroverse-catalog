@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0044182",
+  "title": "Routes Portable",
+  "releases": [
+    {
+      "id": "RVR-0044846",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Routes Portable (Japan)",
+          "serial": "ULJM-05481, ULJS-00095",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Routes Portable (Japan) (Kinou Genteiban)",
+          "serial": "ULJS-00094",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

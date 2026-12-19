@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025009",
+  "title": "Stellar Assault",
+  "year": 1995,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0025670",
+      "system": "sega32x",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Stellar Assault (Japan) (En)",
+          "hash": "5f6c601dcecca937b6f2c2161e4566fe",
+          "serial": "GM-04010-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stellar Assault (USA, Europe)",
+          "hash": "1415a8675adf3e8647b3df673b50056d",
+          "serial": "MK-84509-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

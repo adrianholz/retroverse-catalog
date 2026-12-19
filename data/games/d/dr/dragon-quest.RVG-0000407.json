@@ -1,0 +1,20 @@
+{
+  "id": "RVG-0000407",
+  "title": "Dragon Quest",
+  "year": 1986,
+  "developer": "Enix",
+  "releases": [
+    {
+      "id": "RVR-0000407",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Dragon Quest (Japan)",
+          "hash": "77b5548ac3aa59fe11f8cfac750faede",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

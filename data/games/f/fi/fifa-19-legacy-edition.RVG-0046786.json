@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046786",
+  "title": "FIFA 19 - Legacy Edition",
+  "releases": [
+    {
+      "id": "RVR-0047450",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "FIFA 19 - Legacy Edition (Europe) (En,De,It)",
+          "serial": "EA-2553",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 19 - Legacy Edition (Europe) (En,Fr,Nl)",
+          "serial": "EA-2553",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 19 - Legacy Edition (Spain) (En,Es)",
+          "serial": "EA-2553",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

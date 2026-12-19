@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0007872",
+  "title": "Super Mario Land",
+  "year": 1989,
+  "releases": [
+    {
+      "id": "RVR-0008046",
+      "system": "gb",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Super Mario Land (World)",
+          "hash": "b48161623f12f86fec88320166a21fce",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Land (World) (Rev 1)",
+          "hash": "b259feb41811c7e4e1dc200167985c84",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029541",
+  "title": "Euro Demo 48",
+  "releases": [
+    {
+      "id": "RVR-0030205",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Euro Demo 48 (Europe, Australia)",
+          "serial": "SCED-01822",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 48 (France)",
+          "serial": "SCED-02652",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

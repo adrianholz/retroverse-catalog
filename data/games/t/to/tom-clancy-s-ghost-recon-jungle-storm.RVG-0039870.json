@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039870",
+  "title": "Tom Clancy's Ghost Recon - Jungle Storm",
+  "releases": [
+    {
+      "id": "RVR-0040534",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tom Clancy's Ghost Recon - Jungle Storm (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51976",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon - Jungle Storm (Japan)",
+          "serial": "SLPM-65619",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon - Jungle Storm (USA)",
+          "serial": "SLUS-20820",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

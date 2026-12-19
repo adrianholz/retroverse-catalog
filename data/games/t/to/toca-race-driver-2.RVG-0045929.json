@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045929",
+  "title": "TOCA Race Driver 2",
+  "releases": [
+    {
+      "id": "RVR-0046593",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "TOCA Race Driver 2 (Asia) (En,Fr,De,Es,It)",
+          "serial": "CM-017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TOCA Race Driver 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "CM-017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TOCA Race Driver 2 (USA)",
+          "serial": "CM-017",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

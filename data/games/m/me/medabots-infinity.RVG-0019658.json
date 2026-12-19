@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019658",
+  "title": "Medabots Infinity",
+  "releases": [
+    {
+      "id": "RVR-0019909",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Medabots Infinity (Europe) (En,Fr,De,Nl)",
+          "serial": "DL-DOL-GM6P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medabots Infinity (USA)",
+          "serial": "DL-DOL-GM6E-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medabots Infinity (USA) (Rev 1)",
+          "serial": "DL-DOL-GM6E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

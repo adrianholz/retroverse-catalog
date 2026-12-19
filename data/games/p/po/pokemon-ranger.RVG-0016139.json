@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0016139",
+  "title": "Pokemon Ranger",
+  "releases": [
+    {
+      "id": "RVR-0016389",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Pokemon Ranger (Europe) (En,Fr,De,Es,It)",
+          "serial": "ARGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Ranger (Europe) (En,Fr,De,Es,It) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Ranger (Japan)",
+          "serial": "ARGJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Ranger (Japan) (Rev 1)",
+          "serial": "ARGJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Ranger (Japan) (Rev 1) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAWJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Ranger (USA)",
+          "serial": "ARGE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Ranger (USA) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

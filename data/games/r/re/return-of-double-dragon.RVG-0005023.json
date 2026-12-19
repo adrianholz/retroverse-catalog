@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005023",
+  "title": "Return of Double Dragon",
+  "year": 1992,
+  "developer": "Tecmo",
+  "releases": [
+    {
+      "id": "RVR-0005057",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Return of Double Dragon (Japan) (En)",
+          "hash": "ef37e657e2bb1fbff7c1c09a184028b5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Return of Double Dragon (World) (Evercade)",
+          "hash": "686da540762c1e280bd081dd396e7109",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Return of Double Dragon (World) (v1.1) (Evercade)",
+          "hash": "2786c5e1d18a0974b5a94e36cbaf9d3f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

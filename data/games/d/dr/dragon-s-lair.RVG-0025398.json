@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025398",
+  "title": "Dragon's Lair",
+  "releases": [
+    {
+      "id": "RVR-0026062",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Dragon's Lair (Europe) (En,Fr,De,It)",
+          "serial": "4436-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon's Lair (Japan) (En,Ja,Fr,De,It)",
+          "serial": "G-6035",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon's Lair (USA)",
+          "serial": "T-121015",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

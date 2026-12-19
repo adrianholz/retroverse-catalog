@@ -1,0 +1,46 @@
+{
+  "id": "RVG-0003732",
+  "title": "Asterix",
+  "year": 1993,
+  "developer": "Infogrames",
+  "releases": [
+    {
+      "id": "RVR-0003747",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Asterix (Europe) (En,Fr,De,Es)",
+          "hash": "b4fc60315646bfb9280d7edc4e59b5cc",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0006948",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Asterix (Europe) (En,Fr,De,Es,It)",
+          "hash": "812db832566202610bb1e42e643e2b93",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asterix (USA) (Proto 1)",
+          "hash": "b78f7809624994defcf23d2ec5e17d70",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asterix (USA) (Proto 2)",
+          "hash": "efa067c7aaed8dd19777443db9228516",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asterix (USA) (Proto 3)",
+          "hash": "2b992d2bd90db504bf4357b4f77b4604",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

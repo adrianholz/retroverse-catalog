@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0005039",
+  "title": "Rockman & Forte",
+  "year": 1998,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0005074",
+      "system": "snes",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Rockman & Forte (Japan)",
+          "hash": "55d9cdb05f53a3f7a5e3eacb81b28f09",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0011974",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Rockman & Forte (Japan)",
+          "hash": "93d1ba78096704c5dcfa993337469542",
+          "serial": "AFCJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman & Forte (Japan) (Virtual Console)",
+          "hash": "080c58f12416fdf0d8b38ec61a976ca6",
+          "serial": "AFCJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

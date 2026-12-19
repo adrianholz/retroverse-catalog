@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010468",
+  "title": "Bratz - Babyz",
+  "year": 2006,
+  "developer": "Barking Lizard Technologies",
+  "releases": [
+    {
+      "id": "RVR-0010692",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Bratz - Babyz (Europe) (En,Es,It)",
+          "hash": "a7b49de9ab6230d8077bbef4d906497b",
+          "serial": "BBZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - Babyz (USA)",
+          "hash": "33492e64f810fb02f6dff879b8e0182b",
+          "serial": "BBZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035761",
+  "title": "Full Spectrum Warrior - Ten Hammers",
+  "releases": [
+    {
+      "id": "RVR-0036425",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Full Spectrum Warrior - Ten Hammers (Europe) (En,Fr,De,It)",
+          "serial": "SLES-53656",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Full Spectrum Warrior - Ten Hammers (Germany)",
+          "serial": "SLES-53909",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Full Spectrum Warrior - Ten Hammers (Korea)",
+          "serial": "SLKA-25368",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Full Spectrum Warrior - Ten Hammers (USA)",
+          "serial": "SLUS-21250",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

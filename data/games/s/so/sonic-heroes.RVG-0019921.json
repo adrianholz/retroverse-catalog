@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019921",
+  "title": "Sonic Heroes",
+  "releases": [
+    {
+      "id": "RVR-0020172",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Sonic Heroes (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "DL-DOL-G9SP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Heroes (Japan) (En,Ja,Fr,De,Es,It)",
+          "serial": "DL-DOL-G9SJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Heroes (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "DL-DOL-G9SE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

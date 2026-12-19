@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0012558",
+  "title": "007 - Quantum of Solace",
+  "releases": [
+    {
+      "id": "RVR-0012808",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "007 - Quantum of Solace (Europe) (En,Fr)",
+          "serial": "CQSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Quantum of Solace (Europe) (Es,It)",
+          "serial": "CQSX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Quantum of Solace (Korea)",
+          "serial": "CQSK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Quantum of Solace (USA) (En,Fr)",
+          "serial": "CQSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

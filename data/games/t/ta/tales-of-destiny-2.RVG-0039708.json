@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039708",
+  "title": "Tales of Destiny 2",
+  "releases": [
+    {
+      "id": "RVR-0040372",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tales of Destiny 2 (Asia)",
+          "serial": "SCAJ-20028",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of Destiny 2 (Japan) (Mega Hits!)",
+          "serial": "SLPS-72502, SLPS-73219",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of Destiny 2 (Japan, Asia)",
+          "serial": "SCPS-55050, SLPS-25172",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of Destiny 2 (Korea)",
+          "serial": "SCKA-20008",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

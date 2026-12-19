@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028749",
+  "title": "Constructor",
+  "releases": [
+    {
+      "id": "RVR-0029413",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Constructor (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-00927",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Constructor (Italy)",
+          "serial": "SLES-01428",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034987",
+  "title": "DVD Player Version 2.12",
+  "releases": [
+    {
+      "id": "RVR-0035651",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "DVD Player Version 2.12 (Japan) (En,Ja)",
+          "serial": "PBPX-95221",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DVD Player Version 2.12 (USA) (En,Fr,De,Es,It,Nl,Pt)",
+          "serial": "PBPX-95218",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029090",
+  "title": "Discworld Noir",
+  "releases": [
+    {
+      "id": "RVR-0029754",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Discworld Noir (Europe) (En,Es,It)",
+          "serial": "SLES-01549",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Discworld Noir (France)",
+          "serial": "SLES-02063",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Discworld Noir (Germany)",
+          "serial": "SLES-02064",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

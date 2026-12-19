@@ -1,0 +1,20 @@
+{
+  "id": "RVG-0001000",
+  "title": "Mickey Mousecapade",
+  "year": 1988,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0001000",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Mickey Mousecapade (USA)",
+          "hash": "1fd59d969af9352f228aac968636850a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

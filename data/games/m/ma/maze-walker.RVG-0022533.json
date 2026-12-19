@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022533",
+  "title": "Maze Walker",
+  "year": 1988,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022795",
+      "system": "mastersystem",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Maze Walker (Japan) (En)",
+          "hash": "d22d7b072123ef9c43b432e06363dabd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Maze Walker (Japan) (En) (Sega 3D Classics)",
+          "hash": "86cc9cec92b18ad20e35f7799877c37b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

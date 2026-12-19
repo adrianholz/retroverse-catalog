@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0009286",
+  "title": "Sesame Street - Elmo's ABCs",
+  "developer": "Bonsai Entertainment Corp",
+  "releases": [
+    {
+      "id": "RVR-0009504",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Sesame Street - Elmo's ABCs (Europe) (GB Compatible)",
+          "hash": "5da357ef79acb5ab8852d145888dd5cb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sesame Street - Elmo's ABCs (USA) (GB Compatible)",
+          "hash": "db9d9e20af969a2ee248ae9af42a5d36",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

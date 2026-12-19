@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032053",
+  "title": "PoPoRoGue",
+  "releases": [
+    {
+      "id": "RVR-0032717",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "PoPoRoGue (Japan)",
+          "serial": "SCPS-10050",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PoPoRoGue (Japan) (Rev 1)",
+          "serial": "SCPS-91312",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PoPoRoGue (Japan) (Yokokuban)",
+          "serial": "PAPX-90056",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

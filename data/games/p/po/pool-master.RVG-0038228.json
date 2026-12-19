@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038228",
+  "title": "Pool Master",
+  "releases": [
+    {
+      "id": "RVR-0038892",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Pool Master (Europe) (En,Fr,De) (Rev 1)",
+          "serial": "SLES-50052",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pool Master (Europe, Australia) (En,Fr,De)",
+          "serial": "SLES-50052",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

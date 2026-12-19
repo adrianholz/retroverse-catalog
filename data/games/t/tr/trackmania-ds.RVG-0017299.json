@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017299",
+  "title": "TrackMania DS",
+  "releases": [
+    {
+      "id": "RVR-0017550",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "TrackMania DS (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TrackMania DS (USA) (En,Fr,Es)",
+          "serial": "CTRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

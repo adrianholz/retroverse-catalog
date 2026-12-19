@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039895",
+  "title": "Top Gear Dare Devil",
+  "releases": [
+    {
+      "id": "RVR-0040559",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Top Gear Dare Devil (Europe)",
+          "serial": "SLES-50069",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Gear Dare Devil (Japan)",
+          "serial": "SLPS-20064",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Gear Dare Devil (USA)",
+          "serial": "SLUS-20039",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

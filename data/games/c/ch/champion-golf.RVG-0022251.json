@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0022251",
+  "title": "Champion Golf",
+  "developer": "Logitec",
+  "releases": [
+    {
+      "id": "RVR-0022502",
+      "system": "sg1000",
+      "versions": [
+        {
+          "name": "Champion Golf (Japan) (Rev 1)",
+          "hash": "3c01bb2a4414989378c252f45a4e5050",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Champion Golf (Japan, Europe, Australia, New Zealand) (Ja)",
+          "hash": "1d87490269964239b64244fcabd18fe1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

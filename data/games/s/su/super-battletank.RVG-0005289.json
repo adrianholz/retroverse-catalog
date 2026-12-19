@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0005289",
+  "title": "Super Battletank",
+  "year": 1993,
+  "developer": "Absolute Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0005328",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Super Battletank (Europe)",
+          "hash": "603dfc96eb23f6f07f01cf03d210d252",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Battletank (Japan)",
+          "hash": "4d2ad8f55cd7f49878b23c13211c1a60",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023707",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Super Battletank (USA)",
+          "hash": "f2b15e50ef16b3257c5d08ca0bd17e3b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

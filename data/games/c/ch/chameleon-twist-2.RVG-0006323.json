@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006323",
+  "title": "Chameleon Twist 2",
+  "year": 1998,
+  "developer": "Japan System Supply",
+  "releases": [
+    {
+      "id": "RVR-0006369",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Chameleon Twist 2 (Europe)",
+          "hash": "45d1d039ab7926adc748de640afd986a",
+          "serial": "N2VP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chameleon Twist 2 (Japan)",
+          "hash": "740ad4db03952bbe997db09947a41e62",
+          "serial": "NV2J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chameleon Twist 2 (USA)",
+          "hash": "00327e0b5df6dce6decc31353f33a3d3",
+          "serial": "N2VE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

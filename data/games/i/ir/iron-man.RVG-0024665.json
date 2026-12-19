@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0024665",
+  "title": "Iron Man",
+  "releases": [
+    {
+      "id": "RVR-0025313",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Iron Man (Russia) (Aftermarket) (Unl)",
+          "hash": "b2fca7b63bfadb89d0db3265d16fb7d8",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Iron Man (World) (Aftermarket) (Unl)",
+          "hash": "2241d93fbd9cd19fd41ebb20d769224e",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Iron Man (World) (v1.01) (Aftermarket) (Unl)",
+          "hash": "42292287930bb213da54723b929b276b",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

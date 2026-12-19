@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005741",
+  "title": "WeaponLord",
+  "year": 1995,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0005784",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "WeaponLord (Europe)",
+          "hash": "8bbf9641d30c13012cf747e91c2565ab",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WeaponLord (USA)",
+          "hash": "71213da150ae5e01641dc4035565c6f2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WeaponLord (World) (Evercade)",
+          "hash": "e19d75b6d9e56f09c58774d022c20292",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

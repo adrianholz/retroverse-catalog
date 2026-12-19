@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015310",
+  "title": "Metroid Prime Pinball",
+  "releases": [
+    {
+      "id": "RVR-0015560",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Metroid Prime Pinball (Europe) (En,Fr,De,Es,It)",
+          "serial": "AP2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid Prime Pinball (Japan)",
+          "serial": "AP2J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid Prime Pinball (USA)",
+          "serial": "AP2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

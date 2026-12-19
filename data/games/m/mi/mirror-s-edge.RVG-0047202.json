@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0047202",
+  "title": "Mirror's Edge",
+  "releases": [
+    {
+      "id": "RVR-0047866",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Mirror's Edge (Europe, Australia) (En,Fr,De,Es,It,Ru)",
+          "serial": "EA-2128",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mirror's Edge (Japan)",
+          "serial": "EA-2128",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mirror's Edge (Korea)",
+          "serial": "EA-2128",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mirror's Edge (USA) (En,Fr,Es)",
+          "serial": "EA-2128",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

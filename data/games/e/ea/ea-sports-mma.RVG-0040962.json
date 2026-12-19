@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040962",
+  "title": "EA Sports MMA",
+  "releases": [
+    {
+      "id": "RVR-0041626",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "EA Sports MMA (Europe) (En,Ja,Fr,De,Es)",
+          "serial": "BLES-00987",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EA Sports MMA (USA) (En,Ja,Fr,De,Es)",
+          "serial": "BLUS-30567",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

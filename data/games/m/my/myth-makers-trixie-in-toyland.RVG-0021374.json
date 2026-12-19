@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021374",
+  "title": "Myth Makers - Trixie in Toyland",
+  "releases": [
+    {
+      "id": "RVR-0021625",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Myth Makers - Trixie in Toyland (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RMZX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myth Makers - Trixie in Toyland (UK)",
+          "serial": "RVL-RMZP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myth Makers - Trixie in Toyland (USA)",
+          "serial": "RVL-RMZE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

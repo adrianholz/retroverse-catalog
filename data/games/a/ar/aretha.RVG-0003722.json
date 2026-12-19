@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0003722",
+  "title": "Aretha",
+  "year": 1990,
+  "developer": "Japan Art Media",
+  "releases": [
+    {
+      "id": "RVR-0003736",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Aretha (Japan)",
+          "hash": "ddf4920ae09530da94eae230fdffd3c4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aretha (Japan) (Rev 1) (NP)",
+          "hash": "1b3ebf2e401695c238b6119e43deb999",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0006943",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Aretha (Japan)",
+          "hash": "9c23d37d51a593e82378dad038a52ef2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

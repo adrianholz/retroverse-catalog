@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038204",
+  "title": "PlayStation Experience",
+  "releases": [
+    {
+      "id": "RVR-0038868",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "PlayStation Experience (Europe) (SCED-51148)",
+          "serial": "SCED-51148",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PlayStation Experience (Europe) (SCED-51899)",
+          "serial": "SCED-51899",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PlayStation Experience (Europe) (SCED-51938)",
+          "serial": "SCED-51938",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

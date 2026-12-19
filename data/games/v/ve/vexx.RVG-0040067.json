@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040067",
+  "title": "Vexx",
+  "releases": [
+    {
+      "id": "RVR-0040731",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Vexx (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50481",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vexx (Korea)",
+          "serial": "SLKA-25121",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vexx (USA)",
+          "serial": "SLUS-20383",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

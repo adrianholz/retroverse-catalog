@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041202",
+  "title": "Heavy Rain",
+  "releases": [
+    {
+      "id": "RVR-0041866",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Heavy Rain (Asia) (En,Zh,Ko)",
+          "serial": "BCAS-20107, BCKS-10113",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heavy Rain (Europe) (En,Fr,De,Es,It,Nl,Pt)",
+          "serial": "BCES-00797",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heavy Rain (Europe) (En,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-00802",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heavy Rain (UK)",
+          "serial": "BCES-00458",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heavy Rain (USA, Canada) (En,Fr,Es,Pt)",
+          "serial": "BCUS-98164",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

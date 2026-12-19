@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004178",
+  "title": "Fushigi no Dungeon 2 - Fuurai no Shiren",
+  "year": 1995,
+  "developer": "Chunsoft",
+  "releases": [
+    {
+      "id": "RVR-0004202",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Fushigi no Dungeon 2 - Fuurai no Shiren (Japan)",
+          "hash": "8c8fc738eae4eb714b43889767daf094",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fushigi no Dungeon 2 - Fuurai no Shiren (Japan) (Rev 1) (NP)",
+          "hash": "6cdd5607e78d7f240ea7aa85565c97c2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fushigi no Dungeon 2 - Fuurai no Shiren (Japan) (Rev 1) (Virtual Console)",
+          "hash": "37c482ccbcb28449fd765e3828139c6e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

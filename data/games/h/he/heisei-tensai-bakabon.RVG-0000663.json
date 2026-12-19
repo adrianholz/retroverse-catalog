@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0000663",
+  "title": "Heisei Tensai Bakabon",
+  "year": 1991,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0000663",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Heisei Tensai Bakabon (Japan)",
+          "hash": "b1b94bbfddea3e2a40834919183c302d",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007342",
+      "system": "gb",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Heisei Tensai Bakabon (Japan)",
+          "hash": "e6aecb5959f3435df9b4500dc54404f6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

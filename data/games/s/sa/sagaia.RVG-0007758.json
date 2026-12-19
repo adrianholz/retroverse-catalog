@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007758",
+  "title": "Sagaia",
+  "year": 1991,
+  "developer": "Act Japan",
+  "releases": [
+    {
+      "id": "RVR-0007922",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Sagaia (Japan) (En)",
+          "hash": "70a9ef90ad443881ca90cdd8d910ae66",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sagaia (World) (Darius Cozmic Revelation)",
+          "hash": "a589cea1963c1a1fa39b60882d654db5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

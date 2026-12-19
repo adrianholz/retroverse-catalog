@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012088",
+  "title": "Turok Advance",
+  "releases": [
+    {
+      "id": "RVR-0012338",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Turok Advance (Unknown) (Proto) (Bright Version)",
+          "hash": "4ea4146cbd7ae1995475192de7c2fc42",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turok Advance (Unknown) (Proto) (Dark Version)",
+          "hash": "a5c7e848777e487bb762131146c5e0ec",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turok Advance (Unknown) (Proto) (Earlier)",
+          "hash": "a0f246a1b1516cbc0ce8e8158e221fd4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

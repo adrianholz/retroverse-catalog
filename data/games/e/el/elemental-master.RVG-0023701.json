@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023701",
+  "title": "Elemental Master",
+  "year": 1990,
+  "developer": "Technosoft",
+  "releases": [
+    {
+      "id": "RVR-0024178",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Elemental Master (Japan)",
+          "hash": "32e1a15161ef1f070b023738353bde51",
+          "serial": "T-18043-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Elemental Master (USA)",
+          "hash": "9b04970a603ace521c7cca2acaf69804",
+          "serial": "T-49236-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

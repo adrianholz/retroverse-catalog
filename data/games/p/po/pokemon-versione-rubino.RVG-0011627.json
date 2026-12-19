@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011627",
+  "title": "Pokemon - Versione Rubino",
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0011869",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Pokemon - Versione Rubino (Italy)",
+          "hash": "4d3e531abcbbe530c0543c91d1d7d63f",
+          "serial": "AXVI",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - Versione Rubino (Italy) (Rev 1)",
+          "hash": "1191848184916ade8df270fa27d2555f",
+          "serial": "AXVI",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

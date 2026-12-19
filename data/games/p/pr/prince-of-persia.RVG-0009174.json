@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0009174",
+  "title": "Prince of Persia",
+  "developer": "Red Orb Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0009390",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Prince of Persia (Japan) (En,Ja) (Proto) (GB Compatible)",
+          "hash": "18e83737127010b90aa8ea4d3982b461",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia (USA, Europe) (En,Fr,De,Es,It) (GB Compatible)",
+          "hash": "afeec69d5ba3afa3ce2279fcda944576",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

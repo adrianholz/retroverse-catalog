@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001812",
+  "title": "AV Kyuukyoku Mahjong 2",
+  "releases": [
+    {
+      "id": "RVR-0001812",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "AV Kyuukyoku Mahjong 2 (Taiwan) (Ge De) (Unl)",
+          "hash": "43b6246a6fe933e3ee7736a1053d5ee2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "AV Kyuukyoku Mahjong 2 (Taiwan) (Ka Sheng) (Unl)",
+          "hash": "a435cb272d776cddaf3e5ca8749eb719",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

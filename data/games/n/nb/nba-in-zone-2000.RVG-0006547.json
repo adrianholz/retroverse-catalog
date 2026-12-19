@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0006547",
+  "title": "NBA in the Zone 2000",
+  "year": 2000,
+  "releases": [
+    {
+      "id": "RVR-0006593",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "NBA in the Zone 2000 (Europe)",
+          "hash": "4244cc48674c26bd848718c05688f821",
+          "serial": "NWZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA in the Zone 2000 (USA)",
+          "hash": "1942833ac1a71be8bae74bbdfd6de278",
+          "serial": "NWZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

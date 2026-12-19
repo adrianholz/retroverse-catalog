@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040641",
+  "title": "BlazBlue - Continuum Shift",
+  "releases": [
+    {
+      "id": "RVR-0041305",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "BlazBlue - Continuum Shift (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01119",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BlazBlue - Continuum Shift (Japan)",
+          "serial": "BLJM-60237, BLJM-60238",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BlazBlue - Continuum Shift (USA) (En,Ja,Zh,Ko)",
+          "serial": "BLUS-30576",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

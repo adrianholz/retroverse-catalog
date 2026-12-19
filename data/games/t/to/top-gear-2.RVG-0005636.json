@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0005636",
+  "title": "Top Gear 2",
+  "year": 1993,
+  "developer": "Gremlin Interactive",
+  "releases": [
+    {
+      "id": "RVR-0005678",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Top Gear 2 (Europe)",
+          "hash": "36d99b59148729f751b7231f93d034dc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Gear 2 (USA)",
+          "hash": "c9fc87528511770db888b28a4c506f46",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024971",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Top Gear 2 (USA)",
+          "hash": "c1d154862f292bd48114b2b6c3265d7a",
+          "serial": "T-23066-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

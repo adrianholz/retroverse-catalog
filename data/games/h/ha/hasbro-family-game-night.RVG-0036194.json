@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036194",
+  "title": "Hasbro Family Game Night",
+  "releases": [
+    {
+      "id": "RVR-0036858",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Hasbro Family Game Night (Europe)",
+          "serial": "SLES-55342",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hasbro Family Game Night (Europe, Australia) (En,Fr,Es,Nl)",
+          "serial": "SLES-55219",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hasbro Family Game Night (USA)",
+          "serial": "SLUS-21805",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

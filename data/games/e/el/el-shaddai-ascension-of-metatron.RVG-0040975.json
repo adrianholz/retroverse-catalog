@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040975",
+  "title": "El Shaddai - Ascension of the Metatron",
+  "releases": [
+    {
+      "id": "RVR-0041639",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "El Shaddai - Ascension of the Metatron (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLES-01163",
+          "source": "libretro-database"
+        },
+        {
+          "name": "El Shaddai - Ascension of the Metatron (Japan, Asia)",
+          "serial": "BCAS-20173, BLJS-10117",
+          "source": "libretro-database"
+        },
+        {
+          "name": "El Shaddai - Ascension of the Metatron (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLUS-30466",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

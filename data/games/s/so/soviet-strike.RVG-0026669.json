@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0026669",
+  "title": "Soviet Strike",
+  "releases": [
+    {
+      "id": "RVR-0027333",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Soviet Strike (Europe)",
+          "serial": "T-5013H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soviet Strike (France)",
+          "serial": "T-5013H-09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soviet Strike (Germany)",
+          "serial": "T-5013H-18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soviet Strike (Japan)",
+          "serial": "T-10621G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soviet Strike (USA)",
+          "serial": "T-5013H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

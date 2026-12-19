@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023298",
+  "title": "Shining Force - The Sword of Hajya",
+  "year": 1994,
+  "developer": "Sonic! Software Planning",
+  "releases": [
+    {
+      "id": "RVR-0023664",
+      "system": "gamegear",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Shining Force - The Sword of Hajya (USA)",
+          "hash": "0a0fa9cbcc3db467191e907794c8c02b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shining Force - The Sword of Hajya (USA, Europe) (Virtual Console)",
+          "hash": "e3c8fd81c70cdbfc4bc0b8684fcd8420",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

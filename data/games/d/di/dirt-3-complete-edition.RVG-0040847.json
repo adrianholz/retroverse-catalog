@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040847",
+  "title": "Dirt 3 - Complete Edition",
+  "releases": [
+    {
+      "id": "RVR-0041511",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dirt 3 - Complete Edition (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01548",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dirt 3 - Complete Edition (Japan)",
+          "serial": "BLJM-60458",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dirt 3 - Complete Edition (USA, Canada) (En,Fr,Es)",
+          "serial": "BLUS-30975, BLUS-30975F",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

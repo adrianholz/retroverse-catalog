@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0001716",
+  "title": "Wizardry - Proving Grounds of the Mad Overlord",
+  "year": 1987,
+  "releases": [
+    {
+      "id": "RVR-0001716",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Wizardry - Proving Grounds of the Mad Overlord (Japan)",
+          "hash": "84bd62ca96d4faf31db1bba308efc150",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wizardry - Proving Grounds of the Mad Overlord (USA)",
+          "hash": "227672aca26c27def9c0fcf61b3b5f4d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

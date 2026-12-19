@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031826",
+  "title": "Panzer Front",
+  "releases": [
+    {
+      "id": "RVR-0032490",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Panzer Front (Europe) (En,Fr,De)",
+          "serial": "SLES-03339",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Panzer Front (Japan)",
+          "serial": "SLPS-02503",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Panzer Front (USA)",
+          "serial": "SLUS-01399",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

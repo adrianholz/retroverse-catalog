@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0038587",
+  "title": "Rugby 06",
+  "releases": [
+    {
+      "id": "RVR-0039251",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Rugby 06 (Europe)",
+          "serial": "SLES-53911",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rugby 06 (France)",
+          "serial": "SLES-53912",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rugby 06 (Japan)",
+          "serial": "SLPM-66509",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rugby 06 (USA)",
+          "serial": "SLUS-21368",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

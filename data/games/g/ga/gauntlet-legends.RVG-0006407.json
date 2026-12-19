@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0006407",
+  "title": "Gauntlet Legends",
+  "year": 1999,
+  "developer": "Atari Games",
+  "releases": [
+    {
+      "id": "RVR-0006453",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Gauntlet Legends (Europe)",
+          "hash": "28c2108a375f7731e719333a09439d2f",
+          "serial": "NGXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gauntlet Legends (Japan)",
+          "hash": "3b2615d754a61e45b1034d555d830a78",
+          "serial": "NGDJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gauntlet Legends (USA)",
+          "hash": "9cb963e8b71f18568f78ec1af120362e",
+          "serial": "NGXE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gauntlet Legends (USA) (LodgeNet)",
+          "hash": "85ba92b8c4a20ff41b73623a1e794c8b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

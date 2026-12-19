@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009402",
+  "title": "Tiny Toon Adventures - Buster Saves the Day",
+  "year": 2001,
+  "developer": "Warthog",
+  "releases": [
+    {
+      "id": "RVR-0009622",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Tiny Toon Adventures - Buster Saves the Day (Europe) (En,Fr,De,Es,It)",
+          "hash": "8187bb1e84f676f110bdf2166b4498d2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiny Toon Adventures - Buster Saves the Day (USA)",
+          "hash": "5a93ecb5781a3338c99e35bd06cc6127",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

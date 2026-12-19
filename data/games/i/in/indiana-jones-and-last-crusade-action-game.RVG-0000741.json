@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0000741",
+  "title": "Indiana Jones and the Last Crusade - The Action Game",
+  "releases": [
+    {
+      "id": "RVR-0000741",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Indiana Jones and the Last Crusade - The Action Game (Europe)",
+          "hash": "2a9e8c3781bc6e37fb1af4ec0c17abda",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Indiana Jones and the Last Crusade - The Action Game (USA)",
+          "hash": "3a94851289cf220e18d82fc5d056f7dd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

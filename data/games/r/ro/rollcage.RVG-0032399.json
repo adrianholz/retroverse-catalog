@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032399",
+  "title": "Rollcage",
+  "releases": [
+    {
+      "id": "RVR-0033063",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Rollcage (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-01660",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rollcage (USA)",
+          "serial": "SLUS-00800, SLUS-00800LE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

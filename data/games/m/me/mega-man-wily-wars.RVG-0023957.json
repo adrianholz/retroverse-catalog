@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0023957",
+  "title": "Mega Man - The Wily Wars",
+  "year": 1994,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0024480",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Mega Man - The Wily Wars (Europe)",
+          "hash": "bb891aec8a7dfe6164033f57af2025bd",
+          "serial": "T-12046-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man - The Wily Wars (USA) (Mega Drive Mini, Genesis Mini)",
+          "hash": "8e860e4f7c7ee5febad9134a56766112",
+          "serial": "T-12053-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man - The Wily Wars (World) (Retro-Bit)",
+          "hash": "fb4fc95ce806265417bb44eec2aca488",
+          "serial": "T-12053-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

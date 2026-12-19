@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031277",
+  "title": "Moto Racer 2",
+  "releases": [
+    {
+      "id": "RVR-0031941",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Moto Racer 2 (Europe) (En,Fr,De,Es,It,Sv)",
+          "serial": "SLES-01184",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Moto Racer 2 (Japan)",
+          "serial": "SLPS-02040",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Moto Racer 2 (USA)",
+          "serial": "SLUS-00738",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

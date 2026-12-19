@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002555",
+  "title": "Love Story",
+  "releases": [
+    {
+      "id": "RVR-0002555",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Love Story (World) (Aftermarket) (Unl)",
+          "hash": "f0c7a1519e70b2e5d5481daa8a4b41a8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Love Story (World) (NESDev 2014) (Aftermarket) (Unl)",
+          "hash": "b92b0aa85a8b6ca74971091cac6830bd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

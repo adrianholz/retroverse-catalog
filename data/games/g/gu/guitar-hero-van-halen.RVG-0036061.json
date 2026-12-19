@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036061",
+  "title": "Guitar Hero - Van Halen",
+  "releases": [
+    {
+      "id": "RVR-0036725",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Guitar Hero - Van Halen (Australia)",
+          "serial": "SLES-55518/ANZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero - Van Halen (USA) (En,Fr)",
+          "serial": "SLUS-21867, SLUS-21924",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

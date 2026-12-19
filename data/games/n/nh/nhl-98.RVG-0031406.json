@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031406",
+  "title": "NHL 98",
+  "releases": [
+    {
+      "id": "RVR-0032070",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NHL 98 (Europe) (En,Sv,Fi)",
+          "serial": "SLES-00907",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 98 (Germany)",
+          "serial": "SLES-00512",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 98 (USA)",
+          "serial": "SLUS-00519",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

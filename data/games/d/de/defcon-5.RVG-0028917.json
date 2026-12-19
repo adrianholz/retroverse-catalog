@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0028917",
+  "title": "Defcon 5",
+  "releases": [
+    {
+      "id": "RVR-0029581",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Defcon 5 (Europe)",
+          "serial": "SLES-00081",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Defcon 5 (France)",
+          "serial": "SLES-00149",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Defcon 5 (Germany)",
+          "serial": "SLES-00148",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Defcon 5 (Italy)",
+          "serial": "SLES-00146",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Defcon 5 (Japan)",
+          "serial": "SLPS-00275",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Defcon 5 (Spain)",
+          "serial": "SLES-00147",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

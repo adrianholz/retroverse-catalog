@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0040789",
+  "title": "Dark Sector",
+  "releases": [
+    {
+      "id": "RVR-0041453",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dark Sector (Australia)",
+          "serial": "BLES-00297",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Sector (Europe) (En,Fr,De,Es)",
+          "serial": "BLES-00222",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Sector (Italy) (En,It)",
+          "serial": "BLES-00223",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Sector (Japan)",
+          "serial": "BLJS-10021",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Sector (Korea) (En,Fr,Es)",
+          "serial": "BCKS-10049",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Sector (USA) (En,Fr,Es)",
+          "serial": "BLUS-30116",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

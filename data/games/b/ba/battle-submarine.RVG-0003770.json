@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003770",
+  "title": "Battle Submarine",
+  "year": 1995,
+  "developer": "Office Koukan",
+  "releases": [
+    {
+      "id": "RVR-0003786",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Battle Submarine (Japan)",
+          "hash": "1bfbf7aad4611933512ff6e93ba3ba1e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battle Submarine (Japan)",
+          "hash": "3a4a1358ffb3dfe1b2495945a2cb1cf3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

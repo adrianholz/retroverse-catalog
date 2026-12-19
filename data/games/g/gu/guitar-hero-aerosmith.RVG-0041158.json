@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041158",
+  "title": "Guitar Hero - Aerosmith",
+  "releases": [
+    {
+      "id": "RVR-0041822",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Guitar Hero - Aerosmith (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00241",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero - Aerosmith (Japan)",
+          "serial": "BLJS-10030",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero - Aerosmith (USA) (En,Fr)",
+          "serial": "BLUS-30133",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

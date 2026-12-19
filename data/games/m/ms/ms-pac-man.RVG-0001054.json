@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0001054",
+  "title": "Ms. Pac-Man",
+  "year": 1993,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0001054",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Ms. Pac-Man (USA) (Namco)",
+          "hash": "b7f24e66a7df5d102023977ab887d97e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023575",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Ms. Pac-Man (USA)",
+          "hash": "d65e3350cba32a42d54130c356feb2a8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

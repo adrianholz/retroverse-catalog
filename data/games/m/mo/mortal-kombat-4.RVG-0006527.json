@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0006527",
+  "title": "Mortal Kombat 4",
+  "year": 1998,
+  "developer": "Eurocom Entertainment Software",
+  "releases": [
+    {
+      "id": "RVR-0006573",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Mortal Kombat 4 (Europe)",
+          "hash": "264b82f0fc2431d6eefde9c9f3ed7596",
+          "serial": "NM4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat 4 (USA)",
+          "hash": "c70b91430866300ce38b49098019ef9d",
+          "serial": "NM4E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat 4 (USA) (LodgeNet)",
+          "hash": "08157e5657048aa90783d772d2940e1f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010935",
+  "title": "Godzilla - Domination!",
+  "year": 2002,
+  "developer": "WayForward Technologies",
+  "releases": [
+    {
+      "id": "RVR-0011169",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Godzilla - Domination! (Europe) (En,Fr,De,Es,It)",
+          "hash": "047dffed50e17e1eaab78d69409b19bd",
+          "serial": "AG4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Godzilla - Domination! (USA)",
+          "hash": "fb0b9d0db44ec7de4a534c2849f8b756",
+          "serial": "AG4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

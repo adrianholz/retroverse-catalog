@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034861",
+  "title": "Colosseum - Road to Freedom",
+  "releases": [
+    {
+      "id": "RVR-0035525",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Colosseum - Road to Freedom (Europe)",
+          "serial": "SLES-53356",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Colosseum - Road to Freedom (USA)",
+          "serial": "SLUS-21179",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

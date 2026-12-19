@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035292",
+  "title": "Dot Hack Fragment",
+  "releases": [
+    {
+      "id": "RVR-0035956",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Dot Hack Fragment (Japan) (Senkou Release-ban)",
+          "serial": "SLPM-68521",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dot Hack Fragment (Japan) (v1.03)",
+          "serial": "SLPS-25527",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dot Hack Fragment (Japan) (v2.00)",
+          "serial": "SLPS-25527",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

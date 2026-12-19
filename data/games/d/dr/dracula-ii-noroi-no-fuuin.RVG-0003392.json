@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003392",
+  "title": "Dracula II - Noroi no Fuuin",
+  "year": 1987,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0003396",
+      "system": "fds",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Dracula II - Noroi no Fuuin (Japan)",
+          "hash": "0eda1dabca3cdd01cfe34e24ef5155b7",
+          "serial": "DRK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dracula II - Noroi no Fuuin (Japan) (Virtual Console)",
+          "hash": "5bf41ffcef22c7bcda75ebb11de60a3b",
+          "serial": "DRK",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

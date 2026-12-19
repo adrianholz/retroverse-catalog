@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0000037",
+  "title": "The Adventures of Bayou Billy",
+  "year": 1989,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0000037",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Adventures of Bayou Billy, The (Europe)",
+          "hash": "d7b3a23b7960a818e123d89662db0edf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Adventures of Bayou Billy, The (USA)",
+          "hash": "1c23920f24486210043c074c0150ff6f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Adventures of Bayou Billy, The (USA) (Virtual Console)",
+          "hash": "f317b3c4fb1c4072c24e49b5827c3c52",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

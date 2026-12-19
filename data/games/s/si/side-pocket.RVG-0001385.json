@@ -1,0 +1,93 @@
+{
+  "id": "RVG-0001385",
+  "title": "Side Pocket",
+  "year": 1987,
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0001385",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Side Pocket (Europe)",
+          "hash": "6bdfae452ac51c8f7118b5789d1fb1b7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Side Pocket (Japan)",
+          "hash": "b637dff4645cc946dc46245d59ce1d33",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Side Pocket (USA)",
+          "hash": "b2e9418c80a3561cb182bfcd13174edb",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0005200",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Side Pocket (Europe)",
+          "hash": "4c4a9b6f26238763bc07c04928cd7202",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Side Pocket (Japan) (En)",
+          "hash": "795dea95b245cbdf063cf536b0facb2e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Side Pocket (USA)",
+          "hash": "10e339039df1185206e2b8a236af9248",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Side Pocket (World) (Evercade)",
+          "hash": "3d8a62c8bae0eb021c8b77b24bc60db3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007962",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Side Pocket (World)",
+          "hash": "3dbe9be772ca50da3a76d8860c7b08e2",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024793",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Side Pocket (Europe)",
+          "hash": "49c78f9e16ea62931ecb770a32b393dd",
+          "serial": "MK-1218-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Side Pocket (Japan, Korea) (En)",
+          "hash": "213899f86e17e95f41498c0b54d702b0",
+          "serial": "T-13083-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Side Pocket (USA)",
+          "hash": "469e1360eb70879b1039a686be9dfc3a",
+          "serial": "T-13083-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

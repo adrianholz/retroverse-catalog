@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0007361",
+  "title": "Konami GB Collection Vol.1",
+  "year": 1997,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0007483",
+      "system": "gb",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Konami GB Collection Vol.1 (Japan) (SGB Enhanced)",
+          "hash": "74ec77e1cfbdc05bba5381b3f78d5dd9",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0009075",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Konami GB Collection Vol.1 (Europe) (GB Compatible)",
+          "hash": "70ccaf1c458dc09b7c703191ef9b8541",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

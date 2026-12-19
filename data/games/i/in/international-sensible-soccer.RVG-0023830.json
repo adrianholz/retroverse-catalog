@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0023830",
+  "title": "International Sensible Soccer",
+  "year": 1994,
+  "developer": "Renegade Software",
+  "releases": [
+    {
+      "id": "RVR-0024329",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "International Sensible Soccer (Europe) (En,Fr,De,It)",
+          "hash": "403ceb23b4cf27d3d9c8965409960bb4",
+          "serial": "T-93146-00",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050933",
+      "system": "jaguar",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "International Sensible Soccer (World)",
+          "hash": "01c61fa627f1bd63710e5cb9c9a31c77",
+          "source": "libretro-database"
+        },
+        {
+          "name": "International Sensible Soccer (World)",
+          "hash": "6344be281acb1c86819a310c6a147aa6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

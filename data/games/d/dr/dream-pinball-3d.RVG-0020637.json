@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020637",
+  "title": "Dream Pinball 3D",
+  "releases": [
+    {
+      "id": "RVR-0020888",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Dream Pinball 3D (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-R3DP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dream Pinball 3D (USA) (En,Fr,Es)",
+          "serial": "RVL-R3DE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

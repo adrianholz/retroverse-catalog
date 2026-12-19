@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0049267",
+  "title": "Gorf",
+  "developer": "Bally Midway",
+  "releases": [
+    {
+      "id": "RVR-0049968",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Gorf (Europe)",
+          "hash": "3e03086da53ecc29d855d8edf10962cb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gorf (USA)",
+          "hash": "81b3bf17cf01039d311b4cd738ae608e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050457",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Gorf (USA)",
+          "hash": "85fe2492e2945015000272a9fefc06e3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053189",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Gorf (USA, Europe)",
+          "hash": "e751e5d60a2259334b80ce63d2b69c3a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

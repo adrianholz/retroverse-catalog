@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010776",
+  "title": "F-Zero - Maximum Velocity",
+  "year": 2001,
+  "developer": "NDcube",
+  "releases": [
+    {
+      "id": "RVR-0011009",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "F-Zero - Maximum Velocity (USA, Europe)",
+          "hash": "55c14323547aa4f83e5eede98d0417f3",
+          "serial": "AFZE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-Zero - Maximum Velocity (USA, Europe) (Virtual Console)",
+          "hash": "b9634f900966068cd331074f78da553e",
+          "serial": "AFZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

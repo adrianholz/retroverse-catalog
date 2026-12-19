@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021184",
+  "title": "MadWorld",
+  "releases": [
+    {
+      "id": "RVR-0021435",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "MadWorld (Europe) (En,Fr,Es,It)",
+          "serial": "RVL-RZZP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MadWorld (Japan) (En,Ja)",
+          "serial": "RVL-RZZJ-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MadWorld (USA) (En,Fr,Es)",
+          "serial": "RVL-RZZE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

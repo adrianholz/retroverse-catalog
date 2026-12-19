@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031071",
+  "title": "MediEvil 2",
+  "releases": [
+    {
+      "id": "RVR-0031735",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "MediEvil 2 (Europe) (En,Fr,De)",
+          "serial": "SCES-02544",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MediEvil 2 (Europe) (Es,It,Pt)",
+          "serial": "SCES-02545",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MediEvil 2 (Russia)",
+          "serial": "SCES-02546",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

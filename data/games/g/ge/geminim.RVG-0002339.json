@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0002339",
+  "title": "Geminim",
+  "releases": [
+    {
+      "id": "RVR-0002339",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Geminim (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "c3c6361f2def04923ec879192c33813d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Geminim (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "bb1d4d8f5669f4768d871be2e576b56f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Geminim (World) (Demo 3) (Aftermarket) (Unl)",
+          "hash": "6e4f60f2a137410f443119ee875f9598",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

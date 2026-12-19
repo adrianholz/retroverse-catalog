@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0012172",
+  "title": "Winning Post for Game Boy Advance",
+  "year": 2001,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0012422",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Winning Post for Game Boy Advance (Japan)",
+          "hash": "77d05464a1ac01ef466f784c701828fe",
+          "serial": "AWPJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Winning Post for Game Boy Advance (Japan) (Rev 1)",
+          "hash": "725e49b6955589696462e8b65f62c2ef",
+          "serial": "AWPJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Winning Post for Game Boy Advance (Japan) (Rev 2)",
+          "hash": "e99d7bfa10920b0e5bca2bd235e2fa92",
+          "serial": "AWPJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

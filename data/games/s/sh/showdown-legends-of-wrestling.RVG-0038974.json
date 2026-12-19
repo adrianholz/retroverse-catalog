@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038974",
+  "title": "Showdown - Legends of Wrestling",
+  "releases": [
+    {
+      "id": "RVR-0039638",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Showdown - Legends of Wrestling (Europe)",
+          "serial": "SLES-52579",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Showdown - Legends of Wrestling (Korea)",
+          "serial": "SLKA-25204",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Showdown - Legends of Wrestling (USA)",
+          "serial": "SLUS-21017",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

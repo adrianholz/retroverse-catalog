@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0050114",
+  "title": "Wolfenstein 3D",
+  "releases": [
+    {
+      "id": "RVR-0050902",
+      "system": "lynx",
+      "versions": [
+        {
+          "name": "Wolfenstein 3D (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "e57fac0a7e491c129c03d77969f3cc97",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wolfenstein 3D (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "b453ff03d332c7982dcafc5ea96c686e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

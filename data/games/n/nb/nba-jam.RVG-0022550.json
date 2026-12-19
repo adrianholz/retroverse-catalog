@@ -1,0 +1,67 @@
+{
+  "id": "RVG-0022550",
+  "title": "NBA Jam",
+  "year": 1994,
+  "developer": "Iguana Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0022814",
+      "system": "mastersystem",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "NBA Jam (Europe) (Proto)",
+          "hash": "3d847bf62567026be23512961a578063",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023577",
+      "system": "gamegear",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "NBA Jam (Japan) (En)",
+          "hash": "8aab7b6664b91dd272165997b6fd0161",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Jam (USA) (Rev 1) (Putative Proto)",
+          "hash": "51ee14347b3f3633299511fa5e637164",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Jam (USA, Europe)",
+          "hash": "3bb261c05bda5e82708af1c361797134",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024531",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "NBA Jam (Japan) (En)",
+          "hash": "d72f13bc94ad76c90deef86d5a138ff6",
+          "serial": "T-81033-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Jam (USA, Europe)",
+          "hash": "338b8ed45e02d96f1ed31eaab59eaf43",
+          "serial": "T-081326-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Jam (USA, Europe) (Rev 1)",
+          "hash": "234bf02f7f7b6fdad65890424d3a8a8f",
+          "serial": "T-081326-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

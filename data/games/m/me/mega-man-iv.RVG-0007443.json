@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007443",
+  "title": "Mega Man IV",
+  "year": 1993,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0007576",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Mega Man IV (Europe)",
+          "hash": "b1a4da0fc96be115b3d5303c9ca1447f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man IV (USA)",
+          "hash": "8a00f627b8902c92327435901c249e19",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

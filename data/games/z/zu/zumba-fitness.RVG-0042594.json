@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0042594",
+  "title": "Zumba Fitness",
+  "releases": [
+    {
+      "id": "RVR-0043258",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Zumba Fitness (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01159",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zumba Fitness (USA)",
+          "serial": "BLUS-30587",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

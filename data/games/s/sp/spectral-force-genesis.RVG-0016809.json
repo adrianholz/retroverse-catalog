@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0016809",
+  "title": "Spectral Force - Genesis",
+  "releases": [
+    {
+      "id": "RVR-0017059",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Spectral Force - Genesis (Europe)",
+          "serial": "YW4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spectral Force - Genesis (Japan)",
+          "serial": "YW4J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spectral Force - Genesis (Korea)",
+          "serial": "YW4K",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spectral Force - Genesis (USA)",
+          "serial": "YW4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

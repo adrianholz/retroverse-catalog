@@ -1,0 +1,54 @@
+{
+  "id": "RVG-0005850",
+  "title": "Zoop",
+  "year": 1995,
+  "developer": "Hookstone",
+  "releases": [
+    {
+      "id": "RVR-0005896",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Zoop (Europe)",
+          "hash": "45c4ea9f916ecb36b123f53f4bd7aa62",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zoop (USA)",
+          "hash": "0b7a524e5470eca3ed29b75e427a7cf4",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008258",
+      "system": "gb",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Zoop (Japan) (En)",
+          "hash": "0b10a49804c027c57201c61835acad77",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zoop (USA, Europe)",
+          "hash": "2387654e0e8e63bfc5f85d9bd7aa6ac3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023777",
+      "system": "gamegear",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Zoop (USA)",
+          "hash": "1516a213225c93bb6d411651ba5a5be1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018505",
+  "title": "Metroid Prime - Federation Force",
+  "releases": [
+    {
+      "id": "RVR-0018756",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Metroid Prime - Federation Force (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-BCAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid Prime - Federation Force (Japan)",
+          "serial": "CTR-P-BCAJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid Prime - Federation Force (USA) (En,Fr,Es)",
+          "serial": "CTR-P-BCAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

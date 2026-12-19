@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0001119",
+  "title": "Nintendo World Cup",
+  "year": 1990,
+  "developer": "Technos Japan Corp.",
+  "releases": [
+    {
+      "id": "RVR-0001119",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Nintendo World Cup (Europe)",
+          "hash": "e253a8046a93687a1737b0a92c09299e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nintendo World Cup (Europe) (Rev 1)",
+          "hash": "6507d8306564cfb52225d4c78373d3e8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nintendo World Cup (Europe) (Rev 2)",
+          "hash": "32e41cf67a9ca01cee0d3f0db5a0019e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nintendo World Cup (USA)",
+          "hash": "17528929488d6c00504b2975546f7ace",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nintendo World Cup (USA) (Rev 1)",
+          "hash": "06d7a26b26e340e13277adfe0d3bc6b4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

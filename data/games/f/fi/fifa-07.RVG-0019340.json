@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019340",
+  "title": "FIFA 07",
+  "releases": [
+    {
+      "id": "RVR-0019591",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "FIFA 07 (Europe)",
+          "serial": "DL-DOL-G4FP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 07 (France)",
+          "serial": "DL-DOL-G4FF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 07 (Germany)",
+          "serial": "DL-DOL-G4FD-NOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

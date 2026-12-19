@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0022406",
+  "title": "Color & Switch Test",
+  "releases": [
+    {
+      "id": "RVR-0022665",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Color & Switch Test (Brazil) (En) (Rev A)",
+          "hash": "424a541b04a8d41e66461ed66a6780f0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Color & Switch Test (Japan) (En) (Proto)",
+          "hash": "5142a872da047809a9e121563a7f7cbf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

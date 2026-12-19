@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011434",
+  "title": "Mortal Kombat - Deadly Alliance",
+  "year": 2002,
+  "developer": "Criterion Games",
+  "releases": [
+    {
+      "id": "RVR-0011673",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Mortal Kombat - Deadly Alliance (Europe) (En,Fr,De,Es,It)",
+          "hash": "8e066c35a484308421c3eebcc45ec329",
+          "serial": "AXDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat - Deadly Alliance (USA) (En,Fr,De,Es,It)",
+          "hash": "78e7ff46ee220f8b6cff4a73c0439eb4",
+          "serial": "AXDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

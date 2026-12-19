@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0050716",
+  "title": "Digital Monster Card Game - Ver. WonderSwan Color",
+  "developer": "Tom Create",
+  "releases": [
+    {
+      "id": "RVR-0051514",
+      "system": "wonderswancolor",
+      "versions": [
+        {
+          "name": "Digital Monster Card Game - Ver. WonderSwan Color (Japan)",
+          "hash": "52b643d1564b4e093e786e670aa30582",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Digital Monster Card Game - Ver. WonderSwan Color (Japan) (Rev 2)",
+          "hash": "c17c4de6648c776b246ae83991ac3978",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

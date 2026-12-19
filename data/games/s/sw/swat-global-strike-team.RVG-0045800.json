@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045800",
+  "title": "SWAT - Global Strike Team",
+  "releases": [
+    {
+      "id": "RVR-0046464",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "SWAT - Global Strike Team (Europe) (En,De)",
+          "serial": "VV-037",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SWAT - Global Strike Team (Europe) (En,Fr,Es)",
+          "serial": "VV-037",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SWAT - Global Strike Team (USA, Japan)",
+          "serial": "VV-037",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

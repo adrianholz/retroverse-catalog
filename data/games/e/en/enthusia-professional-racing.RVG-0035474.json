@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035474",
+  "title": "Enthusia - Professional Racing",
+  "releases": [
+    {
+      "id": "RVR-0036138",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Enthusia - Professional Racing (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53125",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Enthusia - Professional Racing (USA)",
+          "serial": "SLUS-20967",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Enthusia Professional Racing (Japan)",
+          "serial": "SLPM-65948, SLPM-66257",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Enthusia Professional Racing (Japan) (Taikenban)",
+          "serial": "SLPM-61110",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

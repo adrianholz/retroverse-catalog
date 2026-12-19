@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018340",
+  "title": "Kirby Battle Royale",
+  "releases": [
+    {
+      "id": "RVR-0018591",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Kirby Battle Royale (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CTR-P-AJ8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby Battle Royale (USA)",
+          "serial": "CTR-P-AJ8E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby Battle Royale (USA) (En,Ja,Fr,De,Es,It,Nl,Ko) (Rev 2)",
+          "serial": "AJ8E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

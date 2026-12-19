@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0014221",
+  "title": "Heroes of Mana",
+  "releases": [
+    {
+      "id": "RVR-0014471",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Heroes of Mana (Europe)",
+          "serial": "AHEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heroes of Mana (USA)",
+          "serial": "AHEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

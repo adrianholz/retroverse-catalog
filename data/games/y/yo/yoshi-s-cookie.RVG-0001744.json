@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0001744",
+  "title": "Yoshi's Cookie",
+  "year": 1993,
+  "developer": "Bullet Proof Software",
+  "releases": [
+    {
+      "id": "RVR-0001744",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Yoshi's Cookie (Europe)",
+          "hash": "653238f02c2b73e1a81357a94403e3d6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yoshi's Cookie (Europe) (Virtual Console)",
+          "hash": "783c075a88d99f52a1c44156564b35c7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yoshi's Cookie (USA)",
+          "hash": "ed3dc4465e4053bdfe42cc33e4e6a956",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yoshi's Cookie (USA) (Virtual Console)",
+          "hash": "29bff961fde22d3675694e0fd4811289",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0005855",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Yoshi's Cookie (Europe)",
+          "hash": "79b7787c762f65a959ec6f219eb623b5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yoshi's Cookie (USA)",
+          "hash": "b08d6dc455cbed53799c7495ea71b08c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

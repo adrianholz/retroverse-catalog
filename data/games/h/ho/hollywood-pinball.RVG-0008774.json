@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008774",
+  "title": "Hollywood Pinball",
+  "year": 1999,
+  "developer": "Tarantula Studios",
+  "releases": [
+    {
+      "id": "RVR-0008980",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Hollywood Pinball (Europe) (En,Fr,De,It) (GB Compatible)",
+          "hash": "9889afc5b4e72c9f96db8e6b4260f6b7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hollywood Pinball (Japan) (GB Compatible)",
+          "hash": "e2b6cfc93021d361ab1cac347499b493",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

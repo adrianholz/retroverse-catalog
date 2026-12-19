@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041009",
+  "title": "F.E.A.R. 3",
+  "releases": [
+    {
+      "id": "RVR-0041673",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "F.E.A.R. 3 (Europe) (En,Ja,Fr,De,Es,It,Pt,Ko,Pl,Ru)",
+          "serial": "BLES-00963",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F.E.A.R. 3 (Germany) (En,Ja,Fr,De,Es,It,Pt,Ko,Pl,Ru)",
+          "serial": "BLES-01193",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F.E.A.R. 3 (Japan)",
+          "serial": "BLJM-60349",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F.E.A.R. 3 (USA, Asia) (En,Ja,Fr,De,Es,It,Pt,Ko,Pl,Ru)",
+          "serial": "BLAS-50274, BLUS-30511",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

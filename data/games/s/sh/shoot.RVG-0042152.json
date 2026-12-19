@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042152",
+  "title": "The Shoot",
+  "releases": [
+    {
+      "id": "RVR-0042816",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Shoot, The (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-00463",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shoot, The (UK)",
+          "serial": "BCES-01058",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shoot, The (USA) (En,Fr,Es,Pt)",
+          "serial": "BCUS-98222",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

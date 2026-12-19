@@ -1,0 +1,65 @@
+{
+  "id": "RVG-0003387",
+  "title": "Donkey Kong",
+  "year": 1988,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0003391",
+      "system": "fds",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Donkey Kong (Japan) (Disk Writer)",
+          "hash": "d2f158ff4c710683d8efc7a4837c0599",
+          "serial": "DKD",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050543",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Donkey Kong (Europe)",
+          "hash": "8e96ef14ce9b5d84bcbc996b66d6d4c7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong (USA)",
+          "hash": "19f1ee292a23636bd57d408b62de79c7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053166",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Donkey Kong (USA)",
+          "hash": "8c61804e1ad57ef3d415d1ba11395507",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong (USA, Europe) (v1.1)",
+          "hash": "613a3e457758e274a0e0819ff6aa2d43",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053333",
+      "system": "intellivision",
+      "year": 2018,
+      "versions": [
+        {
+          "name": "Donkey Kong (USA, Europe)",
+          "hash": "a43d060b5e7c6155f7469bf3dd245de4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

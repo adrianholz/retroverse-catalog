@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006569",
+  "title": "Nuclear Strike 64",
+  "year": 1999,
+  "developer": "Pacific Coast Power & Light",
+  "releases": [
+    {
+      "id": "RVR-0006615",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Nuclear Strike 64 (Europe) (En,Fr)",
+          "hash": "710ba49ebd5c9a2b26653fae93bd667a",
+          "serial": "NCEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nuclear Strike 64 (Germany)",
+          "hash": "ca996f7a126da8104b806d4c7bfa20b8",
+          "serial": "NCED",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nuclear Strike 64 (USA)",
+          "hash": "ffc584040d0d052fbab4cb6c19245449",
+          "serial": "NCEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

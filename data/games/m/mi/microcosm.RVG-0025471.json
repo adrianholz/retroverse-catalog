@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025471",
+  "title": "Microcosm",
+  "releases": [
+    {
+      "id": "RVR-0026135",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Microcosm (Europe)",
+          "serial": "T-113015-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Microcosm (Japan)",
+          "serial": "T-60164",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Microcosm (USA)",
+          "serial": "T-113015, T-93325",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049112",
+  "title": "Brain Games",
+  "year": 1978,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0049807",
+      "system": "atari2600",
+      "year": 1978,
+      "versions": [
+        {
+          "name": "Brain Games (Europe)",
+          "hash": "f280976d69d6e27a48506bd6bad11dcd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brain Games (USA)",
+          "hash": "1cca2197d95c5a41f2add49a13738055",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

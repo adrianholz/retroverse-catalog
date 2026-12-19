@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008930",
+  "title": "Magical Drop",
+  "year": 2000,
+  "developer": "Virgin",
+  "releases": [
+    {
+      "id": "RVR-0009143",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Magical Drop (Europe) (En,Fr,De)",
+          "hash": "618946a1d8d7154c200fe278ef030140",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magical Drop (USA)",
+          "hash": "af157e560d1ff87970c1bd2ee90d0932",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

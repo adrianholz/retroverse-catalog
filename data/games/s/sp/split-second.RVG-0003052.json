@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003052",
+  "title": "Split Second",
+  "releases": [
+    {
+      "id": "RVR-0003052",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Split Second (World) (Aftermarket) (Unl)",
+          "hash": "8d2d0ab3c228c85b73bd9a7498836d72",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Split Second (World) (v1.1) (NESDev 2018) (Aftermarket) (Unl)",
+          "hash": "662ebe548d8221322a23fff6ea5b8f94",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

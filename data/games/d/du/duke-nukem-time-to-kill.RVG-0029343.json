@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0029343",
+  "title": "Duke Nukem - Time to Kill",
+  "releases": [
+    {
+      "id": "RVR-0030007",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Duke Nukem - Time to Kill (Europe)",
+          "serial": "SLES-01515",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Duke Nukem - Time to Kill (Europe) (Rerelease)",
+          "serial": "SLES-03517",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Duke Nukem - Time to Kill (France)",
+          "serial": "SLES-01619",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Duke Nukem - Time to Kill (France) (Rerelease)",
+          "serial": "SLES-03518",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Duke Nukem - Time to Kill (USA)",
+          "serial": "SLUS-00583, SLUS-00583GH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Duke Nukem - Time to Kill (USA) (Trade Demo)",
+          "serial": "SLUS-80583",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0000209",
+  "title": "Burai Fighter",
+  "year": 1990,
+  "developer": "Disco",
+  "releases": [
+    {
+      "id": "RVR-0000209",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Burai Fighter (Europe)",
+          "hash": "7a5576a49a351ed1e2f70a18401fc2c3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burai Fighter (Japan) (En)",
+          "hash": "33128b4b3d3f4e407d0ea0fe751c64c9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burai Fighter (USA)",
+          "hash": "958adbd66d632ebd7ca83a32d71a0fc6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0014541",
+  "title": "Jewel Quest - Solitaire Trio",
+  "releases": [
+    {
+      "id": "RVR-0014791",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Jewel Quest - Solitaire Trio (Europe)",
+          "serial": "CNAW",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jewel Quest - Solitaire Trio (Europe) (En,Fr,Nl)",
+          "serial": "CNAY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jewel Quest - Solitaire Trio (Europe) (Fr,Nl)",
+          "serial": "CNAX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jewel Quest - Solitaire Trio (USA) (En,Fr,Nl)",
+          "serial": "CNAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

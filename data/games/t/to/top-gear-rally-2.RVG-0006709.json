@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006709",
+  "title": "Top Gear Rally 2",
+  "year": 1999,
+  "developer": "Saffire",
+  "releases": [
+    {
+      "id": "RVR-0006756",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Top Gear Rally 2 (Europe)",
+          "hash": "44c4566572dc0662d4299ab5b19043ae",
+          "serial": "NL2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Gear Rally 2 (Japan)",
+          "hash": "b10d781ec625ca45713fd34e5096c24a",
+          "serial": "NL2J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Gear Rally 2 (USA)",
+          "hash": "1fa409fcac007ddeccc4cf439a0d8dae",
+          "serial": "NL2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

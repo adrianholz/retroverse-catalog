@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046372",
+  "title": "Borderlands",
+  "releases": [
+    {
+      "id": "RVR-0047036",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Borderlands (Germany) (En,Fr,De,Es,It)",
+          "serial": "TT-2023",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Borderlands (Japan) (En,Ja,Fr,De,Es,It)",
+          "serial": "TT-2150",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Borderlands (World) (En,Fr,De,Es,It)",
+          "serial": "TT-2023",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

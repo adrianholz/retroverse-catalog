@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0025294",
+  "title": "Tails and the Music Maker",
+  "releases": [
+    {
+      "id": "RVR-0025958",
+      "system": "pico",
+      "versions": [
+        {
+          "name": "Tails and the Music Maker (USA)",
+          "hash": "3ca902dbeb56a28362fbbfcdcec02d50",
+          "serial": "MK-49023-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tails and the Music Maker (United Kingdom)",
+          "hash": "a87f5cc9341c3e49e4e1f1fd31e95fde",
+          "serial": "MK-49023-05",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001248",
+  "title": "Rambo",
+  "year": 1987,
+  "developer": "Pack In Video",
+  "releases": [
+    {
+      "id": "RVR-0001248",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Rambo (Japan)",
+          "hash": "8d24bdc6450f67f56343fd2d5d680c4d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rambo (USA)",
+          "hash": "88201d840919eafc47e388740d664237",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rambo (USA) (Rev 1)",
+          "hash": "91f46e0f4f7590f22ee82755eb2d4023",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

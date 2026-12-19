@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049121",
+  "title": "Burning Desire",
+  "developer": "Playground",
+  "releases": [
+    {
+      "id": "RVR-0049817",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Burning Desire (Europe)",
+          "hash": "b42df8d92e3118dc594cecd575f515d7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burning Desire (USA)",
+          "hash": "19d6956ff17a959c48fcd8f4706a848d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

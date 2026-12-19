@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022484",
+  "title": "Great Soccer",
+  "year": 1985,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022744",
+      "system": "mastersystem",
+      "year": 1985,
+      "versions": [
+        {
+          "name": "Great Soccer (Europe)",
+          "hash": "5c9815b45b5cb3d9b3436c56c6fcadaf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Great Soccer (Japan) (En)",
+          "hash": "0ed883302e87ca46c1c1a55660e17900",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

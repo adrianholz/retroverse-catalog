@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040370",
+  "title": "Ys - The Ark of Napishtim",
+  "releases": [
+    {
+      "id": "RVR-0041034",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Ys - The Ark of Napishtim (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53079",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ys - The Ark of Napishtim (Japan)",
+          "serial": "SLPM-65830, SLPM-66326",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ys - The Ark of Napishtim (USA) (En,Ja)",
+          "serial": "SLUS-20980",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

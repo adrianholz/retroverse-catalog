@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001186",
+  "title": "Pinball Quest",
+  "year": 1989,
+  "developer": "Jaleco",
+  "releases": [
+    {
+      "id": "RVR-0001186",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Pinball Quest (Australia)",
+          "hash": "737be18046dd10dffe5b0e3aa7e32e0b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pinball Quest (Japan)",
+          "hash": "066127313b2cfdc761d19eb496d8a9b2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pinball Quest (USA)",
+          "hash": "131c36c33edac9248730dd8057e1c87d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

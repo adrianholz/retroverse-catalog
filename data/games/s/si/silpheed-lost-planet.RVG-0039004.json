@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039004",
+  "title": "Silpheed - The Lost Planet",
+  "releases": [
+    {
+      "id": "RVR-0039668",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Silpheed - The Lost Planet (Europe)",
+          "serial": "SLES-50193",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silpheed - The Lost Planet (Japan)",
+          "serial": "SLPM-62015, SLPM-62228",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silpheed - The Lost Planet (USA)",
+          "serial": "SLUS-20085A",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

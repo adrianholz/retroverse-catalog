@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020653",
+  "title": "DreamWorks Puss in Boots",
+  "releases": [
+    {
+      "id": "RVR-0020904",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "DreamWorks Puss in Boots (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-SSBP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Puss in Boots (USA) (En,Fr)",
+          "serial": "RVL-SSBE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

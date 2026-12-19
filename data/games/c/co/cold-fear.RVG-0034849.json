@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034849",
+  "title": "Cold Fear",
+  "releases": [
+    {
+      "id": "RVR-0035513",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Cold Fear (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53158",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cold Fear (USA) (En,Fr,Es)",
+          "serial": "SLUS-21047",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

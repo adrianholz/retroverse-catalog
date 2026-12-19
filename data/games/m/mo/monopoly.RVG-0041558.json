@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041558",
+  "title": "Monopoly",
+  "releases": [
+    {
+      "id": "RVR-0042222",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Monopoly (Europe) (En,Fr,De,Es,Nl)",
+          "serial": "BLES-00387",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monopoly (USA) (En,Fr)",
+          "serial": "BLUS-30213",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

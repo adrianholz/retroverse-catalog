@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029545",
+  "title": "Euro Demo 52",
+  "releases": [
+    {
+      "id": "RVR-0030209",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Euro Demo 52 (Europe)",
+          "serial": "SCED-01826",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 52 (France)",
+          "serial": "SCED-02656",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

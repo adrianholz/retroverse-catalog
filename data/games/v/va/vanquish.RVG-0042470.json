@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042470",
+  "title": "Vanquish",
+  "releases": [
+    {
+      "id": "RVR-0043134",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Vanquish (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLES-00927",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vanquish (Japan)",
+          "serial": "BLJM-60227",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vanquish (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLUS-30543",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

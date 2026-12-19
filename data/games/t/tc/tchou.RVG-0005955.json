@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0005955",
+  "title": "Tchou",
+  "releases": [
+    {
+      "id": "RVR-0006001",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Tchou (World) (NEO Compo 2012) (Aftermarket) (Unl)",
+          "hash": "dc785c9bf5fd8c696c77b888fcc5d499",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tchou (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "026b730e323b65a98fa032568ef9e2a1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

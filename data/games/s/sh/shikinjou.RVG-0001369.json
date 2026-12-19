@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0001369",
+  "title": "Shikinjou",
+  "year": 1991,
+  "developer": "Scap Trust",
+  "releases": [
+    {
+      "id": "RVR-0001369",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Shikinjou (Japan)",
+          "hash": "170d954e740d63b36c7fa3a5f720e954",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024777",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Shikinjou (Japan)",
+          "hash": "9aafd1b8a5eafa81a9d573cb80fb7500",
+          "serial": "T-15053-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

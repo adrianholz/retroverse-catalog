@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024056",
+  "title": "Panorama Cotton",
+  "year": 1994,
+  "developer": "Success",
+  "releases": [
+    {
+      "id": "RVR-0024618",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Panorama Cotton (Japan)",
+          "hash": "422a285546a9755df77da2840fb2c817",
+          "serial": "T-15103-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Panorama Cotton (USA) (Strictly Limited Games)",
+          "hash": "c35882e2b942535f73b594ee3dd68d4a",
+          "serial": "T-15XXX-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

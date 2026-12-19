@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0023444",
+  "title": "16t",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0023856",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "16t (Japan) (Game no Kanzume Otokuyou)",
+          "hash": "15361874deab5a8c3a7611a81f041131",
+          "serial": "00054503-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "16t (Japan) (Sega Game Toshokan)",
+          "hash": "325965a3a8c6a47ee8efd59e4abfc25f",
+          "serial": "00054503-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

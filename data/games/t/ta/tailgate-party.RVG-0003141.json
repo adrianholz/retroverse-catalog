@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003141",
+  "title": "Tailgate Party",
+  "releases": [
+    {
+      "id": "RVR-0003141",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Tailgate Party (World) (GTROM) (Aftermarket) (Unl)",
+          "hash": "69f6156e2cbfcc3d39e2ace0db2783f2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tailgate Party (World) (UNROM 512) (Aftermarket) (Unl)",
+          "hash": "51d72f71e1ce46b21a2af792f14c2b09",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

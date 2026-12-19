@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032267",
+  "title": "Ray Tracers",
+  "releases": [
+    {
+      "id": "RVR-0032931",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Ray Tracers (Europe)",
+          "serial": "SCES-00741",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ray Tracers (Japan)",
+          "serial": "SLPS-00098",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ray Tracers (USA)",
+          "serial": "SLUS-00534",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

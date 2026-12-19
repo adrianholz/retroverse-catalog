@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0006917",
+  "title": "Batman - Return of the Joker",
+  "year": 1992,
+  "developer": "Sunsoft",
+  "releases": [
+    {
+      "id": "RVR-0006975",
+      "system": "gb",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Batman - Return of the Joker (Japan) (En)",
+          "hash": "9550fadc917db38cacd0ecfb694f816c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman - Return of the Joker (USA, Europe)",
+          "hash": "97bc907deba1e7d7c9bc72fca0310822",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

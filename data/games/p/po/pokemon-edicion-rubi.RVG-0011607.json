@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011607",
+  "title": "Pokemon - Edicion Rubi",
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0011849",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Pokemon - Edicion Rubi (Spain)",
+          "hash": "e15eff9df4cdb078896e7ee894dc98f6",
+          "serial": "AXVS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - Edicion Rubi (Spain) (Rev 1)",
+          "hash": "61623a55ac0ff4cb97db7c9a78a477ad",
+          "serial": "AXVS",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

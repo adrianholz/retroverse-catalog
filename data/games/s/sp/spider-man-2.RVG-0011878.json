@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0011878",
+  "title": "Spider-Man 2",
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0012126",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Spider-Man 2 (Europe) (En,Fr,De,Es)",
+          "hash": "22695f0e188adebaa5f7b865c9719daa",
+          "serial": "BSPX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 2 (Italy)",
+          "hash": "ddd7ea535fbd95d05686186a4b15aef6",
+          "serial": "BSPI",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 2 (USA, Europe)",
+          "hash": "7914ea9bed5d6936cec9b1c240247bda",
+          "serial": "BSPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

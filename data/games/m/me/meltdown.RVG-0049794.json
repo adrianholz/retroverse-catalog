@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049794",
+  "title": "Meltdown",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050566",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Meltdown (Europe)",
+          "hash": "c80155d7eec9e3dcb79aa6b83c9ccd1e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Meltdown (USA)",
+          "hash": "bedc30ec43587e0c98fc38c39c1ef9d0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004066",
+  "title": "Earthworm Jim 2",
+  "year": 1995,
+  "developer": "Shiny Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0004089",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Earthworm Jim 2 (Europe)",
+          "hash": "f6fafefce47c28bb64e2abc6f5992f35",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Earthworm Jim 2 (USA)",
+          "hash": "c3ff5fd4e3f46653fec94ba60d70281d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Earthworm Jim 2 (World) (Evercade) (Fixed)",
+          "hash": "00bf280ac8550455d6c2cc411d40a754",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

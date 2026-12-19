@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0010161",
+  "title": "Xploder GB",
+  "releases": [
+    {
+      "id": "RVR-0010383",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Xploder GB (Europe) (v1.2.3E) (GB Compatible) (Unl)",
+          "hash": "5d4e5be715d0a30bf1f94bb116a34b84",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xploder GB (Germany) (v1.2.2G) (GB Compatible) (Unl)",
+          "hash": "ee55d33109a6cd761fb3b5f7bc21c6c0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

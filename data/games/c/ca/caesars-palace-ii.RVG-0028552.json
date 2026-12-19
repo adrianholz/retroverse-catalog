@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028552",
+  "title": "Caesars Palace II",
+  "releases": [
+    {
+      "id": "RVR-0029216",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Caesars Palace II (Europe)",
+          "serial": "SLES-01486",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Caesars Palace II (USA)",
+          "serial": "SLUS-00780",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

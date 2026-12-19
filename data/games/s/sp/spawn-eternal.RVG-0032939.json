@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032939",
+  "title": "Spawn - The Eternal",
+  "releases": [
+    {
+      "id": "RVR-0033603",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Spawn - The Eternal (Europe)",
+          "serial": "SCES-01056",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spawn - The Eternal (Japan)",
+          "serial": "SLPS-01400",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spawn - The Eternal (USA)",
+          "serial": "SCUS-94204",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

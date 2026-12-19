@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012634",
+  "title": "50 Classic Games",
+  "releases": [
+    {
+      "id": "RVR-0012884",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "50 Classic Games (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BB5P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "50 Classic Games (USA)",
+          "serial": "BPRE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "50 Classic Games (USA) (Rev 1)",
+          "serial": "BPRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007692",
+  "title": "Prophecy - The Viking Child",
+  "year": 1992,
+  "developer": "Imagitec Design",
+  "releases": [
+    {
+      "id": "RVR-0007851",
+      "system": "gb",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Prophecy - The Viking Child (Europe) (En,Fr,De,Es,It)",
+          "hash": "d7569c3faaa4a657385c119e6b4a48c6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prophecy - The Viking Child (USA)",
+          "hash": "afa16d0822254cf68df1e29556e6cbcc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

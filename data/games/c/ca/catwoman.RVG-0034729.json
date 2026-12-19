@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034729",
+  "title": "Catwoman",
+  "releases": [
+    {
+      "id": "RVR-0035393",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Catwoman (Europe) (En,Fr,De,Es,It,Nl,Da)",
+          "serial": "SLES-52567",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Catwoman (USA)",
+          "serial": "SLUS-20992",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

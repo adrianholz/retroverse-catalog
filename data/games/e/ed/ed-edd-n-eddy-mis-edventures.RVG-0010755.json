@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010755",
+  "title": "Ed, Edd n Eddy - The Mis-Edventures",
+  "year": 2005,
+  "developer": "Artificial Mind & Movement",
+  "releases": [
+    {
+      "id": "RVR-0010987",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Ed, Edd n Eddy - The Mis-Edventures (Europe) (En,Fr)",
+          "hash": "9ac5ddef9be27d933d366e224fba4163",
+          "serial": "BEDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ed, Edd n Eddy - The Mis-Edventures (USA) (En,Fr)",
+          "hash": "0886eee57b5f9e97d2981a00134fd641",
+          "serial": "BEDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

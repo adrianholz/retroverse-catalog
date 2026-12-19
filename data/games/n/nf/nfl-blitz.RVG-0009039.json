@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009039",
+  "title": "NFL Blitz",
+  "year": 1998,
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0009254",
+      "system": "gbc",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "NFL Blitz (USA, Europe) (GB Compatible)",
+          "hash": "2022ae2cb1bbd83edefa3a5bdf2a2b72",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NFL Blitz (USA, Europe) (Rev 1) (GB Compatible)",
+          "hash": "331cd9f6afa7eab03157a35897af846e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

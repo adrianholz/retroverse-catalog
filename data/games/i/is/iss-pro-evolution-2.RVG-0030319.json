@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0030319",
+  "title": "ISS Pro Evolution 2",
+  "releases": [
+    {
+      "id": "RVR-0030983",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "ISS Pro Evolution 2 (Europe) (En,Fr,De)",
+          "serial": "SLES-03321",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ISS Pro Evolution 2 (Europe) (Es,It)",
+          "serial": "SLES-03322",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

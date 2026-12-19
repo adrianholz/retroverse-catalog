@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0044166",
+  "title": "Ridge Racer",
+  "year": 2005,
+  "releases": [
+    {
+      "id": "RVR-0044830",
+      "system": "psp",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Ridge Racer (Asia) (En,Fr,De,Es,It)",
+          "serial": "UCAS-40015, UCAS-40093",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ridge Racer (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "UCES-00002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ridge Racer (Korea) (En,Fr,De,Es,It)",
+          "serial": "UCKS-45002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ridge Racer (USA) (En,Fr,De,Es,It)",
+          "serial": "ULUS-10001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

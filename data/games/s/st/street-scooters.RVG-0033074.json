@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033074",
+  "title": "Street Scooters",
+  "releases": [
+    {
+      "id": "RVR-0033738",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Street Scooters (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-02528",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Scooters (Japan)",
+          "serial": "SLPS-02186",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

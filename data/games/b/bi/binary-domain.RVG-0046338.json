@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0046338",
+  "title": "Binary Domain",
+  "releases": [
+    {
+      "id": "RVR-0047002",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Binary Domain (Europe, Asia) (En,Ja)",
+          "serial": "SE-2140",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Binary Domain (Germany) (En,De)",
+          "serial": "SE-2140",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Binary Domain (Italy) (En,It)",
+          "serial": "SE-2140",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Binary Domain (Spain) (En,Es)",
+          "serial": "SE-2140",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Binary Domain (USA) (En,Fr)",
+          "serial": "SE-2140",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

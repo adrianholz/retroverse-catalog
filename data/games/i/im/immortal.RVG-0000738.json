@@ -1,0 +1,54 @@
+{
+  "id": "RVG-0000738",
+  "title": "The Immortal",
+  "year": 1990,
+  "developer": "Sandcastle",
+  "releases": [
+    {
+      "id": "RVR-0000738",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Immortal, The (USA)",
+          "hash": "4c08787cbfcd8341d1d78d150b8a03d1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Immortal, The (USA) (Sample)",
+          "hash": "915f9cea3ae3efc1bbcce8b67109cfe8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Immortal, The (World) (QUByte Classics)",
+          "hash": "9c8e5b27108438d3228d5709d62ed03e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024322",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Immortal, The (USA, Europe)",
+          "hash": "469c2c852005972bbcd2b51fdf9d1220",
+          "serial": "T-50186-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Immortal, The (World) (Evercade)",
+          "hash": "351092ca25980929bc1bb6182bad46d7",
+          "serial": "T-50186-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Immortal, The (World) (QUByte Classics)",
+          "hash": "453eaea93e02380bd28da2ac57cdf737",
+          "serial": "T-50186-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

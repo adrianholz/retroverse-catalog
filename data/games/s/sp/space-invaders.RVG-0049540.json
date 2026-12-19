@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0049540",
+  "title": "Space Invaders",
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0050246",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Space Invaders (Europe)",
+          "hash": "8747ba79cd39fa83a529bb26010db21b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Invaders (Europe) (Alt)",
+          "hash": "7cc77f6745e1f2b20df4a4327d350545",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Invaders (USA)",
+          "hash": "72ffbef6504b75e69ee1045af9075f66",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

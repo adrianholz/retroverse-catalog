@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0000308",
+  "title": "CrossFire",
+  "year": 1990,
+  "developer": "Kyugo Boueki",
+  "releases": [
+    {
+      "id": "RVR-0000308",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "CrossFire (Japan) (En)",
+          "hash": "e7e9a927fcf8c51ee3bafb04d0ffba1f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "CrossFire (USA) (Proto)",
+          "hash": "841922d5339428b3e87cd6c6dfe68e2c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024073",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "CrossFire (USA)",
+          "hash": "8072f5025e9f874c0ccf0341c2081c74",
+          "serial": "T-29016-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "CrossFire (USA) (Sample)",
+          "hash": "d3cc36984a31ed76c0d54df348677c47",
+          "serial": "T-29023-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

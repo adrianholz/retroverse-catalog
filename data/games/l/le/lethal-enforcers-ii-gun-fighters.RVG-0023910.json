@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023910",
+  "title": "Lethal Enforcers II - Gun Fighters",
+  "year": 1994,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0024426",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Lethal Enforcers II - Gun Fighters (Europe)",
+          "hash": "dcc6c7a80292cfb2ac6700d9f750f77f",
+          "serial": "T-95136-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lethal Enforcers II - Gun Fighters (USA)",
+          "hash": "6847fb802bd0cb9500af865a493896df",
+          "serial": "T-95136-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

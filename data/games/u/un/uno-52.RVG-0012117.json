@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012117",
+  "title": "Uno 52",
+  "year": 2006,
+  "developer": "Black Lantern Studios",
+  "releases": [
+    {
+      "id": "RVR-0012367",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Uno 52 (Europe) (En,Fr,De,Es,It)",
+          "hash": "df60ea476f585692bfb05d77ea833342",
+          "serial": "BU5P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Uno 52 (USA)",
+          "hash": "de44e3ae64659aba9824d0047c381981",
+          "serial": "BU5E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

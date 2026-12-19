@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011357",
+  "title": "Megaman Zero 4",
+  "year": 2005,
+  "developer": "Inti Creates",
+  "releases": [
+    {
+      "id": "RVR-0011596",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Megaman Zero 4 (Europe)",
+          "hash": "d3a76f1c92e3044b1a21f1aae84d21ab",
+          "serial": "B4ZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Megaman Zero 4 (Europe) (Virtual Console)",
+          "hash": "0d221d3ad421c62da3fe6af1ecd67381",
+          "serial": "B4ZP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

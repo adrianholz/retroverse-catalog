@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007949",
+  "title": "Torpedo Range",
+  "year": 1991,
+  "developer": "SETA Corporation",
+  "releases": [
+    {
+      "id": "RVR-0008130",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Torpedo Range (Japan) (En)",
+          "hash": "cc0cc9f187765dbf3054585d5b33a6ec",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Torpedo Range (USA)",
+          "hash": "2b42e312afbee6599ce413a8784e4e68",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

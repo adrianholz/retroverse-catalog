@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037192",
+  "title": "Maximo",
+  "releases": [
+    {
+      "id": "RVR-0037856",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Maximo (Japan)",
+          "serial": "SLPM-62127, SLPM-74004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Maximo (Japan) (Taikenban)",
+          "serial": "SLPM-60165",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Maximo (Korea)",
+          "serial": "SLPM-64504",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

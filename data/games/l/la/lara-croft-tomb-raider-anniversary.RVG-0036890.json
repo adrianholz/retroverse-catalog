@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036890",
+  "title": "Lara Croft Tomb Raider - Anniversary",
+  "releases": [
+    {
+      "id": "RVR-0037554",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Lara Croft Tomb Raider - Anniversary (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-54674",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lara Croft Tomb Raider - Anniversary (Japan)",
+          "serial": "SLPS-25856",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lara Croft Tomb Raider - Anniversary (USA)",
+          "serial": "SLUS-21555",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

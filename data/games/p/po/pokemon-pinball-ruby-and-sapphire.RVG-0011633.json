@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0011633",
+  "title": "Pokemon Pinball - Ruby & Sapphire",
+  "year": 2003,
+  "developer": "Jupiter",
+  "releases": [
+    {
+      "id": "RVR-0011875",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Pokemon Pinball - Ruby & Sapphire (Europe) (En,Fr,De,Es,It)",
+          "hash": "98b421421f79e774231b65df7b1b3c47",
+          "serial": "BPPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Pinball - Ruby & Sapphire (Japan)",
+          "hash": "3cebd1599fbc2cbea21bc940445e8f2c",
+          "serial": "BPPJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Pinball - Ruby & Sapphire (Japan) (Rev 1)",
+          "hash": "be2ca0c6f898c5c453924d69732aabbb",
+          "serial": "BPPJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Pinball - Ruby & Sapphire (USA)",
+          "hash": "ba6d0fbff297b8937d3c8e7f2c25fa0f",
+          "serial": "BPPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

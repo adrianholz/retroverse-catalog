@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0005210",
+  "title": "Space Funky B.O.B.",
+  "year": 1993,
+  "developer": "Gray Matter",
+  "releases": [
+    {
+      "id": "RVR-0005248",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Space Funky B.O.B. (Japan)",
+          "hash": "8238a753738724820ba52db3a56b7183",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024829",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Space Funky B.O.B. (Japan)",
+          "hash": "26b5f14afbacb91fec2c461298ad2e86",
+          "serial": "T-106193-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

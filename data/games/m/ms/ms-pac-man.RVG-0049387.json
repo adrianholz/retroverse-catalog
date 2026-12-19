@@ -1,0 +1,50 @@
+{
+  "id": "RVG-0049387",
+  "title": "Ms. Pac-Man",
+  "developer": "General Computer Corporation",
+  "releases": [
+    {
+      "id": "RVR-0050091",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Ms. Pac-Man (Europe)",
+          "hash": "d4942f4b55313ff269488527d84ce35c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ms. Pac-Man (USA)",
+          "hash": "87e79cd41ce136fd4f72cc6e2c161bee",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050484",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Ms. Pac-Man (USA)",
+          "hash": "ef9a920ffdf592546499738ee911fc1e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050570",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Ms. Pac-Man (Europe)",
+          "hash": "56469e8c5ff8983c6cb8dadc64eb0363",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ms. Pac-Man (USA)",
+          "hash": "fc0ea52a9fac557251b65ee680d951e5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

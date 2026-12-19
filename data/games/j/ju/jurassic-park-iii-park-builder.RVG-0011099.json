@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0011099",
+  "title": "Jurassic Park III - Park Builder",
+  "year": 2001,
+  "releases": [
+    {
+      "id": "RVR-0011336",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Jurassic Park III - Park Builder (Europe) (En,Fr,De,Es,It)",
+          "hash": "f8a7b028f2edcfbb565ef88bb321c665",
+          "serial": "AJ3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park III - Park Builder (USA)",
+          "hash": "72018660652b494d553d41d5b1767f7e",
+          "serial": "AJ3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

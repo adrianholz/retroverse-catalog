@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0024391",
+  "title": "Virtua Racing",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0025022",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Virtua Racing (Europe)",
+          "hash": "f77b8ea51b161c0e2fa9a9caef3ea491",
+          "serial": "MK-1229-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Racing (Japan) (En)",
+          "hash": "ca12f83dbeb44a134062a1f444e4a90a",
+          "serial": "G-7001-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Racing (USA)",
+          "hash": "3d4e16e2743d453f206b1c305b12cd27",
+          "serial": "MK-1229-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

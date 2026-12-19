@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025348",
+  "title": "The Adventures of Batman and Robin",
+  "releases": [
+    {
+      "id": "RVR-0026012",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Adventures of Batman and Robin, The (Europe)",
+          "serial": "4432-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Adventures of Batman and Robin, The (USA)",
+          "serial": "4432",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

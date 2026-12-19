@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0031344",
+  "title": "NBA Live 2003",
+  "releases": [
+    {
+      "id": "RVR-0032008",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NBA Live 2003 (Europe)",
+          "serial": "SLES-03982",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 2003 (France)",
+          "serial": "SLES-03969",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 2003 (Germany)",
+          "serial": "SLES-03968",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 2003 (Italy)",
+          "serial": "SLES-03970",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 2003 (Spain)",
+          "serial": "SLES-03971",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 2003 (USA)",
+          "serial": "SLUS-01483",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

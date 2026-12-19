@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0021759",
+  "title": "Scarface - The World Is Yours",
+  "releases": [
+    {
+      "id": "RVR-0022010",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Scarface - The World Is Yours (Australia)",
+          "serial": "RVL-RSCU-AUS-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scarface - The World Is Yours (Europe) (En,Fr,Es,It)",
+          "serial": "RVL-RSCP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scarface - The World Is Yours (Germany)",
+          "serial": "RVL-RSCD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scarface - The World Is Yours (USA)",
+          "serial": "RVL-RSCE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

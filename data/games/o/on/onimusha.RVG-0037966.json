@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037966",
+  "title": "Onimusha",
+  "releases": [
+    {
+      "id": "RVR-0038630",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Onimusha (Japan)",
+          "serial": "SLPM-65010, SLPM-66501",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Onimusha (Japan) (Taikenban)",
+          "serial": "SLPM-61001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

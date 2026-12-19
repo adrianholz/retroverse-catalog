@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041370",
+  "title": "LEGO Batman 2 - DC Super Heroes",
+  "releases": [
+    {
+      "id": "RVR-0042034",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "LEGO Batman 2 - DC Super Heroes (Europe, Australia) (En,Fr,De,Es,It,Nl,Da,Pl,Ru)",
+          "serial": "BLES-01613",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Batman 2 - DC Super Heroes (USA) (En,Fr,Es,Pt,Ru)",
+          "serial": "BLUS-30837, BLUS-30837GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

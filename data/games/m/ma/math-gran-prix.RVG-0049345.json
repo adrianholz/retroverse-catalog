@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049345",
+  "title": "Math Gran Prix",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050048",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Math Gran Prix (Europe)",
+          "hash": "45beef9da1a7e45f37f3f445f769a0b3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Math Gran Prix (USA)",
+          "hash": "470878b9917ea0348d64b5750af149aa",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

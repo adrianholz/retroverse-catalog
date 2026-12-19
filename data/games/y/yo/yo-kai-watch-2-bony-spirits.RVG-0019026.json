@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019026",
+  "title": "Yo-Kai Watch 2 - Bony Spirits",
+  "releases": [
+    {
+      "id": "RVR-0019277",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Yo-Kai Watch 2 - Bony Spirits (Australia)",
+          "serial": "CTR-P-BYGZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yo-Kai Watch 2 - Bony Spirits (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CTR-P-BYGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yo-Kai Watch 2 - Bony Spirits (USA)",
+          "serial": "CTR-P-BYGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

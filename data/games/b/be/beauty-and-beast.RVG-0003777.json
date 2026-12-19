@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003777",
+  "title": "Beauty and the Beast",
+  "year": 1994,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0003794",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Beauty and the Beast (Europe)",
+          "hash": "bb020351b395958c60aaac53ca0233e7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beauty and the Beast (USA)",
+          "hash": "509ab1888290b42dde397c02e4371576",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

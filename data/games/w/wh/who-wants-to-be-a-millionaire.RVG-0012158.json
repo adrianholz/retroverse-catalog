@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012158",
+  "title": "Who Wants to Be a Millionaire",
+  "year": 2002,
+  "developer": "Hothouse Creations",
+  "releases": [
+    {
+      "id": "RVR-0012408",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Who Wants to Be a Millionaire (Australia)",
+          "hash": "164aed5ee87071fd14e908bf65f7a6e3",
+          "serial": "A55U",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Who Wants to Be a Millionaire (Europe)",
+          "hash": "204f81fba1f395db9e7966039ef48840",
+          "serial": "A55P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

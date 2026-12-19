@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0044010",
+  "title": "Patapon",
+  "year": 2008,
+  "releases": [
+    {
+      "id": "RVR-0044674",
+      "system": "psp",
+      "year": 2008,
+      "versions": [
+        {
+          "name": "Patapon (Europe) (En,Fr,De,Es,It)",
+          "serial": "UCES-00995",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Patapon (Japan)",
+          "serial": "UCJS-10077, UCJS-18027, UCJS-18042",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Patapon (Korea)",
+          "serial": "UCKS-45099",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Patapon (USA)",
+          "serial": "UCUS-98711",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

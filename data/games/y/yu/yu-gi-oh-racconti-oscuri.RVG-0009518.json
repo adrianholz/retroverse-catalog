@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0009518",
+  "title": "Yu-Gi-Oh! - Racconti Oscuri",
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0009740",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Yu-Gi-Oh! - Racconti Oscuri (Italy)",
+          "hash": "dd34a89c4839949f4a983786ec63a993",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yu-Gi-Oh! - Racconti Oscuri (World) (It) (Early Days Collection)",
+          "hash": "5502be61fa069a471986660038855a49",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

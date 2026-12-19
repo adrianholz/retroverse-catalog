@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027311",
+  "title": "Heavy Metal - Geomatrix",
+  "releases": [
+    {
+      "id": "RVR-0027975",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Heavy Metal - Geomatrix (Europe) (En,Fr,De,Es)",
+          "serial": "T-46602D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heavy Metal - Geomatrix (Japan)",
+          "serial": "T-1246M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heavy Metal - Geomatrix (USA)",
+          "serial": "T-1223N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

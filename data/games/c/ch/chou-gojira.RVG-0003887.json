@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003887",
+  "title": "Chou Gojira",
+  "year": 1993,
+  "developer": "Advance Communication Company",
+  "releases": [
+    {
+      "id": "RVR-0003908",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Chou Gojira (Japan)",
+          "hash": "c2b4b00b0999cc80e9ad5401792af1bd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chou Gojira (Japan) (Rev 1)",
+          "hash": "8947be18e35210e60e8c24d6fc7666aa",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

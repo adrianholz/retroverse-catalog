@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011658",
+  "title": "Premier Manager 2003-04",
+  "year": 2003,
+  "developer": "Tuna Technologies",
+  "releases": [
+    {
+      "id": "RVR-0011900",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Premier Manager 2003-04 (Europe) (En,Fr,De,It)",
+          "hash": "563f3b87205c05e7167de68a99a80c4d",
+          "serial": "BPMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Premier Manager 2003-04 (Europe) (En,Fr,De,It) (Rev 1)",
+          "hash": "479cb924baec02b8cb63a3f4838cdf17",
+          "serial": "BPMP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

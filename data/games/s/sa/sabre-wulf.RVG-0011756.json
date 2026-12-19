@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011756",
+  "title": "Sabre Wulf",
+  "year": 2004,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0012000",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Sabre Wulf (Europe) (En,Fr,De)",
+          "hash": "6714ce5d3c2f6988776ec92e36b9ddda",
+          "serial": "AWUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sabre Wulf (USA)",
+          "hash": "b4b8e9fbb47a947850f127465c8bee40",
+          "serial": "AWUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

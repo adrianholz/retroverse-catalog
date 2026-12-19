@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0037693",
+  "title": "Nickelodeon Tak 2 - The Staff of Dreams",
+  "releases": [
+    {
+      "id": "RVR-0038357",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Nickelodeon Tak 2 - The Staff of Dreams (Europe) (En,Es,It)",
+          "serial": "SLES-53036",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Tak 2 - The Staff of Dreams (Europe) (Fr,De)",
+          "serial": "SLES-53129",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Tak 2 - The Staff of Dreams (Korea)",
+          "serial": "SLKA-25272",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Tak 2 - The Staff of Dreams (USA)",
+          "serial": "SLUS-20952",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

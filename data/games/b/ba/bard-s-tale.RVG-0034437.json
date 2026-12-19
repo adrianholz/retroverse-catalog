@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0034437",
+  "title": "The Bard's Tale",
+  "releases": [
+    {
+      "id": "RVR-0035101",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Bard's Tale, The (Australia)",
+          "serial": "SLES-52894/ANZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bard's Tale, The (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-53154",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bard's Tale, The (Korea)",
+          "serial": "SLKA-25246",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bard's Tale, The (USA)",
+          "serial": "SLUS-20803",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

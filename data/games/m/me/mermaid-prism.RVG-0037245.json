@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037245",
+  "title": "Mermaid Prism",
+  "releases": [
+    {
+      "id": "RVR-0037909",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Mermaid Prism (Japan)",
+          "serial": "SLPS-25696",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mermaid Prism (Japan) (Shokai Gentei Mermaid Box)",
+          "serial": "SLPS-25684",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

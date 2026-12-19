@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000214",
+  "title": "Cadillac",
+  "year": 1990,
+  "developer": "HectorSoft",
+  "releases": [
+    {
+      "id": "RVR-0000214",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Cadillac (Japan)",
+          "hash": "597e3c69636bc3e698b9135146336d75",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cadillac (Japan) (Sample)",
+          "hash": "e14da686eccbed6a6110c8584b4200fc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

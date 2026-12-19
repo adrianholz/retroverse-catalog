@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037706",
+  "title": "Nightshade",
+  "releases": [
+    {
+      "id": "RVR-0038370",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Nightshade (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52238",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nightshade (USA)",
+          "serial": "SLUS-20810",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

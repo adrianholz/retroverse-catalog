@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042050",
+  "title": "Sacred 2 - Fallen Angel",
+  "releases": [
+    {
+      "id": "RVR-0042714",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Sacred 2 - Fallen Angel (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00410",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sacred 2 - Fallen Angel (Japan)",
+          "serial": "BLJS-10071, BLJS-50016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sacred 2 - Fallen Angel (Poland)",
+          "serial": "BLES-00533",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sacred 2 - Fallen Angel (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30312",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

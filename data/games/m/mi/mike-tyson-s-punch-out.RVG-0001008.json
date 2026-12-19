@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0001008",
+  "title": "Mike Tyson's Punch-Out!!",
+  "releases": [
+    {
+      "id": "RVR-0001008",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Mike Tyson's Punch-Out!! (Europe)",
+          "hash": "bce8e3f4878beaf1315330696c1df808",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mike Tyson's Punch-Out!! (Europe) (Rev 1)",
+          "hash": "674d1f31be809615d4f352cb8c5f606b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mike Tyson's Punch-Out!! (Japan, USA) (En)",
+          "hash": "1ddde6a84e43ad524a3f81fbfe22f9fc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mike Tyson's Punch-Out!! (Japan, USA) (En) (Rev 1)",
+          "hash": "5bc7fac06e58fda15fd981fd03572c34",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

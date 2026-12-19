@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0032272",
+  "title": "Rayman",
+  "releases": [
+    {
+      "id": "RVR-0032936",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Rayman (Europe) (En,Fr,De)",
+          "serial": "SLES-00049",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman (Europe) (En,Fr,De) (EDC)",
+          "serial": "SLES-00049",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman (Japan)",
+          "serial": "SLPS-00026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman (USA)",
+          "serial": "SLUS-00005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman (USA) (Playable Game Preview)",
+          "serial": "SLUS-90001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

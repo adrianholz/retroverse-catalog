@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010407",
+  "title": "Battle Network - Rockman EXE",
+  "year": 2001,
+  "developer": "Capcom Production Studio 2",
+  "releases": [
+    {
+      "id": "RVR-0010630",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Battle Network - Rockman EXE (Japan)",
+          "hash": "1e35207a805af5bafde2361df6721c60",
+          "serial": "AREJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battle Network - Rockman EXE (Japan) (Virtual Console)",
+          "hash": "2c473ca8fb6b7a76777029d1eee066fc",
+          "serial": "AREJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

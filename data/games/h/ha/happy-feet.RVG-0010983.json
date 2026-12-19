@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0010983",
+  "title": "Happy Feet",
+  "year": 2006,
+  "developer": "Artificial Mind & Movement",
+  "releases": [
+    {
+      "id": "RVR-0011217",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Happy Feet (Europe) (En,Fr,De,Es,It)",
+          "hash": "fe73df04a447bcb43c10a03b275a8426",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Happy Feet (USA) (En,Fr)",
+          "hash": "2940087ab5440fe73b01fb67b2c1b708",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

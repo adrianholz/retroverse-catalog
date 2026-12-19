@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013078",
+  "title": "Brothers in Arms DS",
+  "releases": [
+    {
+      "id": "RVR-0013328",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Brothers in Arms DS (Europe) (En,Fr,De,Es,It)",
+          "serial": "AI8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brothers in Arms DS (USA) (En,Fr,Es)",
+          "serial": "AI8E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

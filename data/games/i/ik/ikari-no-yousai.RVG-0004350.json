@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0004350",
+  "title": "Ikari no Yousai",
+  "year": 1991,
+  "developer": "Jaleco",
+  "releases": [
+    {
+      "id": "RVR-0004378",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Ikari no Yousai (Japan)",
+          "hash": "da2511a4e81f4f889d85606fd9853ddb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ikari no Yousai (Japan) (1-10)",
+          "hash": "e0065716ea671d761d4ed46be0f9c9aa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ikari no Yousai (Japan) (7-12)",
+          "hash": "6244522a54e138807400fdc276712ea6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ikari no Yousai (Japan) (7-5)",
+          "hash": "9d32651f297c10c2edb351857bbd65c3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007376",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Ikari no Yousai (Japan)",
+          "hash": "ac04d143de6734e181a223d05178bde8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

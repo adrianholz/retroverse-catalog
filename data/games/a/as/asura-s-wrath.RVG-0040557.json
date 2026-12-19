@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040557",
+  "title": "Asura's Wrath",
+  "releases": [
+    {
+      "id": "RVR-0041221",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Asura's Wrath (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLES-01227",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asura's Wrath (Japan) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLJM-60409",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asura's Wrath (USA, Korea) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLKS-20341, BLUS-30721",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

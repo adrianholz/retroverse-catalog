@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0046544",
+  "title": "Dead Rising",
+  "releases": [
+    {
+      "id": "RVR-0047208",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Dead Rising (Europe) (En,Fr,De,Es,It)",
+          "serial": "CC-2002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Rising (Japan) (En,Ja,Fr,De,Es,It)",
+          "serial": "CC-2002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Rising (Korea) (En,Ja,Fr,De,Es,It)",
+          "serial": "CC-2002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Rising (USA)",
+          "serial": "CC-2002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Rising (USA) (Rev 1)",
+          "serial": "CC-2002",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

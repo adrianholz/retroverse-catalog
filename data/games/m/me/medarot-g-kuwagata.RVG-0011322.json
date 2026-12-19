@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011322",
+  "title": "Medarot G - Kuwagata",
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0011561",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Medarot G - Kuwagata (Japan)",
+          "hash": "1e68810a62d6db776b3e602e39601b70",
+          "serial": "AGIJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medarot G - Kuwagata (Japan) (Virtual Console)",
+          "hash": "a32b069277e1752cda224153fde5a24a",
+          "serial": "AGIJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

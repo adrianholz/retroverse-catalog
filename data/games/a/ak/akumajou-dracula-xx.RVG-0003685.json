@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003685",
+  "title": "Akumajou Dracula XX",
+  "year": 1995,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0003698",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Akumajou Dracula XX (Japan)",
+          "hash": "8633f40194d4ef61458ab8c24c14dbb5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Akumajou Dracula XX (Japan) (Castlevania Advance Collection)",
+          "hash": "6f2bcf23475bb7b169cc29d56ce4d185",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

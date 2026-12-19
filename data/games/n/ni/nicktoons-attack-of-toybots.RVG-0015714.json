@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0015714",
+  "title": "Nicktoons - Attack of the Toybots",
+  "releases": [
+    {
+      "id": "RVR-0015964",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Nicktoons - Attack of the Toybots (Europe) (En,Fr)",
+          "serial": "YAYX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nicktoons - Attack of the Toybots (Europe) (Es,It)",
+          "serial": "YAYY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nicktoons - Attack of the Toybots (USA)",
+          "serial": "YAYE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nicktoons - Attack of the Toybots (United Kingdom)",
+          "serial": "YAYP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016980",
+  "title": "Sushi Academy",
+  "releases": [
+    {
+      "id": "RVR-0017230",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Sushi Academy (Europe) (En,Fr,De,Es,It)",
+          "serial": "CSDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sushi Academy (USA) (En,Fr,Es)",
+          "serial": "CSDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

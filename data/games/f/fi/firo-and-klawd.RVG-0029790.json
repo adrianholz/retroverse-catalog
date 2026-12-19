@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0029790",
+  "title": "Firo & Klawd",
+  "releases": [
+    {
+      "id": "RVR-0030454",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Firo & Klawd (Europe)",
+          "serial": "SLES-00094",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Firo & Klawd (France)",
+          "serial": "SLES-00252",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Firo & Klawd (Germany)",
+          "serial": "SLES-00253",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Firo & Klawd (Japan)",
+          "serial": "SLPS-00803",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Firo & Klawd (Spain)",
+          "serial": "SLES-00254",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

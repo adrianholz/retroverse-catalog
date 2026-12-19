@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0049115",
+  "title": "Bridge",
+  "developer": "Activision",
+  "releases": [
+    {
+      "id": "RVR-0049810",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Bridge (Europe)",
+          "hash": "f8b2a6a4d73ebff10d805a9b59041986",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bridge (USA)",
+          "hash": "cfd6a8b23d12b0462baf6a05ef347cd8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bridge (USA) (v1.1)",
+          "hash": "413c925c5fdcea62842a63a4c671a5f2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

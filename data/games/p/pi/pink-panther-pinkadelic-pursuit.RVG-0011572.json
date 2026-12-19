@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011572",
+  "title": "Pink Panther - Pinkadelic Pursuit",
+  "year": 2002,
+  "developer": "SuperEmpire Interactive",
+  "releases": [
+    {
+      "id": "RVR-0011812",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Pink Panther - Pinkadelic Pursuit (Europe) (En,Fr,De,Es,It)",
+          "hash": "9bf9cd93bf32f6f6661b266e8adf9f2e",
+          "serial": "AP7P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pink Panther - Pinkadelic Pursuit (USA)",
+          "hash": "ba7746952e87a2c85927fa691e7230dd",
+          "serial": "APEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

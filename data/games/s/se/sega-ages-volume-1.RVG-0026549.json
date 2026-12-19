@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0026549",
+  "title": "Sega Ages Volume 1",
+  "releases": [
+    {
+      "id": "RVR-0027213",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Sega Ages Volume 1 (Europe)",
+          "serial": "MK81604-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Ages Volume 1 (USA)",
+          "serial": "T-12707H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

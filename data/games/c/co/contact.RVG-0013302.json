@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013302",
+  "title": "Contact",
+  "releases": [
+    {
+      "id": "RVR-0013552",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Contact (Europe) (En,Fr,De,Es,It)",
+          "serial": "ACOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Contact (Japan)",
+          "serial": "ACOJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Contact (USA)",
+          "serial": "ACOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

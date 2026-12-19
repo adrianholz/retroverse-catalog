@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037793",
+  "title": "Official PlayStation 2 Magazine Demo 31",
+  "releases": [
+    {
+      "id": "RVR-0038457",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Official PlayStation 2 Magazine Demo 31 (Europe) (En,Fr,De,Es,It) (SCED-51556)",
+          "serial": "SCED-51556",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official PlayStation 2 Magazine Demo 31 (Europe, Australia) (En,Fr,De,Es,It) (SCED-51529)",
+          "serial": "SCED-51529",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official PlayStation 2 Magazine Demo 31 (Germany) (En,De)",
+          "serial": "SCED-51566",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

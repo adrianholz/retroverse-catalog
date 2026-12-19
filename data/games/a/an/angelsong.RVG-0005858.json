@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0005858",
+  "title": "Angelsong",
+  "releases": [
+    {
+      "id": "RVR-0005904",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Angelsong (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "853643c5ae2cf38e9cfa474c1ca2c7f4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Angelsong (World) (v1.2) (SNESDEV 2025) (Aftermarket) (Unl)",
+          "hash": "12483927d4f0cde3fa666738b879124f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Angelsong (World) (v1.4) (Aftermarket) (Unl)",
+          "hash": "15b748081bd08161ee25150bdba3d03d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

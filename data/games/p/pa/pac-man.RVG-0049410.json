@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049410",
+  "title": "Pac-Man",
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0050114",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Pac-Man (Europe)",
+          "hash": "fc2233fc116faef0d3c31541717ca2db",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man (USA)",
+          "hash": "6e372f076fb9586aff416144f5cfe1cb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

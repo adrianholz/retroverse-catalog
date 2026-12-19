@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0000968",
+  "title": "McDonaldland",
+  "developer": "Virgin Games",
+  "releases": [
+    {
+      "id": "RVR-0000968",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "McDonaldland (Europe)",
+          "hash": "57b097da6dbd5e0dc8e7a1725025f120",
+          "source": "libretro-database"
+        },
+        {
+          "name": "McDonaldland (France)",
+          "hash": "4e37aa2534542644a67a9002188ae3d6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033816",
+  "title": "WCW Nitro",
+  "releases": [
+    {
+      "id": "RVR-0034480",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "WCW Nitro (Europe)",
+          "serial": "SLES-01137",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WCW Nitro (USA)",
+          "serial": "SLUS-00397",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

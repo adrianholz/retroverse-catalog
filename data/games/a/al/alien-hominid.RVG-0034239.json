@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034239",
+  "title": "Alien Hominid",
+  "releases": [
+    {
+      "id": "RVR-0034903",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Alien Hominid (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-53139",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien Hominid (USA)",
+          "serial": "SLUS-21090",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

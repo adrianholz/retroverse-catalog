@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0023899",
+  "title": "Landstalker",
+  "year": 1993,
+  "developer": "Climax Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0024411",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Landstalker (USA)",
+          "hash": "04ae2b65f3a11a7504339e60735beed8",
+          "serial": "MK-1353-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Landstalker (USA) (Mega Drive Mini, Genesis Mini)",
+          "hash": "dbaa50ee8b061b573c33337e18329ecd",
+          "serial": "MK-1353-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Landstalker (USA) (Sega Channel)",
+          "hash": "ff2dec1b3e41e5012a2fbe0cf0eaa9e0",
+          "serial": "MK-1353-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

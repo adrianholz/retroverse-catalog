@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019089",
+  "title": "1080 Avalanche",
+  "releases": [
+    {
+      "id": "RVR-0019340",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "1080 Avalanche (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GTEP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "1080 Avalanche (Korea)",
+          "serial": "DL-DOL-GTEW-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "1080 Avalanche (USA)",
+          "serial": "DL-DOL-GTEE-USA-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

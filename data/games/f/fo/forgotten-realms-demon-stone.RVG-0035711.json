@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035711",
+  "title": "Forgotten Realms - Demon Stone",
+  "releases": [
+    {
+      "id": "RVR-0036375",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Forgotten Realms - Demon Stone (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52669",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Forgotten Realms - Demon Stone (Japan)",
+          "serial": "SLPM-65927",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Forgotten Realms - Demon Stone (USA)",
+          "serial": "SLUS-20804",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

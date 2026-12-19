@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036925",
+  "title": "Lemony Snicket's A Series of Unfortunate Events",
+  "releases": [
+    {
+      "id": "RVR-0037589",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Lemony Snicket's A Series of Unfortunate Events (Europe)",
+          "serial": "SLES-52807",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lemony Snicket's A Series of Unfortunate Events (USA)",
+          "serial": "SLUS-21078",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

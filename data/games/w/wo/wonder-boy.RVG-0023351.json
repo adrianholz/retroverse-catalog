@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023351",
+  "title": "Wonder Boy",
+  "year": 1990,
+  "developer": "Escape",
+  "releases": [
+    {
+      "id": "RVR-0023758",
+      "system": "gamegear",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Wonder Boy (Europe)",
+          "hash": "03adbea26158137de3f18d82e119c520",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wonder Boy (Japan) (En)",
+          "hash": "917c3e4f4c50d6506e64e2f05b945d9c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

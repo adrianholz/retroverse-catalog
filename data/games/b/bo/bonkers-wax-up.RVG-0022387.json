@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022387",
+  "title": "Bonkers Wax Up!",
+  "developer": "Al Baker & Associates",
+  "releases": [
+    {
+      "id": "RVR-0022644",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Bonkers Wax Up! (Brazil) (En)",
+          "hash": "044b79a5e4cf58fb92b60fc09cf4f316",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023389",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Bonkers Wax Up! (USA, Europe)",
+          "hash": "3608e04a697b3c6b5857b5d3f3a58cca",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012183",
+  "title": "World Tennis Stars",
+  "year": 2004,
+  "developer": "Awesome",
+  "releases": [
+    {
+      "id": "RVR-0012433",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "World Tennis Stars (Europe)",
+          "hash": "092dbb8125cfbc93d55342f25277b08f",
+          "serial": "AWCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Tennis Stars (USA)",
+          "hash": "b705e04f4571cc9e8801900b4e0243fd",
+          "serial": "AWCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

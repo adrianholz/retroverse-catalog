@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047356",
+  "title": "Nike+ Kinect Training",
+  "releases": [
+    {
+      "id": "RVR-0048020",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Nike+ Kinect Training (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "MS-2319",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nike+ Kinect Training (Europe) (En,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "MS-2319",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nike+ Kinect Training (USA, Asia) (En,Ja,Fr,Es,Pt,Zh,Ko)",
+          "serial": "MS-2319",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

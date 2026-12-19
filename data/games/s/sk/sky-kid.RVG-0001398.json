@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0001398",
+  "title": "Sky Kid",
+  "year": 1986,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0001398",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Sky Kid (Japan) (En)",
+          "hash": "15dd0c7a71697a01479776862a8a2e55",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sky Kid (Japan) (Virtual Console)",
+          "hash": "94262ecf258c01d28e8d91eba8eb55ea",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sky Kid (USA)",
+          "hash": "37ed0da809b7d115458709e9e0749976",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sky Kid (World) (Namcot Collection, Namco Museum Archives Vol 1)",
+          "hash": "25d14c40cf3a6438e8db7946e4912243",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

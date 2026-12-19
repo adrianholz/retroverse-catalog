@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010410",
+  "title": "Battle Network - Rockman EXE 3 - Black",
+  "year": 2003,
+  "developer": "Capcom Production Studio 2",
+  "releases": [
+    {
+      "id": "RVR-0010633",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Battle Network - Rockman EXE 3 - Black (Japan) (Promo)",
+          "hash": "0b57d3560459bd31c60667ad64843343",
+          "serial": "A3XJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battle Network - Rockman EXE 3 - Black (Japan) (Rev 1)",
+          "hash": "ce9f58d790acd6260bd45ca4346fac74",
+          "serial": "A3XJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battle Network - Rockman EXE 3 - Black (Japan) (Rev 1) (Virtual Console)",
+          "hash": "581a071396ac05540d7f25109e711480",
+          "serial": "A3XJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

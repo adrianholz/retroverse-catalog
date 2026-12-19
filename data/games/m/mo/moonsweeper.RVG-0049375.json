@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0049375",
+  "title": "Moonsweeper",
+  "developer": "Imagic",
+  "releases": [
+    {
+      "id": "RVR-0050079",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Moonsweeper (USA)",
+          "hash": "203abb713c00b0884206dcc656caa48f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053217",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Moonsweeper (USA, Europe)",
+          "hash": "42447cf41e7afb267c262e578f0f24b1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

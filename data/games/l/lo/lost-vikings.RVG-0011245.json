@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011245",
+  "title": "The Lost Vikings",
+  "year": 2003,
+  "developer": "Blizzard Classic Arcade",
+  "releases": [
+    {
+      "id": "RVR-0011482",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Lost Vikings, The (Europe) (En,Fr,De,Es)",
+          "hash": "092721060c0261c13de6ade3e8c87854",
+          "serial": "ALVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lost Vikings, The (USA)",
+          "hash": "36c04fe38ba46cff285b060907db94f6",
+          "serial": "ALVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

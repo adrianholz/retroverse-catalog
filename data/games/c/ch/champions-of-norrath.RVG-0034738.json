@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034738",
+  "title": "Champions of Norrath",
+  "releases": [
+    {
+      "id": "RVR-0035402",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Champions of Norrath (Europe) (En,Fr,De)",
+          "serial": "SLES-52325",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Champions of Norrath (Spain) (En,Es)",
+          "serial": "SLES-52373",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Champions of Norrath (USA)",
+          "serial": "SLUS-20565",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

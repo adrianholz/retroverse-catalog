@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036330",
+  "title": "IGPX - Immortal Grand Prix",
+  "releases": [
+    {
+      "id": "RVR-0036994",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "IGPX - Immortal Grand Prix (Japan)",
+          "serial": "SLPS-25628",
+          "source": "libretro-database"
+        },
+        {
+          "name": "IGPX - Immortal Grand Prix (USA)",
+          "serial": "SLUS-21430",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041707",
+  "title": "Ninja Gaiden 3 - Razor's Edge",
+  "releases": [
+    {
+      "id": "RVR-0042371",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Ninja Gaiden 3 - Razor's Edge (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLES-01845",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Gaiden 3 - Razor's Edge (Japan, Asia)",
+          "serial": "BLAS-50593, BLJM-61010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Gaiden 3 - Razor's Edge (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLUS-31175",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

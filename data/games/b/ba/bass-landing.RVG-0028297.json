@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028297",
+  "title": "Bass Landing",
+  "releases": [
+    {
+      "id": "RVR-0028961",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Bass Landing (Japan)",
+          "serial": "SLPS-01764, SLPS-01765, SLPS-03204",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bass Landing (USA)",
+          "serial": "SLUS-00873",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

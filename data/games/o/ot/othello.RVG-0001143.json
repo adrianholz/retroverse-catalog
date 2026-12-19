@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0001143",
+  "title": "Othello",
+  "releases": [
+    {
+      "id": "RVR-0001143",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Othello (Japan) (En) (HAL Laboratory)",
+          "hash": "e52e066b3378457bc11e39a017a5f62a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Othello (Japan) (En) (Rev 1) (Proto) (HAL Laboratory)",
+          "hash": "b784ce378d9b895d125c4a23e536a966",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Othello (USA) (HAL Laboratory)",
+          "hash": "1601fe20ae57415c9ce76481f2fa2389",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0004544",
+  "title": "Kyuuyaku Megami Tensei",
+  "year": 1995,
+  "developer": "Atlus",
+  "releases": [
+    {
+      "id": "RVR-0004573",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Kyuuyaku Megami Tensei (Japan)",
+          "hash": "9918dbf3f0d349cac24631bdf77939f3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kyuuyaku Megami Tensei (Japan) (Rev 1)",
+          "hash": "8c3ca42a82f451dfecd591bc907f4fdf",
+          "serial": "AKMJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

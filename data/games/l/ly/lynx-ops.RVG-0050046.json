@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0050046",
+  "title": "Lynx Ops",
+  "releases": [
+    {
+      "id": "RVR-0050834",
+      "system": "lynx",
+      "versions": [
+        {
+          "name": "Lynx Ops (World) (v0.1) (Proto) (Aftermarket) (Unl)",
+          "hash": "4ddba5705fba554953cfe71279a5686c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lynx Ops (World) (v0.2) (Proto) (Aftermarket) (Unl)",
+          "hash": "2bfda0c70cfd9df1f2944796eaf5e0f6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

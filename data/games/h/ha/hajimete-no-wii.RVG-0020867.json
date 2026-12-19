@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020867",
+  "title": "Hajimete no Wii",
+  "releases": [
+    {
+      "id": "RVR-0021118",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Hajimete no Wii (Japan)",
+          "serial": "RVL-RHAJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hajimete no Wii (Japan) (Rev 1)",
+          "serial": "RVL-RHAJ-JPN-2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hajimete no Wii (Taiwan)",
+          "serial": "RVL-RHAW-TWN",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

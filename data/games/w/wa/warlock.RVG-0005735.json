@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0005735",
+  "title": "Warlock",
+  "year": 1995,
+  "developer": "Realtime Associates",
+  "releases": [
+    {
+      "id": "RVR-0005778",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Warlock (Europe)",
+          "hash": "baa378dc7cf2b102be71a923a38bd96c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warlock (Japan) (En)",
+          "hash": "c4bb894bb8f5f76228e1bf1d9e3eb091",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warlock (USA)",
+          "hash": "f0b53e15d054bd3ab09b2c5da1499276",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025036",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Warlock (USA, Europe)",
+          "hash": "dadf4e342963216f602b85e6271789db",
+          "serial": "T-81446-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

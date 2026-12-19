@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0037357",
+  "title": "Monster House",
+  "releases": [
+    {
+      "id": "RVR-0038021",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Monster House (Europe)",
+          "serial": "SLES-54217",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster House (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-54215",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster House (Italy)",
+          "serial": "SLES-54216",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster House (Korea)",
+          "serial": "SCKA-20084",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster House (USA) (En,Fr)",
+          "serial": "SLUS-21400",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0013112",
+  "title": "Call of Duty - Black Ops",
+  "releases": [
+    {
+      "id": "RVR-0013362",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Call of Duty - Black Ops (Canada) (Fr-CA)",
+          "serial": "BDYX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Black Ops (Europe) (Es,It)",
+          "serial": "BDYY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Black Ops (France)",
+          "serial": "BDYF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Black Ops (Germany)",
+          "serial": "BDYD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Black Ops (USA)",
+          "serial": "BDYE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Black Ops (United Kingdom)",
+          "serial": "BDYP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

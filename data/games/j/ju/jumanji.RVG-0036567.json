@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036567",
+  "title": "Jumanji",
+  "releases": [
+    {
+      "id": "RVR-0037231",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Jumanji (Australia)",
+          "serial": "SLES-54436/ANZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jumanji (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-54382",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jumanji (Europe) (En,Pt,Sv,No,Da,Fi)",
+          "serial": "SLES-54427",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

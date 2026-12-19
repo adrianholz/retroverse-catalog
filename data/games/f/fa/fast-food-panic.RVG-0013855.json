@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013855",
+  "title": "Fast Food Panic",
+  "releases": [
+    {
+      "id": "RVR-0014105",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Fast Food Panic (Europe) (En,Fr,De,Es,It)",
+          "serial": "CFJP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fast Food Panic (USA) (En,Fr,Es)",
+          "serial": "CFJE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

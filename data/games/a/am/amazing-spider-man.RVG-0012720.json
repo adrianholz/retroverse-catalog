@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0012720",
+  "title": "The Amazing Spider-Man",
+  "releases": [
+    {
+      "id": "RVR-0012970",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Amazing Spider-Man, The (Europe) (En,Fr,De,Es,It)",
+          "serial": "TAMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Amazing Spider-Man, The (USA) (En,Fr,Es)",
+          "serial": "TAME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

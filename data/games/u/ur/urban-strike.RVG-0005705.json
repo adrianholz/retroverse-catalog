@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005705",
+  "title": "Urban Strike",
+  "year": 1995,
+  "developer": "Black Pearl Software",
+  "releases": [
+    {
+      "id": "RVR-0005748",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Urban Strike (Europe)",
+          "hash": "ba062180af345b7d546b38e21c38e982",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Urban Strike (USA)",
+          "hash": "09fe7b4b78290b624fcc54ea79cf6034",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002845",
+  "title": "Pwn Adventure Z",
+  "releases": [
+    {
+      "id": "RVR-0002845",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Pwn Adventure Z (World) (Aftermarket) (Unl)",
+          "hash": "b38b51b1b4da6788f6156cb8788853dd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pwn Adventure Z (World) (CSAW CTF 2015) (Aftermarket) (Unl)",
+          "hash": "e0533f700a775a0faa3bbe817f1f7c4a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

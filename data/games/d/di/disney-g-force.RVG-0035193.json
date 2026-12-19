@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035193",
+  "title": "Disney G-Force",
+  "releases": [
+    {
+      "id": "RVR-0035857",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Disney G-Force (Europe) (De,It)",
+          "serial": "SLES-55500",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney G-Force (Europe) (En,Fr,Es,Nl)",
+          "serial": "SLES-55499",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney G-Force (Russia)",
+          "serial": "SLES-55502",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney G-Force (USA) (En,Fr,Es)",
+          "serial": "SLUS-21891",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

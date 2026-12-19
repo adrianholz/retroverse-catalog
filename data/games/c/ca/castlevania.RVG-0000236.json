@@ -1,0 +1,55 @@
+{
+  "id": "RVG-0000236",
+  "title": "Castlevania",
+  "year": 1987,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0000236",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Castlevania (Europe)",
+          "hash": "ab930e91eb9bb51e8acbf7bf2187f369",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania (Europe) (Virtual Console)",
+          "hash": "1e84dfea608aa3416134025dd7123d27",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania (USA)",
+          "hash": "756170ba1e06fa26c60d10114dc6a5ae",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania (USA) (Rev 1)",
+          "hash": "728e05f245ab8b7fe61083f6919dc485",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania (USA) (Rev 1) (Virtual Console)",
+          "hash": "f83fbe46ba851a46ab2e64cdfdeb1cff",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania (World) (40th Anniversary)",
+          "hash": "52e543150b43974448828cce47ad4dca",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania (World) (Castlevania Anniversary Collection)",
+          "hash": "6924886606cf739cf9e4fe3ff4ade7af",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania (World) (Konami Collector's Series)",
+          "hash": "2e2b0f6cfa0460778177beb371dcc207",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000923",
+  "title": "Madoola no Tsubasa",
+  "year": 1986,
+  "developer": "Sunsoft",
+  "releases": [
+    {
+      "id": "RVR-0000923",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Madoola no Tsubasa (Japan)",
+          "hash": "594efec38bd1761862eed963ce9e6d45",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madoola no Tsubasa (Japan) (Sample)",
+          "hash": "b50a81722072e5d722cd9f2317ddf5d6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

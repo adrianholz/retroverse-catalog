@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005652",
+  "title": "Treasure Hunter G",
+  "year": 1996,
+  "developer": "Sting Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0005694",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Treasure Hunter G (Japan)",
+          "hash": "b1774fc2e0af8427fd3bcf116a4ec0e0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Treasure Hunter G (Japan) (Virtual Console)",
+          "hash": "62d7cfb37c7807593150b6a18b5a48e2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

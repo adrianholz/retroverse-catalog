@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039182",
+  "title": "The Sims 2",
+  "releases": [
+    {
+      "id": "RVR-0039846",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Sims 2, The (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)",
+          "serial": "SLES-53718, SLES-537182",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sims 2, The (USA)",
+          "serial": "SLUS-21265, SLUS-21265GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

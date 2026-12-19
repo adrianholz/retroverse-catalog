@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042269",
+  "title": "Spec Ops - The Line",
+  "releases": [
+    {
+      "id": "RVR-0042933",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Spec Ops - The Line (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01157",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spec Ops - The Line (Japan)",
+          "serial": "BLJS-10171",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spec Ops - The Line (USA, Korea) (En,Fr,Es)",
+          "serial": "BLKS-20358, BLUS-30531",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

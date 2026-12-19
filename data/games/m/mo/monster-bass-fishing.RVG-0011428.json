@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011428",
+  "title": "Monster! Bass Fishing",
+  "year": 2004,
+  "developer": "Ignition Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0011667",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Monster! Bass Fishing (Europe)",
+          "hash": "193f6184cdb4b5f6c0f9875e812e4c75",
+          "serial": "A4BP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster! Bass Fishing (USA)",
+          "hash": "b46ab3d1332497978488243d762ef5b8",
+          "serial": "A4BE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

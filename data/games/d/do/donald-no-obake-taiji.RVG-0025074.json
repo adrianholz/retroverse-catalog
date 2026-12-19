@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0025074",
+  "title": "Donald no Obake Taiji",
+  "releases": [
+    {
+      "id": "RVR-0025738",
+      "system": "pico",
+      "versions": [
+        {
+          "name": "Donald no Obake Taiji (Japan)",
+          "hash": "fe238a9d488efe6bde241367b737c9d5",
+          "serial": "HPC-6005-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donald no Obake Taiji (Japan) (Hajimema Series 1)",
+          "hash": "bcf3fe467e6cc277c12e306f548de1aa",
+          "serial": "HPC-6062-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

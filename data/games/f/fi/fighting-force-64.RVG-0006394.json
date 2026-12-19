@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006394",
+  "title": "Fighting Force 64",
+  "year": 1999,
+  "developer": "Core Design",
+  "releases": [
+    {
+      "id": "RVR-0006440",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Fighting Force 64 (Europe)",
+          "hash": "0035e8205336982e362402aaea37d147",
+          "serial": "NFFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighting Force 64 (USA)",
+          "hash": "e7008d17fd71d9c2bda1362c885388b2",
+          "serial": "NFFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

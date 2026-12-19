@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001401",
+  "title": "Smash T.V.",
+  "year": 1991,
+  "developer": "Williams",
+  "releases": [
+    {
+      "id": "RVR-0001401",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Smash T.V. (Europe)",
+          "hash": "a9feec5996031eb98c0f99a525256f62",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Smash T.V. (USA)",
+          "hash": "b8d352880e586a779b142d340e17c5e9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

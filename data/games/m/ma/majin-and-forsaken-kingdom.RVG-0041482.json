@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041482",
+  "title": "Majin and the Forsaken Kingdom",
+  "releases": [
+    {
+      "id": "RVR-0042146",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Majin and the Forsaken Kingdom (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru)",
+          "serial": "BLES-00919",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Majin and the Forsaken Kingdom (USA, Asia) (En,Fr,Es,Ko)",
+          "serial": "BLAS-50282, BLKS-20244, BLUS-30472",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

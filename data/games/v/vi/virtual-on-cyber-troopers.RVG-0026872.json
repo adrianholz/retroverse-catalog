@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0026872",
+  "title": "Virtual On - Cyber Troopers",
+  "releases": [
+    {
+      "id": "RVR-0027536",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Virtual On - Cyber Troopers (Europe)",
+          "serial": "MK81042-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtual On - Cyber Troopers (USA)",
+          "serial": "81042",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

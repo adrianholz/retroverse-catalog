@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039324",
+  "title": "Sly 3 - Honor Among Thieves",
+  "releases": [
+    {
+      "id": "RVR-0039988",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Sly 3 - Honor Among Thieves (USA)",
+          "serial": "SCUS-97464, SCUS-97576",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sly 3 - Honor Among Thieves (USA) (Demo 1)",
+          "serial": "SCUS-97527",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sly 3 - Honor Among Thieves (USA) (Demo 2)",
+          "serial": "SCUS-97484",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

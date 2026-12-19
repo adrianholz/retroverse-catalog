@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029028",
+  "title": "Descent",
+  "releases": [
+    {
+      "id": "RVR-0029692",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Descent (Europe)",
+          "serial": "SLES-00055",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Descent (Japan)",
+          "serial": "SLPS-00212",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Descent (USA)",
+          "serial": "SLUS-00037",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

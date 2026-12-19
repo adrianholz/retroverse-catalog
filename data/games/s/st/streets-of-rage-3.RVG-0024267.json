@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0024267",
+  "title": "Streets of Rage 3",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0024870",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Streets of Rage 3 (Asia) (En)",
+          "hash": "3ea974f31dc8739aa2624c9cdc9c4416",
+          "serial": "G-4116-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Streets of Rage 3 (Europe)",
+          "hash": "9bd493e439d3e48539c934b5a9e5e9b2",
+          "serial": "MK-1539-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Streets of Rage 3 (USA)",
+          "hash": "2d0b0c8f10edf76131708e874e8d1ee4",
+          "serial": "MK-1539-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

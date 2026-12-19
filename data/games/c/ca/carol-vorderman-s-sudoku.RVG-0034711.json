@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034711",
+  "title": "Carol Vorderman's Sudoku",
+  "releases": [
+    {
+      "id": "RVR-0035375",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Carol Vorderman's Sudoku (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-54194",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Carol Vorderman's Sudoku (Europe, Australia)",
+          "serial": "SLES-54193",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Carol Vorderman's Sudoku (USA)",
+          "serial": "SLUS-21495",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

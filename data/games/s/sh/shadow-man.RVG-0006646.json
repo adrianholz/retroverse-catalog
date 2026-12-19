@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0006646",
+  "title": "Shadow Man",
+  "year": 1999,
+  "developer": "Acclaim Studios Teesside",
+  "releases": [
+    {
+      "id": "RVR-0006692",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Shadow Man (Brazil)",
+          "hash": "fe2605193736a128ad65db1c9835a130",
+          "serial": "NSDB",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow Man (Europe) (En,Es,It)",
+          "hash": "a485a6e9e30b7d55d23d8dd043770c64",
+          "serial": "NSDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow Man (France)",
+          "hash": "235511bbdb21af5a767bdb7502a80f06",
+          "serial": "NSDF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow Man (Germany)",
+          "hash": "af40ef12ce923ff1c26e76cc9d9b9ed9",
+          "serial": "NSDD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow Man (USA)",
+          "hash": "b457298b87b85bbf950f24867daa9475",
+          "serial": "NSDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

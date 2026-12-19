@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006265",
+  "title": "AeroGauge",
+  "year": 1997,
+  "developer": "Locomotive",
+  "releases": [
+    {
+      "id": "RVR-0006311",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "AeroGauge (Europe) (En,Fr,De)",
+          "hash": "05056045447bf1fba8f9878a7f6009f3",
+          "serial": "NAGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "AeroGauge (Japan) (Rev 1)",
+          "hash": "0620c2d134a0430f4afa208ffeda67b8",
+          "serial": "NAGJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "AeroGauge (USA)",
+          "hash": "72c7ffcea6c1430616867616f5e9d51a",
+          "serial": "NAGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041537",
+  "title": "Midnight Club - Los Angeles",
+  "releases": [
+    {
+      "id": "RVR-0042201",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Midnight Club - Los Angeles (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "BLES-00362",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midnight Club - Los Angeles (Japan)",
+          "serial": "BLJS-10046",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midnight Club - Los Angeles (Japan) (Rockstar Classics)",
+          "serial": "BLJM-60368",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midnight Club - Los Angeles (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30190",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

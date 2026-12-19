@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0006451",
+  "title": "Jeopardy!",
+  "year": 1998,
+  "developer": "GameTek",
+  "releases": [
+    {
+      "id": "RVR-0006497",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Jeopardy! (USA)",
+          "hash": "a45f7200537c0d928a88cbba2dfeb680",
+          "serial": "NJOE",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023512",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Jeopardy! (USA)",
+          "hash": "6e87d0107228ae1b5c582f8595992152",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

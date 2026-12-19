@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011991",
+  "title": "Tak - The Great Juju Challenge",
+  "developer": "WayForward Technologies",
+  "releases": [
+    {
+      "id": "RVR-0012240",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Tak - The Great Juju Challenge (Europe) (En,Fr,De,Nl)",
+          "hash": "bc8cc593779c21c7a8cfb71bb8784d26",
+          "serial": "BJWX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tak - The Great Juju Challenge (USA, Europe)",
+          "hash": "4328abd6ef7ffe7c75323db46b91ebdd",
+          "serial": "BJWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

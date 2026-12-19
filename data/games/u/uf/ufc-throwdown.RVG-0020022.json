@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020022",
+  "title": "UFC - Throwdown",
+  "releases": [
+    {
+      "id": "RVR-0020273",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "UFC - Throwdown (Europe)",
+          "serial": "DL-DOL-GUFP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UFC - Throwdown (USA)",
+          "serial": "DL-DOL-GUFE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

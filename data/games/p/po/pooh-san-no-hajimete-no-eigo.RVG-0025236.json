@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0025236",
+  "title": "Pooh-san no Hajimete no Eigo",
+  "releases": [
+    {
+      "id": "RVR-0025900",
+      "system": "pico",
+      "versions": [
+        {
+          "name": "Pooh-san no Hajimete no Eigo (Japan)",
+          "hash": "988fa5a5552885b263c7c7cce0f67033",
+          "serial": "HPC-T255060-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pooh-san no Hajimete no Eigo (Japan) (Rev A)",
+          "hash": "2cbc051b8be53419b89a6a5467d23db2",
+          "serial": "HPC-T255060-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0035473",
+  "title": "Enter the Matrix",
+  "releases": [
+    {
+      "id": "RVR-0036137",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Enter the Matrix (Europe) (En,Fr,De,Es,It) (v1.01)",
+          "serial": "SLES-51203",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Enter the Matrix (Europe) (En,Fr,De,Es,It) (v2.00)",
+          "serial": "SLES-51203-P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Enter the Matrix (Japan)",
+          "serial": "SLPS-25254",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Enter the Matrix (Korea) (En,Ko)",
+          "serial": "SLKA-25032",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Enter the Matrix (Taiwan)",
+          "serial": "SLAJ-25015",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Enter the Matrix (USA) (v1.01)",
+          "serial": "SLUS-20454",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Enter the Matrix (USA) (v2.00)",
+          "serial": "SLUS-20454, SLUS-20454GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

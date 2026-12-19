@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0009259",
+  "title": "Rugrats in Paris - The Movie",
+  "developer": "Software Creations",
+  "releases": [
+    {
+      "id": "RVR-0009477",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Rugrats in Paris - The Movie (USA, Europe)",
+          "hash": "c1dee0a8036d61d1483a793126da3b45",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rugrats in Paris - The Movie (World) (Retro Rewind Collection)",
+          "hash": "88523e0012e431aecbac1701f31158c8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

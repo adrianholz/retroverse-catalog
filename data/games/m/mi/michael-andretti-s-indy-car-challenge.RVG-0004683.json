@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004683",
+  "title": "Michael Andretti's Indy Car Challenge",
+  "year": 1994,
+  "developer": "Genki",
+  "releases": [
+    {
+      "id": "RVR-0004712",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Michael Andretti's Indy Car Challenge (Japan)",
+          "hash": "2484f41a03392dee2116afb9c7d7bdc6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Michael Andretti's Indy Car Challenge (USA)",
+          "hash": "8874a87e4e0ccfa742e244017b6c544c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Michael Andretti's Indy Car Challenge (USA) (Sample)",
+          "hash": "f10f2d510998a477f4650e051cf168d2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0024382",
+  "title": "Valis III",
+  "year": 1991,
+  "developer": "Telenet",
+  "releases": [
+    {
+      "id": "RVR-0025012",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Valis III (Japan)",
+          "hash": "f22adcdb3907b108f4ae96cb65069ca7",
+          "serial": "T-49023-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valis III (USA)",
+          "hash": "a50202da29099f2c9d8b1c629653a718",
+          "serial": "T-49086-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valis III (World) (Evercade)",
+          "hash": "6549d25af1cf40c18a869f73a19757a4",
+          "serial": "T-49086-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valis III (World) (Retro-Bit)",
+          "hash": "149c1f47438118630e106e8e351fcbb3",
+          "serial": "T-49086--01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

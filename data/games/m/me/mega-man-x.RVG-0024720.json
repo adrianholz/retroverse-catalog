@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024720",
+  "title": "Mega Man X",
+  "releases": [
+    {
+      "id": "RVR-0025370",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Mega Man X (World) (ROM 2) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "ab97ef5b5b945138c9712ade06c715ee",
+          "serial": "00000000-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man X (World) (ROM 2) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "efc66e1c3c0b80eb35de931d34bfba9c",
+          "serial": "00000000-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

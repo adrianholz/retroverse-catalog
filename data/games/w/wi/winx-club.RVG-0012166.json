@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012166",
+  "title": "WinX Club",
+  "year": 2005,
+  "developer": "Rainbow S.p.A.",
+  "releases": [
+    {
+      "id": "RVR-0012416",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "WinX Club (Europe) (En,Fr,De,Es,It)",
+          "hash": "e43c1c1ccc83f1606ed3ee3996cc8322",
+          "serial": "BWIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WinX Club (USA)",
+          "hash": "80acbed66f2f7a2fc88357f9a2028458",
+          "serial": "BWIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

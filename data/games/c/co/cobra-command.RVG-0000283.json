@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000283",
+  "title": "Cobra Command",
+  "year": 1988,
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0000283",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Cobra Command (Japan)",
+          "hash": "5e0c9c5afb176440fb7bc4e5d33ff882",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cobra Command (USA)",
+          "hash": "df7da26b94e2b5e383c9e7286bef38cd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

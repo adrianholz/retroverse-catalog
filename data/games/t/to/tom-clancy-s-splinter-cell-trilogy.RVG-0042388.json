@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0042388",
+  "title": "Tom Clancy's Splinter Cell Trilogy",
+  "releases": [
+    {
+      "id": "RVR-0043052",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Tom Clancy's Splinter Cell Trilogy (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01146",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell Trilogy (USA, Korea) (En,Fr,De,Es,It)",
+          "serial": "BLKS-20294, BLUS-30761",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041428",
+  "title": "Lost Planet - Extreme Condition",
+  "releases": [
+    {
+      "id": "RVR-0042092",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Lost Planet - Extreme Condition (Europe) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "BLES-00198",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lost Planet - Extreme Condition (Japan) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "BLJM-55007, BLJM-60061",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lost Planet - Extreme Condition (Korea) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "BLKS-20055",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lost Planet - Extreme Condition (USA) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "BLUS-30113",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002001",
+  "title": "CORGS Simulator",
+  "releases": [
+    {
+      "id": "RVR-0002001",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "CORGS Simulator (World) (Famicom) (Aftermarket) (Unl)",
+          "hash": "84f336d92932be85db72ac63b0791e0a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "CORGS Simulator (World) (NES) (Aftermarket) (Unl)",
+          "hash": "481c8f62da1bc106a3846db307d26c00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

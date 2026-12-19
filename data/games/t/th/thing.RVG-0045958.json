@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0045958",
+  "title": "The Thing",
+  "releases": [
+    {
+      "id": "RVR-0046622",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Thing, The (Asia)",
+          "serial": "VU-013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thing, The (Europe) (En,Fr,Es,It)",
+          "serial": "VV-003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thing, The (Germany)",
+          "serial": "VV-003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thing, The (USA)",
+          "serial": "VU-013",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

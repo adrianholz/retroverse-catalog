@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019218",
+  "title": "Crazy Taxi",
+  "releases": [
+    {
+      "id": "RVR-0019469",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Crazy Taxi (Europe) (En,Fr,De,Es)",
+          "serial": "DL-DOL-GCTP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crazy Taxi (Japan)",
+          "serial": "DL-DOL-GCTJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crazy Taxi (USA)",
+          "serial": "DL-DOL-GCTE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

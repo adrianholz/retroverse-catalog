@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006255",
+  "title": "007 - The World Is Not Enough",
+  "year": 2000,
+  "developer": "Eurocom Entertainment Software",
+  "releases": [
+    {
+      "id": "RVR-0006301",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "007 - The World Is Not Enough (Europe) (En,Fr,De)",
+          "hash": "34ab1dea3111a233a8b5c5679de22e83",
+          "serial": "NO7P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - The World Is Not Enough (USA)",
+          "hash": "9d58996a8aa91263b5cd45c385f45fe4",
+          "serial": "NO7E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

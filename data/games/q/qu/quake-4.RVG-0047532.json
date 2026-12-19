@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0047532",
+  "title": "Quake 4",
+  "releases": [
+    {
+      "id": "RVR-0048196",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Quake 4 (Germany) (En,Fr,Es,It)",
+          "serial": "AV-2007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Quake 4 (Germany) (En,Fr,Es,It) (Rerelease)",
+          "serial": "AV-2007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Quake 4 (USA, Europe) (En,Fr,Es,It)",
+          "serial": "AV-2002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Quake 4 (USA, Europe) (En,Fr,Es,It) (Rerelease)",
+          "serial": "AV-2002",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019379",
+  "title": "GT Cube",
+  "releases": [
+    {
+      "id": "RVR-0019630",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "GT Cube (Japan)",
+          "serial": "DL-DOL-GTCJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GT Cube (Japan) (Rev 1)",
+          "serial": "DL-DOL-GTCJ-JPN-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

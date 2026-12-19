@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039521",
+  "title": "Suikoden IV",
+  "releases": [
+    {
+      "id": "RVR-0040185",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Suikoden IV (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52913",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Suikoden IV (USA)",
+          "serial": "SLUS-20979",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

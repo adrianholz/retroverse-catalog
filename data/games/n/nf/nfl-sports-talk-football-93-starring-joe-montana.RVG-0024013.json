@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0024013",
+  "title": "NFL Sports Talk Football '93 Starring Joe Montana",
+  "developer": "BlueSky Software",
+  "releases": [
+    {
+      "id": "RVR-0024552",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "NFL Sports Talk Football '93 Starring Joe Montana (USA, Europe)",
+          "hash": "e582ed24430ba6e6f7467faa9138e6b3",
+          "serial": "MK-1216-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NFL Sports Talk Football '93 Starring Joe Montana (USA, Europe) (Rev A)",
+          "hash": "94885305d6986d82346fbc4e0eb564e7",
+          "serial": "MK-1216-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

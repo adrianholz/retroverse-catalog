@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0011451",
+  "title": "The Mummy",
+  "year": 2002,
+  "releases": [
+    {
+      "id": "RVR-0011690",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Mummy, The (Europe) (En,Fr,De,Es,It)",
+          "hash": "098ae1d09c30569e6059952e577dfbf8",
+          "serial": "AUMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mummy, The (USA) (En,Fr,De,Es,It)",
+          "hash": "9106c7adba0ab281a29f5af7caa9cdad",
+          "serial": "AUME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

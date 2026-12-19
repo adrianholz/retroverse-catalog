@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0048312",
+  "title": "King of Casino",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0048987",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "King of Casino (Japan)",
+          "hash": "e71eee5c2dd0fb5f5fe7f0c85aa2112e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Casino (USA)",
+          "hash": "8f4e92645be8de92e18527b31b4ee67e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

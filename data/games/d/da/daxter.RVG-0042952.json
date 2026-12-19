@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0042952",
+  "title": "Daxter",
+  "year": 2006,
+  "releases": [
+    {
+      "id": "RVR-0043616",
+      "system": "psp",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Daxter (Europe) (En,Fr,De,Es,It)",
+          "serial": "UCES-00044",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Daxter (Korea)",
+          "serial": "UCKS-45025",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Daxter (USA) (En,Fr,De,Es,It)",
+          "serial": "UCUS-98618, UCUS-98764",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

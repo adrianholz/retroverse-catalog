@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010697",
+  "title": "Dr. Sudoku",
+  "year": 2006,
+  "developer": "Success",
+  "releases": [
+    {
+      "id": "RVR-0010927",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Dr. Sudoku (Europe)",
+          "hash": "30ff41b3a469bad7ce39deb6d50f8154",
+          "serial": "BUOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dr. Sudoku (USA)",
+          "hash": "23564039143b0f8beb2e9f3ca4ab742e",
+          "serial": "BUOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

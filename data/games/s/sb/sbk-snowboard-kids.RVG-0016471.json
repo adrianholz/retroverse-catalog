@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016471",
+  "title": "SBK - Snowboard Kids",
+  "releases": [
+    {
+      "id": "RVR-0016721",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "SBK - Snowboard Kids (Europe) (En,Fr,De)",
+          "serial": "ASBP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SBK - Snowboard Kids (USA)",
+          "serial": "ASBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

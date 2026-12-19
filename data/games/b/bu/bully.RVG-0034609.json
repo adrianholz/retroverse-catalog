@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034609",
+  "title": "Bully",
+  "releases": [
+    {
+      "id": "RVR-0035273",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Bully (Japan)",
+          "serial": "SLPS-25879",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bully (USA)",
+          "serial": "SLUS-21269, SLUS-21269GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0003240",
+  "title": "Venice Beach Volleyball",
+  "releases": [
+    {
+      "id": "RVR-0003240",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Venice Beach Volleyball (Taiwan) (En) (Super Mega) (Unl)",
+          "hash": "695d2d582c3c45dfa33c21fa2374c35f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Venice Beach Volleyball (Taiwan) (En) (TXC) (Unl)",
+          "hash": "9c7febec082e4e96df38392a59ea7db4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Venice Beach Volleyball (USA) (Unl)",
+          "hash": "4608e72c37168a59e30abf045c0807c7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Venice Beach Volleyball (USA) (v1.1) (Unl)",
+          "hash": "e35dac962841fd14fb28405447f90051",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

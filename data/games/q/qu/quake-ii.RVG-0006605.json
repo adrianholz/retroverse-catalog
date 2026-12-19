@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006605",
+  "title": "Quake II",
+  "year": 1999,
+  "developer": "Raster Productions",
+  "releases": [
+    {
+      "id": "RVR-0006651",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Quake II (Europe)",
+          "hash": "673d4ba4f41a0fe23650f06af53eec50",
+          "serial": "NQ2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Quake II (USA)",
+          "hash": "cc93c30c633ff461c29b54ceabefd701",
+          "serial": "NQ2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

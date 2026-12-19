@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017516",
+  "title": "Wonder World - Amusement Park",
+  "releases": [
+    {
+      "id": "RVR-0017767",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Wonder World - Amusement Park (Europe)",
+          "serial": "CCWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wonder World - Amusement Park (USA)",
+          "serial": "CCWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

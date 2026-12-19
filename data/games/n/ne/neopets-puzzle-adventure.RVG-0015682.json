@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015682",
+  "title": "Neopets Puzzle Adventure",
+  "releases": [
+    {
+      "id": "RVR-0015932",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Neopets Puzzle Adventure (Europe) (En,Fr,De,Es,Nl)",
+          "serial": "C3PP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Neopets Puzzle Adventure (USA)",
+          "serial": "C3PE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

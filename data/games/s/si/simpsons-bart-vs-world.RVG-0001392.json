@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0001392",
+  "title": "The Simpsons - Bart vs. the World",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0001392",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Simpsons, The - Bart vs. the World (Europe)",
+          "hash": "23d83224b75eee5235e5efded96b2570",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons, The - Bart vs. the World (USA)",
+          "hash": "c510177d6bde87f2aa00dfcc3de9f825",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

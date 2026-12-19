@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045580",
+  "title": "Official Xbox Magazine Game Disc 07",
+  "releases": [
+    {
+      "id": "RVR-0046244",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Official Xbox Magazine Game Disc 07 (Australia)",
+          "serial": "IM-007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official Xbox Magazine Game Disc 07 (Europe) (En,Fr,Es,It)",
+          "serial": "IM-007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official Xbox Magazine Game Disc 07 (USA)",
+          "serial": "IM-006",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

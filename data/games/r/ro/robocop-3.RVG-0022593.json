@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022593",
+  "title": "RoboCop 3",
+  "developer": "Eden Entertainment Software",
+  "releases": [
+    {
+      "id": "RVR-0022860",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "RoboCop 3 (Europe, Brazil) (En)",
+          "hash": "c656dc9f901387cc51276e4709c340f8",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023648",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "RoboCop 3 (World)",
+          "hash": "ae7121e6ce2831e1b700515b6060acaf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

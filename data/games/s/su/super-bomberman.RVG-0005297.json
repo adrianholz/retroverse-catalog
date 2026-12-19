@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0005297",
+  "title": "Super Bomberman",
+  "year": 1993,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0005336",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Super Bomberman (Europe)",
+          "hash": "ddee4ddff2f3b6e31b8f73d0cb597ef1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Bomberman (Japan) (En)",
+          "hash": "cbef5f02304a2b821a0e1642a6307564",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Bomberman (Japan) (En) (4-15)",
+          "hash": "b31225c4721ca623730b2f56c226378d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Bomberman (Japan) (En) (5-20)",
+          "hash": "188e7ba2256da7e199077be9749774c3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Bomberman (Japan) (En) (5-3)",
+          "hash": "98dbe4302ec7a782aa657c5e1b0234cf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Bomberman (USA)",
+          "hash": "d83699a009a62480a7e7e9f1bb5bff6e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

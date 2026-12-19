@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028523",
+  "title": "Bust A Move",
+  "releases": [
+    {
+      "id": "RVR-0029187",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Bust A Move (Japan)",
+          "serial": "SLPS-01237",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bust A Move (Japan) (Disc 1) (Genteiban)",
+          "serial": "SLPS-01232",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bust A Move (Japan) (Disc 2) (Premium CD-ROM) (Genteiban)",
+          "serial": "SLPS-01233",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

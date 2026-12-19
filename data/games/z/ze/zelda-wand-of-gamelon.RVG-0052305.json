@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0052305",
+  "title": "Zelda - The Wand of Gamelon",
+  "releases": [
+    {
+      "id": "RVR-0053107",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Zelda - The Wand of Gamelon (Europe)",
+          "serial": "810-0096, 815-0064, 8180006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zelda - The Wand of Gamelon (France)",
+          "serial": "812-0096",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zelda - The Wand of Gamelon (USA)",
+          "serial": "310690158-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

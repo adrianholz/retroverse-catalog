@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049094",
+  "title": "Berzerk",
+  "developer": "Stern Electronics",
+  "releases": [
+    {
+      "id": "RVR-0049789",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Berzerk (Europe)",
+          "hash": "0805366f1b165a64b6d4df20d2c39d25",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Berzerk (Japan, USA) (En)",
+          "hash": "136f75c4dd02c29283752b7e5799f978",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

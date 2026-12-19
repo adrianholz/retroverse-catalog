@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0006946",
+  "title": "Blaster Master Boy",
+  "year": 1991,
+  "developer": "Aicom",
+  "releases": [
+    {
+      "id": "RVR-0007009",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Blaster Master Boy (USA)",
+          "hash": "c4868bf46a993b4c33a9a8af5341282a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blaster Master Boy (World) (Evercade)",
+          "hash": "c4cd6d4b99e8772eb3790eff78525bdd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

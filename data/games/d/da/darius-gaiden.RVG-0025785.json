@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0025785",
+  "title": "Darius Gaiden",
+  "releases": [
+    {
+      "id": "RVR-0026449",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Darius Gaiden (Europe)",
+          "serial": "T-8123H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Darius Gaiden (Japan) (3M)",
+          "serial": "T-1102G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Darius Gaiden (Japan) (Rev A)",
+          "serial": "T-1102G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Darius Gaiden (USA)",
+          "serial": "T-8123H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

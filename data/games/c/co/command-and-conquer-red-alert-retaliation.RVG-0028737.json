@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028737",
+  "title": "Command & Conquer - Red Alert - Retaliation",
+  "releases": [
+    {
+      "id": "RVR-0029401",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Command & Conquer - Red Alert - Retaliation (Europe) (Disc 1) (Allies)",
+          "serial": "SLES-01343",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Command & Conquer - Red Alert - Retaliation (Europe) (Disc 2) (Soviet)",
+          "serial": "SLES-11343",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Command & Conquer - Red Alert - Retaliation (USA) (Disc 1) (Allies)",
+          "serial": "SLUS-00665",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Command & Conquer - Red Alert - Retaliation (USA) (Disc 2) (Soviet)",
+          "serial": "SLUS-00667",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

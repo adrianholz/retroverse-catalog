@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037714",
+  "title": "Nitrobike",
+  "releases": [
+    {
+      "id": "RVR-0038378",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Nitrobike (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-55192",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nitrobike (USA) (En,Fr,Es)",
+          "serial": "SLUS-21738",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

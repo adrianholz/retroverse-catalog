@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027924",
+  "title": "007 - Tomorrow Never Dies",
+  "releases": [
+    {
+      "id": "RVR-0028588",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "007 - Tomorrow Never Dies (Europe)",
+          "serial": "SLES-01324",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Tomorrow Never Dies (Japan)",
+          "serial": "SLPS-02604",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Tomorrow Never Dies (USA)",
+          "serial": "SLUS-00975, SLUS-00975CE, SLUS-00975GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

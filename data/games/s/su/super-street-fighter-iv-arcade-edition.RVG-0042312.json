@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042312",
+  "title": "Super Street Fighter IV - Arcade Edition",
+  "releases": [
+    {
+      "id": "RVR-0042976",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Super Street Fighter IV - Arcade Edition (Europe) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "BLES-00770/AE, BLES-00770/E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter IV - Arcade Edition (Japan)",
+          "serial": "BLJM-55036, BLJM-60364",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter IV - Arcade Edition (USA, Asia) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "BLAS-50436, BLUS-30793",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

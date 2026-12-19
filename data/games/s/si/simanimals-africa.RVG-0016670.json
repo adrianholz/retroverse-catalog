@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016670",
+  "title": "SimAnimals - Africa",
+  "releases": [
+    {
+      "id": "RVR-0016920",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "SimAnimals - Africa (Europe) (En,Ja,Fr,De,Nl,Pt)",
+          "serial": "C27P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimAnimals - Africa (Japan) (En,Ja)",
+          "serial": "C27J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimAnimals - Africa (USA) (En,Ja,Fr,De,Nl,Pt)",
+          "serial": "C27E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

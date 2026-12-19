@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030121",
+  "title": "Harukaze Sentai V-Force",
+  "releases": [
+    {
+      "id": "RVR-0030785",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Harukaze Sentai V-Force (Japan) (Disc 1)",
+          "serial": "SLPS-00578, SLPS-02340",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harukaze Sentai V-Force (Japan) (Disc 2)",
+          "serial": "SLPS-00579, SLPS-02341",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harukaze Sentai V-Force (Japan) (Disc 3)",
+          "serial": "SLPS-00580, SLPS-02342",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

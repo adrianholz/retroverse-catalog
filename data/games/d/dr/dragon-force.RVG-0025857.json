@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0025857",
+  "title": "Dragon Force",
+  "releases": [
+    {
+      "id": "RVR-0026521",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Dragon Force (Europe)",
+          "serial": "MK81382-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Force (Japan) (4M)",
+          "serial": "GS-9028",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Force (Japan) (Rev A) (10M)",
+          "serial": "GS-9028, GS-9145",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Force (USA)",
+          "serial": "T-12703H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

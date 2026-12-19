@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034737",
+  "title": "Champions - Return to Arms",
+  "releases": [
+    {
+      "id": "RVR-0035401",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Champions - Return to Arms (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-53039",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Champions - Return to Arms (USA) (v1.01)",
+          "serial": "SLUS-20973",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Champions - Return to Arms (USA) (v2.00)",
+          "serial": "SLUS-20973",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

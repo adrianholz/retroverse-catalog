@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011419",
+  "title": "Monster Jam - Maximum Destruction",
+  "year": 2002,
+  "developer": "Unique Development Studios",
+  "releases": [
+    {
+      "id": "RVR-0011658",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Monster Jam - Maximum Destruction (Europe)",
+          "hash": "2dec48a670f8d26b39c538ff725e2bcf",
+          "serial": "AJAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Jam - Maximum Destruction (USA)",
+          "hash": "8ebf0a1c78ab2a874057d32d238303ff",
+          "serial": "AJAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

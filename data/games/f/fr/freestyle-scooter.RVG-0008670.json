@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0008670",
+  "title": "Freestyle Scooter",
+  "year": 2001,
+  "developer": "Crawfish Interactive",
+  "releases": [
+    {
+      "id": "RVR-0008873",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Freestyle Scooter (Europe)",
+          "hash": "0155bb1d60a477eeeb148033210eecf3",
+          "serial": "BRZP",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0011103",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Freestyle Scooter (Europe)",
+          "hash": "4cba219bcca2320ebf9c33410b6becde",
+          "serial": "ARFP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

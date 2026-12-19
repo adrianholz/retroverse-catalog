@@ -1,0 +1,48 @@
+{
+  "id": "RVG-0023804",
+  "title": "Hellfire",
+  "year": 1990,
+  "developer": "Toaplan",
+  "releases": [
+    {
+      "id": "RVR-0024299",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Hellfire (Europe)",
+          "hash": "26f695adeabca0e2a31eee07ae2057c2",
+          "serial": "MK-1137-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hellfire (Japan) (En)",
+          "hash": "1e1950f384b6c2320e6d17c381c39d62",
+          "serial": "T-25073-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hellfire (Japan) (En) (Mega Drive Mini 2, Genesis Mini 2, Toaplan Arcade Garage)",
+          "hash": "bca6e6109e0d96329c49d9bb0a60b135",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hellfire (USA)",
+          "hash": "dbdc25c40b85e488a1e817557e3e375c",
+          "serial": "T-35036-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hellfire (USA) (Mega Drive Mini 2, Genesis Mini 2, Toaplan Arcade Garage)",
+          "hash": "d87387f76cd6c0535df3542eaf08101e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hellfire (World) (Retro-Bit)",
+          "hash": "03eabda143dbd1bb87ec66c11d7f7e4f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

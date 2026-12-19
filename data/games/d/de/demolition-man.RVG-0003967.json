@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0003967",
+  "title": "Demolition Man",
+  "year": 1995,
+  "releases": [
+    {
+      "id": "RVR-0003990",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Demolition Man (Europe)",
+          "hash": "2774c68a9a30f491d932319d3a2490db",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Demolition Man (USA)",
+          "hash": "53f35c2e352a75d1bc47339743895da9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

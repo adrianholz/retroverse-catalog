@@ -1,0 +1,43 @@
+{
+  "id": "RVG-0000051",
+  "title": "Air Fortress",
+  "year": 1986,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0000051",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Air Fortress (Europe)",
+          "hash": "a04148430a195947bffe83bbfd440495",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Air Fortress (Japan) (En)",
+          "hash": "1d7332a67a6e986df16e79689965904b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Air Fortress (USA)",
+          "hash": "30a0b2dfbc6018e4abcc9a89d5107b83",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0003360",
+      "system": "fds",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Air Fortress (Japan) (Proto) (1986-10-20)",
+          "hash": "1e6853a0d4c2b3be38f14a73cf031c66",
+          "serial": "RAMD",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

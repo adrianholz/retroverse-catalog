@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0000363",
+  "title": "Don Doko Don",
+  "year": 1990,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0000363",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Don Doko Don (Japan)",
+          "hash": "b8f26746fc437f677b986e7dcd5c65f5",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0048907",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Don Doko Don! (Japan)",
+          "hash": "5d27b090b2e630a30b60341cb47606a7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

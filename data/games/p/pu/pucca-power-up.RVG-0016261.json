@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016261",
+  "title": "Pucca - Power Up",
+  "releases": [
+    {
+      "id": "RVR-0016511",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Pucca - Power Up (Europe) (En,Fr,De,Es,It)",
+          "serial": "BU9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pucca - Power Up (Korea)",
+          "serial": "BKQK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pucca - Power Up (USA)",
+          "serial": "BKQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

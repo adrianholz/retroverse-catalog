@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019979",
+  "title": "Teenage Mutant Ninja Turtles 2 - Battle Nexus",
+  "releases": [
+    {
+      "id": "RVR-0020230",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Teenage Mutant Ninja Turtles 2 - Battle Nexus (Europe) (En,Fr,De,Es,It) (Disc 1)",
+          "serial": "DL-DOL-GNIP-0-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles 2 - Battle Nexus (Europe) (En,Fr,De,Es,It) (Disc 2)",
+          "serial": "DL-DOL-GNIP-1-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles 2 - Battle Nexus (USA) (Disc 1)",
+          "serial": "DL-DOL-GNIE-0-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles 2 - Battle Nexus (USA) (Disc 2)",
+          "serial": "DL-DOL-GNIE-1-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

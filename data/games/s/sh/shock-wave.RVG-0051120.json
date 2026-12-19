@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0051120",
+  "title": "Shock Wave",
+  "releases": [
+    {
+      "id": "RVR-0051922",
+      "system": "3do",
+      "versions": [
+        {
+          "name": "Shock Wave (Japan)",
+          "serial": "FZ-SJ1657",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shock Wave (Korea)",
+          "serial": "GDT-GA-101",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shock Wave (USA) (Rev 1)",
+          "serial": "7222",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

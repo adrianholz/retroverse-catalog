@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0004053",
+  "title": "Dungeon Master",
+  "year": 1991,
+  "developer": "FTL Games",
+  "releases": [
+    {
+      "id": "RVR-0004076",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Dungeon Master (Europe)",
+          "hash": "1036e94c19d336069adde20d5a2ff15f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dungeon Master (Japan)",
+          "hash": "d98006962c82fc2268d673f4c1b0254a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dungeon Master (Japan) (Rev 1)",
+          "hash": "19d50794ff397278e11dbf3fbef58a58",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dungeon Master (USA)",
+          "hash": "3d1b171d7486438af2d9ec3d98b155cd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

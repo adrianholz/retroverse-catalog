@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015093",
+  "title": "Mahjong",
+  "releases": [
+    {
+      "id": "RVR-0015343",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Mahjong (Europe) (En,Fr,De,Es,It)",
+          "serial": "AXOX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mahjong (Germany) (En,De)",
+          "serial": "AXOP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

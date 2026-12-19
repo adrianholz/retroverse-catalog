@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000484",
+  "title": "Family Mahjong",
+  "year": 1987,
+  "developer": "Nichibutsu",
+  "releases": [
+    {
+      "id": "RVR-0000484",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Family Mahjong (Japan)",
+          "hash": "9430962b99eaec0f191f76cf1618bc06",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Family Mahjong (Japan) (Rev 1)",
+          "hash": "97400ffa7cc140e028e2c49177689c33",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

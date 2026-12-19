@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034014",
+  "title": "XS Moto",
+  "releases": [
+    {
+      "id": "RVR-0034678",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "XS Moto (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-04095, SLES-040952",
+          "source": "libretro-database"
+        },
+        {
+          "name": "XS Moto (USA)",
+          "serial": "SLUS-01506",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

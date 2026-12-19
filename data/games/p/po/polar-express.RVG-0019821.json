@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019821",
+  "title": "The Polar Express",
+  "releases": [
+    {
+      "id": "RVR-0020072",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Polar Express, The (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GP3P-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Polar Express, The (USA)",
+          "serial": "DL-DOL-GP3E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

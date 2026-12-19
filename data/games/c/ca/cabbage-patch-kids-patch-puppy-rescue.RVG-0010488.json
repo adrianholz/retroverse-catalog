@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010488",
+  "title": "Cabbage Patch Kids - The Patch Puppy Rescue",
+  "year": 2006,
+  "developer": "1st Playable Productions",
+  "releases": [
+    {
+      "id": "RVR-0010716",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Cabbage Patch Kids - The Patch Puppy Rescue (Europe)",
+          "hash": "25998f81ba65037dcde78250b7d2c28b",
+          "serial": "BCGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cabbage Patch Kids - The Patch Puppy Rescue (USA)",
+          "hash": "f05560ae14f622de028308b372ab2fe3",
+          "serial": "BCGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

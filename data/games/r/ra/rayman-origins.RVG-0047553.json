@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047553",
+  "title": "Rayman Origins",
+  "releases": [
+    {
+      "id": "RVR-0048217",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Rayman Origins (Russia) (Pl,Ru)",
+          "serial": "US-2180",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman Origins (UK)",
+          "serial": "US-2180",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman Origins (USA, Europe) (En,Fr,De,Es,It,Nl,Pt)",
+          "serial": "US-2180",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

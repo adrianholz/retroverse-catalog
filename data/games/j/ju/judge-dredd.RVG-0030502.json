@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0030502",
+  "title": "Judge Dredd",
+  "releases": [
+    {
+      "id": "RVR-0031166",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Judge Dredd (Europe)",
+          "serial": "SLES-00755",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Judge Dredd (USA)",
+          "serial": "SLUS-00630",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

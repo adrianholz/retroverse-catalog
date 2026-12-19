@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011195",
+  "title": "LEGO Racers 2",
+  "year": 2001,
+  "developer": "Pocket Studios",
+  "releases": [
+    {
+      "id": "RVR-0011432",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "LEGO Racers 2 (Europe) (En,Fr,De,Es,It,Nl,Sv,Da)",
+          "hash": "39a754c5e3f4c7624a26e5fa97a2d178",
+          "serial": "ALRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Racers 2 (USA) (En,Fr)",
+          "hash": "35ca3b91976497cc24384f9367f16462",
+          "serial": "ALRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

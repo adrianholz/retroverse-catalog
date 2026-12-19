@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0037965",
+  "title": "Oni",
+  "releases": [
+    {
+      "id": "RVR-0038629",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Oni (Europe)",
+          "serial": "SLES-50134",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Oni (France)",
+          "serial": "SLES-50176",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Oni (Germany)",
+          "serial": "SLES-50177",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Oni (Italy)",
+          "serial": "SLES-50178",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Oni (Spain)",
+          "serial": "SLES-50179",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Oni (USA)",
+          "serial": "SLUS-20064",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

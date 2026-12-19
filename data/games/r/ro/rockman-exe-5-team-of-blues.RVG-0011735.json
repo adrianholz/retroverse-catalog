@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011735",
+  "title": "Rockman EXE 5 - Team of Blues",
+  "year": 2004,
+  "developer": "Capcom Production Studio 2",
+  "releases": [
+    {
+      "id": "RVR-0011979",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Rockman EXE 5 - Team of Blues (Japan)",
+          "hash": "0a4f344622606fb7e6470c169cf934f6",
+          "serial": "BRBJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman EXE 5 - Team of Blues (Japan) (Virtual Console)",
+          "hash": "0681007c0e1dafb25c4179b6b90e47df",
+          "serial": "BRBJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

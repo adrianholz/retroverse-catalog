@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011715",
+  "title": "Road Rash - Jailbreak",
+  "year": 2003,
+  "developer": "Magic Pockets",
+  "releases": [
+    {
+      "id": "RVR-0011958",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Road Rash - Jailbreak (Europe) (En,Fr,De,Es,It)",
+          "hash": "caa90efa07194408be977cfff5f985bf",
+          "serial": "A9RP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Road Rash - Jailbreak (USA)",
+          "hash": "0a4da0bbdad29f2faa5584b49b0a4f5d",
+          "serial": "A9RE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

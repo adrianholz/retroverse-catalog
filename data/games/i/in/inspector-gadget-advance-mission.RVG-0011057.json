@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011057",
+  "title": "Inspector Gadget - Advance Mission",
+  "year": 2001,
+  "developer": "Magic Pockets",
+  "releases": [
+    {
+      "id": "RVR-0011294",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Inspector Gadget - Advance Mission (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "f291756b7731354c0d912e8d6337b7fe",
+          "serial": "AIGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Inspector Gadget - Advance Mission (USA)",
+          "hash": "881dd5c2d845a8fef7fc7badcf47d617",
+          "serial": "AIGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

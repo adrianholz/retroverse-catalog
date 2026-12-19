@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0018231",
+  "title": "Hey! Pikmin",
+  "releases": [
+    {
+      "id": "RVR-0018482",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Hey! Pikmin (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CTR-P-BRCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hey! Pikmin (Japan)",
+          "serial": "CTR-P-BRCJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hey! Pikmin (Korea)",
+          "serial": "CTR-P-BRCK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hey! Pikmin (USA)",
+          "serial": "CTR-P-BRCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

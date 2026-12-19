@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0001363",
+  "title": "Shadow of the Ninja",
+  "year": 1990,
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0001363",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Shadow of the Ninja (USA)",
+          "hash": "057707584b517b7e551b236ec7b0ee6d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow of the Ninja (USA) (Limited Run Games)",
+          "hash": "1b4d97568d508032d59868c7f01c7b99",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow of the Ninja (USA) (Sample)",
+          "hash": "9393d1725f0777a7014d4a73e76544a8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow of the Ninja (USA, Europe) (Virtual Console)",
+          "hash": "8b91b5697254eedb7d4e8e3fcd6718ec",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

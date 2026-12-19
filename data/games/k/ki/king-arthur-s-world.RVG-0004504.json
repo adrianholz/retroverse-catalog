@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004504",
+  "title": "King Arthur's World",
+  "year": 1993,
+  "developer": "Argonaut Software",
+  "releases": [
+    {
+      "id": "RVR-0004533",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "King Arthur's World (Europe)",
+          "hash": "3f73ad60ba1b1fb24345552311d2139c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King Arthur's World (USA)",
+          "hash": "2c09803c418da30c4fbd99c59ba057eb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

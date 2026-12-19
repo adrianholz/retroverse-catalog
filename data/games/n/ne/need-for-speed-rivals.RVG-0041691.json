@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041691",
+  "title": "Need for Speed - Rivals",
+  "releases": [
+    {
+      "id": "RVR-0042355",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Need for Speed - Rivals (Europe, Australia) (En,Fr,De,Es,It,Nl,Pl,Ru)",
+          "serial": "BLES-01894",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Rivals (Japan) (En,Ja)",
+          "serial": "BLJM-61070",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Rivals (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31201",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

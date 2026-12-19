@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016860",
+  "title": "Sports Collection",
+  "releases": [
+    {
+      "id": "RVR-0017110",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Sports Collection (Europe) (En,Fr,De,It)",
+          "serial": "B2UP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sports Collection (USA) (En,Fr)",
+          "serial": "B2UE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

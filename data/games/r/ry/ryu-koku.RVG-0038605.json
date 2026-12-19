@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038605",
+  "title": "Ryu-Koku",
+  "releases": [
+    {
+      "id": "RVR-0039269",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Ryu-Koku (Japan)",
+          "serial": "SLPM-66535",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ryu-Koku (Japan) (Genteiban)",
+          "serial": "SLPM-66534",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003242",
+  "title": "Videopoker Bonza",
+  "releases": [
+    {
+      "id": "RVR-0003242",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Videopoker Bonza (Russia) (Unl)",
+          "hash": "7d3da4a8889c50a736ea5ae42b689797",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Videopoker Bonza (Russia) (v1.1) (Unl)",
+          "hash": "d5af8cf0c021144806002ea85e24ed5f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

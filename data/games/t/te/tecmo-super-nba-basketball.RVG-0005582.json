@@ -1,0 +1,64 @@
+{
+  "id": "RVG-0005582",
+  "title": "Tecmo Super NBA Basketball",
+  "year": 1992,
+  "developer": "Tecmo",
+  "releases": [
+    {
+      "id": "RVR-0005622",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Tecmo Super NBA Basketball (Australia)",
+          "hash": "28e3f5814505cd0ad7883e820add7fa4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tecmo Super NBA Basketball (Europe)",
+          "hash": "5637de79e862b25451edaf6c9466ec29",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tecmo Super NBA Basketball (Japan) (En)",
+          "hash": "0d1561450c26b5f0b85e3a0752aedc7e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tecmo Super NBA Basketball (Japan) (En) (Rev 1)",
+          "hash": "3e87411742b25bc178e5be04fe9644cd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tecmo Super NBA Basketball (USA) (SNS-NA)",
+          "hash": "b496e5f78ec53c3222b58535617e108b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tecmo Super NBA Basketball (USA) (SNS-XM)",
+          "hash": "762557921081e2ade5d3f1ec599892e5",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024929",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Tecmo Super NBA Basketball (Japan) (En)",
+          "hash": "6c4dc1b2efcbeb1216f3a002a5a15b46",
+          "serial": "T-36033-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tecmo Super NBA Basketball (USA)",
+          "hash": "d6de12d1e1a2c21a93367a041a3b3f4b",
+          "serial": "T-36026-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

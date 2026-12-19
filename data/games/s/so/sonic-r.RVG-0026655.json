@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026655",
+  "title": "Sonic R",
+  "releases": [
+    {
+      "id": "RVR-0027319",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Sonic R (Europe)",
+          "serial": "MK81800-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic R (Japan) (2M)",
+          "serial": "GS-9170",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic R (USA, Brazil)",
+          "serial": "191306, 81800",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

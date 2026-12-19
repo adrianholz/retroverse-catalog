@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040890",
+  "title": "DmC - Devil May Cry",
+  "releases": [
+    {
+      "id": "RVR-0041554",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "DmC - Devil May Cry (Europe) (En,Fr,De,Es,It,Nl,Pt,Pl,Ru)",
+          "serial": "BLES-01698",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DmC - Devil May Cry (Japan) (En,Ja)",
+          "serial": "BLJM-60502",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DmC - Devil May Cry (USA, Korea) (En,Fr,De,Es,It,Nl,Pt,Pl,Ru)",
+          "serial": "BLKS-20411, BLUS-30723",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029033",
+  "title": "Destruction Derby",
+  "releases": [
+    {
+      "id": "RVR-0029697",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Destruction Derby (Europe)",
+          "serial": "SCES-00008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Destruction Derby (Japan)",
+          "serial": "SIPS-60001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Destruction Derby (USA)",
+          "serial": "SCUS-94302",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

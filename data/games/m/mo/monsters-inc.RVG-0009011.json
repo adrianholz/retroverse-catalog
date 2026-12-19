@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0009011",
+  "title": "Monsters, Inc.",
+  "year": 2002,
+  "developer": "Vicarious Vision",
+  "releases": [
+    {
+      "id": "RVR-0009226",
+      "system": "gbc",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Monsters, Inc. (Europe) (En,Es,Nl)",
+          "hash": "f3daa6ce7708668405674c735bea9745",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monsters, Inc. (Europe) (En,Fr,It)",
+          "hash": "d62e0c703bc1a84e0fce512f4b9c46e7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monsters, Inc. (Europe) (Rev 1)",
+          "hash": "4b684b00ecc0cf15536dc5ab58bdd470",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monsters, Inc. (USA, Europe)",
+          "hash": "5776965258ee78832e7eabc0db66ff4b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

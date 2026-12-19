@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033693",
+  "title": "Um Jammer Lammy",
+  "releases": [
+    {
+      "id": "RVR-0034357",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Um Jammer Lammy (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-01753",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Um Jammer Lammy (Japan)",
+          "serial": "SCPS-18011, SCPS-91226, SCPS-91325",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Um Jammer Lammy (USA)",
+          "serial": "SCUS-94448",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

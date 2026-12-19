@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023688",
+  "title": "Dynamite Headdy",
+  "year": 1994,
+  "developer": "Treasure",
+  "releases": [
+    {
+      "id": "RVR-0024159",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Dynamite Headdy (Japan)",
+          "hash": "cdb36911439289d3453060f58682057c",
+          "serial": "G-004117-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dynamite Headdy (USA, Europe)",
+          "hash": "d11ec9b230e88403cd75ef186a884c97",
+          "serial": "MK-1543-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

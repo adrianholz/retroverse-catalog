@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028394",
+  "title": "Blade",
+  "releases": [
+    {
+      "id": "RVR-0029058",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Blade (Europe)",
+          "serial": "SLES-03213",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blade (France)",
+          "serial": "SLES-03214",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blade (Germany)",
+          "serial": "SLES-03215",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blade (USA)",
+          "serial": "SLUS-01215",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

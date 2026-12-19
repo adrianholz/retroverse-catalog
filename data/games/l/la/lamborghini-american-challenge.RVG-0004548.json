@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004548",
+  "title": "Lamborghini American Challenge",
+  "year": 1993,
+  "developer": "Titus France",
+  "releases": [
+    {
+      "id": "RVR-0004577",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Lamborghini American Challenge (Europe)",
+          "hash": "29d3a2a6b39c83e464b6e6450c1f70b9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lamborghini American Challenge (USA)",
+          "hash": "08d373c5a350eb7b7f593657e2a5f252",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

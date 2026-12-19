@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002301",
+  "title": "Flappy Block",
+  "releases": [
+    {
+      "id": "RVR-0002301",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Flappy Block (World) (Proto 1) (Aftermarket) (Unl)",
+          "hash": "1072ce51443383be69a62004c72d8a81",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flappy Block (World) (Proto 2) (Aftermarket) (Unl)",
+          "hash": "955f2631cd2a73aeb50dc5cff0783f97",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

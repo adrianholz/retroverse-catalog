@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0042386",
+  "title": "Tom Clancy's Splinter Cell - Blacklist",
+  "releases": [
+    {
+      "id": "RVR-0043050",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Tom Clancy's Splinter Cell - Blacklist (Europe) (En,Cs,Hu)",
+          "serial": "BLES-01879",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell - Blacklist (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Pl)",
+          "serial": "BLES-01766",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell - Blacklist (Japan, Asia) (En,Ja,Zh,Ko)",
+          "serial": "BLAS-50612, BLJM-61057, BLKS-20429",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell - Blacklist (Russia)",
+          "serial": "BLES-01878",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell - Blacklist (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31025",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028205",
+  "title": "Astronoka",
+  "releases": [
+    {
+      "id": "RVR-0028869",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Astronoka (Japan) (Demo Movie)",
+          "serial": "SLPM-80278",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Astronoka (Japan) (Disc 1)",
+          "serial": "SLPM-86088",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Astronoka (Japan, Asia) (Taikenban)",
+          "serial": "SCPS-45310, SLPM-86107",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

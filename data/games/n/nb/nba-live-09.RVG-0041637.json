@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041637",
+  "title": "NBA Live 09",
+  "releases": [
+    {
+      "id": "RVR-0042301",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "NBA Live 09 (Asia) (En,Fr,De,Es,It)",
+          "serial": "BLAS-50070",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 09 (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00302",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 09 (Japan)",
+          "serial": "BLJM-60096",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 09 (USA) (En,Fr)",
+          "serial": "BLUS-30173",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

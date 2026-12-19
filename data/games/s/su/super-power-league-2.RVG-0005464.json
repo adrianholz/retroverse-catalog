@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005464",
+  "title": "Super Power League 2",
+  "year": 1994,
+  "developer": "Now Production",
+  "releases": [
+    {
+      "id": "RVR-0005503",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Super Power League 2 (Japan)",
+          "hash": "fe589848de9e8bda5f8dbae6b5e22152",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Power League 2 (Japan) (Rev 1)",
+          "hash": "60d064bcea06ae5bffb333efb6fc878a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

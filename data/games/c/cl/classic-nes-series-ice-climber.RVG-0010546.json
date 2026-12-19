@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0010546",
+  "title": "Classic NES Series - Ice Climber",
+  "year": 2004,
+  "developer": "Nintendo R&D1",
+  "releases": [
+    {
+      "id": "RVR-0010775",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Classic NES Series - Ice Climber (USA, Europe)",
+          "hash": "bc62fa1f6a3f1421c802aba76f1f4732",
+          "serial": "FICE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

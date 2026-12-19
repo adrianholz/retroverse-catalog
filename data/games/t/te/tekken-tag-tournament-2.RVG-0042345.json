@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042345",
+  "title": "Tekken Tag Tournament 2",
+  "releases": [
+    {
+      "id": "RVR-0043009",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Tekken Tag Tournament 2 (Europe) (En,Ja,Fr,De,Es,It,Ko,Ru)",
+          "serial": "BLES-01702",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken Tag Tournament 2 (Japan, Asia) (En,Ja,Fr,De,Es,It,Ko,Ru)",
+          "serial": "BLAS-50506, BLAS-50666, BLJS-10187, BLJS-50033",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken Tag Tournament 2 (USA) (En,Ja,Fr,De,Es,It,Ko,Ru)",
+          "serial": "BLUS-31002",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041693",
+  "title": "Need for Speed - The Run",
+  "releases": [
+    {
+      "id": "RVR-0042357",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Need for Speed - The Run (Europe) (En,Fr,De,Es,It,Nl,Pl,Ru)",
+          "serial": "BLES-01298",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - The Run (Japan)",
+          "serial": "BLJM-60533",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - The Run (USA, Asia) (En,Fr,Es)",
+          "serial": "BLAS-50401, BLUS-30757LE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

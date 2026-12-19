@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0030837",
+  "title": "Lifeforce Tenka",
+  "releases": [
+    {
+      "id": "RVR-0031501",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Lifeforce Tenka (Europe)",
+          "serial": "SLES-00613",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lifeforce Tenka (France)",
+          "serial": "SLES-00614",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lifeforce Tenka (Germany)",
+          "serial": "SLES-00615",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lifeforce Tenka (Italy)",
+          "serial": "SLES-00616",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lifeforce Tenka (Spain)",
+          "serial": "SLES-00617",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

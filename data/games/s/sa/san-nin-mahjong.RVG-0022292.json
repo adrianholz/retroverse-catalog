@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022292",
+  "title": "San-nin Mahjong",
+  "year": 1984,
+  "developer": "Tsukuda Original",
+  "releases": [
+    {
+      "id": "RVR-0022545",
+      "system": "sg1000",
+      "year": 1984,
+      "versions": [
+        {
+          "name": "San-nin Mahjong (Japan) (Othello Multivision)",
+          "hash": "cf02277eacdf348dbde960769a0b0d55",
+          "source": "libretro-database"
+        },
+        {
+          "name": "San-nin Mahjong (Japan) (Othello Multivision) (Alt)",
+          "hash": "6cd591be7b3aa4ed9c1f7038c581106a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020503",
+  "title": "De Blob",
+  "releases": [
+    {
+      "id": "RVR-0020754",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "De Blob (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-R6BP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "De Blob (Scandinavia) (En,Sv,No,Da,Fi)",
+          "serial": "RVL-R6BX-SCN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "De Blob (USA) (En,Fr,Es)",
+          "serial": "RVL-R6BE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

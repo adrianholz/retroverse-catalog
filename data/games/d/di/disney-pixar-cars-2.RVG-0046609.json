@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046609",
+  "title": "Disney-Pixar Cars 2",
+  "releases": [
+    {
+      "id": "RVR-0047273",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Disney-Pixar Cars 2 (Europe) (Fr,De,It)",
+          "serial": "BV-2046",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars 2 (Russia)",
+          "serial": "BV-2046",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars 2 (USA, Europe) (En,Fr,Es,It,Nl)",
+          "serial": "BV-2046",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

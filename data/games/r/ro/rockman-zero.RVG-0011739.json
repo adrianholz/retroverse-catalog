@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011739",
+  "title": "Rockman Zero",
+  "year": 2002,
+  "developer": "Inti Creates",
+  "releases": [
+    {
+      "id": "RVR-0011983",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Rockman Zero (Japan)",
+          "hash": "a8110c3928caffb9a73b48a009f9044f",
+          "serial": "ARZJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman Zero (Japan) (Virtual Console)",
+          "hash": "7ab8dcd02c665b442b6ddf6b3556e4e4",
+          "serial": "ARZJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

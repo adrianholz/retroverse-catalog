@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0021415",
+  "title": "Need for Speed - Carbon",
+  "releases": [
+    {
+      "id": "RVR-0021666",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Need for Speed - Carbon (Europe)",
+          "serial": "RVL-RNSP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Carbon (France)",
+          "serial": "RVL-RNSF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Carbon (Germany)",
+          "serial": "RVL-RNSD-NOE-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Carbon (Japan)",
+          "serial": "RVL-RNSJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Carbon (USA)",
+          "serial": "RVL-RNSE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

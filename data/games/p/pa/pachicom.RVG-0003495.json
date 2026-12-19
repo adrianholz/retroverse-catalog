@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0003495",
+  "title": "Pachicom",
+  "year": 1988,
+  "developer": "Shouei System",
+  "releases": [
+    {
+      "id": "RVR-0003504",
+      "system": "fds",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Pachicom (Japan) (Disk Writer)",
+          "hash": "7fa925079d3f3bd9b2ab1afa6d676f4a",
+          "serial": "PCD",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

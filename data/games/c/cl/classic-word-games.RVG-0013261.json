@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013261",
+  "title": "Classic Word Games",
+  "releases": [
+    {
+      "id": "RVR-0013511",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Classic Word Games (Europe) (NDSi Enhanced)",
+          "serial": "VCWV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Classic Word Games (USA) (NDSi Enhanced)",
+          "serial": "VCWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

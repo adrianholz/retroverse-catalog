@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005552",
+  "title": "T2 - The Arcade Game",
+  "year": 1993,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0005591",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "T2 - The Arcade Game (Europe)",
+          "hash": "3af126f4b6e5e0af52ecc734fa5d12cf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "T2 - The Arcade Game (Japan)",
+          "hash": "060c2f08f03bfab47ec283b9562f4a2d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "T2 - The Arcade Game (USA)",
+          "hash": "49a4cf748b491f6e7bdbfc86f2cf4d16",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0027676",
+  "title": "Silver",
+  "releases": [
+    {
+      "id": "RVR-0028340",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Silver (Europe) (En,Nl)",
+          "serial": "T-15109D-91",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silver (France) (Fr,It,Pt)",
+          "serial": "T-15109D-92",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silver (Germany)",
+          "serial": "T-15109D-18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silver (Spain)",
+          "serial": "T-15109D-06",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silver (USA)",
+          "serial": "T-15108N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

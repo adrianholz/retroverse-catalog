@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0001741",
+  "title": "Yoshi",
+  "year": 1992,
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0001741",
+      "system": "nes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Yoshi (USA)",
+          "hash": "7475cb5f648d86da02d3f6e4197c974c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008237",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Yoshi (USA)",
+          "hash": "a8804c8514619cc918960c2008ed65d1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0010299",
+  "title": "Advance Wars 2 - Black Hole Rising",
+  "year": 2003,
+  "developer": "Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0010521",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Advance Wars 2 - Black Hole Rising (Europe) (En,Fr,De,Es,It)",
+          "hash": "ad4cf738f97416827baf17d6c43576d7",
+          "serial": "AW2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Advance Wars 2 - Black Hole Rising (Europe) (En,Fr,De,Es,It) (Virtual Console)",
+          "hash": "24409e68056b96bd4530d774f163d798",
+          "serial": "AW2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Advance Wars 2 - Black Hole Rising (USA)",
+          "hash": "46599031ef71117c587bd3666c326c07",
+          "serial": "AW2E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Advance Wars 2 - Black Hole Rising (USA) (Virtual Console)",
+          "hash": "4db9e72d1867b8f4f745d54486bb6cf4",
+          "serial": "AW2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

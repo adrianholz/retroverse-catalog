@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0016996",
+  "title": "TOEIC Test DS Training",
+  "releases": [
+    {
+      "id": "RVR-0017246",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "TOEIC Test DS Training (Japan)",
+          "serial": "AEYJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TOEIC Test DS Training (Japan) (Rev 1)",
+          "serial": "AEYJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TOEIC Test DS Training (Japan) (Rev 2)",
+          "serial": "AEYJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TOEIC Test DS Training (Japan) (Rev 3)",
+          "serial": "AEYJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TOEIC Test DS Training (Korea)",
+          "serial": "AEYK",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

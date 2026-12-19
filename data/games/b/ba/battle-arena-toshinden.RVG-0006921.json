@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0006921",
+  "title": "Battle Arena Toshinden",
+  "year": 1996,
+  "developer": "Tamsoft",
+  "releases": [
+    {
+      "id": "RVR-0006979",
+      "system": "gb",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Battle Arena Toshinden (Europe) (SGB Enhanced)",
+          "hash": "3e986cf3598e0a690fed48aa8c7d95b1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battle Arena Toshinden (USA) (SGB Enhanced)",
+          "hash": "75b5f31fbacb972fc104b3e77d09003b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

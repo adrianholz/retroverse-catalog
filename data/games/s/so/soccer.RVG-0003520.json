@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0003520",
+  "title": "Soccer",
+  "year": 1986,
+  "developer": "Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0003530",
+      "system": "fds",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Soccer (Japan) (En)",
+          "hash": "2be4505173df2936b7992030ec4a38e5",
+          "serial": "SCC",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

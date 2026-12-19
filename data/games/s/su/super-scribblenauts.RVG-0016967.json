@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0016967",
+  "title": "Super Scribblenauts",
+  "releases": [
+    {
+      "id": "RVR-0017217",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Super Scribblenauts (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BH2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Scribblenauts (Europe) (En,Sv,No,Da,Fi)",
+          "serial": "BH2X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Scribblenauts (Japan)",
+          "serial": "BH2J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Scribblenauts (USA) (En,Fr,Es,Pt)",
+          "serial": "BH2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020955",
+  "title": "Inazuma Eleven Strikers",
+  "releases": [
+    {
+      "id": "RVR-0021206",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Inazuma Eleven Strikers (Europe) (En,Es,It)",
+          "serial": "RVL-STQX-EUB-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Inazuma Eleven Strikers (Europe) (En,Fr,De)",
+          "serial": "RVL-STQP-EUU-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Inazuma Eleven Strikers (Japan)",
+          "serial": "RVL-STQJ-JPN-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

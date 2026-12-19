@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040299",
+  "title": "X-Men Legends",
+  "releases": [
+    {
+      "id": "RVR-0040963",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "X-Men Legends (Europe)",
+          "serial": "SLES-52624",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Men Legends (Europe) (Fr,De)",
+          "serial": "SLES-52625",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Men Legends (USA)",
+          "serial": "SLUS-20656, SLUS-20656GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

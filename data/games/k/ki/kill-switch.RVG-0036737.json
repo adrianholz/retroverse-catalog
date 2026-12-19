@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036737",
+  "title": "Kill Switch",
+  "releases": [
+    {
+      "id": "RVR-0037401",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Kill Switch (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-52124",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kill Switch (USA)",
+          "serial": "SLUS-20706",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

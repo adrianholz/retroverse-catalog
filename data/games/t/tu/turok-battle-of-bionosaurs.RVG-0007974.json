@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007974",
+  "title": "Turok - Battle of the Bionosaurs",
+  "developer": "Bit Managers",
+  "releases": [
+    {
+      "id": "RVR-0008157",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Turok - Battle of the Bionosaurs (Japan)",
+          "hash": "412075e19f160df8c3571ae37184d827",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turok - Battle of the Bionosaurs (USA, Europe) (En,Fr,De,Es)",
+          "hash": "fe68b048f7f77454f73ddef30c16316f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

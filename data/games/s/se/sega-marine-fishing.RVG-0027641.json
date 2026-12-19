@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027641",
+  "title": "Sega Marine Fishing",
+  "releases": [
+    {
+      "id": "RVR-0028305",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Sega Marine Fishing (Japan)",
+          "serial": "HDR-0104",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Marine Fishing (USA)",
+          "serial": "51096",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

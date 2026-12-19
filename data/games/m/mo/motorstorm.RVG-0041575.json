@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041575",
+  "title": "MotorStorm",
+  "releases": [
+    {
+      "id": "RVR-0042239",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "MotorStorm (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ko)",
+          "serial": "BCES-00006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotorStorm (Japan)",
+          "serial": "BCJS-30004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotorStorm (Korea)",
+          "serial": "BCKS-10002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotorStorm (USA) (En,Fr,Es) (FW1.32)",
+          "serial": "BCUS-98137",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotorStorm (USA) (En,Fr,Es) (FW1.80)",
+          "serial": "BCUS-98137",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

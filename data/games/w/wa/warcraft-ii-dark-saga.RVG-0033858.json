@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033858",
+  "title": "WarCraft II - The Dark Saga",
+  "releases": [
+    {
+      "id": "RVR-0034522",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "WarCraft II - The Dark Saga (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-00878",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WarCraft II - The Dark Saga (Japan)",
+          "serial": "SLPS-01098",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WarCraft II - The Dark Saga (USA) (En,Fr,De,Es,It)",
+          "serial": "SLUS-00480",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

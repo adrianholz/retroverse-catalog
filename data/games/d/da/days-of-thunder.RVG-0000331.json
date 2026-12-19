@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0000331",
+  "title": "Days of Thunder",
+  "year": 1990,
+  "developer": "Beam Software",
+  "releases": [
+    {
+      "id": "RVR-0000331",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Days of Thunder (Europe)",
+          "hash": "3ddd6f49d6ef6afda9199e00b1cc5044",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Days of Thunder (USA)",
+          "hash": "dd43d6ac1ce78b0162cc5bd2fd17087b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Days of Thunder (USA) (Proto)",
+          "hash": "90f0516d372eca5678d3a7fbd81f6397",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

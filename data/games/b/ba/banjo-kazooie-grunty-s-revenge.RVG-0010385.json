@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0010385",
+  "title": "Banjo-Kazooie - Grunty's Revenge",
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0010608",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Banjo-Kazooie - Grunty's Revenge (Europe) (En,Fr,De)",
+          "hash": "1e32d754b8a874d279086f98cf523dfd",
+          "serial": "BKZX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Banjo-Kazooie - Grunty's Revenge (USA, Europe)",
+          "hash": "4781a8e513de51ab90292c321ac34374",
+          "serial": "BKZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

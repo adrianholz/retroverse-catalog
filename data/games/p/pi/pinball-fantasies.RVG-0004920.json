@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0004920",
+  "title": "Pinball Fantasies",
+  "year": 1995,
+  "developer": "Digital Illusions",
+  "releases": [
+    {
+      "id": "RVR-0004953",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Pinball Fantasies (Europe)",
+          "hash": "45cd17baafaf982f16e6efd0b7ce178d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pinball Fantasies (USA)",
+          "hash": "5a57afcc8b3bdef1f56cc24c152eb9fc",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007786",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Pinball Fantasies (USA, Europe)",
+          "hash": "3496b0cab86ae1981142c0ddb9ae6183",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

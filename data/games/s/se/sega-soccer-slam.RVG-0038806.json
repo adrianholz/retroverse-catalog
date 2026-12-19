@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038806",
+  "title": "Sega Soccer Slam",
+  "releases": [
+    {
+      "id": "RVR-0039470",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Sega Soccer Slam (Europe)",
+          "serial": "SLES-51125",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Soccer Slam (USA)",
+          "serial": "SLUS-20509",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

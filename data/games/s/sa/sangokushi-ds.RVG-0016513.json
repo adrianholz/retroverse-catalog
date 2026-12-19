@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016513",
+  "title": "Sangokushi DS",
+  "releases": [
+    {
+      "id": "RVR-0016763",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Sangokushi DS (Japan)",
+          "serial": "A3GJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sangokushi DS (Japan) (Rev 1)",
+          "serial": "A3GJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sangokushi DS (Japan) (Rev 2)",
+          "serial": "A3GJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

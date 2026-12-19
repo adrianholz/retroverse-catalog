@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0010470",
+  "title": "Bratz - Rock Angelz",
+  "year": 2005,
+  "developer": "Altron",
+  "releases": [
+    {
+      "id": "RVR-0010694",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Bratz - Rock Angelz (France)",
+          "hash": "d6482e271791cd7b324c36b55ca3b693",
+          "serial": "BRRF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - Rock Angelz (Germany)",
+          "hash": "1176113fe66cf20d5d00def9fbda8c20",
+          "serial": "BRRD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - Rock Angelz (Spain)",
+          "hash": "6d8f418e5b5ef1929ca9518c34d0bde6",
+          "serial": "BRRS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - Rock Angelz (USA, Europe)",
+          "hash": "874aa5c4c6217febec6405a22d7bc9ef",
+          "serial": "BRRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

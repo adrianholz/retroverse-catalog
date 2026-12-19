@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027812",
+  "title": "Virtua Fighter 3tb",
+  "releases": [
+    {
+      "id": "RVR-0028476",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Virtua Fighter 3tb (Europe)",
+          "serial": "950-0005-50, MK-51001-53",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter 3tb (Japan)",
+          "serial": "HDR-0002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter 3tb (Japan) (Rev 1)",
+          "serial": "HDR-0017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter 3tb (USA)",
+          "serial": "51001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

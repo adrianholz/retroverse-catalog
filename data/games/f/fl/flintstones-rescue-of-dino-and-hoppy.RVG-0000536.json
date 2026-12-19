@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0000536",
+  "title": "The Flintstones - The Rescue of Dino & Hoppy",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0000536",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Flintstones, The - The Rescue of Dino & Hoppy (Europe)",
+          "hash": "3cc1cc72497cbf67aa00482e02d2acac",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flintstones, The - The Rescue of Dino & Hoppy (Japan)",
+          "hash": "70a18ffd76da0c22abc9706714d4cbac",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flintstones, The - The Rescue of Dino & Hoppy (USA)",
+          "hash": "2a5c4d22312d8151d1582d8abdb9eb5e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

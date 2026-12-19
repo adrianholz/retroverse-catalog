@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0011913",
+  "title": "Star Wars - Episode III - Revenge of the Sith",
+  "year": 2005,
+  "releases": [
+    {
+      "id": "RVR-0012161",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Star Wars - Episode III - Revenge of the Sith (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "8942d8c65e680853e1407108857bb732",
+          "serial": "BE3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Episode III - Revenge of the Sith (USA) (En,Fr,Es)",
+          "hash": "6c44b49d69e6c0576197742f20250c40",
+          "serial": "BE3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

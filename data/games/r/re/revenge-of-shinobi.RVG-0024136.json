@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0024136",
+  "title": "The Revenge of Shinobi",
+  "releases": [
+    {
+      "id": "RVR-0024711",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Revenge of Shinobi, The (Japan, USA) (En)",
+          "hash": "c296021f74ab1192ed7e1865cdebc972",
+          "serial": "00001105-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Revenge of Shinobi, The (USA, Europe)",
+          "hash": "b7eeed1bd8420ce1d895b2ca46a0643a",
+          "serial": "00001105-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Revenge of Shinobi, The (USA, Europe) (Rev A)",
+          "hash": "84906f06b302216a6db943ee52a8956c",
+          "serial": "00001105-02",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Revenge of Shinobi, The (USA, Europe) (Rev B)",
+          "hash": "67e1e031cbeb4c6439a2d2b7e6b3eb90",
+          "serial": "00001105-03",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Revenge of Shinobi, The (World) (Rev B) (Virtual Console)",
+          "hash": "093990d7bbbe87770be6dbf0b569b8e1",
+          "serial": "00001105-03",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

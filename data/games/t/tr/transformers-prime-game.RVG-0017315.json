@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0017315",
+  "title": "Transformers Prime - The Game",
+  "releases": [
+    {
+      "id": "RVR-0017566",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Transformers Prime - The Game (Europe) (De,Sv)",
+          "serial": "TPTZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Transformers Prime - The Game (Europe) (Es,It)",
+          "serial": "TPTY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Transformers Prime - The Game (Europe) (Fr,Nl)",
+          "serial": "TPTX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Transformers Prime - The Game (United Kingdom)",
+          "serial": "TPTP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

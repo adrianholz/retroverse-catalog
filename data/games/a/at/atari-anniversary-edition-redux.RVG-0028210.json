@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028210",
+  "title": "Atari Anniversary Edition Redux",
+  "releases": [
+    {
+      "id": "RVR-0028874",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Atari Anniversary Edition Redux (Europe)",
+          "serial": "SLES-03808, SLES-038082, SLES-038083",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Atari Anniversary Edition Redux (USA)",
+          "serial": "SLUS-01427",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

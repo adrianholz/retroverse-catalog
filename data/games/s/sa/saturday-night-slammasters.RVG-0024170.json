@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024170",
+  "title": "Saturday Night Slammasters",
+  "year": 1994,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0024755",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Saturday Night Slammasters (Europe)",
+          "hash": "46cf34781f2edca26059e99d422cdfe3",
+          "serial": "T-12066-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saturday Night Slammasters (USA)",
+          "hash": "6531e481e57e9243f492718a88a2419b",
+          "serial": "T-12066-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

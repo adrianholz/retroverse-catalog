@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001739",
+  "title": "Yie Ar Kung-Fu",
+  "releases": [
+    {
+      "id": "RVR-0001739",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Yie Ar Kung-Fu (Japan) (En) (Rev 1.2)",
+          "hash": "e035b66df685b4c5a59d66e4bc491b3a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yie Ar Kung-Fu (Japan) (En) (Rev 1.4)",
+          "hash": "3c811b8b45949925cb02cc90befbfa35",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010412",
+  "title": "BattleBots - Beyond the BattleBox",
+  "year": 2002,
+  "developer": "Cave Barn Studios",
+  "releases": [
+    {
+      "id": "RVR-0010635",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "BattleBots - Beyond the BattleBox (Europe) (En,Fr,De)",
+          "hash": "d7897c2530deaa9d6abc224fe9026f50",
+          "serial": "ABEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BattleBots - Beyond the BattleBox (USA)",
+          "hash": "4d5bd1475fb898e5be99b85aa45f77fa",
+          "serial": "ABEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045280",
+  "title": "Hulk",
+  "releases": [
+    {
+      "id": "RVR-0045944",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Hulk (Asia)",
+          "serial": "VU-017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hulk (Europe) (En,Fr,De,Es,It)",
+          "serial": "VV-008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hulk (USA)",
+          "serial": "VU-017",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0034149",
+  "title": "50 Cent - Bulletproof",
+  "releases": [
+    {
+      "id": "RVR-0034813",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "50 Cent - Bulletproof (Australia)",
+          "serial": "SLES-53994-ANZ, SLES-53994/ANZ-P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "50 Cent - Bulletproof (Europe)",
+          "serial": "SLES-53734",
+          "source": "libretro-database"
+        },
+        {
+          "name": "50 Cent - Bulletproof (France)",
+          "serial": "SLES-53906",
+          "source": "libretro-database"
+        },
+        {
+          "name": "50 Cent - Bulletproof (USA)",
+          "serial": "SLUS-21315, SLUS-21315GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0040790",
+  "title": "Dark Souls",
+  "releases": [
+    {
+      "id": "RVR-0041454",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dark Souls (Asia) (En,Zh,Ko)",
+          "serial": "BLAS-50397, BLKS-20305",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Souls (Europe)",
+          "serial": "BLES-01402",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Souls (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01396",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Souls (Japan)",
+          "serial": "BLJM-60993",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Souls (USA) (En,Fr,Es)",
+          "serial": "BLUS-30782, BLUS-30782GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

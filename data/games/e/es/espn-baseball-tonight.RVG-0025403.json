@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025403",
+  "title": "ESPN Baseball Tonight",
+  "releases": [
+    {
+      "id": "RVR-0026067",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "ESPN Baseball Tonight (Europe)",
+          "serial": "T-93115-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ESPN Baseball Tonight (USA)",
+          "serial": "T-93115",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

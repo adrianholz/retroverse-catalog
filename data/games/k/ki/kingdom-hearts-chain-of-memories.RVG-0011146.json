@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011146",
+  "title": "Kingdom Hearts - Chain of Memories",
+  "year": 2004,
+  "developer": "Jupiter",
+  "releases": [
+    {
+      "id": "RVR-0011383",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Kingdom Hearts - Chain of Memories (Europe) (En,Fr,De,Es,It)",
+          "hash": "d369f791d86a969778d2c3a5278d544c",
+          "serial": "B8CP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Hearts - Chain of Memories (Japan)",
+          "hash": "90cb614e8695745f288bf2a7de4b5922",
+          "serial": "B8CJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Hearts - Chain of Memories (USA)",
+          "hash": "f7b81e3f3bb3b02d973fc6f145ad4416",
+          "serial": "B8CE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

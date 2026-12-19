@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003041",
+  "title": "Spacey McRacey",
+  "releases": [
+    {
+      "id": "RVR-0003041",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Spacey McRacey (World) (NESDev 2016) (Aftermarket) (Unl)",
+          "hash": "65ce4b700492ad9727d225dbef3ae98a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spacey McRacey (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "74481e55a350c4254ab3fe9a5e60b251",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0000057",
+  "title": "Akumajou Densetsu",
+  "year": 1989,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0000057",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Akumajou Densetsu (Japan)",
+          "hash": "75dbdf8d0de9b472eed5065bc0fe4129",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Akumajou Densetsu (Japan) (Virtual Console)",
+          "hash": "fe0ef30e4f30d872f8a46e7a0684d89f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Akumajou Densetsu (World) (Ja) (Castlevania Anniversary Collection)",
+          "hash": "42066790438359650f4cfcfc23f6b611",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

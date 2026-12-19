@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018109",
+  "title": "FIFA 15 - Legacy Edition",
+  "releases": [
+    {
+      "id": "RVR-0018360",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "FIFA 15 - Legacy Edition (Europe) (De,Es,It)",
+          "serial": "CTR-P-BFTD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 15 - Legacy Edition (Europe) (En,Fr,Nl)",
+          "serial": "CTR-P-BFTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 15 - Legacy Edition (USA) (En,Fr,Es)",
+          "serial": "CTR-P-BFTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

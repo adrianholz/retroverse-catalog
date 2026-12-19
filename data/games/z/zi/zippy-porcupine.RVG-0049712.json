@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0049712",
+  "title": "Zippy the Porcupine",
+  "releases": [
+    {
+      "id": "RVR-0050422",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Zippy the Porcupine (World) (v2.0) (NTSC) (Aftermarket) (Unl)",
+          "hash": "457b03cd48ff6d895795ef043c6b0f1e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zippy the Porcupine (World) (v2.0) (PAL) (Aftermarket) (Unl)",
+          "hash": "a9d9e19d0c89fb31780b5d63e1f8c6a4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

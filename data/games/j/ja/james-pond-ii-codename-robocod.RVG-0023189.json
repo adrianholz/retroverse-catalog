@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023189",
+  "title": "James Pond II - Codename RoboCod",
+  "year": 1991,
+  "developer": "Millenium Interactive",
+  "releases": [
+    {
+      "id": "RVR-0023511",
+      "system": "gamegear",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "James Pond II - Codename RoboCod (Europe)",
+          "hash": "607bd5d109fd322168603856258a37c0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "James Pond II - Codename RoboCod (USA)",
+          "hash": "13f37a4434aef5140752f1717a1cc936",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

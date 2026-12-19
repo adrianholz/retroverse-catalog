@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0001164",
+  "title": "Paperboy",
+  "year": 1988,
+  "releases": [
+    {
+      "id": "RVR-0001164",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Paperboy (Europe)",
+          "hash": "c187dac9b303545ff6678e5f40496450",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Paperboy (Japan)",
+          "hash": "19845b5314ebe58f001863e1fd999a39",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Paperboy (USA)",
+          "hash": "ed0057504fe693d71a3e8a1a275ff7a2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

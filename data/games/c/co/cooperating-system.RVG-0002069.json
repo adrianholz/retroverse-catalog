@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002069",
+  "title": "CoOperating System",
+  "releases": [
+    {
+      "id": "RVR-0002069",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "CoOperating System (World) (Demo 1) (Byte-Off 2020) (Aftermarket) (Unl)",
+          "hash": "9dc4e973b6155b38f6d6a8d440a9a9ad",
+          "source": "libretro-database"
+        },
+        {
+          "name": "CoOperating System (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "9e54abda98ec654d202a7af0b65c20fd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

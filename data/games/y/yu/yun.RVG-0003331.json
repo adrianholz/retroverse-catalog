@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003331",
+  "title": "Yun",
+  "releases": [
+    {
+      "id": "RVR-0003331",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Yun (Spain) (En,Es) (Verkami) (Aftermarket) (Unl)",
+          "hash": "ec31cede42fee5e5d7eac1c39fbac055",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yun (World) (Aftermarket) (Unl)",
+          "hash": "f720e4b06e4abd9b7e19d5ec39061319",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yun (World) (v1.4) (Aftermarket) (Unl)",
+          "hash": "e0de883f48bc1878ecbc8d0648f6c2cb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

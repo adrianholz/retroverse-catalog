@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0049768",
+  "title": "Track and Field",
+  "year": 1984,
+  "releases": [
+    {
+      "id": "RVR-0050516",
+      "system": "atari5200",
+      "year": 1984,
+      "versions": [
+        {
+          "name": "Track and Field (USA) (Proto) (1984-04-18)",
+          "hash": "cf1ea8007904893a0b51392638d3cf50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Track and Field (USA) (Proto) (1984-05-10)",
+          "hash": "33053f432f9c4ad38b5d02d1b485b5bd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

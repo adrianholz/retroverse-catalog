@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001445",
+  "title": "Star Force",
+  "year": 1985,
+  "developer": "Tehkan",
+  "releases": [
+    {
+      "id": "RVR-0001445",
+      "system": "nes",
+      "year": 1985,
+      "versions": [
+        {
+          "name": "Star Force (Europe)",
+          "hash": "658f9a3265128bbd05ddd801c38f1e4f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Force (Japan)",
+          "hash": "e5b39591dafbac1ee1de2d10fd2a32c2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Force (USA)",
+          "hash": "db9a2c5492bd793d7091cd656c7f28cd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

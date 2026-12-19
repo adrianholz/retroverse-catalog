@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008714",
+  "title": "Godzilla - The Series - Monster Wars",
+  "year": 2000,
+  "developer": "Crawfish Interactive",
+  "releases": [
+    {
+      "id": "RVR-0008919",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Godzilla - The Series - Monster Wars (Europe) (En,Fr,De)",
+          "hash": "6f67b154450bd3d88924c179f8165721",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Godzilla - The Series - Monster Wars (USA) (En,Fr,De)",
+          "hash": "597bd5a8aa26af757cba57aff575eaa3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

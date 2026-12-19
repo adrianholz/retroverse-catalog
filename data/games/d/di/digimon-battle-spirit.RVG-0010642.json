@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010642",
+  "title": "Digimon - Battle Spirit",
+  "year": 2003,
+  "developer": "Dimps",
+  "releases": [
+    {
+      "id": "RVR-0010871",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Digimon - Battle Spirit (Europe) (En,Fr,De,Es,It)",
+          "hash": "23a85707e6b7bb14d559f207824b2389",
+          "serial": "A8SP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Digimon - Battle Spirit (USA)",
+          "hash": "a4e3e4754c7bd16e5e2a52ee83ab2be1",
+          "serial": "A8SE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

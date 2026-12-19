@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019251",
+  "title": "Disney Sports - Basketball",
+  "releases": [
+    {
+      "id": "RVR-0019502",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Disney Sports - Basketball (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GDLP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Sports - Basketball (Japan)",
+          "serial": "DL-DOL-GDLJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Sports - Basketball (USA)",
+          "serial": "DL-DOL-GDLE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

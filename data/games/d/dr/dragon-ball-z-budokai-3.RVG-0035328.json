@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035328",
+  "title": "Dragon Ball Z - Budokai 3",
+  "releases": [
+    {
+      "id": "RVR-0035992",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Dragon Ball Z - Budokai 3 (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-52730",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Z - Budokai 3 (USA)",
+          "serial": "SLUS-20998, SLUS-20998GH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Z - Budokai 3 (USA) (Greatest Hits)",
+          "serial": "SLUS-20998GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

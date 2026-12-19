@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022356",
+  "title": "Andre Agassi Tennis",
+  "developer": "Epyx",
+  "releases": [
+    {
+      "id": "RVR-0022612",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Andre Agassi Tennis (Europe, Brazil) (En)",
+          "hash": "b60c4f89e95585a0a01b4ff99a962d8b",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023365",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Andre Agassi Tennis (USA)",
+          "hash": "d06841cb70d06aa9801390a280fa44c0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

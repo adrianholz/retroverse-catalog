@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005532",
+  "title": "Super Volley II",
+  "year": 1992,
+  "developer": "Ubi Soft",
+  "releases": [
+    {
+      "id": "RVR-0005571",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Super Volley II (Japan)",
+          "hash": "76fca4d55e122e2135bf86c3e6e6ec39",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Volley II (Japan) (11-3)",
+          "hash": "93d25b4f1ee965f4b5d3ba725b9a94a5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Volley II (Japan) (12-10)",
+          "hash": "a2c6c504a1d13d17f843ca4799871f3c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

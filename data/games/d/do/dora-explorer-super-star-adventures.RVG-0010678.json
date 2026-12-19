@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010678",
+  "title": "Dora the Explorer - Super Star Adventures!",
+  "year": 2004,
+  "developer": "Backbone Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0010908",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Dora the Explorer - Super Star Adventures! (Europe) (En,Fr,Nl)",
+          "hash": "7512e1d5b00d7d5feb8ec02d2e835ed1",
+          "serial": "BDOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dora the Explorer - Super Star Adventures! (USA)",
+          "hash": "aee29c76808d8debcfb3b7945270861b",
+          "serial": "BDOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

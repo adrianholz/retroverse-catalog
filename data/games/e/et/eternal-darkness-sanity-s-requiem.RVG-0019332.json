@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019332",
+  "title": "Eternal Darkness - Sanity's Requiem",
+  "releases": [
+    {
+      "id": "RVR-0019583",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Eternal Darkness - Sanity's Requiem (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GEDP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eternal Darkness - Sanity's Requiem (Korea)",
+          "serial": "DL-DOL-GEDW-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eternal Darkness - Sanity's Requiem (USA)",
+          "serial": "DL-DOL-GEDE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

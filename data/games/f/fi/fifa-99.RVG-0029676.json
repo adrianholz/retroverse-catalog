@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0029676",
+  "title": "FIFA 99",
+  "releases": [
+    {
+      "id": "RVR-0030340",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "FIFA 99 (Europe) (En,Fr,De,Es,Nl,Sv)",
+          "serial": "SLES-01584",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 99 (France) (En,Fr,De,Es,Nl,Sv)",
+          "serial": "SLES-01585",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 99 (Germany) (En,Fr,De,Es,Nl,Sv)",
+          "serial": "SLES-01586",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 99 (Italy)",
+          "serial": "SLES-01587",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 99 (Spain) (En,Fr,De,Es,Nl,Sv)",
+          "serial": "SLES-01588",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 99 (USA) (En,Fr,De,Es,Nl,Sv)",
+          "serial": "SLUS-00782",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

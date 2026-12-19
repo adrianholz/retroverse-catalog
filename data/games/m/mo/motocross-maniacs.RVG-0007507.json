@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0007507",
+  "title": "Motocross Maniacs",
+  "year": 1989,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0007642",
+      "system": "gb",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Motocross Maniacs (Europe)",
+          "hash": "dca464649ea6a3969ac8ee834d431d44",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Motocross Maniacs (Europe) (Rev 1)",
+          "hash": "5b47f714dc337db2dd9972383e6d0805",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Motocross Maniacs (Japan) (En)",
+          "hash": "57d60f97e42d24835b6723d9b7a3c0db",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Motocross Maniacs (USA)",
+          "hash": "de1572d4d181b265e2cb7d517c0ba04a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

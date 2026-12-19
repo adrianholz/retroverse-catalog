@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035713",
+  "title": "Formula One 04",
+  "releases": [
+    {
+      "id": "RVR-0036377",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Formula One 04 (China)",
+          "serial": "SCCS-40019",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula One 04 (Europe) (En,Fr,De,Es,It,Fi) (v1.01)",
+          "serial": "SCES-52042",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula One 04 (Europe, Australia) (En,Fr,De,Es,It,Fi) (v2.02)",
+          "serial": "SCES-52042/P-ANZ, SCES-52042/P/GER",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula One 04 (Japan)",
+          "serial": "SCPS-15083",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

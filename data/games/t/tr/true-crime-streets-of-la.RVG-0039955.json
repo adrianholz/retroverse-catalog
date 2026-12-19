@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039955",
+  "title": "True Crime - Streets of LA",
+  "releases": [
+    {
+      "id": "RVR-0040619",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "True Crime - Streets of LA (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51754",
+          "source": "libretro-database"
+        },
+        {
+          "name": "True Crime - Streets of LA (Europe, Australia)",
+          "serial": "SLES-51753",
+          "source": "libretro-database"
+        },
+        {
+          "name": "True Crime - Streets of LA (Japan)",
+          "serial": "SLPM-65729, SLPM-66098",
+          "source": "libretro-database"
+        },
+        {
+          "name": "True Crime - Streets of LA (USA)",
+          "serial": "SLUS-20550",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021383",
+  "title": "NBA Jam",
+  "releases": [
+    {
+      "id": "RVR-0021634",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "NBA Jam (Europe)",
+          "serial": "RVL-SNJP-UKV-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Jam (Europe) (Rev 1)",
+          "serial": "RVL-SNJP-UKV-B1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Jam (USA)",
+          "serial": "RVL-SNJE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

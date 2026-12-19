@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0040796",
+  "title": "The Darkness II",
+  "releases": [
+    {
+      "id": "RVR-0041460",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Darkness II, The (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01388",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Darkness II, The (Germany) (En,Ja,De)",
+          "serial": "BLES-01389",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Darkness II, The (Japan)",
+          "serial": "BLJS-10137",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Darkness II, The (UK)",
+          "serial": "BLES-01390",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Darkness II, The (USA, Korea) (En,Fr,De,Es,It)",
+          "serial": "BLKS-20307, BLUS-30743",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

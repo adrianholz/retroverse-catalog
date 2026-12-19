@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0020047",
+  "title": "WWE WrestleMania X8",
+  "releases": [
+    {
+      "id": "RVR-0020298",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "WWE WrestleMania X8 (Europe)",
+          "serial": "DL-DOL-GW3P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE WrestleMania X8 (Japan)",
+          "serial": "DL-DOL-GW3J-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE WrestleMania X8 (Japan) (Taikenban)",
+          "serial": "DL-DOL-DW3J-DIS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE WrestleMania X8 (USA)",
+          "serial": "DL-DOL-GW3E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

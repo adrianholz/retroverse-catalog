@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023478",
+  "title": "Andre Agassi Tennis",
+  "year": 1993,
+  "developer": "Tecmagik",
+  "releases": [
+    {
+      "id": "RVR-0023900",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Andre Agassi Tennis (Europe)",
+          "hash": "0d3186e5319dc2d21b14a7a2a59581ee",
+          "serial": "T-101016-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Andre Agassi Tennis (USA)",
+          "hash": "047d17cfd2c2b4528869da29a40f34af",
+          "serial": "T-101016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

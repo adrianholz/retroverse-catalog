@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0045302",
+  "title": "JSRF - Jet Set Radio Future",
+  "releases": [
+    {
+      "id": "RVR-0045966",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "JSRF - Jet Set Radio Future (Europe) (En,Fr,De,Es,It)",
+          "serial": "IG-024",
+          "source": "libretro-database"
+        },
+        {
+          "name": "JSRF - Jet Set Radio Future (Japan)",
+          "serial": "SE-010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "JSRF - Jet Set Radio Future (Japan) (Demo 1)",
+          "serial": "SE-022",
+          "source": "libretro-database"
+        },
+        {
+          "name": "JSRF - Jet Set Radio Future (Japan) (Demo 2)",
+          "serial": "SE-010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "JSRF - Jet Set Radio Future (USA)",
+          "serial": "SE-010",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

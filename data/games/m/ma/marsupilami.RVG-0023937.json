@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023937",
+  "title": "Marsupilami",
+  "year": 1995,
+  "developer": "Apache",
+  "releases": [
+    {
+      "id": "RVR-0024460",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Marsupilami (Europe) (En,Fr,De,Es,It)",
+          "hash": "7914adf64ff1156c767ae550334c44b5",
+          "serial": "MK-1841-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marsupilami (USA) (En,Fr,De,Es,It)",
+          "hash": "9cf141681e68407d1e5279f7a35d6d53",
+          "serial": "MK-1841-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

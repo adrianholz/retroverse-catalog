@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0002679",
+  "title": "Mr. Splash",
+  "releases": [
+    {
+      "id": "RVR-0002679",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Mr. Splash (France) (Omake Books Version) (Aftermarket) (Unl)",
+          "hash": "abc02c3f2f014f79f02a79caf171e47f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Splash (Japan) (En) (Columbia Version) (Aftermarket) (Unl)",
+          "hash": "2324eeff5e5fda4d26a09a75264ab49e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Splash (Japan) (En) (Mondo21 Version) (Aftermarket) (Unl)",
+          "hash": "5df6a931c8de10e50f390dc425cc3e34",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

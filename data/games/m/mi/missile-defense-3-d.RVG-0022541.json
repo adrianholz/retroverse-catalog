@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022541",
+  "title": "Missile Defense 3-D",
+  "year": 1987,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022805",
+      "system": "mastersystem",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Missile Defense 3-D (USA, Europe, Brazil) (En)",
+          "hash": "b17ca24555cc79c5f7d89f156b99e452",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Missile Defense 3-D (USA, Europe, Brazil) (En) (Sample)",
+          "hash": "6c3d54e1338112fd39418ca8da672994",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

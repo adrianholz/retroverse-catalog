@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017211",
+  "title": "Tom and Jerry Tales",
+  "releases": [
+    {
+      "id": "RVR-0017461",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Tom and Jerry Tales (Europe) (En,Fr,De,Es,It)",
+          "serial": "AJTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom and Jerry Tales (USA) (En,Fr,Es)",
+          "serial": "AJTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009214",
+  "title": "Rayman 2 Forever",
+  "year": 2001,
+  "developer": "Ubisoft",
+  "releases": [
+    {
+      "id": "RVR-0009431",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Rayman 2 Forever (Europe) (En,Fr,De,Es,It)",
+          "hash": "31ddde6b4c72261181e428ac99103304",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman 2 Forever (World) (En,Fr,De,Es,It) (ModRetro Chromatic)",
+          "hash": "1d050d281008531fefe5e5f25bff4d14",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033407",
+  "title": "Terry Pratchett's Discworld",
+  "releases": [
+    {
+      "id": "RVR-0034071",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Terry Pratchett's Discworld (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-00012",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Terry Pratchett's Discworld (Germany)",
+          "serial": "SLES-00193",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Terry Pratchett's Discworld (USA)",
+          "serial": "SCUS-94600",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

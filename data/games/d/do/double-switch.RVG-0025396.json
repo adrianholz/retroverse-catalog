@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025396",
+  "title": "Double Switch",
+  "releases": [
+    {
+      "id": "RVR-0026060",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Double Switch (Europe)",
+          "serial": "4419",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Double Switch (Japan)",
+          "serial": "G-6040",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Double Switch (USA)",
+          "serial": "4419",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

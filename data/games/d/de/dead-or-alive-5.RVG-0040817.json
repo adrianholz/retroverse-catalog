@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040817",
+  "title": "Dead or Alive 5",
+  "releases": [
+    {
+      "id": "RVR-0041481",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dead or Alive 5 (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLES-01623",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead or Alive 5 (Japan, Asia)",
+          "serial": "BLAS-50515, BLJM-60513",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead or Alive 5 (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLUS-30971",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

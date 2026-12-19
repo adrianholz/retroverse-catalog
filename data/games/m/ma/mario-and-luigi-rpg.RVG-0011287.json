@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011287",
+  "title": "Mario & Luigi RPG",
+  "year": 2003,
+  "developer": "AlphaDream",
+  "releases": [
+    {
+      "id": "RVR-0011526",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Mario & Luigi RPG (Japan)",
+          "hash": "d571970f19fafdbcdddb71a02563317e",
+          "serial": "A88J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario & Luigi RPG (Japan) (Virtual Console)",
+          "hash": "6c3b602d9f8db3d36afb5c0046d01ba9",
+          "serial": "A88J",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

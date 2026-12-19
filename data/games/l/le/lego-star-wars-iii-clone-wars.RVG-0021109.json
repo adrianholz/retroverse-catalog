@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0021109",
+  "title": "LEGO Star Wars III - The Clone Wars",
+  "releases": [
+    {
+      "id": "RVR-0021360",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "LEGO Star Wars III - The Clone Wars (Europe) (En,Fr,De,Es,It,Da)",
+          "serial": "RVL-SC4P-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Star Wars III - The Clone Wars (Europe, Australia) (En,Fr,De,Es,It,Da) (Rev 1)",
+          "serial": "RVL-SC4P-EUR-B1, RVL-SC4P-EUR-B2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Star Wars III - The Clone Wars (USA) (En,Fr,Es)",
+          "serial": "RVL-SC4E-USA-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Star Wars III - The Clone Wars (USA) (En,Fr,Es) (Rev 1)",
+          "serial": "RVL-SC4E-USA-B1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

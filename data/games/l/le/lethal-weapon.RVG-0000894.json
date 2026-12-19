@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000894",
+  "title": "Lethal Weapon",
+  "year": 1993,
+  "developer": "Eurocom",
+  "releases": [
+    {
+      "id": "RVR-0000894",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Lethal Weapon (Europe)",
+          "hash": "a4c53f7a0d26db199590edd643c8f696",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lethal Weapon (USA)",
+          "hash": "e9827b209a9fbf02265672dd9ed27001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0002755",
+  "title": "Oratorio",
+  "releases": [
+    {
+      "id": "RVR-0002755",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Oratorio (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "a67dacd536fc9b02d33aaa321f79fb5f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Oratorio (World) (Demo 2) (Byte-Off 2022) (Aftermarket) (Unl)",
+          "hash": "b83efb44a35101986d6b2678a7c11a29",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Oratorio (World) (Demo 3) (Aftermarket) (Unl)",
+          "hash": "821a7e0fade49d243ffc1da4e7243444",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

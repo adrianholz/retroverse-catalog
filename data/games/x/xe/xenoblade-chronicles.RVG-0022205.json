@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0022205",
+  "title": "Xenoblade Chronicles",
+  "releases": [
+    {
+      "id": "RVR-0022456",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Xenoblade Chronicles (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-SX4P-EUR-E0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xenoblade Chronicles (USA, Asia) (En,Fr,Es)",
+          "serial": "RVL-SX4E-MDE-E0, RVL-SX4E-USA-E0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

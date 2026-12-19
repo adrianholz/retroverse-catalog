@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0024285",
+  "title": "Super Monaco GP",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0024890",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Super Monaco GP (Japan, USA) (En,Ja)",
+          "hash": "c53dbf0f7172556d08a37cc590bddf8a",
+          "serial": "4026-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Monaco GP (USA) (En,Ja) (Sega Classic)",
+          "hash": "0948aa1acc9f21a966b052a8ee385884",
+          "serial": "4026-03",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Monaco GP (World) (En,Ja)",
+          "hash": "ded2b235f625424f353c13c4d3a2cf89",
+          "serial": "4026-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Monaco GP (World) (En,Ja) (Rev A)",
+          "hash": "7c343c0b33f8af9f4719ead8cee7b201",
+          "serial": "4026-02",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

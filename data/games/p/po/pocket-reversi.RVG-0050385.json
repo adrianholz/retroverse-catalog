@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0050385",
+  "title": "Pocket Reversi",
+  "year": 2000,
+  "developer": "Success",
+  "releases": [
+    {
+      "id": "RVR-0051176",
+      "system": "ngpc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Pocket Reversi (Europe) (v03)",
+          "hash": "48b11e8772b752db938685639b667e2f",
+          "serial": "0104",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Reversi (Europe) (vA1)",
+          "hash": "17e31ed811e4f55f4e258465f1f56fc4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Reversi (Japan)",
+          "hash": "68a35607e4bdc8ba132dd9d8581c95c2",
+          "serial": "0079",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046431",
+  "title": "Call of Juarez",
+  "releases": [
+    {
+      "id": "RVR-0047095",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Call of Juarez (Germany)",
+          "serial": "US-2042",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Juarez (Japan) (En,Ja)",
+          "serial": "US-2042",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Juarez (World) (En,Fr,De,Es)",
+          "serial": "US-2042",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

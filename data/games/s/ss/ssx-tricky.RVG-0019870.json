@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019870",
+  "title": "SSX Tricky",
+  "releases": [
+    {
+      "id": "RVR-0020121",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "SSX Tricky (Europe) (En,Fr,De)",
+          "serial": "DL-DOL-GSTP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX Tricky (Japan)",
+          "serial": "DL-DOL-GSTJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX Tricky (Japan) (Jitsuen-you Sample)",
+          "serial": "DL-DOL-DSTJ-DIS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX Tricky (USA)",
+          "serial": "DL-DOL-GSTE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

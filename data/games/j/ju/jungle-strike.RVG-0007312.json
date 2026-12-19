@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007312",
+  "title": "Jungle Strike",
+  "year": 1995,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0007429",
+      "system": "gb",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Jungle Strike (Europe)",
+          "hash": "2b42dbc0934fdd90bca3a4965520bf37",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jungle Strike (USA)",
+          "hash": "3d2eae10e026ca03f6a7a91ae089eb20",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0006858",
+  "title": "Aerostar",
+  "year": 1991,
+  "developer": "Sigma Pro-Tech",
+  "releases": [
+    {
+      "id": "RVR-0006910",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Aerostar (Japan) (En)",
+          "hash": "4b4d6e6d4870d36a26e6fe6ad73b0eac",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aerostar (USA, Europe)",
+          "hash": "f777a4526089a83ca758efbf01007ec1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

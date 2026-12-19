@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039876",
+  "title": "Tom Clancy's Splinter Cell - Double Agent",
+  "releases": [
+    {
+      "id": "RVR-0040540",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tom Clancy's Splinter Cell - Double Agent (Europe) (En,Es,It)",
+          "serial": "SLES-53827",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell - Double Agent (Europe) (En,Fr,De)",
+          "serial": "SLES-53826",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell - Double Agent (USA) (En,Fr,Es)",
+          "serial": "SLUS-21356",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

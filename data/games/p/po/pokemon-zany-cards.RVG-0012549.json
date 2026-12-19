@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0012549",
+  "title": "Pokemon Zany Cards",
+  "releases": [
+    {
+      "id": "RVR-0012799",
+      "system": "pokemini",
+      "versions": [
+        {
+          "name": "Pokemon Zany Cards (France)",
+          "hash": "a2a2add2f368e532eeecef5566b5fd8e",
+          "serial": "MACF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Zany Cards (Germany)",
+          "hash": "f974f9ca3a9fbaadcaf4fa1a88b5a763",
+          "serial": "MACD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Zany Cards (USA, Europe)",
+          "hash": "28ddb09ed326df90b706aa61a851c732",
+          "serial": "MACE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

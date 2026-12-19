@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0023129",
+  "title": "Devilish",
+  "year": 1991,
+  "developer": "Genki",
+  "releases": [
+    {
+      "id": "RVR-0023429",
+      "system": "gamegear",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Devilish (Europe, Brazil) (En)",
+          "hash": "e3dda1fe814c22c102f0714d48d27de6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Devilish (Japan) (En)",
+          "hash": "bc3b402b546b9561c79e3373aee97a9c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Devilish (USA)",
+          "hash": "f0ceed28d0e83bc4adc688d06d12bf2e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

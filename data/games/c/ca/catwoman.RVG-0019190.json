@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019190",
+  "title": "Catwoman",
+  "releases": [
+    {
+      "id": "RVR-0019441",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Catwoman (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "DL-DOL-GCZP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Catwoman (USA)",
+          "serial": "DL-DOL-GCZE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

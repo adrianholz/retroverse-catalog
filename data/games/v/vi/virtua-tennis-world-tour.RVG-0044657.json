@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0044657",
+  "title": "Virtua Tennis - World Tour",
+  "year": 2005,
+  "releases": [
+    {
+      "id": "RVR-0045321",
+      "system": "psp",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Virtua Tennis - World Tour (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00126",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Tennis - World Tour (Korea)",
+          "serial": "ULKS-46023",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Tennis - World Tour (USA) (En,Fr,De,Es,It)",
+          "serial": "ULUS-10037",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

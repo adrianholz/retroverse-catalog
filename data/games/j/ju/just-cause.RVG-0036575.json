@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036575",
+  "title": "Just Cause",
+  "releases": [
+    {
+      "id": "RVR-0037239",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Just Cause (Europe) (En,Es,It)",
+          "serial": "SLES---54137",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Just Cause (Europe) (Fr,De)",
+          "serial": "SLES---54200",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Just Cause (USA) (En,Fr,Es)",
+          "serial": "SLUS-21436",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

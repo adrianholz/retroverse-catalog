@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040661",
+  "title": "Bound by Flame",
+  "releases": [
+    {
+      "id": "RVR-0041325",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Bound by Flame (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01952",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bound by Flame (Korea)",
+          "serial": "BLKS-20481",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bound by Flame (USA) (En,Fr,Es)",
+          "serial": "BLUS-31411",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

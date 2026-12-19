@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041392",
+  "title": "LEGO The Lord of the Rings",
+  "releases": [
+    {
+      "id": "RVR-0042056",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "LEGO The Lord of the Rings (Europe, Australia) (En,Fr,De,Es,It,Nl,Da,Pl,Ru)",
+          "serial": "BLES-01516",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO The Lord of the Rings (USA, Asia) (En,Fr,Es,Pt)",
+          "serial": "BLAS-50534, BLUS-30963, BLUS-30963GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

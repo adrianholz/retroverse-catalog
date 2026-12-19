@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020286",
+  "title": "Bit.Trip Complete",
+  "releases": [
+    {
+      "id": "RVR-0020537",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Bit.Trip Complete (Europe)",
+          "serial": "RVL-SVTP-UKV-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bit.Trip Complete (USA)",
+          "serial": "RVL-SVTE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

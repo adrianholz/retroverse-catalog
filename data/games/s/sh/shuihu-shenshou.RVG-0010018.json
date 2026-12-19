@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0010018",
+  "title": "Shuihu Shenshou",
+  "releases": [
+    {
+      "id": "RVR-0010240",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Shuihu Shenshou (Taiwan) (Unl)",
+          "hash": "e6b7301f1f8b127fb6a493c50a0c233c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shuihu Shenshou (Taiwan) (Unl) (Alt)",
+          "hash": "88f1e88f141ded3b81d0d8789cbe7b5c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

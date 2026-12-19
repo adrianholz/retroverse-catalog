@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001394",
+  "title": "Skate or Die",
+  "year": 1988,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0001394",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Skate or Die (Europe)",
+          "hash": "a82b1190df9106d4f544f90bb6e2a962",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skate or Die (USA)",
+          "hash": "572f83432784a4bc457a69c4976966dc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

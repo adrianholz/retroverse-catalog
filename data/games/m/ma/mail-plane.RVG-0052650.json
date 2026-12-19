@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0052650",
+  "title": "Mail Plane",
+  "developer": "GCE",
+  "releases": [
+    {
+      "id": "RVR-0053538",
+      "system": "vectrex",
+      "versions": [
+        {
+          "name": "Mail Plane (USA) (Proto) (05838962)",
+          "hash": "e0dfc58763716c3b6a89e08f4869396e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mail Plane (USA) (Proto) (DA1AC0DB)",
+          "hash": "e6c821917e168b1e6e27bf2b90ad6cfb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

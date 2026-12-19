@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0001171",
+  "title": "Parodius Da!",
+  "year": 1990,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0001171",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Parodius Da! (Japan)",
+          "hash": "828ce0baf9e358527420220c0e4f7631",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007770",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Parodius Da! (Japan)",
+          "hash": "2e3a0305f79b058cc4618565bc2db745",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

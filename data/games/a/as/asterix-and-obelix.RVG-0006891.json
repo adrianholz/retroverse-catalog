@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0006891",
+  "title": "Asterix & Obelix",
+  "year": 1995,
+  "developer": "Bit Managers",
+  "releases": [
+    {
+      "id": "RVR-0006947",
+      "system": "gb",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Asterix & Obelix (Europe) (En,Es) (SGB Enhanced)",
+          "hash": "cf5be6d9c263d02039bfaae93c1bd32c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asterix & Obelix (Europe) (Fr,De) (SGB Enhanced)",
+          "hash": "5354465291244e5a035807c2666d185e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008606",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Asterix & Obelix (Europe) (En,Fr,De,Es)",
+          "hash": "6efc4c27d06564f9000667c029ad02a3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

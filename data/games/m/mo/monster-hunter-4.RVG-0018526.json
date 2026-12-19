@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018526",
+  "title": "Monster Hunter 4",
+  "releases": [
+    {
+      "id": "RVR-0018777",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Monster Hunter 4 (Japan)",
+          "serial": "CTR-P-AH4J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Hunter 4 (Korea)",
+          "serial": "CTR-P-AH4K",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Hunter 4 (Taiwan) (Ja)",
+          "serial": "CTR-P-AH4Z",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

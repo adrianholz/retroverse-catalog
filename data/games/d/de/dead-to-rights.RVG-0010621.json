@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010621",
+  "title": "Dead to Rights",
+  "year": 2004,
+  "developer": "Torus Games",
+  "releases": [
+    {
+      "id": "RVR-0010850",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Dead to Rights (Europe) (En,Fr,De,Es,It)",
+          "hash": "01356207595154e92efa8b97b6e48acd",
+          "serial": "BDEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead to Rights (USA)",
+          "hash": "f22ca50c999fddb4feef6bcb32b9d94a",
+          "serial": "BDEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

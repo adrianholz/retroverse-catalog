@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014202",
+  "title": "Heisei Kyouiku Iinkai DS",
+  "releases": [
+    {
+      "id": "RVR-0014452",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Heisei Kyouiku Iinkai DS (Japan)",
+          "serial": "AHIJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heisei Kyouiku Iinkai DS (Japan) (Rev 1)",
+          "serial": "AHIJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heisei Kyouiku Iinkai DS (Japan) (Rev 2)",
+          "serial": "AHIJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005486",
+  "title": "Super Sangokushi II",
+  "year": 1991,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0005525",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Super Sangokushi II (Japan)",
+          "hash": "a98570cc6f3651bcea0e54d9cab6bfd9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Sangokushi II (Japan) (Rev 1)",
+          "hash": "cf5c1de917432a48dfc5c8a1465bbc36",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

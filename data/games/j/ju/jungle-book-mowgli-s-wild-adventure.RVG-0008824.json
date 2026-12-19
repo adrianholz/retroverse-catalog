@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008824",
+  "title": "The Jungle Book - Mowgli's Wild Adventure",
+  "year": 2000,
+  "developer": "Ubisoft",
+  "releases": [
+    {
+      "id": "RVR-0009031",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Jungle Book, The - Mowgli's Wild Adventure (Europe) (En,Fr,De,Es,It)",
+          "hash": "173a37c4d4aae04766aa0abbf385233d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jungle Book, The - Mowgli's Wild Adventure (USA) (En,Fr,De,Es,It)",
+          "hash": "2f7bb3bebbf2deb2b8f3ed62d041fa57",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

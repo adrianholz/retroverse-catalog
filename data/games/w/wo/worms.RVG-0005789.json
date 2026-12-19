@@ -1,0 +1,51 @@
+{
+  "id": "RVG-0005789",
+  "title": "Worms",
+  "year": 1996,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0005833",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Worms (Europe)",
+          "hash": "4d38bfc8893cdd7df999f118f6e56707",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025079",
+      "system": "megadrive",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Worms (Europe)",
+          "hash": "0d53ce8f8d060900805b798a1d9d2579",
+          "serial": "MK-1198--00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms (USA) (Limited Run Games)",
+          "hash": "feb25373b9fc167615f70813d802289e",
+          "serial": "GM-MK-1198--00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms (USA) (Proto)",
+          "hash": "e56d724a1423ba8cce333c598b320c6d",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms (World) (Evercade)",
+          "hash": "64fa64a043cecb4a36a08bcb00388ebe",
+          "serial": "MK-1198-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028639",
+  "title": "Chocobo Racing",
+  "releases": [
+    {
+      "id": "RVR-0029303",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Chocobo Racing (Europe)",
+          "serial": "SLES-02079",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chocobo Racing (USA)",
+          "serial": "SLUS-00844",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

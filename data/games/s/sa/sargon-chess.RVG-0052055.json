@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0052055",
+  "title": "Sargon Chess",
+  "releases": [
+    {
+      "id": "RVR-0052857",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Sargon Chess (Europe)",
+          "serial": "310690030-2, 690-030-2, 690-0302, 699-030-2, 812-0024, 814-0042, 815-0018",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sargon Chess (USA)",
+          "serial": "310690030-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

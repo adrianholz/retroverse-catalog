@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011511",
+  "title": "Oddworld - Munch's Oddysee",
+  "developer": "Art Co.",
+  "releases": [
+    {
+      "id": "RVR-0011750",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Oddworld - Munch's Oddysee (Germany)",
+          "hash": "4ba8bf225317bd0f51d8487b0a428460",
+          "serial": "BODD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Oddworld - Munch's Oddysee (USA, Europe)",
+          "hash": "277a144d9b4392a6c80f23b979c9c8f3",
+          "serial": "BODE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0006949",
+  "title": "Blodia",
+  "year": 1990,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0007012",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Blodia (Japan) (En)",
+          "hash": "5e3005e18f030f58e8b919d35cb297d7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0048856",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Blodia (Japan) (En)",
+          "hash": "f00d36670099ff22488315c94de39931",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003278",
+  "title": "Wonderland Dizzy",
+  "releases": [
+    {
+      "id": "RVR-0003278",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Wonderland Dizzy (Europe) (En,Fr,Es,Nl,Pt,Pl) (Proto) (Unl)",
+          "hash": "3a225c5eba8d72f7f822f94650c886ba",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wonderland Dizzy (World) (En,Fr,Es,Nl,Pt,Pl) (Unl)",
+          "hash": "c2d2ff4ef1f817e000ae6c5d60ece6c6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

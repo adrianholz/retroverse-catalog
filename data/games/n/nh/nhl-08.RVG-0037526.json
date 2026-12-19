@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037526",
+  "title": "NHL 08",
+  "releases": [
+    {
+      "id": "RVR-0038190",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "NHL 08 (Europe) (En,De,Sv,Fi,Cs)",
+          "serial": "SLES-54893",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 08 (Russia)",
+          "serial": "SLES-55174",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 08 (USA)",
+          "serial": "SLUS-21647",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

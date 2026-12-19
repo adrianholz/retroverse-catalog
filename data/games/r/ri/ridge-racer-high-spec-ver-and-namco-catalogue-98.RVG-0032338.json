@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032338",
+  "title": "Ridge Racer - High Spec Ver. & Namco Catalogue '98",
+  "releases": [
+    {
+      "id": "RVR-0033002",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Ridge Racer - High Spec Ver. & Namco Catalogue '98 (Japan, Asia)",
+          "serial": "SCPS-45357, SLPS-01801",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ridge Racer - High Spec Ver. & Namco Catalogue '98 (Japan, Asia) (R4 + JogCon)",
+          "serial": "SCPS-45355, SLPS-01799",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

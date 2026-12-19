@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001095",
+  "title": "Nightshade",
+  "year": 1992,
+  "developer": "Beam Software",
+  "releases": [
+    {
+      "id": "RVR-0001095",
+      "system": "nes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Nightshade (USA)",
+          "hash": "9903087102a9bf59b0e33932d1098548",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nightshade (World) (Digital)",
+          "hash": "7d27ae0672c4a8a5a30767ed804b2eeb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003415",
+  "title": "Family Composer",
+  "year": 1987,
+  "developer": "Musical Plan",
+  "releases": [
+    {
+      "id": "RVR-0003419",
+      "system": "fds",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Family Composer (Japan) (Disk Writer)",
+          "hash": "9dbba23fc7660d1c5c53716a55829bde",
+          "serial": "FCO",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Family Composer (Japan) (Rev 1) (Possible Proto)",
+          "hash": "a9dcb0d6c5ce6d2ba1ef0856dd8ab506",
+          "serial": "FCO",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

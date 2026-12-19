@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010336",
+  "title": "Antz - Extreme Racing",
+  "year": 2002,
+  "developer": "Magic Pockets",
+  "releases": [
+    {
+      "id": "RVR-0010559",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Antz - Extreme Racing (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "4f6338b585af7dd74fe5aad98e0ba176",
+          "serial": "ANZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Antz - Extreme Racing (USA)",
+          "hash": "c33cd0b752e2305becd03604dbd90293",
+          "serial": "ANUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

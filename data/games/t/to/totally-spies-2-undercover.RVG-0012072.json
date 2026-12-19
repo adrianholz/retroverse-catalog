@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012072",
+  "title": "Totally Spies! 2 - Undercover",
+  "year": 2006,
+  "developer": "Mistic Software",
+  "releases": [
+    {
+      "id": "RVR-0012322",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Totally Spies! 2 - Undercover (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "a5775a65801ccdd6c88778262d9a4d0a",
+          "serial": "B2LP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Totally Spies! 2 - Undercover (USA) (En,Fr)",
+          "hash": "27ab3ab9d8c3fee6a38e95ba03fde194",
+          "serial": "B2LE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

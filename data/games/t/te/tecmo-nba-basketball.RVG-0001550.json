@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001550",
+  "title": "Tecmo NBA Basketball",
+  "year": 1992,
+  "developer": "Tecmo",
+  "releases": [
+    {
+      "id": "RVR-0001550",
+      "system": "nes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Tecmo NBA Basketball (USA) (NES-BK)",
+          "hash": "5d71b3f30162d396b3340bed21baa53e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tecmo NBA Basketball (USA) (NES-BK) (Rev 1)",
+          "hash": "3c396a4e65095c64a3e6e889fd8d04f6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tecmo NBA Basketball (USA) (NES-N7)",
+          "hash": "9d2c0cf531ccd519c185c9b7e638dc4a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

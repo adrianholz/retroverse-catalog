@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011830",
+  "title": "Shrek 2",
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0012078",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Shrek 2 (Europe) (Fr,De,Es,It,Sv)",
+          "hash": "2e9b5ec5bb6be065d2f52af20bf8aca3",
+          "serial": "BSEX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shrek 2 (USA, Europe)",
+          "hash": "9ef8e30824db751f3d42e048514a3624",
+          "serial": "BSEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

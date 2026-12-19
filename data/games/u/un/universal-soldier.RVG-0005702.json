@@ -1,0 +1,41 @@
+{
+  "id": "RVG-0005702",
+  "title": "Universal Soldier",
+  "developer": "The Code Monkeys",
+  "releases": [
+    {
+      "id": "RVR-0005745",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Universal Soldier (USA) (Proto)",
+          "hash": "0a389e9a974727c7da165bf030ea9ffb",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008175",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Universal Soldier (USA, Europe)",
+          "hash": "545277c74a3fbeda2c9213d49659ffdd",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025595",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Universal Soldier (USA, Europe) (Unl)",
+          "hash": "1546f822e7fe5b5d7fa54067968628dd",
+          "serial": "ACLD011-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

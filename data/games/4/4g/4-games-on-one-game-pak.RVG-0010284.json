@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010284",
+  "title": "4 Games on One Game Pak",
+  "year": 2007,
+  "developer": "Helixe",
+  "releases": [
+    {
+      "id": "RVR-0010506",
+      "system": "gba",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "4 Games on One Game Pak (Nickelodeon Movies) (USA)",
+          "hash": "23f620f0e968f21e79197f1e96803965",
+          "serial": "BI6E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "4 Games on One Game Pak (Nicktoons) (USA)",
+          "hash": "e3bbd6705ed20f911a03a2dd184139f5",
+          "serial": "BI7E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "4 Games on One Game Pak (Racing) (USA) (En,Fr,De,Es,It)",
+          "hash": "d366d5b909b3afbdd3ba87c6d2b2f1f9",
+          "serial": "BI4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

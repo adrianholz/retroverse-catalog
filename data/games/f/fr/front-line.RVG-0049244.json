@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0049244",
+  "title": "Front Line",
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0049945",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Front Line (USA)",
+          "hash": "e556e07cc06c803f2955986f53ef63ed",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053186",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Front Line (USA, Europe) (Standard Controller)",
+          "hash": "4520ee5d8d0fcf151a3332966f7ebda0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Front Line (USA, Europe) (Super Action Controller)",
+          "hash": "d145de191e3f694c7f0920787ccbda48",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

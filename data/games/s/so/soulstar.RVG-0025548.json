@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025548",
+  "title": "SoulStar",
+  "releases": [
+    {
+      "id": "RVR-0026212",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "SoulStar (Europe) (En,Fr,De)",
+          "serial": "T-115035-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SoulStar (Japan)",
+          "serial": "T-60184",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SoulStar (USA)",
+          "serial": "T-115035",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

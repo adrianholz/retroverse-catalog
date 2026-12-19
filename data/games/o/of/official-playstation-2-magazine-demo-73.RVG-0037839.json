@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037839",
+  "title": "Official PlayStation 2 Magazine Demo 73",
+  "releases": [
+    {
+      "id": "RVR-0038503",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Official PlayStation 2 Magazine Demo 73 (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SCED-54045",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official PlayStation 2 Magazine Demo 73 (Germany) (En,De)",
+          "serial": "SCED-54052",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official PlayStation 2 Magazine Demo 73 (Netherlands)",
+          "serial": "SCED-54176",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

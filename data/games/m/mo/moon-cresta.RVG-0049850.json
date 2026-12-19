@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0049850",
+  "title": "Moon Cresta",
+  "releases": [
+    {
+      "id": "RVR-0050631",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Moon Cresta (World) (NTSC) (Aftermarket) (Unl)",
+          "hash": "3a15fe7bead3d9b90f3fb13d63e1ee42",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Moon Cresta (World) (PAL) (Aftermarket) (Unl)",
+          "hash": "3c05784f55167a10028225d20b38fef5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

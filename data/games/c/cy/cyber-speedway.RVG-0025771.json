@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025771",
+  "title": "Cyber Speedway",
+  "releases": [
+    {
+      "id": "RVR-0026435",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Cyber Speedway (Europe)",
+          "serial": "MK81205-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cyber Speedway (USA)",
+          "serial": "81205",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

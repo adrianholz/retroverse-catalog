@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019780",
+  "title": "Nickelodeon The SpongeBob SquarePants Movie",
+  "releases": [
+    {
+      "id": "RVR-0020031",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Nickelodeon The SpongeBob SquarePants Movie (Europe)",
+          "serial": "DL-DOL-GGVP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon The SpongeBob SquarePants Movie (Europe) (Fr,Nl)",
+          "serial": "DL-DOL-GGVX-FAH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon The SpongeBob SquarePants Movie (USA) (Rev 1)",
+          "serial": "DL-DOL-GGVE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

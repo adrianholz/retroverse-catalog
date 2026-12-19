@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023734",
+  "title": "Fatal Rewind",
+  "developer": "Bizarre Creations",
+  "releases": [
+    {
+      "id": "RVR-0024216",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Fatal Rewind (USA, Europe)",
+          "hash": "ea45e8065ff64c4e5e41ce933828c854",
+          "serial": "T-50256-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fatal Rewind (USA, Europe) (Rev 1)",
+          "hash": "348975e11a187025556b8d18194e502a",
+          "serial": "T-50256-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

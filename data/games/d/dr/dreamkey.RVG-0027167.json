@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0027167",
+  "title": "Dreamkey",
+  "releases": [
+    {
+      "id": "RVR-0027831",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Dreamkey (Australia)",
+          "serial": "673-01243",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dreamkey (Europe)",
+          "serial": "833-0003-05",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dreamkey (Europe) (Rev B)",
+          "serial": "832-0002-05, 833-0003-05",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dreamkey (France)",
+          "serial": "833-0004-09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dreamkey (France) (Rev A)",
+          "serial": "833-0004-09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dreamkey (India)",
+          "serial": "673-02117",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

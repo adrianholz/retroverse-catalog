@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011708",
+  "title": "The Revenge of Shinobi",
+  "year": 2002,
+  "developer": "3d6 Games",
+  "releases": [
+    {
+      "id": "RVR-0011951",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Revenge of Shinobi, The (Europe) (En,Fr,De,Es,It)",
+          "hash": "da720531328fc7f37eef8c9b07d30a91",
+          "serial": "A3RP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Revenge of Shinobi, The (USA)",
+          "hash": "95b8cb63649f7bb62a2f9a6a39bf7388",
+          "serial": "A3RE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

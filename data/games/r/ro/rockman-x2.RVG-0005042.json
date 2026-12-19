@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005042",
+  "title": "Rockman X2",
+  "year": 1995,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0005077",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Rockman X2 (Japan)",
+          "hash": "42aecc0aa8a369ab42056ebd4c7d0ac4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman X2 (World) (Ja) (Mega Man X Legacy Collection)",
+          "hash": "8f2c5fa6003c74e7e3ac823fe0ce7ba1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

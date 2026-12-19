@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0045774",
+  "title": "RoboCop",
+  "releases": [
+    {
+      "id": "RVR-0046438",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "RoboCop (Europe) (En,Fr,De,Es,It)",
+          "serial": "TS-005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RoboCop (USA)",
+          "serial": "TS-005",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

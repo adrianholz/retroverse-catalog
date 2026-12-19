@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013271",
+  "title": "Cloudy with a Chance of Meatballs",
+  "releases": [
+    {
+      "id": "RVR-0013521",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Cloudy with a Chance of Meatballs (Europe) (En,Fr,De,Es,It)",
+          "serial": "CZAX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cloudy with a Chance of Meatballs (USA) (En,Fr,De,Es,It)",
+          "serial": "CZAE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cloudy with a Chance of Meatballs (United Kingdom)",
+          "serial": "CZAP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

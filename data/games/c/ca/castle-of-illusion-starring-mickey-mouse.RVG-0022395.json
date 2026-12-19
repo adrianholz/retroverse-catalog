@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0022395",
+  "title": "Castle of Illusion Starring Mickey Mouse",
+  "year": 1991,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022653",
+      "system": "mastersystem",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Castle of Illusion Starring Mickey Mouse (USA, Europe, Brazil) (En)",
+          "hash": "e9b4b92bc29ca8fbe9978da6720bd1eb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castle of Illusion Starring Mickey Mouse (USA, Europe, Brazil) (En) (Rev 1)",
+          "hash": "e7e1ef0a9e20585e2266e8adbaf4b8c9",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023402",
+      "system": "gamegear",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Castle of Illusion Starring Mickey Mouse (USA, Europe, Brazil) (En)",
+          "hash": "16b6ea96908c17d4389a5907710a0f4e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

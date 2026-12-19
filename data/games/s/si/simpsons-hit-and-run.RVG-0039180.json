@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039180",
+  "title": "The Simpsons - Hit & Run",
+  "releases": [
+    {
+      "id": "RVR-0039844",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Simpsons, The - Hit & Run (Europe, Australia) (En,Fr,De,Es)",
+          "serial": "SLES-51897",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons, The - Hit & Run (USA)",
+          "serial": "SLUS-20624, SLUS-20624GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

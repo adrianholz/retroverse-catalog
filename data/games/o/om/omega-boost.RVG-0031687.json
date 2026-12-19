@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031687",
+  "title": "Omega Boost",
+  "releases": [
+    {
+      "id": "RVR-0032351",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Omega Boost (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-02120",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Omega Boost (Japan) (En,Ja)",
+          "serial": "SCPS-10020",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Omega Boost (USA)",
+          "serial": "SCUS-94449",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

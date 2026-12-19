@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006466",
+  "title": "John Romero's Daikatana",
+  "year": 2000,
+  "developer": "Ion Storm",
+  "releases": [
+    {
+      "id": "RVR-0006512",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "John Romero's Daikatana (Europe) (En,Fr,De)",
+          "hash": "7ab29c6ad2d8f4007d8213eb3411e0bd",
+          "serial": "NDWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "John Romero's Daikatana (Japan)",
+          "hash": "57d31ea7121dd5a05b547225efa5cfd7",
+          "serial": "NDWJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "John Romero's Daikatana (USA)",
+          "hash": "5b4c268422469f50b94779e655f2b798",
+          "serial": "NDWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

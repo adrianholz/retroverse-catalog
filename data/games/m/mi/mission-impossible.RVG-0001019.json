@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0001019",
+  "title": "Mission - Impossible",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0001019",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Mission - Impossible (Europe)",
+          "hash": "f2ce58ce718ba5d2676251e0eb152dca",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mission - Impossible (France)",
+          "hash": "41f165cc87869e5467709b824b205fcb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mission - Impossible (USA)",
+          "hash": "6b429a01f16f4a4c42ede60c8b1cbc7a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

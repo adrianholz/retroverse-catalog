@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0005903",
+  "title": "Mega Man III",
+  "releases": [
+    {
+      "id": "RVR-0005949",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Mega Man III (World) (REV-B) (NES Conversion) (Aftermarket) (Unl)",
+          "hash": "adef38e5ba5a6e05d487e948291fef7a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man III (World) (REV-C) (NES Conversion) (Aftermarket) (Unl)",
+          "hash": "2036630fe6114af9cc0b169f196ec1e4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

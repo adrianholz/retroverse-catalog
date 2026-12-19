@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021062",
+  "title": "Kawasaki Quad Bikes",
+  "releases": [
+    {
+      "id": "RVR-0021313",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Kawasaki Quad Bikes (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RQBX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kawasaki Quad Bikes (UK)",
+          "serial": "RVL-RQBP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kawasaki Quad Bikes (USA)",
+          "serial": "RVL-RQBE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

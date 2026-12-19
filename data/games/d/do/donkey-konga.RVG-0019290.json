@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019290",
+  "title": "Donkey Konga",
+  "releases": [
+    {
+      "id": "RVR-0019541",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Donkey Konga (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GKGP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Konga (Japan)",
+          "serial": "DL-DOL-GKGJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Konga (USA)",
+          "serial": "DL-DOL-GKGE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

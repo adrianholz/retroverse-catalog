@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0009543",
+  "title": "Zelda no Densetsu - Yume o Miru Shima DX",
+  "year": 1998,
+  "developer": "Nintendo EAD",
+  "releases": [
+    {
+      "id": "RVR-0009765",
+      "system": "gbc",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Zelda no Densetsu - Yume o Miru Shima DX (Japan) (Rev 1) (SGB Enhanced) (GB Compatible)",
+          "hash": "6d8f9cd72201caabdfd0455a819af9ce",
+          "serial": "AZLJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zelda no Densetsu - Yume o Miru Shima DX (Japan) (Rev 2) (SGB Enhanced) (GB Compatible)",
+          "hash": "2e2596c008d47df901394d28f5bd66ec",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zelda no Densetsu - Yume o Miru Shima DX (Japan) (SGB Enhanced) (GB Compatible)",
+          "hash": "f75874e3654360094fc2b09bd1fed7e8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

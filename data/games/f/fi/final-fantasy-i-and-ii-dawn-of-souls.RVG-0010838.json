@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010838",
+  "title": "Final Fantasy I & II - Dawn of Souls",
+  "year": 2004,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0011071",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Final Fantasy I & II - Dawn of Souls (Europe) (En,Fr,De,Es,It)",
+          "hash": "12ea1887210dfa6164d7cbeae7573a48",
+          "serial": "BFFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy I & II - Dawn of Souls (USA)",
+          "hash": "5d29999685413c4d2bec10d3160f6ee6",
+          "serial": "BFFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

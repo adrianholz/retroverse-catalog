@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049438",
+  "title": "Pooyan",
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0050143",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Pooyan (Europe)",
+          "hash": "668dc528b7ea9345140f4fcfbecf7066",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pooyan (USA)",
+          "hash": "4799a40b6e889370b7ee55c17ba65141",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

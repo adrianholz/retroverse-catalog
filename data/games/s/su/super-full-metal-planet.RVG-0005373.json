@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0005373",
+  "title": "Super Full Metal Planet",
+  "releases": [
+    {
+      "id": "RVR-0005412",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Super Full Metal Planet (Europe) (En) (Proto)",
+          "hash": "be2c0729a162c4b0e7706351258269f0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Full Metal Planet (Europe) (En,It) (Proto 1)",
+          "hash": "6661f7247684ad067769169d748286f8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Full Metal Planet (Europe) (En,It) (Proto 2)",
+          "hash": "ecfe697dddb9a23654ce1d0af205b850",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

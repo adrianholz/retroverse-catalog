@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026243",
+  "title": "Manx TT SuperBike",
+  "releases": [
+    {
+      "id": "RVR-0026907",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Manx TT SuperBike (Europe)",
+          "serial": "MK81210-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Manx TT SuperBike (Japan)",
+          "serial": "GS-9102",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Manx TT SuperBike (USA)",
+          "serial": "81210",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

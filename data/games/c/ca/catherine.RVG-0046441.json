@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046441",
+  "title": "Catherine",
+  "releases": [
+    {
+      "id": "RVR-0047105",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Catherine (Europe) (En,Fr,De,Es,It)",
+          "serial": "KM-2026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Catherine (Japan)",
+          "serial": "AT-2005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Catherine (USA)",
+          "serial": "AT-2007",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

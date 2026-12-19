@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0020014",
+  "title": "True Crime - New York City",
+  "releases": [
+    {
+      "id": "RVR-0020265",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "True Crime - New York City (Europe)",
+          "serial": "DL-DOL-G2CP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "True Crime - New York City (Europe) (Fr,Es,It)",
+          "serial": "DL-DOL-G2CX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "True Crime - New York City (Germany)",
+          "serial": "DL-DOL-G2CD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "True Crime - New York City (USA)",
+          "serial": "DL-DOL-G2CE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042902",
+  "title": "Crash - Mind over Mutant",
+  "releases": [
+    {
+      "id": "RVR-0043566",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Crash - Mind over Mutant (Europe)",
+          "serial": "ULES-01170",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash - Mind over Mutant (Europe) (De,Ru)",
+          "serial": "ULES-01171",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash - Mind over Mutant (Europe) (Es,It)",
+          "serial": "ULES-01172/E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash - Mind over Mutant (USA) (En,Fr)",
+          "serial": "ULUS-10377",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

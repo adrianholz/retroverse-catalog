@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046892",
+  "title": "The Godfather",
+  "releases": [
+    {
+      "id": "RVR-0047556",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Godfather, The (Europe) (En,Nl,Pt,Sv,Da)",
+          "serial": "EA-2025",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Godfather, The (Japan)",
+          "serial": "EA-2025",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Godfather, The (USA)",
+          "serial": "EA-2025",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

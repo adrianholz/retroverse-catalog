@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0036065",
+  "title": "Guitar Hero III - Legends of Rock",
+  "releases": [
+    {
+      "id": "RVR-0036729",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Guitar Hero III - Legends of Rock (Europe) (Fr,De,Es,It)",
+          "serial": "SLES-54974",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero III - Legends of Rock (Europe, Australia)",
+          "serial": "SLES-54962",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero III - Legends of Rock (Japan)",
+          "serial": "SLPS-25840",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero III - Legends of Rock (Korea)",
+          "serial": "SLKA-25414",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero III - Legends of Rock (Korea) (En)",
+          "serial": "SLKA-25363",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero III - Legends of Rock (USA)",
+          "serial": "SLUS-21672",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

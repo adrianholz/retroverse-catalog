@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023967",
+  "title": "Michael Jackson's Moonwalker",
+  "year": 1990,
+  "developer": "Ultimate",
+  "releases": [
+    {
+      "id": "RVR-0024491",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Michael Jackson's Moonwalker (Japan, USA) (En)",
+          "hash": "7baf9fb775ee130bd7a4a779cb3bb612",
+          "serial": "00004028-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Michael Jackson's Moonwalker (World) (Rev A)",
+          "hash": "73b63cac3f15bfe4a7bad170654878a9",
+          "serial": "00004028-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

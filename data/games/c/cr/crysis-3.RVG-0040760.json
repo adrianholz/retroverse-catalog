@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040760",
+  "title": "Crysis 3",
+  "releases": [
+    {
+      "id": "RVR-0041424",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Crysis 3 (Europe) (En,Fr,De,Es,It,Pl,Ru,Cs,Tr)",
+          "serial": "BLES-01649",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crysis 3 (Japan)",
+          "serial": "BLJM-60530, BLJM-61143",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crysis 3 (Korea)",
+          "serial": "BLAS-50497",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crysis 3 (USA) (En,Fr,Es)",
+          "serial": "BLUS-30976LE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

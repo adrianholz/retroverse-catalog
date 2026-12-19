@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025833",
+  "title": "Die Hard Trilogy",
+  "releases": [
+    {
+      "id": "RVR-0026497",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Die Hard Trilogy (Europe) (En,Fr,De,Es,It,Sv)",
+          "serial": "T-16103H-06, T-16103H-09, T-16103H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Die Hard Trilogy (Japan)",
+          "serial": "GS-9123",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Die Hard Trilogy (USA)",
+          "serial": "T-16103H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0007091",
+  "title": "Dropzone",
+  "year": 1999,
+  "developer": "Arena Graphics",
+  "releases": [
+    {
+      "id": "RVR-0007178",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Dropzone (Europe)",
+          "hash": "74d96840a5c09cd88c862a5647465b81",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008831",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Dropzone (Europe) (GB Compatible)",
+          "hash": "b3142aae557bc4e04e2f0f740fae9577",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

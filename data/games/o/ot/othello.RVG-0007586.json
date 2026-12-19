@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007586",
+  "title": "Othello",
+  "year": 1990,
+  "developer": "Kawada",
+  "releases": [
+    {
+      "id": "RVR-0007729",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Othello (Europe)",
+          "hash": "f57101bf26e140991a4e2f50a968ce7c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Othello (Japan) (En)",
+          "hash": "1123060cb5177d576c191d774ebe403a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

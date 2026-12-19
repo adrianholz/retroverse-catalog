@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031583",
+  "title": "Noel - Not Digital",
+  "releases": [
+    {
+      "id": "RVR-0032247",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Noel - Not Digital (Japan) (Disc 1)",
+          "serial": "SLPS-00304, SLPS-00316",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Noel - Not Digital (Japan) (Disc 1) (Rev 1)",
+          "serial": "SLPS-00316, SLPS-91043",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Noel - Not Digital (Japan) (Disc 2)",
+          "serial": "SLPS-00305, SLPS-00317, SLPS-91044",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

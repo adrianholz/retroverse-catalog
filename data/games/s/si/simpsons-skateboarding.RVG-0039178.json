@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0039178",
+  "title": "The Simpsons Skateboarding",
+  "releases": [
+    {
+      "id": "RVR-0039842",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Simpsons Skateboarding, The (Europe)",
+          "serial": "SLES-50754",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons Skateboarding, The (France)",
+          "serial": "SLES-50755",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons Skateboarding, The (Germany)",
+          "serial": "SLES-51362",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons Skateboarding, The (Italy)",
+          "serial": "SLES-51360",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons Skateboarding, The (Spain)",
+          "serial": "SLES-51361",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons Skateboarding, The (USA)",
+          "serial": "SLUS-20114",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0000282",
+  "title": "Clu Clu Land",
+  "releases": [
+    {
+      "id": "RVR-0000282",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Clu Clu Land (USA) (e-Reader)",
+          "hash": "2c466c72886efed28086a6c0ec82f234",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Clu Clu Land (World)",
+          "hash": "eeba6ef8992074c5ebbdf0ecd9468e10",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Clu Clu Land (World) (Animal Crossing)",
+          "hash": "1de41e13a2e691a8cc13b757a46ae3b8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Clu Clu Land (World) (Virtual Console)",
+          "hash": "f4d4eb0e4d2cf398732bd462190ccdd0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

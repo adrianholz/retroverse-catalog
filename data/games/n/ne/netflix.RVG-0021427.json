@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0021427",
+  "title": "Netflix",
+  "releases": [
+    {
+      "id": "RVR-0021678",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Netflix (USA) (Rev 2)",
+          "serial": "RVL-SNTE-USA-B2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Netflix (USA) (Rev 3)",
+          "serial": "RVL-SNTE-USA-B3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

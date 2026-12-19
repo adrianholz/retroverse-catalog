@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0043099",
+  "title": "EyePet",
+  "year": 2010,
+  "releases": [
+    {
+      "id": "RVR-0043763",
+      "system": "psp",
+      "year": 2010,
+      "versions": [
+        {
+          "name": "EyePet (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "UCES-01462",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EyePet (USA) (En,Fr,Es,Pt)",
+          "serial": "UCUS-98759",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

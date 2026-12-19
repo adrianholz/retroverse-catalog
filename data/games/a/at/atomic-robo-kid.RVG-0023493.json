@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023493",
+  "title": "Atomic Robo-Kid",
+  "year": 1990,
+  "developer": "UPL",
+  "releases": [
+    {
+      "id": "RVR-0023920",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Atomic Robo-Kid (Japan)",
+          "hash": "ddf044117b485dd51119ccbff1269953",
+          "serial": "T-24016-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Atomic Robo-Kid (USA)",
+          "hash": "1742442f5472eb25bf202e85c481c50e",
+          "serial": "T-24016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

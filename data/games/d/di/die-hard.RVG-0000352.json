@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0000352",
+  "title": "Die Hard",
+  "year": 1990,
+  "developer": "Pack In Video",
+  "releases": [
+    {
+      "id": "RVR-0000352",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Die Hard (Europe)",
+          "hash": "f09f190eb8c84762ff8fe4da691e9a42",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Die Hard (Japan)",
+          "hash": "873d6e126bd4dcad94a375d2cc60998c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Die Hard (USA)",
+          "hash": "223a54da4f702db1ab0107fc5e64e386",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0048905",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Die Hard (Japan)",
+          "hash": "7dd298a6e9f2abce6f85d262ec37f483",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

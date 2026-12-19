@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0049448",
+  "title": "Quest for Quintana Roo",
+  "developer": "VSS",
+  "releases": [
+    {
+      "id": "RVR-0050153",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Quest for Quintana Roo (USA)",
+          "hash": "a0675883f9b09a3595ddd66a6f5d3498",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053237",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Quest for Quintana Roo (USA)",
+          "hash": "446256285c3b1dcf012d36b26f8fdb6b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

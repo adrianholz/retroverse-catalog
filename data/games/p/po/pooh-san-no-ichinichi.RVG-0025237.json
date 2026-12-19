@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0025237",
+  "title": "Pooh-san no Ichinichi",
+  "releases": [
+    {
+      "id": "RVR-0025901",
+      "system": "pico",
+      "versions": [
+        {
+          "name": "Pooh-san no Ichinichi (Japan)",
+          "hash": "a53143b4f212855672ee23db7d241502",
+          "serial": "HPC-6019-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pooh-san no Ichinichi (Japan) (Rev 1)",
+          "hash": "b16ed178d6fd3b449c395ec9aed84f81",
+          "serial": "HPC-6019-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

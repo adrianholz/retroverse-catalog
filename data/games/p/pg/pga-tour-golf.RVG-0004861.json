@@ -1,0 +1,53 @@
+{
+  "id": "RVG-0004861",
+  "title": "PGA Tour Golf",
+  "year": 1992,
+  "developer": "Sterling Silver Software",
+  "releases": [
+    {
+      "id": "RVR-0004892",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "PGA Tour Golf (Europe)",
+          "hash": "31ede6c39f979b5df8c8b5089c2df989",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PGA Tour Golf (Japan) (En)",
+          "hash": "f6d10d83b5c66f695b5e16ae26411152",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PGA Tour Golf (USA)",
+          "hash": "728e75a9e18aacda7a092682a2d9f1f3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PGA Tour Golf (USA) (Rev 1)",
+          "hash": "964e0cd05014c2ff700dc53bb5b5ab3c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024608",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "PGA Tour Golf (USA, Europe)",
+          "hash": "b40a7bff341839b9d8d31cc9d37d944b",
+          "serial": "T-50086-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PGA Tour Golf (USA, Europe) (Rev 1)",
+          "hash": "50b00d9ac86fb44aeb9c71882c92da4a",
+          "serial": "T-50086-02",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

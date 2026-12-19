@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0009385",
+  "title": "Tarzan",
+  "year": 1999,
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0009605",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Tarzan (France)",
+          "hash": "410652f95c575ffde3312e24c754dd2a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tarzan (Germany)",
+          "hash": "9d3e582f7a50cd50f37c848ba24ee382",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tarzan (Japan)",
+          "hash": "1473fa5d4a50760dbdb45cc1232c8b4b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tarzan (USA, Europe)",
+          "hash": "55fea8e7be17975374ab24518bd83171",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

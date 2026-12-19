@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034880",
+  "title": "Constantine",
+  "releases": [
+    {
+      "id": "RVR-0035544",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Constantine (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52872",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Constantine (Japan)",
+          "serial": "SLPM-65972",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Constantine (USA)",
+          "serial": "SLUS-21142",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

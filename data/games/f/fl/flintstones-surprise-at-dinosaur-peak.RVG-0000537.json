@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0000537",
+  "title": "The Flintstones - The Surprise at Dinosaur Peak",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0000537",
+      "system": "nes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Flintstones, The - The Surprise at Dinosaur Peak (Europe)",
+          "hash": "fee8d32a1102181f308fdda427ee50a3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flintstones, The - The Surprise at Dinosaur Peak! (USA)",
+          "hash": "56ca85a5e49cafd91050afec60c10713",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

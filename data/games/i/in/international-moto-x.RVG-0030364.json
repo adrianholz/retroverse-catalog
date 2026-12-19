@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0030364",
+  "title": "International Moto X",
+  "releases": [
+    {
+      "id": "RVR-0031028",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "International Moto X (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-00099",
+          "source": "libretro-database"
+        },
+        {
+          "name": "International Moto-X (Japan)",
+          "serial": "SLPS-00433",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

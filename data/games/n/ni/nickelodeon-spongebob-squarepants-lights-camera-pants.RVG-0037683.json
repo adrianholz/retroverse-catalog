@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037683",
+  "title": "Nickelodeon SpongeBob SquarePants - Lights, Camera, Pants!",
+  "releases": [
+    {
+      "id": "RVR-0038347",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Nickelodeon SpongeBob SquarePants - Lights, Camera, Pants! (Europe)",
+          "serial": "SLES-53494",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon SpongeBob SquarePants - Lights, Camera, Pants! (Korea)",
+          "serial": "SLKA-25319",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon SpongeBob SquarePants - Lights, Camera, Pants! (USA)",
+          "serial": "SLUS-21252",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

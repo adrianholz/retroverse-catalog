@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004379",
+  "title": "J.League Excite Stage '96",
+  "year": 1996,
+  "developer": "A-Max",
+  "releases": [
+    {
+      "id": "RVR-0004407",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "J.League Excite Stage '96 (Japan)",
+          "hash": "cfd8d8340bc2b384b5081272ea081e2e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "J.League Excite Stage '96 (Japan) (Rev 1)",
+          "hash": "67671c905ab72b72359d395fe207e8b8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

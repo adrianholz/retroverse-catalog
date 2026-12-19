@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0020541",
+  "title": "Disney Bolt",
+  "releases": [
+    {
+      "id": "RVR-0020792",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Disney Bolt (Europe) (En,Es,It)",
+          "serial": "RVL-RLUP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Bolt (Europe) (Fr,De,Nl)",
+          "serial": "RVL-RLUX-EUU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Bolt (Russia)",
+          "serial": "RVL-RLUR-RUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Bolt (Scandinavia) (En,Sv,No,Da)",
+          "serial": "RVL-RLUY-SCN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Bolt (USA) (En,Fr,Es)",
+          "serial": "RVL-RLUE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

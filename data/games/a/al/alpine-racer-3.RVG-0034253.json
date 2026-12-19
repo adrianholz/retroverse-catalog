@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034253",
+  "title": "Alpine Racer 3",
+  "releases": [
+    {
+      "id": "RVR-0034917",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Alpine Racer 3 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-50887",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alpine Racer 3 (Japan)",
+          "serial": "SLPS-20181",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

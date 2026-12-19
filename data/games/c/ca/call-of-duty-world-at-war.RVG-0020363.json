@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0020363",
+  "title": "Call of Duty - World at War",
+  "releases": [
+    {
+      "id": "RVR-0020614",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Call of Duty - World at War (Canada)",
+          "serial": "RVL-RVYX-CAN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - World at War (Europe) (En,Fr)",
+          "serial": "RVL-RVYP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - World at War (Europe) (Es,It)",
+          "serial": "RVL-RVYY-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - World at War (Germany)",
+          "serial": "RVL-RVYD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - World at War (Korea)",
+          "serial": "RVL-RVYK-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - World at War (USA)",
+          "serial": "RVL-RVYE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0023905",
+  "title": "Langrisser II",
+  "year": 1994,
+  "developer": "Masaya",
+  "releases": [
+    {
+      "id": "RVR-0024417",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Langrisser II (Japan)",
+          "hash": "9be7bdb4892eb716ea80bb1de4d660e4",
+          "serial": "T-025143-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Langrisser II (Japan) (Rev A)",
+          "hash": "3de30d43a6433e91429535c3496f07da",
+          "serial": "T-025143-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Langrisser II (Japan) (Rev B)",
+          "hash": "a5de915f62156feb8680f9cf34017dbd",
+          "serial": "T-025143-02",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

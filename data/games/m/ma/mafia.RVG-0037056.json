@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0037056",
+  "title": "Mafia",
+  "releases": [
+    {
+      "id": "RVR-0037720",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Mafia (Europe, Australia)",
+          "serial": "SLES-52278",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mafia (France)",
+          "serial": "SLES-52280",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mafia (Germany)",
+          "serial": "SLES-52279, SLES-522792",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mafia (Italy)",
+          "serial": "SLES-52281",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mafia (Spain)",
+          "serial": "SLES-52282",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mafia (USA)",
+          "serial": "SLUS-20671",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

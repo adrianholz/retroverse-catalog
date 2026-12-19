@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020889",
+  "title": "Hasbro Family Game Night",
+  "releases": [
+    {
+      "id": "RVR-0021140",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Hasbro Family Game Night (Europe, Australia) (En,Fr,De,Es,Nl)",
+          "serial": "RVL-RRMX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hasbro Family Game Night (Scandinavia)",
+          "serial": "RVL-RRMP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hasbro Family Game Night (USA) (En,Fr,Es)",
+          "serial": "RVL-RRME-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

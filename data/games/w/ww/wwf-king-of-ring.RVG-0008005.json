@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008005",
+  "title": "WWF King of the Ring",
+  "year": 1994,
+  "developer": "Eastridge Technology",
+  "releases": [
+    {
+      "id": "RVR-0008191",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "WWF King of the Ring (Japan) (En)",
+          "hash": "dba637d1573394056a89cb97ec78000a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF King of the Ring (USA, Europe)",
+          "hash": "8ffab7c16a215d3e2cce01fa24fbdf4f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

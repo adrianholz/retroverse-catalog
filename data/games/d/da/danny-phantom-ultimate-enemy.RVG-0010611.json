@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010611",
+  "title": "Danny Phantom - The Ultimate Enemy",
+  "year": 2005,
+  "developer": "Altron",
+  "releases": [
+    {
+      "id": "RVR-0010840",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Danny Phantom - The Ultimate Enemy (Europe) (En,De,Es)",
+          "hash": "53e67f535c69e7c95b696abfe1ce1a2b",
+          "serial": "BUEX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Danny Phantom - The Ultimate Enemy (Europe) (En,Fr,Nl)",
+          "hash": "8fa0ca30575846480a1bba06dcfd6508",
+          "serial": "BUEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Danny Phantom - The Ultimate Enemy (USA)",
+          "hash": "5964add1d23b22f8947fc3372bd18306",
+          "serial": "BUEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

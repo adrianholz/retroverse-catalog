@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001630",
+  "title": "Trojan",
+  "year": 1987,
+  "developer": "Romstar Incorporated",
+  "releases": [
+    {
+      "id": "RVR-0001630",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Trojan (Europe)",
+          "hash": "ad7a8e1f8a416f15b21e5b7f4a5a1c40",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Trojan (USA)",
+          "hash": "7a35172f2c7edf08d63d256252c725e5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

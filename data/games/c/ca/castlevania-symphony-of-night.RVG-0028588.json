@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028588",
+  "title": "Castlevania - Symphony of the Night",
+  "releases": [
+    {
+      "id": "RVR-0029252",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Castlevania - Symphony of the Night (Asia)",
+          "serial": "SCPS-45196",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania - Symphony of the Night (Europe)",
+          "serial": "SLES-00524",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania - Symphony of the Night (USA)",
+          "serial": "SLUS-00067, SLUS-00067GHA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

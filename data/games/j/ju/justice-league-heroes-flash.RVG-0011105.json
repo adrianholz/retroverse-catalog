@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011105",
+  "title": "Justice League Heroes - The Flash",
+  "year": 2006,
+  "developer": "WayForward Technologies",
+  "releases": [
+    {
+      "id": "RVR-0011342",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Justice League Heroes - The Flash (Europe) (En,Fr,De,Es,It)",
+          "hash": "a57dd211881c6fbb7b92487ab6e3b9af",
+          "serial": "BJHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Justice League Heroes - The Flash (USA)",
+          "hash": "61755fb44da912fba53f41dbcd41f81f",
+          "serial": "BJHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0029076",
+  "title": "Dino Crisis",
+  "releases": [
+    {
+      "id": "RVR-0029740",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Dino Crisis (Europe)",
+          "serial": "SLES-02207",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dino Crisis (France)",
+          "serial": "SLES-02208",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dino Crisis (Germany)",
+          "serial": "SLES-02209",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dino Crisis (Italy)",
+          "serial": "SLES-02210",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dino Crisis (Japan)",
+          "serial": "SLPM-86903, SLPS-02180",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dino Crisis (Spain)",
+          "serial": "SLES-02211",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dino Crisis (USA)",
+          "serial": "SLUS-00922",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dino Crisis (USA) (Rev 1)",
+          "serial": "SLUS-00922GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

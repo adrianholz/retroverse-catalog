@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019028",
+  "title": "Yo-Kai Watch 2 - Psychic Specters",
+  "releases": [
+    {
+      "id": "RVR-0019279",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Yo-Kai Watch 2 - Psychic Specters (Australia)",
+          "serial": "CTR-P-BYSZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yo-Kai Watch 2 - Psychic Specters (Europe) (En,Fr,De,Es,It,Nl,Ru)",
+          "serial": "CTR-P-BYSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yo-Kai Watch 2 - Psychic Specters (USA) (En,Fr,Es)",
+          "serial": "CTR-P-BYSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

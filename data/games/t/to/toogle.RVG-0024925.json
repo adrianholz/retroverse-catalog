@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024925",
+  "title": "Toogle",
+  "releases": [
+    {
+      "id": "RVR-0025576",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Toogle (World) (Aftermarket) (Unl)",
+          "hash": "96856a915c06029de1cc2d0926ffee3b",
+          "serial": "DUNE-001-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toogle (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "a7a631dc714c3c429f0962fb5deb3635",
+          "serial": "DUNE-001-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021691",
+  "title": "Resident Evil - The Umbrella Chronicles",
+  "releases": [
+    {
+      "id": "RVR-0021942",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Resident Evil - The Umbrella Chronicles (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RBUP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil - The Umbrella Chronicles (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "RVL-RBUP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil - The Umbrella Chronicles (USA)",
+          "serial": "RVL-RBUE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

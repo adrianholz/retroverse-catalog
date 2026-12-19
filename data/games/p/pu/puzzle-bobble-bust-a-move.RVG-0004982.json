@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004982",
+  "title": "Puzzle Bobble - Bust-A-Move",
+  "year": 1995,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0005016",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Puzzle Bobble - Bust-A-Move (Europe)",
+          "hash": "e15327d4e73cdbe3440d55da0d69d84d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puzzle Bobble - Bust-A-Move (Europe) (Rev 1)",
+          "hash": "a91c8198c0e7a32b303f77df1d2d68b8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

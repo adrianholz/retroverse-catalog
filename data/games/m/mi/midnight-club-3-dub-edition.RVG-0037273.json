@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037273",
+  "title": "Midnight Club 3 - DUB Edition",
+  "releases": [
+    {
+      "id": "RVR-0037937",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Midnight Club 3 - DUB Edition (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-52942",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midnight Club 3 - DUB Edition (USA) (v1.04)",
+          "serial": "SLUS-21029",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midnight Club 3 - DUB Edition (USA) (v2.00)",
+          "serial": "SLUS-21029",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

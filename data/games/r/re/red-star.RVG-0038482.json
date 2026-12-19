@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038482",
+  "title": "The Red Star",
+  "releases": [
+    {
+      "id": "RVR-0039146",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Red Star, The (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-54581",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Star, The (USA)",
+          "serial": "SLUS-20885",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

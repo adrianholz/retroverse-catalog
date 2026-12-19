@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0042801",
+  "title": "Burnout Dominator",
+  "releases": [
+    {
+      "id": "RVR-0043465",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Burnout Dominator (Asia)",
+          "serial": "ULAS-42095",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout Dominator (Europe)",
+          "serial": "ULES-00750",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout Dominator (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00703",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout Dominator (Japan)",
+          "serial": "ULJM-05242, ULJM-05371",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout Dominator (Korea)",
+          "serial": "ULKS-46136",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout Dominator (USA)",
+          "serial": "ULUS-10236",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

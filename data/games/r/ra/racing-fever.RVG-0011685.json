@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0011685",
+  "title": "Racing Fever",
+  "year": 2005,
+  "developer": "NAPS Team",
+  "releases": [
+    {
+      "id": "RVR-0011927",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Racing Fever (Europe) (En,De,Es,It)",
+          "hash": "f1040f25e06dd1f4b5fa2967a2996ffc",
+          "serial": "BRWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Racing Fever (France)",
+          "hash": "edfdf49642c0cc0458e0584792f869c5",
+          "serial": "BRWF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Racing Fever (World) (En,De,Es,It) (Evercade)",
+          "hash": "eccb480acab19463fa92940c3f573caf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

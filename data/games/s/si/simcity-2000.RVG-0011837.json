@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0011837",
+  "title": "SimCity 2000",
+  "year": 2003,
+  "developer": "Full Fat",
+  "releases": [
+    {
+      "id": "RVR-0012085",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "SimCity 2000 (Europe) (En,Fr,De,Es,It)",
+          "hash": "c37e6a339dcf314bb0c014b737c972d6",
+          "serial": "A5CP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimCity 2000 (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "hash": "19dfc661c5a3563e001aaaec36b33b90",
+          "serial": "A5CP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimCity 2000 (USA)",
+          "hash": "139b7e51d2f49dffeede13e464bafeea",
+          "serial": "A5CE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimCity 2000 (USA) (Rev 1)",
+          "hash": "bd4488cdef5226abebdd0fa28cd1c5d7",
+          "serial": "A5CE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

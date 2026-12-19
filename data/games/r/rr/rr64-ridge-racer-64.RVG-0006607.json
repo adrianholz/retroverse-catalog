@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006607",
+  "title": "RR64 - Ridge Racer 64",
+  "year": 2000,
+  "developer": "Nintendo Software Technology",
+  "releases": [
+    {
+      "id": "RVR-0006653",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "RR64 - Ridge Racer 64 (Europe)",
+          "hash": "4561840840760ffa7b59f03a5f416a5c",
+          "serial": "NRZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RR64 - Ridge Racer 64 (USA)",
+          "hash": "990f97d56456fc23e52bd263e709e21e",
+          "serial": "NRZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039510",
+  "title": "Sub Rebellion",
+  "releases": [
+    {
+      "id": "RVR-0040174",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Sub Rebellion (Europe)",
+          "serial": "SLES-51160",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sub Rebellion (USA)",
+          "serial": "SLUS-20548",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

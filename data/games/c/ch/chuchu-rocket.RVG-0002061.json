@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002061",
+  "title": "ChuChu Rocket!",
+  "releases": [
+    {
+      "id": "RVR-0002061",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "ChuChu Rocket! (World) (Proto 1) (Aftermarket) (Unl)",
+          "hash": "1c6b4ba7291f0533e0396d0966f68f0f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ChuChu Rocket! (World) (Proto 2) (Aftermarket) (Unl)",
+          "hash": "97a8ee7b343e9d189272fa8f02a6e3d9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

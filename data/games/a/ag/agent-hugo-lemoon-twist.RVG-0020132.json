@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020132",
+  "title": "Agent Hugo - Lemoon Twist",
+  "releases": [
+    {
+      "id": "RVR-0020383",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Agent Hugo - Lemoon Twist (Europe) (En,Fr,De,Es,It,Nl,Pt)",
+          "serial": "RVL-RHGP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Agent Hugo - Lemoon Twist (Scandinavia) (En,Sv,No,Da,Fi)",
+          "serial": "RVL-RHGX-SCN",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

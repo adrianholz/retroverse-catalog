@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0011918",
+  "title": "Star X",
+  "year": 2002,
+  "developer": "Graphic State Games",
+  "releases": [
+    {
+      "id": "RVR-0012166",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Star X (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "49dac3774e92dc924bd4fcee69f3f7e1",
+          "serial": "AS8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star X (USA) (En,Fr,De,Es,It,Nl)",
+          "hash": "2c18d1fa4d943439ca17ceef984ea7d4",
+          "serial": "AS8E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star X (World) (En,Fr,De,Es,It,Nl) (Evercade)",
+          "hash": "33c533902477b6df496f0fb4b85ce94b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

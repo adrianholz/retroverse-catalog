@@ -1,0 +1,49 @@
+{
+  "id": "RVG-0004760",
+  "title": "NFL Quarterback Club",
+  "year": 1994,
+  "developer": "Iguana Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0004790",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "NFL Quarterback Club (Europe)",
+          "hash": "1a723ba2e11992ede14e9d9eb875b9bf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NFL Quarterback Club (USA)",
+          "hash": "90cad22930418d69bc55bb8be81b9654",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024550",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "NFL Quarterback Club (World)",
+          "hash": "d2f0785648c34bfa36012d76c6af4cdb",
+          "serial": "T-081276-00",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025659",
+      "system": "sega32x",
+      "versions": [
+        {
+          "name": "NFL Quarterback Club (World)",
+          "hash": "e273c10114351cdafeba1abccca8909d",
+          "serial": "T-8102B-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

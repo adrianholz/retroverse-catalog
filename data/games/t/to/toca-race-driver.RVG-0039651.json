@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039651",
+  "title": "TOCA Race Driver",
+  "releases": [
+    {
+      "id": "RVR-0040315",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "TOCA Race Driver (Europe) (En,Fr,Es) (v1.01)",
+          "serial": "SLES--50723, SLES-50723",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TOCA Race Driver (Europe) (En,Fr,Es) (v2.00)",
+          "serial": "SLES-50723-P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TOCA Race Driver (Italy) (v1.00)",
+          "serial": "SLES-50818",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TOCA Race Driver (Italy) (v2.00)",
+          "serial": "SLES-50818-P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

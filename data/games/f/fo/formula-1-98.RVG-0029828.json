@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029828",
+  "title": "Formula 1 98",
+  "releases": [
+    {
+      "id": "RVR-0030492",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Formula 1 98 (Europe) (En,Fr,De,Es,It,Fi)",
+          "serial": "SLES-01421",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula 1 98 (Europe) (En,Fr,De,Es,It,Fi) (Rev 1)",
+          "serial": "SLES-01421-",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula 1 98 (USA, Canada) (En,Fr,De,Es,It,Fi)",
+          "serial": "SLUS-00744",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

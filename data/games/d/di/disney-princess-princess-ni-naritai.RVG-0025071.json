@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0025071",
+  "title": "Disney Princess - Princess ni Naritai!",
+  "releases": [
+    {
+      "id": "RVR-0025735",
+      "system": "pico",
+      "versions": [
+        {
+          "name": "Disney Princess - Princess ni Naritai! (Japan)",
+          "hash": "7fbd6b0fdc05aa0b6fe279523a56ab36",
+          "serial": "HPC-6136-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Princess - Princess ni Naritai! (Japan) (Rev A)",
+          "hash": "efdcc7e4026494a44fd5b697bcde1f3c",
+          "serial": "HPC-6136-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

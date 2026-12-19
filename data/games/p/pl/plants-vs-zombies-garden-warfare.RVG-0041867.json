@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041867",
+  "title": "Plants vs. Zombies - Garden Warfare",
+  "releases": [
+    {
+      "id": "RVR-0042531",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Plants vs. Zombies - Garden Warfare (Europe) (En,Ja,Fr,De,Es,It,Pt)",
+          "serial": "BLES-02021",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Plants vs. Zombies - Garden Warfare (Japan)",
+          "serial": "BLJM-61194",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Plants vs. Zombies - Garden Warfare (USA, Korea) (En,Ja,Fr,De,Es,It,Pt)",
+          "serial": "BLAS-50720, BLUS-31410",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

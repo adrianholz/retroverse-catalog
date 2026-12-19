@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0038045",
+  "title": "PES 2008 - Pro Evolution Soccer",
+  "releases": [
+    {
+      "id": "RVR-0038709",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "PES 2008 - Pro Evolution Soccer (Europe) (En,Es)",
+          "serial": "SLES-54913",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2008 - Pro Evolution Soccer (Europe) (Fr,De)",
+          "serial": "SLES-55021",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2008 - Pro Evolution Soccer (Europe) (It,Pt)",
+          "serial": "SLES-54914",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2008 - Pro Evolution Soccer (USA) (En,Fr,Es)",
+          "serial": "SLUS-21685",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

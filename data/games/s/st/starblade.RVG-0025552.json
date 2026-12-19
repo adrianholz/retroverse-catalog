@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025552",
+  "title": "Starblade",
+  "releases": [
+    {
+      "id": "RVR-0026216",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Starblade (Europe)",
+          "serial": "4284-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Starblade (Japan)",
+          "serial": "T-14014",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Starblade (USA)",
+          "serial": "T-14025",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016878",
+  "title": "Star Wars - The Clone Wars - Jedi Alliance",
+  "releases": [
+    {
+      "id": "RVR-0017128",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Star Wars - The Clone Wars - Jedi Alliance (Europe) (En,Fr,De,Es)",
+          "serial": "CLWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Clone Wars - Jedi Alliance (USA) (En,Fr,De,Es)",
+          "serial": "CLWE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Clone Wars - Jedi Alliance (USA) (Video)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

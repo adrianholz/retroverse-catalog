@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023151",
+  "title": "Fred Couples Golf",
+  "year": 1994,
+  "developer": "Sims",
+  "releases": [
+    {
+      "id": "RVR-0023464",
+      "system": "gamegear",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Fred Couples Golf (Japan)",
+          "hash": "3a228f1b9d55146445cd981d3949d715",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fred Couples Golf (USA)",
+          "hash": "fb2f22baffdbe79cd255d8ec9cb133ad",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

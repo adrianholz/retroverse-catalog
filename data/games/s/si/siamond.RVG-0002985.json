@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0002985",
+  "title": "Siamond",
+  "releases": [
+    {
+      "id": "RVR-0002985",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Siamond (World) (Proto 1) (Aftermarket) (Unl)",
+          "hash": "68204c99245f7d5e30fdab10c48b3067",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Siamond (World) (Proto 2) (Aftermarket) (Unl)",
+          "hash": "1dea918d1f3d0b5ffa6724e61d390146",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Siamond (World) (Proto 3) (Aftermarket) (Unl)",
+          "hash": "b5e44574fe4a6b7e82487d90d0bb07d8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

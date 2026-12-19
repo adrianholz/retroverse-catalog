@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028003",
+  "title": "Actua Soccer 2",
+  "releases": [
+    {
+      "id": "RVR-0028667",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Actua Soccer 2 (Europe) (En,Fr)",
+          "serial": "SLES-00021",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Actua Soccer 2 (Germany) (En,De)",
+          "serial": "SLES-01029",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Actua Soccer 2 (Italy)",
+          "serial": "SLES-01028",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

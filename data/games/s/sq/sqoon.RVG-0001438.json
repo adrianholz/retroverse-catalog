@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001438",
+  "title": "Sqoon",
+  "year": 1986,
+  "developer": "Home Data",
+  "releases": [
+    {
+      "id": "RVR-0001438",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Sqoon (Japan)",
+          "hash": "06b338db2f3cb88b2161506ef360ab28",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sqoon (Japan) (Rev 1)",
+          "hash": "327536961c4207afac0ce07297468dfc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sqoon (USA)",
+          "hash": "96250e185ff5b8c596a210803484322e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

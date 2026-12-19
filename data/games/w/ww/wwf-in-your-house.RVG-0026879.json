@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026879",
+  "title": "WWF In Your House",
+  "releases": [
+    {
+      "id": "RVR-0027543",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "WWF In Your House (Europe)",
+          "serial": "T-8126H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF In Your House (Japan)",
+          "serial": "T-8120G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF In Your House (USA)",
+          "serial": "T-8126H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028526",
+  "title": "Bust-A-Move 2 - Arcade Edition",
+  "releases": [
+    {
+      "id": "RVR-0029190",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Bust-A-Move 2 - Arcade Edition (Europe)",
+          "serial": "SLES-00278",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bust-A-Move 2 - Arcade Edition (Italy) (2 Games)",
+          "serial": "SLES-04153-T",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bust-A-Move 2 - Arcade Edition (USA)",
+          "serial": "SLUS-00233",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0043042",
+  "title": "Driver 76",
+  "releases": [
+    {
+      "id": "RVR-0043706",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Driver 76 (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00740",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Driver 76 (USA)",
+          "serial": "ULUS-10235",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

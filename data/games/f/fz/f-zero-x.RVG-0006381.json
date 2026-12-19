@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0006381",
+  "title": "F-Zero X",
+  "year": 1998,
+  "developer": "Nintendo EAD",
+  "releases": [
+    {
+      "id": "RVR-0006427",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "F-Zero X (Europe)",
+          "hash": "ee79a8fe287b5dcaea584439363342fc",
+          "serial": "NFZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-Zero X (Japan)",
+          "hash": "58d200d43620007314304f4e6c9e6528",
+          "serial": "CFZJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-Zero X (USA)",
+          "hash": "753437d0d8ada1d12f3f9cf0f0a5171f",
+          "serial": "CFZE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-Zero X (USA) (LodgeNet)",
+          "hash": "036ec306fc0a6bc3afd967ede4cf4a6f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

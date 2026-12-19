@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012705",
+  "title": "Aliens in the Attic",
+  "releases": [
+    {
+      "id": "RVR-0012955",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Aliens in the Attic (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "C4RP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aliens in the Attic (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)",
+          "serial": "C4RP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aliens in the Attic (USA) (En,Fr,De,Es,It,Nl)",
+          "serial": "C4RE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

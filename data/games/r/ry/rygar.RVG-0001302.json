@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0001302",
+  "title": "Rygar",
+  "year": 1987,
+  "developer": "Tecmo",
+  "releases": [
+    {
+      "id": "RVR-0001302",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Rygar (Europe)",
+          "hash": "de9bcff6b3c93a4be9dcef851b27c388",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rygar (USA)",
+          "hash": "d77e12f6f3cabf1b705fb8ecdc1b8c62",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rygar (USA) (Rev 1)",
+          "hash": "50dd77437fafae2ddf89dc6b8967b494",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rygar (USA) (Sample)",
+          "hash": "1965c466ccac994ca4a047bc3d803d47",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033058",
+  "title": "Street Fighter - The Movie",
+  "releases": [
+    {
+      "id": "RVR-0033722",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Street Fighter - The Movie (Europe)",
+          "serial": "SLES-00050",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter - The Movie (USA)",
+          "serial": "SLUS-00041",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

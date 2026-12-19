@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0008268",
+  "title": "Paramo Yermo",
+  "releases": [
+    {
+      "id": "RVR-0008458",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Paramo Yermo (World) (Aftermarket) (Unl)",
+          "hash": "1cf039797685a45f5ed64babf9890d77",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Paramo Yermo (World) (Es) (Aftermarket) (Unl)",
+          "hash": "e26455fae5f0d9b03d33126809369e75",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Paramo Yermo (World) (Fr-CA) (Aftermarket) (Unl)",
+          "hash": "edb99083d0260d3c0ab9446725d4f3fa",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

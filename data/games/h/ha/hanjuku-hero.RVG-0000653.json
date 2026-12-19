@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000653",
+  "title": "Hanjuku Hero",
+  "year": 1988,
+  "developer": "Bits Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0000653",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Hanjuku Hero (Japan)",
+          "hash": "d66855956681f72a988e28492dbc914c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hanjuku Hero (Japan) (Virtual Console)",
+          "hash": "26e411f3d5c998bd55e9e53d01299f7d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

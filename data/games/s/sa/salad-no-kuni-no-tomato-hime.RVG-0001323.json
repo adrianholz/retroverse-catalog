@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001323",
+  "title": "Salad no Kuni no Tomato Hime",
+  "year": 1988,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0001323",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Salad no Kuni no Tomato Hime (Japan)",
+          "hash": "5141b7a82866292203186a3022207294",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Salad no Kuni no Tomato Hime (Japan) (Virtual Console)",
+          "hash": "e544f53a45405967b88d293a92062000",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

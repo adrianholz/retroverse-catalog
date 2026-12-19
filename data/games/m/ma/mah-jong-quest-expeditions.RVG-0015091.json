@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0015091",
+  "title": "Mah Jong Quest - Expeditions",
+  "releases": [
+    {
+      "id": "RVR-0015341",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Mah Jong Quest - Expeditions (Europe) (En,Es,It)",
+          "serial": "YMXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mah Jong Quest - Expeditions (Europe) (En,Fr,Nl)",
+          "serial": "YMXX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mah Jong Quest - Expeditions (Germany)",
+          "serial": "YMXD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mah Jong Quest - Expeditions (USA)",
+          "serial": "YMXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

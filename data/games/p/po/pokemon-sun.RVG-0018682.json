@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0018682",
+  "title": "Pokemon Sun",
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0018933",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)",
+          "serial": "CTR-P-BNDA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Sun (Taiwan) (En,Ja,Fr,De,Es,It,Zh-Hant,Zh-Hans,Ko)",
+          "serial": "CTR-P-BNDA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Sun (USA) (En,Ja,Fr,De,Es,It,Zh,Ko)",
+          "serial": "CTR-P-BNDA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

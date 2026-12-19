@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0000668",
+  "title": "HeroQuest",
+  "year": 1991,
+  "developer": "Gremlin Interactive",
+  "releases": [
+    {
+      "id": "RVR-0000668",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "HeroQuest (Europe) (De) (Proto)",
+          "hash": "817422f44ec3860d0628e856268f30d1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "HeroQuest (Europe) (En) (Proto)",
+          "hash": "9406566c4db90742863027a29a0ad24e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "HeroQuest (USA) (Proto)",
+          "hash": "59504d3e8d831d10ebf37d5e71a1bd1b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

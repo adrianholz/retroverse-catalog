@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013618",
+  "title": "Dragon Ball DS",
+  "releases": [
+    {
+      "id": "RVR-0013868",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Dragon Ball DS (Japan)",
+          "serial": "CG7J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball DS (Korea)",
+          "serial": "CG7K",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

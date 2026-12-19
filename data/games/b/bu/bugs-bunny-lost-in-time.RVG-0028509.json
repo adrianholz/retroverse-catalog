@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028509",
+  "title": "Bugs Bunny - Lost in Time",
+  "releases": [
+    {
+      "id": "RVR-0029173",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Bugs Bunny - Lost in Time (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-01726",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bugs Bunny - Lost in Time (USA) (En,Fr,Es)",
+          "serial": "SLUS-00838",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

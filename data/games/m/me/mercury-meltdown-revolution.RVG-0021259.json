@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0021259",
+  "title": "Mercury Meltdown Revolution",
+  "releases": [
+    {
+      "id": "RVR-0021510",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Mercury Meltdown Revolution (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RMMP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mercury Meltdown Revolution (USA) (En,Fr,Es)",
+          "serial": "RVL-RMME-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

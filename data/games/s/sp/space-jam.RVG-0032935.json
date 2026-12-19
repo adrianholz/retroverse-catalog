@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032935",
+  "title": "Space Jam",
+  "releases": [
+    {
+      "id": "RVR-0033599",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Space Jam (Europe)",
+          "serial": "SLES-00284",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Jam (Japan)",
+          "serial": "SLPS-00697",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Jam (USA)",
+          "serial": "SLUS-00243",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

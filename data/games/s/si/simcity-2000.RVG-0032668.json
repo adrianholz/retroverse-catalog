@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032668",
+  "title": "SimCity 2000",
+  "releases": [
+    {
+      "id": "RVR-0033332",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "SimCity 2000 (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-00471",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimCity 2000 (Japan)",
+          "serial": "SLPS-00420, SLPS-91098",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimCity 2000 (USA)",
+          "serial": "SLUS-00113, SLUS-00113GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

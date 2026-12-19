@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0050173",
+  "title": "Wolfenstein 3D",
+  "year": 1994,
+  "developer": "id Software",
+  "releases": [
+    {
+      "id": "RVR-0050963",
+      "system": "jaguar",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Wolfenstein 3D (World)",
+          "hash": "3584cb83461c8666a3f28ea0c431a3db",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wolfenstein 3D (World)",
+          "hash": "e95a5d4d625640c15c1ec376eba2abee",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

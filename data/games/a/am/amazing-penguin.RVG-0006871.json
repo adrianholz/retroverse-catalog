@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0006871",
+  "title": "Amazing Penguin",
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0006926",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Amazing Penguin (USA, Europe)",
+          "hash": "d8326bfee457ccb2c0afb8dd6ac11db2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Amazing Penguin (World) (Limited Run Games)",
+          "hash": "b6d37de7ea2b720d1b66cb1db51ee6ba",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

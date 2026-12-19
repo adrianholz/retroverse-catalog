@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0035633",
+  "title": "Fight Night Round 2",
+  "releases": [
+    {
+      "id": "RVR-0036297",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Fight Night Round 2 (Asia)",
+          "serial": "SLAJ-25065",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fight Night Round 2 (Europe) (En,Fr,De)",
+          "serial": "SLES-53084",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fight Night Round 2 (Japan)",
+          "serial": "SLPM-55035, SLPM-66072",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fight Night Round 2 (Korea)",
+          "serial": "SLKA-25242",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fight Night Round 2 (USA)",
+          "serial": "SLUS-21161",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

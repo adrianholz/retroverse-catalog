@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0050174",
+  "title": "Zool 2",
+  "year": 1994,
+  "developer": "Gremlin Interactive",
+  "releases": [
+    {
+      "id": "RVR-0050964",
+      "system": "jaguar",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Zool 2 (World)",
+          "hash": "780c0dd04407145b1c436adea406b5ac",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zool 2 (World)",
+          "hash": "fbe1cd9391289847c5081193308ff5ac",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

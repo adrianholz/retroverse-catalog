@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031435",
+  "title": "Namco Museum Vol. 3",
+  "releases": [
+    {
+      "id": "RVR-0032099",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Namco Museum Vol. 3 (Europe)",
+          "serial": "SCES-00268",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum Vol. 3 (Japan)",
+          "serial": "SLPS-00390, SLPS-91160",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum Vol. 3 (USA)",
+          "serial": "SLUS-00398",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

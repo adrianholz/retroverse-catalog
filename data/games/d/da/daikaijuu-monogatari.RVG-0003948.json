@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003948",
+  "title": "Daikaijuu Monogatari",
+  "year": 1994,
+  "developer": "Birthday",
+  "releases": [
+    {
+      "id": "RVR-0003971",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Daikaijuu Monogatari (Japan)",
+          "hash": "a3d2f5cb1f2d47d6ed7b0dd822e3d13b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Daikaijuu Monogatari (Japan) (Rev 1)",
+          "hash": "f60d3ede1e4bf7f9df1fa8f375317f54",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

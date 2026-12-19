@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0034343",
+  "title": "Armored Core - Nexus",
+  "releases": [
+    {
+      "id": "RVR-0035007",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Armored Core - Nexus (Europe) (Disc 1) (Evolution)",
+          "serial": "SLES-82036",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core - Nexus (Europe) (Disc 2) (Revolution)",
+          "serial": "SLES-82037",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core - Nexus (Japan, Asia) (Disc 1) (Evolution)",
+          "serial": "SCAJ-20076, SLPS-25338",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core - Nexus (Japan, Asia) (Disc 2) (Revolution)",
+          "serial": "SCAJ-20077, SLPS-25339",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core - Nexus (Korea) (Evolution)",
+          "serial": "SLKA-25178",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core - Nexus (USA) (Disc 1) (Evolution)",
+          "serial": "SLUS-20986",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core - Nexus (USA) (Disc 2) (Revolution)",
+          "serial": "SLUS-21079",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

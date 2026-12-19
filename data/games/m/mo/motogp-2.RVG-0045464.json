@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045464",
+  "title": "MotoGP 2",
+  "releases": [
+    {
+      "id": "RVR-0046128",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "MotoGP 2 (Asia) (En,Fr,De,Es,It)",
+          "serial": "TQ-022",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotoGP 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "TQ-022",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotoGP 2 (USA) (En,Fr,De,Es,It)",
+          "serial": "TQ-022",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

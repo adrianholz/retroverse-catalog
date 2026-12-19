@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009287",
+  "title": "Sesame Street - The Adventures of Elmo in Grouchland",
+  "year": 1999,
+  "developer": "Bonsai Entertainment Corp.",
+  "releases": [
+    {
+      "id": "RVR-0009505",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Sesame Street - The Adventures of Elmo in Grouchland (Europe) (GB Compatible)",
+          "hash": "ada59e7dafe1a6b70add7020959c1b23",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sesame Street - The Adventures of Elmo in Grouchland (USA) (GB Compatible)",
+          "hash": "cbdc5112eb8b9878fa5fe905e0aca556",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

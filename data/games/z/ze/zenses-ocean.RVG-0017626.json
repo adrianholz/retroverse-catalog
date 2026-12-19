@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017626",
+  "title": "Zenses - Ocean",
+  "releases": [
+    {
+      "id": "RVR-0017877",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Zenses - Ocean (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)",
+          "serial": "CZOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zenses - Ocean (USA) (En,Fr,Es)",
+          "serial": "CZOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zenses - Ocean (USA) (En,Fr,Es) (Rev 1)",
+          "serial": "CZOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

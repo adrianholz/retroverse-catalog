@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0000338",
+  "title": "Defender of the Crown",
+  "year": 1989,
+  "developer": "Beam Software",
+  "releases": [
+    {
+      "id": "RVR-0000338",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Defender of the Crown (Europe)",
+          "hash": "18631bde2e4c7db7c2b21d9fb43dcb10",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Defender of the Crown (France)",
+          "hash": "1306c9291c5d2748f88ea652cb5baf9e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Defender of the Crown (USA)",
+          "hash": "6a664d771721116be8a72a3e83914164",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016032",
+  "title": "Pirates of the Caribbean - Dead Man's Chest",
+  "releases": [
+    {
+      "id": "RVR-0016282",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Pirates of the Caribbean - Dead Man's Chest (Europe) (En,Fr,De,Es,It)",
+          "serial": "AC2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pirates of the Caribbean - Dead Man's Chest (Japan)",
+          "serial": "AC2J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pirates of the Caribbean - Dead Man's Chest (USA) (En,Fr,De,Es,It)",
+          "serial": "AC2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

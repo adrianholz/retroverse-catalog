@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006442",
+  "title": "International Superstar Soccer 64",
+  "year": 1997,
+  "developer": "Konami Computer Entertainment Osaka",
+  "releases": [
+    {
+      "id": "RVR-0006488",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "International Superstar Soccer 64 (Europe)",
+          "hash": "376803f28ca8b2133671783419933ca2",
+          "serial": "NJPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "International Superstar Soccer 64 (USA)",
+          "hash": "6a345402ae1db5ce1041365e36126bce",
+          "serial": "NJPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

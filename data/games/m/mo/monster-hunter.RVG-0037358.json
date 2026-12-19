@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037358",
+  "title": "Monster Hunter",
+  "releases": [
+    {
+      "id": "RVR-0038022",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Monster Hunter (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52707",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Hunter (Japan)",
+          "serial": "SLPM-65495",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Hunter (USA)",
+          "serial": "SLUS-20896",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

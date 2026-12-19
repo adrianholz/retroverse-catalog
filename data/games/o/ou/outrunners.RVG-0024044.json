@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0024044",
+  "title": "OutRunners",
+  "year": 1994,
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0024599",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "OutRunners (Japan) (En)",
+          "hash": "c1024e8e850cfc1c0894b394bf863520",
+          "serial": "G-4119-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "OutRunners (USA)",
+          "hash": "dad0322e38b9efaa5551c0aa881fd633",
+          "serial": "T-13096-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "OutRunners (USA) (Sega Channel)",
+          "hash": "fd81ff33ecf07d3afc477ef475f28432",
+          "serial": "T-13096-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

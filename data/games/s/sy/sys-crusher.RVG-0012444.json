@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012444",
+  "title": "Sys Crusher",
+  "releases": [
+    {
+      "id": "RVR-0012694",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Sys Crusher (World) (GBA Jam 2024) (Aftermarket) (Unl)",
+          "hash": "db787ca57607768ee3320e2610a82cc2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sys Crusher (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "f40df16771cfe278d3ea43b2a91242fc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sys Crusher (World) (v1.2) (Aftermarket) (Unl)",
+          "hash": "1b2e6bec49e5d6fbe8cf76b37b579f24",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

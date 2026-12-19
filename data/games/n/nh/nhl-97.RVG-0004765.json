@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0004765",
+  "title": "NHL 97",
+  "year": 1996,
+  "developer": "Black Pearl Software",
+  "releases": [
+    {
+      "id": "RVR-0004795",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "NHL 97 (Europe)",
+          "hash": "d1e63437af76c2a2ed5567b527c3af05",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 97 (Europe) (Rev 1)",
+          "hash": "cb9b48905598a3d4eabd9a568d7186db",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 97 (USA)",
+          "hash": "4e93b6a3ea6bc0fd338a66565b5e4716",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 97 (USA) (Rev 1)",
+          "hash": "8d684564175be2683efbbb15e9bf0f4c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

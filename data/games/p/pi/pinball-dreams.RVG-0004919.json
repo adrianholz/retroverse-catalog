@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0004919",
+  "title": "Pinball Dreams",
+  "year": 1994,
+  "developer": "Digital Illusions",
+  "releases": [
+    {
+      "id": "RVR-0004952",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Pinball Dreams (Europe)",
+          "hash": "528ed4c8885ef13284f45467a8dc2a43",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pinball Dreams (USA)",
+          "hash": "1c00ccf183ad8a02c1a3223d649b4099",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007785",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Pinball Dreams (USA, Europe)",
+          "hash": "49c8eaa9801c56b432beb6cf51d7fde0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

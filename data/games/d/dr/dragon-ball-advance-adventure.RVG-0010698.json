@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010698",
+  "title": "Dragon Ball - Advance Adventure",
+  "year": 2004,
+  "developer": "Dimps",
+  "releases": [
+    {
+      "id": "RVR-0010928",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Dragon Ball - Advance Adventure (Japan)",
+          "hash": "dda55ee90530b82555f0f37cbaa90b9f",
+          "serial": "BDVJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball - Advance Adventure (Korea)",
+          "hash": "6ddc7f2d8949448c198fc1183bcbcb0b",
+          "serial": "BDVK",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

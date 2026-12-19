@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0001609",
+  "title": "Top Gun - The Second Mission",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0001609",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Top Gun - The Second Mission (Europe)",
+          "hash": "21cc269069c8392c9c2065f38d9cfb14",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Gun - The Second Mission (USA)",
+          "hash": "346538e958a08f8512e21d127bec48c8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

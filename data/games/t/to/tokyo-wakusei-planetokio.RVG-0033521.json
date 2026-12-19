@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033521",
+  "title": "Tokyo Wakusei Planetokio",
+  "releases": [
+    {
+      "id": "RVR-0034185",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tokyo Wakusei Planetokio (Japan) (Disc 1)",
+          "serial": "SLPS-02182",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tokyo Wakusei Planetokio (Japan) (Disc 2)",
+          "serial": "SLPS-02183",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tokyo Wakusei Planetokio (Japan) (Disc 3)",
+          "serial": "SLPS-02184",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

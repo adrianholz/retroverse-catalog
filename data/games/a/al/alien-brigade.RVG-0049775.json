@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049775",
+  "title": "Alien Brigade",
+  "year": 1990,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050528",
+      "system": "atari7800",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Alien Brigade (Europe)",
+          "hash": "de3e9496cb7341f865f27e5a72c7f2f5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien Brigade (USA)",
+          "hash": "877dcc97a775ed55081864b2dbf5f1e2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

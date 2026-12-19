@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0003367",
+  "title": "Backgammon",
+  "year": 1990,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0003368",
+      "system": "fds",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Backgammon (Japan)",
+          "hash": "e8c43dc8426a03d55615ac5c968864d0",
+          "serial": "BAG",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

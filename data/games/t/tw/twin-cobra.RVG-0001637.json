@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001637",
+  "title": "Twin Cobra",
+  "year": 1990,
+  "developer": "Micronics",
+  "releases": [
+    {
+      "id": "RVR-0001637",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Twin Cobra (USA)",
+          "hash": "6e801aa41e57c4ce982d79f8e77ea022",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Twin Cobra (USA) (Toaplan Arcade Garage)",
+          "hash": "139ad6e9310191165940a931b1cd77b6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

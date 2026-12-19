@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036064",
+  "title": "Guitar Hero II",
+  "releases": [
+    {
+      "id": "RVR-0036728",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Guitar Hero II (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-54442",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero II (USA)",
+          "serial": "SLUS-21447",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

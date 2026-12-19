@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001459",
+  "title": "Stinger",
+  "year": 1987,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0001459",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Stinger (USA)",
+          "hash": "810937940f2e94a2cd77795b30b5eb06",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stinger (USA) (Virtual Console)",
+          "hash": "74b57cff4087f09f58aa2e7a99baeff2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

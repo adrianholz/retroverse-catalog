@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016842",
+  "title": "SpongeBob SquarePants - The Yellow Avenger",
+  "releases": [
+    {
+      "id": "RVR-0017092",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "SpongeBob SquarePants - The Yellow Avenger (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "AS9X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SpongeBob SquarePants - The Yellow Avenger (USA)",
+          "serial": "AS9E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SpongeBob SquarePants - The Yellow Avenger (United Kingdom)",
+          "serial": "AS9P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

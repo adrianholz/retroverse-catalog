@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0009123",
+  "title": "Pocket Music",
+  "year": 2002,
+  "developer": "Jester Interactive",
+  "releases": [
+    {
+      "id": "RVR-0009338",
+      "system": "gbc",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Pocket Music (Europe) (En,Fr,De,Es,It)",
+          "hash": "84eede6bb298dd354f251eccb1259316",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Music (USA) (En,Es) (Proto) (2002-03-04)",
+          "hash": "6ca4b011f72523dbd40d9ea470d2b4ea",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Music (USA) (En,Es) (Proto) (2003-03-07)",
+          "hash": "4b5da8d4b73304b6694651f3fd8c8216",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Music (World) (Proto) (Riff Sampler Test)",
+          "hash": "c159483205c4855951fbde09af451984",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0011838",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Pocket Music (Europe) (En,Fr,De,Es,It)",
+          "hash": "50f42c3690d985026252f3a90cc87517",
+          "serial": "AP9P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0014074",
+  "title": "GoldenEye - Rogue Agent",
+  "releases": [
+    {
+      "id": "RVR-0014324",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "GoldenEye - Rogue Agent (Europe)",
+          "serial": "AGEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GoldenEye - Rogue Agent (USA)",
+          "serial": "AGEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

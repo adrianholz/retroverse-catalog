@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0021418",
+  "title": "Need for Speed - ProStreet",
+  "releases": [
+    {
+      "id": "RVR-0021669",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Need for Speed - ProStreet (Europe) (En,Nl)",
+          "serial": "RVL-RNPP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (Europe) (Es,It)",
+          "serial": "RVL-RNPY-ITA-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (Europe) (Fr,De)",
+          "serial": "RVL-RNPX-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (Japan)",
+          "serial": "RVL-RNPJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (Korea)",
+          "serial": "RVL-RNPK-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (USA)",
+          "serial": "RVL-RNPE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (USA, Canada) (Rev 1)",
+          "serial": "RVL-RNPE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

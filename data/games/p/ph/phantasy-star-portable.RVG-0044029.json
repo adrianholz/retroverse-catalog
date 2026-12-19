@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0044029",
+  "title": "Phantasy Star Portable",
+  "year": 2009,
+  "releases": [
+    {
+      "id": "RVR-0044693",
+      "system": "psp",
+      "year": 2009,
+      "versions": [
+        {
+          "name": "Phantasy Star Portable (Europe)",
+          "serial": "ULES-01218",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star Portable (Japan) (Taikenban)",
+          "serial": "ULJM-91014",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star Portable (Japan, Korea)",
+          "serial": "UCKS-45098, ULJM-05309, ULJM-08023",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star Portable (USA)",
+          "serial": "ULUS-10410",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0006582",
+  "title": "Paper Mario",
+  "year": 2001,
+  "developer": "Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0006628",
+      "system": "n64",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Paper Mario (Europe) (En,Fr,De,Es)",
+          "hash": "3b5c99f5e7dba06bf8237e58f6d4196b",
+          "serial": "NMQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Paper Mario (USA)",
+          "hash": "a722f8161ff489943191330bf8416496",
+          "serial": "NMQE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Paper Mario (USA) (LodgeNet)",
+          "hash": "09d387fb3898bc993a267dad4b523fb0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

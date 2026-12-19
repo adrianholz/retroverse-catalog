@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0009734",
+  "title": "Fellowship of the Rings",
+  "releases": [
+    {
+      "id": "RVR-0009956",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Fellowship of the Rings (China) (En) (Unl)",
+          "hash": "0548e7732bf23a56f8a2e942dd0c14d2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fellowship of the Rings (Taiwan) (En) (Unl)",
+          "hash": "b60a022c89a8e0a2c597dee3de807f32",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

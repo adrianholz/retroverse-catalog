@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012897",
+  "title": "Barbie - Groom and Glam Pups",
+  "releases": [
+    {
+      "id": "RVR-0013147",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Barbie - Groom and Glam Pups (Brazil) (En,Es,Pt)",
+          "serial": "BB7X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie - Groom and Glam Pups (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BB7P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie - Groom and Glam Pups (USA) (En,Fr)",
+          "serial": "BB7E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

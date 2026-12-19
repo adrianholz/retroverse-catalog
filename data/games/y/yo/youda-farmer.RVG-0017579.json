@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0017579",
+  "title": "Youda Farmer",
+  "releases": [
+    {
+      "id": "RVR-0017830",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Youda Farmer (Europe) (En,Fr,De) (NDSi Enhanced)",
+          "serial": "VYFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Youda Farmer (Europe) (En,Fr,De) (Rev 1) (NDSi Enhanced)",
+          "serial": "VYFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Youda Farmer (Europe) (Fr,Nl) (NDSi Enhanced)",
+          "serial": "VYFX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Youda Farmer (Europe) (Fr,Nl) (Rev 1) (NDSi Enhanced)",
+          "serial": "VYFX",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0029837",
+  "title": "Formula One 2001",
+  "releases": [
+    {
+      "id": "RVR-0030501",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Formula One 2001 (Europe) (En,Fi)",
+          "serial": "SCES-03404",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula One 2001 (Europe) (Es,It)",
+          "serial": "SCES-03424",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula One 2001 (Europe) (Fr,De)",
+          "serial": "SCES-03423",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula One 2001 (Russia)",
+          "serial": "SCES-03524",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

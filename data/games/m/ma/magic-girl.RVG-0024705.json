@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024705",
+  "title": "Magic Girl",
+  "year": 2015,
+  "developer": "Gamtec",
+  "releases": [
+    {
+      "id": "RVR-0025355",
+      "system": "megadrive",
+      "year": 2015,
+      "versions": [
+        {
+          "name": "Magic Girl (USA, Europe) (Super Fighter Team) (Unl)",
+          "hash": "d770152481b08d685025a1a13787f0d6",
+          "serial": "SF-008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magic Girl (World) (Evercade) (Unl)",
+          "hash": "dad136f1e4f5ed4f0c8fc8d272c50cb7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

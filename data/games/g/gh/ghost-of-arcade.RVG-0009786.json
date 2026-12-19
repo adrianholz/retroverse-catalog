@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0009786",
+  "title": "Ghost of the Arcade",
+  "releases": [
+    {
+      "id": "RVR-0010008",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Ghost of the Arcade (World) (GB Compo 2023) (GB Compatible) (Aftermarket) (Unl)",
+          "hash": "325ae325a17554abdb9015fc6f9c8c36",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghost of the Arcade (World) (v1.3) (GB Compatible) (Aftermarket) (Unl)",
+          "hash": "0a60eb6a91c63d2991822d4ecc330b77",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghost of the Arcade (World) (v1.7) (Aftermarket) (Unl)",
+          "hash": "7d66c7afad2a454926a4d835276bf0ec",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

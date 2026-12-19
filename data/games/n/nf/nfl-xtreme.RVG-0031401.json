@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031401",
+  "title": "NFL Xtreme",
+  "releases": [
+    {
+      "id": "RVR-0032065",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NFL Xtreme (Europe)",
+          "serial": "SCES-01490",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NFL Xtreme (USA)",
+          "serial": "SCUS-94245",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

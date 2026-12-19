@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037542",
+  "title": "NHL Hitz 2003",
+  "releases": [
+    {
+      "id": "RVR-0038206",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "NHL Hitz 2003 (Europe)",
+          "serial": "SLES-50712",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL Hitz 2003 (USA)",
+          "serial": "SLUS-20438",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

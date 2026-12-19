@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0038638",
+  "title": "SSX 3",
+  "releases": [
+    {
+      "id": "RVR-0039302",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "SSX 3 (Europe) (En,Fr,De,Es) (v1.00)",
+          "serial": "SLES-51697",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX 3 (Europe) (En,Fr,De,Es) (v2.00)",
+          "serial": "SLES-51697",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX 3 (Japan)",
+          "serial": "SLPM-55077, SLPM-65449, SLPM-65793",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX 3 (Korea)",
+          "serial": "SLKA-25118, SLKA-25200",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX 3 (Korea) (Cheheompan)",
+          "serial": "SLKA-90502",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX 3 (USA)",
+          "serial": "SLUS-20772, SLUS-20772GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

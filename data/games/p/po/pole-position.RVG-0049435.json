@@ -1,0 +1,66 @@
+{
+  "id": "RVG-0049435",
+  "title": "Pole Position",
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0050140",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Pole Position (Europe)",
+          "hash": "25b52bf8dd215bcbd59c9abdb55c44f8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pole Position (USA)",
+          "hash": "a4ff39d513b993159911efe01ac12eba",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pole Position (USA) (Alt)",
+          "hash": "7c9b8c3c19af7ef4dd33a98ed1bd1bc9",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050488",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Pole Position (USA)",
+          "hash": "fd0cbea6ad18194be0538844e3d7fdc9",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053399",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Pole Position (USA)",
+          "hash": "20a828f38df6569b9b6e16d58d0c37c8",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053545",
+      "system": "vectrex",
+      "versions": [
+        {
+          "name": "Pole Position (USA)",
+          "hash": "f94173910549038d4d8f329413a5aa54",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pole Position (USA) (Alt)",
+          "hash": "f85c521f445c82bf200b5b85b9b1cd60",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

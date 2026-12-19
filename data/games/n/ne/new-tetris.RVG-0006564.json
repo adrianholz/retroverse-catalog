@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0006564",
+  "title": "The New Tetris",
+  "year": 1999,
+  "developer": "H2O Interactive",
+  "releases": [
+    {
+      "id": "RVR-0006610",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "New Tetris, The (Europe)",
+          "hash": "c4ecfec66eceea23f39632ab6753300f",
+          "serial": "NRIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New Tetris, The (USA)",
+          "hash": "7a28179b00734c9aa0f0609fafaafd5f",
+          "serial": "NRIE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New Tetris, The (USA) (LodgeNet)",
+          "hash": "ac795288c731d4ac2a5159b3e1580bf4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

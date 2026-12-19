@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042383",
+  "title": "Tom Clancy's Rainbow Six - Vegas 2",
+  "releases": [
+    {
+      "id": "RVR-0043047",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Tom Clancy's Rainbow Six - Vegas 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00237",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Rainbow Six - Vegas 2 (Germany) (En,Fr,De,Es,It)",
+          "serial": "BLES-00248",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Rainbow Six - Vegas 2 (Japan)",
+          "serial": "BLJM-60074, BLJM-60159",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Rainbow Six - Vegas 2 (USA, Asia) (En,Fr,De,Es,It)",
+          "serial": "BLAS-50045, BLKS-20067, BLUS-30125, BLUS-30131",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

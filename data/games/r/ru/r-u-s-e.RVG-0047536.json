@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047536",
+  "title": "R.U.S.E.",
+  "releases": [
+    {
+      "id": "RVR-0048200",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "R.U.S.E. (Japan) (En,Ja)",
+          "serial": "US-2038",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R.U.S.E. (UK)",
+          "serial": "US-2038",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R.U.S.E. (USA, Europe) (En,Fr,De,Es,It,Pl)",
+          "serial": "US-2038",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019989",
+  "title": "TimeSplitters - Future Perfect",
+  "releases": [
+    {
+      "id": "RVR-0020240",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "TimeSplitters - Future Perfect (Europe)",
+          "serial": "DL-DOL-G3FP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TimeSplitters - Future Perfect (France)",
+          "serial": "DL-DOL-G3FF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TimeSplitters - Future Perfect (Germany)",
+          "serial": "DL-DOL-G3FD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TimeSplitters - Future Perfect (USA)",
+          "serial": "DL-DOL-G3FE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

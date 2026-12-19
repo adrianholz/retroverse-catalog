@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0031701",
+  "title": "Option - Tuning Car Battle",
+  "releases": [
+    {
+      "id": "RVR-0032365",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Option - Tuning Car Battle (Japan)",
+          "serial": "SLPS-01207",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Option - Tuning Car Battle (Japan) (Demo 1)",
+          "serial": "SLPM-80203",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Option - Tuning Car Battle (Japan) (Demo 2)",
+          "serial": "SLPM-80206",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Option - Tuning Car Battle (Japan) (Rev 1)",
+          "serial": "SLPS-91037",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

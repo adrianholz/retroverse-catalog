@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0000129",
+  "title": "Barker Bill's Trick Shooting",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0000129",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Barker Bill's Trick Shooting (Europe)",
+          "hash": "befef9b6eb843373db17da6e34f72f5b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barker Bill's Trick Shooting (USA)",
+          "hash": "9059f13e69e0a8aceaf3a923fe51fc5f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

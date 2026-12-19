@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037256",
+  "title": "Metal Slug 3",
+  "releases": [
+    {
+      "id": "RVR-0037920",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Metal Slug 3 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52599",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Slug 3 (Japan)",
+          "serial": "SLPS-25209, SLPS-25428",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Slug 3 (Korea)",
+          "serial": "SLKA-25049",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

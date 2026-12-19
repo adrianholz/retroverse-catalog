@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0001840",
+  "title": "Airball",
+  "developer": "Novotrade",
+  "releases": [
+    {
+      "id": "RVR-0001840",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Airball (USA) (Proto 1) (Unl)",
+          "hash": "41e38a155b9b8a73bf07f9b3428c1580",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Airball (USA) (Proto 2) (Unl)",
+          "hash": "1c6d4e6c1051580dc836ae6c32e2c5f4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Airball (USA) (Proto 3) (Unl)",
+          "hash": "adefd6ad6fb2e3c0fb6f66f823fdd722",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

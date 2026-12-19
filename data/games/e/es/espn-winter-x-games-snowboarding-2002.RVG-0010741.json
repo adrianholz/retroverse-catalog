@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010741",
+  "title": "ESPN Winter X-Games Snowboarding 2002",
+  "year": 2001,
+  "developer": "Konami Computer Entertainment Osaka",
+  "releases": [
+    {
+      "id": "RVR-0010972",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "ESPN Winter X-Games Snowboarding 2002 (Japan) (En)",
+          "hash": "e81a7f17531fee0906cdca576efe41b4",
+          "serial": "AWXJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ESPN Winter X-Games Snowboarding 2002 (USA)",
+          "hash": "2f78a6ee027003fa5472eb90fc1322a7",
+          "serial": "AWXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

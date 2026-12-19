@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016432",
+  "title": "Rock Revolution",
+  "releases": [
+    {
+      "id": "RVR-0016682",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Rock Revolution (Europe) (En,Fr,De,Es,It,Sv,No,Da,Fi)",
+          "serial": "CRKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rock Revolution (USA) (En,Fr,Es)",
+          "serial": "CRKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019150",
+  "title": "Biohazard 4",
+  "releases": [
+    {
+      "id": "RVR-0019401",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Biohazard 4 (Japan) (Disc 1)",
+          "serial": "DL-DOL-G4BJ-0-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Biohazard 4 (Japan) (Disc 2)",
+          "serial": "DL-DOL-G4BJ-1-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Biohazard 4 (Japan) (En,Ja) (Taikenban)",
+          "serial": "DL-DOL-P4BJ-JPN",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

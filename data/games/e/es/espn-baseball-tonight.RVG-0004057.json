@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0004057",
+  "title": "ESPN Baseball Tonight",
+  "year": 1994,
+  "developer": "Park Place Productions",
+  "releases": [
+    {
+      "id": "RVR-0004080",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "ESPN Baseball Tonight (Europe)",
+          "hash": "8d3ab6afcacb2e6629feb333f5588738",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ESPN Baseball Tonight (USA)",
+          "hash": "2b4a58d50238a768fab4ad0ab32dbeb7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024163",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "ESPN Baseball Tonight (USA)",
+          "hash": "a2a3b340e9b6bdd3d7b8fd4ff37419b1",
+          "serial": "T-93056-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

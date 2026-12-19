@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0000173",
+  "title": "Bio Force Ape",
+  "developer": "SETA Corporation",
+  "releases": [
+    {
+      "id": "RVR-0000173",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Bio Force Ape (Japan) (En) (Proto)",
+          "hash": "35f35a5e574ccdf6ab75df91114f992f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bio Force Ape (USA) (Proto)",
+          "hash": "f8d9a7fc859edced2cfeb96a24fbed57",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

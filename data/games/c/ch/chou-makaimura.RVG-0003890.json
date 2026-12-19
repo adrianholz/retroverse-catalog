@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003890",
+  "title": "Chou Makaimura",
+  "year": 1991,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0003911",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Chou Makaimura (Japan)",
+          "hash": "3e049d7632b49ca2d1cd231fa805a9a6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chou Makaimura (Japan) (Virtual Console, Switch Online)",
+          "hash": "336d0fb35dd92d43ebf15067f4eccb2a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

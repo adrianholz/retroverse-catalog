@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0049491",
+  "title": "Sea Battle",
+  "developer": "APh Technological Consulting",
+  "releases": [
+    {
+      "id": "RVR-0050197",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Sea Battle (USA)",
+          "hash": "1bc2427ac9b032a52fe527c7b26ce22c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053412",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Sea Battle (World)",
+          "hash": "4e9a8366eb0bb166dad7a7385417eac8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

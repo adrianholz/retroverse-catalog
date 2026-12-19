@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040928",
+  "title": "DreamWorks Madagascar - Escape 2 Africa",
+  "releases": [
+    {
+      "id": "RVR-0041592",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "DreamWorks Madagascar - Escape 2 Africa (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "serial": "BLES-00394",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Madagascar - Escape 2 Africa (Russia)",
+          "serial": "BLES-00395",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Madagascar - Escape 2 Africa (USA) (En,Fr)",
+          "serial": "BLUS-30219",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

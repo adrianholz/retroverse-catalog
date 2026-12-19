@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0017148",
+  "title": "Tinker Bell",
+  "releases": [
+    {
+      "id": "RVR-0017398",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Tinker Bell (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CDFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tinker Bell (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)",
+          "serial": "CDFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tinker Bell (Japan)",
+          "serial": "CDFJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tinker Bell (USA)",
+          "serial": "CDFE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tinker Bell (USA) (En,Fr,Es) (Rev 1)",
+          "serial": "CDFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024153",
+  "title": "Rock 'n' Roll Racing",
+  "year": 1994,
+  "developer": "Blizzard Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0024729",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Rock 'n' Roll Racing (Europe)",
+          "hash": "c0e18a6fbf4e6debd51d0e4d05cca73e",
+          "serial": "T-125056-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rock n' Roll Racing (USA)",
+          "hash": "530c58317b5626fa15b77adab0aacc9d",
+          "serial": "T-125056-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

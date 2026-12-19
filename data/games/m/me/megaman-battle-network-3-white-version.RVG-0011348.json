@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011348",
+  "title": "Megaman - Battle Network 3 - White Version",
+  "developer": "Capcom Production Studio 2",
+  "releases": [
+    {
+      "id": "RVR-0011587",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Megaman - Battle Network 3 - White Version (Europe)",
+          "hash": "dea8cb17074798c5123422836024d4c8",
+          "serial": "A6BP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Megaman - Battle Network 3 - White Version (Europe) (Virtual Console)",
+          "hash": "5d9223837dc976e6756616324c5cd2cb",
+          "serial": "A6BP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

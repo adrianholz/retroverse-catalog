@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0020585",
+  "title": "Disney-Pixar Cars 2",
+  "releases": [
+    {
+      "id": "RVR-0020836",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Disney-Pixar Cars 2 (Europe) (Fr,De,It)",
+          "serial": "RVL-SCYZ-EUZ-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars 2 (Europe, Australia) (En,Fr,Es,It,Nl)",
+          "serial": "RVL-SCYP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars 2 (Russia)",
+          "serial": "RVL-SCYR-RUS-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars 2 (Scandinavia) (En,Sv,No,Da,Fi)",
+          "serial": "RVL-SCYX-SCN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars 2 (USA) (En,Fr,Es)",
+          "serial": "RVL-SCYE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

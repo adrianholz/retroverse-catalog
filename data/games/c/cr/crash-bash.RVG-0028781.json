@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028781",
+  "title": "Crash Bash",
+  "releases": [
+    {
+      "id": "RVR-0029445",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Crash Bash (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-02834",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash Bash (USA)",
+          "serial": "SCUS-94570, SCUS-94570CE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

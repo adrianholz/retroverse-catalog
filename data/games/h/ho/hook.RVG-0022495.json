@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0022495",
+  "title": "Hook",
+  "year": 1993,
+  "developer": "Sony",
+  "releases": [
+    {
+      "id": "RVR-0022756",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Hook (Europe) (Proto)",
+          "hash": "7a07e3e59f51b620d8c51bef468d4df5",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024308",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Hook (Europe)",
+          "hash": "0206e412933f236f0ab9ba20973bd74e",
+          "serial": "T-93026-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hook (USA)",
+          "hash": "70b7314bb4f542cedc0ca9422808f269",
+          "serial": "T-93026-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

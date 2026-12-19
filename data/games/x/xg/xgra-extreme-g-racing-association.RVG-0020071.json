@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020071",
+  "title": "XGRA - Extreme G Racing Association",
+  "releases": [
+    {
+      "id": "RVR-0020322",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "XGRA - Extreme G Racing Association (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GXAP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "XGRA - Extreme G Racing Association (USA)",
+          "serial": "DL-DOL-GXAE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

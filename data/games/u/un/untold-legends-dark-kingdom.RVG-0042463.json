@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042463",
+  "title": "Untold Legends - Dark Kingdom",
+  "releases": [
+    {
+      "id": "RVR-0043127",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Untold Legends - Dark Kingdom (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00019",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Untold Legends - Dark Kingdom (Japan) (En,Ja)",
+          "serial": "BLJS-10004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Untold Legends - Dark Kingdom (Korea)",
+          "serial": "BLKS-20017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Untold Legends - Dark Kingdom (USA)",
+          "serial": "BLUS-30002",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

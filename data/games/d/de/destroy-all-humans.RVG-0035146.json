@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0035146",
+  "title": "Destroy All Humans!",
+  "releases": [
+    {
+      "id": "RVR-0035810",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Destroy All Humans! (Europe, Australia) (En,Fr,Es,It)",
+          "serial": "SLES-53196",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Destroy All Humans! (Germany)",
+          "serial": "SLES-53197",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Destroy All Humans! (Japan)",
+          "serial": "SLPM-66430",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Destroy All Humans! (Russia)",
+          "serial": "SLES-53641",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Destroy All Humans! (USA)",
+          "serial": "SLUS-20945, SLUS-20945GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

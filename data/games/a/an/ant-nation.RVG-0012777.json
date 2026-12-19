@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0012777",
+  "title": "Ant Nation",
+  "releases": [
+    {
+      "id": "RVR-0013027",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Ant Nation (Europe) (En,Fr,De,Es,It)",
+          "serial": "BANP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ant Nation (USA) (En,Fr,Es)",
+          "serial": "CARE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

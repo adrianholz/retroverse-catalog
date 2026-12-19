@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0005381",
+  "title": "Super Goal! 2",
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0005420",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Super Goal! 2 (USA)",
+          "hash": "09d08c7f6252c64fdd3a39c82667f5f1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Goal! 2 (World) (Evercade)",
+          "hash": "088620876c70f111b5cd48e254ed7153",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

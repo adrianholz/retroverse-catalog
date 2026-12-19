@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0013879",
+  "title": "Finding Nemo - Escape to the Big Blue",
+  "releases": [
+    {
+      "id": "RVR-0014129",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Finding Nemo - Escape to the Big Blue (Europe)",
+          "serial": "AFNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Finding Nemo - Escape to the Big Blue (Europe) (Es,It)",
+          "serial": "AFNY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Finding Nemo - Escape to the Big Blue (Europe) (Fr,Nl)",
+          "serial": "AFNX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Finding Nemo - Escape to the Big Blue (USA)",
+          "serial": "AFNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

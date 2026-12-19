@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020404",
+  "title": "Chicken Shoot",
+  "releases": [
+    {
+      "id": "RVR-0020655",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Chicken Shoot (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RCSP-EUR-B1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chicken Shoot (USA) (En,Fr,Es)",
+          "serial": "RVL-RCSE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

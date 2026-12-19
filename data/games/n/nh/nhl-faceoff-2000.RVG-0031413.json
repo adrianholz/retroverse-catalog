@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031413",
+  "title": "NHL FaceOff 2000",
+  "releases": [
+    {
+      "id": "RVR-0032077",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NHL FaceOff 2000 (Europe)",
+          "serial": "SCES-02451",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL FaceOff 2000 (USA)",
+          "serial": "SCUS-94558",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

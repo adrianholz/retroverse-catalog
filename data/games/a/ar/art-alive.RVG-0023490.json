@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023490",
+  "title": "Art Alive",
+  "developer": "FarSight Studios",
+  "releases": [
+    {
+      "id": "RVR-0023915",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Art Alive (World)",
+          "hash": "a53f365fb6997a537dff807344995c51",
+          "serial": "MK-1703-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Art Alive (World) (Sega Channel)",
+          "hash": "ab647405bd156fbb8d3602f2c55fb1b4",
+          "serial": "MK-1703-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

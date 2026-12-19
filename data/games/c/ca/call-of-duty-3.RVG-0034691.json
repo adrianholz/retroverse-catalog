@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0034691",
+  "title": "Call of Duty 3",
+  "releases": [
+    {
+      "id": "RVR-0035355",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Call of Duty 3 (Europe)",
+          "serial": "SLES-54166",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 3 (Europe) (Fr,Es,It)",
+          "serial": "SLES-54167",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 3 (Germany)",
+          "serial": "SLES-54168",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 3 (USA)",
+          "serial": "SLUS-21426, SLUS-21426GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

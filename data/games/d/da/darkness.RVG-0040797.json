@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040797",
+  "title": "The Darkness",
+  "releases": [
+    {
+      "id": "RVR-0041461",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Darkness, The (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00058",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Darkness, The (Germany) (En,De)",
+          "serial": "BLES-00059",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Darkness, The (Japan)",
+          "serial": "BLJS-10023",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Darkness, The (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30035",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

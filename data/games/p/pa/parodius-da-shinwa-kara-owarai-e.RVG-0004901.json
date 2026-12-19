@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0004901",
+  "title": "Parodius Da! - Shinwa kara Owarai e",
+  "year": 1992,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0004934",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Parodius Da! - Shinwa kara Owarai e (Japan)",
+          "hash": "186e428570ca0ee7e4f46081416d3326",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0049059",
+      "system": "pcengine",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Parodius Da! - Shinwa kara Owarai e (Japan) (En)",
+          "hash": "39f5f51e066e2d7874efcff7d6f394ef",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

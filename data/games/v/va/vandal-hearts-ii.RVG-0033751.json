@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033751",
+  "title": "Vandal Hearts II",
+  "releases": [
+    {
+      "id": "RVR-0034415",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Vandal Hearts II (Europe) (En,Fr,De)",
+          "serial": "SLES-02469",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vandal Hearts II (Italy)",
+          "serial": "SLES-02497",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vandal Hearts II (Spain)",
+          "serial": "SLES-02496",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vandal Hearts II (USA)",
+          "serial": "SLUS-00940",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

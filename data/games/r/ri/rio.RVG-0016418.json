@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016418",
+  "title": "Rio",
+  "releases": [
+    {
+      "id": "RVR-0016668",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Rio (Europe) (En,Fr,De,Es,It,Nl) (NDSi Enhanced)",
+          "serial": "VRIV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rio (USA) (En,Fr,De,Es,It,Nl) (NDSi Enhanced)",
+          "serial": "VRIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

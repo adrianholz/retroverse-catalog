@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0000532",
+  "title": "Fist of the North Star",
+  "year": 1989,
+  "developer": "Shouei System",
+  "releases": [
+    {
+      "id": "RVR-0000532",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Fist of the North Star (USA)",
+          "hash": "5560ab6bd04c8738728f55bbc23c992d",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007220",
+      "system": "gb",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Fist of the North Star (USA)",
+          "hash": "c88d94a984afde869426694a3b992894",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

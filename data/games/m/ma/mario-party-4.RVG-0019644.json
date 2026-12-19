@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0019644",
+  "title": "Mario Party 4",
+  "releases": [
+    {
+      "id": "RVR-0019895",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Mario Party 4 (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GMPP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 4 (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "DL-DOL-GMPP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 4 (Europe) (En,Fr,De,Es,It) (Rev 2)",
+          "serial": "DL-DOL-GMPP-EUR-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 4 (Japan)",
+          "serial": "DL-DOL-GMPJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 4 (Korea)",
+          "serial": "DL-DOL-GMPE-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 4 (USA)",
+          "serial": "DL-DOL-GMPE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 4 (USA) (Rev 1)",
+          "serial": "DL-DOL-GMPE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "RVG-0049720",
+  "title": "Atari PAM System Test",
+  "releases": [
+    {
+      "id": "RVR-0050432",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Atari PAM System Test (USA) (v1.02)",
+          "hash": "21ab49f7c7e245c1e12e606641788a45",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

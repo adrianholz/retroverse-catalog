@@ -1,0 +1,20 @@
+{
+  "id": "RVG-0005185",
+  "title": "Snoopy Concert",
+  "year": 1995,
+  "developer": "Pax Softonica",
+  "releases": [
+    {
+      "id": "RVR-0005223",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Snoopy Concert (Japan)",
+          "hash": "64e20693431cbf71b52a872e6ee53430",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

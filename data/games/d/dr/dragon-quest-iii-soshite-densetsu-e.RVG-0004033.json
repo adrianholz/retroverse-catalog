@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0004033",
+  "title": "Dragon Quest III - Soshite Densetsu e...",
+  "year": 1996,
+  "developer": "Enix",
+  "releases": [
+    {
+      "id": "RVR-0004056",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Dragon Quest III - Soshite Densetsu e... (Japan)",
+          "hash": "7c7c7db73b0608a184cc5e1d73d7695b",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008816",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Dragon Quest III - Soshite Densetsu e... (Japan)",
+          "hash": "729934ddb7aa39779a456523a81b4a45",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

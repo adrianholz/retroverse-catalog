@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014174",
+  "title": "Harry Potter and the Order of the Phoenix",
+  "releases": [
+    {
+      "id": "RVR-0014424",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Harry Potter and the Order of the Phoenix (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)",
+          "serial": "A5PX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter and the Order of the Phoenix (USA)",
+          "serial": "A5PE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter and the Order of the Phoenix (United Kingdom)",
+          "serial": "A5PP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

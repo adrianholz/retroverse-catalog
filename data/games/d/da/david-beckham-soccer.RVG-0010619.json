@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010619",
+  "title": "David Beckham Soccer",
+  "year": 2002,
+  "developer": "Yoko Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0010848",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "David Beckham Soccer (Europe) (En,Fr,De,Es,It)",
+          "hash": "121fd8e5e64ff91db0e14ea991de4625",
+          "serial": "ABQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "David Beckham Soccer (USA) (En,Es)",
+          "hash": "9af9f7652dfbd45d06b50a6925ee18f6",
+          "serial": "ABQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

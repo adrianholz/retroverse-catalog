@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045561",
+  "title": "Ninja Gaiden Black",
+  "releases": [
+    {
+      "id": "RVR-0046225",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Ninja Gaiden Black (Europe) (En,Fr,De,Es,It)",
+          "serial": "TC-013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Gaiden Black (Japan, Korea) (En,Ja)",
+          "serial": "TC-013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Gaiden Black (USA) (En,Ja)",
+          "serial": "TC-013",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

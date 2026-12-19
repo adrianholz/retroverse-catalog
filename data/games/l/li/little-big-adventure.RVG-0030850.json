@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0030850",
+  "title": "Little Big Adventure",
+  "releases": [
+    {
+      "id": "RVR-0031514",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Little Big Adventure (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-00698",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Little Big Adventure (Japan)",
+          "serial": "SLPS-00376",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0011961",
+  "title": "Super Mario Ball",
+  "year": 2004,
+  "developer": "Fuse Games",
+  "releases": [
+    {
+      "id": "RVR-0012210",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Super Mario Ball (Europe)",
+          "hash": "cdd0d1bc1b95577662dbf561c8e77f34",
+          "serial": "BMVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Ball (Europe) (Virtual Console)",
+          "hash": "8efd494b80bca668b4f19c5f3c0b9f13",
+          "serial": "BMVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Ball (Japan)",
+          "hash": "342040b3d6e19f72e6d22d7f54a169c5",
+          "serial": "BMVJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Ball (Japan) (Virtual Console)",
+          "hash": "0476e1f73f413b9f5790663817c0082b",
+          "serial": "BMVJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

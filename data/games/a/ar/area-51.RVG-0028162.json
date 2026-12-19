@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0028162",
+  "title": "Area 51",
+  "releases": [
+    {
+      "id": "RVR-0028826",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Area 51 (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-00578",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Area 51 (Europe) (En,Fr,De,Es) (Midway Classics)",
+          "serial": "SLES-03783",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Area 51 (Japan)",
+          "serial": "SLPS-00726",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Area 51 (Japan) (Special Pack)",
+          "serial": "SLPS-00725",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Area 51 (USA)",
+          "serial": "SLUS-00164",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Area 51 (USA) (Rev 1)",
+          "serial": "SLUS-00164",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

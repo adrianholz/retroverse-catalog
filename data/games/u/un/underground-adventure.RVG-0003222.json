@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003222",
+  "title": "Underground Adventure",
+  "releases": [
+    {
+      "id": "RVR-0003222",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Underground Adventure (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "d2609120d50eddbc5bc5d0e6a083b8d0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Underground Adventure (World) (Demo 2) (Byte-Off 2019) (Aftermarket) (Unl)",
+          "hash": "4c40a7b09a169668577cd657b966bc49",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Underground Adventure (World) (Demo 3) (Aftermarket) (Unl)",
+          "hash": "4148a30e7c1053604deba191153b65f4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

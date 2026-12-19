@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0012046",
+  "title": "Tom Clancy's Splinter Cell",
+  "year": 2003,
+  "releases": [
+    {
+      "id": "RVR-0012296",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Tom Clancy's Splinter Cell (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "ab7b66435bcecb60a786fd62a532e4ab",
+          "serial": "AO4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell (USA) (En,Fr,Es)",
+          "hash": "a980189cfb6200a8a092eca53c85af80",
+          "serial": "AO4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

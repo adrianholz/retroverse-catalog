@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0050172",
+  "title": "White Men Can't Jump",
+  "year": 1995,
+  "developer": "High Voltage Software",
+  "releases": [
+    {
+      "id": "RVR-0050962",
+      "system": "jaguar",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "White Men Can't Jump (USA, Europe)",
+          "hash": "22dd3645e3ea99f303694eb5f157ce06",
+          "source": "libretro-database"
+        },
+        {
+          "name": "White Men Can't Jump (USA, Europe)",
+          "hash": "40ace17cbaa79d02646c7b575217946c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

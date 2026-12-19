@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0034516",
+  "title": "Black",
+  "releases": [
+    {
+      "id": "RVR-0035180",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Black (Asia)",
+          "serial": "SLAJ-25078",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Black (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53886, SLES-538862",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Black (Europe, Australia)",
+          "serial": "SLES-54030",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Black (Japan)",
+          "serial": "SLPM-66354, SLPM-66731, SLPM-66961",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Black (Korea)",
+          "serial": "SLKA-25372",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Black (USA)",
+          "serial": "SLUS-21376, SLUS-21376GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

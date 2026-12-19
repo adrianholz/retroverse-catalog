@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012153",
+  "title": "WarioWare, Inc. - Minigame Mania",
+  "year": 2003,
+  "developer": "Nintendo R&D1",
+  "releases": [
+    {
+      "id": "RVR-0012403",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "WarioWare, Inc. - Minigame Mania (Europe) (En,Fr,De,Es,It)",
+          "hash": "31c33a781f3a6bd3af3a4497e6d88c3c",
+          "serial": "AZWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WarioWare, Inc. - Minigame Mania (Europe) (En,Fr,De,Es,It) (Virtual Console)",
+          "hash": "19183a3438256a96b07026bc9c2265bf",
+          "serial": "AZWP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

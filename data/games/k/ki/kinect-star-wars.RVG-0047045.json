@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0047045",
+  "title": "Kinect Star Wars",
+  "releases": [
+    {
+      "id": "RVR-0047709",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Kinect Star Wars (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "MS-2318",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kinect Star Wars (Japan, Europe) (En,Ja,Zh,Ko,Pl,Ru)",
+          "serial": "MS-2318",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kinect Star Wars (Scandinavia) (En,Sv,No,Da,Fi)",
+          "serial": "MS-2318",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kinect Star Wars (USA) (En,Fr,Es)",
+          "serial": "MS-2318",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

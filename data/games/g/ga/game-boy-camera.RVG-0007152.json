@@ -1,0 +1,17 @@
+{
+  "id": "RVG-0007152",
+  "title": "Game Boy Camera",
+  "releases": [
+    {
+      "id": "RVR-0007253",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Game Boy Camera (USA, Europe) (SGB Enhanced)",
+          "hash": "42d2f65e2549be9d1d126a6828b5d1c1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0004239",
+  "title": "Gourmet Warriors",
+  "developer": "Fupac",
+  "releases": [
+    {
+      "id": "RVR-0004266",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Gourmet Warriors (Europe) (Piko Interactive)",
+          "hash": "63389c56adfd0c6a9d11a801e81e29f2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gourmet Warriors (USA) (Piko Interactive)",
+          "hash": "28a00d931075150c46a1129e5cdea922",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gourmet Warriors (World) (QUByte Classics)",
+          "hash": "9a940ab2b5803031a1449111885c7517",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039788",
+  "title": "Terminator 3 - Rise of the Machines",
+  "releases": [
+    {
+      "id": "RVR-0040452",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Terminator 3 - Rise of the Machines (Europe)",
+          "serial": "SLES-52152",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Terminator 3 - Rise of the Machines (Japan, Asia)",
+          "serial": "SCAJ-20058, SLPM-65442",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Terminator 3 - Rise of the Machines (USA)",
+          "serial": "SLUS-20799",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

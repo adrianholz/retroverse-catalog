@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011618",
+  "title": "Pokemon - Sapphire Version",
+  "year": 2003,
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0011860",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Pokemon - Sapphire Version (USA, Europe)",
+          "hash": "f34e91399c719812e66e2c828a2e93d7",
+          "serial": "AXPE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - Sapphire Version (USA, Europe) (Rev 1)",
+          "hash": "3a32fd98b065283d09eeba1ce0542888",
+          "serial": "AXPE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - Sapphire Version (USA, Europe) (Rev 2)",
+          "hash": "9bc2b765ca6997175fac51e6cdc29089",
+          "serial": "AXPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

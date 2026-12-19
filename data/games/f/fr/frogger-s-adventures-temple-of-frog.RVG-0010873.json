@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0010873",
+  "title": "Frogger's Adventures - Temple of the Frog",
+  "year": 2001,
+  "releases": [
+    {
+      "id": "RVR-0011107",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Frogger's Adventures - Temple of the Frog (Europe) (En,Fr,De,Es,It)",
+          "hash": "75af521c08dea3eed23d31c002a3e47f",
+          "serial": "AFRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Frogger's Adventures - Temple of the Frog (USA) (En,Fr,De,Es,It)",
+          "hash": "228cbf6936579b32b8cc6d7b092dad9c",
+          "serial": "AFRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

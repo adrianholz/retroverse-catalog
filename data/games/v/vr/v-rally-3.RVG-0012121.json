@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0012121",
+  "title": "V-Rally 3",
+  "year": 2002,
+  "developer": "Velez & Dubail",
+  "releases": [
+    {
+      "id": "RVR-0012371",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "V-Rally 3 (Europe) (En,Fr,De,Es,It)",
+          "hash": "37205e649905cc4f714ffbb0f3b41307",
+          "serial": "AVRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "V-Rally 3 (Japan)",
+          "hash": "70f0e0ba86c9bc154a32e9d583963825",
+          "serial": "AVRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "V-Rally 3 (USA) (En,Fr,Es)",
+          "hash": "cf1673c920ef1d24c4f4b21effcc03f0",
+          "serial": "AVRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

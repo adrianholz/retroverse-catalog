@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0045730",
+  "title": "Project Gotham Racing",
+  "releases": [
+    {
+      "id": "RVR-0046394",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Project Gotham Racing (Asia)",
+          "serial": "MS-003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Project Gotham Racing (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "MS-003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Project Gotham Racing (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "MS-003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Project Gotham Racing (USA)",
+          "serial": "MS-003",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

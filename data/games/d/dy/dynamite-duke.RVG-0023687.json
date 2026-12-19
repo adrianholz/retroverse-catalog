@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023687",
+  "title": "Dynamite Duke",
+  "developer": "Seibu Kaihatsu",
+  "releases": [
+    {
+      "id": "RVR-0024158",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Dynamite Duke (World)",
+          "hash": "f9fa610acdb525e08f73b160eb014557",
+          "serial": "00004038-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dynamite Duke (World) (Rev A)",
+          "hash": "a940f0dd681f23e7859fdcf4d4a7917c",
+          "serial": "00004038-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

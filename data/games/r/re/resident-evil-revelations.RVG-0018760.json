@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018760",
+  "title": "Resident Evil - Revelations",
+  "releases": [
+    {
+      "id": "RVR-0019011",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Resident Evil - Revelations (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "CTR-P-ABRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil - Revelations (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "CTR-P-ABRE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil - Revelations (USA) (En,Ja,Fr,De,Es,It) (Rev 1)",
+          "serial": "CTR-P-ABRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

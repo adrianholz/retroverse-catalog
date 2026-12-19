@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044682",
+  "title": "Warhammer 40,000 - Squad Command",
+  "releases": [
+    {
+      "id": "RVR-0045346",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Warhammer 40,000 - Squad Command (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00873",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warhammer 40,000 - Squad Command (Korea) (En,Fr)",
+          "serial": "ULKS-46166",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warhammer 40,000 - Squad Command (USA) (En,Fr)",
+          "serial": "ULUS-10313",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

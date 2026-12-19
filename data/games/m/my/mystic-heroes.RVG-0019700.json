@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019700",
+  "title": "Mystic Heroes",
+  "releases": [
+    {
+      "id": "RVR-0019951",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Mystic Heroes (Europe)",
+          "serial": "DL-DOL-GBHP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mystic Heroes (France)",
+          "serial": "DL-DOL-GBHF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mystic Heroes (Germany)",
+          "serial": "DL-DOL-GBHD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mystic Heroes (USA)",
+          "serial": "DL-DOL-GBHE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

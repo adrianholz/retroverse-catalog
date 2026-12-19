@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0036004",
+  "title": "Grand Prix Challenge",
+  "releases": [
+    {
+      "id": "RVR-0036668",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Grand Prix Challenge (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51296",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Prix Challenge (Japan)",
+          "serial": "SLPM-65276",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Prix Challenge (Korea)",
+          "serial": "SLKA-25054",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Prix Challenge (USA)",
+          "serial": "SLUS-20630",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

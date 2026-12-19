@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040609",
+  "title": "Binary Domain",
+  "releases": [
+    {
+      "id": "RVR-0041273",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Binary Domain (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLES-01211",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Binary Domain (Japan) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLJM-60584, BLJM-60987",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Binary Domain (USA, Asia) (En,Ja)",
+          "serial": "BCKS-10209, BLAS-50434, BLUS-30729",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

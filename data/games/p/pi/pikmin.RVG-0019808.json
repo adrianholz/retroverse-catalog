@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0019808",
+  "title": "Pikmin",
+  "releases": [
+    {
+      "id": "RVR-0020059",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Pikmin (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GPIP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pikmin (Japan) (Jitsuen-you Sample)",
+          "serial": "DL-DOL-DPIJ-DIS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pikmin (Japan) (Rev 1)",
+          "serial": "DL-DOL-GPIJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pikmin (Japan) (Rev 2)",
+          "serial": "DL-DOL-GPIJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pikmin (USA)",
+          "serial": "DL-DOL-GPIE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pikmin (USA) (Rev 1)",
+          "serial": "DL-DOL-GPIE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027978",
+  "title": "ATV Racers",
+  "releases": [
+    {
+      "id": "RVR-0028642",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "ATV Racers (Europe)",
+          "serial": "SLES-04059",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ATV Racers (USA)",
+          "serial": "SLUS-01572",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

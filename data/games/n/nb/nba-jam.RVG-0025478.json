@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025478",
+  "title": "NBA Jam",
+  "releases": [
+    {
+      "id": "RVR-0026142",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "NBA Jam (Europe)",
+          "serial": "T-81035-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Jam (Japan)",
+          "serial": "T-81034",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Jam (USA)",
+          "serial": "T-81035",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

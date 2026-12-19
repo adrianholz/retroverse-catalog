@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018108",
+  "title": "FIFA 14 - Legacy Edition",
+  "releases": [
+    {
+      "id": "RVR-0018359",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "FIFA 14 - Legacy Edition (Europe) (De,Es,It)",
+          "serial": "CTR-P-AFYD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 14 - Legacy Edition (Europe) (En,Fr,Nl)",
+          "serial": "CTR-P-AFYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 14 - Legacy Edition (USA) (En,Fr,Es)",
+          "serial": "CTR-P-AFYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

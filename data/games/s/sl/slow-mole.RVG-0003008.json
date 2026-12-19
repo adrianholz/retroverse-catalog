@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003008",
+  "title": "Slow Mole",
+  "releases": [
+    {
+      "id": "RVR-0003008",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Slow Mole (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "b4b87d89f9ff4d5c9efe1cd6b75c748a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Slow Mole (World) (v1.2b) (Aftermarket) (Unl)",
+          "hash": "ad15429e7029319041e8fb3c1006b169",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

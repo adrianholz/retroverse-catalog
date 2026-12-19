@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0010498",
+  "title": "Card e-Reader",
+  "releases": [
+    {
+      "id": "RVR-0010726",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Card e-Reader (Japan)",
+          "hash": "b44aacbfe0a64d73b466f8f7bcca4577",
+          "serial": "PEAJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Card e-Reader+ (Japan)",
+          "hash": "32cbd7b3468b5f595876161a47f15895",
+          "serial": "PSAJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012181",
+  "title": "World Poker Tour",
+  "year": 2005,
+  "developer": "Backbone Emeryville",
+  "releases": [
+    {
+      "id": "RVR-0012431",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "World Poker Tour (Europe) (En,Fr,De)",
+          "hash": "18bfa442d857e038c8ef578b64df0ba2",
+          "serial": "BWOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Poker Tour (USA)",
+          "hash": "0c112fda9346a9851fa7cb72d80be501",
+          "serial": "B26E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

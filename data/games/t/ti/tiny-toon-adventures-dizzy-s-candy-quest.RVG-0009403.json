@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009403",
+  "title": "Tiny Toon Adventures - Dizzy's Candy Quest",
+  "year": 2001,
+  "developer": "Formula",
+  "releases": [
+    {
+      "id": "RVR-0009623",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Tiny Toon Adventures - Dizzy's Candy Quest (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "f2f1e41f5843c54c35e731445d6a2beb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiny Toon Adventures - Dizzy's Candy Quest (USA) (Proto)",
+          "hash": "b53d2cbd2377cbadb4f55b03fe58cbac",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

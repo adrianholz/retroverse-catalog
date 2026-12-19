@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0023856",
+  "title": "Jewel Master",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0024358",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Jewel Master (Japan) (En)",
+          "hash": "cbc5b61a39963d4ce24d874034caaf08",
+          "serial": "G-4047-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jewel Master (USA, Europe)",
+          "hash": "42ec7e0894625345be8021f9d5f5d52f",
+          "serial": "MK-1025-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

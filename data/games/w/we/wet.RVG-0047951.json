@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047951",
+  "title": "Wet",
+  "releases": [
+    {
+      "id": "RVR-0048615",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Wet (Asia) (En,Fr,De,Es,It)",
+          "serial": "BS-2011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wet (Germany) (En,De)",
+          "serial": "BS-2011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wet (USA, Europe) (En,Fr,De,Es,It)",
+          "serial": "BS-2011",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

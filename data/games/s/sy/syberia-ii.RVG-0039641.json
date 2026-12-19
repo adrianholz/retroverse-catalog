@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039641",
+  "title": "Syberia II",
+  "releases": [
+    {
+      "id": "RVR-0040305",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Syberia II (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52831",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Syberia II (Russia)",
+          "serial": "SLES-53235",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

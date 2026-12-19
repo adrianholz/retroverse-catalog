@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036327",
+  "title": "I-Ninja",
+  "releases": [
+    {
+      "id": "RVR-0036991",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "I-Ninja (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-52099",
+          "source": "libretro-database"
+        },
+        {
+          "name": "I-Ninja (USA)",
+          "serial": "SLUS-20705",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

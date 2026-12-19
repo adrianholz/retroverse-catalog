@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0004700",
+  "title": "Mighty Morphin Power Rangers - The Fighting Edition",
+  "year": 1995,
+  "releases": [
+    {
+      "id": "RVR-0004729",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Mighty Morphin Power Rangers - The Fighting Edition (Europe)",
+          "hash": "7b8cd363202126c944147c3c5e1ca54a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mighty Morphin Power Rangers - The Fighting Edition (USA)",
+          "hash": "bdfcd02f353bc9745dda4556fb7db08a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "RVG-0001253",
+  "title": "Remote Control",
+  "year": 1990,
+  "developer": "Riedel Software Productions",
+  "releases": [
+    {
+      "id": "RVR-0001253",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Remote Control (USA)",
+          "hash": "2301abaeec1b305f5956e3d7630d943b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

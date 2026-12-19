@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041664",
+  "title": "NHL 2K9",
+  "releases": [
+    {
+      "id": "RVR-0042328",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "NHL 2K9 (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00353",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 2K9 (Japan)",
+          "serial": "BLJS-10049",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 2K9 (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30188",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

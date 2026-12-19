@@ -1,0 +1,41 @@
+{
+  "id": "RVG-0004649",
+  "title": "Marko's Magic Football",
+  "developer": "Domark",
+  "releases": [
+    {
+      "id": "RVR-0004678",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Marko's Magic Football (Europe) (En,Fr,De,Es)",
+          "hash": "3982f2846969f59f19b02cb1238713f3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023555",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Marko's Magic Football (Europe) (En,Fr,De,Es)",
+          "hash": "ba846684a66e90372c3c234955ee28bc",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024459",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Marko's Magic Football (Europe) (En,Fr,De,Es)",
+          "hash": "62854ed2fcf40402785eb9e3a6aa0137",
+          "serial": "T-88086-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

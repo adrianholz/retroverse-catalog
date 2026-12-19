@@ -1,0 +1,46 @@
+{
+  "id": "RVG-0009019",
+  "title": "Mr. Driller",
+  "year": 2000,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0009234",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Mr. Driller (Europe)",
+          "hash": "8ee55a0ad476a0497a483a30c0b28316",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Driller (Japan)",
+          "hash": "b4c21d6cf67f5742ef3a19860eb31d2e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Driller (Japan) (NP)",
+          "hash": "19fb34b63e864a72e26073f8e7e7ed01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Driller (USA)",
+          "hash": "76fa4014bfbb0ee2b63267af7ac373f2",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0051557",
+      "system": "wonderswancolor",
+      "versions": [
+        {
+          "name": "Mr. Driller (Japan)",
+          "hash": "9d600bfe28196609fbe4fb5b89486cbc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031988",
+  "title": "PlayStation Developer's Demo Disc",
+  "releases": [
+    {
+      "id": "RVR-0032652",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "PlayStation Developer's Demo Disc (USA) (SCUS-94950)",
+          "serial": "SCUS-94950",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PlayStation Developer's Demo Disc (USA) (SCUS-94954)",
+          "serial": "SCUS-94954",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

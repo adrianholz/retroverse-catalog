@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0022374",
+  "title": "Back to the Future Part III",
+  "year": 1991,
+  "developer": "Probe Software",
+  "releases": [
+    {
+      "id": "RVR-0022630",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Back to the Future Part III (Europe)",
+          "hash": "3d24a52e98e6c85d7c059386451ce749",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023931",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Back to the Future Part III (Europe)",
+          "hash": "412167642219d26ffc5994d07e31c561",
+          "serial": "T-69046-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Back to the Future Part III (USA)",
+          "hash": "165288c22589ef8c1a41e31215b52c34",
+          "serial": "T-69046-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

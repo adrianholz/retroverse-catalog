@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000796",
+  "title": "Juvei Quest",
+  "year": 1991,
+  "developer": "Birthday",
+  "releases": [
+    {
+      "id": "RVR-0000796",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Juvei Quest (Japan)",
+          "hash": "2d8113a29dec8fb6a018f4ec560c3c82",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Juvei Quest (Japan) (Rev 1)",
+          "hash": "799133cf3c665491b55bdb0bb4706723",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

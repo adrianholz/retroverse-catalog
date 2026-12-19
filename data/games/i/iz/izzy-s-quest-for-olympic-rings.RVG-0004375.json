@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004375",
+  "title": "Izzy's Quest for the Olympic Rings",
+  "year": 1995,
+  "developer": "Alexandria",
+  "releases": [
+    {
+      "id": "RVR-0004403",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Izzy's Quest for the Olympic Rings (Europe)",
+          "hash": "7db0a718ad77a37bf7f70fc37f56312d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Izzy's Quest for the Olympic Rings (USA)",
+          "hash": "831fadfdf7d5dfa3f48be8e33e072cd6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

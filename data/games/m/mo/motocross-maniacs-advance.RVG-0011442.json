@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0011442",
+  "title": "Motocross Maniacs Advance",
+  "year": 2002,
+  "releases": [
+    {
+      "id": "RVR-0011681",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Motocross Maniacs Advance (Japan)",
+          "hash": "36ed4c67ac05311bf3fbeda47f3ac608",
+          "serial": "AMRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Motocross Maniacs Advance (USA) (En,Es)",
+          "hash": "b0f1054d5177dd8ec5f90b63fb1c6e09",
+          "serial": "AMRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010787",
+  "title": "The Fairly OddParents! - Clash with the Anti-World",
+  "year": 2005,
+  "developer": "Razorback Developments",
+  "releases": [
+    {
+      "id": "RVR-0011020",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Fairly OddParents!, The - Clash with the Anti-World (Europe) (En,De,Es,Nl)",
+          "hash": "6710e9e70fc995f7f7a7b8d66aa1863b",
+          "serial": "BFOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fairly OddParents!, The - Clash with the Anti-World (USA)",
+          "hash": "778eb070e354caa92a1ba7e8b5d5df29",
+          "serial": "BFOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

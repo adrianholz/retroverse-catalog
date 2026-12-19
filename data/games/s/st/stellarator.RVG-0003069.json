@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003069",
+  "title": "Stellarator",
+  "releases": [
+    {
+      "id": "RVR-0003069",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Stellarator (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "88ab3ca830bd685bc06378de1e47970d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stellarator (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "58f1c643802674621ff831f2e28bd7b4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stellarator (World) (Demo 3) (Aftermarket) (Unl)",
+          "hash": "55b53b07e545f78e99492ffaf4f40d7a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

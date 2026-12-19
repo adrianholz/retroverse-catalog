@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0050611",
+  "title": "WonderSwan Handy Sonar",
+  "year": 1999,
+  "developer": "Bandai",
+  "releases": [
+    {
+      "id": "RVR-0051409",
+      "system": "wonderswan",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "WonderSwan Handy Sonar (Japan) (Rev 1)",
+          "hash": "5db558122eabe25b930d57c8e5fb05d8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WonderSwan Handy Sonar (Japan) (Rev 2)",
+          "hash": "74562136e58960870694c8b6bc913cd2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

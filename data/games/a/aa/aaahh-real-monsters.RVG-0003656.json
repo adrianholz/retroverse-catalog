@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0003656",
+  "title": "Aaahh!!! Real Monsters",
+  "year": 1995,
+  "developer": "Realtime Associates",
+  "releases": [
+    {
+      "id": "RVR-0003667",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Aaahh!!! Real Monsters (Europe)",
+          "hash": "7c688bf357106d21ce61f528979eb90e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aaahh!!! Real Monsters (USA)",
+          "hash": "e4e77b581700a6cd58e711ee02b1a61f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023865",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Aaahh!!! Real Monsters (Europe)",
+          "hash": "692c8ae1698c12ae160b466a796653e2",
+          "serial": "T139066-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aaahh!!! Real Monsters (USA)",
+          "hash": "9f54481697efc9e6b96fcd054883ae70",
+          "serial": "T139066-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

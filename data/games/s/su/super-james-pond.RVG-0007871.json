@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007871",
+  "title": "Super James Pond",
+  "developer": "Millenium Interactive",
+  "releases": [
+    {
+      "id": "RVR-0008044",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Super James Pond (Europe)",
+          "hash": "c4b03180037d53cb64b93634439acea0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super James Pond (USA) (Proto)",
+          "hash": "1d225e54ac782c4f4c44faf26ecfbd37",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

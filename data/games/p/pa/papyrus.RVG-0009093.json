@@ -1,0 +1,20 @@
+{
+  "id": "RVG-0009093",
+  "title": "Papyrus",
+  "year": 2000,
+  "developer": "Dupuis",
+  "releases": [
+    {
+      "id": "RVR-0009308",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Papyrus (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "59f3f8585cfc12876db9a27018d41f78",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

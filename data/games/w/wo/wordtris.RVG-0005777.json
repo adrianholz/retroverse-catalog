@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0005777",
+  "title": "Wordtris",
+  "year": 1992,
+  "developer": "Spectrum Holobyte",
+  "releases": [
+    {
+      "id": "RVR-0005821",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Wordtris (USA)",
+          "hash": "064890308850724bc7f1418fb201893c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008217",
+      "system": "gb",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Wordtris (Europe) (Proto)",
+          "hash": "95fe4d5f8da42dacba0818bb7c2d786e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wordtris (France) (Fr) (Proto)",
+          "hash": "1bd6b416a5bdfcc3aa60bbd472d1d914",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wordtris (Germany) (De) (Proto)",
+          "hash": "78a200d2ba6cf13f965fa773e2071ffe",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wordtris (USA)",
+          "hash": "29c71c474c2fa00eeac79ddb55c2c174",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

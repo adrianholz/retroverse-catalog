@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019599",
+  "title": "LEGO Star Wars II - The Original Trilogy",
+  "releases": [
+    {
+      "id": "RVR-0019850",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "LEGO Star Wars II - The Original Trilogy (Europe) (En,Fr,De,Da)",
+          "serial": "DL-DOL-GL7P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Star Wars II - The Original Trilogy (Europe) (En,Fr,De,Da) (Rev 1)",
+          "serial": "DL-DOL-GL7P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Star Wars II - The Original Trilogy (USA)",
+          "serial": "DL-DOL-GL7E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

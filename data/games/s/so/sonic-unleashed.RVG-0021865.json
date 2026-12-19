@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0021865",
+  "title": "Sonic Unleashed",
+  "releases": [
+    {
+      "id": "RVR-0022116",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Sonic Unleashed (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "RVL-RSVP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Unleashed (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "RVL-RSVE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

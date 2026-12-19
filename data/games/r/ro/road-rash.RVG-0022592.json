@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0022592",
+  "title": "Road Rash",
+  "year": 1994,
+  "developer": "Probe Software",
+  "releases": [
+    {
+      "id": "RVR-0022859",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Road Rash (Europe, Brazil) (En)",
+          "hash": "325575374d2db3755f83bba728990ebe",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023647",
+      "system": "gamegear",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Road Rash (Europe)",
+          "hash": "b0cd844449604735d5c58de6a3784eeb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Road Rash (USA)",
+          "hash": "18090d451dc27f8d3edcbdbef86a30d8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

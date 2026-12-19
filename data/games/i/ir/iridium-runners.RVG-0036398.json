@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036398",
+  "title": "Iridium Runners",
+  "releases": [
+    {
+      "id": "RVR-0037062",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Iridium Runners (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-55013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Iridium Runners (USA)",
+          "serial": "SLUS-21697",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

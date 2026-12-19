@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007840",
+  "title": "Spot - The Video Game",
+  "year": 1990,
+  "developer": "Software Creations",
+  "releases": [
+    {
+      "id": "RVR-0008010",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Spot - The Video Game (Europe)",
+          "hash": "41e5a302c648373565f7fde4ca7e4ff9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spot - The Video Game (USA)",
+          "hash": "2524230d0300f46ebf423ae1b37747eb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

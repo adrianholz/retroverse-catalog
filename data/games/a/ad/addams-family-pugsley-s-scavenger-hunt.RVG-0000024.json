@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0000024",
+  "title": "The Addams Family - Pugsley's Scavenger Hunt",
+  "year": 1993,
+  "releases": [
+    {
+      "id": "RVR-0000024",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Addams Family, The - Pugsley's Scavenger Hunt (Europe)",
+          "hash": "da86ba0c3bcc1f8d12b2c04b89ce6447",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Addams Family, The - Pugsley's Scavenger Hunt (USA)",
+          "hash": "67d870aaa3fd90109383a52be3887c6e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

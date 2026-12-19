@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0040550",
+  "title": "Assassin's Creed II",
+  "releases": [
+    {
+      "id": "RVR-0041214",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Assassin's Creed II (Europe) (It,Pl,Ru)",
+          "serial": "BLES-00751",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Assassin's Creed II (Europe, Australia) (En,Fr,De,Es,It,Nl,Sv,No,Da)",
+          "serial": "BLES-00669",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Assassin's Creed II (Japan) (En,Ja,It)",
+          "serial": "BLJM-60185",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Assassin's Creed II (Korea) (It,Ko)",
+          "serial": "BLKS-20167",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Assassin's Creed II (UK) (En,It)",
+          "serial": "BLES-00670",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Assassin's Creed II (USA, Asia) (En,Fr,Es,It)",
+          "serial": "BLAS-50159, BLUS-30364, BLUS-30364GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

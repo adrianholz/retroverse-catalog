@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011197",
+  "title": "LEGO Star Wars II - The Original Trilogy",
+  "year": 2006,
+  "developer": "Amaze Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0011434",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "LEGO Star Wars II - The Original Trilogy (Europe) (En,Fr,De,Es,It,Da)",
+          "hash": "b5296cda1c554337e684d880d7573b99",
+          "serial": "BL7P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Star Wars II - The Original Trilogy (USA)",
+          "hash": "bd64515fa58ec5052ce4d231e6241f23",
+          "serial": "BL7E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

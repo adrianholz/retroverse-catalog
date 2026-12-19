@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001352",
+  "title": "Senjou no Ookami",
+  "year": 1986,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0001352",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Senjou no Ookami (Japan)",
+          "hash": "bd3e40868c3aa06d4e3a8c1b290daa95",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Senjou no Ookami (Japan) (EPROM) (FamicomBox)",
+          "hash": "c8a33d4d50e247105740a22bd0ecb814",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

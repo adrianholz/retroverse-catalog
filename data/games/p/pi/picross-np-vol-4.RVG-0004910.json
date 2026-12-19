@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004910",
+  "title": "Picross NP Vol. 4",
+  "year": 1999,
+  "developer": "Jupiter Multimedia",
+  "releases": [
+    {
+      "id": "RVR-0004943",
+      "system": "snes",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Picross NP Vol. 4 (Japan) (NP)",
+          "hash": "55a870d58c2ea285cb9cfcae1cea0a05",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Picross NP Vol. 4 (Japan) (Rev 1) (NP)",
+          "hash": "e48ae5d17e5b1134fed56f58b640fff3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

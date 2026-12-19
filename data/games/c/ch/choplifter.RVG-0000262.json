@@ -1,0 +1,64 @@
+{
+  "id": "RVG-0000262",
+  "title": "Choplifter",
+  "year": 1986,
+  "developer": "Brøderbund Software",
+  "releases": [
+    {
+      "id": "RVR-0000262",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Choplifter (Japan) (En)",
+          "hash": "1643315dd6178b42bb1a054fbdadc41f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Choplifter (Japan) (En) (Rev 1)",
+          "hash": "159b14782dea180d92719454c1ac0869",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050445",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Choplifter! (USA)",
+          "hash": "3ff7707e25359c9bcb2326a5d8539852",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050536",
+      "system": "atari7800",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Choplifter! (Europe)",
+          "hash": "59d4edb0230b5acc918b94f6bc94779f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Choplifter! (USA)",
+          "hash": "93e4387864b014c155d7c17877990d1e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053155",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Choplifter! (USA)",
+          "hash": "b3719118e9cfcc1234cd01c1e3fb84cf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

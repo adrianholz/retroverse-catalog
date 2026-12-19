@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020451",
+  "title": "Crash of the Titans",
+  "releases": [
+    {
+      "id": "RVR-0020702",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Crash of the Titans (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RQJP-AUS, RVL-RQJP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash of the Titans (Scandinavia) (En,Sv,No,Da,Fi)",
+          "serial": "RVL-RQJX-SCN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash of the Titans (USA)",
+          "serial": "RVL-RQJE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

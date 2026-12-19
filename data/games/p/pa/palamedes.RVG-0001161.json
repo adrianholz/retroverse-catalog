@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0001161",
+  "title": "Palamedes",
+  "year": 1990,
+  "developer": "Hot-B",
+  "releases": [
+    {
+      "id": "RVR-0001161",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Palamedes (Japan)",
+          "hash": "4467f93e6b81a51a662462177dbaee4a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Palamedes (USA)",
+          "hash": "4c5afae9826997232c735fa865b77c10",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007761",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Palamedes (Europe)",
+          "hash": "f4e5b89f72cf88c203d8f66c627acd91",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Palamedes (Japan) (En)",
+          "hash": "27e8623a411f04fdf53b43508a0d2a7b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Palamedes (USA) (Proto)",
+          "hash": "003943c85b2332615386dcc4810248ba",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0026454",
+  "title": "Rayman",
+  "releases": [
+    {
+      "id": "RVR-0027118",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Rayman (Europe) (En,Fr,De)",
+          "serial": "T-17701H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman (Europe) (En,Fr,De) (6S)",
+          "serial": "T-17701H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman (Japan)",
+          "serial": "T-17701G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman (USA) (R2)",
+          "serial": "T-17701H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

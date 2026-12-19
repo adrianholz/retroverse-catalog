@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036892",
+  "title": "Lara Croft Tomb Raider - The Angel of Darkness",
+  "releases": [
+    {
+      "id": "RVR-0037556",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Lara Croft Tomb Raider - The Angel of Darkness (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51227",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lara Croft Tomb Raider - The Angel of Darkness (Korea)",
+          "serial": "SLKA-25073",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lara Croft Tomb Raider - The Angel of Darkness (USA)",
+          "serial": "SLUS-20467",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

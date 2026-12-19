@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041819",
+  "title": "Operation Flashpoint - Dragon Rising",
+  "releases": [
+    {
+      "id": "RVR-0042483",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Operation Flashpoint - Dragon Rising (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00597",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Operation Flashpoint - Dragon Rising (Japan)",
+          "serial": "BLJM-60152",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Operation Flashpoint - Dragon Rising (Korea) (En,Fr,Es)",
+          "serial": "BLKS-20157",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Operation Flashpoint - Dragon Rising (USA) (En,Fr,Es)",
+          "serial": "BLUS-30316",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

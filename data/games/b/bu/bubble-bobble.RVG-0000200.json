@@ -1,0 +1,93 @@
+{
+  "id": "RVG-0000200",
+  "title": "Bubble Bobble",
+  "year": 1987,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0000200",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Bubble Bobble (Europe)",
+          "hash": "8257a5735c0a76a4e78f324ac5770aca",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubble Bobble (Europe) (Virtual Console)",
+          "hash": "d36541228117597a10c7239ec6f9f4d9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubble Bobble (Korea) (En) (Virtual Console)",
+          "hash": "31c8817a9c837692555116ffa50f38c6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubble Bobble (USA)",
+          "hash": "629fceec5476cdd3faa371891905ea02",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubble Bobble (USA) (Virtual Console)",
+          "hash": "ef7ac35385a2756cd5bec5a680bd2ddf",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0003380",
+      "system": "fds",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Bubble Bobble (Japan)",
+          "hash": "7db302a54555c041d437b97665ad63cf",
+          "serial": "BUB",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubble Bobble (Japan) (3DS Virtual Console)",
+          "hash": "8cfcf849231e7870216b9b37cab58fcb",
+          "serial": "BUB",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubble Bobble (Japan) (Wii and Wii U Virtual Console)",
+          "hash": "82fad6d7047964d26d122f153b67bdc9",
+          "serial": "BUB",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007039",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Bubble Bobble (Japan) (En)",
+          "hash": "2ec376fb2b9565f20475d7007134b9e2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubble Bobble (USA, Europe)",
+          "hash": "11c49d405eef2174d9c14682204bb458",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0022646",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Bubble Bobble (Europe, Brazil) (En)",
+          "hash": "d79c186a74550876691e97ca830c66c7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

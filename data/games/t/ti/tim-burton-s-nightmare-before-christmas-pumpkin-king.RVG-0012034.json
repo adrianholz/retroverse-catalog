@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0012034",
+  "title": "Tim Burton's The Nightmare Before Christmas - The Pumpkin King",
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0012284",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Tim Burton's The Nightmare Before Christmas - The Pumpkin King (Japan)",
+          "hash": "19237fa5628f80a4239d817eba82faa6",
+          "serial": "BNCJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tim Burton's The Nightmare Before Christmas - The Pumpkin King (USA, Europe) (En,Fr,De,Es,It)",
+          "hash": "2de53bf040953ad79cc8135c37b47aa0",
+          "serial": "BNCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019926",
+  "title": "Spartan - Total Warrior",
+  "releases": [
+    {
+      "id": "RVR-0020177",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Spartan - Total Warrior (Europe) (En,Es,It)",
+          "serial": "DL-DOL-GWAP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spartan - Total Warrior (France)",
+          "serial": "DL-DOL-GWAF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spartan - Total Warrior (Germany)",
+          "serial": "DL-DOL-GWAD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spartan - Total Warrior (USA)",
+          "serial": "DL-DOL-GWAE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008621",
+  "title": "Dragon Tales - Dragon Wings",
+  "year": 2000,
+  "developer": "Zed Two",
+  "releases": [
+    {
+      "id": "RVR-0008822",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Dragon Tales - Dragon Wings (Europe)",
+          "hash": "834fb201a446065c06e34f192f8586d0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Tales - Dragon Wings (USA)",
+          "hash": "9a43179573d212b528d8f74da044511c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019803",
+  "title": "Peter Jackson's King Kong - The Official Game of the Movie",
+  "releases": [
+    {
+      "id": "RVR-0020054",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Peter Jackson's King Kong - The Official Game of the Movie (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)",
+          "serial": "DL-DOL-GWKP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Peter Jackson's King Kong - The Official Game of the Movie (USA) (En,Fr,Es)",
+          "serial": "DL-DOL-GWKE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

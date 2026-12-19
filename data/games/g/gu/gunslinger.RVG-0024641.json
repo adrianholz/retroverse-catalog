@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024641",
+  "title": "Gunslinger",
+  "releases": [
+    {
+      "id": "RVR-0025289",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Gunslinger (World) (NTSC) (Aftermarket) (Unl)",
+          "hash": "601016edce276080c4a48b65cab0c7ac",
+          "serial": "08213050-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gunslinger (World) (PAL) (Aftermarket) (Unl)",
+          "hash": "306195f900f2fa21287f3c3696e5d520",
+          "serial": "08213050-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

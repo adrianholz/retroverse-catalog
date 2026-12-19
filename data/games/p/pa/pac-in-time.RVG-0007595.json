@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0007595",
+  "title": "Pac-In-Time",
+  "developer": "Atreid Concept",
+  "releases": [
+    {
+      "id": "RVR-0007740",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Pac-In-Time (Europe) (Rev 1) (SGB Enhanced)",
+          "hash": "fef3cb8003acb11ff75a2201bb517877",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-In-Time (Europe) (SGB Enhanced)",
+          "hash": "e3b7b3649e52ee6aa6fd98baf88d50de",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-In-Time (Japan) (En) (SGB Enhanced)",
+          "hash": "f898ddf750d2c10675a1c3bb1b306e1b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-In-Time (USA) (SGB Enhanced)",
+          "hash": "54ef4bb8c3d272af5bb78b4306f37248",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003145",
+  "title": "Tank",
+  "releases": [
+    {
+      "id": "RVR-0003145",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Tank (Asia) (En) (Extract) (Unl)",
+          "hash": "cc77b7e89a48cac0b26d07eaeceb7c3e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tank (Taiwan) (En) (Unl)",
+          "hash": "979d4534684f85611cb16f73e29f11b4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

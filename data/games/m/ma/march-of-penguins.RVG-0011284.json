@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011284",
+  "title": "March of the Penguins",
+  "year": 2006,
+  "developer": "Skyworks Technologies",
+  "releases": [
+    {
+      "id": "RVR-0011523",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "March of the Penguins (Europe) (En,Fr,De,Es,It)",
+          "hash": "21d31c0f9843e08ae60419098b0105f3",
+          "serial": "BQLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "March of the Penguins (USA)",
+          "hash": "de2924a164d2b89f5080e0003d16894c",
+          "serial": "BQLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

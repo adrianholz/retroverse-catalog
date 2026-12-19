@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0042229",
+  "title": "Skate.",
+  "releases": [
+    {
+      "id": "RVR-0042893",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Skate. (Europe)",
+          "serial": "BLES-00124",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skate. (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00125",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skate. (Japan)",
+          "serial": "BLJM-60141",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skate. (Korea)",
+          "serial": "BLKS-20024",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skate. (USA)",
+          "serial": "BLUS-30059",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022441",
+  "title": "F-16 Fighting Falcon",
+  "year": 1985,
+  "developer": "Nexa Corporation",
+  "releases": [
+    {
+      "id": "RVR-0022700",
+      "system": "mastersystem",
+      "year": 1985,
+      "versions": [
+        {
+          "name": "F-16 Fighting Falcon (Japan) (En)",
+          "hash": "60e4b9cf6c000eb3af97e758413ce99f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-16 Fighting Falcon (USA)",
+          "hash": "9d10a4032eb53337b08c9a709144799e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

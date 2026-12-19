@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049464",
+  "title": "RealSports Boxing",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050170",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "RealSports Boxing (Europe)",
+          "hash": "4abb4c87a4c5f5d0c14ead2bb36251be",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RealSports Boxing (USA, Europe) (En,Fr,De,Es,It)",
+          "hash": "3177cc5c04c1a4080a927dfa4099482b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0030346",
+  "title": "Initial D",
+  "releases": [
+    {
+      "id": "RVR-0031010",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Initial D (Japan)",
+          "serial": "SLPS-01793, SLPS-91181",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Initial D (Japan) (Taikenban)",
+          "serial": "SLPM-80359",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

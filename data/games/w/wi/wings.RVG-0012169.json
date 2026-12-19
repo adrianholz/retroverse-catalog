@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012169",
+  "title": "Wings",
+  "year": 2003,
+  "developer": "Crawfish Interactive",
+  "releases": [
+    {
+      "id": "RVR-0012419",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Wings (Europe)",
+          "hash": "aa78b66d1c1fd334587c0ebe7932d006",
+          "serial": "AWQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wings (USA)",
+          "hash": "9003c10fd78cc0bb83c83cbbdbe03911",
+          "serial": "AWQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

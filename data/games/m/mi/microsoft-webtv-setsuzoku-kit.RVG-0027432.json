@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027432",
+  "title": "Microsoft WebTV Setsuzoku Kit",
+  "releases": [
+    {
+      "id": "RVR-0028096",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Microsoft WebTV Setsuzoku Kit (Japan)",
+          "serial": "610-7117",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Microsoft WebTV Setsuzoku Kit (Japan) (128bit SSL Taiouban)",
+          "serial": "610-7390, 610-7391",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043824",
+  "title": "MotoGP",
+  "releases": [
+    {
+      "id": "RVR-0044488",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "MotoGP (Europe) (En,Fr,De,Es,It)",
+          "serial": "9686477, UCES-00373",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotoGP (Japan)",
+          "serial": "ULJS-00078",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotoGP (USA)",
+          "serial": "ULUS-10153",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

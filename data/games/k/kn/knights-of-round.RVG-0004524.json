@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004524",
+  "title": "Knights of the Round",
+  "year": 1994,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0004553",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Knights of the Round (Europe)",
+          "hash": "5927c98cdb4e31d580712223359bdc15",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Knights of the Round (Japan)",
+          "hash": "823f3ec75c327c8addb854ff7f646c22",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Knights of the Round (USA)",
+          "hash": "e2c47c0754f874b2b16d5f06be3dbe34",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

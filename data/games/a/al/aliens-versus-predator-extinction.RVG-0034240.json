@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034240",
+  "title": "Aliens Versus Predator - Extinction",
+  "releases": [
+    {
+      "id": "RVR-0034904",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Aliens Versus Predator - Extinction (Europe)",
+          "serial": "SLES-51792",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aliens Versus Predator - Extinction (Korea)",
+          "serial": "SLKA-15020",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aliens Versus Predator - Extinction (USA)",
+          "serial": "SLUS-20147",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

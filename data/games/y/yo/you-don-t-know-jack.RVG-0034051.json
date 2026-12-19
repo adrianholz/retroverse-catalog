@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034051",
+  "title": "You Don't Know Jack",
+  "releases": [
+    {
+      "id": "RVR-0034715",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "You Don't Know Jack (Germany)",
+          "serial": "SLES-03499",
+          "source": "libretro-database"
+        },
+        {
+          "name": "You Don't Know Jack (USA) (Disc 1)",
+          "serial": "SLUS-00716",
+          "source": "libretro-database"
+        },
+        {
+          "name": "You Don't Know Jack (USA) (Disc 2)",
+          "serial": "SLUS-00762",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

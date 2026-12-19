@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0052153",
+  "title": "Time Life Presents - 35mm Photography",
+  "releases": [
+    {
+      "id": "RVR-0052955",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Time Life Presents - 35mm Photography (Europe)",
+          "serial": "310690017-2, 690-017-2, 699-017-2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Life Presents - 35mm Photography (USA)",
+          "serial": "310-690-064-2, 310690017-2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Life Presents - 35mm Photography (USA) (Alt)",
+          "serial": "310-690-017-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

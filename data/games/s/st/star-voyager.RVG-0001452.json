@@ -1,0 +1,20 @@
+{
+  "id": "RVG-0001452",
+  "title": "Star Voyager",
+  "year": 1987,
+  "developer": "ASCII Corporation",
+  "releases": [
+    {
+      "id": "RVR-0001452",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Star Voyager (USA)",
+          "hash": "4decd3e1a04f39a6635eed915af229bb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

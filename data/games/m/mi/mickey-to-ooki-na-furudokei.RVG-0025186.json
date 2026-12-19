@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0025186",
+  "title": "Mickey to Ooki na Furudokei",
+  "releases": [
+    {
+      "id": "RVR-0025850",
+      "system": "pico",
+      "versions": [
+        {
+          "name": "Mickey to Ooki na Furudokei (Japan)",
+          "hash": "f1776efc0e2a75ed69d415244f470a2e",
+          "serial": "HPC-6023-02",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mickey to Ooki na Furudokei (Taiwan)",
+          "hash": "27e2a5d47afabed32a494c101e8c922a",
+          "serial": "MK-49807-16",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

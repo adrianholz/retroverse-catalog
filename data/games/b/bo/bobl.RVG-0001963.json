@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0001963",
+  "title": "Bobl",
+  "releases": [
+    {
+      "id": "RVR-0001963",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Bobl (World) (NESDev 2019) (Aftermarket) (Unl)",
+          "hash": "441374705d35c7a11fc73f4acf645df1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bobl (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "08df375013fa1c3fa6d0d12e89c744ed",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bobl (World) (v1.2) (itch.io) (Aftermarket) (Unl)",
+          "hash": "a49d6f153d642026643a162b6df7af99",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

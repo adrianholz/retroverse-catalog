@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008900",
+  "title": "Logical",
+  "year": 1999,
+  "developer": "Conspiracy Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0009111",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Logical (Europe)",
+          "hash": "49b48529d5291796a96659468c41cc54",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Logical (USA)",
+          "hash": "eac27e6d4cd1d38d07f2a18ad8169af1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

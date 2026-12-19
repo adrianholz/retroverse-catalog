@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0024440",
+  "title": "X-Men",
+  "year": 1993,
+  "developer": "Western Technologies",
+  "releases": [
+    {
+      "id": "RVR-0025083",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "X-Men (Europe)",
+          "hash": "26c49c46b8e2574dde481132bbd34fd4",
+          "serial": "MK-1057-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Men (USA)",
+          "hash": "63274bdd105d2abf265aa2d2934635c5",
+          "serial": "MK-1057-00",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025680",
+      "system": "sega32x",
+      "versions": [
+        {
+          "name": "X-Men (USA) (Proto)",
+          "hash": "bdd19a34a887a4aa6067ccfb617b9041",
+          "serial": "ROM-Version1.0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

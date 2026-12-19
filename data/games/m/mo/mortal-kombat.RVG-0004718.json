@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0004718",
+  "title": "Mortal Kombat",
+  "year": 1993,
+  "releases": [
+    {
+      "id": "RVR-0004748",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Mortal Kombat (Europe)",
+          "hash": "bcf52b016559d371eefcd216781f40cd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat (Europe) (Rev 1)",
+          "hash": "e86c05726a2731e9845314d5808f2946",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat (Europe) (Rev 2)",
+          "hash": "bc548e29e602a529fdfcc9f9fa53b7b1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat (USA)",
+          "hash": "0934878bb5ef33f25c1fcaba18a1105b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat (USA) (Rev 1)",
+          "hash": "3ca4ba9c14827abfa0d047151bc86634",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

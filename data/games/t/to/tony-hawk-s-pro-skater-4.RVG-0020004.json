@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0020004",
+  "title": "Tony Hawk's Pro Skater 4",
+  "releases": [
+    {
+      "id": "RVR-0020255",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Tony Hawk's Pro Skater 4 (Europe)",
+          "serial": "DL-DOL-GT4P-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 4 (France)",
+          "serial": "DL-DOL-GT4F-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 4 (Germany)",
+          "serial": "DL-DOL-GT4D-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 4 (USA)",
+          "serial": "DL-DOL-GT4E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "RVG-0000041",
+  "title": "Adventures of Lolo",
+  "year": 1989,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0000041",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Adventures of Lolo (Europe)",
+          "hash": "1b2bbed010919eec3d0f43ce8b3d7047",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Adventures of Lolo (Europe) (Virtual Console)",
+          "hash": "e38616fad29d85d785d35305fed61cd2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Adventures of Lolo (Japan) (En)",
+          "hash": "2827084cb9be9f464dc2a589d2daf236",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Adventures of Lolo (USA)",
+          "hash": "bd377b49dcc269c6270ec0ea6336baf5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Adventures of Lolo (USA) (Virtual Console)",
+          "hash": "adde726e6194281e66503642795547ff",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0006906",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Adventures of Lolo (Europe) (SGB Enhanced)",
+          "hash": "8f6b6ef366a787852f664d945c86eb72",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

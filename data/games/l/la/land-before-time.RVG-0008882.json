@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008882",
+  "title": "The Land Before Time",
+  "year": 2001,
+  "developer": "Eclipse Entertainment Ltd.",
+  "releases": [
+    {
+      "id": "RVR-0009091",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Land Before Time, The (Europe) (En,Fr,De,Es,It)",
+          "hash": "634c5b73113b589530bc70cfb5ce3598",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Land Before Time, The (USA)",
+          "hash": "691d6d252e22cbc7f039d0975582ca8f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

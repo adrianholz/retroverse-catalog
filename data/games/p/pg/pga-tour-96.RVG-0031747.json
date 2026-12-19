@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031747",
+  "title": "PGA Tour 96",
+  "releases": [
+    {
+      "id": "RVR-0032411",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "PGA Tour 96 (Europe)",
+          "serial": "SLES-00073",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PGA Tour 96 (Japan)",
+          "serial": "SLPS-00245",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PGA Tour 96 (USA)",
+          "serial": "SLUS-00016",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

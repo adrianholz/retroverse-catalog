@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039413",
+  "title": "Speed Racer",
+  "releases": [
+    {
+      "id": "RVR-0040077",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Speed Racer (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-55075",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Speed Racer (USA) (En,Fr,Es,Pt)",
+          "serial": "SLUS-21812",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

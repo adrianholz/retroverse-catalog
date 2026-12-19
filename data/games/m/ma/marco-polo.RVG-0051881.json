@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0051881",
+  "title": "Marco Polo",
+  "releases": [
+    {
+      "id": "RVR-0052683",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Marco Polo (Europe) (Disc 1) (The Game)",
+          "serial": "810-0109",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marco Polo (Europe) (Disc 2) (The Documentation)",
+          "serial": "810-0109",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marco Polo (France) (Disc 1) (Le Jeu)",
+          "serial": "812-0169",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marco Polo (France) (Disc 2) (La Documentation)",
+          "serial": "812-0170",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

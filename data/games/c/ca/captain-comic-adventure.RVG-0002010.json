@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002010",
+  "title": "Captain Comic - The Adventure",
+  "releases": [
+    {
+      "id": "RVR-0002010",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Captain Comic - The Adventure (Europe) (Unl)",
+          "hash": "b48c786b1c91d3ebd3a69296907aa2bf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Captain Comic - The Adventure (USA, Brazil) (En) (Unl)",
+          "hash": "bb744b1500da4c97d1588b5fff5ecc86",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

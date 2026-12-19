@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006746",
+  "title": "Wayne Gretzky's 3D Hockey '98",
+  "year": 1997,
+  "developer": "Software Creations",
+  "releases": [
+    {
+      "id": "RVR-0006793",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Wayne Gretzky's 3D Hockey '98 (Europe) (En,Fr,De,Es)",
+          "hash": "24a0d8c8cabc22116e469476ff6c691d",
+          "serial": "NW8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wayne Gretzky's 3D Hockey '98 (USA)",
+          "hash": "810f8bc2c8c66bda3b206c7dd4b6d42f",
+          "serial": "NW8E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

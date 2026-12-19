@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034255",
+  "title": "Alpine Skiing 2005",
+  "releases": [
+    {
+      "id": "RVR-0034919",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Alpine Skiing 2005 (Europe)",
+          "serial": "SLES-53362",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alpine Skiing 2005 (Germany) (En,De)",
+          "serial": "SLES-53041-GER",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

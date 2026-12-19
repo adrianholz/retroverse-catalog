@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002046",
+  "title": "Chinese Checkers",
+  "releases": [
+    {
+      "id": "RVR-0002046",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Chinese Checkers (Asia) (En) (Unl)",
+          "hash": "cea95b1da50d552d261c54d54138dc17",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chinese Checkers (Taiwan) (En) (Unl)",
+          "hash": "36b3a02bbe3df58782d786e266182461",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

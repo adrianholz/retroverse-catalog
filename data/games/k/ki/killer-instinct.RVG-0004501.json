@@ -1,0 +1,41 @@
+{
+  "id": "RVG-0004501",
+  "title": "Killer Instinct",
+  "year": 1995,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0004530",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Killer Instinct (Europe)",
+          "hash": "9d0c50c8c1c5970c67c0fc41a23fb8b8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killer Instinct (USA)",
+          "hash": "2bb72e91f9b2ac505d917607c23e92ce",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killer Instinct (USA) (Rev 1)",
+          "hash": "c9b698cf98f1aede7a87c1e449384632",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007459",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Killer Instinct (USA, Europe) (SGB Enhanced)",
+          "hash": "ba8628a70339843c2ee8a294b840e8d6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

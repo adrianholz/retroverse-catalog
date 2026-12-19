@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0004981",
+  "title": "Puzzle Bobble",
+  "year": 1995,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0005015",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Puzzle Bobble (Japan)",
+          "hash": "eb658023bf0146062ed1e157bd12f867",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0051366",
+      "system": "wonderswan",
+      "versions": [
+        {
+          "name": "Puzzle Bobble (Japan)",
+          "hash": "cf5e9f022baadd1ed9b0a9e88b503e95",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

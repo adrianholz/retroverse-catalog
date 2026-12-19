@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043813",
+  "title": "Monster Hunter Freedom Unite",
+  "releases": [
+    {
+      "id": "RVR-0044477",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Monster Hunter Freedom Unite (Europe) (En,Fr,De,Es,It)",
+          "serial": "0991398, ULES-01213",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Hunter Freedom Unite (Korea) (En,Fr,De,Es,It)",
+          "serial": "ULKS-46202",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Hunter Freedom Unite (USA) (En,Fr,De,Es,It)",
+          "serial": "ULUS-10391, ULUS-17008",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

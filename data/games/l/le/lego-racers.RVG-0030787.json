@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0030787",
+  "title": "LEGO Racers",
+  "releases": [
+    {
+      "id": "RVR-0031451",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "LEGO Racers (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)",
+          "serial": "SLES-01207",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Racers (USA) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)",
+          "serial": "SLUS-00581",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

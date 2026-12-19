@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0024331",
+  "title": "Thunder Force IV",
+  "year": 1992,
+  "developer": "Technosoft",
+  "releases": [
+    {
+      "id": "RVR-0024948",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Thunder Force IV (Europe)",
+          "hash": "66cac77bb663a6951c942b0722232a03",
+          "serial": "MK-1143-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thunder Force IV (Japan) (En)",
+          "hash": "c0c59e835ca2cfba29f4c0f5293986f6",
+          "serial": "T-18063-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thunder Force IV (Japan) (En) (Sega Ages)",
+          "hash": "b77aa8fd1be05a7d617db95d232a522a",
+          "serial": "MK-1143",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

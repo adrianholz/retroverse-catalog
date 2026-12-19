@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008576",
+  "title": "Denki Blocks!",
+  "year": 2001,
+  "developer": "Denki Ltd.",
+  "releases": [
+    {
+      "id": "RVR-0008775",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Denki Blocks! (Europe) (En,Fr,De,Es,It)",
+          "hash": "e4594f3d22fce6b71642a9f3049a6054",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Denki Blocks! (USA) (En,Es) (Proto)",
+          "hash": "163859b2468b5ad697236ffb5a6765be",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

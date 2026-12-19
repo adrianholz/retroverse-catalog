@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024610",
+  "title": "Fengkuang Taohuayuan",
+  "developer": "Creaton Softech",
+  "releases": [
+    {
+      "id": "RVR-0025258",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Fengkuang Taohuayuan (China) (Unl)",
+          "hash": "53ffa5d28b14207709ee917edc91f85e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fengkuang Taohuayuan (Taiwan) (Unl)",
+          "hash": "0ed5d84097c10a400dde8d303308945d",
+          "serial": "0001-0001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

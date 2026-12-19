@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0003854",
+  "title": "California Games II",
+  "year": 1993,
+  "developer": "Silicon Sorcery",
+  "releases": [
+    {
+      "id": "RVR-0003872",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "California Games II (Europe) (En,Fr,De)",
+          "hash": "8609bf5beee058d2b7c5c0c8a0e0c7d7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "California Games II (Japan) (En,Ja)",
+          "hash": "525bc3122d7332370889f0ecab46d2ed",
+          "source": "libretro-database"
+        },
+        {
+          "name": "California Games II (USA)",
+          "hash": "7f3aeac5b1ea378af790dc1379861a53",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

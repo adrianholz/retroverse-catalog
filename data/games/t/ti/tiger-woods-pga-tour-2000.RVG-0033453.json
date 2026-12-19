@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033453",
+  "title": "Tiger Woods PGA Tour 2000",
+  "releases": [
+    {
+      "id": "RVR-0034117",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 2000 (Europe) (En,Fr,De,Es,Sv)",
+          "serial": "SLES-02551",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 2000 (USA)",
+          "serial": "SLUS-01054",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

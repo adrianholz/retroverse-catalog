@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0023985",
+  "title": "Mortal Kombat 3",
+  "year": 1995,
+  "releases": [
+    {
+      "id": "RVR-0024513",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Mortal Kombat 3 (Europe)",
+          "hash": "37bc95d82b0c4550e4c28cd3c7a6190b",
+          "serial": "T-81536-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat 3 (USA)",
+          "hash": "4cca5c00ad312409791123258967d216",
+          "serial": "T-097116-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

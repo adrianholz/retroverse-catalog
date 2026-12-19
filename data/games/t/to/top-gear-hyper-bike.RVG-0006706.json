@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006706",
+  "title": "Top Gear Hyper Bike",
+  "year": 2000,
+  "developer": "Snowblind Studios",
+  "releases": [
+    {
+      "id": "RVR-0006753",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Top Gear Hyper Bike (Europe)",
+          "hash": "0072538ef925645db310f8e23a480b89",
+          "serial": "NGBP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Gear Hyper Bike (Japan)",
+          "hash": "4347174bb415ca970f2d50df2973f656",
+          "serial": "NGBJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Gear Hyper-Bike (USA)",
+          "hash": "7258f4ab367b025c95a4f476c461e717",
+          "serial": "NGBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

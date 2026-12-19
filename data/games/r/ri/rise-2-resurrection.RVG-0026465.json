@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026465",
+  "title": "Rise 2 - Resurrection",
+  "releases": [
+    {
+      "id": "RVR-0027129",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Rise 2 - Resurrection (Europe) (En,Fr,De,Es,It)",
+          "serial": "T-8114H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rise 2 - Resurrection (Japan) (En,Fr,De,Es,It)",
+          "serial": "T-8104G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rise 2 - Resurrection (USA) (En,Fr,De,Es,It)",
+          "serial": "T-8114H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

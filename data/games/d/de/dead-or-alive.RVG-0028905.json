@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028905",
+  "title": "Dead or Alive",
+  "releases": [
+    {
+      "id": "RVR-0029569",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Dead or Alive (Europe)",
+          "serial": "SCES-01259",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead or Alive (Japan, Asia)",
+          "serial": "SCPS-45190, SLPS-01289",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead or Alive (USA)",
+          "serial": "SLUS-00606",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead or Alive (USA) (En,Ja) (Trade Demo)",
+          "serial": "SLUS-80606",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

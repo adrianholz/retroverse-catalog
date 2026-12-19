@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0024381",
+  "title": "Valis",
+  "year": 1991,
+  "developer": "Riot",
+  "releases": [
+    {
+      "id": "RVR-0025011",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Valis (USA)",
+          "hash": "da1638baec999b2203ac5e5fec31c744",
+          "serial": "T-49196-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valis (World) (Evercade)",
+          "hash": "7cc909c9353d0234457d8a7dbc07696b",
+          "serial": "T-49196-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valis (World) (Retro-Bit)",
+          "hash": "1db6f1a1b94152d261dd7867e223f64d",
+          "serial": "T-49196--00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

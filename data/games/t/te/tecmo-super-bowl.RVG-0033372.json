@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033372",
+  "title": "Tecmo Super Bowl",
+  "releases": [
+    {
+      "id": "RVR-0034036",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tecmo Super Bowl (Japan)",
+          "serial": "SLPS-00565",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tecmo Super Bowl (USA)",
+          "serial": "SLUS-00070",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

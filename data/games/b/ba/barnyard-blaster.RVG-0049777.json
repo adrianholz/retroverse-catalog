@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049777",
+  "title": "Barnyard Blaster",
+  "year": 1988,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050532",
+      "system": "atari7800",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Barnyard Blaster (Europe)",
+          "hash": "babe2bc2976688bafb8b23c192658126",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barnyard Blaster (USA)",
+          "hash": "42682415906c21c6af80e4198403ffda",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

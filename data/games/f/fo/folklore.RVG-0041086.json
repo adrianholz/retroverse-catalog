@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041086",
+  "title": "Folklore",
+  "releases": [
+    {
+      "id": "RVR-0041750",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Folklore (Asia) (En,Zh)",
+          "serial": "BCAS-20013, BCAS-20038",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Folklore (Europe) (En,Fr,De,Es,It)",
+          "serial": "BCES-00050",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Folklore (USA) (En,Fr,De,Es,It)",
+          "serial": "BCUS-98147",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

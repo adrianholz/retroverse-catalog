@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042048",
+  "title": "SSX",
+  "releases": [
+    {
+      "id": "RVR-0042712",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "SSX (Asia, Korea) (En,Fr,Es)",
+          "serial": "BLAS-50445, BLKS-20344",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01437",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX (Japan)",
+          "serial": "BLJM-60440",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX (USA) (En,Fr,Es)",
+          "serial": "BLUS-30849",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

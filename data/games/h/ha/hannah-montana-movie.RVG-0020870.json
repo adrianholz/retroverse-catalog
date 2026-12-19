@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0020870",
+  "title": "Hannah Montana - The Movie",
+  "releases": [
+    {
+      "id": "RVR-0021121",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Hannah Montana - The Movie (Europe) (De,Es)",
+          "serial": "RVL-R8HX-EUU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hannah Montana - The Movie (Europe) (En,It)",
+          "serial": "RVL-R8HZ-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hannah Montana - The Movie (Europe) (Fr,Nl)",
+          "serial": "RVL-R8HY-FAH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hannah Montana - The Movie (UK)",
+          "serial": "RVL-R8HP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hannah Montana - The Movie (USA)",
+          "serial": "RVL-R8HE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

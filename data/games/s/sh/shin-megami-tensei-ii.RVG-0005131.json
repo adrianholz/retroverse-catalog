@@ -1,0 +1,43 @@
+{
+  "id": "RVG-0005131",
+  "title": "Shin Megami Tensei II",
+  "year": 1994,
+  "developer": "Atlus",
+  "releases": [
+    {
+      "id": "RVR-0005167",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Shin Megami Tensei II (Japan)",
+          "hash": "93ab63e78f764c5ebca21cbf706857ba",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shin Megami Tensei II (Japan) (Rev 1)",
+          "hash": "815a456658c2f56d23760975d32a1ebc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shin Megami Tensei II (Japan) (Rev 2)",
+          "hash": "cca92f7cc9d7aba76b457883553ff497",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0012060",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Shin Megami Tensei II (Japan)",
+          "hash": "57af4ca36d8036a483ae0d98c27bf544",
+          "serial": "A5TJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

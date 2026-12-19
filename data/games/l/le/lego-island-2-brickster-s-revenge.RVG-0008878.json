@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008878",
+  "title": "LEGO Island 2 - The Brickster's Revenge",
+  "year": 2001,
+  "developer": "Crawfish Interactive Ltd.",
+  "releases": [
+    {
+      "id": "RVR-0009087",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "LEGO Island 2 - The Brickster's Revenge (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)",
+          "hash": "2a1efef6d25431529b0d2f5063f63a17",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Island 2 - The Brickster's Revenge (USA) (En,Fr,Es)",
+          "hash": "1d0ea47375fca723c0f86a5178e545f3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

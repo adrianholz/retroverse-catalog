@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0005645",
+  "title": "Total Football",
+  "year": 1995,
+  "developer": "Domark",
+  "releases": [
+    {
+      "id": "RVR-0005687",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Total Football (Europe) (En,Fr,De) (Proto)",
+          "hash": "03a7a4d885e4c9034ce3f6cc75102bf1",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024974",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Total Football (Europe)",
+          "hash": "6bbf7668e1290550942d514ad473d743",
+          "serial": "T-88156-50",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

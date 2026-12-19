@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0030677",
+  "title": "King's Field II",
+  "releases": [
+    {
+      "id": "RVR-0031341",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "King's Field II (Japan)",
+          "serial": "SLPS-00069",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King's Field II (Japan) (PlayStation the Best)",
+          "serial": "SLPS-91003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King's Field II (Japan) (PlayStation the Best) (Rev 1)",
+          "serial": "SLPS-03579, SLPS-91003, SLPS-91423",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King's Field II (USA)",
+          "serial": "SLUS-00255",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

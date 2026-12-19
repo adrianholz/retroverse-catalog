@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034543",
+  "title": "Bob the Builder - Festival of Fun",
+  "releases": [
+    {
+      "id": "RVR-0035207",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Bob the Builder - Festival of Fun (Europe) (En,Fr,De)",
+          "serial": "SLES-54981",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bob the Builder - Festival of Fun (Europe) (En,Nl,No,Da,Fi)",
+          "serial": "SLES-54982",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bob the Builder - Festival of Fun (Portugal) (En,Pt,No,Da,Fi)",
+          "serial": "SLES-55166",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

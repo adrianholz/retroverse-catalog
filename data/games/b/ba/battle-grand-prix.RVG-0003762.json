@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003762",
+  "title": "Battle Grand Prix",
+  "year": 1993,
+  "developer": "Naxat Soft",
+  "releases": [
+    {
+      "id": "RVR-0003778",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Battle Grand Prix (Japan) (En)",
+          "hash": "45ce349bd342d6131cd6ccd36ba996b9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battle Grand Prix (USA)",
+          "hash": "28eab2c90f15f362f3840bc62e21abcf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

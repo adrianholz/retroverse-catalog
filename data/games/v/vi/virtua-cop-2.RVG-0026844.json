@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0026844",
+  "title": "Virtua Cop 2",
+  "releases": [
+    {
+      "id": "RVR-0027508",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Virtua Cop 2 (Europe)",
+          "serial": "0081052-50B, MK81043-50, SOE-000-DEMO4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Cop 2 (Japan) (En,Ja) (3M)",
+          "serial": "GS-9097, GS-9154",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Cop 2 (Japan) (En,Ja) (Rev B) (23M)",
+          "serial": "GS-9097",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Cop 2 (USA)",
+          "serial": "81043, 81052",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

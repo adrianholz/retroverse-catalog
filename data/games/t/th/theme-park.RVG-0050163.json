@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0050163",
+  "title": "Theme Park",
+  "year": 1995,
+  "developer": "Bullfrog Productions",
+  "releases": [
+    {
+      "id": "RVR-0050953",
+      "system": "jaguar",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Theme Park (World)",
+          "hash": "0d5f81f48dffa2b511460a9852aa3b4a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Theme Park (World)",
+          "hash": "b132c2b4e230874788421f8606286ebe",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

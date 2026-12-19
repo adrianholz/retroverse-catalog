@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028274",
+  "title": "Ballerburg",
+  "releases": [
+    {
+      "id": "RVR-0028938",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Ballerburg (Europe)",
+          "serial": "SLES-04017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ballerburg (Germany)",
+          "serial": "SLES-04018",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

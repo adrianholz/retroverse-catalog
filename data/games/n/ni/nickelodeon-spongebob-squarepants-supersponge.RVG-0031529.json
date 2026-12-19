@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031529",
+  "title": "Nickelodeon SpongeBob SquarePants - SuperSponge",
+  "releases": [
+    {
+      "id": "RVR-0032193",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Nickelodeon SpongeBob SquarePants - SuperSponge (Europe)",
+          "serial": "SLES-03704",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon SpongeBob SquarePants - SuperSponge (USA)",
+          "serial": "SLUS-01352, SLUS-01352GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

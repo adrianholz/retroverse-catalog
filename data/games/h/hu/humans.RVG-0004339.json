@@ -1,0 +1,57 @@
+{
+  "id": "RVG-0004339",
+  "title": "The Humans",
+  "year": 1992,
+  "developer": "Imagitec Design",
+  "releases": [
+    {
+      "id": "RVR-0004367",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Humans, The (Europe)",
+          "hash": "00aa4464eaa6289c61999646549ece48",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Humans, The (Germany)",
+          "hash": "242bdfa398b3008b362914d09773b0eb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Humans, The (World) (Evercade)",
+          "hash": "c496e69a0d0c0f12e015e0483ce8b3c6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Humans, The (World) (QUByte Classics)",
+          "hash": "ef2d9f9570d91876750266840cbb9e16",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007369",
+      "system": "gb",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Humans, The (Europe) (En,Fr,De,Es,It)",
+          "hash": "a818623c008517f677c1c1eb17962e8d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Humans, The (USA)",
+          "hash": "4a1ecc8ccc706ed5fdce2fdab2aaf03e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Humans, The (USA) (QUByte Classics)",
+          "hash": "a349929d5f66d6b7f637a4c8070fff18",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0046775",
+  "title": "FIFA 13",
+  "releases": [
+    {
+      "id": "RVR-0047439",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "FIFA 13 (Brazil) (En,Pt)",
+          "serial": "EA-2456",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 13 (Europe) (En,De,It,Hu)",
+          "serial": "EA-2456",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 13 (Europe) (En,Es,Sv,No,Da)",
+          "serial": "EA-2456",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 13 (Europe) (En,Fr,Nl)",
+          "serial": "EA-2456",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 13 (Russia) (Pl,Ru,Cs)",
+          "serial": "EA-2456",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

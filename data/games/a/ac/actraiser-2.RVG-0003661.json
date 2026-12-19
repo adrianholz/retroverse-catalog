@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003661",
+  "title": "ActRaiser 2",
+  "year": 1993,
+  "developer": "Quintet",
+  "releases": [
+    {
+      "id": "RVR-0003672",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "ActRaiser 2 (USA)",
+          "hash": "32cfe65f6dd6e4b58839729a3b1dbd60",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Actraiser 2 (Europe) (En,Fr,De)",
+          "hash": "177c67125038a6b0af1d5b47c9865e7e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

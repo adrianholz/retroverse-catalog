@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0001209",
+  "title": "Pro Sport Hockey",
+  "year": 1993,
+  "developer": "Jaleco",
+  "releases": [
+    {
+      "id": "RVR-0001209",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Pro Sport Hockey (USA)",
+          "hash": "27fa888402933d69e418bae268a9ff68",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0005007",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Pro Sport Hockey (USA)",
+          "hash": "1bbc6d1c1e162603f9c99e1e4a846a7d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

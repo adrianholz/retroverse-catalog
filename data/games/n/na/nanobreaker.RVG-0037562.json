@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0037562",
+  "title": "Nanobreaker",
+  "releases": [
+    {
+      "id": "RVR-0038226",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Nanobreaker (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52964",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nanobreaker (Japan)",
+          "serial": "SLPM-65809",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nanobreaker (Korea) (En,Ja)",
+          "serial": "SLKA-25263",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nanobreaker (USA)",
+          "serial": "SLUS-21010",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

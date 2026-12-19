@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011158",
+  "title": "Knights' Kingdom",
+  "year": 2004,
+  "developer": "Razorback Developments",
+  "releases": [
+    {
+      "id": "RVR-0011395",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Knights' Kingdom (Europe) (En,De)",
+          "hash": "8eabc44961b0e153f9e3da94ca011847",
+          "serial": "BKNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Knights' Kingdom (USA)",
+          "hash": "5ad0ed7f2bbda3dab28d29b59f01cade",
+          "serial": "BKNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

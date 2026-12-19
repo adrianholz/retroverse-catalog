@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012254",
+  "title": "Zoids Saga II",
+  "year": 2003,
+  "developer": "Amedio",
+  "releases": [
+    {
+      "id": "RVR-0012504",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Zoids Saga II (Japan)",
+          "hash": "f7bdd0eb9cd94d4c3bf924654998c514",
+          "serial": "AZ2J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zoids Saga II (Japan) (Rev 1) (Proto)",
+          "hash": "14bc45c78e1d2325654c0cdac25873bb",
+          "serial": "AZ2J",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

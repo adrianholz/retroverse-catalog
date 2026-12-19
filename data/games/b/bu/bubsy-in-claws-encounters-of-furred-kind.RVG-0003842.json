@@ -1,0 +1,57 @@
+{
+  "id": "RVG-0003842",
+  "title": "Bubsy in - Claws Encounters of the Furred Kind",
+  "year": 1993,
+  "developer": "Accolade",
+  "releases": [
+    {
+      "id": "RVR-0003860",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Bubsy in - Claws Encounters of the Furred Kind (Europe)",
+          "hash": "aec52943f56f072e3816e3764920583c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubsy in - Claws Encounters of the Furred Kind (Germany) (En)",
+          "hash": "fd412f4c8aa847c61a8f0304f97881b6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubsy in - Claws Encounters of the Furred Kind (USA)",
+          "hash": "6ac508bddbabc699f181d7858ccfcf0f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubsy in - Claws Encounters of the Furred Kind (World) (Steam)",
+          "hash": "8cba8604cf93352dbf518592f67204c1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubsy in - Claws Encounters of the Furred Kind (World) (The Purrfect Collection)",
+          "hash": "da9e1ba86705de2a09dbed9c69e0bced",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024001",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Bubsy in - Claws Encounters of the Furred Kind (USA, Europe)",
+          "hash": "a603f331d2d8700543a67c60342e38f7",
+          "serial": "T-119026-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubsy in - Claws Encounters of the Furred Kind (World) (The Purrfect Collection)",
+          "hash": "eadd7ba6a8e3afad2b7da85d52a44970",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

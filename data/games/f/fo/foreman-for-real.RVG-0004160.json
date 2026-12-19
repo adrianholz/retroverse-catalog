@@ -1,0 +1,70 @@
+{
+  "id": "RVG-0004160",
+  "title": "Foreman for Real",
+  "year": 1995,
+  "developer": "Software Creations",
+  "releases": [
+    {
+      "id": "RVR-0004184",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Foreman for Real (Europe)",
+          "hash": "b92066b5a3bf1504836aac5ffa3421f2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Foreman for Real (Japan) (En)",
+          "hash": "6d6c629ad9e2bdb3c89e0587438beda8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Foreman for Real (USA)",
+          "hash": "15f2659730163920bcf6290fd7ca6128",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007229",
+      "system": "gb",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Foreman for Real (Japan) (En)",
+          "hash": "e273c01531adf757ce6b3bc6d17afec2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Foreman for Real (USA, Europe)",
+          "hash": "f6c52e1dc73cffcbcbd9958008f6db06",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023461",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Foreman for Real (Japan, USA) (En)",
+          "hash": "50d9e83b34b960d296f59cf08f8170c6",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024235",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Foreman for Real (World)",
+          "hash": "1b46f4a6d0a467e0a506f8ad79244601",
+          "serial": "T-81506-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0050143",
+  "title": "I-War",
+  "year": 1995,
+  "developer": "Imagitec Design",
+  "releases": [
+    {
+      "id": "RVR-0050932",
+      "system": "jaguar",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "I-War (USA, Europe)",
+          "hash": "5a66b96ede209f251b00e0e06723826c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "I-War (USA, Europe)",
+          "hash": "a5d13bdbce3097f07121f444c430559b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

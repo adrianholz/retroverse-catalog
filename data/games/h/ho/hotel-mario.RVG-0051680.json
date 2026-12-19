@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0051680",
+  "title": "Hotel Mario",
+  "releases": [
+    {
+      "id": "RVR-0052482",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Hotel Mario (Europe)",
+          "serial": "810-0090, 810-0093, 818-0035",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hotel Mario (France)",
+          "serial": "812-0131",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hotel Mario (USA)",
+          "serial": "310-690-260-2, 310690260-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

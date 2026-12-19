@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0028730",
+  "title": "Command & Conquer",
+  "releases": [
+    {
+      "id": "RVR-0029394",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Command & Conquer (Europe) (Disc 1) (GDI)",
+          "serial": "SLES-00530",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Command & Conquer (Europe) (Disc 2) (NOD)",
+          "serial": "SLES-10530",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Command & Conquer (France) (Disc 1) (GDI)",
+          "serial": "SLES-00531",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Command & Conquer (France) (Disc 2) (NOD)",
+          "serial": "SLES-10531",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Command & Conquer (USA) (Disc 1) (GDI)",
+          "serial": "SLUS-00379",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Command & Conquer (USA) (Disc 2) (NOD)",
+          "serial": "SLUS-00410",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

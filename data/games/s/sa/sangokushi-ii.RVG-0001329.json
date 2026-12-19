@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0001329",
+  "title": "Sangokushi II",
+  "year": 1990,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0001329",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Sangokushi II (Japan)",
+          "hash": "93367fe3136033f1076bc55441beeada",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sangokushi II (Japan) (Rev 1)",
+          "hash": "d5899e1d18712f4c0ed11abfa2bdae67",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024750",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Sangokushi II (Japan)",
+          "hash": "aa5fbde7b9bc958fb3fe4837e741d612",
+          "serial": "T-76023-10",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020680",
+  "title": "Endless Ocean",
+  "releases": [
+    {
+      "id": "RVR-0020931",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Endless Ocean (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "RVL-RFBP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Endless Ocean (USA) (En,Fr,Es)",
+          "serial": "RVL-RFBE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0051503",
+  "title": "Cartoon Jukebox",
+  "releases": [
+    {
+      "id": "RVR-0052305",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Cartoon Jukebox (Europe) (Alt)",
+          "serial": "310690001-2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cartoon Jukebox (France)",
+          "serial": "812-0006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cartoon Jukebox (Germany)",
+          "serial": "813-0025",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cartoon Jukebox (Italy)",
+          "serial": "815-0004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cartoon Jukebox (Netherlands)",
+          "serial": "814-0005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cartoon Jukebox (Spain)",
+          "serial": "816-0010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cartoon Jukebox (USA, Europe)",
+          "serial": "310-690-059-2, 310690001-2, 699-001-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

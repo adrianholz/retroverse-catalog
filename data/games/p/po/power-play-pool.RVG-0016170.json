@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016170",
+  "title": "Power Play Pool",
+  "releases": [
+    {
+      "id": "RVR-0016420",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Power Play Pool (Europe) (En,Fr,De,Es,It)",
+          "serial": "AOWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Play Pool (USA)",
+          "serial": "AOWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0000657",
+  "title": "Hatris",
+  "year": 1992,
+  "developer": "Bullet Proof Software",
+  "releases": [
+    {
+      "id": "RVR-0000657",
+      "system": "nes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Hatris (Japan) (En)",
+          "hash": "62eb886dc16e79f2b98c2b27a8bcc58b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hatris (USA)",
+          "hash": "0943e486b57d46ae00e7bb7ab67b1988",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007336",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Hatris (Japan, USA) (En)",
+          "hash": "b9d3d91d8389cc510aa8fe9063228644",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

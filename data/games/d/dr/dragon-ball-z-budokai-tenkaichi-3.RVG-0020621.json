@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020621",
+  "title": "Dragon Ball Z - Budokai Tenkaichi 3",
+  "releases": [
+    {
+      "id": "RVR-0020872",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Dragon Ball Z - Budokai Tenkaichi 3 (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RDSP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Z - Budokai Tenkaichi 3 (USA)",
+          "serial": "RVL-RDSE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Z - Budokai Tenkaichi 3 (USA) (Rev 1)",
+          "serial": "RVL-RDSE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041093",
+  "title": "Front Mission Evolved",
+  "releases": [
+    {
+      "id": "RVR-0041757",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Front Mission Evolved (Asia) (En,Fr,De,Es,It)",
+          "serial": "BCAS-20137, BCKS-10128",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Front Mission Evolved (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00788",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Front Mission Evolved (Japan, Asia)",
+          "serial": "BCAS-20123, BLJM-60206",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Front Mission Evolved (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30395",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

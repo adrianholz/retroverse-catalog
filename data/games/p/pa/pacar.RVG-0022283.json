@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022283",
+  "title": "Pacar",
+  "year": 1983,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022536",
+      "system": "sg1000",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Pacar (Japan) (Alt)",
+          "hash": "c672bc2409443cc5bca35abd041d11e0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pacar (Japan, Europe, Australia, New Zealand) (En)",
+          "hash": "8f46800e6fc7d5a40716045f6d739932",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

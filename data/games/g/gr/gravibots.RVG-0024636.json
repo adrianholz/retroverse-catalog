@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024636",
+  "title": "Gravibots",
+  "releases": [
+    {
+      "id": "RVR-0025284",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Gravibots (World) (Aftermarket) (Unl)",
+          "hash": "14b60c4b9ee6db2d04be4d1ed2ab278f",
+          "serial": "00000007-RS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gravibots (World) (dmaSafe) (Aftermarket) (Unl)",
+          "hash": "776ed9ac798e0f381b0096daf2ffefda",
+          "serial": "00000007-RS",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

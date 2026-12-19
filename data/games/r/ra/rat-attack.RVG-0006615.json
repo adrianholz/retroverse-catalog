@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006615",
+  "title": "Rat Attack",
+  "year": 2000,
+  "developer": "Pure Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0006661",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Rat Attack (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "bc66239c12ae8696926e50c2b6ed9c49",
+          "serial": "NRTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rat Attack! (USA)",
+          "hash": "f661889fdf65ddcd212e9fb53b2c8f50",
+          "serial": "NRTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

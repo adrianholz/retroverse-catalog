@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0046605",
+  "title": "Disney-Pixar Brave",
+  "releases": [
+    {
+      "id": "RVR-0047269",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Disney-Pixar Brave (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BV-2071",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Brave (Russia) (Pl,Ru)",
+          "serial": "BV-2071",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Brave (Scandinavia) (En,Sv,No,Da)",
+          "serial": "BV-2071",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Brave (USA, Australia) (En,Fr,Es)",
+          "serial": "BV-2071",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020419",
+  "title": "Cloudy with a Chance of Meatballs",
+  "releases": [
+    {
+      "id": "RVR-0020670",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Cloudy with a Chance of Meatballs (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-ROYX-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cloudy with a Chance of Meatballs (UK)",
+          "serial": "RVL-ROYP-UKV-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cloudy with a Chance of Meatballs (USA) (En,Fr,Es)",
+          "serial": "RVL-ROYE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

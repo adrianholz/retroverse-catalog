@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034511",
+  "title": "Biohazard 4",
+  "releases": [
+    {
+      "id": "RVR-0035175",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Biohazard 4 (Japan)",
+          "serial": "SLPM-66213, SLPM-74229, SLPM-74262, SLPM-74288",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Biohazard 4 (Korea)",
+          "serial": "SCKA-20089, SLKA-25410",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

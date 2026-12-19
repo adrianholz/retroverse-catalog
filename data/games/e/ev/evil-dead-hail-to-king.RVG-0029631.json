@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0029631",
+  "title": "Evil Dead - Hail to the King",
+  "releases": [
+    {
+      "id": "RVR-0030295",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Evil Dead - Hail to the King (Europe) (Disc 1)",
+          "serial": "SLES-03428",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Evil Dead - Hail to the King (Europe) (Disc 2)",
+          "serial": "SLES-13428",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Evil Dead - Hail to the King (USA) (Disc 1)",
+          "serial": "SLUS-01072",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Evil Dead - Hail to the King (USA) (Disc 2)",
+          "serial": "SLUS-01326",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

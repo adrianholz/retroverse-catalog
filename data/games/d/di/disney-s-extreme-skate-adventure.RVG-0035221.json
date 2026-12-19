@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035221",
+  "title": "Disney's Extreme Skate Adventure",
+  "releases": [
+    {
+      "id": "RVR-0035885",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Disney's Extreme Skate Adventure (Europe)",
+          "serial": "SLES-51720",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's Extreme Skate Adventure (Europe) (Fr,De,Es,It)",
+          "serial": "SLES-51721",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's Extreme Skate Adventure (USA)",
+          "serial": "SLUS-20607",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

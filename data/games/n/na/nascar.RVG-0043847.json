@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0043847",
+  "title": "NASCAR",
+  "releases": [
+    {
+      "id": "RVR-0044511",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "NASCAR (Europe)",
+          "serial": "ULES-00457",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NASCAR (USA)",
+          "serial": "ULUS-10122",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

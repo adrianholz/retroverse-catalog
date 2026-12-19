@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0023718",
+  "title": "F-15 Strike Eagle II",
+  "year": 1993,
+  "developer": "MicroProse",
+  "releases": [
+    {
+      "id": "RVR-0024195",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "F-15 Strike Eagle II (Europe)",
+          "hash": "50cb0da45ed2232c11713bac513687be",
+          "serial": "T-104036-04",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-15 Strike Eagle II (USA)",
+          "hash": "c6eeffdfed136ef2d76cd3b5e503c4f1",
+          "serial": "T-104036-03",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-15 Strike Eagle II (USA) (Sample)",
+          "hash": "1cdf545ab88c06d2d7e4613e898274a5",
+          "serial": "T-104036-03",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

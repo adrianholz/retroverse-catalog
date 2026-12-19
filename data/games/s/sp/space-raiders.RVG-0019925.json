@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019925",
+  "title": "Space Raiders",
+  "releases": [
+    {
+      "id": "RVR-0020176",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Space Raiders (Japan)",
+          "serial": "DL-DOL-GIJJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Raiders (Korea)",
+          "serial": "DL-DOL-GIJK-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Raiders (USA)",
+          "serial": "DL-DOL-GIJE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0017361",
+  "title": "Ultimate Spider-Man",
+  "releases": [
+    {
+      "id": "RVR-0017612",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Ultimate Spider-Man (Europe)",
+          "serial": "AUSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Spider-Man (France)",
+          "serial": "AUSF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Spider-Man (Germany)",
+          "serial": "AUSD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Spider-Man (Italy)",
+          "serial": "AUSI",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Spider-Man (Japan)",
+          "serial": "AU2J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Spider-Man (Spain)",
+          "serial": "AUSS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Spider-Man (USA)",
+          "serial": "AUSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

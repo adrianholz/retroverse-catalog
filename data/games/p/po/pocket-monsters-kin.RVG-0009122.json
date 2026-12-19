@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009122",
+  "title": "Pocket Monsters Kin",
+  "year": 1999,
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0009337",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Pocket Monsters Kin (Japan) (Rev 1) (SGB Enhanced) (GB Compatible)",
+          "hash": "79aece8a042e4fa57aba9455c4d21a97",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Monsters Kin (Japan) (SGB Enhanced) (GB Compatible)",
+          "hash": "85be569fe89f58c40f60480313314c67",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

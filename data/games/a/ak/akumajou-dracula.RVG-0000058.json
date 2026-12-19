@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0000058",
+  "title": "Akumajou Dracula",
+  "releases": [
+    {
+      "id": "RVR-0000058",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Akumajou Dracula (Japan) (En)",
+          "hash": "6ac46a50c86f9ce8c2597f21f68fe972",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Akumajou Dracula (World) (Castlevania Anniversary Collection)",
+          "hash": "ade7dce2eaa98efa90f25a0713ea2a55",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

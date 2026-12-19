@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0045087",
+  "title": "Disney-Pixar Finding Nemo",
+  "releases": [
+    {
+      "id": "RVR-0045751",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Disney-Pixar Finding Nemo (Europe)",
+          "serial": "TQ-030",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Finding Nemo (Europe) (Fr,De,Es,It)",
+          "serial": "TQ-030",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Finding Nemo (Scandinavia) (Sv,No,Da,Fi)",
+          "serial": "TQ-030",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Finding Nemo (USA)",
+          "serial": "TQ-030",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

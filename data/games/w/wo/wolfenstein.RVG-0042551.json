@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042551",
+  "title": "Wolfenstein",
+  "releases": [
+    {
+      "id": "RVR-0043215",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Wolfenstein (Europe) (En,Fr,Es,It)",
+          "serial": "BLES-00564",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wolfenstein (Germany)",
+          "serial": "BLES-00566",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wolfenstein (Russia)",
+          "serial": "BLES-00661",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wolfenstein (USA) (En,Fr)",
+          "serial": "BLUS-30298",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

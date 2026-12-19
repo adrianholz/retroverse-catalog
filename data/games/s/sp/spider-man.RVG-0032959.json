@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0032959",
+  "title": "Spider-Man",
+  "releases": [
+    {
+      "id": "RVR-0033623",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Spider-Man (Europe)",
+          "serial": "SLES-02886",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (France)",
+          "serial": "SLES-02887/P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (Germany)",
+          "serial": "SLES-02888",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (Italy)",
+          "serial": "SLES-02889/P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (Japan)",
+          "serial": "SLPM-86739, SLPM-87163",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (Spain)",
+          "serial": "SLES-02890/P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (USA)",
+          "serial": "SLUS-00875, SLUS-00875GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

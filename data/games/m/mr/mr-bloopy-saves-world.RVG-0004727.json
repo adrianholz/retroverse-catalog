@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0004727",
+  "title": "Mr. Bloopy Saves the World",
+  "year": 2014,
+  "developer": "Copmedia",
+  "releases": [
+    {
+      "id": "RVR-0004757",
+      "system": "snes",
+      "year": 2014,
+      "versions": [
+        {
+          "name": "Mr. Bloopy Saves the World (USA) (Proto 1) (Level 11-G)",
+          "hash": "3472fde51129422e6a7841132ad853a6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Bloopy Saves the World (USA) (Proto 1) (Levels 000)",
+          "hash": "f483a550f4c31e055afa1eebfee7ed6b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Bloopy Saves the World (USA) (Proto 1) (Levels-B)",
+          "hash": "ef71d4ab5e99a2932eec4dcdd029fcae",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Bloopy Saves the World (USA) (Proto 2)",
+          "hash": "f763c4c066cafc151d9f65f8470de488",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

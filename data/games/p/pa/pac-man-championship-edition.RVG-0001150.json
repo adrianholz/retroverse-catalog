@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001150",
+  "title": "Pac-Man - Championship Edition",
+  "releases": [
+    {
+      "id": "RVR-0001150",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Pac-Man - Championship Edition (Japan) (En) (Namcot Collection)",
+          "hash": "3ce1e6feec9c95e81e57e0b3d2a4619d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man - Championship Edition (USA, Europe) (Namco Museum Archives Vol 1)",
+          "hash": "ee8bc8baed5b9c5299e84e80e6490de6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0008727",
+  "title": "Granduel - Shinki Dungeon no Hihou",
+  "year": 1999,
+  "developer": "Studio VeX",
+  "releases": [
+    {
+      "id": "RVR-0008932",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Granduel - Shinki Dungeon no Hihou (Japan)",
+          "hash": "e69da049d745b89fd28c79fe20a2b861",
+          "serial": "ADVJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Granduel - Shinki Dungeon no Hihou (Japan) (Sample)",
+          "hash": "c23c356a1ed788942e7d0b2cdac2fd36",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

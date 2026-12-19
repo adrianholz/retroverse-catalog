@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006728",
+  "title": "Vigilante 8 - 2nd Offense",
+  "year": 2000,
+  "developer": "Luxoflux",
+  "releases": [
+    {
+      "id": "RVR-0006775",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Vigilante 8 - 2nd Offense (Europe)",
+          "hash": "47661ef1964524b6319b759913f08b62",
+          "serial": "NVGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vigilante 8 - 2nd Offense (USA)",
+          "hash": "60cdf7445fad2aba05c958f46691501b",
+          "serial": "NVGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

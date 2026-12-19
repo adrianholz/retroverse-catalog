@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0024221",
+  "title": "Sonic 3",
+  "year": 1994,
+  "developer": "Sega Technical Institute",
+  "releases": [
+    {
+      "id": "RVR-0024816",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Sonic 3 (Europe)",
+          "hash": "ab74fc7f42ce9b4a8f760d12cae69a2a",
+          "serial": "MK-1079-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039847",
+  "title": "TimeSplitters",
+  "releases": [
+    {
+      "id": "RVR-0040511",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "TimeSplitters (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50078",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TimeSplitters (USA) (v1.10)",
+          "serial": "SLUS-20090",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TimeSplitters (USA) (v2.00)",
+          "serial": "SLUS-20090",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

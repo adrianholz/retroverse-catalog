@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034907",
+  "title": "Crash Tag Team Racing",
+  "releases": [
+    {
+      "id": "RVR-0035571",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Crash Tag Team Racing (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-53439",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash Tag Team Racing (USA)",
+          "serial": "SLUS-21191, SLUS-21191P3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

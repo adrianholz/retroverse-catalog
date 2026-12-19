@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0000453",
+  "title": "Exerion",
+  "year": 1985,
+  "developer": "Jaleco",
+  "releases": [
+    {
+      "id": "RVR-0000453",
+      "system": "nes",
+      "year": 1985,
+      "versions": [
+        {
+          "name": "Exerion (Japan) (En)",
+          "hash": "011bfcf2aa3685cbba2cee44d46695d1",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0022516",
+      "system": "sg1000",
+      "versions": [
+        {
+          "name": "Exerion (Japan, Europe, Australia, New Zealand) (En)",
+          "hash": "7f0ae039dd072d825ebfd2d3bf02a2a0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

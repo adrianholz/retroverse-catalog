@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006402",
+  "title": "G.A.S.P!! Fighters' NEXTream",
+  "year": 1998,
+  "developer": "Konami Computer Entertainment Osaka",
+  "releases": [
+    {
+      "id": "RVR-0006448",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "G.A.S.P!! Fighters' NEXTream (Europe)",
+          "hash": "316c59dae45c20250a0419a937e7d65b",
+          "serial": "NGAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "G.A.S.P!! Fighters' NEXTream (Japan)",
+          "hash": "6c73558de5a1eee6597d7264f9a11b0c",
+          "serial": "NGAJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

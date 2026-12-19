@@ -1,0 +1,49 @@
+{
+  "id": "RVG-0043261",
+  "title": "Gran Turismo",
+  "year": 2009,
+  "releases": [
+    {
+      "id": "RVR-0043925",
+      "system": "psp",
+      "year": 2009,
+      "versions": [
+        {
+          "name": "Gran Turismo (Asia, Korea) (En,Zh,Ko)",
+          "serial": "UCAS-40265, UCKS-45127",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gran Turismo (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (v1.01)",
+          "serial": "UCES-01245",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gran Turismo (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Ru) (v2.00)",
+          "serial": "UCES-01245",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gran Turismo (Japan) (En,Ja) (v1.01)",
+          "serial": "UCJS-10100",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gran Turismo (Japan) (En,Ja) (v2.00)",
+          "serial": "UCJS-10100, UCJS-18055",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gran Turismo (USA) (En,Fr,Es) (v1.00)",
+          "serial": "UCUS-98632",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gran Turismo (USA) (En,Fr,Es) (v2.00)",
+          "serial": "UCUS-90691, UCUS-98632",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

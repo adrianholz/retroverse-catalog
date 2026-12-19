@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0039742",
+  "title": "Tekken 5",
+  "releases": [
+    {
+      "id": "RVR-0040406",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tekken 5 (Asia)",
+          "serial": "SCAJ-20126",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken 5 (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SCES-53202",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken 5 (Japan, Asia)",
+          "serial": "SCAJ-20125, SLPS-25510, SLPS-73223",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken 5 (Korea)",
+          "serial": "SCKA-20049, SCKA-20081",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken 5 (USA)",
+          "serial": "SLUS-21059, SLUS-21059GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010477",
+  "title": "Bubble Bobble - Old & New",
+  "year": 2004,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0010705",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Bubble Bobble - Old & New (Europe) (En,Fr,De,Es,It)",
+          "hash": "2d9d80520480dbc4872b774a80f02f07",
+          "serial": "AONP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubble Bobble - Old & New (Japan)",
+          "hash": "7ab9b3d99be1723ecedde1ed8d0f359b",
+          "serial": "A2BJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubble Bobble - Old & New (USA)",
+          "hash": "ebe1fc2780d93c4cf42f1fe5815a84bf",
+          "serial": "AONE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

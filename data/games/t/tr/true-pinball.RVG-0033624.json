@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033624",
+  "title": "True Pinball",
+  "releases": [
+    {
+      "id": "RVR-0034288",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "True Pinball (Europe)",
+          "serial": "SLES-00052, SLES-000522",
+          "source": "libretro-database"
+        },
+        {
+          "name": "True Pinball (USA)",
+          "serial": "SLUS-00337",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

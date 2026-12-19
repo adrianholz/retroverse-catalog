@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035204",
+  "title": "Disney Pirates of the Caribbean - At World's End",
+  "releases": [
+    {
+      "id": "RVR-0035868",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Disney Pirates of the Caribbean - At World's End (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-54179",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Pirates of the Caribbean - At World's End (Japan)",
+          "serial": "SLPM-66800",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Pirates of the Caribbean - At World's End (USA)",
+          "serial": "SLUS-21545, SLUS-21545F",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

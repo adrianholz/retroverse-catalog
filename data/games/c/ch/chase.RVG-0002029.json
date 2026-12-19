@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0002029",
+  "title": "Chase",
+  "releases": [
+    {
+      "id": "RVR-0002029",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Chase (World) (Aftermarket) (Unl)",
+          "hash": "cb263242a5ef0351a895d73523db9db5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chase (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "ee1901633572dac4a5414ed699dca8f8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chase (World) (v1.2) (Aftermarket) (Unl)",
+          "hash": "3b4e6e9907514b8d7cbe28af1c13ce88",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

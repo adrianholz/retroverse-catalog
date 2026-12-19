@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0047518",
+  "title": "Prince of Persia",
+  "releases": [
+    {
+      "id": "RVR-0048182",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Prince of Persia (Japan) (En,Ja)",
+          "serial": "US-2060",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia (Korea) (En,Ko)",
+          "serial": "US-2060",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia (Russia) (Pl,Ru)",
+          "serial": "US-2060",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia (USA, Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "US-2060",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

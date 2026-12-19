@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038332",
+  "title": "Project Eden",
+  "releases": [
+    {
+      "id": "RVR-0038996",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Project Eden (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50553",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Project Eden (USA)",
+          "serial": "SLUS-20164",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

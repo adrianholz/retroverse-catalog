@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049905",
+  "title": "Daemon's Gate",
+  "developer": "Imagitec Design",
+  "releases": [
+    {
+      "id": "RVR-0050687",
+      "system": "lynx",
+      "versions": [
+        {
+          "name": "Daemon's Gate (USA) (Proto 1)",
+          "hash": "f8b4debd68eb0d7c578242fa74e1c593",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Daemon's Gate (USA) (Proto 2)",
+          "hash": "f1c12b0c2284e7f7abe948aa97b34ae1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

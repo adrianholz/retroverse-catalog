@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008472",
+  "title": "Blue's Clues - Blue's Alphabet Book",
+  "year": 2001,
+  "developer": "Vicarious Vision",
+  "releases": [
+    {
+      "id": "RVR-0008667",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Blue's Clues - Blue's Alphabet Book (USA)",
+          "hash": "6af9bb4957485a0f5cebc9b44e805392",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blue's Clues - Blue's Alphabet Book (USA) (Rev 1) (Proto)",
+          "hash": "e3846151ea7d911c9b0b76de2fe5239a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035148",
+  "title": "Destruction Derby Arenas",
+  "releases": [
+    {
+      "id": "RVR-0035812",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Destruction Derby Arenas (Australia) (En,Fr,De,Es,It,Pt)",
+          "serial": "SCES-51979-ANZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Destruction Derby Arenas (Europe) (En,Fr,De,Es,It,Pt)",
+          "serial": "SCES-50781",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Destruction Derby Arenas (USA)",
+          "serial": "SLUS-20855",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

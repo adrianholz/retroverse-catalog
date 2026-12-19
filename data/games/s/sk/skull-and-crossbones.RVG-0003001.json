@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003001",
+  "title": "Skull & Crossbones",
+  "releases": [
+    {
+      "id": "RVR-0003001",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Skull & Crossbones (Korea) (En) (Unl)",
+          "hash": "ae3b6cb2110ccb433f3a3ed716a00622",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skull & Crossbones (USA) (Unl)",
+          "hash": "0a18e169ec9008028b3b1e514c166eb6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

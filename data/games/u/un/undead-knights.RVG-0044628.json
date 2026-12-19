@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044628",
+  "title": "Undead Knights",
+  "releases": [
+    {
+      "id": "RVR-0045292",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Undead Knights (Europe)",
+          "serial": "ULES-01390",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Undead Knights (Japan)",
+          "serial": "ULJM-05530, ULJM-06155",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Undead Knights (USA)",
+          "serial": "ULUS-10453",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

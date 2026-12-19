@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027911",
+  "title": "Virtua Fighter 4 - Final Tuned",
+  "releases": [
+    {
+      "id": "RVR-0028575",
+      "system": "naomi2",
+      "versions": [
+        {
+          "name": "Virtua Fighter 4 - Final Tuned (Japan) (Rev D)",
+          "serial": "GDS-0036D",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter 4 - Final Tuned (Japan) (Rev F)",
+          "serial": "GDS-0036F",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter 4 - Final Tuned (World) (Rev A)",
+          "serial": "GDS-0036A",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

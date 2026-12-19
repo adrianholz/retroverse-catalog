@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011275",
+  "title": "Majesco's Sports Pack",
+  "year": 2005,
+  "developer": "Skyworks Technologies",
+  "releases": [
+    {
+      "id": "RVR-0011514",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Majesco's Sports Pack (Europe)",
+          "hash": "8cad01d7436766cda2734af52189c056",
+          "serial": "B3NP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Majesco's Sports Pack (USA)",
+          "hash": "eedd67a815e798e19159237a4d151d1a",
+          "serial": "B3NE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

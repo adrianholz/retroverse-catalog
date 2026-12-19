@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0021703",
+  "title": "Rock Band",
+  "releases": [
+    {
+      "id": "RVR-0021954",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Rock Band (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RKXP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rock Band (USA)",
+          "serial": "RVL-RKXE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

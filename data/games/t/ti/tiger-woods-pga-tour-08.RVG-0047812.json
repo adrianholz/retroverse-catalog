@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047812",
+  "title": "Tiger Woods PGA Tour 08",
+  "releases": [
+    {
+      "id": "RVR-0048476",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 08 (Europe)",
+          "serial": "EA-2081",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 08 (France)",
+          "serial": "EA-2081",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 08 (USA)",
+          "serial": "EA-2081",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

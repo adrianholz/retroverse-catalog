@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035350",
+  "title": "Dragon Rage",
+  "releases": [
+    {
+      "id": "RVR-0036014",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Dragon Rage (Europe)",
+          "serial": "SLES-50630",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Rage (Europe) (Es,It)",
+          "serial": "SLES-50632",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Rage (Europe) (Fr,De)",
+          "serial": "SLES-50631",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Rage (USA)",
+          "serial": "SLUS-20195",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

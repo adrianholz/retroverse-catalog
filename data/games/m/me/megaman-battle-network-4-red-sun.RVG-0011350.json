@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011350",
+  "title": "Megaman - Battle Network 4 - Red Sun",
+  "developer": "Capcom Production Studio 2",
+  "releases": [
+    {
+      "id": "RVR-0011589",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Megaman - Battle Network 4 - Red Sun (Europe)",
+          "hash": "ac9b62069b180da5ddf1646d4e142d59",
+          "serial": "B4WP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Megaman - Battle Network 4 - Red Sun (Europe) (Virtual Console)",
+          "hash": "5137fdf04021dc7817cb1be34b590adf",
+          "serial": "B4WP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

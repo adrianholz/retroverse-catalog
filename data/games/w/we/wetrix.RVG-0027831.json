@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027831",
+  "title": "Wetrix+",
+  "releases": [
+    {
+      "id": "RVR-0028495",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Wetrix+ (Europe) (En,Fr,De)",
+          "serial": "T-40504D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wetrix+ (USA)",
+          "serial": "T-8111N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

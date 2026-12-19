@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006626",
+  "title": "Roadsters",
+  "year": 1999,
+  "developer": "Titus Interactive",
+  "releases": [
+    {
+      "id": "RVR-0006672",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Roadsters (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "41f67b5c8bb8daeffd989123846fc063",
+          "serial": "NRRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Roadsters (USA) (En,Fr,Es)",
+          "hash": "d3644b398c090528e0ed9eb3c140366e",
+          "serial": "NRRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

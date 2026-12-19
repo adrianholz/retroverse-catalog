@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010620",
+  "title": "Davis Cup",
+  "year": 2002,
+  "developer": "Hokus Pokus",
+  "releases": [
+    {
+      "id": "RVR-0010849",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Davis Cup (Europe) (En,Fr,De,Es,It)",
+          "hash": "a7050cb081978c01421677d386933512",
+          "serial": "AD6P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Davis Cup (USA) (En,Fr,De,Es,It)",
+          "hash": "c66c7460875f2d6a42bd441dd8ed1f56",
+          "serial": "AD6E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

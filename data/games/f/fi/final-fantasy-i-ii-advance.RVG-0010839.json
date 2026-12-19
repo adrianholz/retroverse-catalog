@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010839",
+  "title": "Final Fantasy I, II Advance",
+  "year": 2004,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0011072",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Final Fantasy I, II Advance (Japan) (Rev 1)",
+          "hash": "3b3db67a969c970421af875adacb5efa",
+          "serial": "BFFJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy I, II Advance (Japan) (Rev 1) (Virtual Console)",
+          "hash": "6eb4a3639f10155ad9a09bbaf46144d5",
+          "serial": "BFFJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002123",
+  "title": "Cybercoaster",
+  "releases": [
+    {
+      "id": "RVR-0002123",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Cybercoaster (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "a37641862d459ee4d2a1fbd446c40cae",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cybercoaster (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "1e05ce6ac7068266597ea902d9f8c0cb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

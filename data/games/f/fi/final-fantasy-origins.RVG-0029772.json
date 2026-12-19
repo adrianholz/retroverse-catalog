@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029772",
+  "title": "Final Fantasy Origins",
+  "releases": [
+    {
+      "id": "RVR-0030436",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Final Fantasy Origins (USA)",
+          "serial": "SLUS-01541",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy Origins (USA, Canada) (Rev 1)",
+          "serial": "SLUS-01541, SLUS-01541F, SLUS-01541GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

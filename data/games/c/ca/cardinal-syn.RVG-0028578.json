@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0028578",
+  "title": "Cardinal Syn",
+  "releases": [
+    {
+      "id": "RVR-0029242",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Cardinal Syn (Europe)",
+          "serial": "SCES-01043",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cardinal Syn (France)",
+          "serial": "SCES-01077",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cardinal Syn (Italy)",
+          "serial": "SCES-01205",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cardinal Syn (Spain)",
+          "serial": "SCES-01206",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cardinal Syn (USA)",
+          "serial": "SCUS-94156",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

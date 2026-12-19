@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0015911",
+  "title": "The Penguins of Madagascar",
+  "releases": [
+    {
+      "id": "RVR-0016161",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Penguins of Madagascar, The (Europe) (De,Nl) (NDSi Enhanced)",
+          "serial": "VPEX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Penguins of Madagascar, The (Europe) (En,Fr) (NDSi Enhanced)",
+          "serial": "VPEV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Penguins of Madagascar, The (Europe) (Es,It) (NDSi Enhanced)",
+          "serial": "VPEY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Penguins of Madagascar, The (USA) (En,Fr) (NDSi Enhanced)",
+          "serial": "VPEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

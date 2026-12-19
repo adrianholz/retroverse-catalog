@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0005940",
+  "title": "Super C",
+  "releases": [
+    {
+      "id": "RVR-0005986",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Super C (World) (REV-A) (NES Conversion) (Aftermarket) (Unl)",
+          "hash": "d2114c527ccc2348889e4c03fff699e3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super C (World) (REV-B) (NES Conversion) (Aftermarket) (Unl)",
+          "hash": "9e6850a68a7f4cf0838f49e17835a608",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

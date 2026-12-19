@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0000357",
+  "title": "Digital Devil Story - Megami Tensei",
+  "year": 1987,
+  "releases": [
+    {
+      "id": "RVR-0000357",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Digital Devil Story - Megami Tensei (Japan)",
+          "hash": "d99bdc0b1e6d146d593e933f74bbe4d3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Digital Devil Story - Megami Tensei (Japan) (Rev 1)",
+          "hash": "be9256963ed75d703039635259daf450",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Digital Devil Story - Megami Tensei (Japan) (Rev 1) (Namcot Collection)",
+          "hash": "b1f7fae37607481cc423b7e5df55447a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

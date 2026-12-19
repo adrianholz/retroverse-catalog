@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0052394",
+  "title": "Pitstop",
+  "developer": "Epyx",
+  "releases": [
+    {
+      "id": "RVR-0053231",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Pitstop (USA)",
+          "hash": "3b5cf3a345abbb2b23c68181953f4710",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pitstop (USA, Europe) (v1.1)",
+          "hash": "871bc6498639031d782f84775cb3745c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

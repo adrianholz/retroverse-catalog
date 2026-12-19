@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0052495",
+  "title": "Magic Carousel",
+  "year": 1983,
+  "developer": "Realtime Associates",
+  "releases": [
+    {
+      "id": "RVR-0053370",
+      "system": "intellivision",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Magic Carousel (USA) (Intellivision Lives!)",
+          "hash": "e2c4b1522c6b185cb266f499b8b7ed2f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magic Carousel (USA) (Proto)",
+          "hash": "b97437149ef2073fb10fd098c5101172",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

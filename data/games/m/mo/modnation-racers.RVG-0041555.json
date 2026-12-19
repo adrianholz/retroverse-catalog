@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041555",
+  "title": "ModNation Racers",
+  "releases": [
+    {
+      "id": "RVR-0042219",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "ModNation Racers (Asia) (En,Zh,Ko)",
+          "serial": "BCAS-20105",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ModNation Racers (Europe)",
+          "serial": "BCES-00764",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ModNation Racers (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-00701",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ModNation Racers (USA) (En,Fr,Es)",
+          "serial": "BCUS-98167",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

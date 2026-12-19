@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044799",
+  "title": "007 - From Russia with Love",
+  "releases": [
+    {
+      "id": "RVR-0045463",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "007 - From Russia with Love (Asia)",
+          "serial": "EA-121",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - From Russia with Love (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "serial": "EA-121",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - From Russia with Love (USA)",
+          "serial": "EA-121",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

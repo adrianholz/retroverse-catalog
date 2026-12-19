@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0016213",
+  "title": "Princess on Ice",
+  "releases": [
+    {
+      "id": "RVR-0016463",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Princess on Ice (Europe) (En,Fr,De,Es,It)",
+          "serial": "YUIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Princess on Ice (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "YUIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Princess on Ice (Japan)",
+          "serial": "C2LJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Princess on Ice (USA) (En,Fr,Es)",
+          "serial": "YUIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

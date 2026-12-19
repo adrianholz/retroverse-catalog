@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033533",
+  "title": "Tomb Raider Chronicles",
+  "releases": [
+    {
+      "id": "RVR-0034197",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tomb Raider Chronicles (Europe)",
+          "serial": "SLES-03331",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider Chronicles (Spain)",
+          "serial": "SLES-03336",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider Chronicles (USA)",
+          "serial": "SLUS-01311",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider Chronicles (USA) (Rev 1)",
+          "serial": "SLUS-01311",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

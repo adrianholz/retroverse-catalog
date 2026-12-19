@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0022244",
+  "title": "C So!",
+  "year": 1985,
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0022495",
+      "system": "sg1000",
+      "year": 1985,
+      "versions": [
+        {
+          "name": "C_So! (Japan)",
+          "hash": "d87daad7de33105d703b613052ccc2dd",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023055",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "C_So! (Korea) (En) (Unl)",
+          "hash": "dd0b6a4f11018ff3d2e6a2b9d9888576",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

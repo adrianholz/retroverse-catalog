@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036766",
+  "title": "The King of Fighters Collection - The Orochi Saga",
+  "releases": [
+    {
+      "id": "RVR-0037430",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "King of Fighters Collection, The - The Orochi Saga (Europe)",
+          "serial": "SLES-55373",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Fighters Collection, The - The Orochi Saga (Korea)",
+          "serial": "SLKA-25458",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Fighters Collection, The - The Orochi Saga (USA)",
+          "serial": "SLUS-21554",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

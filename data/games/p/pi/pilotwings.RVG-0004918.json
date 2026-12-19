@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004918",
+  "title": "Pilotwings",
+  "year": 1990,
+  "developer": "Nintendo EAD",
+  "releases": [
+    {
+      "id": "RVR-0004951",
+      "system": "snes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Pilotwings (Europe)",
+          "hash": "b1e59f8246f1ab07670e5f1015189b3a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pilotwings (Japan)",
+          "hash": "55b2db1758dcfb0582ccafe6b0a763ec",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pilotwings (USA)",
+          "hash": "8dcb216beed58c798b25df55f62218d0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

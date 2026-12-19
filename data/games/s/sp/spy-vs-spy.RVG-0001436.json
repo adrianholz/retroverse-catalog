@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001436",
+  "title": "Spy vs Spy",
+  "year": 1986,
+  "developer": "First Star Software",
+  "releases": [
+    {
+      "id": "RVR-0001436",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Spy vs Spy (Europe)",
+          "hash": "ca873cb4addab1aaeecfc77a73ceb21b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spy vs Spy (Japan)",
+          "hash": "e14481d175ffaebb244245260a7ed3ea",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spy vs Spy (USA)",
+          "hash": "5fe496319e7ed35875df71152f9c2593",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

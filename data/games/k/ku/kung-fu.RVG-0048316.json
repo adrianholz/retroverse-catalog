@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048316",
+  "title": "The Kung Fu",
+  "year": 1987,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0048992",
+      "system": "pcengine",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Kung Fu, The (Japan)",
+          "hash": "b6f712b2ab6726a80a0e328f58d9e1b2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kung Fu, The (Japan) (Wii Virtual Console)",
+          "hash": "4d72d145a429663cf859c4d4aabbcf5c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019832",
+  "title": "Puyo Pop Fever",
+  "releases": [
+    {
+      "id": "RVR-0020083",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Puyo Pop Fever (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GPUP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puyo Pop Fever (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "DL-DOL-GPUE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

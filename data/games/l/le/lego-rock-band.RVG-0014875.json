@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0014875",
+  "title": "LEGO Rock Band",
+  "releases": [
+    {
+      "id": "RVR-0015125",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "LEGO Rock Band (Europe) (En,Fr,De,Es,It,Da)",
+          "serial": "BLRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Rock Band (USA) (En,Fr,De,Es,It,Da)",
+          "serial": "BLRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

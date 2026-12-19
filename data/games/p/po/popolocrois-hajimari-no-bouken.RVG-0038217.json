@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038217",
+  "title": "PoPoLoCrois - Hajimari no Bouken",
+  "releases": [
+    {
+      "id": "RVR-0038881",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "PoPoLoCrois - Hajimari no Bouken (Japan)",
+          "serial": "SCPS-15028, SCPS-19207, SCPS-19307",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PoPoLoCrois - Hajimari no Bouken (Japan) (Premium Box)",
+          "serial": "SCPS-15006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PoPoLoCrois - Hajimari no Bouken (Japan, Asia) (Shokai Seisanban)",
+          "serial": "SCPS-15027, SCPS-55028",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

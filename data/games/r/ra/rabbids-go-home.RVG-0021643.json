@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0021643",
+  "title": "Rabbids Go Home",
+  "releases": [
+    {
+      "id": "RVR-0021894",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Rabbids Go Home (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)",
+          "serial": "RVL-RGWX-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rabbids Go Home (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da) (Rev 1)",
+          "serial": "RVL-RGWX-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rabbids Go Home (Japan)",
+          "serial": "RVL-RGWJ-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rabbids Go Home (UK)",
+          "serial": "RVL-RGWP-UKV-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rabbids Go Home (USA) (En,Fr,Es)",
+          "serial": "RVL-RGWE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

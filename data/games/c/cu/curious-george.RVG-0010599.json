@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010599",
+  "title": "Curious George",
+  "year": 2006,
+  "developer": "Torus Games",
+  "releases": [
+    {
+      "id": "RVR-0010828",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Curious George (Europe) (En,Fr,De,Es,It,Sv,Da)",
+          "hash": "1f49d24ac42d1697a55a45a145b1dd39",
+          "serial": "B3JP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Curious George (USA)",
+          "hash": "b70a1cfd17b2194ad99b2abf558aadf2",
+          "serial": "B3JE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022527",
+  "title": "Marble Madness",
+  "developer": "Tengen",
+  "releases": [
+    {
+      "id": "RVR-0022789",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Marble Madness (Europe)",
+          "hash": "97832999dd6d2ba467b5625006b018a0",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023554",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Marble Madness (USA, Europe)",
+          "hash": "b83f36fd113a8f75f1a29652acb641fc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0009454",
+  "title": "Tyrannosaurus Tex",
+  "developer": "Slitherine Software",
+  "releases": [
+    {
+      "id": "RVR-0009675",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Tyrannosaurus Tex (USA) (Proto)",
+          "hash": "4b355f96ea75826ad0e48055482badea",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tyrannosaurus Tex (World) (Piko Interactive)",
+          "hash": "d794a2c5f75d6b2362aebe684935c694",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

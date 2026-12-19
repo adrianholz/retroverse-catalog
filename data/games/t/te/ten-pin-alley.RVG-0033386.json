@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033386",
+  "title": "Ten Pin Alley",
+  "releases": [
+    {
+      "id": "RVR-0034050",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Ten Pin Alley (Europe)",
+          "serial": "SLES-00534",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ten Pin Alley (USA)",
+          "serial": "SLUS-00377, SLUS-00377GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

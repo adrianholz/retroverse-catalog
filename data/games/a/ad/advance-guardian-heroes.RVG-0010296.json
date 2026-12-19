@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010296",
+  "title": "Advance Guardian Heroes",
+  "year": 2004,
+  "developer": "Treasure",
+  "releases": [
+    {
+      "id": "RVR-0010518",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Advance Guardian Heroes (Europe) (En,Fr)",
+          "hash": "411574e9119177482dc07449962a904a",
+          "serial": "BGCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Advance Guardian Heroes (Japan)",
+          "hash": "53cf5670a528ef46d6d240e6c6c0c9e2",
+          "serial": "BAGJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Advance Guardian Heroes (USA)",
+          "hash": "a26c440065d89f56275644ffa34140ef",
+          "serial": "BGCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

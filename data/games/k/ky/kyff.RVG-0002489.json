@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002489",
+  "title": "KYFF",
+  "releases": [
+    {
+      "id": "RVR-0002489",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "KYFF (World) (Robert L Bryant) (Aftermarket) (Unl)",
+          "hash": "c10452621287b0b52de461c623e65e1a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "KYFF (World) (Sly Dog Studios) (Aftermarket) (Unl)",
+          "hash": "71712c001e25c9620028cb4bcabbab3d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

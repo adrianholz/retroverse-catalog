@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012051",
+  "title": "Tomato Adventure",
+  "year": 2002,
+  "developer": "AlphaDream",
+  "releases": [
+    {
+      "id": "RVR-0012301",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Tomato Adventure (Japan)",
+          "hash": "1d6c744dedc3741923850e47f9745418",
+          "serial": "AGLJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomato Adventure (Japan) (Virtual Console)",
+          "hash": "2ad022deb3d3575d98bcf639fb177683",
+          "serial": "AGLJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

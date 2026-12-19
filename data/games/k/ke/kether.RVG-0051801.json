@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0051801",
+  "title": "Kether",
+  "releases": [
+    {
+      "id": "RVR-0052603",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Kether (Europe) (En,Fr)",
+          "serial": "810-0128, 815-0100",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kether (Europe) (En,Fr) (Rev 1)",
+          "serial": "810-0128",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kether (Germany) (En,De)",
+          "serial": "813-0100",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kether (Netherlands) (En,Nl)",
+          "serial": "814-0100",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kether (USA) (En,Fr)",
+          "serial": "310690275-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006409",
+  "title": "Gex 3 - Deep Cover Gecko",
+  "year": 1999,
+  "developer": "Gratuitous Games",
+  "releases": [
+    {
+      "id": "RVR-0006455",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Gex 3 - Deep Cover Gecko (Europe) (En,Es,It)",
+          "hash": "9f0492a34d7a2d7c4e9f29dc1848a04a",
+          "serial": "NX3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gex 3 - Deep Cover Gecko (Europe) (Fr,De)",
+          "hash": "43b9a7a5ccb6ea3f4860f9f80d73669d",
+          "serial": "NX3X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gex 3 - Deep Cover Gecko (USA)",
+          "hash": "6770ddec84eb21a5e0d0f55dfd52a01a",
+          "serial": "NX3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

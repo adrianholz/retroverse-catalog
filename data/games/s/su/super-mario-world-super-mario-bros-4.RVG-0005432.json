@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005432",
+  "title": "Super Mario World - Super Mario Bros. 4",
+  "year": 1990,
+  "developer": "Nintendo EAD",
+  "releases": [
+    {
+      "id": "RVR-0005471",
+      "system": "snes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Super Mario World - Super Mario Bros. 4 (Japan)",
+          "hash": "4e4f8f4cfdaabffdde20c8053202d4f0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario World - Super Mario Bros. 4 (Japan) (Classic Mini, Switch Online)",
+          "hash": "0a5c7f7ef18af0f3fa633a4adea463a2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

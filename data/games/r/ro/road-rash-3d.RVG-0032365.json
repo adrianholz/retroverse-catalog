@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0032365",
+  "title": "Road Rash 3D",
+  "releases": [
+    {
+      "id": "RVR-0033029",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Road Rash 3D (Europe)",
+          "serial": "SLES-00910",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Road Rash 3D (France)",
+          "serial": "SLES-01157",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Road Rash 3D (Germany)",
+          "serial": "SLES-01158",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Road Rash 3D (USA)",
+          "serial": "SLUS-00524",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

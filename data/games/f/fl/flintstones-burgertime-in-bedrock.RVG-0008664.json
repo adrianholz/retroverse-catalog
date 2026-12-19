@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008664",
+  "title": "The Flintstones - Burgertime in Bedrock",
+  "year": 2000,
+  "developer": "Conspiracy Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0008867",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Flintstones, The - Burgertime in Bedrock (Europe) (En,Fr,De,Es,It)",
+          "hash": "99825e86250ab53b5ea8ac702930919d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flintstones, The - Burgertime in Bedrock (USA)",
+          "hash": "50e6d9d88450932743161b7512838ccc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

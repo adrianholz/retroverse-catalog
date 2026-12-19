@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041146",
+  "title": "Grand Theft Auto IV & Episodes from Liberty City",
+  "releases": [
+    {
+      "id": "RVR-0041810",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Grand Theft Auto IV & Episodes from Liberty City (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01128",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto IV & Episodes from Liberty City (Japan)",
+          "serial": "BLJM-60346",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto IV & Episodes from Liberty City (USA, Asia) (En,Fr,De,Es,It)",
+          "serial": "BLAS-50284, BLUS-30682, BLUS-30682GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0022217",
+  "title": "Yu-Gi-Oh! 5D's - Wheelie Breakers",
+  "releases": [
+    {
+      "id": "RVR-0022468",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Yu-Gi-Oh! 5D's - Wheelie Breakers (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RYOP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yu-Gi-Oh! 5D's - Wheelie Breakers (Japan)",
+          "serial": "RVL-RYOJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yu-Gi-Oh! 5D's - Wheelie Breakers (USA)",
+          "serial": "RVL-RYOE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

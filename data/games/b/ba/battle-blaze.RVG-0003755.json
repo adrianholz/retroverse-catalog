@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003755",
+  "title": "Battle Blaze",
+  "year": 1992,
+  "developer": "Aircom",
+  "releases": [
+    {
+      "id": "RVR-0003771",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Battle Blaze (Japan) (En)",
+          "hash": "48f9fade9361d8188ab27cae6d14309f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battle Blaze (USA)",
+          "hash": "afcbfae9eadc31880b3216ac1519c7af",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

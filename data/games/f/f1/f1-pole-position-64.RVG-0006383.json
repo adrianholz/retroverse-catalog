@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006383",
+  "title": "F1 Pole Position 64",
+  "year": 1997,
+  "developer": "Human Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0006429",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "F1 Pole Position 64 (Europe) (En,Fr,De)",
+          "hash": "a6bd93ea576cdf8569f68171452f7e8a",
+          "serial": "NHGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 Pole Position 64 (USA) (En,Fr,De)",
+          "hash": "049db657f4223d949f56e9dc5b6a9180",
+          "serial": "NHGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

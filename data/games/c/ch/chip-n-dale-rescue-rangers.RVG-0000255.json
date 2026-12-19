@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0000255",
+  "title": "Chip 'n Dale - Rescue Rangers",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0000255",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Chip 'n Dale - Rescue Rangers (Europe)",
+          "hash": "e0691f54f78684fd36a2102830379611",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chip 'n Dale - Rescue Rangers (USA)",
+          "hash": "f0ed8c6d65164f761908bc892c01c65a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chip 'n Dale - Rescue Rangers (World) (The Disney Afternoon Collection)",
+          "hash": "b54598fcaf36221c4543922df5cb5213",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

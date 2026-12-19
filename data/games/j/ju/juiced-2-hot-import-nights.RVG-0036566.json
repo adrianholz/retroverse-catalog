@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036566",
+  "title": "Juiced 2 - Hot Import Nights",
+  "releases": [
+    {
+      "id": "RVR-0037230",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Juiced 2 - Hot Import Nights (Europe) (Pl,Cs)",
+          "serial": "SLES-55078",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Juiced 2 - Hot Import Nights (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-54834",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Juiced 2 - Hot Import Nights (USA, Canada)",
+          "serial": "SLUS-21593",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

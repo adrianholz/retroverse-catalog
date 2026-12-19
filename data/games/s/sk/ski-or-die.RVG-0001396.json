@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001396",
+  "title": "Ski or Die",
+  "year": 1988,
+  "developer": "Electronic Arts",
+  "releases": [
+    {
+      "id": "RVR-0001396",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Ski or Die (Europe)",
+          "hash": "735893f274c026003c9de4e6d57bc0d5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ski or Die (USA)",
+          "hash": "baf62f8e6eaae46212a14501877f3cad",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

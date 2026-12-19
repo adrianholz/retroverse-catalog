@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040103",
+  "title": "WRC II Extreme",
+  "releases": [
+    {
+      "id": "RVR-0040767",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "WRC II Extreme (Europe, Australia) (En,Fr,De,Es,It,Pt,Fi)",
+          "serial": "SCES-50934",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WRC II Extreme (Japan)",
+          "serial": "SLPM-65284, SLPM-65573",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

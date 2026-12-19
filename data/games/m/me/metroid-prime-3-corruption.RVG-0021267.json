@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021267",
+  "title": "Metroid Prime 3 - Corruption",
+  "releases": [
+    {
+      "id": "RVR-0021518",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Metroid Prime 3 - Corruption (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RM3P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid Prime 3 - Corruption (Japan)",
+          "serial": "RVL-RM3J-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid Prime 3 - Corruption (USA)",
+          "serial": "RVL-RM3E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

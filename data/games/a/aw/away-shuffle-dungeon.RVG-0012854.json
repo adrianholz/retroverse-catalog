@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012854",
+  "title": "Away - Shuffle Dungeon",
+  "releases": [
+    {
+      "id": "RVR-0013104",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Away - Shuffle Dungeon (Europe) (En,Fr,De,Es,It)",
+          "serial": "YAWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Away - Shuffle Dungeon (Japan)",
+          "serial": "YAWJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Away - Shuffle Dungeon (USA)",
+          "serial": "YAWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

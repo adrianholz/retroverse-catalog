@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0003665",
+  "title": "The Addams Family - Pugsley's Scavenger Hunt",
+  "year": 1992,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0003677",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Addams Family, The - Pugsley's Scavenger Hunt (Europe)",
+          "hash": "7a48ec4a72e15dc7851677531490fa2c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Addams Family, The - Pugsley's Scavenger Hunt (USA)",
+          "hash": "2dc248f730b474e24452eba7971dfbd9",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0006903",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Addams Family, The - Pugsley's Scavenger Hunt (USA, Europe)",
+          "hash": "57726c28dc09949029a154f63b891dd0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

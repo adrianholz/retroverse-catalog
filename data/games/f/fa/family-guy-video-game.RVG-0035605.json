@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035605",
+  "title": "Family Guy - Video Game!",
+  "releases": [
+    {
+      "id": "RVR-0036269",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Family Guy - Video Game! (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-54126",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Family Guy - Video Game! (Europe, Australia)",
+          "serial": "SLES-54394",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Family Guy - Video Game! (USA)",
+          "serial": "SLUS-21560",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

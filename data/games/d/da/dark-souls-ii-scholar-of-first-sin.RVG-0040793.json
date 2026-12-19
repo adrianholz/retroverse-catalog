@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040793",
+  "title": "Dark Souls II - Scholar of the First Sin",
+  "releases": [
+    {
+      "id": "RVR-0041457",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dark Souls II - Scholar of the First Sin (Europe) (En,Fr,De,Es,It,Pl,Ru)",
+          "serial": "BLES-02135",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Souls II - Scholar of the First Sin (Japan)",
+          "serial": "BLJM-61260",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Souls II - Scholar of the First Sin (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31528",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010272",
+  "title": "2-in-1 Fun Pack - Shrek 2 + Madagascar - Operation Penguin",
+  "year": 2006,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0010494",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "2-in-1 Fun Pack - Shrek 2 + Madagascar - Operation Penguin (Europe)",
+          "hash": "665cd847efecf2a893ee74a9c42c26eb",
+          "serial": "BXHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "2-in-1 Fun Pack - Shrek 2 + Madagascar - Operation Penguin (USA)",
+          "hash": "00866e17ce947975d30efe48ad99628b",
+          "serial": "BXHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

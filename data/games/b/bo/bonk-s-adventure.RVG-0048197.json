@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048197",
+  "title": "Bonk's Adventure",
+  "year": 1990,
+  "developer": "Atlus",
+  "releases": [
+    {
+      "id": "RVR-0048864",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Bonk's Adventure (USA)",
+          "hash": "3aa21326050c489ea867de05dd6cb7e5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bonk's Adventure (USA, Europe) (Wii U Virtual Console)",
+          "hash": "cc7721fcd414095c810edf8d95c85c52",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

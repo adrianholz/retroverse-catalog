@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016659",
+  "title": "Sid Meier's Civilization Revolution",
+  "releases": [
+    {
+      "id": "RVR-0016909",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Sid Meier's Civilization Revolution (Europe) (En,Fr,De,Es,It)",
+          "serial": "YS6P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sid Meier's Civilization Revolution (Japan)",
+          "serial": "YS6J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sid Meier's Civilization Revolution (USA) (En,Fr,De,Es,It)",
+          "serial": "YS6E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

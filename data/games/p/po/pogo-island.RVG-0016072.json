@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016072",
+  "title": "Pogo Island",
+  "releases": [
+    {
+      "id": "RVR-0016322",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Pogo Island (Europe)",
+          "serial": "AO3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pogo Island (USA)",
+          "serial": "AO3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

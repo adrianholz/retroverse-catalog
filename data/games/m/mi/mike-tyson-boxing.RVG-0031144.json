@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031144",
+  "title": "Mike Tyson Boxing",
+  "releases": [
+    {
+      "id": "RVR-0031808",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Mike Tyson Boxing (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-02839",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mike Tyson Boxing (USA) (En,Fr,Es)",
+          "serial": "SLUS-01162",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

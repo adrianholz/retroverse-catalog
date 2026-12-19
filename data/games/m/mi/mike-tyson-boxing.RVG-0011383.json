@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011383",
+  "title": "Mike Tyson Boxing",
+  "year": 2002,
+  "developer": "Virtucraft",
+  "releases": [
+    {
+      "id": "RVR-0011622",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Mike Tyson Boxing (Europe) (En,Fr,De,Es,It)",
+          "hash": "67c69e7391f3a801e3f4f434206dd261",
+          "serial": "AM9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mike Tyson Boxing (USA) (En,Fr,De,Es,It)",
+          "hash": "26138b868def156d361525dc69c2899e",
+          "serial": "AM6E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

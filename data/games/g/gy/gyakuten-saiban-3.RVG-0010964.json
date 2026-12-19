@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010964",
+  "title": "Gyakuten Saiban 3",
+  "year": 2004,
+  "developer": "Capcom Production Studio 4",
+  "releases": [
+    {
+      "id": "RVR-0011198",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Gyakuten Saiban 3 (Japan)",
+          "hash": "3bb63215dc9dc1ed394c9a4e2cd632dd",
+          "serial": "A3JJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gyakuten Saiban 3 (Japan) (Virtual Console)",
+          "hash": "03108469c51b6370782af9d436a67ca2",
+          "serial": "A3JJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

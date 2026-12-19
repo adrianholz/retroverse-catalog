@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0043751",
+  "title": "Mercury Meltdown",
+  "releases": [
+    {
+      "id": "RVR-0044415",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Mercury Meltdown (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00466",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mercury Meltdown (USA) (En,Fr,Es)",
+          "serial": "ULUS-10133",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039885",
+  "title": "Tony Hawk's American Wasteland",
+  "releases": [
+    {
+      "id": "RVR-0040549",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tony Hawk's American Wasteland (Europe)",
+          "serial": "SLES-53534",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's American Wasteland (Europe) (Fr,De,Es,It)",
+          "serial": "SLES-53535",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's American Wasteland (USA)",
+          "serial": "SLUS-21208",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's American Wasteland (USA) (Collector's Edition)",
+          "serial": "SLUS-21208GH, SLUS-21295",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

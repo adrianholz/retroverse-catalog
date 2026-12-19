@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0017536",
+  "title": "Worms - Open Warfare 2",
+  "year": 2007,
+  "developer": "Team17",
+  "releases": [
+    {
+      "id": "RVR-0017787",
+      "system": "nds",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "Worms - Open Warfare 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "AW2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms - Open Warfare 2 (USA) (En,Fr)",
+          "serial": "AW2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

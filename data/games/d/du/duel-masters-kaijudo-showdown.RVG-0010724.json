@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010724",
+  "title": "Duel Masters - Kaijudo Showdown",
+  "year": 2004,
+  "developer": "Mistic Software",
+  "releases": [
+    {
+      "id": "RVR-0010955",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Duel Masters - Kaijudo Showdown (Europe) (En,Fr,De,Es,It)",
+          "hash": "8d51b71a3ae3d1646c368725abd0b1ed",
+          "serial": "BD6P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Duel Masters - Kaijudo Showdown (USA)",
+          "hash": "02f23bf2f90126574bc0de0752bed485",
+          "serial": "BD6E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

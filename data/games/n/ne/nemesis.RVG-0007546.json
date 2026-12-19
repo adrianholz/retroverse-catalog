@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0007546",
+  "title": "Nemesis",
+  "year": 1987,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0007685",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Nemesis (Europe)",
+          "hash": "4d4eae6560062b9a12d9770653f1a53f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nemesis (Japan) (En)",
+          "hash": "f5d9206e1a5f8b42485e4dd431a5a2d4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nemesis (USA)",
+          "hash": "1eb7ff636e532321a18885eea660604a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023204",
+      "system": "mastersystem",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Nemesis (Korea) (En) (Unl)",
+          "hash": "1f9b5ae214384c15e43e1d8eee00c31f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

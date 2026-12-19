@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0000548",
+  "title": "Free Fall",
+  "releases": [
+    {
+      "id": "RVR-0000548",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Free Fall (USA) (Proto 1)",
+          "hash": "bb804e3849dc1405aced30d2ed31793c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Free Fall (USA) (Proto 2)",
+          "hash": "42af72cf4e4c213b3eb2a3e92e990aea",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

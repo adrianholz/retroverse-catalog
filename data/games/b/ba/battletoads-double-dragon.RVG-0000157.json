@@ -1,0 +1,82 @@
+{
+  "id": "RVG-0000157",
+  "title": "Battletoads-Double Dragon",
+  "year": 1993,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0000157",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Battletoads-Double Dragon (Europe)",
+          "hash": "9d82467a5c2a3138451f6dfe67f6848c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battletoads-Double Dragon (USA)",
+          "hash": "728a4c80306dd3debb8ba90868376255",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battletoads-Double Dragon (USA, Europe) (Retro-Bit)",
+          "hash": "ed57aa79930de29f16fce2fb463e4cb5",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0003792",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Battletoads-Double Dragon (Europe)",
+          "hash": "e4327313c7ad91cf435b96bcea2d19d4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battletoads-Double Dragon (USA)",
+          "hash": "3c433a8aa73986e1361423303e92785b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battletoads-Double Dragon (USA, Europe) (Retro-Bit)",
+          "hash": "f827ffbda26a32617a32136d090050ce",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0006992",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Battletoads-Double Dragon (Europe)",
+          "hash": "ec8dfc2600756d4ff306eedcd03defd2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battletoads-Double Dragon (USA)",
+          "hash": "13ec0c660b5a963a07b39ecabf0e0ab5",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023958",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Battletoads-Double Dragon (USA)",
+          "hash": "78f3ea32bcb4f627e4f9bc9711e017b8",
+          "serial": "T-97066-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040447",
+  "title": "007 Legends",
+  "releases": [
+    {
+      "id": "RVR-0041111",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "007 Legends (Europe) (En,Fr,De)",
+          "serial": "BLES-01614",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 Legends (Russia)",
+          "serial": "BLES-01690/RUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 Legends (USA) (En,Fr)",
+          "serial": "BLUS-30983",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

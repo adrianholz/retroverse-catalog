@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023970",
+  "title": "Mickey Mania - The Timeless Adventures of Mickey Mouse",
+  "year": 1994,
+  "developer": "Traveller's Tales",
+  "releases": [
+    {
+      "id": "RVR-0024494",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Mickey Mania - The Timeless Adventures of Mickey Mouse (Japan)",
+          "hash": "b7f2cb46e00e6eeec726646565d850a7",
+          "serial": "G-4131-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mickey Mania - The Timeless Adventures of Mickey Mouse (USA)",
+          "hash": "965536e24760755413ae316d935710b1",
+          "serial": "T-93156-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

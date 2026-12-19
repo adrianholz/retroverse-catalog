@@ -1,0 +1,59 @@
+{
+  "id": "RVG-0049089",
+  "title": "Beamrider",
+  "year": 1983,
+  "developer": "Activision",
+  "releases": [
+    {
+      "id": "RVR-0049784",
+      "system": "atari2600",
+      "year": 1984,
+      "versions": [
+        {
+          "name": "Beamrider (Europe)",
+          "hash": "fec0c2e2ab0588ed20c750b58cf3baa3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beamrider (USA)",
+          "hash": "79ab4123a83dc11d468fb2108ea09e2e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050436",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Beamrider (USA)",
+          "hash": "1913310b1e44ad7f3b90aeb16790a850",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053142",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Beamrider (USA)",
+          "hash": "b3949ef4ab2b65224d5011c49b755d96",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053305",
+      "system": "intellivision",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Beamrider (USA, Europe)",
+          "hash": "0cf15a41cce922dbd7f0debfe0bff792",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013804",
+  "title": "Eragon",
+  "releases": [
+    {
+      "id": "RVR-0014054",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Eragon (Europe) (En,Fr,De,Es,It)",
+          "serial": "AEGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eragon (USA)",
+          "serial": "AEGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

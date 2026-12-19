@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021061",
+  "title": "Kawasaki Jet Ski",
+  "releases": [
+    {
+      "id": "RVR-0021312",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Kawasaki Jet Ski (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RJSX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kawasaki Jet Ski (UK)",
+          "serial": "RVL-RJSP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kawasaki Jet Ski (USA)",
+          "serial": "RVL-RJSE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

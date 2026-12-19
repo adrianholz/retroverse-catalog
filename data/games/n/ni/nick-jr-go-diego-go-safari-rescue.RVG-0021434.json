@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0021434",
+  "title": "Nick Jr. Go Diego Go! Safari Rescue",
+  "releases": [
+    {
+      "id": "RVR-0021685",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Nick Jr. Go Diego Go! Safari Rescue (Europe, Australia)",
+          "serial": "RVL-REQP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nick Jr. Go Diego Go! Safari Rescue (France) (En,Fr)",
+          "serial": "RVL-REQX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nick Jr. Go Diego Go! Safari Rescue (Netherlands) (En,Fr,Nl)",
+          "serial": "RVL-REQY-HOL",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nick Jr. Go Diego Go! Safari Rescue (USA)",
+          "serial": "RVL-REQE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

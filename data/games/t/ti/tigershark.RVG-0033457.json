@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033457",
+  "title": "Tigershark",
+  "releases": [
+    {
+      "id": "RVR-0034121",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tigershark (Europe)",
+          "serial": "SLES-00728",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tigershark (Japan)",
+          "serial": "SLPS-01017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tigershark (USA)",
+          "serial": "SLUS-00346",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

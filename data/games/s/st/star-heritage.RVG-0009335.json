@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0009335",
+  "title": "Star Heritage",
+  "releases": [
+    {
+      "id": "RVR-0009555",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Star Heritage (Europe) (Proto) (Password Version)",
+          "hash": "4983746a421eff341f842649fcd8be89",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Heritage (Europe) (Proto) (SRAM Version)",
+          "hash": "bbbe3c8987de434cffa7839676132e0d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

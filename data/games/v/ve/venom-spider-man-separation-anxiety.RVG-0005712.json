@@ -1,0 +1,53 @@
+{
+  "id": "RVG-0005712",
+  "title": "Venom - Spider-Man - Separation Anxiety",
+  "year": 1995,
+  "developer": "Software Creations",
+  "releases": [
+    {
+      "id": "RVR-0005755",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Venom - Spider-Man - Separation Anxiety (Europe)",
+          "hash": "61a3e67cdfadf27c0f1dcbcf7d50c1ab",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Venom - Spider-Man - Separation Anxiety (USA)",
+          "hash": "07f817a784c393b381db699a046fa4a9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Venom - Spider-Man - Separation Anxiety (USA) (Sample)",
+          "hash": "b8d7afb1a1aca8f0915a773de9ab253f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Venom - Spider-Man - Separation Anxiety (World) (Marvel MaXimum Collection)",
+          "hash": "ef390b5f9eb0c9ad3893a93cd4873f78",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025017",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Venom - Spider-Man - Separation Anxiety (USA, Europe)",
+          "hash": "41d79267b01e983c0956151de10d9646",
+          "serial": "T-81556-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Venom - Spider-Man - Separation Anxiety (World) (Marvel MaXimum Collection)",
+          "hash": "3e7bb422a490100e5ef44c75e5a4919c",
+          "serial": "T-81556-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

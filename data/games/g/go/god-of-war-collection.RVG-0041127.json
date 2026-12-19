@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041127",
+  "title": "God of War Collection",
+  "releases": [
+    {
+      "id": "RVR-0041791",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "God of War Collection (Europe) (En,Fr,De,Es,It,Ru)",
+          "serial": "BCES-00791, BCUS-98253",
+          "source": "libretro-database"
+        },
+        {
+          "name": "God of War Collection (Japan)",
+          "serial": "BLJM-60200",
+          "source": "libretro-database"
+        },
+        {
+          "name": "God of War Collection (UK)",
+          "serial": "BCES-00800",
+          "source": "libretro-database"
+        },
+        {
+          "name": "God of War Collection (USA, Asia) (v01.00)",
+          "serial": "BCAS-20102, BCKS-10093, BCUS-98229",
+          "source": "libretro-database"
+        },
+        {
+          "name": "God of War Collection (USA, Canada) (v02.00)",
+          "serial": "BCUS-98229",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

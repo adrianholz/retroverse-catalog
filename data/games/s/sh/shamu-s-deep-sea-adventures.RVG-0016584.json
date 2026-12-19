@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016584",
+  "title": "Shamu's Deep Sea Adventures",
+  "releases": [
+    {
+      "id": "RVR-0016834",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Shamu's Deep Sea Adventures (Europe)",
+          "serial": "ABAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shamu's Deep Sea Adventures (USA)",
+          "serial": "ABAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

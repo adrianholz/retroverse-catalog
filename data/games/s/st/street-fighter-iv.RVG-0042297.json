@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042297",
+  "title": "Street Fighter IV",
+  "releases": [
+    {
+      "id": "RVR-0042961",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Street Fighter IV (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "BLES-00481",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter IV (Japan)",
+          "serial": "BLJM-60130",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter IV (USA, Asia) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "BLAS-50162, BLKS-20110, BLUS-30265",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029380",
+  "title": "Echo Night",
+  "releases": [
+    {
+      "id": "RVR-0030044",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Echo Night (Japan)",
+          "serial": "SLPS-01518, SLPS-91143, SLPS-91403",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Echo Night (USA)",
+          "serial": "SLUS-00820",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

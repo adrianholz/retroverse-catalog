@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049099",
+  "title": "Black Jack",
+  "year": 1977,
+  "developer": "Sears",
+  "releases": [
+    {
+      "id": "RVR-0049794",
+      "system": "atari2600",
+      "year": 1977,
+      "versions": [
+        {
+          "name": "Black Jack (Europe)",
+          "hash": "ff3bd0c684f7144aeaa18758d8281a78",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Black Jack (USA)",
+          "hash": "0a981c03204ac2b278ba392674682560",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

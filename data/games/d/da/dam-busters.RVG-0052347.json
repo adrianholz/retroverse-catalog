@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0052347",
+  "title": "The Dam Busters",
+  "developer": "Sydney Development",
+  "releases": [
+    {
+      "id": "RVR-0053161",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Dam Busters, The (Canada)",
+          "hash": "dd01108c4b4a62d64b2da39424896b6a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dam Busters, The (USA)",
+          "hash": "d6e826d832e13c13073dfba3b26d899e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004120",
+  "title": "Fatal Fury Special",
+  "year": 1995,
+  "developer": "Monolith Corp.",
+  "releases": [
+    {
+      "id": "RVR-0004143",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Fatal Fury Special (Europe)",
+          "hash": "93ecf7902ddfda6fc66a8edb1f4a51c1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fatal Fury Special (USA)",
+          "hash": "5fcd3e9663ea54cf9dd7883625f18956",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

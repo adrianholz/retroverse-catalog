@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005602",
+  "title": "Tetris & Dr. Mario",
+  "year": 1994,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0005642",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Tetris & Dr. Mario (Europe)",
+          "hash": "bcc6f990c2befba0f8af1fe5db95b3ec",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris & Dr. Mario (USA)",
+          "hash": "73cf4163c3c2b3f8a38775a5d132c448",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010980",
+  "title": "Hamtaro - Rainbow Rescue",
+  "year": 2003,
+  "developer": "AlphaDream / Graphic Research",
+  "releases": [
+    {
+      "id": "RVR-0011214",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Hamtaro - Rainbow Rescue (Europe) (En,Fr,De,Es,It)",
+          "hash": "4a4a77b12b463a758a143642f96b1846",
+          "serial": "A84P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hamtaro - Rainbow Rescue (USA) (Proto) (2003-07-29)",
+          "hash": "ff65d0c1dfba11ee40adec6aaba89e06",
+          "serial": "A84E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

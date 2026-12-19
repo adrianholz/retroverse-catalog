@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005325",
+  "title": "Super Donkey",
+  "year": 1994,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0005364",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Super Donkey (Japan) (En) (Proto 1)",
+          "hash": "459a2ced874b250e660867bed6ad16b9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Donkey (Japan) (En) (Proto 2)",
+          "hash": "86735a7846fe06cd39df9c91f615427f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

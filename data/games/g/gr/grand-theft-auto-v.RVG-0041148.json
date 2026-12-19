@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041148",
+  "title": "Grand Theft Auto V",
+  "releases": [
+    {
+      "id": "RVR-0041812",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Grand Theft Auto V (Europe, Australia) (En,Fr,De,Es,It,Pt,Pl,Ru)",
+          "serial": "BLES-01807",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto V (Japan) (En,Ja) (v01.01)",
+          "serial": "BLJM-61019",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto V (Japan) (En,Ja) (v02.00)",
+          "serial": "BLJM-61019, BLJM-61182, BLJM-61304",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto V (USA, Asia) (En,Fr,Es,Pt,Zh,Ko)",
+          "serial": "BLAS-50639, BLUS-31156, BLUS-31156F, BLUS-41018",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

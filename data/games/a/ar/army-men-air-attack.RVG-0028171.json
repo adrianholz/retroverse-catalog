@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028171",
+  "title": "Army Men - Air Attack",
+  "releases": [
+    {
+      "id": "RVR-0028835",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Army Men - Air Attack (Europe) (En,Es,It)",
+          "serial": "SLES-02620",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Army Men - Air Attack (Europe) (En,Fr,De)",
+          "serial": "SLES-02498",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Army Men - Air Attack (USA)",
+          "serial": "SLUS-00913, SLUS-00913CE, SLUS-00913GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0002717",
+  "title": "Nim & Nom",
+  "releases": [
+    {
+      "id": "RVR-0002717",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Nim & Nom (World) (Aftermarket) (Unl)",
+          "hash": "16a18ae08ca4c32df14bfb224aa589ea",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nim & Nom (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "f9df0e39bdf0903db8c22ca69ecb38d2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nim & Nom (World) (v1.2) (Aftermarket) (Unl)",
+          "hash": "7eedae5fd7fd931bcab75bb8cafe3896",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

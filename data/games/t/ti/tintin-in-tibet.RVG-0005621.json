@@ -1,0 +1,55 @@
+{
+  "id": "RVG-0005621",
+  "title": "Tintin in Tibet",
+  "year": 1995,
+  "developer": "Infogrames",
+  "releases": [
+    {
+      "id": "RVR-0005662",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Tintin in Tibet (Europe) (En,Es,Sv)",
+          "hash": "e406f7225927ddce1b25aa0f1ab6e043",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tintin in Tibet (Europe) (En,Fr,De,Nl)",
+          "hash": "5d6716d6793e9f9c456265d18cf763bc",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008110",
+      "system": "gb",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Tintin in Tibet (Europe) (En,Es,It,Sv) (SGB Enhanced)",
+          "hash": "8e71bf57156f52e57bb593966728d6ec",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tintin in Tibet (Europe) (En,Fr,De,Nl) (SGB Enhanced)",
+          "hash": "eef71c64f1a51f5e32ab4e6e5e2cc5e8",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024956",
+      "system": "megadrive",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Tintin in Tibet (Europe) (En,Fr,De,Es,Nl,Sv)",
+          "hash": "4e436136d6734d6933b95178c5649165",
+          "serial": "T-151036-50",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

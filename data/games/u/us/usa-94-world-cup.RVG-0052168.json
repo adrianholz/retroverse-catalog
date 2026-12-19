@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0052168",
+  "title": "USA '94 World Cup",
+  "releases": [
+    {
+      "id": "RVR-0052970",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "USA '94 World Cup (Europe)",
+          "serial": "810-0101",
+          "source": "libretro-database"
+        },
+        {
+          "name": "USA '94 World Cup (Europe) (En,Es,It)",
+          "serial": "810-0103, 818-0034",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

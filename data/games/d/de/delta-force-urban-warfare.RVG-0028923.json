@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028923",
+  "title": "Delta Force Urban Warfare",
+  "releases": [
+    {
+      "id": "RVR-0029587",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Delta Force Urban Warfare (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-03890",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Delta Force Urban Warfare (France)",
+          "serial": "SLES-03952",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Delta Force Urban Warfare (Germany)",
+          "serial": "SLES-03919",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Delta Force Urban Warfare (USA) (En,Fr,Es)",
+          "serial": "SLUS-01429",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010352",
+  "title": "Atari Anniversary Advance",
+  "year": 2002,
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0010575",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Atari Anniversary Advance (Europe)",
+          "hash": "e91540a58d8c28d15137c7fc6504f78a",
+          "serial": "AAVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Atari Anniversary Advance (USA)",
+          "hash": "5557fb798b7e5b05016d8269ddb9e20b",
+          "serial": "AAVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

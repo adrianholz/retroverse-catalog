@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005365",
+  "title": "Super Formation Soccer",
+  "year": 1991,
+  "developer": "Human Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0005404",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Super Formation Soccer (Japan)",
+          "hash": "06ad35538ed23584d46e6d5f9d5a4c24",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Formation Soccer (Japan) (8-5)",
+          "hash": "3471535b39c71b929fe010911036ad93",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

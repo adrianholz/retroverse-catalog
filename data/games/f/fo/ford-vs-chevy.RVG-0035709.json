@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0035709",
+  "title": "Ford vs. Chevy",
+  "releases": [
+    {
+      "id": "RVR-0036373",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Ford vs. Chevy (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-53698",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ford vs. Chevy (USA)",
+          "serial": "SLUS-21276",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041890",
+  "title": "Prince of Persia",
+  "releases": [
+    {
+      "id": "RVR-0042554",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Prince of Persia (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BLES-00389",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia (Europe) (Pl,Ru)",
+          "serial": "BLES-00390",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia (Japan) (En,Ja)",
+          "serial": "BLJM-60107",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia (Korea) (En,Ko)",
+          "serial": "BLKS-20100",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia (USA, Asia) (En,Fr,De,Es,It,Nl)",
+          "serial": "BLAS-50131, BLUS-30214, BLUS-30214GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

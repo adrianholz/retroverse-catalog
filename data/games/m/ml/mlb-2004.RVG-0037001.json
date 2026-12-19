@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037001",
+  "title": "MLB 2004",
+  "releases": [
+    {
+      "id": "RVR-0037665",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "MLB 2004 (Japan, Asia)",
+          "serial": "SCAJ-20084, SCPS-15068",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MLB 2004 (USA)",
+          "serial": "SCUS-97256",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018878",
+  "title": "Spider-Man - Edge of Time",
+  "releases": [
+    {
+      "id": "RVR-0019129",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Spider-Man - Edge of Time (Canada)",
+          "serial": "CTR-P-AS7Z",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - Edge of Time (Europe) (En,De,Es,It)",
+          "serial": "CTR-P-AS7P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - Edge of Time (USA)",
+          "serial": "CTR-P-AS7E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

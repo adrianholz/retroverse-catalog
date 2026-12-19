@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040809",
+  "title": "Dead Island - Riptide",
+  "releases": [
+    {
+      "id": "RVR-0041473",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dead Island - Riptide (Europe, Korea) (En,Fr,De,Es,It,Pl)",
+          "serial": "BLES-01739, BLKS-20424",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Island - Riptide (Japan)",
+          "serial": "BLJS-10228",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Island - Riptide (USA) (En,Fr,De,Es,It,Pl)",
+          "serial": "BLUS-31052",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

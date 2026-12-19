@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041367",
+  "title": "L.A. Noire",
+  "releases": [
+    {
+      "id": "RVR-0042031",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "L.A. Noire (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00933",
+          "source": "libretro-database"
+        },
+        {
+          "name": "L.A. Noire (Japan)",
+          "serial": "BLJM-60343",
+          "source": "libretro-database"
+        },
+        {
+          "name": "L.A. Noire (USA, Asia) (En,Fr,De,Es,It)",
+          "serial": "BLAS-50342, BLUS-30554, BLUS-30554GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

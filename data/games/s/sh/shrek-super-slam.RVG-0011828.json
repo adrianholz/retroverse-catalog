@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011828",
+  "title": "Shrek - Super Slam",
+  "year": 2005,
+  "developer": "Amaze Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0012076",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Shrek - Super Slam (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "ec43565bffb4d418164b85e007de7e17",
+          "serial": "B4UP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shrek - Super Slam (USA)",
+          "hash": "5578b19468ea4f4281e9d299d67777d8",
+          "serial": "B4UE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

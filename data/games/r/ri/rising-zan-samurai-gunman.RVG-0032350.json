@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032350",
+  "title": "Rising Zan - The Samurai Gunman",
+  "releases": [
+    {
+      "id": "RVR-0033014",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Rising Zan - The Samurai Gunman (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-01779",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rising Zan - The Samurai Gunman (Japan)",
+          "serial": "SLPS-01691",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rising Zan - The Samurai Gunman (USA)",
+          "serial": "SLUS-00829",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

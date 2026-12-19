@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005117",
+  "title": "Shanghai II - Dragon's Eye",
+  "year": 1993,
+  "developer": "Hot-B",
+  "releases": [
+    {
+      "id": "RVR-0005153",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Shanghai II - Dragon's Eye (Europe)",
+          "hash": "5c7eb17d71edebb5c7193524a287a9e3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shanghai II - Dragon's Eye (USA)",
+          "hash": "5ce8eb4f5abcd37c985182e05a26acd9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

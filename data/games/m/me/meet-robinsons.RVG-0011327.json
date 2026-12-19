@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011327",
+  "title": "Meet the Robinsons",
+  "year": 2007,
+  "developer": "Climax Group",
+  "releases": [
+    {
+      "id": "RVR-0011566",
+      "system": "gba",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "Meet the Robinsons (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "59aba4bba551aa20bf7726eba3af13fe",
+          "serial": "BRHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Meet the Robinsons (USA)",
+          "hash": "cfbf47949426a8f44ecdc832d06d09a9",
+          "serial": "BRHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

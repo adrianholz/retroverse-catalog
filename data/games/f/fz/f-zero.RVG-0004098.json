@@ -1,0 +1,70 @@
+{
+  "id": "RVG-0004098",
+  "title": "F-Zero",
+  "year": 1990,
+  "developer": "Nintendo EAD",
+  "releases": [
+    {
+      "id": "RVR-0004121",
+      "system": "snes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "F-Zero (Europe)",
+          "hash": "13808b9b12b0627f7f1e29c6cb303911",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-Zero (Japan) (10-30)",
+          "hash": "3f5359e34609363fa73f17bf293912c7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-Zero (Japan) (2-17)",
+          "hash": "d32ef1a1de7c4bdcfb8296dcc52c35a6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-Zero (Japan) (2-20)",
+          "hash": "a9a61e1d960134c48e421bf7dea87a65",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-Zero (Japan) (4-4)",
+          "hash": "20089ea49df712d322dab6e5589ee2f7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-Zero (Japan) (8-16)",
+          "hash": "5fe16a6b7ab0ddd1fa98344800adb6ee",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-Zero (Japan) (8-4)",
+          "hash": "47577e285f7bc6380db8b2a6b76a96f1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-Zero (Japan) (En)",
+          "hash": "2656d9781a90440e2c5be39f512a80c4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-Zero (Japan) (En) (Virtual Console, Switch Online)",
+          "hash": "9e2ee711c8faddcb2eb4ac2d63e18b5f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-Zero (USA)",
+          "hash": "6f334790120e1fe1a972ff184d2cfc50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-Zero (USA, Europe) (Virtual Console, Classic Mini, Switch Online)",
+          "hash": "2083a0e260b052ddca7a5d4382a9ca0d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

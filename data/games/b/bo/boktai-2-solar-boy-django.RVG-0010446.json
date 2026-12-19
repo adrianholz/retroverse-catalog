@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010446",
+  "title": "Boktai 2 - Solar Boy Django",
+  "year": 2004,
+  "developer": "Konami Computer Entertainment Japan",
+  "releases": [
+    {
+      "id": "RVR-0010670",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Boktai 2 - Solar Boy Django (Europe) (En,Fr,De,Es,It)",
+          "hash": "66c0b2e21872f8e9af56292d881c1516",
+          "serial": "U32P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Boktai 2 - Solar Boy Django (USA)",
+          "hash": "31231965d6a43d935e3629a67e06e0bb",
+          "serial": "U32E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0030113",
+  "title": "Harry Potter and the Philosopher's Stone",
+  "releases": [
+    {
+      "id": "RVR-0030777",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Harry Potter and the Philosopher's Stone (Canada) (En,Fr,De)",
+          "serial": "SLUS-01417",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter and the Philosopher's Stone (Europe) (En,Fr,De)",
+          "serial": "SLES-03662",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter and the Philosopher's Stone (Europe) (En,Nl,Da)",
+          "serial": "SLES-03665",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter and the Philosopher's Stone (Europe) (Es,It,Pt)",
+          "serial": "SLES-03663",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter and the Philosopher's Stone (Scandinavia) (Sv,No,Fi)",
+          "serial": "SLES-03664",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

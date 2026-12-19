@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044772",
+  "title": "Yu-Gi-Oh! 5D's - Tag Force 5",
+  "releases": [
+    {
+      "id": "RVR-0045436",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Yu-Gi-Oh! 5D's - Tag Force 5 (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-01474",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yu-Gi-Oh! 5D's - Tag Force 5 (USA) (En,Fr,De,Es,It)",
+          "serial": "ULUS-10555",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yu-Gi-Oh! 5D's Tag Force 5 (Japan)",
+          "serial": "ULJM-05734",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

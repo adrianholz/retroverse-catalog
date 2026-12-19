@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0004105",
+  "title": "FIFA - Road to World Cup 98",
+  "year": 1998,
+  "developer": "XYZ",
+  "releases": [
+    {
+      "id": "RVR-0004128",
+      "system": "snes",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "FIFA - Road to World Cup 98 (Europe) (En,Fr,De,Es,It,Sv) (A8FE)",
+          "hash": "ca3d4c3e4c3d4716b82b3b91aefd16b0",
+          "serial": "A8FE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA - Road to World Cup 98 (Europe) (En,Fr,De,Es,It,Sv) (A8FP)",
+          "hash": "29b3e4be108867b5742aacdb7f554956",
+          "serial": "A8FP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

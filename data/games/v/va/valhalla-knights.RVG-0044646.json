@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0044646",
+  "title": "Valhalla Knights",
+  "year": 2007,
+  "releases": [
+    {
+      "id": "RVR-0045310",
+      "system": "psp",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "Valhalla Knights (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00657",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valhalla Knights (Japan)",
+          "serial": "ULJS-00075",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valhalla Knights (Korea)",
+          "serial": "ULKS-46133",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valhalla Knights (USA)",
+          "serial": "ULUS-10230",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

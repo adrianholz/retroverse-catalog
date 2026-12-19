@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0011942",
+  "title": "Super Bubble Pop",
+  "year": 2003,
+  "developer": "Runecraft",
+  "releases": [
+    {
+      "id": "RVR-0012190",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Super Bubble Pop (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv)",
+          "hash": "1fb0b1a3df41397795acf99d8aada8d6",
+          "serial": "AVZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Bubble Pop (USA)",
+          "hash": "89c947c27346212a2ff412b5d46a51af",
+          "serial": "AVZE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Bubble Pop (World) (Evercade)",
+          "hash": "cbdd36d1fb5b8898bc44f1cb1467787f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0001267",
+  "title": "RoboCop 2",
+  "year": 1991,
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0001267",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "RoboCop 2 (Europe)",
+          "hash": "e783da4c6a96a4bd702b35e1939d37ba",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RoboCop 2 (Japan)",
+          "hash": "ddf30323364d03413098adc915e1aedc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RoboCop 2 (USA)",
+          "hash": "52051021fd095b1383ea0a64da90d884",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RoboCop 2 (USA) (Rev 1)",
+          "hash": "d979e2cf3f5bdbe7e6998e8af1c2b122",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

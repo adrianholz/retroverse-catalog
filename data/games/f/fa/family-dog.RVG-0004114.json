@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004114",
+  "title": "Family Dog",
+  "year": 1993,
+  "developer": "Imagineering",
+  "releases": [
+    {
+      "id": "RVR-0004137",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Family Dog (Europe)",
+          "hash": "695ec96497567a637ba8cdf3f8ff7ab3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Family Dog (USA)",
+          "hash": "346c07631b7f2a25b2ec0382ed6e893d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

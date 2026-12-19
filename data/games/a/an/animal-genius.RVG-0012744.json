@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0012744",
+  "title": "Animal Genius",
+  "releases": [
+    {
+      "id": "RVR-0012994",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Animal Genius (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)",
+          "serial": "YAGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Animal Genius (USA)",
+          "serial": "YAGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

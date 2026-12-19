@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004345",
+  "title": "HyperZone",
+  "year": 1991,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0004373",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "HyperZone (Europe)",
+          "hash": "598da256aaf4af53aec3930352196a56",
+          "source": "libretro-database"
+        },
+        {
+          "name": "HyperZone (Japan) (En)",
+          "hash": "71537ebf8c308cf939b9e8e98adddff0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "HyperZone (USA)",
+          "hash": "e86cbae509e389450046234dc29cd62e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

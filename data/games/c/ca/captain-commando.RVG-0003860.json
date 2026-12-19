@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0003860",
+  "title": "Captain Commando",
+  "year": 1995,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0003879",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Captain Commando (Europe)",
+          "hash": "36f54352e7aba538529913707a734f9e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Captain Commando (Japan)",
+          "hash": "7090be7db70304cea034bfd77e4d1886",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Captain Commando (USA)",
+          "hash": "fa1aca992a1bbe309651fff64541866f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Captain Commando (USA) (Capcom Town)",
+          "hash": "d02346e720d810cd6c61ff37faf5df20",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

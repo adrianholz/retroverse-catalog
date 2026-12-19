@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0022569",
+  "title": "Populous",
+  "year": 1990,
+  "developer": "Bullfrog",
+  "releases": [
+    {
+      "id": "RVR-0022835",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Populous (Europe, Brazil) (En)",
+          "hash": "cc694ca94c4d74b487983332facc8b86",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024658",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Populous (Europe)",
+          "hash": "ac95a7a539f4fcb5cd6ca01e0edf2e28",
+          "serial": "T-50026-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Populous (Japan) (En)",
+          "hash": "4c960f022be09f667e3b2d21be21a018",
+          "serial": "T-50026-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0035385",
+  "title": "Driver - Parallel Lines",
+  "releases": [
+    {
+      "id": "RVR-0036049",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Driver - Parallel Lines (Europe) (En,Fr,De)",
+          "serial": "SLES-54027",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Driver - Parallel Lines (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53556",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Driver - Parallel Lines (Japan)",
+          "serial": "SLPM-66567",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Driver - Parallel Lines (Korea) (En,Ko)",
+          "serial": "SLKA-25341",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Driver - Parallel Lines (USA) (Limited Edition)",
+          "serial": "SLUS-21399",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Driver - Parallel Lines (USA, Canada)",
+          "serial": "SLUS-21271",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

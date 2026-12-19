@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0007171",
+  "title": "Gargoyle's Quest II - The Demon Darkness",
+  "releases": [
+    {
+      "id": "RVR-0007272",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Gargoyle's Quest II - The Demon Darkness (Europe) (Proto)",
+          "hash": "409da59eb0050f04834bd2d7a83368ab",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gargoyle's Quest II - The Demon Darkness (USA) (Proto)",
+          "hash": "56a1787b8a2dde07756b3cc36e79a9a0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

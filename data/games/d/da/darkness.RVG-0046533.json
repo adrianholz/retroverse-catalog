@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046533",
+  "title": "The Darkness",
+  "releases": [
+    {
+      "id": "RVR-0047197",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Darkness, The (Germany)",
+          "serial": "TT-2052",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Darkness, The (Japan)",
+          "serial": "TT-2090",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Darkness, The (USA, Europe) (En,Fr,De,Es,It)",
+          "serial": "TT-2030",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028033",
+  "title": "Air Hockey",
+  "releases": [
+    {
+      "id": "RVR-0028697",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Air Hockey (Europe)",
+          "serial": "SLES-03743",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Air Hockey (USA)",
+          "serial": "SLUS-01467",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0017150",
+  "title": "Tinker Bell and the Great Fairy Rescue",
+  "releases": [
+    {
+      "id": "RVR-0017400",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Tinker Bell and the Great Fairy Rescue (Europe)",
+          "serial": "BTUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tinker Bell and the Great Fairy Rescue (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BTUX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tinker Bell and the Great Fairy Rescue (Europe) (En,Sv,No,Da)",
+          "serial": "BTUY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tinker Bell and the Great Fairy Rescue (USA) (En,Fr,Es)",
+          "serial": "BTUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

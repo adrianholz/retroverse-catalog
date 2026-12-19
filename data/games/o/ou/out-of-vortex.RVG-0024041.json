@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024041",
+  "title": "Out of the Vortex",
+  "releases": [
+    {
+      "id": "RVR-0024596",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Out of the Vortex (USA) (Proto 1)",
+          "hash": "2a0aec74b341f698ca45c1a60fa6acc5",
+          "serial": "????????-??",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Out of the Vortex (USA) (Proto 2)",
+          "hash": "76b865ffd85e16a6c0105b2d90f54cdc",
+          "serial": "MK-1540-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

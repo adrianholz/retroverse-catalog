@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034601",
+  "title": "Brunswick Pro Bowling",
+  "releases": [
+    {
+      "id": "RVR-0035265",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Brunswick Pro Bowling (Europe)",
+          "serial": "SLES-54588",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brunswick Pro Bowling (USA)",
+          "serial": "SLUS-21566",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

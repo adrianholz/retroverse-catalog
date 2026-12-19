@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028756",
+  "title": "Cool Boarders",
+  "releases": [
+    {
+      "id": "RVR-0029420",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Cool Boarders (Europe)",
+          "serial": "SCES-00568",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cool Boarders (Japan)",
+          "serial": "SLPS-00456, SLPS-91031",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cool Boarders (USA)",
+          "serial": "SCUS-94356",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

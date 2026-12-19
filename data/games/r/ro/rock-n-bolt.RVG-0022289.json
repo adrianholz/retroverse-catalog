@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022289",
+  "title": "Rock n' Bolt",
+  "developer": "Activision",
+  "releases": [
+    {
+      "id": "RVR-0022542",
+      "system": "sg1000",
+      "versions": [
+        {
+          "name": "Rock n' Bolt (Japan)",
+          "hash": "108ffe4ba5c2c8c5e0459cb7f0cfac0e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053241",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Rock n' Bolt (USA)",
+          "hash": "ce4466aa6bc973c5021577578d881aed",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

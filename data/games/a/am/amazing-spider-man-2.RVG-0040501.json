@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040501",
+  "title": "The Amazing Spider-Man 2",
+  "releases": [
+    {
+      "id": "RVR-0041165",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Amazing Spider-Man 2, The (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01989",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Amazing Spider-Man 2, The (Japan)",
+          "serial": "BLJM-61218",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Amazing Spider-Man 2, The (Russia)",
+          "serial": "BLES-01990",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Amazing Spider-Man 2, The (USA, Canada) (En,Fr,Es,Pt)",
+          "serial": "BLUS-41044",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

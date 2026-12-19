@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0024220",
+  "title": "Sonic & Knuckles + Sonic The Hedgehog 3",
+  "developer": "Sega Technical Institute",
+  "releases": [
+    {
+      "id": "RVR-0024815",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Sonic & Knuckles + Sonic The Hedgehog 3 (Japan, Korea) (En) (Lock-On)",
+          "hash": "cfcc692427348e58682230a27d9e365d",
+          "serial": "MK-1563-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic & Knuckles + Sonic The Hedgehog 3 (USA) (Lock-On)",
+          "hash": "c5b1c655c19f462ade0ac4e17a844d10",
+          "serial": "MK-1563-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

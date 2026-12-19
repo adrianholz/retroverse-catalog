@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0037599",
+  "title": "Need for Speed - ProStreet",
+  "releases": [
+    {
+      "id": "RVR-0038263",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Need for Speed - ProStreet (Europe) (En,Nl,Sv,Da,Fi,Pl,Cs,Hu)",
+          "serial": "SLES-55005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (Europe) (Es,It)",
+          "serial": "SLES-55004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (Europe) (Fr,De)",
+          "serial": "SLES-55003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (Europe, Australia)",
+          "serial": "SLES-55002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (Japan)",
+          "serial": "SLPM-55151, SLPM-66932",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (Korea)",
+          "serial": "SLKA-25411",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (Russia)",
+          "serial": "SLES-55006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (USA, Canada)",
+          "serial": "SLUS-21658, SLUS-21658GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

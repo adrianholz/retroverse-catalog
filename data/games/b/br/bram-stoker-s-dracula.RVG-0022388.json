@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0022388",
+  "title": "Bram Stoker's Dracula",
+  "year": 1993,
+  "developer": "Probe Software",
+  "releases": [
+    {
+      "id": "RVR-0022645",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Bram Stoker's Dracula (Europe)",
+          "hash": "4b3c934b3daa99a6b341da57388a7543",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023390",
+      "system": "gamegear",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Bram Stoker's Dracula (Europe)",
+          "hash": "016e9447e43cc042443f0727721a2e4a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bram Stoker's Dracula (USA)",
+          "hash": "ebe94e98fd693b69f323e31ad8131163",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

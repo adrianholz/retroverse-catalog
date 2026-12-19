@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042425",
+  "title": "Trivial Pursuit",
+  "releases": [
+    {
+      "id": "RVR-0043089",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Trivial Pursuit (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00488",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Trivial Pursuit (Scandinavia) (Sv,No,Da,Fi)",
+          "serial": "BLES-00535",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Trivial Pursuit (USA) (En,Fr)",
+          "serial": "BLUS-30271",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

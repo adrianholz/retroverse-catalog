@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010654",
+  "title": "Disney Sports - Motocross",
+  "year": 2003,
+  "developer": "Jupiter",
+  "releases": [
+    {
+      "id": "RVR-0010883",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Disney Sports - Motocross (Europe) (En,Fr,De,Es,It)",
+          "hash": "5186e20734061df457a430bbf963e5d9",
+          "serial": "AOMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Sports - Motocross (Japan)",
+          "hash": "172f722a84bd79496059745e3a148f7d",
+          "serial": "AOMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Sports - Motocross (USA)",
+          "hash": "d4c87ffeb5548c6cf7f6b392a24161fc",
+          "serial": "AOME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

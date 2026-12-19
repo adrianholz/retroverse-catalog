@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015000",
+  "title": "Logic Machines",
+  "releases": [
+    {
+      "id": "RVR-0015250",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Logic Machines (Europe) (En,Fr,De,Es,It)",
+          "serial": "CV7P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Logic Machines (USA) (En,Fr,Es)",
+          "serial": "CV7E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

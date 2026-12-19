@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020288",
+  "title": "Blast Works - Build, Trade, Destroy",
+  "releases": [
+    {
+      "id": "RVR-0020539",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Blast Works - Build, Trade, Destroy (Europe) (En,Fr,De)",
+          "serial": "RVL-RBRX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blast Works - Build, Trade, Destroy (UK)",
+          "serial": "RVL-RBRP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blast Works - Build, Trade, Destroy (USA)",
+          "serial": "RVL-RBRE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

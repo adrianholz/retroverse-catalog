@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0012972",
+  "title": "Big Bang Mini",
+  "releases": [
+    {
+      "id": "RVR-0013222",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Big Bang Mini (Europe) (En,Fr,De,Es,It)",
+          "serial": "CBBP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Big Bang Mini (USA) (En,Fr,De,Es,It)",
+          "serial": "CBBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

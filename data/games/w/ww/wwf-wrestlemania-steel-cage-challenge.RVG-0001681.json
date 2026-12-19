@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001681",
+  "title": "WWF WrestleMania - Steel Cage Challenge",
+  "releases": [
+    {
+      "id": "RVR-0001681",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "WWF WrestleMania - Steel Cage Challenge (Europe)",
+          "hash": "83a65a16bd7fe3732bda4a80e866d9d6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF WrestleMania - Steel Cage Challenge (USA)",
+          "hash": "3626695b1b25b4e1ff17a5cdc76f7b08",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

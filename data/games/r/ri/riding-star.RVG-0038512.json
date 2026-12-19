@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038512",
+  "title": "Riding Star",
+  "releases": [
+    {
+      "id": "RVR-0039176",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Riding Star (Europe) (En,Fr,Es,It)",
+          "serial": "SLES-55201",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Riding Star (Europe) (En,Sv,No,Da)",
+          "serial": "SLES-55202",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Riding Star (USA) (En,Fr,Es)",
+          "serial": "SLUS-21737F",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

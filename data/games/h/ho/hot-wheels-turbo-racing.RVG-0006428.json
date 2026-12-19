@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006428",
+  "title": "Hot Wheels - Turbo Racing",
+  "year": 1999,
+  "developer": "Stormfront Studios",
+  "releases": [
+    {
+      "id": "RVR-0006474",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Hot Wheels - Turbo Racing (Europe) (En,Fr,De)",
+          "hash": "ef34da35ef8a0734843cb182c19feb26",
+          "serial": "NHWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hot Wheels - Turbo Racing (USA)",
+          "hash": "4311a1aef1898678331f7e3486055307",
+          "serial": "NHWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

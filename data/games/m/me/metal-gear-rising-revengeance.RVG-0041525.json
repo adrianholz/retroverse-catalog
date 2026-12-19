@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041525",
+  "title": "Metal Gear Rising - Revengeance",
+  "releases": [
+    {
+      "id": "RVR-0042189",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Metal Gear Rising - Revengeance (Europe, Australia) (En,Ja,Fr,De,Es,It,Pt)",
+          "serial": "BLES-01750",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Rising - Revengeance (Japan)",
+          "serial": "BLJM-60554",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Rising - Revengeance (Japan) (Taikenban)",
+          "serial": "BLJX-94009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Rising - Revengeance (USA, Asia) (En,Ja,Fr,De,Es,It,Pt)",
+          "serial": "BLAS-50566, BLUS-31045",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

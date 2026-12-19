@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0012257",
+  "title": "ZooCube",
+  "year": 2002,
+  "developer": "PuzzleKings",
+  "releases": [
+    {
+      "id": "RVR-0012507",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "ZooCube (Europe) (En,Fr,De,Es,It)",
+          "hash": "2097afe595661f911cffe25050d532ec",
+          "serial": "ANCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ZooCube (Japan)",
+          "hash": "50c6dcc5065b594199d9fe8b764420a3",
+          "serial": "ANCJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ZooCube (USA)",
+          "hash": "01457d05d4601ceff3f6d27a31606c18",
+          "serial": "ANCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028199",
+  "title": "Asterix & Obelix Take on Caesar",
+  "releases": [
+    {
+      "id": "RVR-0028863",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Asterix & Obelix Take on Caesar (Europe)",
+          "serial": "SLES-02475",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asterix & Obelix Take on Caesar (Europe) (Es,Sv,No)",
+          "serial": "SLES-02473",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asterix & Obelix Take on Caesar (Europe) (Fr,De,Nl)",
+          "serial": "SLES-02092",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

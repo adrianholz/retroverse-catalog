@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037374",
+  "title": "Mortal Kombat - Armageddon",
+  "releases": [
+    {
+      "id": "RVR-0038038",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Mortal Kombat - Armageddon (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-54156",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat - Armageddon (USA)",
+          "serial": "SLUS-21410, SLUS-21410GH, SLUS-21410P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat - Armageddon (USA) (Premium Edition)",
+          "serial": "SLUS-21543",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

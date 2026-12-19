@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0003995",
+  "title": "Dokapon Gaiden - Honoo no Audition",
+  "year": 1995,
+  "developer": "Earthly Soft",
+  "releases": [
+    {
+      "id": "RVR-0004018",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Dokapon Gaiden - Honoo no Audition (Japan)",
+          "hash": "8ab720b37649e7aa6f3c27eab98c9253",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dokapon Gaiden - Honoo no Audition (Japan) (9-12)",
+          "hash": "f1c2fb6b634f78fd8305035efa2ebc64",
+          "serial": "AGNJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

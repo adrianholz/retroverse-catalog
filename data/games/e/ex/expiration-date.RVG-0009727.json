@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0009727",
+  "title": "Expiration Date",
+  "releases": [
+    {
+      "id": "RVR-0009949",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Expiration Date (World) (GB Compatible) (Aftermarket) (Unl)",
+          "hash": "36a056d74781b5963802fb17e0b05222",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Expiration Date (World) (v1.5) (GB Compatible) (Aftermarket) (Unl)",
+          "hash": "56aeb68f722483cff5179db47cf5222a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

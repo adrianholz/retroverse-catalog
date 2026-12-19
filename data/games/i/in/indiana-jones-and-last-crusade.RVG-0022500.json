@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0022500",
+  "title": "Indiana Jones and the Last Crusade",
+  "developer": "Tiertex",
+  "releases": [
+    {
+      "id": "RVR-0022761",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Indiana Jones and the Last Crusade (Europe, Brazil) (En)",
+          "hash": "e83f8c99882e2123bd344090421e84c3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Indiana Jones and the Last Crusade (USA) (Proto)",
+          "hash": "d594821486699f366d385f74162be1c7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023504",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Indiana Jones and the Last Crusade (USA, Europe, Brazil) (En)",
+          "hash": "9d396418be6587bed4867070d049ce98",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

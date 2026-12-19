@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032296",
+  "title": "Reel Fishing",
+  "releases": [
+    {
+      "id": "RVR-0032960",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Reel Fishing (Europe)",
+          "serial": "SLES-01727",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Reel Fishing (USA)",
+          "serial": "SLUS-00440",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

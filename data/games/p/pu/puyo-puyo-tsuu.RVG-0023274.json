@@ -1,0 +1,62 @@
+{
+  "id": "RVG-0023274",
+  "title": "Puyo Puyo Tsuu",
+  "year": 1994,
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0023634",
+      "system": "gamegear",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Puyo Puyo Tsuu (Japan)",
+          "hash": "7c080a453da2d80add04a3c3d9f264d1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puyo Puyo Tsuu (Japan) (Virtual Console)",
+          "hash": "a54d6388dc3cb4303b067a82add93a25",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024684",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Puyo Puyo Tsuu (Japan)",
+          "hash": "2aff4f06a67067aa2fa2bd5b2425594a",
+          "serial": "T-66013-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puyo Puyo Tsuu (Japan) (Rev A)",
+          "hash": "92c7414e216a3c63c50125349f67ddee",
+          "serial": "T-66013-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puyo Puyo Tsuu (Japan) (Rev A) (Virtual Console)",
+          "hash": "c277f181cb129d1c0f1ce741170b9bc4",
+          "serial": "T-66013-01",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0051365",
+      "system": "wonderswan",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Puyo Puyo Tsuu (Japan)",
+          "hash": "e5394d336231c99e9c93f1f41e80a401",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014295",
+  "title": "Hotel Dusk - Room 215",
+  "releases": [
+    {
+      "id": "RVR-0014545",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Hotel Dusk - Room 215 (Europe) (En,Fr,De,Es,It)",
+          "serial": "AWIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hotel Dusk - Room 215 (USA)",
+          "serial": "AWIE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hotel Dusk - Room 215 (USA) (Video)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

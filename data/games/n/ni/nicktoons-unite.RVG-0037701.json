@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037701",
+  "title": "Nicktoons Unite!",
+  "releases": [
+    {
+      "id": "RVR-0038365",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Nicktoons Unite! (Australia)",
+          "serial": "SLES-53634/ANZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nicktoons Unite! (USA)",
+          "serial": "SLUS-21284, SLUS-21284GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

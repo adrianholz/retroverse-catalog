@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017133",
+  "title": "ThunderCats",
+  "releases": [
+    {
+      "id": "RVR-0017383",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "ThunderCats (Europe) (En,Fr,De,Es,It)",
+          "serial": "THUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ThunderCats (USA) (En,Fr,De,Es,It)",
+          "serial": "THUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

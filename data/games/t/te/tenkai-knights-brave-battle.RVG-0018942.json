@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018942",
+  "title": "Tenkai Knights - Brave Battle",
+  "releases": [
+    {
+      "id": "RVR-0019193",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Tenkai Knights - Brave Battle (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-BTKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tenkai Knights - Brave Battle (Japan)",
+          "serial": "CTR-P-BTKJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tenkai Knights - Brave Battle (USA) (En,Fr,Es)",
+          "serial": "CTR-P-BTKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

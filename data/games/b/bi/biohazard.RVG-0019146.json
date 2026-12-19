@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019146",
+  "title": "Biohazard",
+  "releases": [
+    {
+      "id": "RVR-0019397",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Biohazard (Japan) (Disc 1)",
+          "serial": "DL-DOL-GBIJ-0-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Biohazard (Japan) (Disc 2)",
+          "serial": "DL-DOL-GBIJ-1-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Biohazard (Japan) (Movie Demo Disc)",
+          "serial": "DL-DOL-DBIJ-DIS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Biohazard (Japan) (Tokubetsuban)",
+          "serial": "DL-DOL-DBJJ-DIS",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

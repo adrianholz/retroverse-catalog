@@ -1,0 +1,49 @@
+{
+  "id": "RVG-0022428",
+  "title": "Dr. Robotnik's Mean Bean Machine",
+  "year": 1993,
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0022687",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Dr. Robotnik's Mean Bean Machine (Europe, Brazil) (En)",
+          "hash": "03d03f1e816d137fe6a1f5fe45fee82d",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023437",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Dr. Robotnik's Mean Bean Machine (USA, Europe)",
+          "hash": "6565ddcb2e41bf9ce5771a62d30aa700",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024139",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Dr. Robotnik's Mean Bean Machine (Europe)",
+          "hash": "900edd585f9716cd2f8000791dc2b096",
+          "serial": "MK-1706-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dr. Robotnik's Mean Bean Machine (USA)",
+          "hash": "4d6bdac51d2f5969a91496142ea53232",
+          "serial": "MK-1706-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

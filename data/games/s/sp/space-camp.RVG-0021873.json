@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0021873",
+  "title": "Space Camp",
+  "releases": [
+    {
+      "id": "RVR-0022124",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Space Camp (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RIYP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Camp (USA) (En,Fr)",
+          "serial": "RVL-RIYE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

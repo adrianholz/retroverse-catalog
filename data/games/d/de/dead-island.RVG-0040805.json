@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040805",
+  "title": "Dead Island",
+  "releases": [
+    {
+      "id": "RVR-0041469",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dead Island (Europe) (En,Fr,De,Es,It,Pl)",
+          "serial": "BLES-00749",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Island (Japan)",
+          "serial": "BLJS-10148",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Island (USA, Asia) (En,Fr,De,Es,It,Pl)",
+          "serial": "BLAS-50368, BLUS-30790",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

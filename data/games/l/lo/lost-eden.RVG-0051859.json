@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0051859",
+  "title": "Lost Eden",
+  "releases": [
+    {
+      "id": "RVR-0052661",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Lost Eden (Europe) (En,Fr,De,Es,It)",
+          "serial": "810-0292",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lost Eden (France)",
+          "serial": "812-0154",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lost Eden (Germany)",
+          "serial": "813-0156",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lost Eden (Netherlands)",
+          "serial": "814-0128",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

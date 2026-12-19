@@ -1,0 +1,64 @@
+{
+  "id": "RVG-0049071",
+  "title": "Asteroids",
+  "year": 1981,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0049766",
+      "system": "atari2600",
+      "year": 1981,
+      "versions": [
+        {
+          "name": "Asteroids (Europe)",
+          "hash": "8cf0d333bbe85b9549b1e6b1e2390b8d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asteroids (Japan, USA) (En)",
+          "hash": "dd7884b4f93cab423ac471aa1935e3df",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asteroids (USA)",
+          "hash": "ccbd36746ed4525821a8083b0d6d2c2c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asteroids (USA) (Alt)",
+          "hash": "619784f89b4862050554190db5e1323a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050427",
+      "system": "atari5200",
+      "year": 1982,
+      "versions": [
+        {
+          "name": "Asteroids (USA) (Proto) (1982-08-12)",
+          "hash": "cf45e6e5d9b00ef3270488185bc1e4b5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asteroids (USA) (Proto) (Final)",
+          "hash": "ef615cfb8b470402e3c8676eeac9172c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050529",
+      "system": "atari7800",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Asteroids (USA)",
+          "hash": "07342c78619ba6ffcc61c10e907e3b50",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

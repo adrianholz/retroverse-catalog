@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037275",
+  "title": "Midnight Club II",
+  "releases": [
+    {
+      "id": "RVR-0037939",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Midnight Club II (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51054",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midnight Club II (USA)",
+          "serial": "SLUS-20209, SLUS-20209GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

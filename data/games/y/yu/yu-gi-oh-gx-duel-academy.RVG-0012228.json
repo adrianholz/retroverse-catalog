@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0012228",
+  "title": "Yu-Gi-Oh! GX - Duel Academy",
+  "year": 2006,
+  "releases": [
+    {
+      "id": "RVR-0012478",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Yu-Gi-Oh! GX - Duel Academy (Europe)",
+          "hash": "e1cc21ebf4c3be179738ebbf44f25308",
+          "serial": "BYGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yu-Gi-Oh! GX - Duel Academy (USA)",
+          "hash": "f62c47cbe08e1e3bcfcf9f1b84841a76",
+          "serial": "BYGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

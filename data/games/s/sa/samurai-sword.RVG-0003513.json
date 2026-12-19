@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0003513",
+  "title": "Samurai Sword",
+  "year": 1988,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0003522",
+      "system": "fds",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Samurai Sword (Japan)",
+          "hash": "10c49f3e6b9cefd4769c52e044aa7692",
+          "serial": "SMU",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

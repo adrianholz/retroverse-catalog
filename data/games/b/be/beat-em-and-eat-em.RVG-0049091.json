@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049091",
+  "title": "Beat'Em & Eat'Em",
+  "developer": "Mystique",
+  "releases": [
+    {
+      "id": "RVR-0049786",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Beat'Em & Eat'Em (Europe)",
+          "hash": "b4f31ea8a6cc9f1fd4d5585a87c3b487",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beat'Em & Eat'Em (USA)",
+          "hash": "59e96de9628e8373d1c685f5e57dcf10",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

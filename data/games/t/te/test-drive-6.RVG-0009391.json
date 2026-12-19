@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0009391",
+  "title": "Test Drive 6",
+  "year": 1999,
+  "developer": "Xantera",
+  "releases": [
+    {
+      "id": "RVR-0009611",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Test Drive 6 (Europe) (En,Fr,De,Es,It) (GB Compatible)",
+          "hash": "cfa42de596faaeb161bea96d3f6b9e6a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Test Drive 6 (Europe) (En,Fr,De,Es,It) (Sample) (GB Compatible)",
+          "hash": "87599b7f88ae1680b490251cfd417792",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Test Drive 6 (USA) (GB Compatible)",
+          "hash": "4a07f33107d47d904f80c53d0e857605",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Test Drive 6 (USA) (Rev 1) (Proto)",
+          "hash": "7146368b60c8291544ea5314747aed3b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

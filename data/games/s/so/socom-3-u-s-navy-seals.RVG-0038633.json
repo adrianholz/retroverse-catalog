@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038633",
+  "title": "SOCOM 3 - U.S. Navy SEALs",
+  "releases": [
+    {
+      "id": "RVR-0039297",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "SOCOM 3 - U.S. Navy SEALs (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-53300",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SOCOM 3 - U.S. Navy SEALs (Korea)",
+          "serial": "SCKA-20064",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SOCOM 3 - U.S. Navy SEALs (USA)",
+          "serial": "SCUS-97474",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

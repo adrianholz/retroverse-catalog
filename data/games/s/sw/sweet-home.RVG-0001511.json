@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001511",
+  "title": "Sweet Home",
+  "year": 1989,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0001511",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Sweet Home (Japan)",
+          "hash": "c2195553173ad11c978f49c45ecac49c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sweet Home (Japan) (Sample)",
+          "hash": "1f64a3e60e6648cea70937c18afb35f9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

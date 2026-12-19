@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028201",
+  "title": "Asterix",
+  "releases": [
+    {
+      "id": "RVR-0028865",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Asterix (Europe) (De,Es,It) (Rev 1)",
+          "serial": "SLES-017482",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asterix (Europe) (En,Fr,De,Nl)",
+          "serial": "SLES-01416",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asterix (Europe) (En,Fr,Es,It)",
+          "serial": "SLES-01748",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asterix (Europe) (En,Fr,Nl) (Rev 1)",
+          "serial": "SLES-01416",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

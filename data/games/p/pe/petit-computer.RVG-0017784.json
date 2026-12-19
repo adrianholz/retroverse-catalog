@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017784",
+  "title": "Petit Computer",
+  "releases": [
+    {
+      "id": "RVR-0018035",
+      "system": "dsi",
+      "versions": [
+        {
+          "name": "Petit Computer (Europe)",
+          "serial": "KNAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Petit Computer (USA)",
+          "serial": "KNAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0024229",
+  "title": "Sonic The Hedgehog 3",
+  "year": 1994,
+  "developer": "Sega Technical Institute",
+  "releases": [
+    {
+      "id": "RVR-0024824",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Sonic The Hedgehog 3 (Japan, Korea) (En)",
+          "hash": "eaa77c15fbb36099ee6e6d6015ded368",
+          "serial": "MK-1079-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic The Hedgehog 3 (USA)",
+          "hash": "d724ea4dd417fe330c9dcfd955c596b2",
+          "serial": "MK-1079-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic The Hedgehog 3 (USA) (Sega Channel)",
+          "hash": "d912b4042e29b96fe62ffb08a2fe1174",
+          "serial": "MK-1079-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic The Hedgehog 3 (USA) (Sonic Classic Collection)",
+          "hash": "3af1c74639a2586e103caf3a1dcb1f36",
+          "serial": "MK-1079-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

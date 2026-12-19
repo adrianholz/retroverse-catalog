@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0010613",
+  "title": "Daredevil",
+  "developer": "Griptonite Games",
+  "releases": [
+    {
+      "id": "RVR-0010842",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Daredevil (Europe) (En,Fr,Es,It)",
+          "hash": "f8d9503c529e3608ed4d91fc7315deb3",
+          "serial": "AVLX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Daredevil (Germany)",
+          "hash": "407870e802a39ef43d96e1b211bc6936",
+          "serial": "AVLD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Daredevil (USA, Europe)",
+          "hash": "ab9f346110d5b97afa4e3e10347d1000",
+          "serial": "AVLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

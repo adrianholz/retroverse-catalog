@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0020642",
+  "title": "DreamWorks Kung Fu Panda",
+  "releases": [
+    {
+      "id": "RVR-0020893",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "DreamWorks Kung Fu Panda (Europe) (De,Es)",
+          "serial": "RVL-RKPY-EUT",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Kung Fu Panda (Europe) (En,Fr,Nl)",
+          "serial": "RVL-RKPP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Kung Fu Panda (Europe) (En,It)",
+          "serial": "RVL-RKPX-EUU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Kung Fu Panda (Japan)",
+          "serial": "RVL-RKPJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Kung Fu Panda (Korea)",
+          "serial": "RVL-RKPK-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Kung Fu Panda (Sweden)",
+          "serial": "RVL-RKPV-SWE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Kung Fu Panda (USA) (En,Fr)",
+          "serial": "RVL-RKPE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

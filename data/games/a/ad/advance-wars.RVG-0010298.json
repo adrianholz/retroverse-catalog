@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0010298",
+  "title": "Advance Wars",
+  "year": 2001,
+  "developer": "Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0010520",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Advance Wars (Europe) (En,Fr,De,Es)",
+          "hash": "f4c2b2fda444dcec1274844b9a764d64",
+          "serial": "AWRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Advance Wars (Europe) (En,Fr,De,Es) (Virtual Console)",
+          "hash": "c3f79dd7eb12b961f5bdd00c05eb37a7",
+          "serial": "AWRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Advance Wars (USA)",
+          "hash": "27f322f5cd535297ab21bc4a41cbfc12",
+          "serial": "AWRE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Advance Wars (USA) (Rev 1)",
+          "hash": "04775a93461d24cf1a7e3346d244e516",
+          "serial": "AWRE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Advance Wars (USA) (Virtual Console)",
+          "hash": "0cf8afe8006793c1c96ade67e872ce84",
+          "serial": "AWRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

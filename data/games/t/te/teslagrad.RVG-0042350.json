@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0042350",
+  "title": "Teslagrad",
+  "releases": [
+    {
+      "id": "RVR-0043014",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Teslagrad (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,No,Pl,Ru,Tr)",
+          "serial": "BLES-02134",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teslagrad (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,No,Pl,Ru,Tr)",
+          "serial": "BLUS-31520",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

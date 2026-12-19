@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0006293",
+  "title": "BattleTanx",
+  "year": 1998,
+  "developer": "The 3DO Company",
+  "releases": [
+    {
+      "id": "RVR-0006339",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "BattleTanx (USA)",
+          "hash": "3406a505c22bac2f40d9bfc6ff08cf86",
+          "serial": "NBXE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BattleTanx (USA) (Limited Run Games)",
+          "hash": "49696f2a8865f26db470f6e0c30b336e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0000956",
+  "title": "Mario Bros.",
+  "releases": [
+    {
+      "id": "RVR-0000956",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Mario Bros. (Europe) (PAL-MA-0)",
+          "hash": "ebe4e0b2bb6194bb3ced8b23b38c896b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Bros. (Europe) (PAL-MC-0, Classic Series)",
+          "hash": "fad7ce18aafd8da059b19c28e3376569",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Bros. (USA) (e-Reader)",
+          "hash": "d7bf2eaec00ee1ccda52bd49eac05e4d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Bros. (World)",
+          "hash": "b51085d9ab4267746a9ed6fc609a98d0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Bros. (World) (Animal Crossing)",
+          "hash": "d67ee6a0a7af959c417ce894470a49cb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

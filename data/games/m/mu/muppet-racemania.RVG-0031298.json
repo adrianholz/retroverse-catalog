@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0031298",
+  "title": "Muppet RaceMania",
+  "releases": [
+    {
+      "id": "RVR-0031962",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Muppet RaceMania (Europe)",
+          "serial": "SCES-02008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Muppet RaceMania (France)",
+          "serial": "SCES-02483",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Muppet RaceMania (Germany)",
+          "serial": "SCES-02484",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Muppet RaceMania (Italy)",
+          "serial": "SCES-02485",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Muppet RaceMania (Spain)",
+          "serial": "SCES-02486",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Muppet RaceMania (USA)",
+          "serial": "SLUS-01237",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

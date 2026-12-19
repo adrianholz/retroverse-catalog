@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0043652",
+  "title": "MTX Mototrax",
+  "releases": [
+    {
+      "id": "RVR-0044316",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "MTX Mototrax (Europe)",
+          "serial": "ULES-00581",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MTX Mototrax (USA)",
+          "serial": "ULUS-10138",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

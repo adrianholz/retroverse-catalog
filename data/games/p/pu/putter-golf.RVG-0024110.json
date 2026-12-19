@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024110",
+  "title": "Putter Golf",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0024681",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Putter Golf (Japan) (Game no Kanzume Otokuyou)",
+          "hash": "925897f4f14d614bca1007c56f0f543e",
+          "serial": "00054503-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Putter Golf (Japan) (Sega Game Toshokan)",
+          "hash": "2fed39c0cc048a5ecd2a91495975b002",
+          "serial": "00054503-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

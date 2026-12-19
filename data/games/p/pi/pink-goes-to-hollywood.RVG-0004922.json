@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004922",
+  "title": "Pink Goes to Hollywood",
+  "year": 1993,
+  "developer": "Manley & Associates",
+  "releases": [
+    {
+      "id": "RVR-0004955",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Pink Goes to Hollywood (Europe)",
+          "hash": "c622b804b4c9282daa58c67e553f150f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pink Goes to Hollywood (USA)",
+          "hash": "a547adcaf7977ccd482278edbbfad684",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

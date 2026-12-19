@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011046",
+  "title": "IK+",
+  "year": 2003,
+  "developer": "Ignition Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0011283",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "IK+ (Europe)",
+          "hash": "f87c40e2be0e80ddb2c044df9fb97069",
+          "serial": "A3KP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "IK+ (USA)",
+          "hash": "cce22f4507ceab482392247b74a8b55a",
+          "serial": "A3KE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

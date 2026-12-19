@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011047",
+  "title": "Ice Age",
+  "year": 2002,
+  "developer": "Artificial Mind & Movement",
+  "releases": [
+    {
+      "id": "RVR-0011284",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Ice Age (Europe) (En,Fr,De,Es,It)",
+          "hash": "b6e949610feec32108b4bdc62d1be4dc",
+          "serial": "AIAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ice Age (Japan)",
+          "hash": "32c77b409455bc4efbfde71d4ca4d256",
+          "serial": "AIAJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ice Age (USA) (En,Fr,Es)",
+          "hash": "4235dbfac776ac1d3c391c740ce28892",
+          "serial": "AIAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

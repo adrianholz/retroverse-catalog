@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0032225",
+  "title": "R4 - Ridge Racer Type 4",
+  "releases": [
+    {
+      "id": "RVR-0032889",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "R4 - Ridge Racer Type 4 (Japan, Asia)",
+          "serial": "SCPS-45356, SLPS-01800",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R4 - Ridge Racer Type 4 (Japan, Asia) (R4 + JogCon)",
+          "serial": "SCPS-45354, SLPS-01798",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R4 - Ridge Racer Type 4 (Korea)",
+          "serial": "SCPS-46001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R4 - Ridge Racer Type 4 (USA)",
+          "serial": "SLUS-00797",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

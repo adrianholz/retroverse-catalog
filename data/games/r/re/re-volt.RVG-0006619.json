@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006619",
+  "title": "Re-Volt",
+  "year": 1999,
+  "developer": "Acclaim Studios London",
+  "releases": [
+    {
+      "id": "RVR-0006665",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Re-Volt (Europe) (En,Fr,De,Es)",
+          "hash": "faa64abb0d222fcc0c6e2515d3805d9f",
+          "serial": "NRVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Re-Volt (USA)",
+          "hash": "3fc4d3187435443455f8355b2d3f8934",
+          "serial": "NRVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

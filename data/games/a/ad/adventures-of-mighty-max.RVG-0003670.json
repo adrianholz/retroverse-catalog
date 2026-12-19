@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0003670",
+  "title": "The Adventures of Mighty Max",
+  "year": 1994,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0003682",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Adventures of Mighty Max, The (Europe)",
+          "hash": "dca672428cf983fa0a79ab9ec3b04285",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023872",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Adventures of Mighty Max, The (Europe)",
+          "hash": "fc296926083a902b0a6eafdf44e651d3",
+          "serial": "T-164056-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Adventures of Mighty Max, The (USA)",
+          "hash": "5a0d9a3c53c0aa7c5b3d67387ab90cd6",
+          "serial": "T-164056-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

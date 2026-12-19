@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024447",
+  "title": "Yogi Bear - Cartoon Capers",
+  "year": 1994,
+  "developer": "Blue Turtle",
+  "releases": [
+    {
+      "id": "RVR-0025090",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Yogi Bear - Cartoon Capers (Europe)",
+          "hash": "ded915ceb879681492b069c4cec0cb5e",
+          "serial": "T-83146-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yogi Bear - Cartoon Capers (USA) (Proto)",
+          "hash": "13cabe429fbe8561ecadbcbbe7a8fda5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

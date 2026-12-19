@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011609",
+  "title": "Pokemon - Edicion Zafiro",
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0011851",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Pokemon - Edicion Zafiro (Spain)",
+          "hash": "cc87721bb3dfa680f15e875edcf0b4dd",
+          "serial": "AXPS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - Edicion Zafiro (Spain) (Rev 1)",
+          "hash": "a40e90f68309ad1fd0b9efe33dcc6ba8",
+          "serial": "AXPS",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043842",
+  "title": "Myst",
+  "releases": [
+    {
+      "id": "RVR-0044506",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Myst (Australia)",
+          "serial": "ULES-00659",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myst (Europe) (En,Fr,De)",
+          "serial": "ULES-00412",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myst (Japan)",
+          "serial": "ULJM-05094",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

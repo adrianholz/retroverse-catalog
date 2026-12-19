@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0021530",
+  "title": "PES 2008 - Pro Evolution Soccer",
+  "releases": [
+    {
+      "id": "RVR-0021781",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "PES 2008 - Pro Evolution Soccer (Europe) (En,Fr,De,Es,It,Pt)",
+          "serial": "RVL-RWEP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2008 - Pro Evolution Soccer (USA) (En,Fr,Es)",
+          "serial": "RVL-RWEE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

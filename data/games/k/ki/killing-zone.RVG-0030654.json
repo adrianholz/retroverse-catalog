@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030654",
+  "title": "Killing Zone",
+  "releases": [
+    {
+      "id": "RVR-0031318",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Killing Zone (Europe)",
+          "serial": "SLES-00446",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killing Zone (Japan)",
+          "serial": "SLPS-00296",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killing Zone (USA)",
+          "serial": "SLUS-00369",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

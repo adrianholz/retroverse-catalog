@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039983",
+  "title": "U - Underwater Unit",
+  "releases": [
+    {
+      "id": "RVR-0040647",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "U - Underwater Unit (Japan)",
+          "serial": "SLPS-20194",
+          "source": "libretro-database"
+        },
+        {
+          "name": "U - Underwater Unit (Japan) (Taikenban)",
+          "serial": "SLPM-60176",
+          "source": "libretro-database"
+        },
+        {
+          "name": "U - Underwater Unit (Korea)",
+          "serial": "SCPS-56011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "U - Underwater Unit (Korea) (Cheheompan)",
+          "serial": "SCKA-90001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

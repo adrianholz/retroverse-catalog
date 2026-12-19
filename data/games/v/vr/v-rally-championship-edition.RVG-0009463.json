@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009463",
+  "title": "V-Rally - Championship Edition",
+  "year": 1999,
+  "developer": "Velez & Dubail",
+  "releases": [
+    {
+      "id": "RVR-0009684",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "V-Rally - Championship Edition (Europe) (En,Fr,De,Es)",
+          "hash": "ec1a1e432cba04e33c408a7dad314997",
+          "source": "libretro-database"
+        },
+        {
+          "name": "V-Rally - Championship Edition (Japan)",
+          "hash": "09fbebc41df99d534290d3033b09814e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

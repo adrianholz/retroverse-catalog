@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0005423",
+  "title": "Super Mario - Yoshi Island",
+  "year": 1995,
+  "developer": "Nintendo EAD",
+  "releases": [
+    {
+      "id": "RVR-0005462",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Super Mario - Yoshi Island (Japan)",
+          "hash": "05f0b393e491ae879cd1e729341c9430",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario - Yoshi Island (Japan) (Rev 1)",
+          "hash": "b6cf9bd3c7c5b5f596ef81da37648f0f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario - Yoshi Island (Japan) (Rev 1) (Sample)",
+          "hash": "cb5d79b1618231c75527b4376b473f8b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario - Yoshi Island (Japan) (Rev 2)",
+          "hash": "c464855c3ee3cd6652dc42fc4bb2be38",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario - Yoshi Island (Japan) (Rev 2) (Sample)",
+          "hash": "b4f54c0c985629418b59cafff3a3a47a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030382",
+  "title": "Iron Man & X-O Manowar in Heavy Metal",
+  "releases": [
+    {
+      "id": "RVR-0031046",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Iron Man & X-O Manowar in Heavy Metal (Europe) (En,Fr,De)",
+          "serial": "SLES-00281",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Iron Man & X-O Manowar in Heavy Metal (Japan)",
+          "serial": "SLPS-00455",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Iron Man & X-O Manowar in Heavy Metal (USA)",
+          "serial": "SLUS-00235",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

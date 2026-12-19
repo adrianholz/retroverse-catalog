@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0041411",
+  "title": "LittleBigPlanet",
+  "releases": [
+    {
+      "id": "RVR-0042075",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "LittleBigPlanet (Asia)",
+          "serial": "BCAS-20058, BCKS-10059",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LittleBigPlanet (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko) (v01.00)",
+          "serial": "BCES-00141",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LittleBigPlanet (Europe, Australia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko) (v02.00)",
+          "serial": "BCES-00141/ANZ, BCES-00141/E, BCES-001412",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LittleBigPlanet (Japan) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "BCJB-95003, BCJS-30018, BCJS-70009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LittleBigPlanet (USA) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi) (v01.00)",
+          "serial": "BCUS-98148",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LittleBigPlanet (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko) (v02.00)",
+          "serial": "BCUS-98199",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

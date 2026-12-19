@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019579",
+  "title": "Kelly Slater's Pro Surfer",
+  "releases": [
+    {
+      "id": "RVR-0019830",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Kelly Slater's Pro Surfer (Europe) (En,Fr,De)",
+          "serial": "DL-DOL-GKSX-EUR, DL-DOL-GKSX-EUU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kelly Slater's Pro Surfer (Europe, Australia)",
+          "serial": "DL-DOL-GKSP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kelly Slater's Pro Surfer (USA)",
+          "serial": "DL-DOL-GKSE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

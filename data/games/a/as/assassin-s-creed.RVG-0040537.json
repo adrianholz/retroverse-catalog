@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0040537",
+  "title": "Assassin's Creed",
+  "releases": [
+    {
+      "id": "RVR-0041201",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Assassin's Creed (Asia) (En,Fr,De,Es,It)",
+          "serial": "BLAS-50038, BLAS-50075",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Assassin's Creed (Europe, Australia) (En,Fr,De,Es,It) (FW1.94)",
+          "serial": "BLES-00158",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Assassin's Creed (Europe, Australia) (En,Fr,De,Es,It) (FW2.00)",
+          "serial": "BLES-00158/ANZ/P, BLES-00158/PAU, BLES-00158/V2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Assassin's Creed (Japan)",
+          "serial": "BLJM-60110",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Assassin's Creed (Korea)",
+          "serial": "BLKS-20049",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Assassin's Creed (Poland)",
+          "serial": "BLES-00288/P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Assassin's Creed (Russia)",
+          "serial": "BLES-00199",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Assassin's Creed (USA, Canada) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30089, BLUS-30089GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

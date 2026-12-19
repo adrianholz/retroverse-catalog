@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0023462",
+  "title": "Air Hockey",
+  "releases": [
+    {
+      "id": "RVR-0023882",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Air Hockey (Brazil) (Mega Drive 4)",
+          "hash": "e413d9bbad2a949de8fe26a4b1d32592",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Air Hockey (Europe) (Sega Reactor)",
+          "hash": "d562d0640d8729a95f5b1d32d53e84e7",
+          "serial": "GM-00000000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

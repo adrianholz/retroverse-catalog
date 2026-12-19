@@ -1,0 +1,20 @@
+{
+  "id": "RVG-0001101",
+  "title": "Ninja Gaiden",
+  "year": 1989,
+  "developer": "Tecmo",
+  "releases": [
+    {
+      "id": "RVR-0001101",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Ninja Gaiden (USA)",
+          "hash": "07c1b92ae9b78f209075a8cc6d3eebf0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

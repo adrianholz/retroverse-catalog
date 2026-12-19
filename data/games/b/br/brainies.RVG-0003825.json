@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003825",
+  "title": "The Brainies",
+  "year": 1993,
+  "developer": "Altreid Concept",
+  "releases": [
+    {
+      "id": "RVR-0003842",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Brainies, The (Europe)",
+          "hash": "ed661a0826baac2908596fa2b2a023ba",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brainies, The (USA)",
+          "hash": "ef8f6f5d9f26f5af70b0892cc4fdea21",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

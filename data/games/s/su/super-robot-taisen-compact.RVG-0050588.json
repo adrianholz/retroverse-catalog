@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0050588",
+  "title": "Super Robot Taisen Compact",
+  "developer": "TOSE",
+  "releases": [
+    {
+      "id": "RVR-0051386",
+      "system": "wonderswan",
+      "versions": [
+        {
+          "name": "Super Robot Taisen Compact (Japan)",
+          "hash": "4f678ef6dd98bd4c0ebad56271528857",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Robot Taisen Compact (Japan) (Rev 1)",
+          "hash": "5c4c57fbc68c5248cace4cb325236a83",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Robot Taisen Compact (Japan) (Rev 2)",
+          "hash": "bd6d4cb18dbd098a797d6c09fad23ccd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

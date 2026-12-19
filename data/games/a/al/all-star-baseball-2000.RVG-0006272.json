@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006272",
+  "title": "All-Star Baseball 2000",
+  "year": 1999,
+  "developer": "Iguana Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0006318",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "All-Star Baseball 2000 (Europe)",
+          "hash": "90448c4175ee9d0247674474dcabdfed",
+          "serial": "NBEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "All-Star Baseball 2000 (USA)",
+          "hash": "aada358ce97f06c4df5bf55987268844",
+          "serial": "NBEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

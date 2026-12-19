@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006616",
+  "title": "Rayman 2 - The Great Escape",
+  "year": 1999,
+  "developer": "Ubi Pictures",
+  "releases": [
+    {
+      "id": "RVR-0006662",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Rayman 2 - The Great Escape (Europe) (En,Fr,De,Es,It)",
+          "hash": "5dbbfd5ace8222fa8fe51be113453c13",
+          "serial": "NY2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman 2 - The Great Escape (USA) (En,Fr,De,Es,It)",
+          "hash": "03aa4d09fde77eed9b95be68e603d233",
+          "serial": "NY2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

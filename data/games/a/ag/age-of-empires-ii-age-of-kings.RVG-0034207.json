@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034207",
+  "title": "Age of Empires II - The Age of Kings",
+  "releases": [
+    {
+      "id": "RVR-0034871",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Age of Empires II - The Age of Kings (Europe) (En,Fr,De,Es,It) (v1.20)",
+          "serial": "SLES-50282",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Age of Empires II - The Age of Kings (Europe) (En,Fr,De,Es,It) (v2.00)",
+          "serial": "SLES-50282",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Age of Empires II - The Age of Kings (Japan)",
+          "serial": "SLPM-62076",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

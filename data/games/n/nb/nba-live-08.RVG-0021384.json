@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021384",
+  "title": "NBA Live 08",
+  "releases": [
+    {
+      "id": "RVR-0021635",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "NBA Live 08 (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RNBX-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 08 (UK)",
+          "serial": "RVL-RNBP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 08 (USA)",
+          "serial": "RVL-RNBE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

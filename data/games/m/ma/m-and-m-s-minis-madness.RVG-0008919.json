@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0008919",
+  "title": "M&M's Minis Madness",
+  "year": 2000,
+  "developer": "Pipe Dream Interactive",
+  "releases": [
+    {
+      "id": "RVR-0009132",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "M&M's Minis Madness (Europe)",
+          "hash": "0bfac235a5bd9cd57d7b3e7e83993458",
+          "source": "libretro-database"
+        },
+        {
+          "name": "M&M's Minis Madness (Germany)",
+          "hash": "0650cbe5e04f8968d5c09740af7aa152",
+          "source": "libretro-database"
+        },
+        {
+          "name": "M&M's Minis Madness (USA)",
+          "hash": "c7bcdd8ace2dfac5fdce889880472f80",
+          "source": "libretro-database"
+        },
+        {
+          "name": "M&M's Minis Madness (USA) (Sample)",
+          "hash": "71b646ac71dbae8984995ef51324f5f5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

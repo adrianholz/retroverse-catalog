@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032166",
+  "title": "Project Overkill",
+  "releases": [
+    {
+      "id": "RVR-0032830",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Project Overkill (Europe)",
+          "serial": "SLES-00500",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Project Overkill (USA)",
+          "serial": "SLUS-00045",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0051134",
+  "title": "Strahl",
+  "releases": [
+    {
+      "id": "RVR-0051936",
+      "system": "3do",
+      "versions": [
+        {
+          "name": "Strahl (Japan)",
+          "serial": "FZ-SJ4651",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Strahl (USA)",
+          "serial": "FZ-SM4651",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

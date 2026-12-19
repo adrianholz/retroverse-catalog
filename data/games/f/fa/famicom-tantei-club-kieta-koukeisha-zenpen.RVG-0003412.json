@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0003412",
+  "title": "Famicom Tantei Club - Kieta Koukeisha - Zenpen",
+  "year": 1988,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0003416",
+      "system": "fds",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Famicom Tantei Club - Kieta Koukeisha - Zenpen (Japan) (DV 1, 3)",
+          "hash": "0bdff1170becc5d77c7133839b5fd3cf",
+          "serial": "TC1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Famicom Tantei Club - Kieta Koukeisha - Zenpen (Japan) (DV 3) (3DS Virtual Console)",
+          "hash": "0082d7bbe5f6a970c16adb0691c3cc8b",
+          "serial": "TC1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Famicom Tantei Club - Kieta Koukeisha - Zenpen (Japan) (DV 3) (Wii and Wii U Virtual Console)",
+          "hash": "416d9131b5607cc5bc9404e5b2489e39",
+          "serial": "TC1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011831",
+  "title": "Shrek 2 - Beg for Mercy",
+  "year": 2004,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0012079",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Shrek 2 - Beg for Mercy (Europe) (Fr,De,Es,It)",
+          "hash": "b81b9913a787699cf76b0b4807518956",
+          "serial": "BSIX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shrek 2 - Beg for Mercy (USA, Europe)",
+          "hash": "c8a0ce6010243c1b4a05458344c9fc31",
+          "serial": "BSIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

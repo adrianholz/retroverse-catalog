@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039837",
+  "title": "Tiger Woods PGA Tour 2005",
+  "releases": [
+    {
+      "id": "RVR-0040501",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 2005 (Europe) (En,Fr,De,Sv) (v1.01)",
+          "serial": "SLES-52509",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 2005 (Europe, Australia) (En,Fr,De,Sv) (v2.00)",
+          "serial": "SLES-52509",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 2005 (USA)",
+          "serial": "SLUS-21002",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

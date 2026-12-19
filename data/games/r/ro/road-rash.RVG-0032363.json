@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032363",
+  "title": "Road Rash",
+  "releases": [
+    {
+      "id": "RVR-0033027",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Road Rash (Europe)",
+          "serial": "SLES-00158",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Road Rash (Japan)",
+          "serial": "SLPS-00243",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Road Rash (USA)",
+          "serial": "SLUS-00035",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

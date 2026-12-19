@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0049271",
+  "title": "Gremlins",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0049972",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Gremlins (USA)",
+          "hash": "01cb3e8dfab7203a9c62ba3b94b4e59f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050458",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Gremlins (USA)",
+          "hash": "dc271e475b4766e80151f1da5b764e52",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

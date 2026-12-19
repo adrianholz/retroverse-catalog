@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0052083",
+  "title": "Space Ace",
+  "releases": [
+    {
+      "id": "RVR-0052885",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Space Ace (Europe)",
+          "serial": "810-0073, 818-0017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Ace (USA)",
+          "serial": "310-690-059-2, 310690059-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

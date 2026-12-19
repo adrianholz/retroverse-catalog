@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0049214",
+  "title": "Escape from the Mindmaster",
+  "year": 1982,
+  "developer": "Starpath Corporation",
+  "releases": [
+    {
+      "id": "RVR-0049915",
+      "system": "atari2600",
+      "year": 1982,
+      "versions": [
+        {
+          "name": "Escape from the Mindmaster (USA)",
+          "hash": "81f4f0285f651399a12ff2e2f35bab77",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053173",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Escape from the Mindmaster (USA) (Proto)",
+          "hash": "abe178883b62a738c692a2656a03a77e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

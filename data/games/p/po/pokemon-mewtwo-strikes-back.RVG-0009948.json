@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0009948",
+  "title": "Pokemon - Mewtwo Strikes Back",
+  "releases": [
+    {
+      "id": "RVR-0010170",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Pokemon - Mewtwo Strikes Back (Taiwan) (En) (Unl)",
+          "hash": "ef5566473e95b1d4413b0e2e858ac56d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - Mewtwo Strikes Back (Taiwan) (Zh) (Unl)",
+          "hash": "d1bf9c15a1499231d6f2a8f0c4dd9041",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

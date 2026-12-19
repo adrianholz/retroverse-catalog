@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045380",
+  "title": "Mace Griffin - Bounty Hunter",
+  "releases": [
+    {
+      "id": "RVR-0046044",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Mace Griffin - Bounty Hunter (Europe) (En,Fr,Es,It)",
+          "serial": "VV-017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mace Griffin - Bounty Hunter (Germany) (En,De)",
+          "serial": "VV-017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mace Griffin - Bounty Hunter (USA, Korea)",
+          "serial": "VU-024",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

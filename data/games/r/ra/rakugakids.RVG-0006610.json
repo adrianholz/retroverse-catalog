@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006610",
+  "title": "Rakugakids",
+  "year": 1998,
+  "developer": "Konami Computer Entertainment Kobe",
+  "releases": [
+    {
+      "id": "RVR-0006656",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Rakugakids (Europe)",
+          "hash": "167a3502f06cf0eef56758533f3d0e52",
+          "serial": "NKRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rakugakids (Japan)",
+          "hash": "813ad5c00bad7c4d41f8558cecedae51",
+          "serial": "NKRJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

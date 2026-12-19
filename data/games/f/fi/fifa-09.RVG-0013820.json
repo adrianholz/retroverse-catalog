@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013820",
+  "title": "FIFA 09",
+  "releases": [
+    {
+      "id": "RVR-0014070",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "FIFA 09 (Europe) (En,Fr,De,Es,It)",
+          "serial": "CF9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 09 (Korea)",
+          "serial": "CF9K",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

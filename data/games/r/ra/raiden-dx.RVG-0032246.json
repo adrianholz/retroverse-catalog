@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032246",
+  "title": "Raiden DX",
+  "releases": [
+    {
+      "id": "RVR-0032910",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Raiden DX (Japan)",
+          "serial": "SLPS-00728",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Raiden DX (Japan) (Major Wave)",
+          "serial": "SLPM-86656",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

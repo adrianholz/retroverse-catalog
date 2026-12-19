@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039635",
+  "title": "Swing Away Golf",
+  "releases": [
+    {
+      "id": "RVR-0040299",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Swing Away Golf (Europe)",
+          "serial": "SLES-50033",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Swing Away Golf (USA)",
+          "serial": "SLUS-20096",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

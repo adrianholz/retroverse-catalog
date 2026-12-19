@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020550",
+  "title": "Disney High School Musical - Sing It!",
+  "releases": [
+    {
+      "id": "RVR-0020801",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Disney High School Musical - Sing It! (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RI2P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney High School Musical - Sing It! (USA) (En,Fr)",
+          "serial": "RVL-RI2E-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney High School Musical - Sing It! (USA) (En,Fr) (Rev 1)",
+          "serial": "RVL-RI2E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

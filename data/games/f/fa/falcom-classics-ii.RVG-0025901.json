@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025901",
+  "title": "Falcom Classics II",
+  "releases": [
+    {
+      "id": "RVR-0026565",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Falcom Classics II (Japan)",
+          "serial": "T-31505G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Falcom Classics II (Japan) (Genteiban)",
+          "serial": "T-31504G, T-31507G",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

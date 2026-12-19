@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0023728",
+  "title": "Fantasia",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0024208",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Fantasia (USA, Europe)",
+          "hash": "69c60599bcff0eb53a49dbaf09dbfc02",
+          "serial": "MK-1021-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantasia (USA, Europe) (Sega Channel)",
+          "hash": "69f12c5d7b00175c258d56a09144a162",
+          "serial": "MK-1021-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantasia (World) (Rev A)",
+          "hash": "b0ecd4849a231fe70fe87532ff19913f",
+          "serial": "MK-1021-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

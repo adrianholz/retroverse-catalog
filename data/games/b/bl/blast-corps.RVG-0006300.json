@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006300",
+  "title": "Blast Corps",
+  "year": 1997,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0006346",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Blast Corps (Europe) (En,De)",
+          "hash": "889d4d337ad11ce94357511c725eab6a",
+          "serial": "NBCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blast Corps (USA)",
+          "hash": "a8dfdff49144627492da9b0b65b91845",
+          "serial": "NBCE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blast Corps (USA) (Rev 1)",
+          "hash": "5875fc73069077c93e214233b60f0bdc",
+          "serial": "NBCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

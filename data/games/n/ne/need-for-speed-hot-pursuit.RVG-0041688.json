@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041688",
+  "title": "Need for Speed - Hot Pursuit",
+  "releases": [
+    {
+      "id": "RVR-0042352",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Need for Speed - Hot Pursuit (Asia) (En,Zh)",
+          "serial": "BLAS-50265, BLAS-50266",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Hot Pursuit (Europe) (En,Pl,Ru)",
+          "serial": "BLES-00950/LE, BLES-00950/RUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Hot Pursuit (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+          "serial": "BLES-00949",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Hot Pursuit (Japan)",
+          "serial": "BLJM-60421",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Hot Pursuit (USA, Asia) (En,Fr,Es)",
+          "serial": "BLAS-50263, BLUS-30566LE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

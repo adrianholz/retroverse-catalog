@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017548",
+  "title": "Yamaha Supercross",
+  "releases": [
+    {
+      "id": "RVR-0017799",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Yamaha Supercross (Europe) (En,Fr,De,Es,It)",
+          "serial": "YQXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yamaha Supercross (USA)",
+          "serial": "YQXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022521",
+  "title": "Lord of Sword",
+  "year": 1988,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022783",
+      "system": "mastersystem",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Lord of Sword (Japan)",
+          "hash": "a5736126ed7e8569a189065ec20adf72",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lord of the Sword (USA, Europe, Brazil) (En)",
+          "hash": "b80f87887881343e5705ff3cce93c5f1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

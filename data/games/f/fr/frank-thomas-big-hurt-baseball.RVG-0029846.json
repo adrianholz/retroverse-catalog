@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029846",
+  "title": "Frank Thomas Big Hurt Baseball",
+  "releases": [
+    {
+      "id": "RVR-0030510",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Frank Thomas Big Hurt Baseball (Europe)",
+          "serial": "SLES-00100",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Frank Thomas Big Hurt Baseball (Japan)",
+          "serial": "SLPS-00453",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Frank Thomas Big Hurt Baseball (USA)",
+          "serial": "SLUS-00010",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

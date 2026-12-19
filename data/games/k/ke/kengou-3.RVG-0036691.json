@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036691",
+  "title": "Kengou 3",
+  "releases": [
+    {
+      "id": "RVR-0037355",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Kengou 3 (Japan)",
+          "serial": "SLPM-65700, SLPM-74220",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kengou 3 (Japan) (Taikenban)",
+          "serial": "SLPM-61086",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

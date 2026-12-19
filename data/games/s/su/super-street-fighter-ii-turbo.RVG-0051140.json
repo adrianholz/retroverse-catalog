@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0051140",
+  "title": "Super Street Fighter II Turbo",
+  "releases": [
+    {
+      "id": "RVR-0051942",
+      "system": "3do",
+      "versions": [
+        {
+          "name": "Super Street Fighter II Turbo (Europe)",
+          "serial": "FZ-SE3851",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter II Turbo (Germany)",
+          "serial": "FZ-SE3851G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter II Turbo (USA)",
+          "serial": "FZ-SM3851",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter II Turbo (USA) (Rev 2)",
+          "serial": "FZ-SM3851",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter II Turbo (USA, Canada) (Rev 1)",
+          "serial": "FZ-SC3851, FZ-SM3851",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

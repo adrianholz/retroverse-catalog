@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0003445",
+  "title": "Ice Hockey",
+  "year": 1988,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0003453",
+      "system": "fds",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Ice Hockey (Japan)",
+          "hash": "0535c15240c5476d66067f755ed0534d",
+          "serial": "ICE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

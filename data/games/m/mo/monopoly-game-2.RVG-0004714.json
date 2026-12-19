@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0004714",
+  "title": "The Monopoly Game 2",
+  "year": 1995,
+  "developer": "Tomcat System",
+  "releases": [
+    {
+      "id": "RVR-0004744",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Monopoly Game 2, The (Japan)",
+          "hash": "66bdc87951137d6322c27fff51d45be7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monopoly Game 2, The (Japan) (Rev 1)",
+          "hash": "c31b895cf55e197d2ce56d2856861f5b",
+          "serial": "AMLJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

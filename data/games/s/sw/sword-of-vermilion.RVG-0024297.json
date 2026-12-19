@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024297",
+  "title": "Sword of Vermilion",
+  "releases": [
+    {
+      "id": "RVR-0024905",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Sword of Vermilion (USA, Europe)",
+          "hash": "a742836dc29ee51cf6d985191820ae4e",
+          "serial": "00005502-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sword of Vermilion (USA, Europe) (Sega Channel)",
+          "hash": "a8cf66d11fe76da86181d7e8f7f9c759",
+          "serial": "00005502-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

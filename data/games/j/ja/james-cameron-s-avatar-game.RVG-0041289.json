@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041289",
+  "title": "James Cameron's Avatar - The Game",
+  "releases": [
+    {
+      "id": "RVR-0041953",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "James Cameron's Avatar - The Game (Europe) (En,Fr,Es)",
+          "serial": "BLES-00753",
+          "source": "libretro-database"
+        },
+        {
+          "name": "James Cameron's Avatar - The Game (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+          "serial": "BLES-00667",
+          "source": "libretro-database"
+        },
+        {
+          "name": "James Cameron's Avatar - The Game (Japan)",
+          "serial": "BLJM-60186",
+          "source": "libretro-database"
+        },
+        {
+          "name": "James Cameron's Avatar - The Game (USA, Asia) (En,Fr,Es)",
+          "serial": "BLAS-50161, BLUS-30374",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

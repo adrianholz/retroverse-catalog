@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0049570",
+  "title": "Star Wars - Return of the Jedi - Death Star Battle",
+  "developer": "Parker Brothers",
+  "releases": [
+    {
+      "id": "RVR-0050277",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Star Wars - Return of the Jedi - Death Star Battle (Europe)",
+          "hash": "cb9b2e9806a7fbab3d819cfe15f0f05a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Return of the Jedi - Death Star Battle (USA)",
+          "hash": "5336f86f6b982cc925532f2e80aa1e17",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050508",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Star Wars - Return of the Jedi - Death Star Battle (USA)",
+          "hash": "a2831487ab0b0b647aa590fb2b834dd9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011031",
+  "title": "Hot Wheels - World Race",
+  "year": 2003,
+  "developer": "Climax Group",
+  "releases": [
+    {
+      "id": "RVR-0011267",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Hot Wheels - World Race (Europe)",
+          "hash": "43add71f5171685444fe591415ffae05",
+          "serial": "BHWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hot Wheels - World Race (USA)",
+          "hash": "91cc97b4023b7876f4ac783c2c4de2bd",
+          "serial": "BHWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

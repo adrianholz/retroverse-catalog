@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0045085",
+  "title": "Disney-Pixar Cars",
+  "releases": [
+    {
+      "id": "RVR-0045749",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Disney-Pixar Cars (Europe)",
+          "serial": "TQ-242",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars (France)",
+          "serial": "TQ-242",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars (Germany)",
+          "serial": "TQ-242",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars (USA)",
+          "serial": "TQ-242",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0030815",
+  "title": "Legacy of Kain - Soul Reaver",
+  "releases": [
+    {
+      "id": "RVR-0031479",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Legacy of Kain - Soul Reaver (Europe)",
+          "serial": "SLES-01301",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legacy of Kain - Soul Reaver (France)",
+          "serial": "SLES-02024",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legacy of Kain - Soul Reaver (Germany)",
+          "serial": "SLES-02025",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legacy of Kain - Soul Reaver (Italy)",
+          "serial": "SLES-02027",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legacy of Kain - Soul Reaver (Spain)",
+          "serial": "SLES-02026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legacy of Kain - Soul Reaver (USA)",
+          "serial": "SLUS-00708, SLUS-00708CE, SLUS-00708GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

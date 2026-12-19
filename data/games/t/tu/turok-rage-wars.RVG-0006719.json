@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0006719",
+  "title": "Turok - Rage Wars",
+  "year": 1999,
+  "developer": "Acclaim Studios Austin",
+  "releases": [
+    {
+      "id": "RVR-0006766",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Turok - Rage Wars (Europe)",
+          "hash": "dba166a42710f40dc78dc52eb37b0be6",
+          "serial": "NRWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turok - Rage Wars (Europe) (En,Fr,It)",
+          "hash": "241cf94bed487fff62ffb7b846da46ab",
+          "serial": "NRWX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turok - Rage Wars (USA)",
+          "hash": "cf5b28578fd62fa1ff8690079f5d68f5",
+          "serial": "NRWE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turok - Rage Wars (USA) (Rev 1)",
+          "hash": "9b2ffe72080b03a5f92eb87ea849cac4",
+          "serial": "NRWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

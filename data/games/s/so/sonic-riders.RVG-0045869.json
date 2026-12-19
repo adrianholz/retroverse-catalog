@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045869",
+  "title": "Sonic Riders",
+  "releases": [
+    {
+      "id": "RVR-0046533",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Sonic Riders (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "SE-135",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Riders (Japan)",
+          "serial": "SE-135",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Riders (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "SE-135",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

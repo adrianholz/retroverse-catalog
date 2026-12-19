@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011534",
+  "title": "Over the Hedge",
+  "year": 2006,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0011773",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Over the Hedge (Europe)",
+          "hash": "0f7f9dc0c967029f8686ece3b9385c71",
+          "serial": "BH5P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Over the Hedge (USA)",
+          "hash": "123978146274e2c7711209aba22ee244",
+          "serial": "BH5E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

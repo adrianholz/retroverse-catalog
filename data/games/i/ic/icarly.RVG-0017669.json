@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017669",
+  "title": "iCarly",
+  "releases": [
+    {
+      "id": "RVR-0017920",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "iCarly (Australia) (NDSi Enhanced)",
+          "serial": "VICU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "iCarly (Europe) (En,Fr,De,Es,It,Nl) (NDSi Enhanced)",
+          "serial": "VICP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "iCarly (USA) (En,Fr) (NDSi Enhanced)",
+          "serial": "VICE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

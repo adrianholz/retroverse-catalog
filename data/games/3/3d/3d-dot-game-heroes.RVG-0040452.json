@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040452",
+  "title": "3D Dot Game Heroes",
+  "releases": [
+    {
+      "id": "RVR-0041116",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "3D Dot Game Heroes (Europe)",
+          "serial": "BLES-00875",
+          "source": "libretro-database"
+        },
+        {
+          "name": "3D Dot Game Heroes (Japan, Korea)",
+          "serial": "BCKS-10098, BLJM-60180",
+          "source": "libretro-database"
+        },
+        {
+          "name": "3D Dot Game Heroes (USA)",
+          "serial": "BLUS-30490",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

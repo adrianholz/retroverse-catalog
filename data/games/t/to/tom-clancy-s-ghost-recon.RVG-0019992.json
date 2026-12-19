@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019992",
+  "title": "Tom Clancy's Ghost Recon",
+  "releases": [
+    {
+      "id": "RVR-0020243",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Tom Clancy's Ghost Recon (Europe) (En,Fr,Es,It)",
+          "serial": "DL-DOL-GGRP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon (Germany)",
+          "serial": "DL-DOL-GGRD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon (USA)",
+          "serial": "DL-DOL-GGRE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

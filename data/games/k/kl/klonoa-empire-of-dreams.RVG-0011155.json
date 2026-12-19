@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011155",
+  "title": "Klonoa - Empire of Dreams",
+  "year": 2001,
+  "developer": "Now Production",
+  "releases": [
+    {
+      "id": "RVR-0011392",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Klonoa - Empire of Dreams (Europe)",
+          "hash": "31d227735fbc8220de9f1a93da10e199",
+          "serial": "AKLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Klonoa - Empire of Dreams (USA)",
+          "hash": "f4f23f40e29451150b46d4bbdef63f13",
+          "serial": "AKLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0016006",
+  "title": "Picross 3D",
+  "releases": [
+    {
+      "id": "RVR-0016256",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Picross 3D (Europe) (En,Fr,De,Es,It)",
+          "serial": "C6PP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Picross 3D (Europe) (En,Fr,De,Es,It) (Wii U Virtual Console)",
+          "serial": "WUP-N-DA8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Picross 3D (USA) (En,Fr,Es)",
+          "serial": "C6PE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Picross 3D (USA) (En,Fr,Es) (Wii U Virtual Console)",
+          "serial": "WUP-N-DA8E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

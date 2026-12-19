@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0003678",
+  "title": "Aerobiz Supersonic",
+  "year": 1993,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0003690",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Aerobiz Supersonic (USA)",
+          "hash": "6c0df9ca9f3f05141c5df69e7ad4d004",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023878",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Aerobiz Supersonic (USA)",
+          "hash": "1269f44e846a88a2de945de082428b39",
+          "serial": "T-76136-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

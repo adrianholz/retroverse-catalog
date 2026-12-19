@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0010524",
+  "title": "Chessmaster",
+  "year": 2002,
+  "releases": [
+    {
+      "id": "RVR-0010753",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Chessmaster (Europe)",
+          "hash": "358c87fe02d8ce7207fb101839bbb820",
+          "serial": "ACYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chessmaster (France)",
+          "hash": "db39085a6f31b5f506420a83973ad0fa",
+          "serial": "ACYF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chessmaster (Germany)",
+          "hash": "d52806f7bf178947921aa0413f3cc633",
+          "serial": "ACYD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chessmaster (USA)",
+          "hash": "da7d71352fd92c7e44de1d7341042f27",
+          "serial": "ACYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

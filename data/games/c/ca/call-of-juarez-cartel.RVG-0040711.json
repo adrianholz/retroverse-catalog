@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040711",
+  "title": "Call of Juarez - The Cartel",
+  "releases": [
+    {
+      "id": "RVR-0041375",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Call of Juarez - The Cartel (Europe) (En,Fr,De,Es,It,Nl,Pl,Ru)",
+          "serial": "BLES-01352",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Juarez - The Cartel (Japan)",
+          "serial": "BLJM-60999",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Juarez - The Cartel (USA) (En,Fr,Es)",
+          "serial": "BLUS-30795",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

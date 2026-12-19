@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0050355",
+  "title": "Magical Drop Pocket",
+  "year": 1999,
+  "developer": "SAS Sakata",
+  "releases": [
+    {
+      "id": "RVR-0051146",
+      "system": "ngpc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Magical Drop Pocket (Japan)",
+          "hash": "ae92cd3536577bd18f03f34b475c26d6",
+          "serial": "0048",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magical Drop Pocket (USA, Europe)",
+          "hash": "6acfef5fe57d592ea7321e0e440c4ecf",
+          "serial": "0058",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

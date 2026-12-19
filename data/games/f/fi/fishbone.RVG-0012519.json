@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0012519",
+  "title": "Fishbone",
+  "developer": "ThunderStruck",
+  "releases": [
+    {
+      "id": "RVR-0012769",
+      "system": "virtualboy",
+      "versions": [
+        {
+          "name": "Fishbone (World) (Aftermarket) (Unl)",
+          "hash": "eee8be03986ddbc3ada91b10a543f17e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fishbone (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "5db98a9e661512105b93268d4f80adfd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fishbone (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "919c64e6a2d4d1d952df1e8e8f5ccb64",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fishbone (World) (Demo 3) (Aftermarket) (Unl)",
+          "hash": "fcb59e8ab2a38ea21f1c7dfb46fa7416",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

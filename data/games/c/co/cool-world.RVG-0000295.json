@@ -1,0 +1,48 @@
+{
+  "id": "RVG-0000295",
+  "title": "Cool World",
+  "year": 1993,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0000295",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Cool World (USA)",
+          "hash": "87fdb31c0918a9907121032c950f1267",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0003940",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Cool World (Europe)",
+          "hash": "ab73faedc1409c5ea13bd5ec56b10c6c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cool World (USA)",
+          "hash": "ab16565f70e427d048a0d8ddab577139",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007103",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Cool World (USA, Europe)",
+          "hash": "79bb2ba29c937253dd964142713a7869",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013395",
+  "title": "DJ Star",
+  "releases": [
+    {
+      "id": "RVR-0013645",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "DJ Star (Europe) (En,Fr,De,Es,It)",
+          "serial": "C7LP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DJ Star (USA) (En,Fr,Es)",
+          "serial": "B3JE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

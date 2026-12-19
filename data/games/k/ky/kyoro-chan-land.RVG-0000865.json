@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0000865",
+  "title": "Kyoro-chan Land",
+  "year": 1992,
+  "developer": "Bits Studios",
+  "releases": [
+    {
+      "id": "RVR-0000865",
+      "system": "nes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Kyoro-chan Land (Japan)",
+          "hash": "d9b7bfd1a6d9773e64b0a8b46b43b7f3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007501",
+      "system": "gb",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Kyoro-chan Land (Japan)",
+          "hash": "fb8540a7262842083991f4aa2a6330d5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

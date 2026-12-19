@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001575",
+  "title": "Tetris 2 + Bombliss",
+  "releases": [
+    {
+      "id": "RVR-0001575",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Tetris 2 + Bombliss (Japan) (En)",
+          "hash": "d270d530a6287d3fc3055b613eb3f52a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris 2 + Bombliss (Japan) (En) (Rev 1)",
+          "hash": "f94c915a3d818b02075ad39ddf1575d4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

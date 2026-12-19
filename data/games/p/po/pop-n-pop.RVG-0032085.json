@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032085",
+  "title": "Pop n' Pop",
+  "releases": [
+    {
+      "id": "RVR-0032749",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Pop n' Pop (Europe)",
+          "serial": "SLES-01971",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pop'n Pop (Japan, Asia)",
+          "serial": "SCPS-45338, SLPS-01636",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

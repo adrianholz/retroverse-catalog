@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024094",
+  "title": "Power Drive",
+  "year": 1994,
+  "developer": "U.S. Gold",
+  "releases": [
+    {
+      "id": "RVR-0024660",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Power Drive (Europe) (En,Fr,De,Es,Pt)",
+          "hash": "1932eab601f3b15f259dc0961e468bcc",
+          "serial": "T7914650-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Drive (USA) (En,Fr,De,Es,Pt) (Sega Channel)",
+          "hash": "73011012d672b4529c02d2fce2f177a8",
+          "serial": "T79146-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031524",
+  "title": "Nickelodeon Rugrats - Search for Reptar",
+  "releases": [
+    {
+      "id": "RVR-0032188",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Nickelodeon Rugrats - Search for Reptar (Europe)",
+          "serial": "SLES-01538",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Rugrats - Search for Reptar (USA)",
+          "serial": "SLUS-00650",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Rugrats - Search for Reptar (USA) (Trade Demo)",
+          "serial": "SLUS-80650",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

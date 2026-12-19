@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011774",
+  "title": "Scooby-Doo! - Mystery Mayhem",
+  "year": 2003,
+  "developer": "Artificial Mind & Movement",
+  "releases": [
+    {
+      "id": "RVR-0012020",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Scooby-Doo! - Mystery Mayhem (Europe) (En,Fr,De)",
+          "hash": "9cff0577973c0219738da5995edcf3ae",
+          "serial": "BMMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scooby-Doo! - Mystery Mayhem (USA) (En,Fr)",
+          "hash": "c8e45043d61075471f8ee3d05862d960",
+          "serial": "BMME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

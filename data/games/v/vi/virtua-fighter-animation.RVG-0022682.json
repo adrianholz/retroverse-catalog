@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022682",
+  "title": "Virtua Fighter Animation",
+  "developer": "Aspect",
+  "releases": [
+    {
+      "id": "RVR-0022951",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Virtua Fighter Animation (Brazil) (En)",
+          "hash": "fdc90edb44d2a2236ab9c29d2f073d3c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023747",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Virtua Fighter Animation (USA, Europe)",
+          "hash": "db315b11c28f8be4ecdac77759e889de",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036440",
+  "title": "Jak 3",
+  "releases": [
+    {
+      "id": "RVR-0037104",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Jak 3 (Europe, Australia) (En,Fr,De,Es,It,Pt,Ru)",
+          "serial": "SCES-52460",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jak 3 (Korea) (En,Fr,De,Es,It,Pt,Ko,Ru)",
+          "serial": "SCKA-20040",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jak 3 (USA) (En,Fr,De,Es,It,Pt,Ru)",
+          "serial": "SCUS-97330, SCUS-97516",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

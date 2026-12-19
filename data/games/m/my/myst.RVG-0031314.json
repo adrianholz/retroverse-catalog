@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0031314",
+  "title": "Myst",
+  "releases": [
+    {
+      "id": "RVR-0031978",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Myst (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-00218",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myst (Japan)",
+          "serial": "SLPS-00024",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myst (Japan) (Rev 1)",
+          "serial": "SLPS-00024",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myst (Japan) (Rev 2)",
+          "serial": "SLPS-00024, SLPS-02924, SLPS-91023, SLPS-91123",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myst (USA)",
+          "serial": "SCUS-94602",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

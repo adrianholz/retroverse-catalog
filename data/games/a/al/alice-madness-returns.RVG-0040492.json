@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040492",
+  "title": "Alice - Madness Returns",
+  "releases": [
+    {
+      "id": "RVR-0041156",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Alice - Madness Returns (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "BLES-01265",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alice - Madness Returns (Japan)",
+          "serial": "BLJM-60359",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alice - Madness Returns (USA, Asia) (En,Fr,De,Es,It)",
+          "serial": "BLAS-50348, BLUS-30607",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

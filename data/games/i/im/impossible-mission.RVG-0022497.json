@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0022497",
+  "title": "Impossible Mission",
+  "developer": "Epyx",
+  "releases": [
+    {
+      "id": "RVR-0022758",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Impossible Mission (Europe, Brazil) (En)",
+          "hash": "af51ab03a173dec28c9241532227cd64",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050557",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Impossible Mission (Europe)",
+          "hash": "80dead01ea2db5045f6f4443faa6fce8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Impossible Mission (USA)",
+          "hash": "baebc9246c087e893dfa489632157180",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Impossible Mission (USA) (Rev 1) (Proto)",
+          "hash": "55c959a86b7bbb78b85a3fb3dbafeb6d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

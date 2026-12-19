@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035226",
+  "title": "Disney's Peter Pan - The Legend of Never Land",
+  "releases": [
+    {
+      "id": "RVR-0035890",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Disney's Peter Pan - The Legend of Never Land (Europe) (En,Es)",
+          "serial": "SCES-505222",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's Peter Pan - The Legend of Never Land (Europe) (Fr,De,It,Nl,Pt)",
+          "serial": "SCES-50526",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's Peter Pan - The Legend of Never Land (Scandinavia) (Sv,No,Da,Fi)",
+          "serial": "SCES-50531, SCES-505312",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

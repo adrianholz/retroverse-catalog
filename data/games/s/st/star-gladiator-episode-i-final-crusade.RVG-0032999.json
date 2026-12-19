@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032999",
+  "title": "Star Gladiator - Episode I - Final Crusade",
+  "releases": [
+    {
+      "id": "RVR-0033663",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Star Gladiator - Episode I - Final Crusade (Europe)",
+          "serial": "SLES-00495",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Gladiator - Episode I - Final Crusade (Japan)",
+          "serial": "SLPS-00539",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Gladiator - Episode I - Final Crusade (USA)",
+          "serial": "SLUS-00372",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

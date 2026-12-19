@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029749",
+  "title": "Fighter Maker",
+  "releases": [
+    {
+      "id": "RVR-0030413",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Fighter Maker (Europe)",
+          "serial": "SLES-02515",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighter Maker (USA)",
+          "serial": "SLUS-00641",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

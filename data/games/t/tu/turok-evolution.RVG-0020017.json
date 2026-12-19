@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020017",
+  "title": "Turok - Evolution",
+  "releases": [
+    {
+      "id": "RVR-0020268",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Turok - Evolution (Europe) (En,Fr,Es,It)",
+          "serial": "DL-DOL-GTKP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turok - Evolution (Germany)",
+          "serial": "DL-DOL-GTKD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turok - Evolution (USA)",
+          "serial": "DL-DOL-GTKE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0051569",
+  "title": "Dragon's Lair",
+  "releases": [
+    {
+      "id": "RVR-0052371",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Dragon's Lair (Europe)",
+          "serial": "810-0181, 810-0182",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon's Lair (USA)",
+          "serial": "310690138-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

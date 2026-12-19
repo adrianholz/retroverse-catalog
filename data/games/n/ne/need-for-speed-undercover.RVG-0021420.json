@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0021420",
+  "title": "Need for Speed - Undercover",
+  "releases": [
+    {
+      "id": "RVR-0021671",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Need for Speed - Undercover (Europe) (En,Nl)",
+          "serial": "RVL-RX9P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Undercover (Europe) (Es,It)",
+          "serial": "RVL-RX9Y-EUT-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Undercover (Europe) (Fr,De)",
+          "serial": "RVL-RX9X-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Undercover (Japan)",
+          "serial": "RVL-RX9J-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Undercover (Korea)",
+          "serial": "RVL-RX9K-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Undercover (USA, Canada) (En,Fr,Es)",
+          "serial": "RVL-RX9E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

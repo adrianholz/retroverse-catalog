@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0024147",
+  "title": "Road Rash II",
+  "year": 1992,
+  "developer": "Electronic Arts",
+  "releases": [
+    {
+      "id": "RVR-0024723",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Road Rash II (Japan)",
+          "hash": "98196408705f4520213ba1e43bef67f2",
+          "serial": "T-106143-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Road Rash II (Japan) (Mega Drive Mini, Genesis Mini)",
+          "hash": "d248cf93526141751a08d2b7e1097f0c",
+          "serial": "T-106143-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Road Rash II (USA) (Mega Drive Mini, Genesis Mini)",
+          "hash": "b67a30513aa0ba4bc5795815e4df3a7c",
+          "serial": "T-50496-XX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Road Rash II (USA, Europe)",
+          "hash": "c04a309f607aaf59f55eb8dad6affa73",
+          "serial": "T-50496-XX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Road Rash II (USA, Europe) (Rev 1)",
+          "hash": "062ed2f4e698bd8c61ebb1ee74a08d2b",
+          "serial": "T-50496-02",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

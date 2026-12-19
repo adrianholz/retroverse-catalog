@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008420",
+  "title": "Austin Powers - Welcome to My Underground Lair!",
+  "year": 2000,
+  "developer": "Tarantula Studios",
+  "releases": [
+    {
+      "id": "RVR-0008613",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Austin Powers - Welcome to My Underground Lair! (Europe) (En,Fr,De,Es,It)",
+          "hash": "93226ce541766d8b8b7d1f70866ad530",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Austin Powers - Welcome to My Underground Lair! (USA)",
+          "hash": "1b2190911db606dce58d694e8b591e69",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

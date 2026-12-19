@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036726",
+  "title": "Kidz Sports Ice Hockey",
+  "releases": [
+    {
+      "id": "RVR-0037390",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Kidz Sports Ice Hockey (Europe)",
+          "serial": "SLES-52722",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kidz Sports Ice Hockey (Italy)",
+          "serial": "SLES-54106",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "RVG-0052564",
+  "title": "USCF Chess",
+  "developer": "APh Technological Consulting",
+  "releases": [
+    {
+      "id": "RVR-0053451",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "USCF Chess (USA, Europe)",
+          "hash": "11b861f65c37a59e67ff028435ac2025",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

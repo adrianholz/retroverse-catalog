@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033815",
+  "title": "WCW Mayhem",
+  "releases": [
+    {
+      "id": "RVR-0034479",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "WCW Mayhem (Europe)",
+          "serial": "SLES-02193",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WCW Mayhem (USA)",
+          "serial": "SLUS-00963",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

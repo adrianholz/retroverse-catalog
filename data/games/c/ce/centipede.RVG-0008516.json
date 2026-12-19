@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0008516",
+  "title": "Centipede",
+  "year": 1998,
+  "developer": "Morning Star Multimedia",
+  "releases": [
+    {
+      "id": "RVR-0008713",
+      "system": "gbc",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Centipede (Europe) (En,Fr,De,Es,It,Nl) (GB Compatible)",
+          "hash": "54f81e8d2232af2503e0e03eeeeb39ce",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Centipede (USA) (GB Compatible)",
+          "hash": "6815ec13f522fd65637be46220371704",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Centipede (World) (ModRetro Chromatic)",
+          "hash": "0f7ac243fe319cc6c6335d510c618e1a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "RVG-0000562",
+  "title": "Galaxian",
+  "year": 1990,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0000562",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Galaxian (Japan) (En)",
+          "hash": "01c1f123f436943527f50eb585025b99",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Galaxian (Japan) (En) (Rev 1)",
+          "hash": "7ea72482234ac1b3754153a559213367",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Galaxian (World) (Namcot Collection, Namco Museum Archives Vol 1)",
+          "hash": "6082941816e8e5c534f011642b293e3a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Galaxian (World) (Rev 1) (Evercade)",
+          "hash": "a743efbd8a79726d7f1f4a0bef88e981",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0003432",
+      "system": "fds",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Galaxian (Japan) (Disk Writer)",
+          "hash": "09555848fd304b2bd5b532030d2a9170",
+          "serial": "GXN",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023122",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Galaxian (Korea) (En) (Unl)",
+          "hash": "3879d2c954584821190271f3c0743cd8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

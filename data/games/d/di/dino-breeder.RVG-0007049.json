@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007049",
+  "title": "Dino Breeder",
+  "year": 1997,
+  "developer": "Digital Kids",
+  "releases": [
+    {
+      "id": "RVR-0007136",
+      "system": "gb",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Dino Breeder (Japan) (Rev 1) (SGB Enhanced)",
+          "hash": "fd269fc744ac60b138f8b238e0bb5c34",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dino Breeder (Japan) (SGB Enhanced)",
+          "hash": "bb352209d041ed1b9f09c26e0c7ab749",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

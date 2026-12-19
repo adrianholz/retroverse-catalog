@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028829",
+  "title": "Cyberia",
+  "releases": [
+    {
+      "id": "RVR-0029493",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Cyberia (Europe)",
+          "serial": "SLES-00233",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cyberia (Europe) (Fr,De)",
+          "serial": "SLES-00272",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cyberia (Japan)",
+          "serial": "SLPS-00218",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cyberia (USA)",
+          "serial": "SLUS-00053",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

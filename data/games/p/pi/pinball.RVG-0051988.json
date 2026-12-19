@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0051988",
+  "title": "Pinball",
+  "releases": [
+    {
+      "id": "RVR-0052790",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Pinball (Europe) (Alt)",
+          "serial": "810-0180, 812-0012, 814-0041",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pinball (World)",
+          "serial": "310-690-034-2, 310-690-157-2, 310690034-2, 699-034-2, 813-0006, 814-0041, 815-0016, PCIM-00003",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

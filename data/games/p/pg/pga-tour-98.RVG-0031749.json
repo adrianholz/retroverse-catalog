@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031749",
+  "title": "PGA Tour 98",
+  "releases": [
+    {
+      "id": "RVR-0032413",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "PGA Tour 98 (Europe)",
+          "serial": "SLES-00908",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PGA Tour 98 (USA)",
+          "serial": "SLUS-00517",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

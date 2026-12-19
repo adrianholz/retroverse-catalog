@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031345",
+  "title": "NBA Live 96",
+  "releases": [
+    {
+      "id": "RVR-0032009",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NBA Live 96 (Europe)",
+          "serial": "SLES-00225",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 96 (Japan)",
+          "serial": "SLPS-00389",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 96 (USA)",
+          "serial": "SLUS-00060",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

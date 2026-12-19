@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0007756",
+  "title": "Sa-Ga 2 - Hihou Densetsu",
+  "year": 1990,
+  "developer": "Square",
+  "releases": [
+    {
+      "id": "RVR-0007920",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Sa-Ga 2 - Hihou Densetsu (Japan)",
+          "hash": "10c1170d5b5416a217eb66821060421d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sa-Ga 2 - Hihou Densetsu (Japan) (Rev 1)",
+          "hash": "1f66f1de0dc183d58e47cafdc414ec2b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sa-Ga 2 - Hihou Densetsu (World) (Ja) (Rev 1) (Collection of SaGa)",
+          "hash": "d8be915967fef85c4c53e205ede65b3c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

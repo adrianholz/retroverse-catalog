@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0052566",
+  "title": "Vectron",
+  "developer": "Mattel Electronics",
+  "releases": [
+    {
+      "id": "RVR-0053453",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Vectron (USA, Europe)",
+          "hash": "4c149598be3a6c3974ff5f90005484fc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vectron (USA, Europe) (Intellivision Lives!)",
+          "hash": "bd73d7fcb32bc93762167aed93a91fab",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

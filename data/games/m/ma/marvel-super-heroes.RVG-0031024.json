@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031024",
+  "title": "Marvel Super Heroes",
+  "releases": [
+    {
+      "id": "RVR-0031688",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Marvel Super Heroes (Europe)",
+          "serial": "SLES-00932",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel Super Heroes (Japan)",
+          "serial": "SLPS-00763",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel Super Heroes (USA)",
+          "serial": "SLUS-00257",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

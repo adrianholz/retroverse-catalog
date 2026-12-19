@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0035607",
+  "title": "Fantastic 4",
+  "releases": [
+    {
+      "id": "RVR-0036271",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Fantastic 4 (Europe)",
+          "serial": "SLES-53143",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantastic 4 (France)",
+          "serial": "SLES-53144",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantastic 4 (Germany)",
+          "serial": "SLES-53145",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantastic 4 (Netherlands)",
+          "serial": "SLES-53281",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantastic 4 (Spain)",
+          "serial": "SLES-53147",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantastic 4 (USA)",
+          "serial": "SLUS-20615, SLUS-20615GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

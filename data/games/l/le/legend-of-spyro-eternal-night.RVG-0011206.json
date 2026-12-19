@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0011206",
+  "title": "The Legend of Spyro - The Eternal Night",
+  "year": 2007,
+  "releases": [
+    {
+      "id": "RVR-0011443",
+      "system": "gba",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "Legend of Spyro, The - The Eternal Night (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "d34a68ec334336fa5c1e7c6acda6ff6c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Spyro, The - The Eternal Night (USA) (En,Fr)",
+          "hash": "cab9244d30ba8144b17e056c8ced76de",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

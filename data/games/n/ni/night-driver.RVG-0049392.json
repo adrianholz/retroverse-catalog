@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049392",
+  "title": "Night Driver",
+  "year": 1980,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050096",
+      "system": "atari2600",
+      "year": 1980,
+      "versions": [
+        {
+          "name": "Night Driver (Europe)",
+          "hash": "feec54aac911887940b47fe8c9f80b11",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Night Driver (USA)",
+          "hash": "392f00fd1a074a3c15bc96b0a57d52a1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

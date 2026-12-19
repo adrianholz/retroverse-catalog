@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033090",
+  "title": "Strikers 1945 II",
+  "releases": [
+    {
+      "id": "RVR-0033754",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Strikers 1945 II (Europe)",
+          "serial": "SLES-03510",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Strikers 1945 II (Japan)",
+          "serial": "SLPS-01637",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Strikers 1945 II (Korea)",
+          "serial": "SLKA-02001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

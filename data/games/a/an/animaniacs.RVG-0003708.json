@@ -1,0 +1,49 @@
+{
+  "id": "RVG-0003708",
+  "title": "Animaniacs",
+  "year": 1994,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0003722",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Animaniacs (Europe)",
+          "hash": "ce41fb926db8fcaad4665774f3731b7a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Animaniacs (Japan)",
+          "hash": "7abe23225ca0ddc5ee93333ce3bb9137",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Animaniacs (USA)",
+          "hash": "ff08ca993882bfe2ab860865897bfe77",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023901",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Animaniacs (Europe) (En,Fr,De)",
+          "hash": "85b4c7b4b839e5b3614ae7b218129e12",
+          "serial": "T-95176-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Animaniacs (USA)",
+          "hash": "ce0a42a75a9e374cf5092f34bf6927b7",
+          "serial": "T-95176-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

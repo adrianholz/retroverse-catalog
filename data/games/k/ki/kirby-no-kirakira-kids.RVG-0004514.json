@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0004514",
+  "title": "Kirby no Kirakira Kids",
+  "year": 1997,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0004543",
+      "system": "snes",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Kirby no Kirakira Kids (Japan)",
+          "hash": "7bab28c964f9306b161bbef8871e17a7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007469",
+      "system": "gb",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Kirby no Kirakira Kids (Japan) (SGB Enhanced)",
+          "hash": "8c0f8cfbc339c2a2dea15b6f50793ae2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

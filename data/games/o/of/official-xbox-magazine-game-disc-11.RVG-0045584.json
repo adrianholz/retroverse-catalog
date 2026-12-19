@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045584",
+  "title": "Official Xbox Magazine Game Disc 11",
+  "releases": [
+    {
+      "id": "RVR-0046248",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Official Xbox Magazine Game Disc 11 (Australia)",
+          "serial": "IM-013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official Xbox Magazine Game Disc 11 (Europe) (En,Fr,It)",
+          "serial": "IM-011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official Xbox Magazine Game Disc 11 (USA)",
+          "serial": "IM-010",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033100",
+  "title": "Suikoden",
+  "releases": [
+    {
+      "id": "RVR-0033764",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Suikoden (Asia)",
+          "serial": "SCPS-45184",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Suikoden (Europe)",
+          "serial": "SLES-00527",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Suikoden (USA)",
+          "serial": "SLUS-00292",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Suikoden (USA) (Rev 1)",
+          "serial": "SLUS-00292",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

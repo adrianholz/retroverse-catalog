@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0022299",
+  "title": "Space Armor",
+  "year": 1984,
+  "developer": "Tsukuda Original",
+  "releases": [
+    {
+      "id": "RVR-0022552",
+      "system": "sg1000",
+      "year": 1984,
+      "versions": [
+        {
+          "name": "Space Armor (Japan) (Othello Multivision)",
+          "hash": "16a9d6fc4a959c84db189c59fdf39d22",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Armor (Japan) (Othello Multivision) (Alt)",
+          "hash": "49587defd7dd2e6fd87e01e7f48d132f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Armor (Japan) (Rev 1) (Othello Multivision)",
+          "hash": "b6aff368af8c8e1f0ae257c519d96ca8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

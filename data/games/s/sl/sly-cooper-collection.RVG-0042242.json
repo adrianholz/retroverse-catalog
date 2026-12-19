@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0042242",
+  "title": "Sly Cooper Collection",
+  "releases": [
+    {
+      "id": "RVR-0042906",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Sly Cooper Collection (Japan)",
+          "serial": "BCJS-30061",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sly Cooper Collection (Korea)",
+          "serial": "BCKS-10147",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

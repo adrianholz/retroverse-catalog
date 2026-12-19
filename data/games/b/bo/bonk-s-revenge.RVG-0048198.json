@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0048198",
+  "title": "Bonk's Revenge",
+  "year": 1991,
+  "developer": "Red Company",
+  "releases": [
+    {
+      "id": "RVR-0048865",
+      "system": "pcengine",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Bonk's Revenge (USA)",
+          "hash": "34e8b8c01d7721a33c7d131f77c8c082",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bonk's Revenge (USA) (Alt 2)",
+          "hash": "dd97fe7e1572fe65fcb44e2757764b16",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bonk's Revenge (USA) (Alt)",
+          "hash": "bbe5e014f8e2ed849bc844088d9c4c4b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bonk's Revenge (USA, Europe) (Wii U Virtual Console)",
+          "hash": "d837420442bfce0b1d10dfe3901da0a7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

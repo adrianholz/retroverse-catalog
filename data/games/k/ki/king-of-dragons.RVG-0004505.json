@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004505",
+  "title": "King of Dragons",
+  "year": 1994,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0004534",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "King of Dragons (Europe)",
+          "hash": "11f55eea6b817c9ccfb6151f8c707c7e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Dragons (USA)",
+          "hash": "1ca6d04fce9ffde7de781398a18da88c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Dragons, The (Japan)",
+          "hash": "d1e78775d72e96fb3404566d2871a795",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

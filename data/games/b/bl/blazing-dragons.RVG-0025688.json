@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0025688",
+  "title": "Blazing Dragons",
+  "releases": [
+    {
+      "id": "RVR-0026352",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Blazing Dragons (Europe)",
+          "serial": "T-15913H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blazing Dragons (France)",
+          "serial": "T-15913H-09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blazing Dragons (Germany)",
+          "serial": "T-15913H-18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blazing Dragons (USA)",
+          "serial": "T-15907H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

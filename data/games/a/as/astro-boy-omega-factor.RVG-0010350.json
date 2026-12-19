@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010350",
+  "title": "Astro Boy - Omega Factor",
+  "year": 2004,
+  "developer": "Treasure / Hitmaker",
+  "releases": [
+    {
+      "id": "RVR-0010573",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Astro Boy - Omega Factor (Europe) (En,Ja,Fr,De,Es,It)",
+          "hash": "8d5b5381539fcad4df2bc7902a432dee",
+          "serial": "BTAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Astro Boy - Omega Factor (USA) (En,Ja,Fr,De,Es,It)",
+          "hash": "c518725055083f6096f3268cf608acda",
+          "serial": "BTAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

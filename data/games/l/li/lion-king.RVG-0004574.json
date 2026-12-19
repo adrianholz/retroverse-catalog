@@ -1,0 +1,59 @@
+{
+  "id": "RVG-0004574",
+  "title": "The Lion King",
+  "year": 1994,
+  "developer": "Westwood Studios",
+  "releases": [
+    {
+      "id": "RVR-0004603",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Lion King, The (Europe)",
+          "hash": "5aee4392ae78c9b1bc25a86f135e08fd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lion King, The (Japan)",
+          "hash": "ef70fed8c54193fe314472f453c40865",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lion King, The (USA)",
+          "hash": "6a5b2f9bde72f7d72db7dfe9afd0f47a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lion King, The (World) (En) (Disney Classic Games)",
+          "hash": "5652b6d507b8e8f29c9b2498ea071e5b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lion King, The (World) (Ja) (Disney Classic Games)",
+          "hash": "ffc9eca9fd6bea5d245e8ac9d6100120",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024430",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Lion King, The (World)",
+          "hash": "e37bf6813648ec5e8bdbd2f7070010f8",
+          "serial": "T-70316-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lion King, The (World) (Disney Classic Games)",
+          "hash": "81a801695c3712ab537bb5fe0fcd8329",
+          "serial": "T-70316-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

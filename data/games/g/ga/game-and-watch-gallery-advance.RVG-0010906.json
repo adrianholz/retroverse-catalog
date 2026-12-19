@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0010906",
+  "title": "Game & Watch Gallery Advance",
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0011140",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Game & Watch Gallery Advance (Europe)",
+          "hash": "a08c51144b35f3a09ba1c65b583feddd",
+          "serial": "AQWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Game & Watch Gallery Advance (Europe) (Virtual Console)",
+          "hash": "923410c2a52decb781a381f399f2dd2b",
+          "serial": "AQWP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

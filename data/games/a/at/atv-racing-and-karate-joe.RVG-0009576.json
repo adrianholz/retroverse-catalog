@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009576",
+  "title": "ATV Racing & Karate Joe",
+  "year": 2001,
+  "developer": "Rocket Games",
+  "releases": [
+    {
+      "id": "RVR-0009798",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "ATV Racing & Karate Joe (Europe) (Unl)",
+          "hash": "b702980f1562a0d66106ff8722675eb9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ATV Racing & Karate Joe (Europe) (Unl) (Alt)",
+          "hash": "6f0a4d09a4a40ca93a528f2409bb872c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

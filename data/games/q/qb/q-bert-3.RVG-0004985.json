@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004985",
+  "title": "Q-bert 3",
+  "year": 1993,
+  "developer": "Realtime Associates",
+  "releases": [
+    {
+      "id": "RVR-0005019",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Q-bert 3 (Japan) (En)",
+          "hash": "37efb68b59c9259b38db72aa90bf96cc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Q-bert 3 (USA)",
+          "hash": "e926be5b5c41c5bc1d001daf948f27ef",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

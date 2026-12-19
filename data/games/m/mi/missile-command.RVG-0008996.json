@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008996",
+  "title": "Missile Command",
+  "year": 1999,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0009211",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Missile Command (Europe)",
+          "hash": "708f4c9e41d17b8f4fb11cc227fe9989",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Missile Command (USA) (Rumble Version)",
+          "hash": "1fc58f4e3a2437f4c20c9812162797d8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

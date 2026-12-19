@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016825",
+  "title": "Spider-Man - Web of Shadows",
+  "releases": [
+    {
+      "id": "RVR-0017075",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Spider-Man - Web of Shadows (Europe) (En,Fr,De)",
+          "serial": "CS5P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - Web of Shadows (Europe) (Es,It)",
+          "serial": "CS5X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - Web of Shadows (USA) (En,Fr)",
+          "serial": "CS5E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

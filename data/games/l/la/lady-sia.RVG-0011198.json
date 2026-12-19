@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011198",
+  "title": "Lady Sia",
+  "year": 2001,
+  "developer": "RFX Interactive",
+  "releases": [
+    {
+      "id": "RVR-0011435",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Lady Sia (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "f4ac2d26605ebbb0d390e07810f12484",
+          "serial": "ALDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lady Sia (USA) (En,Fr,De,Es,It,Nl)",
+          "hash": "94b847814fee8e4e5d9fdbf1d3d25107",
+          "serial": "ALDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

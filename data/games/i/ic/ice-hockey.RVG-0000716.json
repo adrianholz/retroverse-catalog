@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0000716",
+  "title": "Ice Hockey",
+  "year": 1988,
+  "releases": [
+    {
+      "id": "RVR-0000716",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Ice Hockey (Europe)",
+          "hash": "343862c5632451236cce9cdec22a4845",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ice Hockey (Europe) (Virtual Console)",
+          "hash": "7ce76e6cfe3d97ea55cc8e5a5390e94a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ice Hockey (USA)",
+          "hash": "51be3c0db685f71f4a69c573345310a2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

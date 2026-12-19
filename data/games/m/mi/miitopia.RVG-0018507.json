@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018507",
+  "title": "Miitopia",
+  "releases": [
+    {
+      "id": "RVR-0018758",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Miitopia (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CTR-P-ADQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Miitopia (Japan)",
+          "serial": "CTR-P-ADQJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Miitopia (USA) (En,Fr,Es)",
+          "serial": "CTR-P-ADQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

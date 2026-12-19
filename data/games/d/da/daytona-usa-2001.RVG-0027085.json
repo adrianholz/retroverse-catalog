@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027085",
+  "title": "Daytona USA 2001",
+  "releases": [
+    {
+      "id": "RVR-0027749",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Daytona USA 2001 (Europe) (En,Fr,De,Es)",
+          "serial": "MK-51037-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Daytona USA 2001 (Japan)",
+          "serial": "HDR-0106",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Daytona USA 2001 (Japan) (Taikenban)",
+          "serial": "610-7967",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

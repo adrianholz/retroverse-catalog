@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009197",
+  "title": "Quest for Camelot",
+  "year": 1998,
+  "developer": "Titus",
+  "releases": [
+    {
+      "id": "RVR-0009413",
+      "system": "gbc",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Quest for Camelot (Europe) (En,Fr,De,Es,It,Nl) (SGB Enhanced) (GB Compatible)",
+          "hash": "81dd8a336e1b1b705235a7b20a536bc0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Quest for Camelot (USA, Australia) (En,Fr,Es) (SGB Enhanced) (GB Compatible)",
+          "hash": "3b26dfc4e7c55cf86f4a4f3c18344ac7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

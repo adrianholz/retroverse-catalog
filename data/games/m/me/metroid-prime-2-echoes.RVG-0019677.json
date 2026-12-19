@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019677",
+  "title": "Metroid Prime 2 - Echoes",
+  "releases": [
+    {
+      "id": "RVR-0019928",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Metroid Prime 2 - Echoes (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-G2MP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid Prime 2 - Echoes (USA)",
+          "serial": "DL-DOL-G2ME-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid Prime 2 - Echoes (USA, Canada) (Bonus Disc)",
+          "serial": "DL-DOL-P2ME-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

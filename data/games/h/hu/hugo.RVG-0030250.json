@@ -1,0 +1,57 @@
+{
+  "id": "RVG-0030250",
+  "title": "Hugo",
+  "releases": [
+    {
+      "id": "RVR-0030914",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Hugo (Europe)",
+          "serial": "SLES-01666",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hugo (Europe) (Nl,Pt)",
+          "serial": "SLES-01591",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hugo (Europe) (Nl,Pt) (Rev 1)",
+          "serial": "SLES-01591",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hugo (France)",
+          "serial": "SLES-01590",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hugo (Germany)",
+          "serial": "SLES-01164",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hugo (Italy)",
+          "serial": "SLES-01667",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hugo (Scandinavia) (Da,Fi)",
+          "serial": "SLES-01592",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hugo (Scandinavia) (Sv,No)",
+          "serial": "SLES-01593",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hugo (Spain)",
+          "serial": "SLES-01668",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

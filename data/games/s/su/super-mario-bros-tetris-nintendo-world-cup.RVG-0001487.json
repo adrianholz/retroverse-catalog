@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0001487",
+  "title": "Super Mario Bros. + Tetris + Nintendo World Cup",
+  "developer": "Nintendo R&D4 / Nintendo R&D1 / Technōs Japan",
+  "releases": [
+    {
+      "id": "RVR-0001487",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Super Mario Bros. + Tetris + Nintendo World Cup (Europe)",
+          "hash": "82fe72b2437d871ba4057e574307d204",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. + Tetris + Nintendo World Cup (Europe) (Rev 1)",
+          "hash": "690ef25921a067c03218e473c3ba05f6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0006491",
+  "title": "Madden NFL 99",
+  "year": 1998,
+  "releases": [
+    {
+      "id": "RVR-0006537",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Madden NFL 99 (Europe)",
+          "hash": "e7bf80861a0ab2a788959463d953b5d5",
+          "serial": "N9MP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 99 (USA)",
+          "hash": "507ceab72ef2a1bf145bf190f5ce1c80",
+          "serial": "N9ME",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 99 (USA) (Rev 1)",
+          "hash": "5ad80a8ef44dee1fdc456d66104165b4",
+          "serial": "N9ME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

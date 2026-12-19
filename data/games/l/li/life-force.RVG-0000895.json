@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000895",
+  "title": "Life Force",
+  "year": 1988,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0000895",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Life Force (USA)",
+          "hash": "99bfd6d0ff53d78e5126d274a0605d30",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Life Force (USA) (Rev 1) (Virtual Console)",
+          "hash": "8937de8b0357f51450916d41ae80b86b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

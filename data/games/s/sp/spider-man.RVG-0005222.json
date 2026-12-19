@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0005222",
+  "title": "Spider-Man",
+  "year": 1995,
+  "developer": "Western Technologies",
+  "releases": [
+    {
+      "id": "RVR-0005261",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Spider-Man (Europe)",
+          "hash": "83b92fbb05fc2418266365f891e8fb57",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (USA)",
+          "hash": "73199b27fe52caa56b12e42122df1fc8",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024838",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Spider-Man (USA, Europe)",
+          "hash": "af2a9fdd4a378593e47289eb8068164d",
+          "serial": "T-81436-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

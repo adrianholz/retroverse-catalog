@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001275",
+  "title": "Rockman",
+  "year": 1987,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0001275",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Rockman (Japan) (Capcom Town)",
+          "hash": "ba4d4ddd15b6e7ad721fab915a6926f0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman (Japan) (En)",
+          "hash": "8d5a61f42d92ee61d05083263a11fca1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman (Japan) (Virtual Console)",
+          "hash": "2a161973318d81f89d5a0332f4624e84",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

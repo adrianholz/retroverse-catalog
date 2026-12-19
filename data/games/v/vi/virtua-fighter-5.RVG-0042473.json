@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042473",
+  "title": "Virtua Fighter 5",
+  "releases": [
+    {
+      "id": "RVR-0043137",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Virtua Fighter 5 (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLES-00029",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter 5 (Japan, Asia)",
+          "serial": "BLAS-50010, BLJM-60016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter 5 (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLUS-30020",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "RVG-0000768",
+  "title": "Jaws",
+  "year": 1987,
+  "developer": "Westone",
+  "releases": [
+    {
+      "id": "RVR-0000768",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Jaws (USA)",
+          "hash": "c6d090097f37ad89184b6f58feb36304",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

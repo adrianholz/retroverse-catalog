@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008634",
+  "title": "E.T. - The Extra-Terrestrial - Escape from Planet Earth",
+  "year": 2001,
+  "developer": "Saffire",
+  "releases": [
+    {
+      "id": "RVR-0008837",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "E.T. - The Extra-Terrestrial - Escape from Planet Earth (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "a4a756be0d12c2ba7ca5a6420bb2198e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "E.T. - The Extra-Terrestrial - Escape from Planet Earth (USA)",
+          "hash": "3ee67bd4471e60f4fec6b0799219a2f5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

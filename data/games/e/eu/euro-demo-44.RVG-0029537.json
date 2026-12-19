@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029537",
+  "title": "Euro Demo 44",
+  "releases": [
+    {
+      "id": "RVR-0030201",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Euro Demo 44 (Europe, Australia)",
+          "serial": "SCED-01818",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 44 (France)",
+          "serial": "SCED-02648",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

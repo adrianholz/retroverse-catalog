@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0021118",
+  "title": "The Legend of Zelda - Twilight Princess",
+  "releases": [
+    {
+      "id": "RVR-0021369",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Legend of Zelda, The - Twilight Princess (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "RVL-RZDP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Twilight Princess (Korea)",
+          "serial": "RVL-RZDK-KOR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Twilight Princess (USA)",
+          "serial": "RVL-RZDE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Twilight Princess (USA, Canada) (En,Fr,Es) (Rev 2)",
+          "serial": "RVL-RZDE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

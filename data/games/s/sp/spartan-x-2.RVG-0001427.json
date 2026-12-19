@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001427",
+  "title": "Spartan X 2",
+  "year": 1991,
+  "developer": "Irem",
+  "releases": [
+    {
+      "id": "RVR-0001427",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Spartan X 2 (Japan)",
+          "hash": "9c460fde3896233ff9cb9b833d2fa78d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spartan X 2 (Japan) (Retro-Bit Generations)",
+          "hash": "b0a9281dc77e0737b199d89850945e0b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

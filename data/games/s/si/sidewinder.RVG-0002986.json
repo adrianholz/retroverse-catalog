@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002986",
+  "title": "Sidewinder",
+  "releases": [
+    {
+      "id": "RVR-0002986",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Sidewinder (Australia) (Unl)",
+          "hash": "240302af153103e9136269933d696daf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sidewinder (Taiwan) (En) (Unl)",
+          "hash": "75da1bf05635f2a7f0ffaee213ec2b09",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

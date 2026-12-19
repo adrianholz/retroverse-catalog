@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044685",
+  "title": "Warriors Orochi 2",
+  "releases": [
+    {
+      "id": "RVR-0045349",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Warriors Orochi 2 (Europe) (En,Fr)",
+          "serial": "ULES-01261",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warriors Orochi 2 (Germany)",
+          "serial": "ULES-01262",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warriors Orochi 2 (USA) (En,Fr)",
+          "serial": "ULUS-10423",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0023795",
+  "title": "Gynoug",
+  "year": 1991,
+  "developer": "Masaya",
+  "releases": [
+    {
+      "id": "RVR-0024290",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Gynoug (Europe)",
+          "hash": "fa0609181242f4b5fd59598273f138ec",
+          "serial": "MK-1030-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gynoug (Japan) (En)",
+          "hash": "fa49fa5c1eec5bfae59fb87f310c0852",
+          "serial": "T-25093-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gynoug (World) (Ratalaika Games)",
+          "hash": "cca4ea372c354714d00ba7f2ef445488",
+          "serial": "T-25093-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

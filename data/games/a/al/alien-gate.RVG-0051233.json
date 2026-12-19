@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0051233",
+  "title": "Alien Gate",
+  "releases": [
+    {
+      "id": "RVR-0052035",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Alien Gate (Europe) (Rev 2)",
+          "serial": "810-0049",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien Gate (Europe) (Rev 3)",
+          "serial": "810-0049",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien Gate (Europe) (Rev 4)",
+          "serial": "810-0049",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien Gate (USA)",
+          "serial": "310-690-271-2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien Gate (USA) (Rev 1)",
+          "serial": "310690271-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

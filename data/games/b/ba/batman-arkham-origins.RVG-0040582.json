@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040582",
+  "title": "Batman - Arkham Origins",
+  "releases": [
+    {
+      "id": "RVR-0041246",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Batman - Arkham Origins (Brazil) (En,Es,Pt)",
+          "serial": "BLUS-31207",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman - Arkham Origins (Europe) (En,Fr,De,Es,It,Ko,Pl,Ru)",
+          "serial": "BLES-01784",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman - Arkham Origins (Japan)",
+          "serial": "BLJM-61096",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman - Arkham Origins (USA, Asia) (En,Fr,De,Es,It,Ko,Pl,Ru)",
+          "serial": "BLAS-50649, BLUS-31147",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

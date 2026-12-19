@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018328",
+  "title": "Kid Icarus - Uprising",
+  "releases": [
+    {
+      "id": "RVR-0018579",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Kid Icarus - Uprising (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-AKDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kid Icarus - Uprising (USA) (En,Fr,Es)",
+          "serial": "CTR-P-AKDE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kid Icarus - Uprising (USA) (En,Fr,Es) (Rev 1)",
+          "serial": "CTR-P-AKDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

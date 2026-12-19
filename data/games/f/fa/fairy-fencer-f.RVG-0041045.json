@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041045",
+  "title": "Fairy Fencer F",
+  "releases": [
+    {
+      "id": "RVR-0041709",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Fairy Fencer F (Europe)",
+          "serial": "BLES-02023",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fairy Fencer F (Japan)",
+          "serial": "BLJM-61089, BLJM-61090",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fairy Fencer F (Korea)",
+          "serial": "BLKS-20475",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fairy Fencer F (USA)",
+          "serial": "BLUS-31423",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

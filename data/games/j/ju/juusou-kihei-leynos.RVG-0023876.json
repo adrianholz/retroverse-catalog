@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0023876",
+  "title": "Juusou Kihei Leynos",
+  "year": 1990,
+  "developer": "NCS",
+  "releases": [
+    {
+      "id": "RVR-0024384",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Juusou Kihei Leynos (Japan)",
+          "hash": "ea778ca85d7a5d0d1b69ae0c44c54204",
+          "serial": "T-25013-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Juusou Kihei Leynos (Japan) (Switch Online)",
+          "hash": "1d93a0b3b7c86b9957036677557c9efd",
+          "serial": "T-25013-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Juusou Kihei Leynos (Japan) (Virtual Console)",
+          "hash": "72b17b0e8991bbe8c6bd2a8ca3b66683",
+          "serial": "T-25013-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

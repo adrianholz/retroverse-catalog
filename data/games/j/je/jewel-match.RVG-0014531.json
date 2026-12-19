@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014531",
+  "title": "Jewel Match",
+  "releases": [
+    {
+      "id": "RVR-0014781",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Jewel Match (Europe) (En,Fr,De)",
+          "serial": "C3HP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jewel Match (Europe) (En,Fr,Nl)",
+          "serial": "C3HX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jewel Match (USA) (En,Fr)",
+          "serial": "C3HE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

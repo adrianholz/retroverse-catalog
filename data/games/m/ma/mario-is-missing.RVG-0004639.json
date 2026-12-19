@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0004639",
+  "title": "Mario Is Missing!",
+  "year": 1993,
+  "developer": "The Software Toolworks",
+  "releases": [
+    {
+      "id": "RVR-0004668",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Mario Is Missing! (Europe)",
+          "hash": "d5217f2137a4f4df63d83264a9a92bcc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Is Missing! (France)",
+          "hash": "3253fbf00a560ed8cafb5d603b25e42e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Is Missing! (Germany)",
+          "hash": "12a76fb31efb2cd1a08abd67b914a185",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Is Missing! (USA)",
+          "hash": "2a2152976e503eaacd9815f44c262d73",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

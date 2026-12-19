@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041012",
+  "title": "F1 2012",
+  "releases": [
+    {
+      "id": "RVR-0041676",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "F1 2012 (Europe) (Pl,Ru)",
+          "serial": "BLES-01665/RUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2012 (Europe, Asia) (En,Fr,De,Es,It)",
+          "serial": "BLAS-50511, BLES-01664",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2012 (Japan)",
+          "serial": "BLJM-60500",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2012 (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31014",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

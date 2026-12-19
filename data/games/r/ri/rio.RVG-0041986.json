@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041986",
+  "title": "Rio",
+  "releases": [
+    {
+      "id": "RVR-0042650",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Rio (Europe, Australia) (En,Fr,De,Es,It,Nl,Sv,Da)",
+          "serial": "BLES-01139",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rio (Russia)",
+          "serial": "BLES-01223",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rio (USA) (En,Fr,Es)",
+          "serial": "BLUS-30614",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

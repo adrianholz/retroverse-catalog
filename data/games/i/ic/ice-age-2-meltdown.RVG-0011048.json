@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011048",
+  "title": "Ice Age 2 - The Meltdown",
+  "year": 2006,
+  "developer": "Amaze Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0011285",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Ice Age 2 - The Meltdown (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "d0452572fdff4d290a3ff76fe0a07739",
+          "serial": "BIAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ice Age 2 - The Meltdown (USA)",
+          "hash": "11cb293eb98b1d7bab027cda8777c98e",
+          "serial": "BIAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0000589",
+  "title": "George Foreman's KO Boxing",
+  "year": 1992,
+  "developer": "Beam Software",
+  "releases": [
+    {
+      "id": "RVR-0000589",
+      "system": "nes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "George Foreman's KO Boxing (Europe)",
+          "hash": "cd0f3d8d41a46fcbb8d19b5cbdffd9ab",
+          "source": "libretro-database"
+        },
+        {
+          "name": "George Foreman's KO Boxing (USA)",
+          "hash": "650d9837e87d758d50b8de942eaa4c48",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0004242",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "George Foreman's KO Boxing (Europe)",
+          "hash": "b3df09e19706763e5ead764d384c891f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "George Foreman's KO Boxing (USA)",
+          "hash": "644bdfdb98b06f274c2e733405d8c3b0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "George Foreman's KO Boxing (USA) (Rev 1)",
+          "hash": "3730038022258338d4882f401ab328f9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

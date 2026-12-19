@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006437",
+  "title": "In-Fisherman - Bass Hunter 64",
+  "year": 1999,
+  "developer": "GearHead Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0006483",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "In-Fisherman - Bass Hunter 64 (Europe)",
+          "hash": "bf3e84cdd01cac05987fd8da5191534b",
+          "serial": "NFHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "In-Fisherman - Bass Hunter 64 (USA)",
+          "hash": "c605f40bf669e00a5e51baf0d00621ea",
+          "serial": "NFHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0012057",
+  "title": "Tony Hawk's Pro Skater 3",
+  "year": 2002,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0012307",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Tony Hawk's Pro Skater 3 (France)",
+          "hash": "27e4b87ce096aaea17cc8a63bf9deeef",
+          "serial": "AT3F",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 3 (Germany)",
+          "hash": "91926690793d2a63cd382797eb1b35c2",
+          "serial": "AT3D",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 3 (USA, Europe)",
+          "hash": "36916861e921121015366b7d5ec45f3e",
+          "serial": "AT3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

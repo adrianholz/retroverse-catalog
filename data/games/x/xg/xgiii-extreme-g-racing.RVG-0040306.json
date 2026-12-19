@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040306",
+  "title": "XGIII - Extreme G Racing",
+  "releases": [
+    {
+      "id": "RVR-0040970",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "XGIII - Extreme G Racing (Europe) (En,Fr,De,Es) (v1.02)",
+          "serial": "SLES-50210",
+          "source": "libretro-database"
+        },
+        {
+          "name": "XGIII - Extreme G Racing (Europe) (En,Fr,De,Es) (v2.00)",
+          "serial": "SLES-50210",
+          "source": "libretro-database"
+        },
+        {
+          "name": "XGIII - Extreme G Racing (Japan)",
+          "serial": "SLPM-62092",
+          "source": "libretro-database"
+        },
+        {
+          "name": "XGIII - Extreme G Racing (USA)",
+          "serial": "SLUS-20302",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

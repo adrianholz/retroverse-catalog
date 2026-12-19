@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019991",
+  "title": "TimeSplitters 2",
+  "releases": [
+    {
+      "id": "RVR-0020242",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "TimeSplitters 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GTSP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TimeSplitters 2 (Korea)",
+          "serial": "DL-DOL-GTSE-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TimeSplitters 2 (USA)",
+          "serial": "DL-DOL-GTSE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

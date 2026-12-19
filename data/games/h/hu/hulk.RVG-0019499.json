@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0019499",
+  "title": "Hulk",
+  "releases": [
+    {
+      "id": "RVR-0019750",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Hulk (Europe)",
+          "serial": "DL-DOL-GHKP-EUR, DL-DOL-GHKP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hulk (France)",
+          "serial": "DL-DOL-GHKF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hulk (Germany)",
+          "serial": "DL-DOL-GHKD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hulk (Spain)",
+          "serial": "DL-DOL-GHKS-ESP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hulk (USA)",
+          "serial": "DL-DOL-GHKE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

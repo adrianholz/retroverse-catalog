@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018945",
+  "title": "Terraria",
+  "releases": [
+    {
+      "id": "RVR-0019196",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Terraria (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "CTR-P-BTEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Terraria (Japan)",
+          "serial": "CTR-P-BTEJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Terraria (USA) (Rev 1)",
+          "serial": "CTR-P-BTEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

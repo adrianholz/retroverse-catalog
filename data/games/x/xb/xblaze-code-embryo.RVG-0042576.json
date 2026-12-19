@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042576",
+  "title": "XBlaze - Code - Embryo",
+  "releases": [
+    {
+      "id": "RVR-0043240",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "XBlaze - Code - Embryo (Europe)",
+          "serial": "BLES-02157",
+          "source": "libretro-database"
+        },
+        {
+          "name": "XBlaze - Code - Embryo (USA)",
+          "serial": "BLUS-31367",
+          "source": "libretro-database"
+        },
+        {
+          "name": "XBlaze - Code-Embryo (Japan)",
+          "serial": "BLJS-10227",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0037023",
+  "title": "MVP Baseball 2005",
+  "releases": [
+    {
+      "id": "RVR-0037687",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "MVP Baseball 2005 (Asia)",
+          "serial": "SLAJ-25064",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MVP Baseball 2005 (Japan)",
+          "serial": "SLPM-66044, SLPM-66464",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MVP Baseball 2005 (Korea)",
+          "serial": "SLKA-25278",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MVP Baseball 2005 (USA)",
+          "serial": "SLUS-21135",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

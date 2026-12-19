@@ -1,0 +1,62 @@
+{
+  "id": "RVG-0030026",
+  "title": "Grandia",
+  "releases": [
+    {
+      "id": "RVR-0030690",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Grandia (Europe) (Disc 1)",
+          "serial": "SLES-02397",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grandia (Europe) (Disc 2)",
+          "serial": "SLES-12397",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grandia (France) (Disc 1)",
+          "serial": "SLES-02398",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grandia (France) (Disc 2)",
+          "serial": "SLES-12398",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grandia (Germany) (Disc 1)",
+          "serial": "SLES-02399",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grandia (Germany) (Disc 2)",
+          "serial": "SLES-12399",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grandia (Japan) (Disc 1)",
+          "serial": "SLPS-02124, SLPS-91205",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grandia (Japan) (Disc 2)",
+          "serial": "SLPS-02125, SLPS-91206",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grandia (USA) (Disc 1)",
+          "serial": "SCUS-94457",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grandia (USA) (Disc 2)",
+          "serial": "SCUS-94465",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

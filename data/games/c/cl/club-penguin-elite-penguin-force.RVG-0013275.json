@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0013275",
+  "title": "Club Penguin - Elite Penguin Force",
+  "releases": [
+    {
+      "id": "RVR-0013525",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Club Penguin - Elite Penguin Force (Europe)",
+          "serial": "CLPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Club Penguin - Elite Penguin Force (Germany)",
+          "serial": "CLPD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Club Penguin - Elite Penguin Force (USA)",
+          "serial": "CLPE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Club Penguin - Elite Penguin Force (USA) (En,Fr) (Rev 1)",
+          "serial": "CLPE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Club Penguin - Elite Penguin Force (USA) (En,Fr,Es) (Rev 2)",
+          "serial": "CLPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

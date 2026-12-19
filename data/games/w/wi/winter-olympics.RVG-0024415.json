@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024415",
+  "title": "Winter Olympics",
+  "year": 1993,
+  "developer": "U.S. Gold",
+  "releases": [
+    {
+      "id": "RVR-0025056",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Winter Olympics (Europe) (En,Fr,De,Es,It,Pt,Sv,No)",
+          "hash": "b8aac09c5d011c15ff3b32f45b04af87",
+          "serial": "T-79096-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Winter Olympics (Japan) (En,Fr,De,Es,It,Pt,Sv,No)",
+          "hash": "39f01609531a8bd256f44a17b2dfcad8",
+          "serial": "G-4115-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

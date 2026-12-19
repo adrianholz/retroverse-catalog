@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0007499",
+  "title": "Monster Truck Wars",
+  "developer": "Gremlin Graphics Software",
+  "releases": [
+    {
+      "id": "RVR-0007634",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Monster Truck Wars (USA, Europe)",
+          "hash": "cee6d41002411e7d8b8344eea2a3ded9",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023569",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Monster Truck Wars (USA, Europe)",
+          "hash": "aa768d95b27ccb2a796379f7f01f1ce7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036980",
+  "title": "Lumines Plus",
+  "releases": [
+    {
+      "id": "RVR-0037644",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Lumines Plus (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-54336",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lumines Plus (USA)",
+          "serial": "SLUS-21553",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

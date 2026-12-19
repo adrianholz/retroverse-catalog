@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0049275",
+  "title": "H.E.R.O.",
+  "developer": "Activision",
+  "releases": [
+    {
+      "id": "RVR-0049976",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "H.E.R.O. (Europe)",
+          "hash": "467340a18158649aa5e02a4372dcfccd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "H.E.R.O. (USA)",
+          "hash": "fca4a5be1251927027f2c24774a02160",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050460",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "H.E.R.O. (USA)",
+          "hash": "f8f0e0a6dc2ffee41b2a2dd736cba4cd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

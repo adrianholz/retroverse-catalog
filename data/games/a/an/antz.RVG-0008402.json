@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008402",
+  "title": "Antz",
+  "year": 1999,
+  "developer": "Light & Shadow Productions (LSP)",
+  "releases": [
+    {
+      "id": "RVR-0008594",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Antz (Europe) (En,Fr,De,Es,It,Nl) (GB Compatible)",
+          "hash": "e4c1111dcc4dc23860ce016daf584dc1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Antz (USA) (En,Fr,Es) (GB Compatible)",
+          "hash": "a4b695325ac28be2e388f5b9186987ba",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

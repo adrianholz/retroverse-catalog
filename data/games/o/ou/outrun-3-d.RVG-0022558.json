@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0022558",
+  "title": "OutRun 3-D",
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022824",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "OutRun 3-D (Europe, Brazil) (En)",
+          "hash": "558c793aab09b46bed78431348191060",
+          "source": "libretro-database"
+        },
+        {
+          "name": "OutRun 3-D (Japan) (En) (Sega 3D Fukkoku Akaibusu)",
+          "hash": "50b65f04771ad4b8c08f7e275e662ca1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

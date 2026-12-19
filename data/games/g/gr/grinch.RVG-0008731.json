@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0008731",
+  "title": "Grinch",
+  "year": 2000,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0008936",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Grinch (Japan)",
+          "hash": "83f1f765efdd8d41cdd4f63edce42aff",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grinch, The (Europe) (En,Fr,De)",
+          "hash": "b50ef76b1e81615cf079c373b50c0ab9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grinch, The (USA)",
+          "hash": "42ad3639f6abf013d5dacd4358abf6ca",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

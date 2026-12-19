@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015015",
+  "title": "LostMagic",
+  "releases": [
+    {
+      "id": "RVR-0015265",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "LostMagic (Europe) (En,Fr,De,Es)",
+          "serial": "AM9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LostMagic (Japan)",
+          "serial": "AM9J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LostMagic (USA) (En,Fr,De,Es)",
+          "serial": "AM9E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021279",
+  "title": "Mini Desktop Racing",
+  "releases": [
+    {
+      "id": "RVR-0021530",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Mini Desktop Racing (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RCEX-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mini Desktop Racing (UK)",
+          "serial": "RVL-RCEP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mini Desktop Racing (USA)",
+          "serial": "RVL-RCEE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

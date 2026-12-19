@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0042062",
+  "title": "Saints Row - The Third",
+  "releases": [
+    {
+      "id": "RVR-0042726",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Saints Row - The Third (Europe, Australia) (En,Fr,De,Es,It,Nl,Pl,Ru)",
+          "serial": "BLES-01342",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saints Row - The Third (Germany) (En,De)",
+          "serial": "BLES-01343",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saints Row - The Third (Japan)",
+          "serial": "BLJM-60396, BLJM-60538",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saints Row - The Third (Korea)",
+          "serial": "BLKS-20333",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saints Row - The Third (USA, Asia) (En,Fr,De,Es,It,Nl,Pl,Ru)",
+          "serial": "BLAS-50407, BLUS-30666",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

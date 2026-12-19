@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009161",
+  "title": "Power Pro Kun Pocket",
+  "year": 1999,
+  "developer": "Diamond Head",
+  "releases": [
+    {
+      "id": "RVR-0009377",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Power Pro Kun Pocket (Japan) (Rev 1) (SGB Enhanced) (GB Compatible)",
+          "hash": "38d51be26c98e1a89cace0d4f0684f72",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Pro Kun Pocket (Japan) (SGB Enhanced) (GB Compatible)",
+          "hash": "5ab6b2a6f4c48aa8a1e77e31370cdcb3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0003491",
+  "title": "Nomura no Famicom Trade",
+  "releases": [
+    {
+      "id": "RVR-0003499",
+      "system": "fds",
+      "versions": [
+        {
+          "name": "Nomura no Famicom Trade (Japan) (Proto) (FTAJ)",
+          "hash": "d83330691dffde4b99795cb3246d5526",
+          "serial": "FTAJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nomura no Famicom Trade (Japan) (Proto) (FTBJ)",
+          "hash": "06d83ae86e5ea37697f34a5333bbd9d4",
+          "serial": "FTBJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nomura no Famicom Trade (Japan) (Proto) (FTEJ)",
+          "hash": "841a3424833258b39513c1ed4a9e365c",
+          "serial": "FTEJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

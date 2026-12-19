@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011654",
+  "title": "The Powerpuff Girls - Mojo Jojo A-Go-Go",
+  "year": 2001,
+  "developer": "Sennari Interactive",
+  "releases": [
+    {
+      "id": "RVR-0011896",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Powerpuff Girls, The - Mojo Jojo A-Go-Go (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "59240da663c9537307a05e0a465da198",
+          "serial": "APTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Powerpuff Girls, The - Mojo Jojo A-Go-Go (USA) (En,Fr,De,Es,It,Nl)",
+          "hash": "28a2b3e44952944e29a168e5f17b5696",
+          "serial": "APTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

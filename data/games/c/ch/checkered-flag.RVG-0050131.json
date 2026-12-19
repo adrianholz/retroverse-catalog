@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0050131",
+  "title": "Checkered Flag",
+  "year": 1994,
+  "developer": "Rebellion Developments",
+  "releases": [
+    {
+      "id": "RVR-0050919",
+      "system": "jaguar",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Checkered Flag (World)",
+          "hash": "b45c964faa34ab254ab5a5121f9432e3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Checkered Flag (World)",
+          "hash": "c77ba1af9705265d4c0070541a5c4787",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

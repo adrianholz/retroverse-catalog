@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016885",
+  "title": "Steel Horizon",
+  "releases": [
+    {
+      "id": "RVR-0017135",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Steel Horizon (Europe) (En,Fr,De,Es,It)",
+          "serial": "AS4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Steel Horizon (USA)",
+          "serial": "AS4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000153",
+  "title": "The Battle of Olympus",
+  "year": 1989,
+  "developer": "Infinity Ward",
+  "releases": [
+    {
+      "id": "RVR-0000153",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Battle of Olympus, The (Europe)",
+          "hash": "abf97d9e3e1c97efd93fb90be6824e89",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battle of Olympus, The (USA)",
+          "hash": "fd643d07b01072a1376353bd37b1f8c6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

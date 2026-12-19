@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0043897",
+  "title": "Need for Speed - Undercover",
+  "year": 2008,
+  "releases": [
+    {
+      "id": "RVR-0044561",
+      "system": "psp",
+      "year": 2008,
+      "versions": [
+        {
+          "name": "Need for Speed - Undercover (Asia) (En,Fr)",
+          "serial": "ULAS-42146",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Undercover (Europe) (En,Fr,De,Es,It,Nl,Pl,Ru,Cs,Hu)",
+          "serial": "ULES-01145",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Undercover (Japan)",
+          "serial": "ULJM-05403",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Undercover (USA) (En,Fr)",
+          "serial": "ULUS-10376",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

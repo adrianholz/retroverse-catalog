@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008725",
+  "title": "Grand Theft Auto 2",
+  "year": 2000,
+  "developer": "Tarantula Studios",
+  "releases": [
+    {
+      "id": "RVR-0008930",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Grand Theft Auto 2 (Europe) (En,Fr,De,Es,It)",
+          "hash": "7de54692e7b42e945b318d20079a5efd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto 2 (USA)",
+          "hash": "05a9c516d6e744135a6303aa5b4a8887",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

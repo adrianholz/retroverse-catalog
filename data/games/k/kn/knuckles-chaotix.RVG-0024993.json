@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024993",
+  "title": "Knuckles' Chaotix",
+  "year": 1995,
+  "developer": "Sonic Team",
+  "releases": [
+    {
+      "id": "RVR-0025647",
+      "system": "sega32x",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Knuckles' Chaotix (Europe)",
+          "hash": "4ce9e6b6e8883d8a678d90aabce022d0",
+          "serial": "MK-84503-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Knuckles' Chaotix (Japan, USA) (En)",
+          "hash": "47b1095e68b053125cd2cd5b1ac4eb50",
+          "serial": "MK-84503-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

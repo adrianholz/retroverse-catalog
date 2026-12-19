@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032072",
+  "title": "PokeTan",
+  "releases": [
+    {
+      "id": "RVR-0032736",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "PokeTan (Japan)",
+          "serial": "SCPS-10102, SCPS-10108",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PokeTan (Japan) (Demo 1)",
+          "serial": "PAPX-90100",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

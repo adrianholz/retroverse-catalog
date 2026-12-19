@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032198",
+  "title": "Puzznic",
+  "releases": [
+    {
+      "id": "RVR-0032862",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Puzznic (Europe)",
+          "serial": "SLES-03915",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puzznic (Japan)",
+          "serial": "SLPS-03163",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puzznic (USA)",
+          "serial": "SLUS-01492",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

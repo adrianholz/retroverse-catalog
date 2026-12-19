@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029034",
+  "title": "Destruction Derby 2",
+  "releases": [
+    {
+      "id": "RVR-0029698",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Destruction Derby 2 (Europe)",
+          "serial": "SLES-00299",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Destruction Derby 2 (Japan, Asia)",
+          "serial": "SCPS-45076, SIPS-60012",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Destruction Derby 2 (USA, Canada)",
+          "serial": "SCUS-94350",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

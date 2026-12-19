@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030788",
+  "title": "LEGO Rock Raiders",
+  "releases": [
+    {
+      "id": "RVR-0031452",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)",
+          "serial": "SLES-01690",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1)",
+          "serial": "SLES-01690",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Rock Raiders (USA)",
+          "serial": "SLUS-00937",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

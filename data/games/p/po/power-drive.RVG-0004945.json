@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0004945",
+  "title": "Power Drive",
+  "year": 1995,
+  "releases": [
+    {
+      "id": "RVR-0004978",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Power Drive (Europe) (En,Fr,De,Es,Pt)",
+          "hash": "710893291c4848eacc054b020aadb8ef",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Drive (USA) (En,Fr,De,Es,Pt) (Proto)",
+          "hash": "d5d2b96baad11b26f259e5afa54e8f98",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

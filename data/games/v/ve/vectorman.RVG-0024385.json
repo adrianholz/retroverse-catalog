@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0024385",
+  "title": "Vectorman",
+  "year": 1995,
+  "developer": "BlueSky Software",
+  "releases": [
+    {
+      "id": "RVR-0025015",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Vectorman (USA) (Mega Drive Mini, Genesis Mini)",
+          "hash": "d3aec81b37ec520f37edb910305ff829",
+          "serial": "MK-1577-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vectorman (USA) (Sega Channel)",
+          "hash": "275accce7f270d076434094e3510676d",
+          "serial": "MK-1577-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vectorman (USA, Europe)",
+          "hash": "d7171a867739c8ec325aa65b175b0c49",
+          "serial": "MK-1577-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

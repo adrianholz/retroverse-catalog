@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0006996",
+  "title": "Castlevania II - Belmont's Revenge",
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0007068",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Castlevania II - Belmont's Revenge (USA, Europe)",
+          "hash": "7c65e9da405d2225d079f75e56276822",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania II - Belmont's Revenge (USA, Europe) (Castlevania Anniversary Collection)",
+          "hash": "2dcdb3808c2ccef569b215e0a35800a7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

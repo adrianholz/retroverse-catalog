@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039395",
+  "title": "Space Invaders Anniversary",
+  "releases": [
+    {
+      "id": "RVR-0040059",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Space Invaders Anniversary (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-52313",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Invaders Anniversary (Japan)",
+          "serial": "SLPM-62354",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Invaders Anniversary (Korea)",
+          "serial": "SLKA-15025",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

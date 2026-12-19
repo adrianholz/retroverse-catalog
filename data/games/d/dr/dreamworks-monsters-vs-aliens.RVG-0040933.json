@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040933",
+  "title": "DreamWorks Monsters vs. Aliens",
+  "releases": [
+    {
+      "id": "RVR-0041597",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "DreamWorks Monsters vs. Aliens (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "serial": "BLES-00490",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Monsters vs. Aliens (Korea) (En,Fr)",
+          "serial": "BLKS-20124",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Monsters vs. Aliens (USA) (En,Fr)",
+          "serial": "BLUS-30273",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

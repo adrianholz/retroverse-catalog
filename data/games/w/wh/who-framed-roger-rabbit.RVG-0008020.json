@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0008020",
+  "title": "Who Framed Roger Rabbit",
+  "year": 1991,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0008206",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Who Framed Roger Rabbit (Europe)",
+          "hash": "34310686415c87dfe69882a6ad3f548f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Who Framed Roger Rabbit (Spain)",
+          "hash": "1d0889833ed086c6b11c1fc4d40f9f3a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Who Framed Roger Rabbit (USA)",
+          "hash": "692fc5a0b6a9893d6ea25326c55caae5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

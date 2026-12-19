@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007702",
+  "title": "Q Billion",
+  "year": 1989,
+  "developer": "SETA Corporation",
+  "releases": [
+    {
+      "id": "RVR-0007863",
+      "system": "gb",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Q Billion (Japan) (En)",
+          "hash": "d310864869dca081fd30002548830051",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Q Billion (USA)",
+          "hash": "ab7a5f3d9e818a434cc64915c3dbd31f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

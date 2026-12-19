@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0050153",
+  "title": "Raiden",
+  "developer": "Imagitec Design",
+  "releases": [
+    {
+      "id": "RVR-0050943",
+      "system": "jaguar",
+      "versions": [
+        {
+          "name": "Raiden (World)",
+          "hash": "010f3eadbb8215490a7cf1505ec41276",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Raiden (World)",
+          "hash": "7f7afc98ec2d88eb20c56582dc8b4351",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Raiden (World) (Rev A)",
+          "hash": "126e966e6eab39f72a24a16cc75e5c7f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Raiden (World) (Rev A)",
+          "hash": "e75708807140b0ed5022ee14d4de03a2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

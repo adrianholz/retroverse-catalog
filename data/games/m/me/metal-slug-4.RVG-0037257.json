@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0037257",
+  "title": "Metal Slug 4",
+  "releases": [
+    {
+      "id": "RVR-0037921",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Metal Slug 4 (Europe, Australia)",
+          "serial": "SLES-53380",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Slug 4 (Japan)",
+          "serial": "SLPS-25376, SLPS-25571",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Slug 4 (Korea)",
+          "serial": "SLKA-25287",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Slug 4 (USA)",
+          "serial": "SLUS-20971",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

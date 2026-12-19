@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005448",
+  "title": "Super Ninja Boy",
+  "year": 1993,
+  "developer": "Culture Brain",
+  "releases": [
+    {
+      "id": "RVR-0005487",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Super Ninja Boy (Europe) (Proto)",
+          "hash": "e88b08b9362d24110c3bcd67c975afa8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Ninja Boy (USA)",
+          "hash": "aa9133b587272e5580a4567c72e9d43c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

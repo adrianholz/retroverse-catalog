@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041621",
+  "title": "NBA 2K11",
+  "releases": [
+    {
+      "id": "RVR-0042285",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "NBA 2K11 (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLES-01008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K11 (Japan) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLJM-60277",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K11 (USA) (En,Ja,Fr,De,Es,It) (3D Compatible)",
+          "serial": "BLUS-30689",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K11 (USA, Asia) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLAS-50234, BLUS-30574",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

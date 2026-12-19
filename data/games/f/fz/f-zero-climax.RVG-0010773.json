@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010773",
+  "title": "F-Zero - Climax",
+  "year": 2004,
+  "developer": "Suzak",
+  "releases": [
+    {
+      "id": "RVR-0011006",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "F-Zero - Climax (Japan)",
+          "hash": "8d27b349bca44d938b67f9a28712f6c9",
+          "serial": "BFTJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-Zero - Climax (Japan) (Virtual Console)",
+          "hash": "7b4572515ba81a85366a95383b785cad",
+          "serial": "BFTJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001729",
+  "title": "Wrath of the Black Manta",
+  "year": 1990,
+  "developer": "AI",
+  "releases": [
+    {
+      "id": "RVR-0001729",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Wrath of the Black Manta (Europe)",
+          "hash": "b6f5c83d7f9611322fcc79fe0f4d2245",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wrath of the Black Manta (USA)",
+          "hash": "fc433643a7d76ec2121453b0b0df8978",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wrath of the Black Manta (USA) (Rev 1)",
+          "hash": "90b61fbb7cdbed8d51f7eceb9c484c56",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

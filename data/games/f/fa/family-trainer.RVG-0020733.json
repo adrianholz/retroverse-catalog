@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020733",
+  "title": "Family Trainer",
+  "releases": [
+    {
+      "id": "RVR-0020984",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Family Trainer (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RFAP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Family Trainer (Japan)",
+          "serial": "RVL-RFAJ-JPN",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

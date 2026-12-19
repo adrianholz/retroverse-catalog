@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0040749",
+  "title": "Conan",
+  "releases": [
+    {
+      "id": "RVR-0041413",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Conan (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00076",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Conan (Germany) (En,De)",
+          "serial": "BLES-00077",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Conan (Japan)",
+          "serial": "BLJM-60051",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Conan (Korea) (En,Fr)",
+          "serial": "BLKS-20043",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Conan (USA) (En,Fr)",
+          "serial": "BLUS-30069",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022463",
+  "title": "Galaxy Force",
+  "year": 1989,
+  "developer": "AM R&D Dept. #2",
+  "releases": [
+    {
+      "id": "RVR-0022722",
+      "system": "mastersystem",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Galaxy Force (Europe, Brazil) (En)",
+          "hash": "96042c7a53dc6f9de13b7a32fa3e4035",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Galaxy Force (USA)",
+          "hash": "dbaac7c72eb3e0bf9e6d70b799d62799",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

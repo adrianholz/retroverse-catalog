@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040911",
+  "title": "Dragon Ball Z - Burst Limit",
+  "releases": [
+    {
+      "id": "RVR-0041575",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dragon Ball Z - Burst Limit (Australia) (En,Fr,De,Es,It)",
+          "serial": "BLES-00282",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Z - Burst Limit (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00231",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Z - Burst Limit (Japan, Asia)",
+          "serial": "BLAS-50054, BLJS-10020",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Z - Burst Limit (USA)",
+          "serial": "BLUS-30117",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

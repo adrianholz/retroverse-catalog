@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0018684",
+  "title": "Pokemon Ultra Moon",
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0018935",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)",
+          "serial": "CTR-P-A2BA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Ultra Moon (Taiwan) (En,Ja,Fr,De,Es,It,Zh-Hant,Zh-Hans,Ko)",
+          "serial": "CTR-P-A2BA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Ultra Moon (USA) (En,Ja,Fr,De,Es,It,Zh,Ko)",
+          "serial": "CTR-P-A2BA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

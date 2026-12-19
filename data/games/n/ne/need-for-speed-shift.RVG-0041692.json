@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041692",
+  "title": "Need for Speed - Shift",
+  "releases": [
+    {
+      "id": "RVR-0042356",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Need for Speed - Shift (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BLES-00682",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Shift (Japan)",
+          "serial": "BLJM-60167, BLJM-60262",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Shift (UK)",
+          "serial": "BLES-00681",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Shift (USA, Asia) (En,Fr,Es)",
+          "serial": "BLAS-50136, BLUS-30391, BLUS-30391GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

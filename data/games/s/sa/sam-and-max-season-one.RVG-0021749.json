@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021749",
+  "title": "Sam & Max - Season One",
+  "releases": [
+    {
+      "id": "RVR-0022000",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Sam & Max - Season One (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-R3XP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sam & Max - Season One (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "RVL-R3XP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sam & Max - Season One (USA) (En,Fr,Es)",
+          "serial": "RVL-R3XE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

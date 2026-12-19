@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0002392",
+  "title": "Harry Dwarf",
+  "releases": [
+    {
+      "id": "RVR-0002392",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Harry Dwarf (World) (Proto 1) (Aftermarket) (Unl)",
+          "hash": "67e95bfa50054b34a7202215e5a77533",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Dwarf (World) (Proto 2) (Byte-Off 2019) (Aftermarket) (Unl)",
+          "hash": "491b8a6a4e014c99c243d3dadbb7cd14",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Dwarf (World) (Proto 3) (Aftermarket) (Unl)",
+          "hash": "8c6d6ab42c23887d9f24b56aafe8b5a8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

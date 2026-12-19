@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004823",
+  "title": "Nosferatu",
+  "year": 1994,
+  "developer": "Seta",
+  "releases": [
+    {
+      "id": "RVR-0004854",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Nosferatu (Japan)",
+          "hash": "61413693c0e62e67996f4818421343b3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nosferatu (USA)",
+          "hash": "42647bf6fd9c3e28a2542b88c09d2893",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

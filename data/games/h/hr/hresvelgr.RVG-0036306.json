@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036306",
+  "title": "Hresvelgr",
+  "releases": [
+    {
+      "id": "RVR-0036970",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Hresvelgr (Japan)",
+          "serial": "SLPS-20024",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hresvelgr (Japan) (Taikenban)",
+          "serial": "SLPM-60112",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

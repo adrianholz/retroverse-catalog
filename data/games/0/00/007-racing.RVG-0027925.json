@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027925",
+  "title": "007 Racing",
+  "releases": [
+    {
+      "id": "RVR-0028589",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "007 Racing (Europe)",
+          "serial": "SLES-03355",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 Racing (France)",
+          "serial": "SLES-03356",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 Racing (Germany)",
+          "serial": "SLES-03357",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 Racing (USA)",
+          "serial": "SLUS-01300, SLUS-01300CE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034675",
+  "title": "Cabela's Dangerous Hunts",
+  "releases": [
+    {
+      "id": "RVR-0035339",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Cabela's Dangerous Hunts (Europe, Australia)",
+          "serial": "SLES-52106/ANZ, SLES-52106/GER",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cabela's Dangerous Hunts (USA)",
+          "serial": "SLUS-20736, SLUS-20736GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

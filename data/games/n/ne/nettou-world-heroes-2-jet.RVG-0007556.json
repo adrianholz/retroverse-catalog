@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007556",
+  "title": "Nettou World Heroes 2 Jet",
+  "developer": "Takara",
+  "releases": [
+    {
+      "id": "RVR-0007695",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Nettou World Heroes 2 Jet (Japan) (Rev 1) (SGB Enhanced)",
+          "hash": "c18465f62acdb31516360c17ccc2ab37",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nettou World Heroes 2 Jet (Japan) (SGB Enhanced)",
+          "hash": "dee3e9698d8087aa884d95978d5efaa7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

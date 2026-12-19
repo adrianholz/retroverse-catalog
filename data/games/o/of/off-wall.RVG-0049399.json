@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049399",
+  "title": "Off the Wall",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050103",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Off the Wall (Europe)",
+          "hash": "da550ea370b2d2c3e49776fc440652d6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Off the Wall (USA)",
+          "hash": "98f63949e656ff309cefa672146dc1b8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

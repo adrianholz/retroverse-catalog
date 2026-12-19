@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0012901",
+  "title": "Barbie and the Three Musketeers",
+  "releases": [
+    {
+      "id": "RVR-0013151",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Barbie and the Three Musketeers (Europe) (De,It)",
+          "serial": "BB3X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie and the Three Musketeers (Europe) (En,Fr)",
+          "serial": "BB3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie and the Three Musketeers (Europe) (Es,Nl)",
+          "serial": "BB3Y",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie and the Three Musketeers (USA) (En,Fr)",
+          "serial": "BB3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

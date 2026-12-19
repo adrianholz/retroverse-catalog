@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0010301",
+  "title": "The Adventures of Jimmy Neutron Boy Genius vs. Jimmy Negatron",
+  "developer": "Human Soft",
+  "releases": [
+    {
+      "id": "RVR-0010523",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Adventures of Jimmy Neutron Boy Genius vs. Jimmy Negatron, The (Germany)",
+          "hash": "fcba36d00eb7347a5836f1cfb8b31cc1",
+          "serial": "AJXD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Adventures of Jimmy Neutron Boy Genius vs. Jimmy Negatron, The (USA, Europe)",
+          "hash": "fce7adb1c33f9a75a03e1c425cb9930d",
+          "serial": "AJXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

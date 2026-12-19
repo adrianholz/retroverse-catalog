@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033746",
+  "title": "Vampire Hunter D",
+  "releases": [
+    {
+      "id": "RVR-0034410",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Vampire Hunter D (Europe) (En,Fr,De)",
+          "serial": "SLES-02731",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vampire Hunter D (Japan)",
+          "serial": "SLPS-02477",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vampire Hunter D (Japan) (Rev 1)",
+          "serial": "SLPS-03198",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vampire Hunter D (USA)",
+          "serial": "SLUS-01138",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

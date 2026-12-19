@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0010513",
+  "title": "Castlevania - Harmony of Dissonance",
+  "year": 2002,
+  "developer": "Konami Computer Entertainment Tokyo",
+  "releases": [
+    {
+      "id": "RVR-0010742",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Castlevania - Harmony of Dissonance (Europe)",
+          "hash": "e619f9dcd7ef3d4c6851834018b139bd",
+          "serial": "ACHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania - Harmony of Dissonance (Europe) (Castlevania Advance Collection)",
+          "hash": "9dc72587c935d493a4363f598faea56e",
+          "serial": "ACHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania - Harmony of Dissonance (USA)",
+          "hash": "ea589465486d15e91ba94165c8024b55",
+          "serial": "ACHE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania - Harmony of Dissonance (USA) (Castlevania Advance Collection)",
+          "hash": "35db4a2bacdec253672db68e73a41005",
+          "serial": "ACHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035407",
+  "title": "Dynasty Warriors 5 - Empires",
+  "releases": [
+    {
+      "id": "RVR-0036071",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Dynasty Warriors 5 - Empires (Europe, Australia)",
+          "serial": "SLES-54095",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dynasty Warriors 5 - Empires (France)",
+          "serial": "SLES-54096",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dynasty Warriors 5 - Empires (Germany)",
+          "serial": "SLES-54097",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dynasty Warriors 5 - Empires (USA)",
+          "serial": "SLUS-21398",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

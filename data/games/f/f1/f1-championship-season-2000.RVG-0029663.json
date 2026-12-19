@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0029663",
+  "title": "F1 Championship Season 2000",
+  "releases": [
+    {
+      "id": "RVR-0030327",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "F1 Championship Season 2000 (Europe) (En,Es,Sv,Fi)",
+          "serial": "SLES-03119",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 Championship Season 2000 (Europe) (En,Fr,De,Nl)",
+          "serial": "SLES-03117",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 Championship Season 2000 (Italy)",
+          "serial": "SLES-03118",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 Championship Season 2000 (USA) (En,Fr,Es)",
+          "serial": "SLUS-01290",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

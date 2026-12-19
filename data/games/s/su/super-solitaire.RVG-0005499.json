@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005499",
+  "title": "Super Solitaire",
+  "year": 1994,
+  "developer": "Beam Software",
+  "releases": [
+    {
+      "id": "RVR-0005538",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Super Solitaire (Europe) (En,Fr,De,Es,It) (Proto)",
+          "hash": "0edf50a2fc6957b29291030b002762c3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Solitaire (USA) (En,Fr,De,Es,It)",
+          "hash": "2810c6f1191e23ed158ae4237d0519fe",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

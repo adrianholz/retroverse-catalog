@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0006927",
+  "title": "Battle Unit Zeoth",
+  "year": 1990,
+  "developer": "Jaleco",
+  "releases": [
+    {
+      "id": "RVR-0006985",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Battle Unit Zeoth (Japan)",
+          "hash": "2486ac22ff1ed53b4c8fa4f2d5226749",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battle Unit Zeoth (USA, Europe)",
+          "hash": "023a8fd8eacad0656b5110da26dcdd44",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

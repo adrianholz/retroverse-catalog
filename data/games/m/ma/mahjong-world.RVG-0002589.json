@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002589",
+  "title": "The Mahjong World",
+  "releases": [
+    {
+      "id": "RVR-0002589",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Mahjong World, The (Taiwan) (60 pin cart) (Unl)",
+          "hash": "e40e4fbfeecc379319bf6049027767f1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mahjong World, The (Taiwan) (72 pin cart) (Unl)",
+          "hash": "d2cae0ac91aacf211aeaf3d04ff628f6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

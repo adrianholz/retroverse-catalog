@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047987",
+  "title": "X-Blades",
+  "releases": [
+    {
+      "id": "RVR-0048651",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "X-Blades (Europe) (En,Fr,De,Es,It,Pl,Ru,Cs,Hu)",
+          "serial": "SP-2015",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Blades (Japan)",
+          "serial": "SP-2021",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Blades (USA, Europe) (En,Fr,Es)",
+          "serial": "SP-2015",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

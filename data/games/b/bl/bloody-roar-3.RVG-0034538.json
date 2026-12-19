@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0034538",
+  "title": "Bloody Roar 3",
+  "releases": [
+    {
+      "id": "RVR-0035202",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Bloody Roar 3 (Europe)",
+          "serial": "SLES-50203",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bloody Roar 3 (Japan) (Taikenban)",
+          "serial": "SLPM-60136",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bloody Roar 3 (Japan) (v1.02)",
+          "serial": "SLPM-62055",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bloody Roar 3 (Japan) (v2.01)",
+          "serial": "SLPM-62055",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bloody Roar 3 (USA)",
+          "serial": "SLUS-20212",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

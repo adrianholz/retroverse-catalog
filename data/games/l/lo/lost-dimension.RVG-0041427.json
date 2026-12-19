@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041427",
+  "title": "Lost Dimension",
+  "releases": [
+    {
+      "id": "RVR-0042091",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Lost Dimension (Europe)",
+          "serial": "BLES-02197",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lost Dimension (Japan)",
+          "serial": "BLJM-61166",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lost Dimension (USA)",
+          "serial": "BLUS-31554",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

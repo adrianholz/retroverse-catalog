@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015881",
+  "title": "Panzer Tactics DS",
+  "releases": [
+    {
+      "id": "RVR-0016131",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Panzer Tactics DS (Europe) (En,Fr,De,Es,It)",
+          "serial": "AQPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Panzer Tactics DS (USA) (En,Fr,De,Es,It)",
+          "serial": "AQPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041228",
+  "title": "Hunted - The Demon's Forge",
+  "releases": [
+    {
+      "id": "RVR-0041892",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Hunted - The Demon's Forge (Europe)",
+          "serial": "BLES-01309",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hunted - The Demon's Forge (Europe) (Fr,De,Es,It)",
+          "serial": "BLES-01310",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hunted - The Demon's Forge (Japan)",
+          "serial": "BLJM-60333",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hunted - The Demon's Forge (USA, Korea) (En,Fr,Es)",
+          "serial": "BCKS-10169, BLUS-30406",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

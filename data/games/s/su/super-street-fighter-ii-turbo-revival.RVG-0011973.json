@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0011973",
+  "title": "Super Street Fighter II Turbo - Revival",
+  "year": 2001,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0012222",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Super Street Fighter II Turbo - Revival (Europe)",
+          "hash": "b9e0b9a3d0b7afbde1aaf9a26a827723",
+          "serial": "AXRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter II Turbo - Revival (Europe) (Rev 1)",
+          "hash": "722051662ec02aa9ce30b934616063c2",
+          "serial": "AXRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter II Turbo - Revival (Europe) (Rev 1) (Virtual Console)",
+          "hash": "4f39dd42e67d2ef988336ef6d4bf19f0",
+          "serial": "AXRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter II Turbo - Revival (USA)",
+          "hash": "7a36a7486ef2c534111ee417b8acf9b7",
+          "serial": "AXRE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter II Turbo - Revival (USA) (Virtual Console)",
+          "hash": "153dfb9b03fd758d737b8671b743ce4a",
+          "serial": "AXRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

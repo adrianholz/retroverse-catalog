@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0009514",
+  "title": "Yu-Gi-Oh! - Das Dunkle Duell",
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0009736",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Yu-Gi-Oh! - Das Dunkle Duell (Germany)",
+          "hash": "b928699d63702e21a3599b887b947041",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yu-Gi-Oh! - Das Dunkle Duell (World) (De) (Early Days Collection)",
+          "hash": "deb664a34525670c74e7125ae1cb9b44",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

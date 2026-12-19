@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0019932",
+  "title": "Spider-Man",
+  "releases": [
+    {
+      "id": "RVR-0020183",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Spider-Man (Europe)",
+          "serial": "DL-DOL-GSMP-EUR, DL-DOL-GSMP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (Europe) (Rev 1)",
+          "serial": "DL-DOL-GSMP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (France)",
+          "serial": "DL-DOL-GSMF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (Germany)",
+          "serial": "DL-DOL-GSMD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (Japan)",
+          "serial": "DL-DOL-GSMJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (USA)",
+          "serial": "DL-DOL-GSME-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (USA) (Rev 1)",
+          "serial": "DL-DOL-GSME-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011086",
+  "title": "Jimmy Neutron - Boy Genius",
+  "year": 2001,
+  "developer": "Human Soft",
+  "releases": [
+    {
+      "id": "RVR-0011323",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Jimmy Neutron - Boy Genius (Europe) (En,Fr,De,Es)",
+          "hash": "8002d7d8251f8a200a9d50f107d48ffd",
+          "serial": "AJNX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jimmy Neutron - Boy Genius (USA)",
+          "hash": "2acd2b101e2f03a3fb95ed41b187d5ec",
+          "serial": "AJNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0049647",
+  "title": "Vanguard",
+  "developer": "SNK",
+  "releases": [
+    {
+      "id": "RVR-0050355",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Vanguard (Europe)",
+          "hash": "9d0befa555f003069a21d2f6847ad962",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vanguard (USA)",
+          "hash": "c6556e082aac04260596b4045bc122de",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050517",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Vanguard (USA)",
+          "hash": "556a66d6737f0f793821e702547bc051",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

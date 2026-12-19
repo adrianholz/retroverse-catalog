@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005593",
+  "title": "Tenchi Souzou",
+  "year": 1995,
+  "developer": "Quintet",
+  "releases": [
+    {
+      "id": "RVR-0005633",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Tenchi Souzou (Japan)",
+          "hash": "5bec2d7ecf3117b479c69cada8ebafa4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tenchi Souzou (Japan) (Sample)",
+          "hash": "dc8a07f891583c3c856cc7c3f07fb8bd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

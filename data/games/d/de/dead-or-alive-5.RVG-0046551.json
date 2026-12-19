@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046551",
+  "title": "Dead or Alive 5",
+  "releases": [
+    {
+      "id": "RVR-0047215",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Dead or Alive 5 (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "KV-2010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead or Alive 5 (Japan)",
+          "serial": "KV-2010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead or Alive 5 (USA)",
+          "serial": "KV-2010",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

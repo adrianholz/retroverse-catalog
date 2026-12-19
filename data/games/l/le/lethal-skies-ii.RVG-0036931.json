@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036931",
+  "title": "Lethal Skies II",
+  "releases": [
+    {
+      "id": "RVR-0037595",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Lethal Skies II (Europe)",
+          "serial": "SLES-51886",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lethal Skies II (USA)",
+          "serial": "SLUS-20735",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006482",
+  "title": "Lode Runner 3-D",
+  "year": 1999,
+  "developer": "Big Bang Software",
+  "releases": [
+    {
+      "id": "RVR-0006528",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Lode Runner 3-D (Europe) (En,Fr,De,Es,It)",
+          "hash": "e62f4fdcc82c244ba9709e40756d9b62",
+          "serial": "NLRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lode Runner 3-D (Japan)",
+          "hash": "d2bd8dd8c3be1e8f0b8ae49206dbd7e5",
+          "serial": "NLRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lode Runner 3-D (USA)",
+          "hash": "d038813541589f0b3f1f900f4fd22c9b",
+          "serial": "NLRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

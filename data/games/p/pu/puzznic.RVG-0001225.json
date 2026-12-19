@@ -1,0 +1,59 @@
+{
+  "id": "RVG-0001225",
+  "title": "Puzznic",
+  "year": 1990,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0001225",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Puzznic (Europe)",
+          "hash": "bf759ffcf42490849819c223ac7fc204",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puzznic (Japan)",
+          "hash": "beb2992cf5432635c0c85218e4297793",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puzznic (USA)",
+          "hash": "e267cb31c8da7264b842f54a19b27e88",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007861",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Puzznic (Japan) (En)",
+          "hash": "9a777d82cd7a8913ba1aed2cc854fa50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puzznic (USA) (Proto)",
+          "hash": "1e3de154e6081d695b3446a5ceb8fff3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0049079",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Puzznic (Japan) (En)",
+          "hash": "a8cdcc33207037a02868f366de6582ea",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

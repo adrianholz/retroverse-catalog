@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007551",
+  "title": "Nettou Samurai Spirits",
+  "year": 1994,
+  "developer": "Takara",
+  "releases": [
+    {
+      "id": "RVR-0007690",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Nettou Samurai Spirits (Japan) (Rev 1) (SGB Enhanced)",
+          "hash": "369bc7cde60ac3f97f72ff605502797f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nettou Samurai Spirits (Japan) (SGB Enhanced)",
+          "hash": "bd816c99ef46497c67aca61d1cb306be",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

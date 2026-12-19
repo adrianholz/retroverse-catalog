@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033431",
+  "title": "This Is Football 2",
+  "releases": [
+    {
+      "id": "RVR-0034095",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "This Is Football 2 (Belgium)",
+          "serial": "SCES-03236",
+          "source": "libretro-database"
+        },
+        {
+          "name": "This Is Football 2 (Europe)",
+          "serial": "SCES-03070",
+          "source": "libretro-database"
+        },
+        {
+          "name": "This Is Football 2 (Italy)",
+          "serial": "SCES-03075",
+          "source": "libretro-database"
+        },
+        {
+          "name": "This Is Football 2 (Netherlands)",
+          "serial": "SCES-03072",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

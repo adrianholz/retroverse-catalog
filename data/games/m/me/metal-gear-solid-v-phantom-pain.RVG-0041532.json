@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041532",
+  "title": "Metal Gear Solid V - The Phantom Pain",
+  "releases": [
+    {
+      "id": "RVR-0042196",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Metal Gear Solid V - The Phantom Pain (Europe) (En,Ja,Fr,De,Es,It,Pt,Ru)",
+          "serial": "BLES-02102",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Solid V - The Phantom Pain (Japan) (En,Ja)",
+          "serial": "BLJM-61247",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Solid V - The Phantom Pain (USA) (En,Ja,Fr,De,Es,It,Pt,Ru)",
+          "serial": "BLUS-31491",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

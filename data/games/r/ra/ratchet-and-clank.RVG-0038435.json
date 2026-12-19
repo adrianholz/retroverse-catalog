@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0038435",
+  "title": "Ratchet & Clank",
+  "releases": [
+    {
+      "id": "RVR-0039099",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Ratchet & Clank (Europe) (En,Fr,De,Es,It) (v1.00)",
+          "serial": "SCES-50916",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratchet & Clank (Europe, Australia) (En,Fr,De,Es,It) (v2.00)",
+          "serial": "SCED-50916-P, SCES-50916-P, SCES-50916/P, SCES-509162",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratchet & Clank (Japan)",
+          "serial": "PBPX-95516, SCPS-15037, SCPS-19211, SCPS-19316",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratchet & Clank (USA) (Demo 1)",
+          "serial": "SCUS-97209",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratchet & Clank (USA) (Demo 2)",
+          "serial": "SCUS-97240",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratchet & Clank (USA) (En,Fr,De,Es,It)",
+          "serial": "SCUS-97199",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

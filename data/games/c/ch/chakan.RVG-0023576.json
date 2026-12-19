@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0023576",
+  "title": "Chakan",
+  "releases": [
+    {
+      "id": "RVR-0024026",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Chakan (USA, Europe)",
+          "hash": "8844a97b65994de94cf398cf4a3217c3",
+          "serial": "MK-1047-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chakan (USA, Europe) (Sega Channel)",
+          "hash": "872395592368d210ae55c7fd5d7077f7",
+          "serial": "MK-1047-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

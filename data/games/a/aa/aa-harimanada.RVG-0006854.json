@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0006854",
+  "title": "Aa Harimanada",
+  "year": 1993,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0006901",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Aa Harimanada (Japan)",
+          "hash": "437fec3b28d28314d580ec1e4d0bc9ae",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023358",
+      "system": "gamegear",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Aa Harimanada (Japan)",
+          "hash": "da0523e29f893fb81e5f2e89b2fb240a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

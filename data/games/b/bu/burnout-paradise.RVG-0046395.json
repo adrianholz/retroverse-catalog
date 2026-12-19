@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0046395",
+  "title": "Burnout Paradise",
+  "releases": [
+    {
+      "id": "RVR-0047059",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Burnout Paradise (Asia)",
+          "serial": "EA-2054",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout Paradise (Europe)",
+          "serial": "EA-2054",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout Paradise (Europe) (Fr,De,Es,It)",
+          "serial": "EA-2054",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout Paradise (Japan) (En,Ja)",
+          "serial": "EA-2054",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout Paradise (USA)",
+          "serial": "EA-2054",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

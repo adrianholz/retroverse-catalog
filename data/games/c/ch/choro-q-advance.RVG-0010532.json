@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010532",
+  "title": "Choro Q Advance",
+  "year": 2002,
+  "developer": "Access",
+  "releases": [
+    {
+      "id": "RVR-0010761",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Choro Q Advance (Japan)",
+          "hash": "625b7485ca6ef9d497b8fa392f627cd0",
+          "serial": "AQAJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Choro Q Advance (Japan) (Rev 1)",
+          "hash": "1319babf77cdb73c904364bf354f7595",
+          "serial": "AQAJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

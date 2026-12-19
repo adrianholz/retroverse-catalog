@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036014",
+  "title": "Grandia Xtreme",
+  "releases": [
+    {
+      "id": "RVR-0036678",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Grandia Xtreme (Japan) (Limited Box)",
+          "serial": "SLPM-65082",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grandia Xtreme (Japan, Asia)",
+          "serial": "SCPS-55010, SLPM-65089",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grandia Xtreme (USA)",
+          "serial": "SLUS-20417",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

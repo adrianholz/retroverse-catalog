@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031884",
+  "title": "Philosoma",
+  "releases": [
+    {
+      "id": "RVR-0032548",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Philosoma (Europe) (En,Fr,De)",
+          "serial": "SCES-00059",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Philosoma (Japan)",
+          "serial": "SCPS-10009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Philosoma (USA)",
+          "serial": "SCUS-94403",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

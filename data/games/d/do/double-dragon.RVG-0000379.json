@@ -1,0 +1,61 @@
+{
+  "id": "RVG-0000379",
+  "title": "Double Dragon",
+  "year": 1988,
+  "developer": "Technos Japan Corp.",
+  "releases": [
+    {
+      "id": "RVR-0000379",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Double Dragon (Europe)",
+          "hash": "b5fd0c7b91661ac245c99d61f1d6f425",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Double Dragon (Europe) (Virtual Console)",
+          "hash": "80d7a05bead43ffe0b6e1233a48ef276",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Double Dragon (Japan) (En)",
+          "hash": "42e1fffd194a653ba1b4837eefe51732",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Double Dragon (USA)",
+          "hash": "4ef4221310288831301d269993e146ec",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Double Dragon (World) (Evercade)",
+          "hash": "d3ef8d402865bfed9f002cc7a764f4a9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Double Dragon (World) (v1.1) (Evercade)",
+          "hash": "da7f05a6900f06bee12905a99b06dc65",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050545",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Double Dragon (Europe)",
+          "hash": "de2ebafcf0e37aaa9d0e9525a7f4dd62",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Double Dragon (USA)",
+          "hash": "543484c00ba233736bcaba2da20eeea9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

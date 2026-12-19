@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032558",
+  "title": "Sesame Street Sports",
+  "releases": [
+    {
+      "id": "RVR-0033222",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Sesame Street Sports (Europe)",
+          "serial": "SLES-03180",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sesame Street Sports (USA)",
+          "serial": "SLUS-01180",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

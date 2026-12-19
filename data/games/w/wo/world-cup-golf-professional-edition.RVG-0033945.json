@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033945",
+  "title": "World Cup Golf - Professional Edition",
+  "releases": [
+    {
+      "id": "RVR-0034609",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "World Cup Golf - Professional Edition (Europe)",
+          "serial": "SLES-00088",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Cup Golf - Professional Edition (France)",
+          "serial": "SLES-00138",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Cup Golf - Professional Edition (Germany)",
+          "serial": "SLES-00137",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Cup Golf - Professional Edition (USA)",
+          "serial": "SLUS-00063",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

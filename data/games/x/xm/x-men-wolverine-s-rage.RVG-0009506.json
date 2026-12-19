@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009506",
+  "title": "X-Men - Wolverine's Rage",
+  "year": 2001,
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0009728",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "X-Men - Wolverine's Rage (Europe)",
+          "hash": "2acf3b5fb6a9cf4c8194bbadce34aee7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Men - Wolverine's Rage (USA)",
+          "hash": "b1729716baaea01d4baa795db31800b0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

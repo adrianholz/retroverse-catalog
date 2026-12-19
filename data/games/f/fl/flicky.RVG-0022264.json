@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022264",
+  "title": "Flicky",
+  "year": 1984,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022517",
+      "system": "sg1000",
+      "year": 1984,
+      "versions": [
+        {
+          "name": "Flicky (Japan) (Rev 1)",
+          "hash": "0bb6d2a43b340f56366edabd7e21fed4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flicky (Japan, New Zealand) (Ja)",
+          "hash": "b52e308e1c0005bc1dba2ba900ad44d0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

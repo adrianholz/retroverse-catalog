@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0004611",
+  "title": "Magic Sword",
+  "year": 1992,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0004640",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Magic Sword (Europe)",
+          "hash": "d043ccc5b99bdafcdf26e4fe971ef910",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magic Sword (Japan)",
+          "hash": "36c8600c796f3a12fc5b8657fb280986",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magic Sword (USA)",
+          "hash": "ad7349eb7afd3d809161ee70bd2c361d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magic Sword (USA) (Capcom Town)",
+          "hash": "6391b1dfc518f195d6403477f40888c7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

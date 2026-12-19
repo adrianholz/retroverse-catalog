@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0019359",
+  "title": "Fantastic 4",
+  "releases": [
+    {
+      "id": "RVR-0019610",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Fantastic 4 (Europe)",
+          "serial": "DL-DOL-GF4P-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantastic 4 (Germany)",
+          "serial": "DL-DOL-GF4D-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantastic 4 (Netherlands)",
+          "serial": "DL-DOL-GF4H-HOL",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantastic 4 (Spain)",
+          "serial": "DL-DOL-GF4S-ESP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantastic 4 (USA)",
+          "serial": "DL-DOL-GF4E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

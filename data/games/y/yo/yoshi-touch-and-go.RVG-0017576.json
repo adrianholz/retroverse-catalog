@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0017576",
+  "title": "Yoshi Touch & Go",
+  "year": 2005,
+  "developer": "Nintendo EAD",
+  "releases": [
+    {
+      "id": "RVR-0017827",
+      "system": "nds",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Yoshi Touch & Go (Europe) (En,Fr,De,Es,It)",
+          "serial": "AYIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yoshi Touch & Go (Europe) (En,Fr,De,Es,It) (Wii U Virtual Console)",
+          "serial": "WUP-N-DABP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yoshi Touch & Go (USA) (Wii U Virtual Console)",
+          "serial": "WUP-N-DABE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yoshi Touch & Go (USA, Australia)",
+          "serial": "AYIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

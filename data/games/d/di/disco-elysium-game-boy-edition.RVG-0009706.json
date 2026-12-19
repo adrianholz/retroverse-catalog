@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0009706",
+  "title": "Disco Elysium - Game Boy Edition",
+  "releases": [
+    {
+      "id": "RVR-0009928",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Disco Elysium - Game Boy Edition (World) (Music) (GB Compatible) (Aftermarket) (Unl)",
+          "hash": "196ce465a2e60ebfa68f377577e6b4aa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disco Elysium - Game Boy Edition (World) (No Music) (GB Compatible) (Aftermarket) (Unl)",
+          "hash": "07b3756a52db31f1accc85f71d5f34c7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

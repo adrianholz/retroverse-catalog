@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0007515",
+  "title": "Mystic Quest",
+  "year": 1993,
+  "developer": "Square",
+  "releases": [
+    {
+      "id": "RVR-0007652",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Mystic Quest (Europe)",
+          "hash": "5f41a4de9f480c72cbc6eaad6bcc3753",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mystic Quest (France)",
+          "hash": "2efe1569e3be81e7e19b13eafc60cd24",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mystic Quest (Germany)",
+          "hash": "b6a08c7e3af4ec8c9559cd268115d97c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mystic Quest (World) (Collection of Mana)",
+          "hash": "15819cb3a6571eb67b52ce06f1972ef9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mystic Quest (World) (De) (Collection of Mana)",
+          "hash": "a446427cf79799deeba1ad63183765c0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mystic Quest (World) (Fr) (Collection of Mana)",
+          "hash": "ced7cc60f00d5bc4bcdc816aafe69be3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

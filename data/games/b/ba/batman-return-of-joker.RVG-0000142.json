@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0000142",
+  "title": "Batman - Return of the Joker",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0000142",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Batman - Return of the Joker (Europe)",
+          "hash": "6f8b376c96e904c2959951cc813ac78b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman - Return of the Joker (USA)",
+          "hash": "830111df30b8511562d4faca6aeb792d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0047187",
+  "title": "Metro 2033",
+  "releases": [
+    {
+      "id": "RVR-0047851",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Metro 2033 (Europe) (En,De)",
+          "serial": "TQ-2114",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metro 2033 (Japan)",
+          "serial": "SD-2048",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metro 2033 (Russia)",
+          "serial": "TQ-2114",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metro 2033 (UK)",
+          "serial": "TQ-2114",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metro 2033 (USA, Europe) (En,Fr,Es,It,Nl)",
+          "serial": "TQ-2114",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

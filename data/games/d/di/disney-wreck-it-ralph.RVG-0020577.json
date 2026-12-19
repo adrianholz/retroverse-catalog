@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020577",
+  "title": "Disney Wreck-It Ralph",
+  "releases": [
+    {
+      "id": "RVR-0020828",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Disney Wreck-It Ralph (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "serial": "RVL-S6RP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Wreck-It Ralph (Europe) (En,Fr,De,Es,It,Nl,Sv) (Rev 1)",
+          "serial": "RVL-S6RP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Wreck-It Ralph (USA) (En,Fr)",
+          "serial": "RVL-S6RE-USA-B0, RVL-S6RE-USA-B1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

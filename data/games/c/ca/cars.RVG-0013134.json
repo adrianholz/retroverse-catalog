@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0013134",
+  "title": "Cars",
+  "releases": [
+    {
+      "id": "RVR-0013384",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Cars (Europe)",
+          "serial": "ACZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cars (Europe) (Es,Pt)",
+          "serial": "ACZY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cars (Europe) (Fr,Nl)",
+          "serial": "ACZX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cars (Europe) (Sv,No,Da,Fi)",
+          "serial": "ACZZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cars (Germany)",
+          "serial": "ACZD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cars (Japan)",
+          "serial": "ACZJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cars (USA)",
+          "serial": "ACZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

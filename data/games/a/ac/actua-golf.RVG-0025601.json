@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025601",
+  "title": "Actua Golf",
+  "releases": [
+    {
+      "id": "RVR-0026265",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Actua Golf (Europe) (En,Fr,De)",
+          "serial": "T-12302H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Actua Golf (Japan)",
+          "serial": "T-18710G",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

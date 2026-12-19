@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0037655",
+  "title": "Nickelodeon Barnyard",
+  "releases": [
+    {
+      "id": "RVR-0038319",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Nickelodeon Barnyard (Europe) (Fr,Es,It,Nl)",
+          "serial": "SLES-54378",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Barnyard (Europe, Australia)",
+          "serial": "SLES-54376",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Barnyard (Korea)",
+          "serial": "SCKA-20096",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Barnyard (USA)",
+          "serial": "SLUS-21277",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

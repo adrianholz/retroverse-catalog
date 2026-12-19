@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0004993",
+  "title": "Race Drivin'",
+  "year": 1992,
+  "releases": [
+    {
+      "id": "RVR-0005027",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Race Drivin' (Europe)",
+          "hash": "87d324a718383b7edb6b651529be2c62",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Race Drivin' (USA)",
+          "hash": "e2ae14faf068f0b9c0e8a9374124c347",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

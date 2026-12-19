@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018872",
+  "title": "Sonic Lost World",
+  "releases": [
+    {
+      "id": "RVR-0019123",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Sonic Lost World (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-ARVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Lost World (Japan)",
+          "serial": "CTR-P-ARVJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Lost World (USA) (En,Fr,Es)",
+          "serial": "CTR-P-ARVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

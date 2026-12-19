@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0029251",
+  "title": "Disneys Tarzan",
+  "releases": [
+    {
+      "id": "RVR-0029915",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Disneys Tarzan (Denmark)",
+          "serial": "SCES-02181",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disneys Tarzan (Germany)",
+          "serial": "SCES-01517",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disneys Tarzan (Norway)",
+          "serial": "SCES-02183",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disneys Tarzan (Sweden)",
+          "serial": "SCES-02182",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

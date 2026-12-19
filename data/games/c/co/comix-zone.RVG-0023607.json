@@ -1,0 +1,63 @@
+{
+  "id": "RVG-0023607",
+  "title": "Comix Zone",
+  "year": 1995,
+  "developer": "Sega Technical Institute",
+  "releases": [
+    {
+      "id": "RVR-0024064",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Comix Zone (Europe) (En,Fr,De,Es)",
+          "hash": "90a9a99f853eb1853be2b725dab758c9",
+          "serial": "MK-1569-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Comix Zone (Japan) (En,Ja)",
+          "hash": "d92ccdfd14118af824b98997ab639bb7",
+          "serial": "G-4132-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Comix Zone (USA)",
+          "hash": "7078e8018ded17f3ce4c70cc8bf74afc",
+          "serial": "MK-1569-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Comix Zone (USA) (Demo 1) (Sega Channel)",
+          "hash": "eddadc5e833013eb2d883ffc5d6a720d",
+          "serial": "STI-0001-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Comix Zone (USA) (Demo 2) (Sega Channel)",
+          "hash": "b3996d8dbd57d031b88f01eae0dd0057",
+          "serial": "MK-10044-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Comix Zone (USA) (Demo 3) (Sega Channel)",
+          "hash": "262f58a1cb1e12393547eafc9ed5ad41",
+          "serial": "MK-1569-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Comix Zone (USA) (Sega Smash Pack 2)",
+          "hash": "5cc88fa866c76cb24c50ec7019daee7e",
+          "serial": "MK-1569-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Comix Zone (USA) (Virtual Console)",
+          "hash": "9bfbbf751196b934dc159cb34fa3494f",
+          "serial": "MK-1569-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

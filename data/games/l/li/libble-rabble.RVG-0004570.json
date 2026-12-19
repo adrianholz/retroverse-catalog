@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004570",
+  "title": "Libble Rabble",
+  "year": 1994,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0004599",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Libble Rabble (Japan)",
+          "hash": "a683932fae8c63f0debf7893191f63c3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Libble Rabble (World) (Evercade)",
+          "hash": "ed72fc0639ae65b00c312dca7bc594db",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

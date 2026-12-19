@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001265",
+  "title": "Robo Warrior",
+  "year": 1988,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0001265",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Robo Warrior (Europe)",
+          "hash": "0b88dccc1e3de9dfeda1ccc8fec5e0c1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robo Warrior (USA)",
+          "hash": "e3be24fa260b8a18dac921671ef423e9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035338",
+  "title": "Dragon Ball Z 2",
+  "releases": [
+    {
+      "id": "RVR-0036002",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Dragon Ball Z 2 (China)",
+          "serial": "SCCS-40009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Z 2 (Japan)",
+          "serial": "SLPS-25330, SLPS-73208",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Z 2 (Korea)",
+          "serial": "SLKA-25062",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

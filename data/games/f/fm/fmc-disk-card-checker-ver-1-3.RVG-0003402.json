@@ -1,0 +1,18 @@
+{
+  "id": "RVG-0003402",
+  "title": "FMC Disk Card Checker Ver 1.3",
+  "releases": [
+    {
+      "id": "RVR-0003406",
+      "system": "fds",
+      "versions": [
+        {
+          "name": "FMC Disk Card Checker Ver 1.3 (Japan) (Rev 2) (Developer Card)",
+          "hash": "f16637988b46ecbd28fa277895bd5c64",
+          "serial": "CHK",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

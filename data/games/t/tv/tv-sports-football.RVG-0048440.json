@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048440",
+  "title": "TV Sports Football",
+  "year": 1990,
+  "developer": "Cinemaware",
+  "releases": [
+    {
+      "id": "RVR-0049129",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "TV Sports Football (Japan)",
+          "hash": "f3ca8091a325067f442630af4cb4e53b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TV Sports Football (USA)",
+          "hash": "94dc4d0d2a35a151b01f8a0433b12b12",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008403",
+  "title": "Antz Racing",
+  "year": 2001,
+  "developer": "RFX Interactive",
+  "releases": [
+    {
+      "id": "RVR-0008595",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Antz Racing (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "cb9c9001a0df32e6f89216e291684836",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Antz Racing (USA) (En,Fr,De,Es,It,Nl)",
+          "hash": "87397db3151f3dd5b53cdfbb24a98588",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

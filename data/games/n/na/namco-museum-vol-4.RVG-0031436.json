@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031436",
+  "title": "Namco Museum Vol. 4",
+  "releases": [
+    {
+      "id": "RVR-0032100",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Namco Museum Vol. 4 (Europe)",
+          "serial": "SCES-00701",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum Vol. 4 (Japan)",
+          "serial": "SLPS-00540, SLPS-91161",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum Vol. 4 (USA)",
+          "serial": "SLUS-00416",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

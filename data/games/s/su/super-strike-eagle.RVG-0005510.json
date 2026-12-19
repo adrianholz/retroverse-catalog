@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005510",
+  "title": "Super Strike Eagle",
+  "year": 1993,
+  "developer": "Asmik",
+  "releases": [
+    {
+      "id": "RVR-0005549",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Super Strike Eagle (Europe) (En,Fr,De,Es,It)",
+          "hash": "29e13cc64a8a5ce0306715fc13f06310",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Strike Eagle (USA)",
+          "hash": "c0b915890406970a39cd2245cbb82633",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

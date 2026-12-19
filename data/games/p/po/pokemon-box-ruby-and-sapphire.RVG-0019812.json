@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019812",
+  "title": "Pokemon Box - Ruby & Sapphire",
+  "releases": [
+    {
+      "id": "RVR-0020063",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Pokemon Box - Ruby & Sapphire (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "DL-DOL-GPXP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Box - Ruby & Sapphire (Japan)",
+          "serial": "DL-DOL-GPXJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Box - Ruby & Sapphire (USA) (Rev 1)",
+          "serial": "DL-DOL-GPXE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011354",
+  "title": "Megaman - Battle Network 6 - Cybeast Gregar",
+  "developer": "Capcom Production Studio 2",
+  "releases": [
+    {
+      "id": "RVR-0011593",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Megaman - Battle Network 6 - Cybeast Gregar (Europe)",
+          "hash": "5383a0d8c214f3fa64e5d8f672f6c4aa",
+          "serial": "BR5P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Megaman - Battle Network 6 - Cybeast Gregar (Europe) (Virtual Console)",
+          "hash": "28587f7914842e2104c48da646ca0fd8",
+          "serial": "BR5P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

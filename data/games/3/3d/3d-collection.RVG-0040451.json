@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040451",
+  "title": "3D Collection",
+  "releases": [
+    {
+      "id": "RVR-0041115",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "3D Collection (Asia)",
+          "serial": "BCAS-20136",
+          "source": "libretro-database"
+        },
+        {
+          "name": "3D Collection (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ru)",
+          "serial": "BCES-00943",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

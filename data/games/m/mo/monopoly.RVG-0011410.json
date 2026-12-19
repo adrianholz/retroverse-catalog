@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0011410",
+  "title": "Monopoly",
+  "year": 2004,
+  "releases": [
+    {
+      "id": "RVR-0011649",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Monopoly (Europe) (En,Fr,De,Es)",
+          "hash": "5a45ae003854f9aa9c91b8e12fcf3e8b",
+          "serial": "BUMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monopoly (USA)",
+          "hash": "ce55f087d1ed4ab12a5bad411dae1113",
+          "serial": "BUME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

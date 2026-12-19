@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030062",
+  "title": "Gundam the Battle Master",
+  "releases": [
+    {
+      "id": "RVR-0030726",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Gundam the Battle Master (Japan) (Demo 1)",
+          "serial": "SLPM-80098",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gundam the Battle Master (Japan) (Demo 2)",
+          "serial": "SLPM-80107",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gundam the Battle Master (Japan, Asia)",
+          "serial": "SCPS-45086, SLPS-00883",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005132",
+  "title": "Shin Megami Tensei if...",
+  "year": 1994,
+  "developer": "Atlus",
+  "releases": [
+    {
+      "id": "RVR-0005168",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Shin Megami Tensei if... (Japan)",
+          "hash": "0301d2e518d991913f2b087e9e584ed9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shin Megami Tensei if... (Japan) (Rev 1)",
+          "hash": "bda3bbc142dae62f35755e364515e9b4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

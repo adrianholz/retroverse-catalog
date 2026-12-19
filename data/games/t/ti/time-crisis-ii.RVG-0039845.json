@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0039845",
+  "title": "Time Crisis II",
+  "releases": [
+    {
+      "id": "RVR-0040509",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Time Crisis II (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-50300",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Crisis II (Japan)",
+          "serial": "SLPS-20122, SLPS-73006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Crisis II (Japan) (With GunCon2)",
+          "serial": "SLPS-20113",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Crisis II (Korea)",
+          "serial": "SCKA-20002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Crisis II (USA)",
+          "serial": "SLUS-20219",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049449",
+  "title": "Quick Step",
+  "developer": "Imagic",
+  "releases": [
+    {
+      "id": "RVR-0050154",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Quick Step (Europe)",
+          "hash": "e72ee2d6e501f07ec5e8a0efbe520bee",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Quick Step! (USA)",
+          "hash": "7eba20c2291a982214cc7cbe8d0b47cd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

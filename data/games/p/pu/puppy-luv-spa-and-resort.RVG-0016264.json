@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016264",
+  "title": "Puppy Luv - Spa and Resort",
+  "releases": [
+    {
+      "id": "RVR-0016514",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Puppy Luv - Spa and Resort (Europe)",
+          "serial": "YPLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puppy Luv - Spa and Resort (Europe) (Fr,Es,It)",
+          "serial": "YPLX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puppy Luv - Spa and Resort (USA)",
+          "serial": "YPLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003039",
+  "title": "Spacegulls",
+  "releases": [
+    {
+      "id": "RVR-0003039",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Spacegulls (World) (NESDev 2020-21) (Aftermarket) (Unl)",
+          "hash": "e7118c5dfd48bf5776191ca933aceb5e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spacegulls (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "acee2aad0749b6907b33e08a7597302d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

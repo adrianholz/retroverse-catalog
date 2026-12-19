@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010563",
+  "title": "Contra Hard Spirits",
+  "year": 2002,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0010792",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Contra Hard Spirits (Japan) (En)",
+          "hash": "d3f866c892022ec6fa89b4dbdbcb0efa",
+          "serial": "AAWJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Contra Hard Spirits (Japan) (En) (Virtual Console)",
+          "hash": "f1d525b5a2f0d14e90c494317be072c7",
+          "serial": "AAWJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

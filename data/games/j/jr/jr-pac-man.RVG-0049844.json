@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0049844",
+  "title": "Jr. Pac-Man",
+  "releases": [
+    {
+      "id": "RVR-0050625",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Jr. Pac-Man (World) (NTSC) (Aftermarket) (Unl)",
+          "hash": "bde3abe40d302d8c4c65c9690c05dbc4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jr. Pac-Man (World) (PAL) (Aftermarket) (Unl)",
+          "hash": "a9211b4fe543aac629ecb7eb0816c4f5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

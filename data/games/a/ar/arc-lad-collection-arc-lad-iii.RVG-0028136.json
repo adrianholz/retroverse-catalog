@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028136",
+  "title": "Arc the Lad Collection - Arc the Lad III",
+  "releases": [
+    {
+      "id": "RVR-0028800",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Arc the Lad Collection - Arc the Lad III (USA) (Disc 1)",
+          "serial": "SLUS-01253A, SLUS-01253B, SLUS-01253C",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Arc the Lad Collection - Arc the Lad III (USA) (Disc 2)",
+          "serial": "SLUS-01253A, SLUS-01254B, SLUS-01254C",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

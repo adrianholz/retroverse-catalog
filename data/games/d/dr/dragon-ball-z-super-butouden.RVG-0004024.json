@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0004024",
+  "title": "Dragon Ball Z - Super Butouden",
+  "year": 1993,
+  "releases": [
+    {
+      "id": "RVR-0004047",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Dragon Ball Z - Super Butouden (France)",
+          "hash": "dd909b890fe4c2505d289361368ec22a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Z - Super Butouden (Japan)",
+          "hash": "a2543e309e1cfa7edfdc13bb30f3d60c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

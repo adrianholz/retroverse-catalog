@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025866",
+  "title": "Duke Nukem 3D",
+  "releases": [
+    {
+      "id": "RVR-0026530",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Duke Nukem 3D (Europe)",
+          "serial": "MK81071-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Duke Nukem 3D (USA)",
+          "serial": "81071",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

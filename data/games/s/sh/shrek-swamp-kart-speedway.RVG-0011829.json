@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011829",
+  "title": "Shrek - Swamp Kart Speedway",
+  "year": 2002,
+  "developer": "Prolific",
+  "releases": [
+    {
+      "id": "RVR-0012077",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Shrek - Swamp Kart Speedway (USA) (En,Fr,De,Es,It,Nl) (Rev 1)",
+          "hash": "ee34036bfcc29de83fdffa8adfa697c9",
+          "serial": "AS4E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shrek - Swamp Kart Speedway (USA, Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "be807a4d9dfe2f283760cee1ecd28a5b",
+          "serial": "AS4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

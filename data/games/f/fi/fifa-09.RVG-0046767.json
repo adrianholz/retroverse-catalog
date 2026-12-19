@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0046767",
+  "title": "FIFA 09",
+  "releases": [
+    {
+      "id": "RVR-0047431",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "FIFA 09 (Europe) (En,Nl,Sv,No,Da)",
+          "serial": "EA-2139",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 09 (Europe) (Es,Cs,Hu)",
+          "serial": "EA-2139",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 09 (Europe) (Fr,De,It)",
+          "serial": "EA-2139",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 09 (Korea) (En,Ko)",
+          "serial": "EA-2139",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 09 (Russia) (En,Pl,Ru)",
+          "serial": "EA-2139",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

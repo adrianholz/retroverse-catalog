@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017137",
+  "title": "Tiger Woods PGA Tour",
+  "releases": [
+    {
+      "id": "RVR-0017387",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour (Japan)",
+          "serial": "ATWJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour (USA, Europe) (En,Fr,De)",
+          "serial": "ATWE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour (USA, Europe) (En,Fr,De) (Rev 1)",
+          "serial": "ATWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

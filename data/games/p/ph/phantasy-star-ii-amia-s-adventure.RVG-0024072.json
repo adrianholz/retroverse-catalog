@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024072",
+  "title": "Phantasy Star II - Amia's Adventure",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0024635",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Phantasy Star II - Amia's Adventure (Japan) (Game no Kanzume Vol. 1)",
+          "hash": "7ab695a46f2f70b19101b0f58141b93c",
+          "serial": "00054503-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star II - Amia's Adventure (Japan) (Sega Game Toshokan)",
+          "hash": "76cb3b2ec8b827ec9288d28bc8d0cd3b",
+          "serial": "00054503-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

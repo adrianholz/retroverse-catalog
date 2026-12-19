@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0040681",
+  "title": "Buzz! Quiz World",
+  "releases": [
+    {
+      "id": "RVR-0041345",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Buzz! Quiz World (Europe) (En,Es,Pt)",
+          "serial": "BCES-00645",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! Quiz World (Europe) (En,Fr,De,It,Nl)",
+          "serial": "BCES-00644/GER",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! Quiz World (Europe) (Pl,Ru,El,Hr,Cs)",
+          "serial": "BCES-00647/GRK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! Quiz World (Europe, Australia)",
+          "serial": "BCES-00440",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! Quiz World (Scandinavia) (En,Sv,No,Da,Fi)",
+          "serial": "BCES-00646",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! Quiz World (USA)",
+          "serial": "BCUS-98209, BCUS-98215",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

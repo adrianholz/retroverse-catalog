@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047331",
+  "title": "Need for Speed - Hot Pursuit",
+  "releases": [
+    {
+      "id": "RVR-0047995",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Need for Speed - Hot Pursuit (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "EA-2307",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Hot Pursuit (Russia) (Pl,Ru)",
+          "serial": "EA-2307",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Hot Pursuit (USA, Korea) (En,Fr,Es)",
+          "serial": "EA-2307",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

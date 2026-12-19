@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0001092",
+  "title": "Nigel Mansell's World Championship",
+  "developer": "Gremlin Interactive",
+  "releases": [
+    {
+      "id": "RVR-0001092",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Nigel Mansell's World Championship (Europe) (En,Fr,De,Es,It)",
+          "hash": "c48ac511754dcbee6b8ef7488772930a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007699",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Nigel Mansell's World Championship (Europe)",
+          "hash": "9effa81d3ba96812459bd6e76726371a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

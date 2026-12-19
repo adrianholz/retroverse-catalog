@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034606",
+  "title": "Bujingai",
+  "releases": [
+    {
+      "id": "RVR-0035270",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Bujingai (Japan) (Taikenban)",
+          "serial": "SLPM-60211",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bujingai (Japan, Asia)",
+          "serial": "SCAJ-20056, SLPM-65459",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bujingai (Korea)",
+          "serial": "SLKA-25150",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

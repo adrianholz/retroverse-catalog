@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0032372",
+  "title": "Robo Pit 2",
+  "releases": [
+    {
+      "id": "RVR-0033036",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Robo Pit 2 (Europe)",
+          "serial": "SLES-04054",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robo Pit 2 (USA)",
+          "serial": "SLUS-01563",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robo-Pit 2 (Japan) (Demo 1)",
+          "serial": "SLPS-00975",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robo-Pit 2 (Japan) (Demo 2)",
+          "serial": "SLPM-80135",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robo-Pit 2 (Japan, Asia)",
+          "serial": "SCPS-45082, SLPS-00877, SLPS-02382",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

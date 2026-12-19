@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0011351",
+  "title": "Megaman - Battle Network 5 - Team Colonel",
+  "developer": "Capcom Production Studio 2",
+  "releases": [
+    {
+      "id": "RVR-0011590",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Megaman - Battle Network 5 - Team Colonel (Europe)",
+          "hash": "17ff0b3af041f31b6c6924726c2642b8",
+          "serial": "BRKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Megaman - Battle Network 5 - Team Colonel (Europe) (Virtual Console)",
+          "hash": "a32d78cb1d76eb097760417f232b4b76",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

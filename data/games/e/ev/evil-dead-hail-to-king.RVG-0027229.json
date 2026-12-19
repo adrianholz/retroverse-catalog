@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027229",
+  "title": "Evil Dead - Hail to the King",
+  "releases": [
+    {
+      "id": "RVR-0027893",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Evil Dead - Hail to the King (Europe)",
+          "serial": "T-10005D-05, T-10005D-83",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Evil Dead - Hail to the King (France)",
+          "serial": "T-10005D-80",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Evil Dead - Hail to the King (USA)",
+          "serial": "T-10003N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

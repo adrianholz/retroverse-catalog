@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0045936",
+  "title": "Tecmo Classic Arcade",
+  "releases": [
+    {
+      "id": "RVR-0046600",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Tecmo Classic Arcade (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "TC-014",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tecmo Classic Arcade (USA, Asia) (En,Ja)",
+          "serial": "TC-014",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0007433",
+  "title": "Maus, Die",
+  "year": 1999,
+  "developer": "Bit Managers",
+  "releases": [
+    {
+      "id": "RVR-0007566",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Maus, Die (Europe) (En,Fr,De,Es)",
+          "hash": "ff3b9e42aa323ef0045a6000f6010764",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0009162",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Maus, Die (Europe) (En,Fr,De,Es)",
+          "hash": "f9be99d213760ba2e9525abea1de3cb6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

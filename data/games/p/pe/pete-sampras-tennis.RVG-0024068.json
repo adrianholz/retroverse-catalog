@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0024068",
+  "title": "Pete Sampras Tennis",
+  "developer": "Codemasters",
+  "releases": [
+    {
+      "id": "RVR-0024631",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Pete Sampras Tennis (Europe) (Rev 2) (MDSTEE13)",
+          "hash": "2b8db39a10f0097bfece760bef619f24",
+          "serial": "T-120066-03",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pete Sampras Tennis (USA, Europe) (MDST6636) (J-Cart)",
+          "hash": "87167082399c3f8fe676ee85bfc40aaf",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pete Sampras Tennis (USA, Europe) (Rev 1) (MDST17FF) (J-Cart)",
+          "hash": "734535160fb214c69405c90eb58a93be",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

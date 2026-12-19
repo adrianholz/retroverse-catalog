@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0010557",
+  "title": "Columns Crown",
+  "year": 2001,
+  "releases": [
+    {
+      "id": "RVR-0010786",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Columns Crown (Europe)",
+          "hash": "d96e8659db64595a5ee7234145ebdc66",
+          "serial": "ACGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Columns Crown (Japan)",
+          "hash": "1f5a23d069bf42a1f3131e8c5a574efb",
+          "serial": "ACGJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Columns Crown (USA)",
+          "hash": "38f369f1ca0872790995943e8cb4a877",
+          "serial": "ACGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

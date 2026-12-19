@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019935",
+  "title": "SpyHunter",
+  "releases": [
+    {
+      "id": "RVR-0020186",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "SpyHunter (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GSHP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SpyHunter (USA)",
+          "serial": "DL-DOL-GSHE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010764",
+  "title": "Eragon",
+  "year": 2006,
+  "developer": "Amaze Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0010996",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Eragon (Europe) (En,Fr,De,Es,It)",
+          "hash": "d0c000353f6bd4d93a1fbf5be04b7585",
+          "serial": "BENP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eragon (USA)",
+          "hash": "16e66d48b063671e1d6a3db5ff0950bc",
+          "serial": "BENE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

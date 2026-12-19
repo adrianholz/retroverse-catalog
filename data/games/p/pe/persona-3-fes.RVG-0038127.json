@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038127",
+  "title": "Persona 3 FES",
+  "releases": [
+    {
+      "id": "RVR-0038791",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Persona 3 FES (Europe)",
+          "serial": "SLES-55354",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Persona 3 FES (Japan)",
+          "serial": "SLPM-66690, SLPM-74277",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Persona 3 FES (Japan) (Append-ban)",
+          "serial": "SLPM-66689",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

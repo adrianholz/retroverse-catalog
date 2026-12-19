@@ -1,0 +1,51 @@
+{
+  "id": "RVG-0049597",
+  "title": "Super Cobra",
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0050304",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Super Cobra (USA)",
+          "hash": "c29f8db680990cb45ef7fef6ab57a2c2",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050512",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Super Cobra (USA)",
+          "hash": "dfcd77aec94b532728c3d1fef1da9d85",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053267",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Super Cobra (USA)",
+          "hash": "3f79a5be2f84d9856a99b9ae31f36ba1",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053428",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Super Cobra (USA, Europe)",
+          "hash": "34a2a81f1993124fc1635a9599f24e41",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

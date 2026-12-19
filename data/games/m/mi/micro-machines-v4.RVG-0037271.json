@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037271",
+  "title": "Micro Machines V4",
+  "releases": [
+    {
+      "id": "RVR-0037935",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Micro Machines V4 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53668",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Micro Machines V4 (USA)",
+          "serial": "SLUS-21402",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0009224",
+  "title": "Resident Evil Gaiden",
+  "developer": "M4 Ltd.",
+  "releases": [
+    {
+      "id": "RVR-0009442",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Resident Evil Gaiden (Europe) (En,Fr,De,Es,It)",
+          "hash": "8a7f483857e251d56a16594ca84d1a7e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil Gaiden (USA)",
+          "hash": "3c0c5fceebff4d9730875a9362d26aa1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

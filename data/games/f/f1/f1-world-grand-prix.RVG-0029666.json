@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0029666",
+  "title": "F1 World Grand Prix",
+  "releases": [
+    {
+      "id": "RVR-0030330",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "F1 World Grand Prix (Europe)",
+          "serial": "SLES-03102",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 World Grand Prix (Germany)",
+          "serial": "SLES-03346",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 World Grand Prix (Italy)",
+          "serial": "SLES-03347",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 World Grand Prix (USA)",
+          "serial": "SLUS-01344",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011338",
+  "title": "Mega Man - Battle Network 6 - Cybeast Falzar",
+  "year": 2006,
+  "developer": "Capcom Production Studio 2",
+  "releases": [
+    {
+      "id": "RVR-0011577",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Mega Man - Battle Network 6 - Cybeast Falzar (USA)",
+          "hash": "1e8c774ba210d1c55113531c7360c737",
+          "serial": "BR6E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man - Battle Network 6 - Cybeast Falzar (USA) (Virtual Console)",
+          "hash": "ce943b2fc1539a9d069b6a6746616d66",
+          "serial": "BR6E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

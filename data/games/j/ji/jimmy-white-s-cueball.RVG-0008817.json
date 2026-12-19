@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008817",
+  "title": "Jimmy White's Cueball",
+  "year": 2000,
+  "developer": "Vicarious Vision",
+  "releases": [
+    {
+      "id": "RVR-0009024",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Jimmy White's Cueball (Europe)",
+          "hash": "8e23226758be3ae7a83803f9147ada5e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jimmy White's Cueball (USA) (Proto)",
+          "hash": "12d8b6827053a17b8301efeb1586c83f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0009436",
+  "title": "Toy Story 2",
+  "developer": "Tiertex",
+  "releases": [
+    {
+      "id": "RVR-0009657",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Toy Story 2 (USA, Europe) (SGB Enhanced) (GB Compatible)",
+          "hash": "ef032b6f603b3a290a91d40cb9c4b3e6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toy Story 2 (USA, Europe) (Toy Story Retro Roundup!) (SGB Enhanced) (GB Compatible)",
+          "hash": "b9e5a4b19bd437ea288e5900922abb4e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022653",
+  "title": "Super Kick Off",
+  "developer": "Tiertex",
+  "releases": [
+    {
+      "id": "RVR-0022921",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Super Kick Off (Europe, Brazil) (En,Fr,De,Es,It,Nl,Pt,Sv)",
+          "hash": "6c203c7aa7003a880b80a90d96fc4a33",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023710",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Super Kick Off (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv)",
+          "hash": "91ab09b8b4d25a08dd0ebe13003e54b5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

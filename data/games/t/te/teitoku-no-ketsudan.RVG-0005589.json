@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0005589",
+  "title": "Teitoku no Ketsudan",
+  "year": 1992,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0005629",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Teitoku no Ketsudan (Japan)",
+          "hash": "9a8ccc5d0b280c01eb1d017160e5befd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teitoku no Ketsudan (Japan) (Rev 1)",
+          "hash": "2eac4e0ce9851f4a9480bb7218aba880",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024938",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Teitoku no Ketsudan (Japan)",
+          "hash": "6029e93a3d8a1507de330eb6d10caf69",
+          "serial": "T-76073-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

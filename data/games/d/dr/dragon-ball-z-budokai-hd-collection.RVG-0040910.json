@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040910",
+  "title": "Dragon Ball Z - Budokai HD Collection",
+  "releases": [
+    {
+      "id": "RVR-0041574",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dragon Ball Z - Budokai HD Collection (Asia) (En,Fr,Es)",
+          "serial": "BLAS-50538",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Z - Budokai HD Collection (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01658",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Z - Budokai HD Collection (USA) (En,Fr,Es)",
+          "serial": "BLUS-30966",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

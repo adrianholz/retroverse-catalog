@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034153",
+  "title": "7 Sins",
+  "releases": [
+    {
+      "id": "RVR-0034817",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "7 Sins (Europe)",
+          "serial": "SLES-53297",
+          "source": "libretro-database"
+        },
+        {
+          "name": "7 Sins (Europe) (Fr,Es,It)",
+          "serial": "SLES-53280",
+          "source": "libretro-database"
+        },
+        {
+          "name": "7 Sins (Germany)",
+          "serial": "SLES-53364",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

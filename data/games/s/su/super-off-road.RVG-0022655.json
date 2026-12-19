@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022655",
+  "title": "Super Off Road",
+  "developer": "Graftgold",
+  "releases": [
+    {
+      "id": "RVR-0022923",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Super Off Road (Europe)",
+          "hash": "e3d3dfde69345e1f62cce512e9010bf8",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023713",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Super Off Road (USA, Europe)",
+          "hash": "ce6809a18fb430a2863231b2dac51db2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

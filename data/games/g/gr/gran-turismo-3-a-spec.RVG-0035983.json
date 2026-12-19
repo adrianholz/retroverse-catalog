@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0035983",
+  "title": "Gran Turismo 3 - A-Spec",
+  "releases": [
+    {
+      "id": "RVR-0036647",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Gran Turismo 3 - A-Spec (Europe, Australia) (En,Fr,De,Es,It) (v1.00)",
+          "serial": "SCES-50294",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gran Turismo 3 - A-Spec (Europe, Australia) (En,Fr,De,Es,It) (v2.00)",
+          "serial": "SCES-50294",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gran Turismo 3 - A-Spec (Japan, Asia)",
+          "serial": "PBPX-95502, SCPS-15009, SCPS-55007, SCPS-72001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gran Turismo 3 - A-Spec (USA) (v1.00)",
+          "serial": "SCUS-97102, SCUS-97512",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gran Turismo 3 - A-Spec (USA) (v1.10)",
+          "serial": "PBPX-95503",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

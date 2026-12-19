@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0035728",
+  "title": "Freaky Flyers",
+  "releases": [
+    {
+      "id": "RVR-0036392",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Freaky Flyers (Europe)",
+          "serial": "SLES-50713",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Freaky Flyers (USA)",
+          "serial": "SLUS-20284",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

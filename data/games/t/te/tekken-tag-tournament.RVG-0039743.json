@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0039743",
+  "title": "Tekken Tag Tournament",
+  "releases": [
+    {
+      "id": "RVR-0040407",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tekken Tag Tournament (Europe) (En,Fr,De,Es,It) (v1.00)",
+          "serial": "SCES-50001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken Tag Tournament (Europe) (En,Fr,De,Es,It) (v2.00)",
+          "serial": "SCES-50001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken Tag Tournament (Japan) (v1.20)",
+          "serial": "SLPS-20015",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken Tag Tournament (Japan) (v2.00)",
+          "serial": "SLPS-20015",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken Tag Tournament (Japan) (v3.00)",
+          "serial": "SLPS-71501, SLPS-73104",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken Tag Tournament (Korea)",
+          "serial": "SCPS-56002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken Tag Tournament (USA) (v1.00)",
+          "serial": "SLUS-20001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken Tag Tournament (USA) (v2.00)",
+          "serial": "SLUS-20001, SLUS-20001GH, SLUS-20001P3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

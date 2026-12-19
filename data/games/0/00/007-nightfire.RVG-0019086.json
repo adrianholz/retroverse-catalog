@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0019086",
+  "title": "007 - Nightfire",
+  "releases": [
+    {
+      "id": "RVR-0019337",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "007 - Nightfire (Europe) (En,It,Nl,Sv)",
+          "serial": "DL-DOL-GO7P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Nightfire (France)",
+          "serial": "DL-DOL-GO7F-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Nightfire (Germany)",
+          "serial": "DL-DOL-GO7D-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Nightfire (Spain)",
+          "serial": "DL-DOL-GO7S-ESP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Nightfire (USA)",
+          "serial": "DL-DOL-GO7E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

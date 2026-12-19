@@ -1,0 +1,74 @@
+{
+  "id": "RVG-0049132",
+  "title": "Centipede",
+  "year": 1987,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0049828",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Centipede (Europe)",
+          "hash": "17d000a2882f9fdaa8b4a391ad367f00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Centipede (Japan, USA) (En)",
+          "hash": "91c2098e88a6b13f977af8c003e0bca5",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050444",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Centipede (USA)",
+          "hash": "261702e8d9acbf45d44bb61fd8fa3e17",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050535",
+      "system": "atari7800",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Centipede (Europe)",
+          "hash": "38c056a48472d9a9e16ebda5ed91dae7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Centipede (USA)",
+          "hash": "5a09946e57dbe30408a8f253a28d07db",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053154",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Centipede (USA)",
+          "hash": "25ef922aa95b246d6894f5c4c5b29c97",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053317",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Centipede (USA)",
+          "hash": "8c57a45b86d907ecebff9edc3a132aa5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

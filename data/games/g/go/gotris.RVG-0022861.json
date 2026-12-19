@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0022861",
+  "title": "Gotris",
+  "releases": [
+    {
+      "id": "RVR-0023134",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Gotris (World) (v1.2p) (Aftermarket) (Unl)",
+          "hash": "2222050bb21af79ea8b40788fe33d83c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gotris (World) (v1.3p) (NTSC) (Aftermarket) (Unl)",
+          "hash": "83adab1f0d33d7e8791b4971afac3c36",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gotris (World) (v1.3p) (PAL) (Aftermarket) (Unl)",
+          "hash": "2a6685ed4a9f01ae3c32974d6640ad50",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

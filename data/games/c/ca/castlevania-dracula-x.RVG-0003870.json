@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003870",
+  "title": "Castlevania - Dracula X",
+  "year": 1995,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0003889",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Castlevania - Dracula X (USA)",
+          "hash": "dc629be2ee515461315cde57210e36c0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania - Dracula X (USA) (Castlevania Advance Collection)",
+          "hash": "b8e5a664c3198412e2da4ce787e3b770",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

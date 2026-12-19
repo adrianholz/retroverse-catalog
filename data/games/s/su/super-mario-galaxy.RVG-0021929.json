@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021929",
+  "title": "Super Mario Galaxy",
+  "releases": [
+    {
+      "id": "RVR-0022180",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Super Mario Galaxy (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "RVL-RMGP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Galaxy (Japan)",
+          "serial": "RVL-RMGJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Galaxy (USA, Canada) (En,Fr,Es)",
+          "serial": "RVL-RMGE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

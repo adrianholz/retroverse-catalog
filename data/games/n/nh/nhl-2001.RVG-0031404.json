@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0031404",
+  "title": "NHL 2001",
+  "releases": [
+    {
+      "id": "RVR-0032068",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NHL 2001 (Europe) (En,Sv,Fi)",
+          "serial": "SLES-03139",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 2001 (Europe) (Fr,Cs)",
+          "serial": "SLES-03155",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 2001 (Germany)",
+          "serial": "SLES-03154",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 2001 (USA)",
+          "serial": "SLUS-01264",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

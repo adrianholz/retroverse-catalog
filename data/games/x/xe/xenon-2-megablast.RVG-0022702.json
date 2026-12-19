@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0022702",
+  "title": "Xenon 2 - Megablast",
+  "developer": "Data Design",
+  "releases": [
+    {
+      "id": "RVR-0022972",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Xenon 2 - Megablast (Europe)",
+          "hash": "1f1ce1d74c416f2b85cc3f24d316f9e3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xenon 2 - Megablast (Europe) (Rev 1)",
+          "hash": "27fba4b7db989c663dda11c255cf49f3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0040086",
+  "title": "Virtua Fighter 4 - Evolution",
+  "releases": [
+    {
+      "id": "RVR-0040750",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Virtua Fighter 4 - Evolution (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51616",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter 4 - Evolution (Japan)",
+          "serial": "SLPM-65270",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter 4 - Evolution (Japan) (Taikenban)",
+          "serial": "SLPM-61041",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter 4 - Evolution (Korea)",
+          "serial": "SLKA-25043, SLKA-25188",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter 4 - Evolution (USA)",
+          "serial": "SLUS-20616GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

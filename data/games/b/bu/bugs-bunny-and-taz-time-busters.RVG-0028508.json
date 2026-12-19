@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028508",
+  "title": "Bugs Bunny & Taz - Time Busters",
+  "releases": [
+    {
+      "id": "RVR-0029172",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Bugs Bunny & Taz - Time Busters (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-02896",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bugs Bunny & Taz - Time Busters (USA) (En,Fr,Es)",
+          "serial": "SLUS-01144",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

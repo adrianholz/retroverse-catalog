@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041927",
+  "title": "Rage",
+  "releases": [
+    {
+      "id": "RVR-0042591",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Rage (Europe)",
+          "serial": "BLES-01377",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rage (Europe) (Fr,De,Es,It)",
+          "serial": "BLES-01378",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rage (Japan)",
+          "serial": "BLJM-60994",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rage (Russia)",
+          "serial": "BLES-01426",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rage (USA, Korea) (En,Fr,Es)",
+          "serial": "BLKS-20302, BLUS-30485, BLUS-30485GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

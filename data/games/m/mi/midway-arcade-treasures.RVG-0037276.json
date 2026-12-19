@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037276",
+  "title": "Midway Arcade Treasures",
+  "releases": [
+    {
+      "id": "RVR-0037940",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Midway Arcade Treasures (Europe, Australia)",
+          "serial": "SLES-51927",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midway Arcade Treasures (Germany)",
+          "serial": "SLES-52343",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midway Arcade Treasures (USA)",
+          "serial": "SLUS-20801, SLUS-20801P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

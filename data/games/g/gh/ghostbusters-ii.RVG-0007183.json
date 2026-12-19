@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007183",
+  "title": "Ghostbusters II",
+  "year": 1990,
+  "developer": "Kemco",
+  "releases": [
+    {
+      "id": "RVR-0007284",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Ghostbusters II (Japan) (En)",
+          "hash": "4067f70f9def39ceb49a258540ce3d66",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghostbusters II (USA, Europe)",
+          "hash": "0841a527b116a52ad26de023b20b1a42",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

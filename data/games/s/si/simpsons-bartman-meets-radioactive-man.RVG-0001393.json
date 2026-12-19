@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0001393",
+  "title": "The Simpsons - Bartman Meets Radioactive Man",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0001393",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Simpsons, The - Bartman Meets Radioactive Man (Europe)",
+          "hash": "97384aabb2df0bfa7f9b66116edd0ef9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons, The - Bartman Meets Radioactive Man (USA)",
+          "hash": "394c0aa89801b02a1d0591412ed6d971",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

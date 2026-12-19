@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013628",
+  "title": "Dragon Booster",
+  "releases": [
+    {
+      "id": "RVR-0013878",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Dragon Booster (Europe) (En,Fr,De,Es,It)",
+          "serial": "ABRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Booster (USA)",
+          "serial": "ABRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

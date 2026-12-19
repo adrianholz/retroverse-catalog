@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001562",
+  "title": "Tenchi o Kurau",
+  "year": 1989,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0001562",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Tenchi o Kurau (Japan)",
+          "hash": "4d1c80552d0d0f281b1888fe843a57f8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tenchi o Kurau (Japan) (Rev 1)",
+          "hash": "03a00ca579783adeaaa7d433ae032e9b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

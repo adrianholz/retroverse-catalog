@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008557",
+  "title": "Daikatana",
+  "year": 2000,
+  "developer": "Will",
+  "releases": [
+    {
+      "id": "RVR-0008756",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Daikatana (USA) (Proto 1) (2000-04-19)",
+          "hash": "ff69bcdedca5ac1325af47d8a1e4823f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Daikatana (USA) (Proto 2)",
+          "hash": "d7b5b58cec32e37c4d29336f4b7c61b7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

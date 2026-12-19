@@ -1,0 +1,20 @@
+{
+  "id": "RVG-0007532",
+  "title": "Namco Classic",
+  "year": 1991,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0007671",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Namco Classic (Japan)",
+          "hash": "d38d79715b8ec31de8905f5d1312079e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

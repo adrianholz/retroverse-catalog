@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0000582",
+  "title": "Gekikame Ninja Den",
+  "year": 1990,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0000582",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Gekikame Ninja Den (Japan)",
+          "hash": "1a18853b8acd338915cda7e6c59454bb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gekikame Ninja Den (Japan) (The Cowabunga Collection)",
+          "hash": "b8278971331674d0634fe87c143391b8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gekikame Ninja Den (Japan) (Virtual Console)",
+          "hash": "f4c0258bba4a702a9cd53d5dd4a3942c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019895",
+  "title": "Shadow the Hedgehog",
+  "releases": [
+    {
+      "id": "RVR-0020146",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Shadow the Hedgehog (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "DL-DOL-GUPP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow the Hedgehog (Japan) (En,Ja,Fr,De,Es,It)",
+          "serial": "DL-DOL-GUPJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow the Hedgehog (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "DL-DOL-GUPE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

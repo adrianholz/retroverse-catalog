@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024253",
+  "title": "Star Trek - The Next Generation - Echoes from the Past",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0024854",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Star Trek - The Next Generation - Echoes from the Past (USA)",
+          "hash": "ee813bdb98573ed8de080773e2cc7355",
+          "serial": "MK-1313-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Trek - The Next Generation - Echoes from the Past (USA) (Rev A)",
+          "hash": "c829ae57c252fc1a5e49efedc0c6c11c",
+          "serial": "MK-1313-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

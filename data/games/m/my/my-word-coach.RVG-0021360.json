@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0021360",
+  "title": "My Word Coach",
+  "releases": [
+    {
+      "id": "RVR-0021611",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "My Word Coach (UK)",
+          "serial": "RVL-RZYP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "My Word Coach (USA)",
+          "serial": "RVL-RZYE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

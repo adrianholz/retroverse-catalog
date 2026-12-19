@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0035430",
+  "title": "ESPN NHL 2K5",
+  "releases": [
+    {
+      "id": "RVR-0036094",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "ESPN NHL 2K5 (Europe)",
+          "serial": "SLES-52966",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ESPN NHL 2K5 (USA, Canada)",
+          "serial": "SLUS-20921",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

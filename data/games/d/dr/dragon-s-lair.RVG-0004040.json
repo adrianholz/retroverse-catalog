@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004040",
+  "title": "Dragon's Lair",
+  "year": 1992,
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0004063",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Dragon's Lair (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "hash": "a656351f50713512a40a1d7868234090",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon's Lair (USA)",
+          "hash": "872a1839a3a2ab9b0d2bce272feba1b7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

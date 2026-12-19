@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0003950",
+  "title": "Daikoukai Jidai II",
+  "year": 1994,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0003973",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Daikoukai Jidai II (Japan)",
+          "hash": "78c2c30da7853420d63909a161edb04d",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024093",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Daikoukai Jidai II (Japan)",
+          "hash": "9a83cd8859e942816cc138e6165af0be",
+          "serial": "T-76163-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

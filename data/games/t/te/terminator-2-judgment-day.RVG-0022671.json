@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022671",
+  "title": "Terminator 2 - Judgment Day",
+  "developer": "Arc Developments",
+  "releases": [
+    {
+      "id": "RVR-0022940",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Terminator 2 - Judgment Day (Europe)",
+          "hash": "cc2454eebbbfab7ba99851a923dfdaaf",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023736",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Terminator 2 - Judgment Day (World)",
+          "hash": "67388b1c9758e7f0c0957eb9a788611a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

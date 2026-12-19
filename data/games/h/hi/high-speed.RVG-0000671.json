@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000671",
+  "title": "High Speed",
+  "year": 1991,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0000671",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "High Speed (Europe)",
+          "hash": "ffce0af40ca5bd45899332ee62ab8ca6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "High Speed (USA)",
+          "hash": "b472f97c9f85b13eaabc4400cfe3b7bd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

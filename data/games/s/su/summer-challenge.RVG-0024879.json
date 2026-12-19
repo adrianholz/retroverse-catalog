@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0024879",
+  "title": "Summer Challenge",
+  "developer": "MindSpan",
+  "releases": [
+    {
+      "id": "RVR-0025530",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Summer Challenge (USA, Europe) (Unl)",
+          "hash": "be33b158669ede37328255c84df027d7",
+          "serial": "ACLD013-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Summer Challenge (World) (Evercade) (Aftermarket) (Unl)",
+          "hash": "29c5a2388c0fa0017d5f07d527f9da86",
+          "serial": "ACLD013-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004006",
+  "title": "Donkey Kong Country 3 - Dixie Kong's Double Trouble!",
+  "year": 1996,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0004029",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Donkey Kong Country 3 - Dixie Kong's Double Trouble! (Europe) (En,Fr,De)",
+          "hash": "fc3333af2f93d7dd0a4190a01d49a69e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong Country 3 - Dixie Kong's Double Trouble! (USA) (En,Fr)",
+          "hash": "120abf304f0c40fe059f6a192ed4f947",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

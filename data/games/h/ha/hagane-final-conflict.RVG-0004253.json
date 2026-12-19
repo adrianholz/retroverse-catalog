@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004253",
+  "title": "Hagane - The Final Conflict",
+  "year": 1995,
+  "developer": "CAProduction",
+  "releases": [
+    {
+      "id": "RVR-0004281",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Hagane - The Final Conflict (Europe)",
+          "hash": "36b0ef888d3e7352eeee792e173426dc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hagane - The Final Conflict (USA)",
+          "hash": "44cb6bbbb233bc5d602d54fd418232f1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

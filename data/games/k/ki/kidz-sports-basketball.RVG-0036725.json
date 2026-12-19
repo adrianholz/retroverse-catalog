@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036725",
+  "title": "Kidz Sports Basketball",
+  "releases": [
+    {
+      "id": "RVR-0037389",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Kidz Sports Basketball (Europe, Australia)",
+          "serial": "SLES-52449",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kidz Sports Basketball (Italy)",
+          "serial": "SLES-54107",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

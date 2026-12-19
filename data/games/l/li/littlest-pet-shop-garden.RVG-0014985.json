@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014985",
+  "title": "Littlest Pet Shop - Garden",
+  "releases": [
+    {
+      "id": "RVR-0015235",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Littlest Pet Shop - Garden (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi,Pl,Cs)",
+          "serial": "CPSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Littlest Pet Shop - Garden (Korea)",
+          "serial": "CPSK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Littlest Pet Shop - Garden (USA) (En,Fr,Es)",
+          "serial": "CPSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

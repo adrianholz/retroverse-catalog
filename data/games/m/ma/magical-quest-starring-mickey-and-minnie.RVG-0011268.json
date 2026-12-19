@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011268",
+  "title": "Magical Quest Starring Mickey & Minnie",
+  "year": 2002,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0011507",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Magical Quest Starring Mickey & Minnie (Europe) (En,Fr,De,Es,It)",
+          "hash": "1a97a68ce320fd9eda568a724ea1bfb4",
+          "serial": "A3MP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magical Quest Starring Mickey & Minnie (USA)",
+          "hash": "6b0da7e87963d644d4ddaabe107f09bf",
+          "serial": "A3ME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

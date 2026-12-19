@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024163",
+  "title": "Saint Sword",
+  "year": 1991,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0024744",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Saint Sword (Japan) (En)",
+          "hash": "442556951f840e5774a13f38761269f1",
+          "serial": "T-11133-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saint Sword (USA)",
+          "hash": "43db94e560fa38ede534f4c6537283ac",
+          "serial": "T-11056-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

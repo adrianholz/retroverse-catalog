@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0023511",
+  "title": "Batman",
+  "year": 1990,
+  "developer": "Sunsoft",
+  "releases": [
+    {
+      "id": "RVR-0023945",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Batman (Europe)",
+          "hash": "c4bc694fcc7ee608bd4b857a5ad49f86",
+          "serial": "MK-1044-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman (Japan) (En)",
+          "hash": "b5b72e1157ace90aa9d0623a5687ecbc",
+          "serial": "T-15043-00",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0048849",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Batman (Japan) (En)",
+          "hash": "6c35cbaf97b7285a9373b9ae9f553411",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

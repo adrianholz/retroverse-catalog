@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0004432",
+  "title": "Joe & Mac",
+  "year": 1991,
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0004460",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Joe & Mac (USA)",
+          "hash": "cc902de2efa54df4d2c27acd7f4a6bf4",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007423",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Joe & Mac (USA)",
+          "hash": "a4627fb86c2b91fc0ace4f628aa607e4",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024362",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Joe & Mac (USA)",
+          "hash": "9800244038a6235c6d437582aa75f52f",
+          "serial": "T-103036-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

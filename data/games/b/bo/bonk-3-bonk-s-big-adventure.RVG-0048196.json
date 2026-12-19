@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048196",
+  "title": "Bonk 3 - Bonk's Big Adventure",
+  "year": 1993,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0048863",
+      "system": "pcengine",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Bonk 3 - Bonk's Big Adventure (USA)",
+          "hash": "f4922bc12ac5c46c29d18d21e34f910f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bonk 3 - Bonk's Big Adventure (USA, Europe) (Wii U Virtual Console)",
+          "hash": "73b3ef4925207683f83598288a00b1d3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

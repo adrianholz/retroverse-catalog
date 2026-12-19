@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0004955",
+  "title": "PowerFest 94",
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0004988",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "PowerFest 94 (USA) (Competition Cart, 10k points)",
+          "hash": "b1ef1d37a1b9649bfc6da5e9abec7a5b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PowerFest 94 (USA) (Competition Cart, 1m points)",
+          "hash": "e14f11266ebd83b0f5ba2c417d98cb1f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

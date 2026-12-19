@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031319",
+  "title": "N-Gen Racing",
+  "releases": [
+    {
+      "id": "RVR-0031983",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "N-Gen Racing (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-02086",
+          "source": "libretro-database"
+        },
+        {
+          "name": "N-Gen Racing (USA)",
+          "serial": "SLUS-01155",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

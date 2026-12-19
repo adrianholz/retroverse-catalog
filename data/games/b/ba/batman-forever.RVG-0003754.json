@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0003754",
+  "title": "Batman Forever",
+  "year": 1995,
+  "developer": "Probe Software",
+  "releases": [
+    {
+      "id": "RVR-0003769",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Batman Forever (Europe)",
+          "hash": "8e1fdfcf4b3764499006e3677fd67b86",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman Forever (Japan) (En)",
+          "hash": "1f6e673b34e85484c98baad37284afa8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman Forever (USA)",
+          "hash": "9f056180691136a3ca7d4a868ade02b4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman Forever (USA) (Rev 1)",
+          "hash": "e7164a3121dfea84f059121c55cfeeba",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

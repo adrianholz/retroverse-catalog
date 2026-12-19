@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005807",
+  "title": "Yokozuna Monogatari",
+  "year": 1994,
+  "developer": "KSS",
+  "releases": [
+    {
+      "id": "RVR-0005851",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Yokozuna Monogatari (Japan)",
+          "hash": "d036603e5f9696bc4970e3bcb15c8b74",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yokozuna Monogatari (Japan) (Rev 1)",
+          "hash": "c8927f39f090349439a35576b7e1be1b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

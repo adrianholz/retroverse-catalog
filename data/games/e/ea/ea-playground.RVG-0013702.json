@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013702",
+  "title": "EA Playground",
+  "releases": [
+    {
+      "id": "RVR-0013952",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "EA Playground (Europe) (En,Fr,De,Es,It)",
+          "serial": "YPGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EA Playground (Korea)",
+          "serial": "YPGK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EA Playground (USA) (En,Fr,De,Es,It)",
+          "serial": "YPGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

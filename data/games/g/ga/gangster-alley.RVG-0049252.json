@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049252",
+  "title": "Gangster Alley",
+  "developer": "Spectravision",
+  "releases": [
+    {
+      "id": "RVR-0049953",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Gangster Alley (Europe)",
+          "hash": "bae66907c3200bc63592efe5a9a69dbb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gangster Alley (USA)",
+          "hash": "20edcc3aa6c189259fa7e2f044a99c49",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

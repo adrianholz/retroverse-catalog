@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0006922",
+  "title": "Battle Bull",
+  "year": 1990,
+  "developer": "Jorudan",
+  "releases": [
+    {
+      "id": "RVR-0006980",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Battle Bull (Japan) (En)",
+          "hash": "a58ad38354f16e3e6777e91dedd9ce28",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battle Bull (USA)",
+          "hash": "d6d8e759c19c1ba384670f2a06b4d11b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

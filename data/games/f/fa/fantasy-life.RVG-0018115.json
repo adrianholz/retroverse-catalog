@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018115",
+  "title": "Fantasy Life",
+  "releases": [
+    {
+      "id": "RVR-0018366",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Fantasy Life (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-AFLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantasy Life (Japan)",
+          "serial": "CTR-P-AFLJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantasy Life (USA)",
+          "serial": "CTR-P-AFLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

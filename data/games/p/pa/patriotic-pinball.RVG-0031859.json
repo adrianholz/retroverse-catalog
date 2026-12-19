@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031859",
+  "title": "Patriotic Pinball",
+  "releases": [
+    {
+      "id": "RVR-0032523",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Patriotic Pinball (Europe) (En,Fr,De,It)",
+          "serial": "SLES-04092",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Patriotic Pinball (USA)",
+          "serial": "SLUS-01539",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

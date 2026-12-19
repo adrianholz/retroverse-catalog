@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0022866",
+  "title": "Green Beret",
+  "releases": [
+    {
+      "id": "RVR-0023139",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Green Beret (World) (No SRAM) (Aftermarket) (Unl)",
+          "hash": "1ac88cc620930d416ffed6ae10676aed",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Green Beret (World) (SRAM) (Aftermarket) (Unl)",
+          "hash": "5ab7f891b48c56a7154b58c875b174a0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

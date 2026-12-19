@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011914",
+  "title": "Star Wars - Flight of the Falcon",
+  "year": 2003,
+  "developer": "Pocket Studios",
+  "releases": [
+    {
+      "id": "RVR-0012162",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Star Wars - Flight of the Falcon (Europe) (En,Fr,De)",
+          "hash": "20170a5739aff291fa8adc67b682ab15",
+          "serial": "BSWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Flight of the Falcon (USA)",
+          "hash": "a6cc5b4377dc7396fa275113e1b958b4",
+          "serial": "BSWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

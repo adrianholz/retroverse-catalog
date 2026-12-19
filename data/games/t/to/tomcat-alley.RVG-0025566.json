@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0025566",
+  "title": "Tomcat Alley",
+  "releases": [
+    {
+      "id": "RVR-0026230",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Tomcat Alley (Australia)",
+          "serial": "4429",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomcat Alley (Europe)",
+          "serial": "MK-4429-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomcat Alley (France)",
+          "serial": "4429-09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomcat Alley (Germany)",
+          "serial": "MK-4429-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomcat Alley (Japan)",
+          "serial": "G-6039",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomcat Alley (Spain)",
+          "serial": "4429-06",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomcat Alley (USA)",
+          "serial": "4429",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001844",
+  "title": "The Alfonzo Game",
+  "releases": [
+    {
+      "id": "RVR-0001844",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Alfonzo Game, The (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "ac7587b24731a164b5f5cc7cb6ae2d4d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alfonzo Game, The (World) (Demo 2) (NESDev 2017) (Aftermarket) (Unl)",
+          "hash": "6edd31e870813fed8ad35ab0e552abfb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

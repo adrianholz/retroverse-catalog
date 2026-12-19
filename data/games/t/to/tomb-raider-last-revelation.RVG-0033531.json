@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0033531",
+  "title": "Tomb Raider - The Last Revelation",
+  "releases": [
+    {
+      "id": "RVR-0034195",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tomb Raider - The Last Revelation (Europe, Australia)",
+          "serial": "SLES-02238",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider - The Last Revelation (Italy)",
+          "serial": "SLES-02241",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider - The Last Revelation (Spain)",
+          "serial": "SLES-02242",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider - The Last Revelation (USA)",
+          "serial": "SLUS-00885",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider - The Last Revelation (USA) (Rev 1)",
+          "serial": "SLUS-00885, SLUS-00885GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012050",
+  "title": "Tom and Jerry in Infurnal Escape",
+  "year": 2003,
+  "developer": "Cinegroupe",
+  "releases": [
+    {
+      "id": "RVR-0012300",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Tom and Jerry in Infurnal Escape (Europe) (En,Fr,De,Es,It)",
+          "hash": "72602c894450147ced8161ef48f784d8",
+          "serial": "AIFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom and Jerry in Infurnal Escape (USA)",
+          "hash": "c63ea91402e560b3ede1242884d72f73",
+          "serial": "AIFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

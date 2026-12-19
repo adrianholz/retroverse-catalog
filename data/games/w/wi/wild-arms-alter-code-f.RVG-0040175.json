@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040175",
+  "title": "Wild Arms - Alter Code - F",
+  "releases": [
+    {
+      "id": "RVR-0040839",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Wild Arms - Alter Code - F (Japan) (v1.03)",
+          "serial": "SCPS-17002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wild Arms - Alter Code - F (Japan) (v2.00)",
+          "serial": "SCPS-19251, SCPS-19253",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wild Arms - Alter Code - F (USA)",
+          "serial": "SLUS-20937",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

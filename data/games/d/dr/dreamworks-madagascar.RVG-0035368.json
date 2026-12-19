@@ -1,0 +1,62 @@
+{
+  "id": "RVG-0035368",
+  "title": "DreamWorks Madagascar",
+  "releases": [
+    {
+      "id": "RVR-0036032",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "DreamWorks Madagascar (Europe) (En,It,Sv)",
+          "serial": "SLES-53227",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Madagascar (Europe) (Fr,De)",
+          "serial": "SLES-53226",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Madagascar (Europe, Australia)",
+          "serial": "SLES-53225",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Madagascar (Japan)",
+          "serial": "SLPS-20426",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Madagascar (Netherlands)",
+          "serial": "SLES-53373",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Madagascar (Portugal)",
+          "serial": "SLES-53242",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Madagascar (Spain)",
+          "serial": "SLES-53246",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Madagascar (USA) (v1.01)",
+          "serial": "SLUS-21015",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Madagascar (USA) (v2.01)",
+          "serial": "SLUS-21015",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Madagascar (USA) (v3.01)",
+          "serial": "SLUS-21015-GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

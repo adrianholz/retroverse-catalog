@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028155",
+  "title": "Arcade Party Pak",
+  "releases": [
+    {
+      "id": "RVR-0028819",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Arcade Party Pak (Europe, Australia)",
+          "serial": "SLES-02339",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Arcade Party Pak (USA)",
+          "serial": "SLUS-00952",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

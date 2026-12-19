@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0024296",
+  "title": "Sword of Sodan",
+  "year": 1991,
+  "developer": "Soren Gronbech",
+  "releases": [
+    {
+      "id": "RVR-0024904",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Sword of Sodan (Japan) (En)",
+          "hash": "5d5d8d4bfcde93737cdd0bad207a0550",
+          "serial": "T-50076-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sword of Sodan (USA, Europe)",
+          "hash": "7b5c722bccce6f5301dd90b6d6b17f01",
+          "serial": "T-50076-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sword of Sodan (World) (Evercade)",
+          "hash": "45baefe60c3d5f4da3e88a0c69e6c5af",
+          "serial": "T-50076-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

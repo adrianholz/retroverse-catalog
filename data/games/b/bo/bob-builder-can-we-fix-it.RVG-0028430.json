@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028430",
+  "title": "Bob the Builder - Can We Fix It",
+  "releases": [
+    {
+      "id": "RVR-0029094",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Bob the Builder - Can We Fix It (Europe)",
+          "serial": "SLES-02856",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bob the Builder - Can We Fix It (USA)",
+          "serial": "SLUS-01407",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

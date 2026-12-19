@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0025790",
+  "title": "Dark Savior",
+  "releases": [
+    {
+      "id": "RVR-0026454",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Dark Savior (Europe)",
+          "serial": "MK81304-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Savior (Japan)",
+          "serial": "T-22101G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Savior (Japan) (Demo 1)",
+          "serial": "610-6200",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Savior (Japan) (Demo 2)",
+          "serial": "610-6297",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Savior (USA)",
+          "serial": "81304",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

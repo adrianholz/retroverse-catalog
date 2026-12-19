@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0034612",
+  "title": "Burnout 3 - Takedown",
+  "releases": [
+    {
+      "id": "RVR-0035276",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Burnout 3 - Takedown (Asia)",
+          "serial": "SLAJ-25053",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout 3 - Takedown (Europe) (Fr,De,It)",
+          "serial": "SLES-52585, SLES-525853",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout 3 - Takedown (Europe, Australia) (En,Es,Nl,Sv)",
+          "serial": "SLES-52584",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout 3 - Takedown (Japan)",
+          "serial": "SLPM-65719, SLPM-65958, SLPM-66962",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout 3 - Takedown (Japan) (Taikenban)",
+          "serial": "SLPM-60246",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout 3 - Takedown (Korea)",
+          "serial": "SLKA-25206",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout 3 - Takedown (USA, Canada)",
+          "serial": "SLUS-21050, SLUS-21050GH, SLUS-21050P3F, SLUS-27013F",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

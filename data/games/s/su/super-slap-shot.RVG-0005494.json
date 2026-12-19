@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005494",
+  "title": "Super Slap Shot",
+  "year": 1993,
+  "developer": "Ringler Studios",
+  "releases": [
+    {
+      "id": "RVR-0005533",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Super Slap Shot (Japan) (En)",
+          "hash": "916d7c3a895f680a9ed41245f72d0c2d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Slap Shot (USA)",
+          "hash": "ee108bee9135634310b5dd9a3e78dd20",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

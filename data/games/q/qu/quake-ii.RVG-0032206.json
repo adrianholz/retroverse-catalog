@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032206",
+  "title": "Quake II",
+  "releases": [
+    {
+      "id": "RVR-0032870",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Quake II (Europe)",
+          "serial": "SLES-01534",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Quake II (USA)",
+          "serial": "SLUS-00757",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

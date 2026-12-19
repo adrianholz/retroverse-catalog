@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0010235",
+  "title": "2 Games in 1 - Power Rangers - Ninja Storm + Power Rangers - Time Force",
+  "developer": "Natsume / Vicarious Visions / Engine Software",
+  "releases": [
+    {
+      "id": "RVR-0010457",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "2 Games in 1 - Power Rangers - Ninja Storm + Power Rangers - Time Force (Europe) (En,Fr,De+En)",
+          "hash": "903cfc3391a05624c48b8ded7d6b2efd",
+          "serial": "BRZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "2 Games in 1 - Power Rangers - Ninja Storm + Power Rangers - Time Force (Germany) (En,Fr,De+De)",
+          "hash": "c8b81c5fe67f8235c03e350b8de53730",
+          "serial": "BRZD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "2 Games in 1 - Power Rangers - Ninja Storm + Power Rangers - Time Force (USA) (En,Fr,De+En)",
+          "hash": "beaa0de66f48e52efcc97b50b7777dec",
+          "serial": "BRZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

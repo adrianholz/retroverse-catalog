@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024155",
+  "title": "Rockman - Mega World",
+  "year": 1994,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0024731",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Rockman - Mega World (Japan)",
+          "hash": "520d081a450b5e9f127369e6ec1be43e",
+          "serial": "T-12053-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman - Mega World (Japan) (Mega Drive Mini, Genesis Mini)",
+          "hash": "f36771942c483192c6f4c3e1127888b1",
+          "serial": "T-12053-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

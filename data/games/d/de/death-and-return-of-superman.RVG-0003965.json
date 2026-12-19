@@ -1,0 +1,49 @@
+{
+  "id": "RVG-0003965",
+  "title": "The Death and Return of Superman",
+  "year": 1994,
+  "developer": "Sunsoft",
+  "releases": [
+    {
+      "id": "RVR-0003988",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Death and Return of Superman, The (Europe)",
+          "hash": "1d888c15e3f112f9db4b093125c0f88b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Death and Return of Superman, The (USA)",
+          "hash": "dbf576310985b10fa48c6a1c8915b19d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Death and Return of Superman, The (USA) (Rev 1)",
+          "hash": "256611711f506c2bb9cd2bc197d50071",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024114",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Death and Return of Superman, The (Europe)",
+          "hash": "d14f262f3d9d46df0ed1d9f2bb6c3442",
+          "serial": "T-15186-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Death and Return of Superman, The (USA)",
+          "hash": "960a409245913c8adf10c4b3ed23ab04",
+          "serial": "T-15186-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

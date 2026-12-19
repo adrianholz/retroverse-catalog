@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0046384",
+  "title": "Brink",
+  "releases": [
+    {
+      "id": "RVR-0047048",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Brink (Asia) (En,Fr,Es)",
+          "serial": "BS-2009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brink (Europe) (Fr,De,Es,It)",
+          "serial": "BS-2009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brink (Europe, Australia)",
+          "serial": "BS-2009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brink (Japan)",
+          "serial": "BS-2027",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brink (USA) (En,Fr,Es)",
+          "serial": "BS-2009",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

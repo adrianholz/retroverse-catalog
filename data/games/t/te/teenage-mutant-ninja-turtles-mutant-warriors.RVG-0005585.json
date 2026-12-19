@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005585",
+  "title": "Teenage Mutant Ninja Turtles - Mutant Warriors",
+  "year": 1993,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0005625",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Teenage Mutant Ninja Turtles - Mutant Warriors (Japan)",
+          "hash": "1b7851989f649bcfaa3257b78bd3b1a2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles - Mutant Warriors (Japan) (The Cowabunga Collection)",
+          "hash": "2f034a054165d575886216cabb26dbcd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

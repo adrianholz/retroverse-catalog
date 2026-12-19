@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027544",
+  "title": "Power Stone 2",
+  "releases": [
+    {
+      "id": "RVR-0028208",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Power Stone 2 (Europe)",
+          "serial": "T-36812D-61, T-36812D-64",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Stone 2 (Japan)",
+          "serial": "T-1218M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Stone 2 (Japan) (Tentou-you Demo Movie)",
+          "serial": "610-7808",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Stone 2 (USA)",
+          "serial": "T-1211N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

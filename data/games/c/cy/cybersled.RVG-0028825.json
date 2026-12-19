@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028825",
+  "title": "CyberSled",
+  "releases": [
+    {
+      "id": "RVR-0029489",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "CyberSled (Europe)",
+          "serial": "SCES-00006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "CyberSled (Japan)",
+          "serial": "SLPS-00023",
+          "source": "libretro-database"
+        },
+        {
+          "name": "CyberSled (USA)",
+          "serial": "SLUS-00008",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

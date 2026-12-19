@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015861",
+  "title": "Over the Hedge - Hammy Goes Nuts!",
+  "releases": [
+    {
+      "id": "RVR-0016111",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Over the Hedge - Hammy Goes Nuts! (Europe)",
+          "serial": "AVHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Over the Hedge - Hammy Goes Nuts! (Europe) (Fr,De,Es,It,Nl)",
+          "serial": "AVHX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Over the Hedge - Hammy Goes Nuts! (USA)",
+          "serial": "AVHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

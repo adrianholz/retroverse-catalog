@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028418",
+  "title": "Blood Omen - Legacy of Kain",
+  "releases": [
+    {
+      "id": "RVR-0029082",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Blood Omen - Legacy of Kain (Europe)",
+          "serial": "SLES-00075",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blood Omen - Legacy of Kain (France)",
+          "serial": "SLES-00522",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blood Omen - Legacy of Kain (Germany)",
+          "serial": "SLES-00523",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blood Omen - Legacy of Kain (USA)",
+          "serial": "SLUS-00027, SLUS-00027CE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

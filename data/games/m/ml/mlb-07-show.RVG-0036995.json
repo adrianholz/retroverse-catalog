@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036995",
+  "title": "MLB 07 - The Show",
+  "releases": [
+    {
+      "id": "RVR-0037659",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "MLB 07 - The Show (Korea)",
+          "serial": "SCKA-20091",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MLB 07 - The Show (USA) (v1.00)",
+          "serial": "SCUS-97556",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MLB 07 - The Show (USA) (v2.00)",
+          "serial": "SCUS-97556",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

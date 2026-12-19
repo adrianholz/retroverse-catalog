@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046880",
+  "title": "Gears of War",
+  "releases": [
+    {
+      "id": "RVR-0047544",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Gears of War (Japan) (En,Ja,De)",
+          "serial": "MS-2005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gears of War (USA) (Bonus Disc)",
+          "serial": "MS-2171",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gears of War (World) (En,Fr,De,Es,It,Zh,Ko)",
+          "serial": "MS-2005",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

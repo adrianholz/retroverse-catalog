@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0004020",
+  "title": "Dragon - The Bruce Lee Story",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0004043",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Dragon - The Bruce Lee Story (Europe)",
+          "hash": "931c9baff50537c97c69f0b54dd2b3d5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon - The Bruce Lee Story (USA)",
+          "hash": "103152554973d6db6e53013eb10c383f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

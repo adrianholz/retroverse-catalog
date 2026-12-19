@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0040815",
+  "title": "Dead Space 2",
+  "releases": [
+    {
+      "id": "RVR-0041479",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dead Space 2 (Europe) (En,Es,It,Ru)",
+          "serial": "BLES-01189",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Space 2 (Europe) (En,Es,It,Ru) (Limited Edition)",
+          "serial": "BLES-01041",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Space 2 (Europe) (En,Fr,De)",
+          "serial": "BLES-01190",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Space 2 (Europe, Australia) (En,Fr,De) (Limited Edition)",
+          "serial": "BLES-01040",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Space 2 (Germany) (En,De)",
+          "serial": "BLES-01267",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Space 2 (USA) (En,Fr,Es)",
+          "serial": "BLUS-30717, BLUS-30717GH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Space 2 (USA, Korea) (En,Fr,Es) (Limited Edition)",
+          "serial": "BLKS-20260, BLUS-30624",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001901",
+  "title": "Babel Blox",
+  "releases": [
+    {
+      "id": "RVR-0001901",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Babel Blox (World) (Robert L Bryant) (Aftermarket) (Unl)",
+          "hash": "3739cc04a34498efa2601896056c5a47",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Babel Blox (World) (Sly Dog Studios) (Aftermarket) (Unl)",
+          "hash": "59ee09a9262884405180b66bbef954c1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0042373",
+  "title": "Tom Clancy's EndWar",
+  "releases": [
+    {
+      "id": "RVR-0043037",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Tom Clancy's EndWar (Europe) (En,Fr,De,Es,It) (FW2.42)",
+          "serial": "BLES-00326",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's EndWar (Europe) (En,Fr,De,Es,It) (FW2.50)",
+          "serial": "BLES-00326",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's EndWar (Europe) (Pl,Ru)",
+          "serial": "BLES-00487",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's EndWar (Japan)",
+          "serial": "BLJM-60128, BLJM-60136",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's EndWar (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30180",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

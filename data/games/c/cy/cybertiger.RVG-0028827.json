@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028827",
+  "title": "CyberTiger",
+  "releases": [
+    {
+      "id": "RVR-0029491",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "CyberTiger (Australia)",
+          "serial": "SLES-02371",
+          "source": "libretro-database"
+        },
+        {
+          "name": "CyberTiger (Europe) (En,Fr,De,Es,Sv)",
+          "serial": "SLES-02370",
+          "source": "libretro-database"
+        },
+        {
+          "name": "CyberTiger (USA)",
+          "serial": "SLUS-01004",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

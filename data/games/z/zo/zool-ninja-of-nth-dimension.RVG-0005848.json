@@ -1,0 +1,55 @@
+{
+  "id": "RVG-0005848",
+  "title": "Zool - Ninja of the 'Nth' Dimension",
+  "year": 1994,
+  "developer": "Gremlin Interactive",
+  "releases": [
+    {
+      "id": "RVR-0005894",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Zool - Ninja of the 'Nth' Dimension (Europe)",
+          "hash": "201d393b3f19976f2647760885a06e92",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zool - Ninja of the 'Nth' Dimension (USA)",
+          "hash": "c6990eb9e957568112e41439f054f0e3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0022978",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Zool - Ninja of the 'Nth' Dimension (Europe)",
+          "hash": "42fb44c9a2c82b8c4aef8191c1b5676f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025106",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Zool - Ninja of the 'Nth' Dimension (Europe)",
+          "hash": "98a9c42c965a336c2c3e6dca5319d031",
+          "serial": "T-50726-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zool - Ninja of the 'Nth' Dimension (USA)",
+          "hash": "2d28ddb5be02a3b3612ba73ca064edb5",
+          "serial": "T-83096-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

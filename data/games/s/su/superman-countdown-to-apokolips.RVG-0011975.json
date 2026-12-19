@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011975",
+  "title": "Superman - Countdown to Apokolips",
+  "year": 2003,
+  "developer": "Mistic Software",
+  "releases": [
+    {
+      "id": "RVR-0012224",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Superman - Countdown to Apokolips (Europe) (En,Fr,De,Es,It)",
+          "hash": "550247e8a3045024392bcabc0ea124d2",
+          "serial": "ASUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Superman - Countdown to Apokolips (USA)",
+          "hash": "f74b2b6665c687f5ec1ef2ed21120ee2",
+          "serial": "ASUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

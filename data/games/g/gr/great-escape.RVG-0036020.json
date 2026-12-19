@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036020",
+  "title": "The Great Escape",
+  "releases": [
+    {
+      "id": "RVR-0036684",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Great Escape, The (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51315",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Great Escape, The (USA)",
+          "serial": "SLUS-20670",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

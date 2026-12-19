@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034720",
+  "title": "Casper's Scare School",
+  "releases": [
+    {
+      "id": "RVR-0035384",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Casper's Scare School (Europe) (En,Fr,De,Es,It,Nl,Pt)",
+          "serial": "SLES-54672",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Casper's Scare School (Scandinavia) (En,Sv,No,Da,Fi)",
+          "serial": "SLES-55074",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

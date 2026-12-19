@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018853",
+  "title": "The Sims 3 - Pets",
+  "releases": [
+    {
+      "id": "RVR-0019104",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Sims 3, The - Pets (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CTR-P-AS4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sims 3, The - Pets (Japan)",
+          "serial": "CTR-P-AS4J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sims 3, The - Pets (USA) (En,Fr,Es)",
+          "serial": "CTR-P-AS4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

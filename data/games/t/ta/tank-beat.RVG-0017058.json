@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017058",
+  "title": "Tank Beat",
+  "releases": [
+    {
+      "id": "RVR-0017308",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Tank Beat (Japan)",
+          "serial": "AKBJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tank Beat (USA)",
+          "serial": "AKBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

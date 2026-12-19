@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0032964",
+  "title": "Sports Car GT",
+  "releases": [
+    {
+      "id": "RVR-0033628",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Sports Car GT (Europe)",
+          "serial": "SLES-01361",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sports Car GT (France)",
+          "serial": "SLES-01915",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sports Car GT (Germany)",
+          "serial": "SLES-01916",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sports Car GT (Germany) (EDC)",
+          "serial": "SLES-01916",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sports Car GT (USA)",
+          "serial": "SLUS-00655",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

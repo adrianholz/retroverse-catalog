@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005057",
+  "title": "Run Saber",
+  "year": 1993,
+  "developer": "Horisoft",
+  "releases": [
+    {
+      "id": "RVR-0005093",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Run Saber (Europe)",
+          "hash": "09c7bd0263613728894cd449b1b9d5a5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Run Saber (USA)",
+          "hash": "bf356060c13d1a841e6b3342d1e9c981",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

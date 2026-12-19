@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0019749",
+  "title": "Need for Speed - Underground",
+  "releases": [
+    {
+      "id": "RVR-0020000",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Need for Speed - Underground (Europe)",
+          "serial": "DL-DOL-GNDP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Underground (France)",
+          "serial": "DL-DOL-GNDF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Underground (Germany)",
+          "serial": "DL-DOL-GNDD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Underground (Japan)",
+          "serial": "DL-DOL-GNDJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Underground (USA)",
+          "serial": "DL-DOL-GNDE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

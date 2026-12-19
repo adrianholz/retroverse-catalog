@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042483",
+  "title": "WRC 3 - FIA World Rally Championship",
+  "releases": [
+    {
+      "id": "RVR-0043147",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "WRC 3 - FIA World Rally Championship (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01721",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WRC 3 - FIA World Rally Championship (Japan)",
+          "serial": "BLJM-60575",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WRC 3 - FIA World Rally Championship (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-31168",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

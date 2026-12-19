@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0051244",
+  "title": "The Apprentice",
+  "releases": [
+    {
+      "id": "RVR-0052046",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Apprentice, The (Europe)",
+          "serial": "810-0199, 810-0239, 810-0244",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Apprentice, The (USA)",
+          "serial": "310690167-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

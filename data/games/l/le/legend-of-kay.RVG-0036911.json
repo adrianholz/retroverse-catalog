@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036911",
+  "title": "Legend of Kay",
+  "releases": [
+    {
+      "id": "RVR-0037575",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Legend of Kay (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52931",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Kay (USA)",
+          "serial": "SLUS-21248",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

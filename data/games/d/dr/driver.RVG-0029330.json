@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0029330",
+  "title": "Driver",
+  "releases": [
+    {
+      "id": "RVR-0029994",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Driver (Europe)",
+          "serial": "SLES-01816",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Driver (France)",
+          "serial": "SLES-01976, SLES-019762",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Driver (Germany)",
+          "serial": "SLES-01975",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Driver (Italy)",
+          "serial": "SLES-01977, SLES-019772",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Driver (Spain)",
+          "serial": "SLES-01978",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

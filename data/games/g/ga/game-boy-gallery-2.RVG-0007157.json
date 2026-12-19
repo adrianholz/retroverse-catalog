@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0007157",
+  "title": "Game Boy Gallery 2",
+  "year": 1999,
+  "releases": [
+    {
+      "id": "RVR-0007258",
+      "system": "gb",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Game Boy Gallery 2 (Australia) (SGB Enhanced)",
+          "hash": "5c63962225ae9f8738305dc281ebbfb0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Game Boy Gallery 2 (Japan) (SGB Enhanced)",
+          "hash": "3e35ece810eaa26bb027a18f58cf6dba",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

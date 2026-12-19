@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020221",
+  "title": "Baroque",
+  "releases": [
+    {
+      "id": "RVR-0020472",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Baroque (UK)",
+          "serial": "RVL-RM6P-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baroque (USA)",
+          "serial": "RVL-RM6E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041279",
+  "title": "Iron Man",
+  "releases": [
+    {
+      "id": "RVR-0041943",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Iron Man (Asia) (En,Fr,De,Es,It)",
+          "serial": "BLAS-50051",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Iron Man (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00247",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Iron Man (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30134",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006702",
+  "title": "Tony Hawk's Pro Skater 2",
+  "year": 2001,
+  "developer": "Edge of Reality",
+  "releases": [
+    {
+      "id": "RVR-0006749",
+      "system": "n64",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Tony Hawk's Pro Skater 2 (Europe)",
+          "hash": "6be030475c4db52f273ef8a02b4dafa8",
+          "serial": "NTQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 2 (USA)",
+          "hash": "29974692808c112b306fbd259273dc96",
+          "serial": "NTQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

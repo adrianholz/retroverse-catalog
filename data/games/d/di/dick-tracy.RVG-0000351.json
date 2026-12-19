@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0000351",
+  "title": "Dick Tracy",
+  "year": 1991,
+  "developer": "Realtime Associates",
+  "releases": [
+    {
+      "id": "RVR-0000351",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Dick Tracy (USA)",
+          "hash": "c730e42bd60ba9bd0bcb196ce1fc3cfe",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007134",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Dick Tracy (USA)",
+          "hash": "ab5f50d0e31a07e19739453bb9a2d328",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043034",
+  "title": "Dragoneer's Aria",
+  "releases": [
+    {
+      "id": "RVR-0043698",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Dragoneer's Aria (Asia)",
+          "serial": "UCAS-40224",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragoneer's Aria (Europe)",
+          "serial": "ULES-01004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragoneer's Aria (USA)",
+          "serial": "ULUS-10291",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

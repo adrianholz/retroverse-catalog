@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037164",
+  "title": "Marc Ecko's Getting Up - Contents Under Pressure",
+  "releases": [
+    {
+      "id": "RVR-0037828",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Marc Ecko's Getting Up - Contents Under Pressure (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53459",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marc Ecko's Getting Up - Contents Under Pressure (Korea)",
+          "serial": "SLKA-25331",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marc Ecko's Getting Up - Contents Under Pressure (USA)",
+          "serial": "SLUS-21032",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

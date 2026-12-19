@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0005743",
+  "title": "Wheel of Fortune",
+  "year": 1992,
+  "developer": "Imagitec Design",
+  "releases": [
+    {
+      "id": "RVR-0005786",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Wheel of Fortune (USA)",
+          "hash": "a441ca7c8065711ff48417c094b888db",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023752",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Wheel of Fortune (USA)",
+          "hash": "398d52a8d7fc8f984205d78cbfa47baa",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025044",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Wheel of Fortune (USA)",
+          "hash": "98ea706cf962844253ebb9863a3213c8",
+          "serial": "T-83016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

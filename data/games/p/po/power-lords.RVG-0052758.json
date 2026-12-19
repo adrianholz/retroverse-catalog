@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0052758",
+  "title": "Power Lords",
+  "year": 1983,
+  "developer": "Magnavox",
+  "releases": [
+    {
+      "id": "RVR-0053649",
+      "system": "odyssey2",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Power Lords (USA)",
+          "hash": "8200734b7a6217b4847939acd3cc1601",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Lords (USA) (Alt)",
+          "hash": "67943d1bba7cdf707305edc14feabc46",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

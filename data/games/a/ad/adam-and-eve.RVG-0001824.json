@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001824",
+  "title": "Adam & Eve",
+  "releases": [
+    {
+      "id": "RVR-0001824",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Adam & Eve (Spain) (En) (Unl)",
+          "hash": "91370b41dd8cbe0ff8abb9ca5a81e314",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Adam & Eve (Taiwan) (En) (Unl)",
+          "hash": "1e3999dfd989d9277dbd1863c27c047e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

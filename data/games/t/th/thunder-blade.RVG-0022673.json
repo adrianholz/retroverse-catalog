@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022673",
+  "title": "Thunder Blade",
+  "year": 1988,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022942",
+      "system": "mastersystem",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Thunder Blade (Japan) (En)",
+          "hash": "a03bbd3c75e736ce378f2c3fe47f5579",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thunder Blade (USA, Europe, Brazil) (En)",
+          "hash": "70dcee3c77e95d83fcf6df0dae30a4a8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

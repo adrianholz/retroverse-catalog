@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0040704",
+  "title": "Call of Duty - Ghosts",
+  "releases": [
+    {
+      "id": "RVR-0041368",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Call of Duty - Ghosts (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01945",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Ghosts (Europe) (Pl,Ru)",
+          "serial": "BLES-01948",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Ghosts (Japan) (Fukikaeban)",
+          "serial": "BLJM-61126, BLJM-61233",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Ghosts (Japan) (Jimakuban)",
+          "serial": "BLJM-61125, BLJM-61232",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Ghosts (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31270",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021365",
+  "title": "MySims Kingdom",
+  "releases": [
+    {
+      "id": "RVR-0021616",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "MySims Kingdom (Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,Fi,Pl,Cs,Hu) (Rev 1)",
+          "serial": "RVL-RSHP-AUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MySims Kingdom (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Fi,Pl,Cs,Hu)",
+          "serial": "RVL-RSHP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MySims Kingdom (USA) (En,Fr,Es)",
+          "serial": "RVL-RSHE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

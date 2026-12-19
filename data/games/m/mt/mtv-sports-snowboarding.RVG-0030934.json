@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0030934",
+  "title": "MTV Sports - Snowboarding",
+  "releases": [
+    {
+      "id": "RVR-0031598",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "MTV Sports - Snowboarding (Europe)",
+          "serial": "SLES-02353",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MTV Sports - Snowboarding (USA)",
+          "serial": "SLUS-00990",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

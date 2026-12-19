@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0025530",
+  "title": "Sewer Shark",
+  "releases": [
+    {
+      "id": "RVR-0026194",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Sewer Shark (Europe)",
+          "serial": "T-93015-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sewer Shark (USA)",
+          "serial": "T-6201",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sewer Shark (USA) (Not for Resale)",
+          "serial": "4101",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sewer Shark (USA) (Rev 1)",
+          "serial": "T-6201",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

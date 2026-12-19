@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014744",
+  "title": "Kingdom Hearts - Re-coded",
+  "releases": [
+    {
+      "id": "RVR-0014994",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Kingdom Hearts - Re-coded (Europe) (En,Fr,De,Es,It)",
+          "serial": "BK9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Hearts - Re-coded (Japan)",
+          "serial": "BK9J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Hearts - Re-coded (USA) (En,Fr,Es)",
+          "serial": "BK9E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

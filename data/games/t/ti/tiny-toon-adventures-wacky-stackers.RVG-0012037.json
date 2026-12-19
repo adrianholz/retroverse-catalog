@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012037",
+  "title": "Tiny Toon Adventures - Wacky Stackers",
+  "year": 2001,
+  "developer": "Warthog Games",
+  "releases": [
+    {
+      "id": "RVR-0012287",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Tiny Toon Adventures - Wacky Stackers (Europe) (En,Fr,De,Es,It)",
+          "hash": "342e05b38859d830e83722cda6e41409",
+          "serial": "AWSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiny Toon Adventures - Wacky Stackers (USA)",
+          "hash": "ed37a03ef4b1df0bee663751cc021aa2",
+          "serial": "AWSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

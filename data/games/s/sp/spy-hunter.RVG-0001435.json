@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0001435",
+  "title": "Spy Hunter",
+  "year": 1987,
+  "developer": "Bally Midway",
+  "releases": [
+    {
+      "id": "RVR-0001435",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Spy Hunter (USA)",
+          "hash": "ac55003f1de6b36204f2d0e53d6b8058",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050264",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Spy Hunter (USA)",
+          "hash": "3105967f7222cc36a5ac6e5f6e89a0b4",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053257",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Spy Hunter (USA)",
+          "hash": "f96a21f920e889d1e21abbf00f4d381d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

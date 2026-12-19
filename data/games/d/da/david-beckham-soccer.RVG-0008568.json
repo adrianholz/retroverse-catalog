@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008568",
+  "title": "David Beckham Soccer",
+  "year": 2002,
+  "developer": "YoYo Games",
+  "releases": [
+    {
+      "id": "RVR-0008767",
+      "system": "gbc",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "David Beckham Soccer (Europe) (En,Fr,De,Es,It)",
+          "hash": "745821122e423c09308ab2a97d645e20",
+          "source": "libretro-database"
+        },
+        {
+          "name": "David Beckham Soccer (USA) (En,Es) (Proto)",
+          "hash": "659b233dc37821379ec77f2e066a7619",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

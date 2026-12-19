@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035917",
+  "title": "Gift",
+  "releases": [
+    {
+      "id": "RVR-0036581",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Gift (Europe)",
+          "serial": "SLES-50276",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gift (France)",
+          "serial": "SLES-50296",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gift (Italy)",
+          "serial": "SLES-50298",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gift (Spain)",
+          "serial": "SLES-50299",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

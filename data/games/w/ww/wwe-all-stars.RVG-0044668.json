@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044668",
+  "title": "WWE All Stars",
+  "releases": [
+    {
+      "id": "RVR-0045332",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "WWE All Stars (Asia)",
+          "serial": "ULAS-42273",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE All Stars (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-01510",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE All Stars (USA)",
+          "serial": "ULUS-10544",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

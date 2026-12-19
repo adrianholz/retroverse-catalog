@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0051886",
+  "title": "Max Magic",
+  "releases": [
+    {
+      "id": "RVR-0052688",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Max Magic (Europe)",
+          "serial": "810-0191",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Max Magic (USA)",
+          "serial": "310690113-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

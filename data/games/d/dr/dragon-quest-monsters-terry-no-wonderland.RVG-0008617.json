@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0008617",
+  "title": "Dragon Quest Monsters - Terry no Wonderland",
+  "year": 1998,
+  "developer": "Enix",
+  "releases": [
+    {
+      "id": "RVR-0008818",
+      "system": "gbc",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Dragon Quest Monsters - Terry no Wonderland (Japan) (Rev 1) (Possible Proto) (SGB Enhanced) (GB Compatible) (Alt)",
+          "hash": "1ee701313c509947d7e9ce0e54a85cb3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Quest Monsters - Terry no Wonderland (Japan) (Rev 1) (SGB Enhanced) (GB Compatible)",
+          "hash": "b28c999d1b43e8e39998827ff39965cc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Quest Monsters - Terry no Wonderland (Japan) (SGB Enhanced) (GB Compatible)",
+          "hash": "5254ea1935c43057358d2efba26c60c8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

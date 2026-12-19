@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031369",
+  "title": "NBA in the Zone 2000",
+  "releases": [
+    {
+      "id": "RVR-0032033",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NBA in the Zone 2000 (Europe)",
+          "serial": "SLES-02513",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA in the Zone 2000 (USA)",
+          "serial": "SLUS-01028",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

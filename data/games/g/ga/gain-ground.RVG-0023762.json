@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0023762",
+  "title": "Gain Ground",
+  "developer": "Renovation Products",
+  "releases": [
+    {
+      "id": "RVR-0024248",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Gain Ground (Europe)",
+          "hash": "250033f6c91fbb7714782cd66fcece82",
+          "serial": "00004036-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gain Ground (Japan) (En)",
+          "hash": "3b0ad9167e152ed3719ae0d45e50db6a",
+          "serial": "00004036-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gain Ground (USA)",
+          "hash": "fa43881a792fadf1ab737294fff1bcc3",
+          "serial": "00004036-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

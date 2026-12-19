@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049783",
+  "title": "Fight Night",
+  "developer": "Sydney Development Corp.",
+  "releases": [
+    {
+      "id": "RVR-0050549",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Fight Night (Europe)",
+          "hash": "e80f24e953563e6b61556737d67d3836",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fight Night (USA)",
+          "hash": "07dbbfe612a0a28e283c01545e59f25e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

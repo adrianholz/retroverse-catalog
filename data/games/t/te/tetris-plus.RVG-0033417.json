@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033417",
+  "title": "Tetris Plus",
+  "releases": [
+    {
+      "id": "RVR-0034081",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tetris Plus (Europe)",
+          "serial": "SLES-00442",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris Plus (Japan)",
+          "serial": "SLPS-00466, SLPS-01720",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris Plus (USA)",
+          "serial": "SLUS-00338, SLUS-00338GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

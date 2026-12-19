@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024268",
+  "title": "Streets of Rage II",
+  "year": 1993,
+  "releases": [
+    {
+      "id": "RVR-0024871",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Streets of Rage II (Japan, Europe) (En,Ja)",
+          "hash": "c53faea21ca58de2282a8f1a210527ba",
+          "serial": "MK-1054-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Streets of Rage II (Japan, Europe) (En,Ja) (Mega Drive Mini, Genesis Mini)",
+          "hash": "f1f726e5aca9bf49df540bf189b75e05",
+          "serial": "MK-1054-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

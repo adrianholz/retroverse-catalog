@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041032",
+  "title": "FIFA 16",
+  "releases": [
+    {
+      "id": "RVR-0041696",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "FIFA 16 (Brazil) (En,Pt)",
+          "serial": "BLUS-31553",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 16 (Europe, Asia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Pl,Ru,Cs)",
+          "serial": "BLAS-50808, BLES-02161",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 16 (Japan)",
+          "serial": "BLJM-61281",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 16 (USA) (En,Fr,Es)",
+          "serial": "BLUS-31543",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

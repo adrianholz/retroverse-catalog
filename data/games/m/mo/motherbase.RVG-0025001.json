@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0025001",
+  "title": "Motherbase",
+  "developer": "CSK Research Institute Corp.",
+  "releases": [
+    {
+      "id": "RVR-0025656",
+      "system": "sega32x",
+      "versions": [
+        {
+          "name": "Motherbase (Europe)",
+          "hash": "66833be0da3d737ac45cdaab9b6bd818",
+          "serial": "MK-84512-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Motherbase (Europe) (Sample)",
+          "hash": "937371a9985dfe7b42053ab882ef27a9",
+          "serial": "UK-84512-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

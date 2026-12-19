@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004656",
+  "title": "Mask",
+  "year": 1995,
+  "developer": "Black Pearl Software",
+  "releases": [
+    {
+      "id": "RVR-0004685",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Mask (Japan) (En)",
+          "hash": "bffa82f9c6ab0d8d373cedf5ac0391a6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mask, The (Europe)",
+          "hash": "b76d8cc24a6965823b42d546f528730f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mask, The (USA)",
+          "hash": "c918a40bb2b3f44f3468d6a1ba0a5f88",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

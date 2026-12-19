@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037173",
+  "title": "Marvel Nemesis - Rise of the Imperfects",
+  "releases": [
+    {
+      "id": "RVR-0037837",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Marvel Nemesis - Rise of the Imperfects (Europe) (En,Fr,De,It)",
+          "serial": "SLES-53585",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel Nemesis - Rise of the Imperfects (Korea)",
+          "serial": "SLKA-25311",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel Nemesis - Rise of the Imperfects (USA)",
+          "serial": "SLUS-21281",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

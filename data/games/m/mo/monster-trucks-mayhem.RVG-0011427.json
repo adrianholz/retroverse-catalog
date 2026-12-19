@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011427",
+  "title": "Monster Trucks Mayhem",
+  "year": 2006,
+  "developer": "Apex Designs",
+  "releases": [
+    {
+      "id": "RVR-0011666",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Monster Trucks Mayhem (Europe) (En,Fr,De,Es,It)",
+          "hash": "648d2ccd39bd233a841ceb966984fbab",
+          "serial": "BYMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Trucks Mayhem (USA)",
+          "hash": "d48340e964aa3cbe1b69019cb215c8a0",
+          "serial": "BYME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0010438",
+  "title": "Blue Angelo - Angels from the Shrine",
+  "developer": "Virtual Spaghetti",
+  "releases": [
+    {
+      "id": "RVR-0010662",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Blue Angelo - Angels from the Shrine (Europe) (Proto 1)",
+          "hash": "63233c0e440c0b351ef902bfdbcf7b2e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blue Angelo - Angels from the Shrine (Europe) (Proto 2)",
+          "hash": "84fc5415c6a687b656ba79df90cfc6a7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000107",
+  "title": "Bad Dudes",
+  "year": 1990,
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0000107",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Bad Dudes (USA)",
+          "hash": "b30a3f09b86f3adab09a36bfe674544c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bad Dudes (World) (Evercade)",
+          "hash": "9a266ae1134d1cfeff64293d0e0e772f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

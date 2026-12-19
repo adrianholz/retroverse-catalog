@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003220",
+  "title": "The Ultimate Stuntman",
+  "releases": [
+    {
+      "id": "RVR-0003220",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Ultimate Stuntman, The (Europe) (Unl)",
+          "hash": "7bba7f96fffc4c319e2dbbbbd1ea5cc1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Stuntman, The (USA) (Unl)",
+          "hash": "8d5cc0992f154da981fad8cec4d2bab4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

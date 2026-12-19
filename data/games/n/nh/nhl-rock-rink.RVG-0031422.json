@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031422",
+  "title": "NHL Rock the Rink",
+  "releases": [
+    {
+      "id": "RVR-0032086",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NHL Rock the Rink (Europe)",
+          "serial": "SLES-02794",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL Rock the Rink (USA)",
+          "serial": "SLUS-01085",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

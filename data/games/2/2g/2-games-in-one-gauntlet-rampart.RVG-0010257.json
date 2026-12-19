@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010257",
+  "title": "2 Games in One! - Gauntlet + Rampart",
+  "year": 2005,
+  "developer": "EC Interactive Games",
+  "releases": [
+    {
+      "id": "RVR-0010479",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "2 Games in One! - Gauntlet + Rampart (Europe) (En,Fr,De,Es,It)",
+          "hash": "56915d1408e0cf7842d6c65b1735b90b",
+          "serial": "B69P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "2 Games in One! - Gauntlet + Rampart (USA)",
+          "hash": "75fca6eeccf730d5b9883fa333f6b268",
+          "serial": "B69E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

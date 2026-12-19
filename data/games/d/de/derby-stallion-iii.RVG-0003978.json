@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0003978",
+  "title": "Derby Stallion III",
+  "year": 1995,
+  "developer": "ASCII Corporation",
+  "releases": [
+    {
+      "id": "RVR-0004001",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Derby Stallion III (Japan)",
+          "hash": "be1714ed558d2d2d2095fbf18e73317b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Derby Stallion III (Japan) (Rev 1)",
+          "hash": "db0cf9ef260c166879e54efc78abacb0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Derby Stallion III (Japan) (Rev 2)",
+          "hash": "21b6046684a33b429e8fe5a43e364301",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Derby Stallion III (Japan) (Rev 3)",
+          "hash": "2c1fe9138b17e386df8f722479c3ad3e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049456",
+  "title": "Radar Lock",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050161",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Radar Lock (Europe)",
+          "hash": "4be51ec1d5eca9104ff90341c8d87a62",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Radar Lock (USA)",
+          "hash": "baf4ce885aa281fd31711da9b9795485",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

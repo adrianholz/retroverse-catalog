@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022307",
+  "title": "Yamato",
+  "year": 1983,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022560",
+      "system": "sg1000",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Yamato (Japan) (Alt)",
+          "hash": "653d415ed202c09c08207c83f9e311eb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yamato (Japan, Europe, Australia, New Zealand) (En)",
+          "hash": "0dd197a0e1f43c0684f98b52514fce59",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

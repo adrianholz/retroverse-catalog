@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037690",
+  "title": "Nickelodeon SpongeBob's Atlantis SquarePantis",
+  "releases": [
+    {
+      "id": "RVR-0038354",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Nickelodeon SpongeBob's Atlantis SquarePantis (Australia)",
+          "serial": "SLES-55080/ANZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon SpongeBob's Atlantis SquarePantis (Europe) (En,Fr,De,It)",
+          "serial": "SLES-55024",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon SpongeBob's Atlantis SquarePantis (USA)",
+          "serial": "SLUS-21644",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

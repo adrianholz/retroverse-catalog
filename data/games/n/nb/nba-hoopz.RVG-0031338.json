@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031338",
+  "title": "NBA Hoopz",
+  "releases": [
+    {
+      "id": "RVR-0032002",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NBA Hoopz (Europe) (En,Fr,De)",
+          "serial": "SLES-03362",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Hoopz (USA)",
+          "serial": "SLUS-01331",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0011977",
+  "title": "Surf's Up",
+  "year": 2007,
+  "releases": [
+    {
+      "id": "RVR-0012226",
+      "system": "gba",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "Surf's Up (Europe) (En,Fr,De,Es,It)",
+          "hash": "2e097b1eabed460f60b4e7d10a8b5c78",
+          "serial": "BXUX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Surf's Up (Europe) (En,Fr,Es)",
+          "hash": "d8ed69627a467814fb3f053fba5d567c",
+          "serial": "BXUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Surf's Up (USA) (En,Fr,Es)",
+          "hash": "f005987feac9ba8aa100658fadc72039",
+          "serial": "BXUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

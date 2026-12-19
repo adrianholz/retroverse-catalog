@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0037190",
+  "title": "Max Payne 2 - The Fall of Max Payne",
+  "releases": [
+    {
+      "id": "RVR-0037854",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Max Payne 2 - The Fall of Max Payne (Europe)",
+          "serial": "SLES-51954",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Max Payne 2 - The Fall of Max Payne (France) (En,Fr)",
+          "serial": "SLES-52337",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Max Payne 2 - The Fall of Max Payne (Germany) (En,De)",
+          "serial": "SLES-52336-P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Max Payne 2 - The Fall of Max Payne (Italy) (En,It)",
+          "serial": "SLES-52338",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Max Payne 2 - The Fall of Max Payne (Spain) (En,Es)",
+          "serial": "SLES-52256",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Max Payne 2 - The Fall of Max Payne (USA)",
+          "serial": "SLUS-20814",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

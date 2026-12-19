@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029508",
+  "title": "Euro Demo 15",
+  "releases": [
+    {
+      "id": "RVR-0030172",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Euro Demo 15 (Europe)",
+          "serial": "SCED-00367",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 15 (France)",
+          "serial": "SCED-00778",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 15 (Germany)",
+          "serial": "SCED-00680",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

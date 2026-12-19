@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010456",
+  "title": "Bomberman Max 2 - Red Advance",
+  "year": 2002,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0010680",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Bomberman Max 2 - Red Advance (Europe) (En,Fr,De)",
+          "hash": "bee56ca47b1f319e27592baf2f053ec9",
+          "serial": "AMYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman Max 2 - Red Advance (USA)",
+          "hash": "0cc6758258b584e51046b00139c50e60",
+          "serial": "AMYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

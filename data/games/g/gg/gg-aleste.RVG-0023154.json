@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023154",
+  "title": "GG Aleste",
+  "year": 1991,
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0023468",
+      "system": "gamegear",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "GG Aleste (Japan) (En)",
+          "hash": "43301e7c15fe11f66b29b00e6ec47a52",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GG Aleste (Japan) (En) (Aleste Collection)",
+          "hash": "d652ab08184bc3439220c79fe7c36a60",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036208",
+  "title": "Heatseeker",
+  "releases": [
+    {
+      "id": "RVR-0036872",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Heatseeker (Europe) (En,Es,It)",
+          "serial": "SLES-54596",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heatseeker (Europe) (En,Fr,De)",
+          "serial": "SLES-54346",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heatseeker (USA)",
+          "serial": "SLUS-21570",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

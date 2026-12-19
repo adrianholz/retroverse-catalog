@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037825",
+  "title": "Official PlayStation 2 Magazine Demo 61",
+  "releases": [
+    {
+      "id": "RVR-0038489",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Official PlayStation 2 Magazine Demo 61 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCED-53291",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official PlayStation 2 Magazine Demo 61 (Germany)",
+          "serial": "SCED-53209",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official PlayStation 2 Magazine Demo 61 (UK) (En,Fr,De,Es,It)",
+          "serial": "SCED-53164",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

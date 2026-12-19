@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0018087",
+  "title": "Driver - Renegade 3D",
+  "releases": [
+    {
+      "id": "RVR-0018338",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Driver - Renegade 3D (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)",
+          "serial": "CTR-P-ADRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Driver - Renegade 3D (Japan)",
+          "serial": "CTR-P-ADRJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

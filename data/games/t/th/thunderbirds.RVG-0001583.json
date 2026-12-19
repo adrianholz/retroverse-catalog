@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001583",
+  "title": "Thunderbirds",
+  "year": 1989,
+  "developer": "Pack In Video",
+  "releases": [
+    {
+      "id": "RVR-0001583",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Thunderbirds (Japan)",
+          "hash": "1c37115c0865a74165681e8dae3dc1e5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thunderbirds (USA)",
+          "hash": "84884d8c62113a3f9ec97997bf8eee18",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030953",
+  "title": "Madden NFL 98",
+  "releases": [
+    {
+      "id": "RVR-0031617",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Madden NFL 98 (Europe)",
+          "serial": "SLES-00904",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 98 (USA)",
+          "serial": "SLUS-00516",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 98 (USA) (Alt)",
+          "serial": "SLUS-00516",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

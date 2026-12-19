@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043974",
+  "title": "PES 2010 - Pro Evolution Soccer",
+  "releases": [
+    {
+      "id": "RVR-0044638",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "PES 2010 - Pro Evolution Soccer (Europe) (En,Nl,Sv,Ru)",
+          "serial": "ULES-01353",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2010 - Pro Evolution Soccer (Europe) (Fr,De,Es,It,Pt)",
+          "serial": "ULES-01354",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2010 - Pro Evolution Soccer (USA) (En,Fr,Es,Pt)",
+          "serial": "ULUS-10483",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

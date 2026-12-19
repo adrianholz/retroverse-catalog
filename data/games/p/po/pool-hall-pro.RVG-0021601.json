@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0021601",
+  "title": "Pool Hall Pro",
+  "releases": [
+    {
+      "id": "RVR-0021852",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Pool Hall Pro (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RURP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pool Hall Pro (USA) (En,Fr,Es)",
+          "serial": "RVL-RURE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

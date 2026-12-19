@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019175",
+  "title": "Burnout",
+  "releases": [
+    {
+      "id": "RVR-0019426",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Burnout (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GBOP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout (USA)",
+          "serial": "DL-DOL-GBOE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

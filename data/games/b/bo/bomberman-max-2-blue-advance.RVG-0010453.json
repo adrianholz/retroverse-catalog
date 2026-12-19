@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010453",
+  "title": "Bomberman Max 2 - Blue Advance",
+  "year": 2002,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0010677",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Bomberman Max 2 - Blue Advance (Europe) (En,Fr,De)",
+          "hash": "723ee616e311bd9f8584405637d9128c",
+          "serial": "AMHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman Max 2 - Blue Advance (USA)",
+          "hash": "4efb16f9d71758336db0afeb380859b0",
+          "serial": "AMHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

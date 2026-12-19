@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0006516",
+  "title": "Midway's Greatest Arcade Hits - Volume 1",
+  "year": 2000,
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0006562",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Midway's Greatest Arcade Hits - Volume 1 (USA)",
+          "hash": "2b86775ea4d848202e4f4a39c33571ca",
+          "serial": "NAIE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midway's Greatest Arcade Hits - Volume 1 (USA) (LodgeNet)",
+          "hash": "93a6e228baf65682501442582e2e0e8d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

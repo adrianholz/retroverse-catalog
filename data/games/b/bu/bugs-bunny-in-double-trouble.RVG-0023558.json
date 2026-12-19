@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0023558",
+  "title": "Bugs Bunny in Double Trouble",
+  "year": 1996,
+  "releases": [
+    {
+      "id": "RVR-0024004",
+      "system": "megadrive",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Bugs Bunny in Double Trouble (Europe) (En,Fr,De,Es,It)",
+          "hash": "e8336804126e38e118be63262c6aa763",
+          "serial": "MK-1840-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bugs Bunny in Double Trouble (USA)",
+          "hash": "3d6dc43a998301c6a9ed2fc1a7e8db40",
+          "serial": "MK-1840-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047457",
+  "title": "The Orange Box",
+  "releases": [
+    {
+      "id": "RVR-0048121",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Orange Box, The (Germany)",
+          "serial": "EA-2063",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Orange Box, The (Japan)",
+          "serial": "EA-2063",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Orange Box, The (World) (En,Fr,De)",
+          "serial": "EA-2063",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

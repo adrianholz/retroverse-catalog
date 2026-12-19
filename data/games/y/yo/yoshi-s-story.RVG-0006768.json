@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0006768",
+  "title": "Yoshi's Story",
+  "year": 1998,
+  "developer": "Nintendo EAD",
+  "releases": [
+    {
+      "id": "RVR-0006815",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Yoshi's Story (Europe) (En,Fr,De)",
+          "hash": "2524e5fb8ed4bb8c831c5ac057e8f344",
+          "serial": "NYSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yoshi's Story (USA) (En,Ja)",
+          "hash": "586a092e22604840973b82dfaceac77a",
+          "serial": "NYSE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yoshi's Story (USA) (En,Ja) (LodgeNet)",
+          "hash": "0543ffdc399361740a5b24b364aba6a6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

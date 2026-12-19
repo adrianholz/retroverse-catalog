@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0005781",
+  "title": "World Cup USA 94",
+  "year": 1994,
+  "developer": "Tiertex Design Studios",
+  "releases": [
+    {
+      "id": "RVR-0005825",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "World Cup USA 94 (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv)",
+          "hash": "dea7e63ae1bc6f016fc636555729db28",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Cup USA 94 (Japan) (En,Fr,De,Es,It,Nl,Pt,Sv)",
+          "hash": "d6c6cd6dbc0f0034d2cb7b117cebcac7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Cup USA 94 (USA) (En,Fr,De,Es,It,Nl,Pt,Sv)",
+          "hash": "868ca119ea2de2a15e8ecece66e23915",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008225",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "World Cup USA 94 (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv)",
+          "hash": "83d0886e246045cfa5b12b7861521c04",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Cup USA 94 (Japan) (En,Fr,De,Es,It,Nl,Pt,Sv)",
+          "hash": "17142af806c86f45808a94550f2303d8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

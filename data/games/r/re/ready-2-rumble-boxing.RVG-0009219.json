@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009219",
+  "title": "Ready 2 Rumble Boxing",
+  "year": 1999,
+  "developer": "Crawfish Interactive Ltd.",
+  "releases": [
+    {
+      "id": "RVR-0009436",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Ready 2 Rumble Boxing (Europe)",
+          "hash": "219538abd16cecadee98ab57c7069376",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ready 2 Rumble Boxing (USA) (Rumble Version)",
+          "hash": "d5961426b8ea089e2f74a91a747acfdb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

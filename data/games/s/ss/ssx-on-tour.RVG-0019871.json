@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019871",
+  "title": "SSX on Tour",
+  "releases": [
+    {
+      "id": "RVR-0020122",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "SSX on Tour (Europe)",
+          "serial": "DL-DOL-GXOP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX on Tour (Europe) (En,Fr,De)",
+          "serial": "DL-DOL-GXOX-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX on Tour (USA)",
+          "serial": "DL-DOL-GXOE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

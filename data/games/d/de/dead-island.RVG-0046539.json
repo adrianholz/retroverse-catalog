@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0046539",
+  "title": "Dead Island",
+  "releases": [
+    {
+      "id": "RVR-0047203",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Dead Island (Japan)",
+          "serial": "SD-2051",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Island (USA, Europe) (En,Fr,De,Es,It,Pl)",
+          "serial": "KM-2015",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

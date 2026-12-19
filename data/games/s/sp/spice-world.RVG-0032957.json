@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0032957",
+  "title": "Spice World",
+  "releases": [
+    {
+      "id": "RVR-0033621",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Spice World (Europe)",
+          "serial": "SCES-00883",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spice World (France)",
+          "serial": "SCES-01231",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spice World (Germany)",
+          "serial": "SCES-01232",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spice World (Italy)",
+          "serial": "SCES-01233",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spice World (Spain)",
+          "serial": "SCES-01234",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spice World (USA)",
+          "serial": "SLUS-00723",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

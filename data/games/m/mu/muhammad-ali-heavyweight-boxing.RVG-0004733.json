@@ -1,0 +1,49 @@
+{
+  "id": "RVG-0004733",
+  "title": "Muhammad Ali Heavyweight Boxing",
+  "year": 1992,
+  "developer": "Park Place Productions",
+  "releases": [
+    {
+      "id": "RVR-0004763",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Muhammad Ali Heavyweight Boxing (USA) (Proto)",
+          "hash": "22b26fd5ace3f2714e22babc302c2de9",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007649",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Muhammad Ali Heavyweight Boxing (USA, Europe)",
+          "hash": "2dd28f8f43df06327c04a51959ac526e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024521",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Muhammad Ali Heavyweight Boxing (Europe)",
+          "hash": "e484ab1651569c2aae836af60beeaca1",
+          "serial": "T-70096-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Muhammad Ali Heavyweight Boxing (USA)",
+          "hash": "8f62e23a55efdc026232c9afaff1d2cd",
+          "serial": "T-70056-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039871",
+  "title": "Tom Clancy's Ghost Recon 2",
+  "releases": [
+    {
+      "id": "RVR-0040535",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tom Clancy's Ghost Recon 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52646",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon 2 (Japan)",
+          "serial": "SLPM-65951, SLPM-66622",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon 2 (USA) (En,Fr,Es)",
+          "serial": "SLUS-21105",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

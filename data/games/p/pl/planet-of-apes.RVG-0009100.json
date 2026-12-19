@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0009100",
+  "title": "Planet of the Apes",
+  "year": 2001,
+  "developer": "Torus Games",
+  "releases": [
+    {
+      "id": "RVR-0009315",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Planet of the Apes (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "5f1dc921df67de60d3f6ef1a44870142",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Planet of the Apes (USA) (En,Fr,De,Es,It,Nl)",
+          "hash": "a55b8d588bbaa4ebcb4d53dbb534329f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0011827",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Planet of the Apes (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "18a0f7cfe44de29feff9efb2f18634f9",
+          "serial": "AYNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Planet of the Apes (USA) (En,Fr,De,Es,It,Nl)",
+          "hash": "23a5cf12dda1bd5ef4d3e03fa6112c19",
+          "serial": "AYNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

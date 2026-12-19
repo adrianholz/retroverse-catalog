@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0003902",
+  "title": "Claymates",
+  "year": 1993,
+  "developer": "Visual Concepts",
+  "releases": [
+    {
+      "id": "RVR-0003923",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Claymates (Europe)",
+          "hash": "f7e716a3de695d65e85f920668f8e198",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Claymates (USA)",
+          "hash": "40b89fa020786f323ab5a36dde4686eb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Claymates (World) (Evercade)",
+          "hash": "3894ee329acddddaf192e98ae03ad52a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

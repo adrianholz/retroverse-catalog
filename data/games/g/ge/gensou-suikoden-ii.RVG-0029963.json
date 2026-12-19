@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0029963",
+  "title": "Gensou Suikoden II",
+  "releases": [
+    {
+      "id": "RVR-0030627",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Gensou Suikoden II (Japan)",
+          "serial": "SLPM-86168",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gensou Suikoden II (Japan) (Demo 1)",
+          "serial": "SLPM-86116",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gensou Suikoden II (Japan) (Demo 2)",
+          "serial": "SLPM-80347",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gensou Suikoden II (Japan) (Rev 1)",
+          "serial": "SLPM-86389, SLPM-87100",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

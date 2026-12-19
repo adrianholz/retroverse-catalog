@@ -1,0 +1,54 @@
+{
+  "id": "RVG-0005509",
+  "title": "Super Street Fighter II - The New Challengers",
+  "year": 1994,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0005548",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Super Street Fighter II - The New Challengers (Japan)",
+          "hash": "3a3ee93db76e2c5ca85df45564f9a9b0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter II - The New Challengers (Japan) (Virtual Console)",
+          "hash": "1c15189e9b9fb2e0d545e549bcc705d3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024896",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Super Street Fighter II - The New Challengers (Japan)",
+          "hash": "825e67797bfcf3c27754d59b4f668493",
+          "serial": "T-12043-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter II - The New Challengers (Japan) (Mega Drive Mini 2, Genesis Mini 2)",
+          "hash": "5a292e00b2a3eeb2e07247d892fad057",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter II - The New Challengers (Japan) (Virtual Console)",
+          "hash": "eec1da08e45a34459e4942d56acff01d",
+          "serial": "T-12043-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter II - The New Challengers (USA) (Mega Drive Mini 2, Genesis Mini 2)",
+          "hash": "3957f123d1cee67c00ced0e1597a1d04",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

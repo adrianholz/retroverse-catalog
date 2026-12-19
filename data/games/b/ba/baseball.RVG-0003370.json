@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0003370",
+  "title": "Baseball",
+  "year": 1986,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0003371",
+      "system": "fds",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Baseball (Japan)",
+          "hash": "9c3adab712dc85876e0daa938d298493",
+          "serial": "BAS",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

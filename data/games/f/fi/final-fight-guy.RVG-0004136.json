@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004136",
+  "title": "Final Fight Guy",
+  "year": 1992,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0004160",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Final Fight Guy (Japan)",
+          "hash": "36d4aba59259dab4144afa655e44cf25",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight Guy (USA)",
+          "hash": "067ad2453b32cb6fe595fc822b780700",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0005881",
+  "title": "Game Genie",
+  "releases": [
+    {
+      "id": "RVR-0005927",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Game Genie (USA) (Unl)",
+          "hash": "9b6636b1908d672244bd687f0b388465",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Game Genie (USA) (Unl) (Alt)",
+          "hash": "a7d74a21ebe4d2fafe0e9b8bb089d3e0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Game Genie (USA) (v2.0) (Unl)",
+          "hash": "e5213200466a1c7a3cafeb42e773da37",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

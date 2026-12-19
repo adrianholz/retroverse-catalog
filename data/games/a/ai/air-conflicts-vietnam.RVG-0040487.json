@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040487",
+  "title": "Air Conflicts - Vietnam",
+  "releases": [
+    {
+      "id": "RVR-0041151",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Air Conflicts - Vietnam (Europe) (En,Fr,De,Es,It,Ru)",
+          "serial": "BLES-01858",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Air Conflicts - Vietnam (Japan)",
+          "serial": "BLJM-61080",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Air Conflicts - Vietnam (USA) (En,Fr,Es)",
+          "serial": "BLUS-31320",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

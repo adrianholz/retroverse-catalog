@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0024228",
+  "title": "Sonic The Hedgehog 2",
+  "year": 1992,
+  "developer": "Sega Technical Institute",
+  "releases": [
+    {
+      "id": "RVR-0024823",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Sonic The Hedgehog 2 (World)",
+          "hash": "8e2c29a1e65111fe2078359e685e7943",
+          "serial": "00001051-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic The Hedgehog 2 (World) (Rev A)",
+          "hash": "9feeb724052c39982d432a7851c98d3e",
+          "serial": "00001051-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic The Hedgehog 2 (World) (Rev A) (Sonic Classic Collection)",
+          "hash": "30506b6577a8022a065abeeff6accfa4",
+          "serial": "00001051-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic The Hedgehog 2 (World) (Rev A) (Sonic Mega Collection)",
+          "hash": "2a4cc74873d3117629e454666e39e654",
+          "serial": "00001051-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic The Hedgehog 2 (World) (Rev B) (Sonic Compilation ~ Sonic Classics)",
+          "hash": "da75878c193293c2e0801a61ea4ce8c0",
+          "serial": "00001051-02",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

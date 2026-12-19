@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025644",
+  "title": "Area 51",
+  "releases": [
+    {
+      "id": "RVR-0026308",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Area 51 (Europe) (En,Fr,De,Es)",
+          "serial": "T-25408H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Area 51 (Japan)",
+          "serial": "T-18613G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Area 51 (USA)",
+          "serial": "T-9705H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

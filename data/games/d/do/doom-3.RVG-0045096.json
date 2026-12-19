@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0045096",
+  "title": "Doom 3",
+  "releases": [
+    {
+      "id": "RVR-0045760",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Doom 3 (Europe) (En,Fr,Es,It)",
+          "serial": "AV-032",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doom 3 (Europe) (En,Fr,Es,It) (Limited Collector's Edition)",
+          "serial": "AV-032",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doom 3 (USA, Asia)",
+          "serial": "AV-032",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doom 3 (USA, Asia) (Limited Collector's Edition)",
+          "serial": "AV-032",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

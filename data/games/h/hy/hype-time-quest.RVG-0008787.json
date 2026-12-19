@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008787",
+  "title": "Hype - The Time Quest",
+  "year": 2000,
+  "developer": "Planet Interactive",
+  "releases": [
+    {
+      "id": "RVR-0008994",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Hype - The Time Quest (Brazil) (En)",
+          "hash": "0d8cd9b749af9f5e8463cf3f48b36090",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hype - The Time Quest (Europe) (En,Fr,De,Es,It,Nl,Sv,Da)",
+          "hash": "7039b471857d20f77a5ba7f48065ed53",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

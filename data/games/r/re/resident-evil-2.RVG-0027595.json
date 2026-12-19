@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027595",
+  "title": "Resident Evil 2",
+  "releases": [
+    {
+      "id": "RVR-0028259",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Resident Evil 2 (Europe) (En,Fr) (Disc 1)",
+          "serial": "952-0048-50, T-7004D-09, T-7004D-61, T-7004D-82",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 2 (Europe) (En,Fr) (Disc 2)",
+          "serial": "T-7004D-09, T-7004D-61, T-7004D-82",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 2 (USA) (Disc 1)",
+          "serial": "T-1205N",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 2 (USA) (Disc 2)",
+          "serial": "T-1205N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

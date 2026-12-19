@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007704",
+  "title": "Quarth",
+  "year": 1990,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0007866",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Quarth (Japan)",
+          "hash": "530220b702b6e1cc4d0ca9fec3749646",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Quarth (USA, Europe)",
+          "hash": "de2236723c8d218e04c93849ebcda72d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

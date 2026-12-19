@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029506",
+  "title": "Euro Demo 13",
+  "releases": [
+    {
+      "id": "RVR-0030170",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Euro Demo 13 (Europe)",
+          "serial": "SCED-00365",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 13 (France)",
+          "serial": "SCED-00776",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 13 (Germany)",
+          "serial": "SCED-00678",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

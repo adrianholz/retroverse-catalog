@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011647",
+  "title": "Power Rangers - Dino Thunder",
+  "year": 2004,
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0011889",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Power Rangers - Dino Thunder (Europe) (Fr,De)",
+          "hash": "d867844ad81a900aba625a5075275247",
+          "serial": "BPOX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Rangers - Dino Thunder (USA, Europe)",
+          "hash": "343c3ceb2cf89c5334f325edc4c4cae3",
+          "serial": "BPOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

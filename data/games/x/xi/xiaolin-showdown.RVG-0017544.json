@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017544",
+  "title": "Xiaolin Showdown",
+  "releases": [
+    {
+      "id": "RVR-0017795",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Xiaolin Showdown (Europe) (En,Fr,De,Es,It)",
+          "serial": "AXLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xiaolin Showdown (USA)",
+          "serial": "AXLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

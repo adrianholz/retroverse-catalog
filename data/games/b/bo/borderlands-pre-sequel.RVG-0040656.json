@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040656",
+  "title": "Borderlands - The Pre-Sequel!",
+  "releases": [
+    {
+      "id": "RVR-0041320",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Borderlands - The Pre-Sequel! (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-02058",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Borderlands - The Pre-Sequel! (Japan)",
+          "serial": "BLJS-10281",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Borderlands - The Pre-Sequel! (USA, Asia) (En,Fr,De,Es,It)",
+          "serial": "BLAS-50750, BLKS-20491, BLUS-31445",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

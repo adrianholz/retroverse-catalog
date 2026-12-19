@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0001040",
+  "title": "Monopoly",
+  "year": 1991,
+  "developer": "Parker Brothers",
+  "releases": [
+    {
+      "id": "RVR-0001040",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Monopoly (France)",
+          "hash": "9a79a48acae5009c10400cb9289c25f4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monopoly (Germany)",
+          "hash": "01d59ecff423ca38adeee7ad8370fddc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monopoly (Japan)",
+          "hash": "c604b7902a49c8f757eafbc8d94bee53",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monopoly (USA)",
+          "hash": "fe0d9e38b3439d1e2fcf0ac2399a5347",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

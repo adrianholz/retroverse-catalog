@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0042288",
+  "title": "Starhawk",
+  "releases": [
+    {
+      "id": "RVR-0042952",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Starhawk (Asia)",
+          "serial": "BCAS-20171",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Starhawk (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-00907",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Starhawk (Japan)",
+          "serial": "BCJS-30076",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Starhawk (UK)",
+          "serial": "BCES-01234",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Starhawk (USA) (En,Fr,Es,Pt)",
+          "serial": "BCUS-98181",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005793",
+  "title": "X-Men - Mutant Apocalypse",
+  "year": 1994,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0005837",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "X-Men - Mutant Apocalypse (Europe)",
+          "hash": "20ef356938af10ead37a3ab5105a7a67",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Men - Mutant Apocalypse (Japan)",
+          "hash": "630be0968ab1c7da7ec78725873ea20e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Men - Mutant Apocalypse (USA)",
+          "hash": "0c8d8fd7e695499b86d39cc75e166671",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

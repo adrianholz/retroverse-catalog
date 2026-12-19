@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010770",
+  "title": "Extreme Skate Adventure",
+  "year": 2003,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0011003",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Extreme Skate Adventure (Europe) (Fr,De)",
+          "hash": "f2b1c6f30bd79859dc75ac2c8abee538",
+          "serial": "BESX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Extreme Skate Adventure (USA) (Rev 1)",
+          "hash": "4e4a6a088e9506b3535acde4a9f9e17d",
+          "serial": "BESE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Extreme Skate Adventure (USA, Europe)",
+          "hash": "08d2fe71572e3537f2e7d7c08dab5707",
+          "serial": "BESE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

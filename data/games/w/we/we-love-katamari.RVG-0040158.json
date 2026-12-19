@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040158",
+  "title": "We Love Katamari",
+  "releases": [
+    {
+      "id": "RVR-0040822",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "We Love Katamari (Europe) (En,Fr,Es,It)",
+          "serial": "SLES-53828",
+          "source": "libretro-database"
+        },
+        {
+          "name": "We Love Katamari (USA)",
+          "serial": "SLUS-21230",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

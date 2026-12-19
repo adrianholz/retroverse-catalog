@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019235",
+  "title": "Def Jam - Fight for NY",
+  "releases": [
+    {
+      "id": "RVR-0019486",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Def Jam - Fight for NY (Europe) (En,Fr)",
+          "serial": "DL-DOL-GNWP-EUR, DL-DOL-GNWP-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Def Jam - Fight for NY (USA)",
+          "serial": "DL-DOL-GNWE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

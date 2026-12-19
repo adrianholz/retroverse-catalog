@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0024511",
+  "title": "Beggar Prince",
+  "developer": "Computer & Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0025158",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Beggar Prince (USA, Europe) (Rev 1) (Super Fighter Team) (Unl)",
+          "hash": "52ff6253cd6087fd3ecd23843d051672",
+          "serial": "SF-001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beggar Prince (USA, Europe) (Super Fighter Team) (Unl)",
+          "hash": "b5616628e9ff5d6861201388d018b8bc",
+          "serial": "SF-001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

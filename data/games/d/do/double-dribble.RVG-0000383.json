@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0000383",
+  "title": "Double Dribble",
+  "year": 1987,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0000383",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Double Dribble (Europe)",
+          "hash": "42194065e8db34701385930381bd7757",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Double Dribble (USA)",
+          "hash": "9da22a825a0a02f50e1e15d52230480d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Double Dribble (USA) (Rev 1)",
+          "hash": "a18ad877abc0882d1bb72233b6fa5e99",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

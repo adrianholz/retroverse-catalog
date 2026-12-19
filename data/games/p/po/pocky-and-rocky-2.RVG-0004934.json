@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004934",
+  "title": "Pocky & Rocky 2",
+  "year": 1994,
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0004967",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Pocky & Rocky 2 (Europe)",
+          "hash": "05d1da17d64cc727e5efaa4ecc72b4b3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocky & Rocky 2 (USA)",
+          "hash": "3cfa988d8b0bab8c04af70f24fb7ee90",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

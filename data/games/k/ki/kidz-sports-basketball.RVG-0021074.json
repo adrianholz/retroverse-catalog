@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021074",
+  "title": "Kidz Sports Basketball",
+  "releases": [
+    {
+      "id": "RVR-0021325",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Kidz Sports Basketball (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RKSX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kidz Sports Basketball (UK)",
+          "serial": "RVL-RKSP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kidz Sports Basketball (USA)",
+          "serial": "RVL-RKSE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

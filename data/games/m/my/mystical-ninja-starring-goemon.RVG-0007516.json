@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007516",
+  "title": "Mystical Ninja Starring Goemon",
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0007653",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Mystical Ninja Starring Goemon (Europe) (SGB Enhanced)",
+          "hash": "85ac741a34b971dfc107c15c8a902f07",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mystical Ninja Starring Goemon (USA) (SGB Enhanced)",
+          "hash": "feaa1bbb7e532872cf1d37d80af6fdb4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

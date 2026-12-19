@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041497",
+  "title": "Marvel - Ultimate Alliance",
+  "releases": [
+    {
+      "id": "RVR-0042161",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Marvel - Ultimate Alliance (Europe) (En,It)",
+          "serial": "BLES-00013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel - Ultimate Alliance (Japan)",
+          "serial": "BLJM-60026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel - Ultimate Alliance (USA)",
+          "serial": "BLUS-30010",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

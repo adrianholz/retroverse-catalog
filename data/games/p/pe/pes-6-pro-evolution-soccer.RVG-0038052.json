@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0038052",
+  "title": "PES 6 - Pro Evolution Soccer",
+  "releases": [
+    {
+      "id": "RVR-0038716",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "PES 6 - Pro Evolution Soccer (Europe) (It,Pl) (v1.01)",
+          "serial": "SLES-54204",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 6 - Pro Evolution Soccer (Europe) (It,Pl) (v2.00)",
+          "serial": "SLES-54204/P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 6 - Pro Evolution Soccer (Europe, Australia)",
+          "serial": "SLES-54203",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 6 - Pro Evolution Soccer (France)",
+          "serial": "SLES-54360",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 6 - Pro Evolution Soccer (Germany)",
+          "serial": "SLES-54361",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 6 - Pro Evolution Soccer (Spain)",
+          "serial": "SLES-54362",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

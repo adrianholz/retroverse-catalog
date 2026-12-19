@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0046341",
+  "title": "BioShock 2",
+  "releases": [
+    {
+      "id": "RVR-0047005",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "BioShock 2 (Europe) (En,De,It)",
+          "serial": "TT-2145",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BioShock 2 (Japan) (En,Ja)",
+          "serial": "TT-2151",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BioShock 2 (Korea) (En,Ko)",
+          "serial": "TT-2149",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BioShock 2 (USA, Europe) (En,Fr,Es)",
+          "serial": "TT-2145",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

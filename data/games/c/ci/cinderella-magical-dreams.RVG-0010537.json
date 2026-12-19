@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010537",
+  "title": "Cinderella - Magical Dreams",
+  "year": 2005,
+  "developer": "DC Studios",
+  "releases": [
+    {
+      "id": "RVR-0010766",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Cinderella - Magical Dreams (Europe) (En,Fr,De,Es,It)",
+          "hash": "c0d02d8dd1f27fb8ecab1e41abec3c97",
+          "serial": "BCDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cinderella - Magical Dreams (USA) (En,Fr,De,Es,It)",
+          "hash": "e0dceb3ee3be70e72b425fdf455c7237",
+          "serial": "BCDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

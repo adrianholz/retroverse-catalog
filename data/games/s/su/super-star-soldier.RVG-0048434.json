@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0048434",
+  "title": "Super Star Soldier",
+  "year": 1990,
+  "developer": "Inter State",
+  "releases": [
+    {
+      "id": "RVR-0049123",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Super Star Soldier (Japan)",
+          "hash": "aa00c9f1db182f315338e24a892a84a8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Star Soldier (Japan) (Wii U Virtual Console)",
+          "hash": "4c18d110a33de93b32de54329031a8d7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Star Soldier (USA)",
+          "hash": "bc7d4b0852d04fe49f6e3705b899c5e5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Star Soldier (USA, Europe) (Wii U Virtual Console)",
+          "hash": "26c0d7cb2274cca65e25d4624988bb5b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

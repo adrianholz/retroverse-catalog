@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026169",
+  "title": "Krazy Ivan",
+  "releases": [
+    {
+      "id": "RVR-0026833",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Krazy Ivan (Europe)",
+          "serial": "T-11305H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Krazy Ivan (Germany)",
+          "serial": "T-11305H-18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Krazy Ivan (Japan)",
+          "serial": "T-18605G",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0029139",
+  "title": "Disney's 102 Dalmatians - Puppies to the Rescue",
+  "releases": [
+    {
+      "id": "RVR-0029803",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Disney's 102 Dalmatians - Puppies to the Rescue (Europe)",
+          "serial": "SLES-03189",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's 102 Dalmatians - Puppies to the Rescue (Europe) (Fr,De,Es,It,Nl)",
+          "serial": "SLES-03191",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's 102 Dalmatians - Puppies to the Rescue (Europe) (Rev 1)",
+          "serial": "SLES-03189",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's 102 Dalmatians - Puppies to the Rescue (USA)",
+          "serial": "SLUS-01152",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027639",
+  "title": "Sega GT",
+  "releases": [
+    {
+      "id": "RVR-0028303",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Sega GT (Europe) (En,Fr,De,Es)",
+          "serial": "950-0103-50, MK-51053-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega GT (USA)",
+          "serial": "MK-51053",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

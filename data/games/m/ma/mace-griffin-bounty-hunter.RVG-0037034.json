@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037034",
+  "title": "Mace Griffin - Bounty Hunter",
+  "releases": [
+    {
+      "id": "RVR-0037698",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Mace Griffin - Bounty Hunter (Europe) (En,Fr,Es,It)",
+          "serial": "SLES-51653",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mace Griffin - Bounty Hunter (Germany)",
+          "serial": "SLES-51654",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mace Griffin - Bounty Hunter (USA)",
+          "serial": "SLUS-20505",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

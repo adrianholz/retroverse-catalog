@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019885",
+  "title": "Second Sight",
+  "releases": [
+    {
+      "id": "RVR-0020136",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Second Sight (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GISP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Second Sight (USA)",
+          "serial": "DL-DOL-GISE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

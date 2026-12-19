@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0019452",
+  "title": "GoldenEye - Rogue Agent",
+  "releases": [
+    {
+      "id": "RVR-0019703",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "GoldenEye - Rogue Agent (Europe) (En,It,Nl,Sv) (Disc 1)",
+          "serial": "DL-DOL-GOYP-0-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GoldenEye - Rogue Agent (Europe) (En,It,Nl,Sv) (Disc 2)",
+          "serial": "DL-DOL-GOYP-1-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GoldenEye - Rogue Agent (Germany) (Disc 1)",
+          "serial": "DL-DOL-GOYD-0-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GoldenEye - Rogue Agent (Germany) (Disc 2)",
+          "serial": "DL-DOL-GOYD-1-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GoldenEye - Rogue Agent (USA) (Disc 1)",
+          "serial": "DL-DOL-GOYE-0-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GoldenEye - Rogue Agent (USA) (Disc 2)",
+          "serial": "DL-DOL-GOYE-1-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0049293",
+  "title": "Ikari Warriors",
+  "developer": "SNK",
+  "releases": [
+    {
+      "id": "RVR-0049994",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Ikari Warriors (USA)",
+          "hash": "9a21fba9ee9794e0fadd7c7eb6be4e12",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050556",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Ikari Warriors (Europe)",
+          "hash": "8c2c2a1ea6e9a928a44c3151ba5c1ce3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ikari Warriors (USA)",
+          "hash": "c3672482ca93f70eafd9134b936c3feb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

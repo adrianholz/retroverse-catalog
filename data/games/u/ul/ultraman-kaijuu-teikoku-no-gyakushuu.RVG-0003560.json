@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003560",
+  "title": "Ultraman - Kaijuu Teikoku no Gyakushuu",
+  "year": 1987,
+  "developer": "Bandai",
+  "releases": [
+    {
+      "id": "RVR-0003571",
+      "system": "fds",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Ultraman - Kaijuu Teikoku no Gyakushuu (Japan)",
+          "hash": "d4e6e916e559aec3b6c14d51c4d96850",
+          "serial": "ULM",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultraman - Kaijuu Teikoku no Gyakushuu (Japan) (Disk Writer)",
+          "hash": "bbd0ba54490bdbddf97ad6042f6205d2",
+          "serial": "UL1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029907",
+  "title": "Galaxian^3",
+  "releases": [
+    {
+      "id": "RVR-0030571",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Galaxian^3 (Europe)",
+          "serial": "SCES-00269",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Galaxian^3 (Japan)",
+          "serial": "SLPS-00270",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0040841",
+  "title": "Diablo III",
+  "releases": [
+    {
+      "id": "RVR-0041505",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Diablo III (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01921",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Diablo III (Japan) (En,Ja)",
+          "serial": "BLJM-61136",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Diablo III (Latin America) (Es,Pt)",
+          "serial": "BLUS-31221",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Diablo III (Poland, Russia) (Pl,Ru)",
+          "serial": "BLES-01922",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Diablo III (USA) (En,Fr,Es)",
+          "serial": "BLUS-31188",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

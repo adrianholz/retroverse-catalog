@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0034009",
+  "title": "XI",
+  "releases": [
+    {
+      "id": "RVR-0034673",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "XI [sai] (Asia)",
+          "serial": "SCPS-45268",
+          "source": "libretro-database"
+        },
+        {
+          "name": "XI [sai] (Japan) (Demo 2)",
+          "serial": "PAPX-90037",
+          "source": "libretro-database"
+        },
+        {
+          "name": "XI [sai] (Japan) (En,Ja)",
+          "serial": "SCPS-10051, SCPS-91166, SCPS-91303",
+          "source": "libretro-database"
+        },
+        {
+          "name": "XI [sai] (Japan) (En,Ja) (Demo 1)",
+          "serial": "PAPX-90032, PAPX-90039, PAPX-90069",
+          "source": "libretro-database"
+        },
+        {
+          "name": "XI [sai] Jumbo (Japan)",
+          "serial": "SCPS-10123, SCPS-91231",
+          "source": "libretro-database"
+        },
+        {
+          "name": "XI [sai] Super Play Collection - XI wa Futatabi Nagerareta - Special CD-ROM (Japan)",
+          "serial": "SLPM-80350",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

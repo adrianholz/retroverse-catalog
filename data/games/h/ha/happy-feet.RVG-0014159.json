@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0014159",
+  "title": "Happy Feet",
+  "releases": [
+    {
+      "id": "RVR-0014409",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Happy Feet (Europe) (En,Fr,De,Es,It)",
+          "serial": "AHFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Happy Feet (USA) (En,Fr)",
+          "serial": "AHFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

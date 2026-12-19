@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046565",
+  "title": "Def Jam - Icon",
+  "releases": [
+    {
+      "id": "RVR-0047229",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Def Jam - Icon (Europe) (En,Fr)",
+          "serial": "EA-2030",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Def Jam - Icon (Korea)",
+          "serial": "EA-2030",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Def Jam - Icon (USA)",
+          "serial": "EA-2030",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

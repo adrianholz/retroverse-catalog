@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0040837",
+  "title": "Deus Ex - Human Revolution",
+  "releases": [
+    {
+      "id": "RVR-0041501",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Deus Ex - Human Revolution (Asia)",
+          "serial": "BLAS-50367, BLKS-20299",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Deus Ex - Human Revolution (Europe) (Fr,De,Es,It)",
+          "serial": "BLES-01151",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Deus Ex - Human Revolution (Europe) (Pl,Ru)",
+          "serial": "BLES-01152",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Deus Ex - Human Revolution (Europe, Australia)",
+          "serial": "BLES-01150",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Deus Ex - Human Revolution (USA) (En,Fr,Es)",
+          "serial": "BLUS-30476",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

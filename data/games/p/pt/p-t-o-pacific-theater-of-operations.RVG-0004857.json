@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0004857",
+  "title": "P.T.O. - Pacific Theater of Operations",
+  "year": 1993,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0004888",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "P.T.O. - Pacific Theater of Operations (USA)",
+          "hash": "31c4a72fcf0d62bbf104f466308024eb",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024605",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "P.T.O. - Pacific Theater of Operations (USA)",
+          "hash": "885b907e33244c9b7c72f00e47291812",
+          "serial": "T-76056-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

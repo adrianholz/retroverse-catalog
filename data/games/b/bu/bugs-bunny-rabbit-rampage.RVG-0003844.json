@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0003844",
+  "title": "Bugs Bunny - Rabbit Rampage",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0003862",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Bugs Bunny - Rabbit Rampage (Europe)",
+          "hash": "6958fcf24a2c287889c617614ab51fa3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bugs Bunny - Rabbit Rampage (USA)",
+          "hash": "8c78204ddbc95caba8aa7ad0e81eb654",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

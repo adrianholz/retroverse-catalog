@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0012974",
+  "title": "Big Brain Academy",
+  "releases": [
+    {
+      "id": "RVR-0013224",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Big Brain Academy (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "AYAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Big Brain Academy (Europe) (En,Fr,De,Es,It,Nl) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Big Brain Academy (USA) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAFE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Big Brain Academy (USA, Australia)",
+          "serial": "AYAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

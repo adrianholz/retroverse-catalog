@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049356",
+  "title": "Midnight Magic",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050059",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Midnight Magic (Europe)",
+          "hash": "da732c57697ad7d7af414998fa527e75",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midnight Magic (USA)",
+          "hash": "f1554569321dc933c87981cf5c239c43",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

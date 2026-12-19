@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039829",
+  "title": "Tiger Woods PGA Tour 07",
+  "releases": [
+    {
+      "id": "RVR-0040493",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 07 (Europe, Australia)",
+          "serial": "SLES-54253",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 07 (Japan)",
+          "serial": "SLPM-66674",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 07 (USA)",
+          "serial": "SLUS-21483",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

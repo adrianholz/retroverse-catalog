@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028370",
+  "title": "Bio Hazard",
+  "releases": [
+    {
+      "id": "RVR-0029034",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Bio Hazard (Japan)",
+          "serial": "SLPS-00222",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bio Hazard (Japan) (Rev 1)",
+          "serial": "SLPM-86770, SLPS-00222",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

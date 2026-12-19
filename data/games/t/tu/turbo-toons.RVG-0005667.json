@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0005667",
+  "title": "Turbo Toons",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0005709",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Turbo Toons (Europe)",
+          "hash": "3dfd2c576e5ad135a58d12e8197f1254",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turbo Toons (USA) (Proto)",
+          "hash": "22399656483ec9a37281d93ec538ff70",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

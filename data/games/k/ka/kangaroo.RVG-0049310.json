@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0049310",
+  "title": "Kangaroo",
+  "developer": "Sunsoft",
+  "releases": [
+    {
+      "id": "RVR-0050011",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Kangaroo (USA)",
+          "hash": "4326edb70ff20d0ee5ba58fa5cb09d60",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050467",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Kangaroo (USA)",
+          "hash": "796d2c22f8205fb0ce8f1ee67c8eb2ca",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

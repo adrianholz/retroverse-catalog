@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019849",
+  "title": "Resident Evil - Code - Veronica X",
+  "releases": [
+    {
+      "id": "RVR-0020100",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Resident Evil - Code - Veronica X (Europe) (En,Fr,De,Es,It) (Disc 1)",
+          "serial": "DL-DOL-GCDP-0-EUR, DL-DOL-GCDP-0-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil - Code - Veronica X (Europe) (En,Fr,De,Es,It) (Disc 2)",
+          "serial": "DL-DOL-GCDP-1-EUR, DL-DOL-GCDP-1-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil - Code - Veronica X (USA) (Disc 1)",
+          "serial": "DL-DOL-GCDE-0-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil - Code - Veronica X (USA) (Disc 2)",
+          "serial": "DL-DOL-GCDE-1-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

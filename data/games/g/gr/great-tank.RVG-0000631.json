@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000631",
+  "title": "Great Tank",
+  "year": 1988,
+  "developer": "SNK",
+  "releases": [
+    {
+      "id": "RVR-0000631",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Great Tank (Japan)",
+          "hash": "48ba7ccc5e525d19ccbe698a45a2c772",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Great Tank (Japan) (SNK 40th Anniversary Collection)",
+          "hash": "8b67df70da6c5c87441458231160a166",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

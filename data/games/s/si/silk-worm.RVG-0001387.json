@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001387",
+  "title": "Silk Worm",
+  "year": 1990,
+  "developer": "Tecmo",
+  "releases": [
+    {
+      "id": "RVR-0001387",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Silk Worm (USA)",
+          "hash": "312a1582d43f307cb952513c3093c278",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silk Worm (USA) (Sample)",
+          "hash": "6fb4a71a80a433df73ca52ff4c3e85a1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

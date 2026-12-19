@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0026920",
+  "title": "World Cup Golf - Professional Edition",
+  "releases": [
+    {
+      "id": "RVR-0027584",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "World Cup Golf - Professional Edition (Europe) (3S)",
+          "serial": "T-7903H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Cup Golf - Professional Edition (France)",
+          "serial": "T-7903H-09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Cup Golf - Professional Edition (Germany) (Rev A)",
+          "serial": "T-7903H-18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Cup Golf - Professional Edition (USA) (Rev 2)",
+          "serial": "T-7903H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

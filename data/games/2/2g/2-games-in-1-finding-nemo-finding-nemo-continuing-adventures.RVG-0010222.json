@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010222",
+  "title": "2 Games in 1 - Finding Nemo + Finding Nemo - The Continuing Adventures",
+  "year": 2005,
+  "developer": "Vicarious Visions / Altron",
+  "releases": [
+    {
+      "id": "RVR-0010444",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "2 Games in 1 - Finding Nemo + Finding Nemo - The Continuing Adventures (Europe) (En+En,Es,It,Sv,Da)",
+          "hash": "ee2d0ffd5ed6588537e7590540d5cf21",
+          "serial": "BFWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "2 Games in 1 - Finding Nemo + Finding Nemo - The Continuing Adventures (Europe) (Es,It+En,Es,It,Sv,Da)",
+          "hash": "2cede728164ea50342d41a554ef36a02",
+          "serial": "BFWZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "2 Games in 1 - Finding Nemo + Finding Nemo - The Continuing Adventures (Europe) (Fr,Nl+Fr,De,Nl)",
+          "hash": "a217dda835c51021e8b2e68b773e1170",
+          "serial": "BFWX",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034270",
+  "title": "Amplitude",
+  "releases": [
+    {
+      "id": "RVR-0034934",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Amplitude (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-51706",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Amplitude (USA)",
+          "serial": "SCUS-97258",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

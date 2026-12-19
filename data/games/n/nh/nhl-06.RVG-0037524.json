@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0037524",
+  "title": "NHL 06",
+  "releases": [
+    {
+      "id": "RVR-0038188",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "NHL 06 (Europe)",
+          "serial": "SLES-53463",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 06 (Europe) (En,Fr,De,Sv,Fi,Cs)",
+          "serial": "SLES-53433",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 06 (Japan)",
+          "serial": "SLPM-66510",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 06 (USA) (En,Fr)",
+          "serial": "SLUS-21241",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

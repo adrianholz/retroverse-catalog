@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025667",
+  "title": "Batman Forever - The Arcade Game",
+  "releases": [
+    {
+      "id": "RVR-0026331",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Batman Forever - The Arcade Game (Europe)",
+          "serial": "T-8140H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman Forever - The Arcade Game (Japan)",
+          "serial": "T-8118G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman Forever - The Arcade Game (USA)",
+          "serial": "T-8140H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027759",
+  "title": "Time Stalkers",
+  "releases": [
+    {
+      "id": "RVR-0028423",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Time Stalkers (Europe) (En,Fr,De,Es)",
+          "serial": "MK-51011-53, MK-51011-56",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Stalkers (USA)",
+          "serial": "51011",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

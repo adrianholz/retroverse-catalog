@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045163",
+  "title": "FIFA Street 2",
+  "releases": [
+    {
+      "id": "RVR-0045827",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "FIFA Street 2 (Europe)",
+          "serial": "EA-133",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Street 2 (Europe) (En,Fr,De,Nl)",
+          "serial": "EA-133",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Street 2 (USA) (En,Es)",
+          "serial": "EA-133",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

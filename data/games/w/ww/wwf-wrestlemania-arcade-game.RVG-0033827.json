@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033827",
+  "title": "WWF WrestleMania - The Arcade Game",
+  "releases": [
+    {
+      "id": "RVR-0034491",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "WWF WrestleMania - The Arcade Game (Europe)",
+          "serial": "SLES-00103",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF WrestleMania - The Arcade Game (Japan)",
+          "serial": "SLPS-00223",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF WrestleMania - The Arcade Game (USA)",
+          "serial": "SLUS-00013",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

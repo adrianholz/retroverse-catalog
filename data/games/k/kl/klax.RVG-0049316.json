@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0049316",
+  "title": "Klax",
+  "year": 1990,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050017",
+      "system": "atari2600",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Klax (Europe)",
+          "hash": "464c8a1f0d0246e29555ce8f8e94a13a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Klax (USA)",
+          "hash": "2c29182edf0965a7f56fe0897d2f84ba",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050709",
+      "system": "lynx",
+      "versions": [
+        {
+          "name": "Klax (World)",
+          "hash": "f96a0ddcc72c971226e8fdfd95607c88",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

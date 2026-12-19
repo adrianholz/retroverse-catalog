@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030816",
+  "title": "Legaia Densetsu",
+  "releases": [
+    {
+      "id": "RVR-0031480",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Legaia Densetsu (Japan)",
+          "serial": "SCPS-10059",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legaia Densetsu (Japan) (Demo 1)",
+          "serial": "PCPX-96130",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legaia Densetsu (Japan) (Demo 2)",
+          "serial": "PAPX-90055",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001552",
+  "title": "Tecmo World Cup Soccer",
+  "year": 1990,
+  "developer": "Tecmo",
+  "releases": [
+    {
+      "id": "RVR-0001552",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Tecmo World Cup Soccer (Europe)",
+          "hash": "568ed82675497575b4d181711ae5e59a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tecmo World Cup Soccer (Japan)",
+          "hash": "c2f5a4e17dcdf23678214f7cee826c6d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

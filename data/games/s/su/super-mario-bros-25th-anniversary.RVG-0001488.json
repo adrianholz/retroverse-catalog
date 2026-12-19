@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0001488",
+  "title": "Super Mario Bros. - 25th Anniversary",
+  "year": 1985,
+  "releases": [
+    {
+      "id": "RVR-0001488",
+      "system": "nes",
+      "year": 1985,
+      "versions": [
+        {
+          "name": "Super Mario Bros. - 25th Anniversary (Australia) (Virtual Console)",
+          "hash": "e84b0860bd333b2f0c5286936b9fb796",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. - 25th Anniversary (Japan) (En) (Virtual Console)",
+          "hash": "0e2be2324567ecbc373d9ef562dac8b9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

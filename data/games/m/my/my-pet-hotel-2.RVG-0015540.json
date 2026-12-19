@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015540",
+  "title": "My Pet Hotel 2",
+  "releases": [
+    {
+      "id": "RVR-0015790",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "My Pet Hotel 2 (Europe) (En,It)",
+          "serial": "AQ2X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "My Pet Hotel 2 (Europe) (En,Sv,No,Da)",
+          "serial": "AQ2W",
+          "source": "libretro-database"
+        },
+        {
+          "name": "My Pet Hotel 2 (Europe) (Fr,Es)",
+          "serial": "AQ2Y",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036312",
+  "title": "Hugo - Bukkazoom!",
+  "releases": [
+    {
+      "id": "RVR-0036976",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Hugo - Bukkazoom! (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl)",
+          "serial": "SLES-52102",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hugo - Bukkazoom! (Russia)",
+          "serial": "SLES-52314",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033465",
+  "title": "Time Crisis",
+  "releases": [
+    {
+      "id": "RVR-0034129",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Time Crisis (Europe) (En,Fr,De)",
+          "serial": "SCES-00657",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Crisis (Japan)",
+          "serial": "SLPS-00666, SLPS-91087",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Crisis (Japan) (Time Crisis + GunCon)",
+          "serial": "SLPS-00635",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Crisis (USA)",
+          "serial": "SLUS-00405",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

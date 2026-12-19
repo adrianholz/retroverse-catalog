@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0001604",
+  "title": "Tom & Jerry - The Ultimate Game of Cat and Mouse!",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0001604",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Tom & Jerry - The Ultimate Game of Cat and Mouse! (Europe)",
+          "hash": "198f0a0802cc9a557041bf272cd2e95d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom & Jerry - The Ultimate Game of Cat and Mouse! (USA)",
+          "hash": "716dd6985bc80a3c547cc84b2c8d75e4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

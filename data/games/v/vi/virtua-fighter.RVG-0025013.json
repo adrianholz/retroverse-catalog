@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025013",
+  "title": "Virtua Fighter",
+  "year": 1995,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0025674",
+      "system": "sega32x",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Virtua Fighter (Europe)",
+          "hash": "adcf6c6150d1bc3d073d3754b22ebc69",
+          "serial": "MK-84701-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter (Japan, USA) (En)",
+          "hash": "901e97c9f731fbdf1f1ead0fbf58249a",
+          "serial": "MK-84701-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

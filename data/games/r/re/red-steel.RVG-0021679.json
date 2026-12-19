@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021679",
+  "title": "Red Steel",
+  "releases": [
+    {
+      "id": "RVR-0021930",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Red Steel (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-REDP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Steel (Japan)",
+          "serial": "RVL-REDJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Steel (USA) (En,Fr,Es)",
+          "serial": "RVL-REDE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

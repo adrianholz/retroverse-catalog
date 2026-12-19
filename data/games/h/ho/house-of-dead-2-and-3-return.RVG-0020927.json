@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020927",
+  "title": "The House of the Dead 2 & 3 Return",
+  "releases": [
+    {
+      "id": "RVR-0021178",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "House of the Dead 2 & 3 Return, The (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "RVL-RHDP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "House of the Dead 2 & 3 Return, The (Japan)",
+          "serial": "RVL-RHDJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "House of the Dead 2 & 3 Return, The (USA) (En,Fr,Es)",
+          "serial": "RVL-RHDE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

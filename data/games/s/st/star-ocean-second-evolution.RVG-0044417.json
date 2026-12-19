@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044417",
+  "title": "Star Ocean - Second Evolution",
+  "releases": [
+    {
+      "id": "RVR-0045081",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Star Ocean - Second Evolution (Europe)",
+          "serial": "ULES-01187",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Ocean - Second Evolution (Japan)",
+          "serial": "ULJM-05325, ULJM-05591",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Ocean - Second Evolution (USA)",
+          "serial": "ULUS-10375",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

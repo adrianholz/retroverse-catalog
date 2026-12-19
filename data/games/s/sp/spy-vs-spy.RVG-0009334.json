@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0009334",
+  "title": "Spy vs Spy",
+  "year": 1999,
+  "developer": "Kemco",
+  "releases": [
+    {
+      "id": "RVR-0009554",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Spy vs Spy (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "hash": "fe002ee7d615bf7b728bf6031645b168",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spy vs Spy (Europe) (En,Fr,De,Es,It,Nl,Sv) (Rev 1) (Proto)",
+          "hash": "0185d5e6048a74e9b77a26e02cb56307",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spy vs Spy (Japan)",
+          "hash": "a5bfa8b98969ca67811ed2d7bfbf5535",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spy vs Spy (Japan) (Rev 1) (NP)",
+          "hash": "eec6986c0380b1071a2ca6d25a29b8d4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spy vs Spy (USA)",
+          "hash": "d5f373b287d29e882a1f1182542d5b68",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spy vs Spy (USA) (En,Fr,De,Es,It,Nl,Sv) (Rev 1) (Proto)",
+          "hash": "77487f5bee8d40db42e7cd8800047919",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

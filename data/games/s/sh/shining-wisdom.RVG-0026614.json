@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026614",
+  "title": "Shining Wisdom",
+  "releases": [
+    {
+      "id": "RVR-0027278",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Shining Wisdom (Europe)",
+          "serial": "MK81381-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shining Wisdom (Japan)",
+          "serial": "GS-9057",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shining Wisdom (Japan) (Rev A)",
+          "serial": "GS-9057",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

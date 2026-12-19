@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040826",
+  "title": "Def Jam - Icon",
+  "releases": [
+    {
+      "id": "RVR-0041490",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Def Jam - Icon (Europe) (En,Fr)",
+          "serial": "BLES-00042",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Def Jam - Icon (Japan) (En,Fr)",
+          "serial": "BLJM-60029",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Def Jam - Icon (Korea)",
+          "serial": "BLKS-20014",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Def Jam - Icon (USA)",
+          "serial": "BLUS-30024",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

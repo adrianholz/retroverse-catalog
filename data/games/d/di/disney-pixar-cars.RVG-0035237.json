@@ -1,0 +1,67 @@
+{
+  "id": "RVG-0035237",
+  "title": "Disney-Pixar Cars",
+  "releases": [
+    {
+      "id": "RVR-0035901",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Disney-Pixar Cars (Australia) (v1.00)",
+          "serial": "SLES-53624/ANZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars (Europe) (Nl,Pt)",
+          "serial": "SLES-54004/P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars (Europe, Australia) (v2.00)",
+          "serial": "SLES-53624, SLES-536243",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars (France)",
+          "serial": "SLES-54006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars (Germany)",
+          "serial": "SLES-54012/P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars (Italy)",
+          "serial": "SLES-54010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars (Japan)",
+          "serial": "SLPM-66462",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars (Korea)",
+          "serial": "SCKA-20068",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars (Scandinavia) (No,Da,Fi)",
+          "serial": "SLES-54015/P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars (Spain)",
+          "serial": "SLES-54007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars (USA)",
+          "serial": "SLUS-21151, SLUS-21151GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

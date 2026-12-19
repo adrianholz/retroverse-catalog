@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019457",
+  "title": "Gun",
+  "releases": [
+    {
+      "id": "RVR-0019708",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Gun (Europe) (En,Fr,Es,It)",
+          "serial": "DL-DOL-GUMP-EUR, DL-DOL-GUMP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gun (Germany) (En,De)",
+          "serial": "DL-DOL-GUMD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gun (USA)",
+          "serial": "DL-DOL-GUME-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

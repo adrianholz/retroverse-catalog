@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000946",
+  "title": "Major League Baseball",
+  "year": 1988,
+  "developer": "Atlus",
+  "releases": [
+    {
+      "id": "RVR-0000946",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Major League Baseball (USA)",
+          "hash": "e8bf4a77e0c9ce1f8ab7d426f25514a5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Major League Baseball (USA) (Rev 1)",
+          "hash": "0640aecbbd601402ce4a2de44711e67d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

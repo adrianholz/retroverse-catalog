@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0022403",
+  "title": "Chuck Rock II - Son of Chuck",
+  "year": 1993,
+  "developer": "Core Design",
+  "releases": [
+    {
+      "id": "RVR-0022662",
+      "system": "mastersystem",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Chuck Rock II - Son of Chuck (Brazil) (En)",
+          "hash": "aa5248dbf08f5ee7944df679966b2d70",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chuck Rock II - Son of Chuck (Europe)",
+          "hash": "ad6c6ffe26d93298ae56bdea8eafc879",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023412",
+      "system": "gamegear",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Chuck Rock II - Son of Chuck (Europe, Brazil) (En)",
+          "hash": "8346ee6a9687fcaf3ca3714d55ce6e9f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chuck Rock II - Son of Chuck (USA)",
+          "hash": "bb6558532d5eda87c93d7fe8eb8ee24c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

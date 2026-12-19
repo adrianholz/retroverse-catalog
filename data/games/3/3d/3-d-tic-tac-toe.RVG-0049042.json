@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049042",
+  "title": "3-D Tic-Tac-Toe",
+  "year": 1980,
+  "developer": "Sears",
+  "releases": [
+    {
+      "id": "RVR-0049737",
+      "system": "atari2600",
+      "year": 1980,
+      "versions": [
+        {
+          "name": "3-D Tic-Tac-Toe (Europe)",
+          "hash": "e3600be9eb98146adafdc12d91323d0f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "3-D Tic-Tac-Toe (USA)",
+          "hash": "0db4f4150fecf77e4ce72ca4d04c052f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

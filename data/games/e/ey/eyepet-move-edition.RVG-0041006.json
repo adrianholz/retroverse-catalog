@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041006",
+  "title": "EyePet - Move Edition",
+  "releases": [
+    {
+      "id": "RVR-0041670",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "EyePet - Move Edition (Asia)",
+          "serial": "BCAS-20140",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EyePet - Move Edition (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-00864",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

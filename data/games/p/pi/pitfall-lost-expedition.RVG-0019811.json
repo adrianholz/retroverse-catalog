@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019811",
+  "title": "Pitfall - The Lost Expedition",
+  "releases": [
+    {
+      "id": "RVR-0020062",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Pitfall - The Lost Expedition (Europe)",
+          "serial": "DL-DOL-GPHP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pitfall - The Lost Expedition (France)",
+          "serial": "DL-DOL-GPHF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pitfall - The Lost Expedition (Germany)",
+          "serial": "DL-DOL-GPHD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pitfall - The Lost Expedition (USA)",
+          "serial": "DL-DOL-GPHE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

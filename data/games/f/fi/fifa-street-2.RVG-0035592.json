@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0035592",
+  "title": "FIFA Street 2",
+  "releases": [
+    {
+      "id": "RVR-0036256",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "FIFA Street 2 (Europe)",
+          "serial": "SLES-53796",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Street 2 (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-53797",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Street 2 (Japan)",
+          "serial": "SLPM-66443",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Street 2 (Korea) (En,Es)",
+          "serial": "SLKA-25374",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Street 2 (USA) (En,Es)",
+          "serial": "SLUS-21369",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002782",
+  "title": "Pegs",
+  "releases": [
+    {
+      "id": "RVR-0002782",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Pegs (World) (Robert L Bryant) (Aftermarket) (Unl)",
+          "hash": "67e52b9286239a26d5be77b773f13937",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pegs (World) (Sly Dog Studios) (Aftermarket) (Unl)",
+          "hash": "e1e08aafe5494b899a362afd7cf067b9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

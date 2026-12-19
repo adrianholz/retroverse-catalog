@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012282",
+  "title": "Apotris",
+  "releases": [
+    {
+      "id": "RVR-0012532",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Apotris (World) (v3.4.5) (Aftermarket) (Unl)",
+          "hash": "a245175357335daa1f2cdf4b9e50ed64",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Apotris (World) (v4.0.2) (Aftermarket) (Unl)",
+          "hash": "cbbb81a27188b76d68374ec7ef888329",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Apotris (World) (v4.1.0) (Aftermarket) (Unl)",
+          "hash": "04da9867ce85b92598695f664bb96c7c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

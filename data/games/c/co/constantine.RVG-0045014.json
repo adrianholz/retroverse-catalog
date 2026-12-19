@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045014",
+  "title": "Constantine",
+  "releases": [
+    {
+      "id": "RVR-0045678",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Constantine (Europe) (En,Fr,De,Es,It)",
+          "serial": "SC-015",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Constantine (Japan)",
+          "serial": "SC-015",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Constantine (USA)",
+          "serial": "SC-015",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

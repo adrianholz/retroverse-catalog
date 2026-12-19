@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011520",
+  "title": "Onimusha Tactics",
+  "year": 2003,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0011759",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Onimusha Tactics (Europe)",
+          "hash": "1e0b41fbb6f338dc44932625446df20c",
+          "serial": "A6OP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Onimusha Tactics (Japan)",
+          "hash": "4ec9300d15c45cf476705af1869c444e",
+          "serial": "A6OJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Onimusha Tactics (USA)",
+          "hash": "7c8e479f4c4e46f406b1da5e786358c0",
+          "serial": "A6OE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

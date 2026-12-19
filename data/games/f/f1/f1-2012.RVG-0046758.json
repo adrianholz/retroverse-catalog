@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046758",
+  "title": "F1 2012",
+  "releases": [
+    {
+      "id": "RVR-0047422",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "F1 2012 (Brazil) (En,Fr,Es,Pt)",
+          "serial": "CM-2119",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2012 (Russia) (Pl,Ru)",
+          "serial": "CM-2119",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2012 (USA, Europe) (En,Fr,De,Es,It)",
+          "serial": "CM-2119",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

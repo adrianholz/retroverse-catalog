@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0018581",
+  "title": "Nickelodeon Teenage Mutant Ninja Turtles",
+  "releases": [
+    {
+      "id": "RVR-0018832",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Nickelodeon Teenage Mutant Ninja Turtles (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "serial": "CTR-P-ANYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Teenage Mutant Ninja Turtles (USA) (En,Fr)",
+          "serial": "CTR-P-ANYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

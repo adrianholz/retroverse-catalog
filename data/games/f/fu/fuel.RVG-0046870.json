@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0046870",
+  "title": "Fuel",
+  "releases": [
+    {
+      "id": "RVR-0047534",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Fuel (Japan) (En,Ja)",
+          "serial": "CM-2061",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fuel (USA, Europe) (En,Fr,De,Es,It)",
+          "serial": "CM-2061",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

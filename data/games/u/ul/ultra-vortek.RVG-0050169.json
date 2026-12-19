@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0050169",
+  "title": "Ultra Vortek",
+  "year": 1995,
+  "developer": "Beyond Games",
+  "releases": [
+    {
+      "id": "RVR-0050959",
+      "system": "jaguar",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Ultra Vortek (World)",
+          "hash": "5f2115d0bdcae4f3aa8e832f23f4ebdd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultra Vortek (World)",
+          "hash": "f9a4fbd00e98543a265d96e338f880ee",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

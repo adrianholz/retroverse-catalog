@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0008715",
+  "title": "Gold and Glory - The Road to El Dorado",
+  "year": 2000,
+  "developer": "Planet Interactive",
+  "releases": [
+    {
+      "id": "RVR-0008920",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Gold and Glory - The Road to El Dorado (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "041b8a455b63beb718d70c8f89fac9d3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gold and Glory - The Road to El Dorado (USA)",
+          "hash": "7bf3b13931f2a50ebe071a18ea14f28b",
+          "serial": "BEDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

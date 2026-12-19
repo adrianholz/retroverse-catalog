@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039498",
+  "title": "Street Golfer",
+  "releases": [
+    {
+      "id": "RVR-0040162",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Street Golfer (Europe)",
+          "serial": "SLES-53847",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Golfer (Japan)",
+          "serial": "SLPM-62181",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Golfer (Japan) (Taikenban)",
+          "serial": "SLPM-60181",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

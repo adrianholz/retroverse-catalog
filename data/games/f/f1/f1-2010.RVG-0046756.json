@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046756",
+  "title": "F1 2010",
+  "releases": [
+    {
+      "id": "RVR-0047420",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "F1 2010 (Japan)",
+          "serial": "CM-2093",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2010 (Russia) (Pl,Ru)",
+          "serial": "CM-2093",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2010 (USA, Europe) (En,Fr,De,Es,It)",
+          "serial": "CM-2093",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

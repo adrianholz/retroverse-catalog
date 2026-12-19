@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0001489",
+  "title": "Super Mario Bros. 2",
+  "year": 1988,
+  "developer": "Nintendo R&D4",
+  "releases": [
+    {
+      "id": "RVR-0001489",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Super Mario Bros. 2 (Europe)",
+          "hash": "36342b74e49d5f3164b8bac1830f9ec1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. 2 (Europe) (Virtual Console)",
+          "hash": "757530e76b39d39917569a8a21b99bfa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. 2 (USA)",
+          "hash": "ccd25b4fa7acddef38d75212ae0e5432",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. 2 (USA) (Rev 1)",
+          "hash": "a64dcbaf95980145d2351850be735461",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. 2 (USA) (Rev 1) (Virtual Console)",
+          "hash": "d72e2e5b1410bbb7d6efdc94fd6bc195",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

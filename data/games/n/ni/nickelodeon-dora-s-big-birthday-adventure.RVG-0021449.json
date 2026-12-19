@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021449",
+  "title": "Nickelodeon Dora's Big Birthday Adventure",
+  "releases": [
+    {
+      "id": "RVR-0021700",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Nickelodeon Dora's Big Birthday Adventure (Europe) (En,Fr,Nl)",
+          "serial": "RVL-SDPP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Dora's Big Birthday Adventure (USA)",
+          "serial": "RVL-SDPE-USA-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Dora's Big Birthday Adventure (USA) (En,Fr) (Rev 1)",
+          "serial": "RVL-SDPE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

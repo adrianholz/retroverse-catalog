@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013316",
+  "title": "Cooking Mama 3",
+  "releases": [
+    {
+      "id": "RVR-0013566",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Cooking Mama 3 (Europe) (En,Fr,De,Es,It)",
+          "serial": "B3CP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cooking Mama 3 (Europe) (En,Sv,No,Da,Fi)",
+          "serial": "B3CX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cooking Mama 3 (Japan)",
+          "serial": "B3CJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

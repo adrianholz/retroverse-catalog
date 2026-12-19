@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021750",
+  "title": "Samba de Amigo",
+  "releases": [
+    {
+      "id": "RVR-0022001",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Samba de Amigo (Europe) (En,Fr,De,Nl)",
+          "serial": "RVL-R3BP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Samba de Amigo (Japan)",
+          "serial": "RVL-R3BJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Samba de Amigo (USA) (En,Fr,Es)",
+          "serial": "RVL-R3BE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

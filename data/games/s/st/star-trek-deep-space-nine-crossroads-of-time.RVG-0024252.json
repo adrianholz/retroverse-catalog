@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024252",
+  "title": "Star Trek - Deep Space Nine - Crossroads of Time",
+  "year": 1995,
+  "developer": "Novotrade",
+  "releases": [
+    {
+      "id": "RVR-0024853",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Star Trek - Deep Space Nine - Crossroads of Time (Europe)",
+          "hash": "994671ca4d4a2bde25042ed3eb7ffb0b",
+          "serial": "T-70436-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Trek - Deep Space Nine - Crossroads of Time (USA)",
+          "hash": "0eec35fa119138eb472f81b1f227283c",
+          "serial": "T-132016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

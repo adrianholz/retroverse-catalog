@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040748",
+  "title": "Command & Conquer - Red Alert 3 - Ultimate Edition",
+  "releases": [
+    {
+      "id": "RVR-0041412",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Command & Conquer - Red Alert 3 - Ultimate Edition (Europe) (Es,It)",
+          "serial": "BLES-00507",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Command & Conquer - Red Alert 3 - Ultimate Edition (Europe) (Fr,De)",
+          "serial": "BLES-00508",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Command & Conquer - Red Alert 3 - Ultimate Edition (Europe, Australia) (En,Ru)",
+          "serial": "BLES-00506",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Command & Conquer - Red Alert 3 - Ultimate Edition (USA, Asia) (En,Fr)",
+          "serial": "BLAS-50105, BLUS-30283, BLUS-30283F",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

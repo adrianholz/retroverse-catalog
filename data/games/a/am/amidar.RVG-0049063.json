@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049063",
+  "title": "Amidar",
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0049758",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Amidar (Europe)",
+          "hash": "056f5d886a4e7e6fdd83650554997d0d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Amidar (USA)",
+          "hash": "acb7750b4d0c4bd34969802a7deb2990",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

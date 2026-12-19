@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0012817",
+  "title": "Asphalt - Urban GT",
+  "year": 2004,
+  "developer": "Gameloft",
+  "releases": [
+    {
+      "id": "RVR-0013067",
+      "system": "nds",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Asphalt - Urban GT (Europe) (En,Fr,De,Es,It)",
+          "serial": "ASHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asphalt - Urban GT (Japan)",
+          "serial": "ASHJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asphalt - Urban GT (USA) (En,Fr,Es)",
+          "serial": "ASHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

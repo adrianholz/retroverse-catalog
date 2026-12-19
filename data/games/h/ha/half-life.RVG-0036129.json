@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0036129",
+  "title": "Half-Life",
+  "releases": [
+    {
+      "id": "RVR-0036793",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Half-Life (Europe, Australia)",
+          "serial": "SLES-50504",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Half-Life (France)",
+          "serial": "SLES-50507",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Half-Life (Germany)",
+          "serial": "SLES-50505",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Half-Life (Italy)",
+          "serial": "SLES-50508",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Half-Life (Spain)",
+          "serial": "SLES-50509",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Half-Life (USA)",
+          "serial": "SLUS-20066",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

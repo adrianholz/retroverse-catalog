@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044927",
+  "title": "Call of Duty 3",
+  "releases": [
+    {
+      "id": "RVR-0045591",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Call of Duty 3 (Europe) (Fr,It)",
+          "serial": "AV-093",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 3 (Germany)",
+          "serial": "AV-093",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 3 (USA, Europe)",
+          "serial": "AV-093",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0003907",
+  "title": "College Slam",
+  "year": 1996,
+  "developer": "Iguana Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0003929",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "College Slam (USA)",
+          "hash": "2d854d5e4cf1e6277c12a0def1ca49c3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024058",
+      "system": "megadrive",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "College Slam (USA)",
+          "hash": "5481f0cbab22ca071dad31dd3ca4f884",
+          "serial": "T-81576-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

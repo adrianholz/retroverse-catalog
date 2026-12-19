@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0020547",
+  "title": "Disney Epic Mickey 2 - The Power of Two",
+  "releases": [
+    {
+      "id": "RVR-0020798",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Disney Epic Mickey 2 - The Power of Two (Europe) (En,Fr,Es,Nl,Pt,Tr)",
+          "serial": "RVL-SERP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Epic Mickey 2 - The Power of Two (Europe) (Fr,De,It)",
+          "serial": "RVL-SERF-EUZ-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Epic Mickey 2 - The Power of Two (Korea)",
+          "serial": "RVL-SERK-KOR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Epic Mickey 2 - The Power of Two (Scandinavia) (Sv,No,Da)",
+          "serial": "RVL-SERV-SCN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Epic Mickey 2 - The Power of Two (USA) (En,Fr,Es,Pt)",
+          "serial": "RVL-SERE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

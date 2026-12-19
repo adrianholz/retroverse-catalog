@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010304",
+  "title": "Aero the Acro-Bat",
+  "year": 2002,
+  "developer": "Atomic Planet Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0010526",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Aero the Acro-Bat (Europe)",
+          "hash": "2548856ed56765e0f8267175bc1ac171",
+          "serial": "AAOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aero the Acro-Bat (USA)",
+          "hash": "266e48e50827e202a9e74255bf29a554",
+          "serial": "AAOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

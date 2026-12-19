@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037146",
+  "title": "Maken Shao",
+  "releases": [
+    {
+      "id": "RVR-0037810",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Maken Shao (Japan)",
+          "serial": "SLPM-65144, SLPS-25043",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Maken Shao (Japan) (Shokai Seisan Genteiban)",
+          "serial": "SLPS-25042",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Maken Shao (Japan) (Taikenban)",
+          "serial": "SLPM-61007",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

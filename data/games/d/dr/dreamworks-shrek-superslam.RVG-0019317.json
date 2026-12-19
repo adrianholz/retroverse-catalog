@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019317",
+  "title": "DreamWorks Shrek - SuperSlam",
+  "releases": [
+    {
+      "id": "RVR-0019568",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "DreamWorks Shrek - SuperSlam (Europe)",
+          "serial": "DL-DOL-G3YP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Shrek - SuperSlam (Europe) (De,Nl)",
+          "serial": "DL-DOL-G3YY-EUU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Shrek - SuperSlam (Europe) (En,Fr,Es,It)",
+          "serial": "DL-DOL-G3YX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Shrek - SuperSlam (USA)",
+          "serial": "DL-DOL-G2RE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

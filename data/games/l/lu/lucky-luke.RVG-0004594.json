@@ -1,0 +1,48 @@
+{
+  "id": "RVG-0004594",
+  "title": "Lucky Luke",
+  "year": 1997,
+  "developer": "Infogrames",
+  "releases": [
+    {
+      "id": "RVR-0004623",
+      "system": "snes",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Lucky Luke (Europe) (En,Fr,De,Es)",
+          "hash": "466940840196f36a855668fcf84fb94b",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007530",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Lucky Luke (Europe) (En,Fr,De,Es)",
+          "hash": "307889b908a3954b224493486e4c4294",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0009129",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Lucky Luke (Europe) (En,Fr,De,Es)",
+          "hash": "eb76fda958f100fb791111b928ffe46f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lucky Luke (USA) (En,Fr,De,Es)",
+          "hash": "7cf3670a8f345344e4789e41503d7da6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

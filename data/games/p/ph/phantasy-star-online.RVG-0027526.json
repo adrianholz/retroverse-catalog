@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027526",
+  "title": "Phantasy Star Online",
+  "releases": [
+    {
+      "id": "RVR-0028190",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Phantasy Star Online (Europe) (En,Ja,Fr,De,Es)",
+          "serial": "952-0126-50, MK-51100-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star Online (Japan) (En,Ja,Fr,De,Es)",
+          "serial": "HDR-0129",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star Online (Japan) (Tentou-you Demo Movie)",
+          "serial": "610-7990",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star Online (USA) (En,Ja,Fr,De,Es)",
+          "serial": "51100",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

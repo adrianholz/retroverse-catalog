@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0047337",
+  "title": "Need for Speed - The Run",
+  "releases": [
+    {
+      "id": "RVR-0048001",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Need for Speed - The Run (Europe) (En,Es,It)",
+          "serial": "EA-2378",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - The Run (Europe) (En,Fr,De,Nl)",
+          "serial": "EA-2378",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - The Run (Russia) (Pl,Ru)",
+          "serial": "EA-2378",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - The Run (USA) (En,Fr,Es)",
+          "serial": "EA-2378",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

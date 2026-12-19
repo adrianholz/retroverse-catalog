@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003961",
+  "title": "Dead Dance",
+  "year": 1993,
+  "developer": "Jaleco",
+  "releases": [
+    {
+      "id": "RVR-0003984",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Dead Dance (Japan)",
+          "hash": "5af5aabf004452af464bd5db35c337fa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Dance (Japan) (Rev 1) (Switch Online)",
+          "hash": "8e9c8faa59eabe12457432dc10eddbc4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

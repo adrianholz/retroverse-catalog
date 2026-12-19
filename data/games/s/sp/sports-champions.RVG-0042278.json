@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0042278",
+  "title": "Sports Champions",
+  "releases": [
+    {
+      "id": "RVR-0042942",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Sports Champions (Asia) (En,Zh,Ko)",
+          "serial": "BCAS-20125, BCKS-10144",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sports Champions (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-00795",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sports Champions (Japan) (En,Ja)",
+          "serial": "BCJB-95011, BCJS-30053",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sports Champions (UK)",
+          "serial": "BCES-01012",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sports Champions (USA) (En,Fr,Es,Pt) (FW3.40)",
+          "serial": "BCUS-98177",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sports Champions (USA) (En,Fr,Es,Pt) (FW3.50)",
+          "serial": "BCUS-98177",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

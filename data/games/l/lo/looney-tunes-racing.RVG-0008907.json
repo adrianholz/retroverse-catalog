@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008907",
+  "title": "Looney Tunes Racing",
+  "year": 2000,
+  "developer": "Xantera",
+  "releases": [
+    {
+      "id": "RVR-0009119",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Looney Tunes Racing (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "8b8064a09b8fc56182ab423ebad9381b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Looney Tunes Racing (USA) (En,Fr,De,Es,It,Nl)",
+          "hash": "35119708963ee94ae7b634d364c07d50",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

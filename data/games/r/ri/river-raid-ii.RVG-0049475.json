@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049475",
+  "title": "River Raid II",
+  "year": 1988,
+  "developer": "Imagineer",
+  "releases": [
+    {
+      "id": "RVR-0050181",
+      "system": "atari2600",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "River Raid II (Europe)",
+          "hash": "65ba1a4c643d1ab44481bdddeb403827",
+          "source": "libretro-database"
+        },
+        {
+          "name": "River Raid II (USA)",
+          "hash": "ab56f1b2542a05bebc4fbccfc4803a38",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

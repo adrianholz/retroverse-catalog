@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026310",
+  "title": "NBA Jam - Tournament Edition",
+  "releases": [
+    {
+      "id": "RVR-0026974",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "NBA Jam - Tournament Edition (Europe)",
+          "serial": "T-8102H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Jam - Tournament Edition (Japan) (4S)",
+          "serial": "T-8102G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Jam - Tournament Edition (USA) (3S)",
+          "serial": "T-8102H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

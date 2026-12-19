@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045078",
+  "title": "Dino Crisis 3",
+  "releases": [
+    {
+      "id": "RVR-0045742",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Dino Crisis 3 (Europe) (En,Fr,De,Es,It)",
+          "serial": "CC-003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dino Crisis 3 (Japan)",
+          "serial": "CC-003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dino Crisis 3 (USA, Asia)",
+          "serial": "CC-003",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

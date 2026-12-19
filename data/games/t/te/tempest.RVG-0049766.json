@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0049766",
+  "title": "Tempest",
+  "year": 1983,
+  "releases": [
+    {
+      "id": "RVR-0050514",
+      "system": "atari5200",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Tempest (USA) (AtariAge)",
+          "hash": "a31a6e41640ce83944736ce668456631",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tempest (USA) (Proto) (1983-12-29)",
+          "hash": "496b6a002bc7d749c02014f7ec6c303c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tempest (USA) (Proto) (1984-03-15)",
+          "hash": "1e6925a49384e05af23732f6caee8dd3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

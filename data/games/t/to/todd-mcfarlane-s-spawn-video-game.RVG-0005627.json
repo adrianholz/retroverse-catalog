@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005627",
+  "title": "Todd McFarlane's Spawn - The Video Game",
+  "year": 1995,
+  "developer": "Ukiyotei",
+  "releases": [
+    {
+      "id": "RVR-0005669",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Todd McFarlane's Spawn - The Video Game (Europe)",
+          "hash": "f22f267b9de289701b1753e9bb5c9279",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Todd McFarlane's Spawn - The Video Game (USA)",
+          "hash": "fa499b552c4c9cccd089802147b5dcd5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

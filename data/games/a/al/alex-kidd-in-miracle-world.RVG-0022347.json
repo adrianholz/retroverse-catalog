@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0022347",
+  "title": "Alex Kidd in Miracle World",
+  "year": 1986,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022602",
+      "system": "mastersystem",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Alex Kidd in Miracle World (USA, Europe)",
+          "hash": "3d9a8d5c2d6d3f8ff63a8f7c77ffa983",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1)",
+          "hash": "f43e74ffec58ddf62f0b8667d31f22c0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alex Kidd in Miracle World (World) (En) (Sega Ages)",
+          "hash": "89da0a1c14b660741680104024aa5942",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alex Kidd in Miracle World (World) (Ja) (Sega Ages)",
+          "hash": "bd8016f2dccd89de716918da79359ff6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

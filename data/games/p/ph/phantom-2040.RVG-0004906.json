@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0004906",
+  "title": "Phantom 2040",
+  "year": 1995,
+  "releases": [
+    {
+      "id": "RVR-0004939",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Phantom 2040 (Europe) (En,Fr,De)",
+          "hash": "2269ae07aa776624792fe4cac8be1a24",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantom 2040 (USA)",
+          "hash": "4bee856ae5344291c10a10da2bea8d8d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0006966",
+  "title": "Boulder Dash",
+  "developer": "Victor Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0007031",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Boulder Dash (Europe)",
+          "hash": "800c1a8f99bea585490673352b5f11f4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Boulder Dash (Japan) (En)",
+          "hash": "7068df6f82ec8cba4cbe36cc21b86df0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

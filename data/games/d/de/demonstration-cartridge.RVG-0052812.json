@@ -1,0 +1,20 @@
+{
+  "id": "RVG-0052812",
+  "title": "Demonstration Cartridge",
+  "year": 1977,
+  "developer": "Fairlight",
+  "releases": [
+    {
+      "id": "RVR-0053703",
+      "system": "channelf",
+      "year": 1977,
+      "versions": [
+        {
+          "name": "Demonstration Cartridge (USA)",
+          "hash": "54cf17c48707467295749490d458eafb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

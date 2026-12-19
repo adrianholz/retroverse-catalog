@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023810",
+  "title": "Home Alone 2 - Lost in New York",
+  "year": 1993,
+  "developer": "Interactive Designs",
+  "releases": [
+    {
+      "id": "RVR-0024306",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Home Alone 2 - Lost in New York (USA)",
+          "hash": "9ccafedaed5426819fefc3ae17a04fd2",
+          "serial": "MK-1536-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Home Alone 2 - Lost in New York (USA) (Sega Channel)",
+          "hash": "256274df9b7068a48863b2980e981ec5",
+          "serial": "MK-1536-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

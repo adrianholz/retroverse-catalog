@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004959",
+  "title": "Primal Rage",
+  "year": 1995,
+  "developer": "Bitmasters",
+  "releases": [
+    {
+      "id": "RVR-0004992",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Primal Rage (Europe)",
+          "hash": "113e1140e2a8ab346e481857d74ecbd8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Primal Rage (USA)",
+          "hash": "47f27bc77e03bc1ccbfaed4dd9c668b9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

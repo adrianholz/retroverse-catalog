@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019077",
+  "title": "Xenoblade Chronicles 3D",
+  "releases": [
+    {
+      "id": "RVR-0019328",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Xenoblade Chronicles 3D (Europe) (En,Fr,De,Es,It)",
+          "serial": "KTR-P-CAFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xenoblade Chronicles 3D (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "KTR-P-CAFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xenoblade Chronicles 3D (USA) (En,Fr,Es)",
+          "serial": "KTR-P-CAFE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xenoblade Chronicles 3D (USA) (En,Fr,Es) (Rev 1)",
+          "serial": "KTR-P-CAFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

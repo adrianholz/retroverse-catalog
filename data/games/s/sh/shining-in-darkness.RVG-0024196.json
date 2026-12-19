@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024196",
+  "title": "Shining in the Darkness",
+  "year": 1991,
+  "developer": "Climax Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0024785",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Shining in the Darkness (Brazil)",
+          "hash": "5bdb8286d071ec744df1ef92529156d5",
+          "serial": "MK-1310-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shining in the Darkness (USA, Europe)",
+          "hash": "522b689a1b2f0ea8578fa9d888554b82",
+          "serial": "MK-1310-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

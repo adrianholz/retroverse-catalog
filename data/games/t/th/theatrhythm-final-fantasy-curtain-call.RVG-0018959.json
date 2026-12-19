@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018959",
+  "title": "Theatrhythm Final Fantasy - Curtain Call",
+  "releases": [
+    {
+      "id": "RVR-0019210",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Theatrhythm Final Fantasy - Curtain Call (Europe)",
+          "serial": "CTR-P-BTHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Theatrhythm Final Fantasy - Curtain Call (Japan)",
+          "serial": "CTR-P-BTHJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Theatrhythm Final Fantasy - Curtain Call (USA)",
+          "serial": "CTR-P-BTHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

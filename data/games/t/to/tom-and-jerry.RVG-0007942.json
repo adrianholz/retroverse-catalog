@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0007942",
+  "title": "Tom & Jerry",
+  "year": 1994,
+  "developer": "Beam Software",
+  "releases": [
+    {
+      "id": "RVR-0008123",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Tom & Jerry (USA, Europe)",
+          "hash": "5af4d81459e7e34adfc4e065c98dd643",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024967",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Tom and Jerry (Japan) (En)",
+          "hash": "f9ba25f978dac5d0bae9170d0ef6fc15",
+          "serial": "T-166013-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

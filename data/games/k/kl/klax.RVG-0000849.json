@@ -1,0 +1,78 @@
+{
+  "id": "RVG-0000849",
+  "title": "Klax",
+  "year": 1990,
+  "developer": "Tengen",
+  "releases": [
+    {
+      "id": "RVR-0000849",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Klax (Japan)",
+          "hash": "4df1157321fc2aac0a35725b455e56a0",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0022769",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "KLAX (Europe)",
+          "hash": "dcea71eda85687d1835bed5c493f81a2",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023521",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "KLAX (USA, Europe)",
+          "hash": "b8969ba5f8dc60823da59aa511a593c9",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024400",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Klax (Japan) (Namco)",
+          "hash": "96ad3cb020f4389a5f2a36884e7344c4",
+          "serial": "T-14063-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Klax (USA, Europe) (Tengen)",
+          "hash": "3dfce8def728e2e249917307b8e38ca5",
+          "serial": "T-48016-00",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0048988",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Klax (Japan)",
+          "hash": "62c2fcbf48d1cfc80b70ffcab28c3585",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Klax (USA)",
+          "hash": "8becf757a68f72a01428d4359165e463",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

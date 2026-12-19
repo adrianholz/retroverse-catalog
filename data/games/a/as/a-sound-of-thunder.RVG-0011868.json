@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011868",
+  "title": "A Sound of Thunder",
+  "year": 2004,
+  "developer": "Möbius Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0012116",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Sound of Thunder, A (Europe) (En,Fr,De,Es,It)",
+          "hash": "4a0e450c74e3e07f261a9a8f5624b788",
+          "serial": "A3QP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sound of Thunder, A (USA) (En,Fr,De,Es,It)",
+          "hash": "26b44c6f29e95b1aae1b79f37725d959",
+          "serial": "A3QE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

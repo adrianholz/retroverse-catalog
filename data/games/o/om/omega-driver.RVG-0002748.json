@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002748",
+  "title": "Omega Driver",
+  "releases": [
+    {
+      "id": "RVR-0002748",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Omega Driver (World) (Proto 1) (Aftermarket) (Unl)",
+          "hash": "f043fe44d9a3324573fd04d45eae4522",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Omega Driver (World) (Proto 2) (Aftermarket) (Unl)",
+          "hash": "227d794c6054708b4205bd7b32548b9f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

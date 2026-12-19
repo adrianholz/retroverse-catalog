@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001913",
+  "title": "Bare Metal",
+  "releases": [
+    {
+      "id": "RVR-0001913",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Bare Metal (World) (Aftermarket) (Unl)",
+          "hash": "818dfceb1a71e633b62b3a9f6ec78b10",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bare Metal (World) (Pt-BR) (Aftermarket) (Unl)",
+          "hash": "7436cfbbf3c05e970f336eb6200f9bd0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

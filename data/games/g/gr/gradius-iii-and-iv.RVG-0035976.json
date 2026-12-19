@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0035976",
+  "title": "Gradius III and IV",
+  "releases": [
+    {
+      "id": "RVR-0036640",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Gradius III and IV (Europe)",
+          "serial": "SLES-50038",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gradius III and IV (USA)",
+          "serial": "SLUS-20040",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

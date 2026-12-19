@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034257",
+  "title": "Alter Echo",
+  "releases": [
+    {
+      "id": "RVR-0034921",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Alter Echo (Europe)",
+          "serial": "SLES-51670",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alter Echo (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51671",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alter Echo (USA)",
+          "serial": "SLUS-20465",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

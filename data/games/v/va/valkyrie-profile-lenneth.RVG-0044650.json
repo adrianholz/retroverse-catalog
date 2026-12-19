@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0044650",
+  "title": "Valkyrie Profile - Lenneth",
+  "year": 2006,
+  "releases": [
+    {
+      "id": "RVR-0045314",
+      "system": "psp",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Valkyrie Profile - Lenneth (Europe)",
+          "serial": "ULES-00724",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valkyrie Profile - Lenneth (Japan)",
+          "serial": "ULJM-05101, ULJM-05320",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valkyrie Profile - Lenneth (USA)",
+          "serial": "ULUS-10107",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

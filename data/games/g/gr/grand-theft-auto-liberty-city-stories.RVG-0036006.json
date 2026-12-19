@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0036006",
+  "title": "Grand Theft Auto - Liberty City Stories",
+  "releases": [
+    {
+      "id": "RVR-0036670",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Grand Theft Auto - Liberty City Stories (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-54135",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - Liberty City Stories (Germany) (En,De)",
+          "serial": "SLES-54136",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - Liberty City Stories (Japan)",
+          "serial": "SLPM-55038, SLPM-66851",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - Liberty City Stories (USA)",
+          "serial": "SLUS-21423, SLUS-21423P2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

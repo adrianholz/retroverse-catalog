@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023740",
+  "title": "Fighting Masters",
+  "year": 1992,
+  "developer": "Almanic",
+  "releases": [
+    {
+      "id": "RVR-0024223",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Fighting Masters (Japan, Korea) (En)",
+          "hash": "baf3777249a1bbb03efb3dd419e4d589",
+          "serial": "T-24063-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighting Masters (USA)",
+          "hash": "b6813ec7475012936d017c3c93412282",
+          "serial": "T-24056-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

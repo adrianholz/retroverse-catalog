@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040580",
+  "title": "Batman - Arkham City",
+  "releases": [
+    {
+      "id": "RVR-0041244",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Batman - Arkham City (Europe) (En,Ja,Fr,De,Es,It,Pt,Ko,Pl,Ru)",
+          "serial": "BLES-00926",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman - Arkham City (Japan) (En,Ja,Fr,De,Es,It,Pt,Ko,Pl,Ru)",
+          "serial": "BLJM-60400, BLJM-60495, BLJM-61117",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman - Arkham City (World) (En,Ja,Fr,De,Es,It,Pt,Ko,Pl,Ru)",
+          "serial": "BLAS-50379, BLKS-20310, BLUS-30538, BLUS-30538SA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

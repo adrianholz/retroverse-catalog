@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041378",
+  "title": "LEGO Indiana Jones 2 - The Adventure Continues",
+  "releases": [
+    {
+      "id": "RVR-0042042",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "LEGO Indiana Jones 2 - The Adventure Continues (Europe) (En,Fr,De,Es,It,Da)",
+          "serial": "BLES-00763",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Indiana Jones 2 - The Adventure Continues (USA) (En,Fr,Es)",
+          "serial": "BLUS-30425, BLUS-30425GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

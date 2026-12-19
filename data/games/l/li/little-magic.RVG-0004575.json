@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0004575",
+  "title": "Little Magic",
+  "year": 1993,
+  "developer": "Altron",
+  "releases": [
+    {
+      "id": "RVR-0004604",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Little Magic (Europe) (Proto)",
+          "hash": "781258044fde962357232be69e845e34",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Little Magic (Japan)",
+          "hash": "0c0fe140c1851b2d80148118f1de9b02",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0009106",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Little Magic (Japan)",
+          "hash": "2bb74ace01cabe5d71dfcc329179b4ae",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0022544",
+  "title": "Montezuma's Revenge Featuring Panama Joe",
+  "year": 1989,
+  "developer": "Parker Brothers",
+  "releases": [
+    {
+      "id": "RVR-0022808",
+      "system": "mastersystem",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Montezuma's Revenge Featuring Panama Joe (USA)",
+          "hash": "fe20d983d1b18ff1986c376489843f32",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050077",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Montezuma's Revenge - Featuring Panama Joe (USA)",
+          "hash": "3347a6dd59049b15a38394aa2dafa585",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050480",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Montezuma's Revenge - Featuring Panama Joe (USA)",
+          "hash": "694897cc0d98fcf2f59eef788881f67d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

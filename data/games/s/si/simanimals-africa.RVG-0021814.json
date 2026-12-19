@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021814",
+  "title": "SimAnimals - Africa",
+  "releases": [
+    {
+      "id": "RVR-0022065",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "SimAnimals - Africa (Europe, Australia) (En,Fr,De,Nl,Pt)",
+          "serial": "RVL-R7AP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimAnimals - Africa (Japan)",
+          "serial": "RVL-R7AJ-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimAnimals - Africa (USA) (En,Fr)",
+          "serial": "RVL-R7AE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

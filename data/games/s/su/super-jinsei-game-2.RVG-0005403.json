@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005403",
+  "title": "Super Jinsei Game 2",
+  "year": 1995,
+  "developer": "Kindle Imagine Develop",
+  "releases": [
+    {
+      "id": "RVR-0005442",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Super Jinsei Game 2 (Japan)",
+          "hash": "f4c5f716f1035cdf3d37c86d760ff8dc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Jinsei Game 2 (Japan) (Rev 1)",
+          "hash": "fbf608ef143cf637a80746729a79ed5b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Jinsei Game 2 (Japan) (Rev 2)",
+          "hash": "aeebf15ef01b35a5c3e615c1503b5d16",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

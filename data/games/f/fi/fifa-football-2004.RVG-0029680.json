@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0029680",
+  "title": "FIFA Football 2004",
+  "releases": [
+    {
+      "id": "RVR-0030344",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "FIFA Football 2004 (Europe) (En,Nl,Sv)",
+          "serial": "SLES-04115",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Football 2004 (France)",
+          "serial": "SLES-04116",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Football 2004 (Germany)",
+          "serial": "SLES-04117",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Football 2004 (Italy)",
+          "serial": "SLES-04119",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Football 2004 (Spain)",
+          "serial": "SLES-04118",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

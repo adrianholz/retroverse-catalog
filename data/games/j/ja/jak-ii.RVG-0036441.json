@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0036441",
+  "title": "Jak II",
+  "releases": [
+    {
+      "id": "RVR-0037105",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Jak II (Korea) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "SCKA-20010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jak II (USA) (En,Ja,Fr,De,Es,It,Ko) (v1.00)",
+          "serial": "SCUS-97265",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jak II (USA) (En,Ja,Fr,De,Es,It,Ko) (v2.01)",
+          "serial": "SCUS-97265GH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jak II (USA) (Video Demo)",
+          "serial": "SCUS-97274",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

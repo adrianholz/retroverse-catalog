@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034180",
+  "title": "ATV Offroad Fury 2",
+  "releases": [
+    {
+      "id": "RVR-0034844",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "ATV Offroad Fury 2 (Europe, Australia)",
+          "serial": "SLES-51814",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ATV Offroad Fury 2 (USA) (v1.00)",
+          "serial": "SCUS-97211, SCUS-97369",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ATV Offroad Fury 2 (USA) (v2.00)",
+          "serial": "SCUS-97211, SCUS-97211GH, SCUS-97369",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

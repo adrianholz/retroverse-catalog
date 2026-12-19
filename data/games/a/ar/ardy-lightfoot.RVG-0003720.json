@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0003720",
+  "title": "Ardy Lightfoot",
+  "year": 1993,
+  "developer": "ASCII Corporation",
+  "releases": [
+    {
+      "id": "RVR-0003734",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Ardy Lightfoot (Europe)",
+          "hash": "12a0ae90dd65f109bebb1172fcaf5ddd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ardy Lightfoot (Japan)",
+          "hash": "fbfb078efa9b6de2da700f4dd5fd5ce6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ardy Lightfoot (USA)",
+          "hash": "000c3bb276fd456e0e259553dede9ba4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

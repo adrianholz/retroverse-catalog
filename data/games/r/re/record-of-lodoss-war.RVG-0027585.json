@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027585",
+  "title": "Record of Lodoss War",
+  "releases": [
+    {
+      "id": "RVR-0028249",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Record of Lodoss War (Europe)",
+          "serial": "T-7012D-05",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Record of Lodoss War (France)",
+          "serial": "T-7012D-09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Record of Lodoss War (Germany)",
+          "serial": "T-7012D-18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Record of Lodoss War (USA)",
+          "serial": "T-40218N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

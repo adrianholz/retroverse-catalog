@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041944",
+  "title": "Ratchet & Clank - Quest for Booty",
+  "releases": [
+    {
+      "id": "RVR-0042608",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Ratchet & Clank - Quest for Booty (Asia) (En,Zh)",
+          "serial": "BCAS-20052",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratchet & Clank - Quest for Booty (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko)",
+          "serial": "BCES-00301",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031564",
+  "title": "No One Can Stop Mr. Domino",
+  "releases": [
+    {
+      "id": "RVR-0032228",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "No One Can Stop Mr. Domino (Europe)",
+          "serial": "SLES-01354",
+          "source": "libretro-database"
+        },
+        {
+          "name": "No One Can Stop Mr. Domino (USA)",
+          "serial": "SLUS-00804",
+          "source": "libretro-database"
+        },
+        {
+          "name": "No One Can Stop Mr. Domino (USA) (Trade Demo)",
+          "serial": "SLUS-80804",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

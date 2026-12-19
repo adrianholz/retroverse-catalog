@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036963",
+  "title": "Lotus Challenge",
+  "releases": [
+    {
+      "id": "RVR-0037627",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Lotus Challenge (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50230",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lotus Challenge (Japan)",
+          "serial": "SLPS-20247",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

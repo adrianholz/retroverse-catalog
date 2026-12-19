@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026874",
+  "title": "Virtual Open Tennis",
+  "releases": [
+    {
+      "id": "RVR-0027538",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Virtual Open Tennis (Europe)",
+          "serial": "T-8129H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtual Open Tennis (Japan)",
+          "serial": "T-15007G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtual Open Tennis (USA)",
+          "serial": "T-8129H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

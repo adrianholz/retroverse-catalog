@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0008783",
+  "title": "Hugo - The Evil Mirror",
+  "year": 2001,
+  "developer": "ITE Media",
+  "releases": [
+    {
+      "id": "RVR-0008990",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Hugo - The Evil Mirror (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "hash": "18c5ddde4bcffd1ddcba490eb529f0d7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0011276",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Hugo - The Evil Mirror (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl)",
+          "hash": "086490833184ca1c3f7db723c0a23995",
+          "serial": "AHJP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hugo - The Evil Mirror (USA) (En,Fr,Es)",
+          "hash": "bbb939c3839fc2d4864fc7be89b60cc4",
+          "serial": "AHJE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

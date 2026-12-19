@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042379",
+  "title": "Tom Clancy's H.A.W.X. 2",
+  "releases": [
+    {
+      "id": "RVR-0043043",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Tom Clancy's H.A.W.X. 2 (Europe) (En,Fr,De,Es,It,Pl)",
+          "serial": "BLES-00928",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's H.A.W.X. 2 (Japan)",
+          "serial": "BLJM-60242",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's H.A.W.X. 2 (UK)",
+          "serial": "BLES-00929",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's H.A.W.X. 2 (USA, Asia)",
+          "serial": "BLAS-50225, BLUS-30488",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

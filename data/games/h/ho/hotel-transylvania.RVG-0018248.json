@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0018248",
+  "title": "Hotel Transylvania",
+  "releases": [
+    {
+      "id": "RVR-0018499",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Hotel Transylvania (Europe) (En,Fr,De,It)",
+          "serial": "CTR-P-AH8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hotel Transylvania (Europe) (En,Fr,Nl)",
+          "serial": "CTR-P-AH8F",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hotel Transylvania (USA)",
+          "serial": "CTR-P-AH8E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hotel Transylvania (USA) (Rev 1)",
+          "serial": "CTR-P-AH8E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hotel Transylvania (United Kingdom)",
+          "serial": "CTR-P-AH8X",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

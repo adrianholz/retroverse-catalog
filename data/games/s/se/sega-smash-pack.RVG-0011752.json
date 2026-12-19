@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011752",
+  "title": "SEGA Smash Pack",
+  "year": 2002,
+  "developer": "Codefire",
+  "releases": [
+    {
+      "id": "RVR-0011996",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "SEGA Smash Pack (Europe)",
+          "hash": "d76d995cef14fce9129d8b7c9f049568",
+          "serial": "A3PP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SEGA Smash Pack (USA)",
+          "hash": "763fc686e0e12ddb53e0cf9c0f27854a",
+          "serial": "A3PE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

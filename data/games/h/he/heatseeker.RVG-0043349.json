@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0043349",
+  "title": "Heatseeker",
+  "releases": [
+    {
+      "id": "RVR-0044013",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Heatseeker (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00760",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heatseeker (USA)",
+          "serial": "ULUS-10259",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

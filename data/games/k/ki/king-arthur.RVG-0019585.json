@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019585",
+  "title": "King Arthur",
+  "releases": [
+    {
+      "id": "RVR-0019836",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "King Arthur (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GKHP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King Arthur (USA)",
+          "serial": "DL-DOL-GKHE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

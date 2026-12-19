@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031748",
+  "title": "PGA Tour 97",
+  "releases": [
+    {
+      "id": "RVR-0032412",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "PGA Tour 97 (Europe)",
+          "serial": "SLES-00437",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PGA Tour 97 (Japan)",
+          "serial": "SLPS-00758",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PGA Tour 97 (USA)",
+          "serial": "SLUS-00261",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024321",
+  "title": "Teenage Mutant Ninja Turtles - Return of the Shredder",
+  "year": 1992,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0024935",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Teenage Mutant Ninja Turtles - Return of the Shredder (Japan)",
+          "hash": "8d30e09b0988709472e6750bfd1744ee",
+          "serial": "T-95013-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles - Return of the Shredder (Japan) (Cowabunga Collection, The)",
+          "hash": "dafb45be71500cb486daea23c0d0fe94",
+          "serial": "T-95013-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

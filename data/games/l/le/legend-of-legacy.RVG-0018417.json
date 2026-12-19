@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018417",
+  "title": "The Legend of Legacy",
+  "releases": [
+    {
+      "id": "RVR-0018668",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Legend of Legacy, The (Europe)",
+          "serial": "CTR-P-BLLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Legacy, The (Japan)",
+          "serial": "CTR-P-BLLJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Legacy, The (USA)",
+          "serial": "CTR-P-BLLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

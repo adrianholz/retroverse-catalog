@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026867",
+  "title": "Virtual Hydlide",
+  "releases": [
+    {
+      "id": "RVR-0027531",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Virtual Hydlide (Europe)",
+          "serial": "MK81380-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtual Hydlide (Japan) (2M, 3M)",
+          "serial": "GS-9012",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtual Hydlide (USA) (P5H)",
+          "serial": "T-14401H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

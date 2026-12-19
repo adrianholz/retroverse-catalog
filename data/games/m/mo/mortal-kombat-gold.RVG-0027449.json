@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027449",
+  "title": "Mortal Kombat Gold",
+  "releases": [
+    {
+      "id": "RVR-0028113",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Mortal Kombat Gold (Europe)",
+          "serial": "T-9701D-50, T-9701D-61",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat Gold (USA)",
+          "serial": "T-9701N",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat Gold (USA) (Rev 1)",
+          "serial": "T-9701N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

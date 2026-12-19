@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0049374",
+  "title": "Moon Patrol",
+  "developer": "Irem",
+  "releases": [
+    {
+      "id": "RVR-0050078",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Moon Patrol (Europe)",
+          "hash": "0afe6ae18966795b89314c3797dd2b1e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Moon Patrol (USA)",
+          "hash": "515046e3061b7b18aa3a551c3ae12673",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050481",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Moon Patrol (USA)",
+          "hash": "296e5a3a9efd4f89531e9cf0259c903d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020533",
+  "title": "Dewy's Adventure",
+  "releases": [
+    {
+      "id": "RVR-0020784",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Dewy's Adventure (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RDRP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dewy's Adventure (USA)",
+          "serial": "RVL-RDRE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

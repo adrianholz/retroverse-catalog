@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013211",
+  "title": "Children of Mana",
+  "releases": [
+    {
+      "id": "RVR-0013461",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Children of Mana (Europe) (En,Fr,De,Es,It)",
+          "serial": "ASEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Children of Mana (USA, Australia)",
+          "serial": "ASEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

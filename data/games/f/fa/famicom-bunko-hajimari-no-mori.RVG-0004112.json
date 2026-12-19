@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004112",
+  "title": "Famicom Bunko - Hajimari no Mori",
+  "year": 1999,
+  "developer": "Pax Softnica",
+  "releases": [
+    {
+      "id": "RVR-0004135",
+      "system": "snes",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Famicom Bunko - Hajimari no Mori (Japan) (NP)",
+          "hash": "e61c93a5d93dcd56f73986f8c32b7207",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Famicom Bunko - Hajimari no Mori (Japan) (Virtual Console)",
+          "hash": "7196cc5e1f5839d87500a194935f8ab0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

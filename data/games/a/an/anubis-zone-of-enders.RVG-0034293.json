@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034293",
+  "title": "Anubis - Zone of the Enders",
+  "releases": [
+    {
+      "id": "RVR-0034957",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Anubis - Zone of the Enders (Japan)",
+          "serial": "SLPM-65236",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Anubis - Zone of the Enders (Japan) (Taikenban 1)",
+          "serial": "SLPM-61035",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Anubis - Zone of the Enders (Japan) (Taikenban 2)",
+          "serial": "SLPM-60200",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

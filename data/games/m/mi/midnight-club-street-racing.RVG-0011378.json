@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011378",
+  "title": "Midnight Club - Street Racing",
+  "year": 2001,
+  "developer": "Angel",
+  "releases": [
+    {
+      "id": "RVR-0011617",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Midnight Club - Street Racing (Europe) (En,Fr,De,Es,It)",
+          "hash": "4b67d4ede1720fd4827af6e7ebf3c6e6",
+          "serial": "AMQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midnight Club - Street Racing (USA)",
+          "hash": "3a2206f7fdcb36034d9fff753964f201",
+          "serial": "AMQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

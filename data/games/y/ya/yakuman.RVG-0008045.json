@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0008045",
+  "title": "Yakuman",
+  "developer": "Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0008233",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Yakuman (Japan)",
+          "hash": "2acfc8d0213b186552124fb8b3085fa1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yakuman (Japan) (Rev 1)",
+          "hash": "2e8d69bd73c3deee6c076c0a2da25617",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

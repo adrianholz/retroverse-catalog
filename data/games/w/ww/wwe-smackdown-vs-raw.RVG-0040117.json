@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040117",
+  "title": "WWE SmackDown! vs. Raw",
+  "releases": [
+    {
+      "id": "RVR-0040781",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "WWE SmackDown! vs. Raw (Europe, Australia)",
+          "serial": "SLES-52781",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown! vs. Raw (Korea)",
+          "serial": "SLKA-25244",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown! vs. Raw (USA)",
+          "serial": "SLUS-21060",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

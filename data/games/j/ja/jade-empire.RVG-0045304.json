@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0045304",
+  "title": "Jade Empire",
+  "releases": [
+    {
+      "id": "RVR-0045968",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Jade Empire (France)",
+          "serial": "MS-109",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jade Empire (Germany)",
+          "serial": "MS-109",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jade Empire (Korea) (En,Zh,Ko)",
+          "serial": "MS-109",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jade Empire (Korea) (En,Zh,Ko) (Bonus Disc)",
+          "serial": "MS-133",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jade Empire (USA, Europe) (En,Es,It)",
+          "serial": "MS-109",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jade Empire (USA, Europe) (En,Fr,De,Es,It) (Bonus Disc)",
+          "serial": "MS-133",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

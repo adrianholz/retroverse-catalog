@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011775",
+  "title": "Scooby-Doo! - Unmasked",
+  "year": 2005,
+  "developer": "Artificial Mind & Movement",
+  "releases": [
+    {
+      "id": "RVR-0012021",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Scooby-Doo! - Unmasked (Europe) (En,Fr)",
+          "hash": "6544c0e0b23bb831ddf42895cfc6a528",
+          "serial": "B25X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scooby-Doo! - Unmasked (Europe) (Es,It)",
+          "hash": "00e44d439cdef2014c67ffced1cb90d7",
+          "serial": "B25Y",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scooby-Doo! - Unmasked (USA) (En,Fr)",
+          "hash": "803ff345f4df60a7f00db44fd25730bc",
+          "serial": "B25E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

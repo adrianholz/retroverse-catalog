@@ -1,0 +1,51 @@
+{
+  "id": "RVG-0010841",
+  "title": "Final Fantasy Tactics Advance",
+  "year": 2003,
+  "developer": "Square Enix",
+  "releases": [
+    {
+      "id": "RVR-0011074",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Final Fantasy Tactics Advance (Europe) (En,Fr,De,Es,It)",
+          "hash": "6ea5fc0e4b56a232ac3cbdab4b4a6bcd",
+          "serial": "AFXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy Tactics Advance (Europe) (En,Fr,De,Es,It) (Virtual Console)",
+          "hash": "393eb5846807df1f2e0f5c2fa77cde31",
+          "serial": "AFXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy Tactics Advance (Japan)",
+          "hash": "760490d2224d727b149eb47617d02a5e",
+          "serial": "AFXJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy Tactics Advance (Japan) (Virtual Console)",
+          "hash": "b48c238ac77b2b56dd3f32a470f2a2fb",
+          "serial": "AFXJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy Tactics Advance (USA)",
+          "hash": "cd99cdde3d45554c1b36fbeb8863b7bd",
+          "serial": "AFXE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy Tactics Advance (USA) (Virtual Console)",
+          "hash": "b9731d99116248946e32d4f6d4448160",
+          "serial": "AFXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

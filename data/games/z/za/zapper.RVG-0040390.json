@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040390",
+  "title": "Zapper",
+  "releases": [
+    {
+      "id": "RVR-0041054",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Zapper (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-50974, SLES-509742",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zapper (USA)",
+          "serial": "SLUS-20528",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0007114",
+  "title": "The Fidgetts",
+  "year": 1994,
+  "developer": "Game Over Production",
+  "releases": [
+    {
+      "id": "RVR-0007211",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Fidgetts, The (Japan) (En)",
+          "hash": "a3ee0ae53bdbddd093304cb566a48eda",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fidgetts, The (USA, Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "hash": "ac2cd2a4227b38765f23fb5b72de6229",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fidgetts, The (World) (En,Fr,De,Es,It,Nl,Sv) (Evercade)",
+          "hash": "bb120634ef25cfc43d8f31697348ad4e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

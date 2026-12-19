@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043982",
+  "title": "PSP",
+  "releases": [
+    {
+      "id": "RVR-0044646",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "PSP (PlayStation Portable) Go Bonus 3-Game DVD (USA) (Alt)",
+          "serial": "SCUS-90147",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PSP (PlayStation Portable) Go Bonus 3-Game DVD (USA) (En,Fr,Es)",
+          "serial": "SCUS-90147",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PSP (PlayStation Portable) Go Promotion Disc (Europe)",
+          "serial": "BCES-01117",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

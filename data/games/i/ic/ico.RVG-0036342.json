@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0036342",
+  "title": "Ico",
+  "releases": [
+    {
+      "id": "RVR-0037006",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Ico (Asia)",
+          "serial": "SCAJ-20099, SCPS-55001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ico (China)",
+          "serial": "SCCS-40005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ico (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-50760",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ico (Japan)",
+          "serial": "SCPS-11003, SCPS-19151",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ico (Japan) (PlayStation 2 the Best)",
+          "serial": "SCPS-19103",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ico (Japan) (Taikenban)",
+          "serial": "PCPX-96322",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ico (Korea)",
+          "serial": "SCKA-20028, SCPS-56001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ico (USA)",
+          "serial": "SCUS-97113",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

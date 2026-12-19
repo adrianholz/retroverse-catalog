@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005412",
+  "title": "Super Kyoutei",
+  "year": 1995,
+  "developer": "Nichibutsu",
+  "releases": [
+    {
+      "id": "RVR-0005451",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Super Kyoutei (Japan)",
+          "hash": "3819ad55dcab756feb2798755b84c65d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Kyoutei (Japan) (Rev 1)",
+          "hash": "2ece0b2d0a505857105770f792402e76",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

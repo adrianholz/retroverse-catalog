@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0007810",
+  "title": "Snow Bros. Jr.",
+  "year": 1991,
+  "developer": "Toaplan",
+  "releases": [
+    {
+      "id": "RVR-0007977",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Snow Bros. Jr. (Japan)",
+          "hash": "099d768c3541f4cbb6362c914e97f667",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Snow Bros. Jr. (World) (En) (Limited Run Games)",
+          "hash": "c465c2a8ae70b4be0e8b5cc0e3d60318",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Snow Bros. Jr. (World) (Ja) (Limited Run Games)",
+          "hash": "1f68ad1ca25125d10e5b64d7682a5c7a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

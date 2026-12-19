@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0003424",
+  "title": "Fire Rock",
+  "year": 1988,
+  "developer": "System Sacom",
+  "releases": [
+    {
+      "id": "RVR-0003428",
+      "system": "fds",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Fire Rock (Japan)",
+          "hash": "0ba4a87a4920648109dd2d556f38827f",
+          "serial": "FRC",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

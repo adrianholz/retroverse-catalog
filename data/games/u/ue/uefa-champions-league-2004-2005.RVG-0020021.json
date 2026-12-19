@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020021",
+  "title": "UEFA Champions League 2004-2005",
+  "releases": [
+    {
+      "id": "RVR-0020272",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "UEFA Champions League 2004-2005 (Europe)",
+          "serial": "DL-DOL-GUCP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UEFA Champions League 2004-2005 (France)",
+          "serial": "DL-DOL-GUCF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UEFA Champions League 2004-2005 (Germany)",
+          "serial": "DL-DOL-GUCD-NOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

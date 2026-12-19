@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041363",
+  "title": "Knights Contract",
+  "releases": [
+    {
+      "id": "RVR-0042027",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Knights Contract (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Knights Contract (Japan)",
+          "serial": "BLJS-10088",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Knights Contract (USA, Korea) (En,Fr,Es)",
+          "serial": "BLKS-20268, BLUS-30582",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

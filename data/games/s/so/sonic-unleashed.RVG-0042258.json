@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0042258",
+  "title": "Sonic Unleashed",
+  "releases": [
+    {
+      "id": "RVR-0042922",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Sonic Unleashed (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLES-00425",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Unleashed (USA, Asia) (En,Ja,Fr,De,Es,It)",
+          "serial": "BCKS-10065, BLAS-50082, BLUS-30244",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

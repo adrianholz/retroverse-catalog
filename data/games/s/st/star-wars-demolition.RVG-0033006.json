@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033006",
+  "title": "Star Wars - Demolition",
+  "releases": [
+    {
+      "id": "RVR-0033670",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Star Wars - Demolition (Europe)",
+          "serial": "SLES-03273",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Demolition (France)",
+          "serial": "SLES-03274",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Demolition (Germany)",
+          "serial": "SLES-03275",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Demolition (USA)",
+          "serial": "SLUS-01183",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

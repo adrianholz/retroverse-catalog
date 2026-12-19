@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002810",
+  "title": "Pogo Cats",
+  "releases": [
+    {
+      "id": "RVR-0002810",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Pogo Cats (World) (Aftermarket) (Unl)",
+          "hash": "62a3ca929d3aec4658de8a0a426b28d8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pogo Cats (World) (Battery Save Version) (Aftermarket) (Unl)",
+          "hash": "7e06f541319ae2ae09a3a0093971b215",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

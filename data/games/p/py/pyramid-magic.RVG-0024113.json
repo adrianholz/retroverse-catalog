@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024113",
+  "title": "Pyramid Magic",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0024687",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Pyramid Magic (Japan) (Game no Kanzume Otokuyou)",
+          "hash": "b192974db87469b3966e819836d1b098",
+          "serial": "00054503-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pyramid Magic (Japan) (Sega Game Toshokan)",
+          "hash": "3d8ade1cf3849e8d54da4f92e3de4edd",
+          "serial": "00054503-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

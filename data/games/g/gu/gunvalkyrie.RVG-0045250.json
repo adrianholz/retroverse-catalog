@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045250",
+  "title": "Gunvalkyrie",
+  "releases": [
+    {
+      "id": "RVR-0045914",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Gunvalkyrie (Europe) (En,Fr,De,Es,It)",
+          "serial": "IG-023",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gunvalkyrie (Japan) (En,Ja)",
+          "serial": "SE-011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gunvalkyrie (USA) (En,Ja)",
+          "serial": "SE-011",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

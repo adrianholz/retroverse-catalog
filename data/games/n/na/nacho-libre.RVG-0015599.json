@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015599",
+  "title": "Nacho Libre",
+  "releases": [
+    {
+      "id": "RVR-0015849",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Nacho Libre (Europe) (En,Fr,De)",
+          "serial": "ANLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nacho Libre (USA)",
+          "serial": "ANLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049105",
+  "title": "Boing!",
+  "developer": "First Star Software",
+  "releases": [
+    {
+      "id": "RVR-0049800",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Boing! (Europe)",
+          "hash": "c471b97446a85304bbac021c57c2cb49",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Boing! (USA)",
+          "hash": "14c2548712099c220964d7f044c59fd9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

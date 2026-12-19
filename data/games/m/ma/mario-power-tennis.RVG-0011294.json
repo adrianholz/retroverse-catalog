@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011294",
+  "title": "Mario Power Tennis",
+  "year": 2005,
+  "developer": "Camelot Software Planning",
+  "releases": [
+    {
+      "id": "RVR-0011533",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Mario Power Tennis (Europe) (En,Fr,De,Es,It)",
+          "hash": "f6c0a645317d6ed90abc4e04f7b33b46",
+          "serial": "BTMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Power Tennis (Europe) (En,Fr,De,Es,It) (Virtual Console)",
+          "hash": "c414d73f6e76645aa202b5f5e516e494",
+          "serial": "BTMP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

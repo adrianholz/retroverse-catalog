@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048441",
+  "title": "TV Sports Hockey",
+  "year": 1991,
+  "developer": "Cinemaware",
+  "releases": [
+    {
+      "id": "RVR-0049130",
+      "system": "pcengine",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "TV Sports Hockey (Japan) (En)",
+          "hash": "94d50a7e9871935c32a97c11e27de39a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TV Sports Hockey (USA)",
+          "hash": "85b530cc0513f23f1bcced8be7f7e503",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

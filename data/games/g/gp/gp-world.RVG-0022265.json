@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022265",
+  "title": "GP World",
+  "year": 1985,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022518",
+      "system": "sg1000",
+      "year": 1985,
+      "versions": [
+        {
+          "name": "GP World (Japan)",
+          "hash": "4d9cc3764321b668d1fc238e19794312",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GP World (Japan) (Rev 1)",
+          "hash": "19707d73ce1a664cba608e9c72e334c2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

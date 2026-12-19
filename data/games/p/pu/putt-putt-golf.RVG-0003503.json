@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0003503",
+  "title": "Putt Putt Golf",
+  "year": 1989,
+  "developer": "Pack In Video",
+  "releases": [
+    {
+      "id": "RVR-0003512",
+      "system": "fds",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Putt Putt Golf (Japan)",
+          "hash": "54b408cdfb25f73cb8b5d663b703856f",
+          "serial": "PPG",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

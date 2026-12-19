@@ -1,0 +1,50 @@
+{
+  "id": "RVG-0006502",
+  "title": "Mario Kart 64",
+  "year": 1996,
+  "developer": "Nintendo EAD",
+  "releases": [
+    {
+      "id": "RVR-0006548",
+      "system": "n64",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Mario Kart 64 (Europe)",
+          "hash": "8fad1e4fa7baf1443b7f21ad1947b429",
+          "serial": "NKTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Kart 64 (Europe) (Rev 1)",
+          "hash": "2bb149a583fdefea96805f628fe42fd9",
+          "serial": "NKTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Kart 64 (Japan)",
+          "hash": "bf964ceca78a13a82055ebda80b95cca",
+          "serial": "NKTJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Kart 64 (Japan) (Rev 1)",
+          "hash": "60535265bae43ddfcbdb0d71594b1693",
+          "serial": "NKTJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Kart 64 (USA)",
+          "hash": "3a67d9986f54eb282924fca4cd5f6dff",
+          "serial": "NKTE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Kart 64 (USA) (LodgeNet)",
+          "hash": "f4ea3e26711521ceb467d96bc418dda5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

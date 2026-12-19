@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005430",
+  "title": "Super Mario RPG - Legend of the Seven Stars",
+  "year": 1996,
+  "developer": "Square",
+  "releases": [
+    {
+      "id": "RVR-0005469",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Super Mario RPG - Legend of the Seven Stars (USA)",
+          "hash": "d0b68d68d9efc0558242f5476d1c5b81",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario RPG - Legend of the Seven Stars (USA, Europe) (Virtual Console)",
+          "hash": "597823e50e531fbd300c0c7f334b34aa",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

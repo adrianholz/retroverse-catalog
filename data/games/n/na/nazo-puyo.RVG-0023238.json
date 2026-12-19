@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023238",
+  "title": "Nazo Puyo",
+  "year": 1993,
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0023584",
+      "system": "gamegear",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Nazo Puyo (Japan)",
+          "hash": "1f7f13111353aeb49205bb3fc1697dd8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nazo Puyo (Japan) (Rev A)",
+          "hash": "286df90c900f1923a404b617907472c9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

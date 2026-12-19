@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024086",
+  "title": "The Pirates of Dark Water",
+  "year": 1994,
+  "developer": "Iguana Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0024650",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Pirates of Dark Water, The (Europe)",
+          "hash": "f1126ce7cb33c04b0c941e1fa3a6dcb3",
+          "serial": "T-15086-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pirates of Dark Water, The (USA)",
+          "hash": "625aa64dbb0133e4c6f8fc453941ce75",
+          "serial": "T-15086-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

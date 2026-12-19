@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0011571",
+  "title": "The Pinball of the Dead",
+  "year": 2002,
+  "releases": [
+    {
+      "id": "RVR-0011811",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Pinball of the Dead, The (Europe) (En,Fr,De,Es,It)",
+          "hash": "1b6af74f06ac7982e32f4f9803ba5f7c",
+          "serial": "APDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pinball of the Dead, The (Japan)",
+          "hash": "fd844c83c46c99046204678f60646302",
+          "serial": "AZOJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pinball of the Dead, The (USA)",
+          "hash": "627b22d7e3c4dbce8191c7765c58e17a",
+          "serial": "APDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

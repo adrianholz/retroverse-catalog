@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0007955",
+  "title": "Toy Story",
+  "year": 1996,
+  "developer": "Black Pearl Software",
+  "releases": [
+    {
+      "id": "RVR-0008136",
+      "system": "gb",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Toy Story (Europe) (SGB Enhanced)",
+          "hash": "508e937dc634f36d738d65734f3ae0ab",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toy Story (USA) (Rev 1) (SGB Enhanced)",
+          "hash": "344ed70fe1a7a8cc904eda886543252c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toy Story (USA) (SGB Enhanced)",
+          "hash": "d4e7caf41d3a12facc5d7d5185631567",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toy Story (USA) (Toy Story Retro Roundup!) (SGB Enhanced)",
+          "hash": "823b407cf0ff25fae6a68510c4e1f261",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

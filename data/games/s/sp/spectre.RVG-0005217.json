@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005217",
+  "title": "Spectre",
+  "year": 1994,
+  "developer": "Velocity",
+  "releases": [
+    {
+      "id": "RVR-0005256",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Spectre (Europe)",
+          "hash": "a1fcc7c9ed8005b901dae1772944bf9c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spectre (USA)",
+          "hash": "03aa4f7fadd0a4b816650fed899adb51",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010900",
+  "title": "Gakuen Alice - Dokidoki Fushigi Taiken",
+  "year": 2004,
+  "developer": "Rokumendo",
+  "releases": [
+    {
+      "id": "RVR-0011134",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Gakuen Alice - Dokidoki Fushigi Taiken (Japan)",
+          "hash": "cb9ee964b373d6c44272a292571bf9c1",
+          "serial": "BASJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gakuen Alice - Dokidoki Fushigi Taiken (Japan) (Rev 1)",
+          "hash": "5fcd171900998007031fa54fdaf55268",
+          "serial": "BASJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0005035",
+  "title": "RoboCop Versus The Terminator",
+  "year": 1993,
+  "releases": [
+    {
+      "id": "RVR-0005070",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "RoboCop Versus The Terminator (Europe)",
+          "hash": "2ad4d6968d6be1727f198475497e8069",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RoboCop Versus The Terminator (USA)",
+          "hash": "3683319beeba73ad6deb851ef72bf3d3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

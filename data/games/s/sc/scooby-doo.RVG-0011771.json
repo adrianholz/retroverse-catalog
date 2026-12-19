@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0011771",
+  "title": "Scooby-Doo",
+  "year": 2001,
+  "developer": "Helixe",
+  "releases": [
+    {
+      "id": "RVR-0012017",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Scooby-Doo (Europe)",
+          "hash": "7fca5f2c94769db36cacf8bc599f659e",
+          "serial": "AP8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scooby-Doo (France)",
+          "hash": "365a0a06f8374809ec225ab2cfc255e4",
+          "serial": "AP8F",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scooby-Doo (Germany)",
+          "hash": "83db8a484f48d8fab9638fde47853800",
+          "serial": "AP8D",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scooby-Doo (Spain)",
+          "hash": "f15c91bc7484532fb4a762250bf6d48a",
+          "serial": "AP8S",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scooby-Doo (USA)",
+          "hash": "f41b1b8bc38289dc25082d0fd7d376d1",
+          "serial": "AP8E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

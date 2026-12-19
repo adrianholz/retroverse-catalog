@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033466",
+  "title": "Time Crisis - Project Titan",
+  "releases": [
+    {
+      "id": "RVR-0034130",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Time Crisis - Project Titan (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-02776",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Crisis - Project Titan (Japan, Asia)",
+          "serial": "SCPS-45514, SLPS-03188",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Crisis - Project Titan (USA)",
+          "serial": "SLUS-01336",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

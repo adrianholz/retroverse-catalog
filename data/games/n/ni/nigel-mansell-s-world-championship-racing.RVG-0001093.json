@@ -1,0 +1,56 @@
+{
+  "id": "RVG-0001093",
+  "title": "Nigel Mansell's World Championship Racing",
+  "year": 1993,
+  "developer": "Gremlin Interactive",
+  "releases": [
+    {
+      "id": "RVR-0001093",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Nigel Mansell's World Championship Racing (USA)",
+          "hash": "eef24952a8552ed36efa4b17cadb6c20",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007700",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Nigel Mansell's World Championship Racing (Europe)",
+          "hash": "c18510af46a7e2649221fdc2e03599e6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nigel Mansell's World Championship Racing (USA)",
+          "hash": "303ca5fa5dcf4abbf2e18429d7241ecb",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024575",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Nigel Mansell's World Championship Racing (Europe)",
+          "hash": "de95e934446f5617e09a95fc758afa50",
+          "serial": "T-95186-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nigel Mansell's World Championship Racing (USA)",
+          "hash": "53bae19b3db06e8d1a4de105fe88cbf5",
+          "serial": "T-83066-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

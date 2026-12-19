@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041385",
+  "title": "LEGO Pirates of the Caribbean - The Video Game",
+  "releases": [
+    {
+      "id": "RVR-0042049",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "LEGO Pirates of the Caribbean - The Video Game (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)",
+          "serial": "BLES-01239",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Pirates of the Caribbean - The Video Game (Europe) (Pl,Ru)",
+          "serial": "BLES-01241",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Pirates of the Caribbean - The Video Game (USA) (En,Fr,Es)",
+          "serial": "BLUS-30744",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

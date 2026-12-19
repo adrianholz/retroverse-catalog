@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028441",
+  "title": "Bomberman Land",
+  "releases": [
+    {
+      "id": "RVR-0029105",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Bomberman Land (Japan)",
+          "serial": "SLPS-03002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman Land (Japan) (Rev 1)",
+          "serial": "SLPS-03002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman Land (Japan) (Rev 2)",
+          "serial": "SLPM-87080, SLPM-87364",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

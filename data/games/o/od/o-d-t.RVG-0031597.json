@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0031597",
+  "title": "O.D.T.",
+  "releases": [
+    {
+      "id": "RVR-0032261",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "O.D.T. (Europe)",
+          "serial": "SLES-01391",
+          "source": "libretro-database"
+        },
+        {
+          "name": "O.D.T. (France)",
+          "serial": "SLES-01409",
+          "source": "libretro-database"
+        },
+        {
+          "name": "O.D.T. (Germany)",
+          "serial": "SLES-01410",
+          "source": "libretro-database"
+        },
+        {
+          "name": "O.D.T. (Italy)",
+          "serial": "SLES-01411",
+          "source": "libretro-database"
+        },
+        {
+          "name": "O.D.T. (Spain)",
+          "serial": "SLES-01412",
+          "source": "libretro-database"
+        },
+        {
+          "name": "O.D.T. (USA)",
+          "serial": "SLUS-00698",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

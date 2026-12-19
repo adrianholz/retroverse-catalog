@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033538",
+  "title": "Tomb Raider IV - The Last Revelation",
+  "releases": [
+    {
+      "id": "RVR-0034202",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tomb Raider IV - The Last Revelation (Germany)",
+          "serial": "SLES-02240",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider IV - The Last Revelation (Germany) (EDC)",
+          "serial": "SLES-02240-GER",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider IV - The Last Revelation (Japan)",
+          "serial": "SLPM-86896, SLPS-02803",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

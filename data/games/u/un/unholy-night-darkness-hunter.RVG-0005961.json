@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005961",
+  "title": "Unholy Night - The Darkness Hunter",
+  "year": 2017,
+  "developer": "Foxbat",
+  "releases": [
+    {
+      "id": "RVR-0006007",
+      "system": "snes",
+      "year": 2017,
+      "versions": [
+        {
+          "name": "Unholy Night - The Darkness Hunter (Europe) (Aftermarket) (Unl)",
+          "hash": "8444bd36fd006d10d4a13623e5e7837f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Unholy Night - The Darkness Hunter (Japan) (En) (Aftermarket) (Unl)",
+          "hash": "2e60fe37d3cb806483c825118b4f55a6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Unholy Night - The Darkness Hunter (USA) (Aftermarket) (Unl)",
+          "hash": "f576939ea198dd4efd11f23a358f1e24",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

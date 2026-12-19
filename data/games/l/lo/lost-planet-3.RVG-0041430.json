@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041430",
+  "title": "Lost Planet 3",
+  "releases": [
+    {
+      "id": "RVR-0042094",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Lost Planet 3 (Europe) (En,Ja,Fr,De,Es,It,Pt,Pl,Ru)",
+          "serial": "BLES-01685",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lost Planet 3 (Japan) (En,Ja,Fr,De,Es,It,Pt,Pl,Ru)",
+          "serial": "BLJM-60490",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lost Planet 3 (USA, Asia) (En,Ja,Fr,De,Es,It,Pt,Pl,Ru)",
+          "serial": "BLAS-50623, BLUS-31020",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

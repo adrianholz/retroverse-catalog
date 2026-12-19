@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028517",
+  "title": "Burning Road",
+  "releases": [
+    {
+      "id": "RVR-0029181",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Burning Road (Europe)",
+          "serial": "SLES-00345",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burning Road (Japan)",
+          "serial": "SLPS-00518",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burning Road (USA)",
+          "serial": "SLUS-00324",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045020",
+  "title": "Crash Bandicoot - The Wrath of Cortex",
+  "releases": [
+    {
+      "id": "RVR-0045684",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Crash Bandicoot - The Wrath of Cortex (Asia)",
+          "serial": "VU-003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash Bandicoot - The Wrath of Cortex (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+          "serial": "VV-001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash Bandicoot - The Wrath of Cortex (USA)",
+          "serial": "VU-003",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

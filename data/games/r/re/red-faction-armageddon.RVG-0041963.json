@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041963",
+  "title": "Red Faction - Armageddon",
+  "releases": [
+    {
+      "id": "RVR-0042627",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Red Faction - Armageddon (Europe) (En,Fr,De,Es,It,Ru)",
+          "serial": "BLES-00991",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Faction - Armageddon (Japan)",
+          "serial": "BLJS-10126",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Faction - Armageddon (USA, Korea) (En,Fr)",
+          "serial": "BLKS-20289, BLUS-30585",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

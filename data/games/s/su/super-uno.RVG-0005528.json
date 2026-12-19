@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005528",
+  "title": "Super Uno",
+  "year": 1993,
+  "developer": "Tomy",
+  "releases": [
+    {
+      "id": "RVR-0005567",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Super Uno (Japan)",
+          "hash": "de0738cf93d84da56719d7ea2165ae73",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Uno (Japan) (Rev 1)",
+          "hash": "089292c3c040be5c976a76f1159390c5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

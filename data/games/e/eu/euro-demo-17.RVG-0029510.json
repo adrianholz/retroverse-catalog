@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029510",
+  "title": "Euro Demo 17",
+  "releases": [
+    {
+      "id": "RVR-0030174",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Euro Demo 17 (Europe)",
+          "serial": "SCED-00369",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 17 (France)",
+          "serial": "SCED-00780",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

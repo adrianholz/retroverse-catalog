@@ -1,0 +1,67 @@
+{
+  "id": "RVG-0000427",
+  "title": "DuckTales 2",
+  "year": 1991,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0000427",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "DuckTales 2 (Europe)",
+          "hash": "e5a2d5737f0337711bdceb1d97f71054",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DuckTales 2 (France)",
+          "hash": "fd8063c49ca47b41df2e0e5017a68c70",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DuckTales 2 (Germany)",
+          "hash": "1871488dadc879cbc2de8e2e6bc8dd24",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DuckTales 2 (Japan)",
+          "hash": "1c934227cce06d04d68da344e77a1c29",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DuckTales 2 (USA)",
+          "hash": "b8592879590cddec02fe077217562d00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DuckTales 2 (World) (The Disney Afternoon Collection)",
+          "hash": "4bd21b7b877c7c785f7807e27cac7316",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007181",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "DuckTales 2 (Europe)",
+          "hash": "2eee88360aa199b7adc9d9c6647e0809",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DuckTales 2 (Japan)",
+          "hash": "665b9ef961ee82edb8db54b3eb5152fd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DuckTales 2 (USA)",
+          "hash": "b4e5876c5acedd12b62e25a12973a4ae",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

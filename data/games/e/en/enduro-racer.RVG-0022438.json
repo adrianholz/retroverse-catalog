@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022438",
+  "title": "Enduro Racer",
+  "year": 1987,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022697",
+      "system": "mastersystem",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Enduro Racer (Japan) (En)",
+          "hash": "a94de92b078911e71c246679c8992da1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Enduro Racer (USA, Europe, Brazil) (En)",
+          "hash": "06779a1a9dbada60efb1f37e37040a5b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

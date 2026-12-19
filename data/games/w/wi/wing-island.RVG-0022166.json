@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0022166",
+  "title": "Wing Island",
+  "releases": [
+    {
+      "id": "RVR-0022417",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Wing Island (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RWIP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wing Island (Japan)",
+          "serial": "RVL-RWIJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wing Island (USA) (En,Fr,Es)",
+          "serial": "RVL-RWIE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045621",
+  "title": "Official Xbox Magazine Game Disc 48",
+  "releases": [
+    {
+      "id": "RVR-0046285",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Official Xbox Magazine Game Disc 48 (Europe) (Fr,Es,It,Pt)",
+          "serial": "IM-048",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official Xbox Magazine Game Disc 48 (UK, Australia)",
+          "serial": "IM-048",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official Xbox Magazine Game Disc 48 (USA)",
+          "serial": "IM-077",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0029278",
+  "title": "Doom",
+  "releases": [
+    {
+      "id": "RVR-0029942",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Doom (Europe)",
+          "serial": "SLES-00132",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doom (Europe) (EDC)",
+          "serial": "SLES-00132",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doom (Europe) (One Level Demo Disc)",
+          "serial": "SLES-00157",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doom (Japan)",
+          "serial": "SLPS-00308",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doom (USA)",
+          "serial": "SLUS-00077",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doom (USA) (Rev 1)",
+          "serial": "SLUS-00077",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039344",
+  "title": "Snow",
+  "releases": [
+    {
+      "id": "RVR-0040008",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Snow (Japan)",
+          "serial": "SLPS-25342",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Snow (Japan) (Shokai Genteiban)",
+          "serial": "SLPS-25332",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018749",
+  "title": "Radiant Historia - Perfect Chronology",
+  "releases": [
+    {
+      "id": "RVR-0019000",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Radiant Historia - Perfect Chronology (Europe)",
+          "serial": "CTR-P-BRBP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Radiant Historia - Perfect Chronology (Japan)",
+          "serial": "CTR-P-BRBJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Radiant Historia - Perfect Chronology (USA)",
+          "serial": "CTR-P-BRBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

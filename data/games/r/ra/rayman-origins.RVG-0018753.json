@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0018753",
+  "title": "Rayman Origins",
+  "releases": [
+    {
+      "id": "RVR-0019004",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Rayman Origins (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CTR-P-ARMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman Origins (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)",
+          "serial": "CTR-P-ARMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman Origins (Japan)",
+          "serial": "CTR-P-ARMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman Origins (USA) (En,Fr,Es)",
+          "serial": "CTR-P-ARME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

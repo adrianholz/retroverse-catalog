@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0012415",
+  "title": "Rayman IV",
+  "releases": [
+    {
+      "id": "RVR-0012665",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Rayman IV (Russia) (Unl)",
+          "hash": "b873e7eb99e10a34958cfddcb1a66e9e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman IV (USA) (Unl)",
+          "hash": "b504e9661ab08f4afd15ead4c1bedb67",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

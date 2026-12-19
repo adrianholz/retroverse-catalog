@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045964",
+  "title": "Tiger Woods PGA Tour 2004",
+  "releases": [
+    {
+      "id": "RVR-0046628",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 2004 (Europe)",
+          "serial": "EA-058",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 2004 (Korea)",
+          "serial": "EA-058",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 2004 (USA)",
+          "serial": "EA-058",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040281",
+  "title": "Worms 3D",
+  "releases": [
+    {
+      "id": "RVR-0040945",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Worms 3D (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51843",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms 3D (USA) (En,Fr)",
+          "serial": "SLUS-20894",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

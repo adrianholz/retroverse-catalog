@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0004516",
+  "title": "Kirby's Dream Course",
+  "year": 1995,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0004545",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Kirby's Dream Course (Europe)",
+          "hash": "b757f3031fb7698925cf9eb8d3b343a1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby's Dream Course (Europe) (Virtual Console)",
+          "hash": "19210650d363b30fb11c0a679826a619",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby's Dream Course (USA)",
+          "hash": "3f2ee922cd23c9c211777be1d26ea2a8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby's Dream Course (USA, Europe) (Virtual Console, Switch Online)",
+          "hash": "fcca9e2e13c959075badb1e8f6ddff46",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

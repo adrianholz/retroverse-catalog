@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049141",
+  "title": "Chopper Command",
+  "year": 1982,
+  "developer": "Activision",
+  "releases": [
+    {
+      "id": "RVR-0049837",
+      "system": "atari2600",
+      "year": 1982,
+      "versions": [
+        {
+          "name": "Chopper Command (Europe)",
+          "hash": "114c599454d32f74c728a6e1f71012ba",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chopper Command (USA)",
+          "hash": "c1cb228470a87beb5f36e90ac745da26",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

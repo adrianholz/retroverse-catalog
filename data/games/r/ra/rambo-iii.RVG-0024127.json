@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024127",
+  "title": "Rambo III",
+  "year": 1989,
+  "releases": [
+    {
+      "id": "RVR-0024702",
+      "system": "megadrive",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Rambo III (Japan, USA) (En,Ja)",
+          "hash": "a5904e2515d2d0a402a83de41bcb4c26",
+          "serial": "00054010-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rambo III (USA, Europe, Korea) (En,Ja) (Rev A)",
+          "hash": "d0140fde92f051cde0b986b854f28e99",
+          "serial": "00054010-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

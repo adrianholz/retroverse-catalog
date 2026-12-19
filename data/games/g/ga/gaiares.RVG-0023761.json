@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0023761",
+  "title": "Gaiares",
+  "developer": "Telenet",
+  "releases": [
+    {
+      "id": "RVR-0024247",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Gaiares (Japan, USA) (En)",
+          "hash": "47e140ae1e70984e6cd638e6e8f8485f",
+          "serial": "T-49013-03",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gaiares (World) (Evercade)",
+          "hash": "dfbeb6247b156be132ee01fb5b3f8763",
+          "serial": "T-49013-03",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gaiares (World) (Retro-Bit)",
+          "hash": "f8b42c7e540aa8a6c1594a4b88320bc3",
+          "serial": "T-49013--03",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

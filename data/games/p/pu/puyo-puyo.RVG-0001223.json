@@ -1,0 +1,61 @@
+{
+  "id": "RVG-0001223",
+  "title": "Puyo Puyo",
+  "year": 1992,
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0001223",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Puyo Puyo (Japan)",
+          "hash": "f79056d88c1d3d3443d9a12f76da60d9",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007856",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Puyo Puyo (Japan) (Rev 1) (SGB Enhanced)",
+          "hash": "300ea2593b2c29c3950fed23d672e11e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puyo Puyo (Japan) (SGB Enhanced)",
+          "hash": "1a181f068d715c4ca350fb168fb9dd8a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023633",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Puyo Puyo (Japan) (En,Ja)",
+          "hash": "a5fce989c4fcf6faf37c5a1779df8a22",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024683",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Puyo Puyo (Japan)",
+          "hash": "c723d1079157ab78e160b26ac5091d74",
+          "serial": "G-4082-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

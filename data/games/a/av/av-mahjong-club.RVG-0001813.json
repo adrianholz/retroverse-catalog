@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0001813",
+  "title": "AV Mahjong Club",
+  "releases": [
+    {
+      "id": "RVR-0001813",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "AV Mahjong Club (Japan) (Unl)",
+          "hash": "16c8c057eb2697e44f26e759c676cfe1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "AV Mahjong Club (Japan) (v1.1) (Unl)",
+          "hash": "078a8cf0740ec12cf111ddcf4df83511",
+          "source": "libretro-database"
+        },
+        {
+          "name": "AV Mahjong Club (Taiwan) (Ja) (Unl)",
+          "hash": "f2d588b69a5b6101777ff78929b73733",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

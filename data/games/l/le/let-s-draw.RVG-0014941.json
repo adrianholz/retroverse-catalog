@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0014941",
+  "title": "Let's Draw!",
+  "releases": [
+    {
+      "id": "RVR-0015191",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Let's Draw! (Europe) (En,Es,It)",
+          "serial": "YJZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Let's Draw! (Europe) (Fr,De,Nl)",
+          "serial": "YJZX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Let's Draw! (Europe) (Sv,No,Da)",
+          "serial": "YJZY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Let's Draw! (USA) (En,Fr,Es)",
+          "serial": "YJZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

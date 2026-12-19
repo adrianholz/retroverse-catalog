@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040118",
+  "title": "WWE SmackDown! vs. Raw 2006",
+  "releases": [
+    {
+      "id": "RVR-0040782",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "WWE SmackDown! vs. Raw 2006 (Europe, Australia)",
+          "serial": "SLES-53676",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown! vs. Raw 2006 (Italy)",
+          "serial": "SLES-53677",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown! vs. Raw 2006 (Korea)",
+          "serial": "SLKA-25318",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown! vs. Raw 2006 (USA)",
+          "serial": "SLUS-21286",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0035381",
+  "title": "Driv3r",
+  "releases": [
+    {
+      "id": "RVR-0036045",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Driv3r (Europe) (En,Es)",
+          "serial": "SLES-52153",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Driv3r (Europe, Australia) (En,Fr,De,It)",
+          "serial": "SLES-50876",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Driv3r (Japan)",
+          "serial": "SLPM-65741",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Driv3r (Japan) (Taikenban)",
+          "serial": "SLPM-61092",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Driv3r (Korea) (En,Ko)",
+          "serial": "SLKA-25196",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Driv3r (USA, Canada) (En,Fr,Es)",
+          "serial": "SLUS-20587",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

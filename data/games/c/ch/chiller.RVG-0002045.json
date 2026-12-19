@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0002045",
+  "title": "Chiller",
+  "releases": [
+    {
+      "id": "RVR-0002045",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Chiller (Australia) (Unl)",
+          "hash": "52976be77d35c6a910246f2cff3c2e3f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chiller (USA) (ShareData) (Unl)",
+          "hash": "d94ca00e9d082ef63e197860eaeebba8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chiller (USA) (Unl)",
+          "hash": "44123d8f2a9b4555e5021fb0fb699971",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

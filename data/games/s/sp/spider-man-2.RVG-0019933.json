@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0019933",
+  "title": "Spider-Man 2",
+  "releases": [
+    {
+      "id": "RVR-0020184",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Spider-Man 2 (Europe)",
+          "serial": "DL-DOL-GK2P-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 2 (France)",
+          "serial": "DL-DOL-GK2F-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 2 (Germany)",
+          "serial": "DL-DOL-GK2D-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 2 (Italy)",
+          "serial": "DL-DOL-GK2I-ITA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 2 (USA)",
+          "serial": "DL-DOL-GK2E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0021430",
+  "title": "New Super Mario Bros. Wii",
+  "releases": [
+    {
+      "id": "RVR-0021681",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "New Super Mario Bros. Wii (Asia)",
+          "serial": "RVL-SMNW-CHT-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New Super Mario Bros. Wii (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "RVL-SMNP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New Super Mario Bros. Wii (Europe) (En,Fr,De,Es,It) (Rev 2)",
+          "serial": "RVL-SMNP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New Super Mario Bros. Wii (Japan) (Rev 1)",
+          "serial": "RVL-SMNJ-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New Super Mario Bros. Wii (Japan) (Rev 2)",
+          "serial": "RVL-SMNJ-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New Super Mario Bros. Wii (Korea)",
+          "serial": "RVL-SMNK-KOR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New Super Mario Bros. Wii (USA) (En,Fr,Es) (Rev 1)",
+          "serial": "RVL-SMNE-USA-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New Super Mario Bros. Wii (USA) (En,Fr,Es) (Rev 2)",
+          "serial": "RVL-SMNE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

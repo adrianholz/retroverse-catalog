@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020044",
+  "title": "WWE Crush Hour",
+  "releases": [
+    {
+      "id": "RVR-0020295",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "WWE Crush Hour (Europe)",
+          "serial": "DL-DOL-GCHP-EUR, DL-DOL-GCHP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE Crush Hour (USA)",
+          "serial": "DL-DOL-GCHE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

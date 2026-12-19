@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049795",
+  "title": "Midnight Mutants",
+  "developer": "Radioactive Software",
+  "releases": [
+    {
+      "id": "RVR-0050567",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Midnight Mutants (Europe)",
+          "hash": "6794ea31570eba0b88a0bf1ead3f3f1b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midnight Mutants (USA)",
+          "hash": "bc1e905db1008493a9632aa83ab4682b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

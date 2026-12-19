@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0005375",
+  "title": "Super Game Boy",
+  "releases": [
+    {
+      "id": "RVR-0005414",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Super Game Boy (Japan, USA) (En)",
+          "hash": "6a702a9c6c110863ace946321b871632",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Game Boy (Japan, USA) (En) (Rev 1)",
+          "hash": "a4d4d35c827aedbda3eece1af0b57902",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Game Boy (World) (Rev 2)",
+          "hash": "b15ddb15721c657d82c5bab6db982ee9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

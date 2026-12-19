@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011743",
+  "title": "Rocky",
+  "year": 2002,
+  "developer": "Virtucraft",
+  "releases": [
+    {
+      "id": "RVR-0011987",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Rocky (Europe) (En,Fr,De,Es,It)",
+          "hash": "5ae5f07bd435a1bab5ad2d505aaaf035",
+          "serial": "AROP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rocky (USA) (En,Fr,De,Es,It)",
+          "hash": "d275e7110627f4456dc8d544166b55e9",
+          "serial": "AR8E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

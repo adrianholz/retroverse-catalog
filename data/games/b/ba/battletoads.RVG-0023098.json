@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023098",
+  "title": "Battletoads",
+  "year": 1993,
+  "developer": "Arc System Works",
+  "releases": [
+    {
+      "id": "RVR-0023384",
+      "system": "gamegear",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Battletoads (Japan, Europe) (En)",
+          "hash": "2b4eb4c0fddd1753daac8fd8e043e883",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battletoads (USA)",
+          "hash": "643536bfaf945e8fa8a22de8d4653d83",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

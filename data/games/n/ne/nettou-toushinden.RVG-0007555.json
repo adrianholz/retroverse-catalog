@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007555",
+  "title": "Nettou Toushinden",
+  "year": 1996,
+  "developer": "Tamsoft",
+  "releases": [
+    {
+      "id": "RVR-0007694",
+      "system": "gb",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Nettou Toushinden (Japan) (Rev 1) (SGB Enhanced)",
+          "hash": "a093e160d18423bdaa2d6bf22f5f32a0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nettou Toushinden (Japan) (SGB Enhanced)",
+          "hash": "d14502bcdcf71e9e16476b5077c03945",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

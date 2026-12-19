@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0004418",
+  "title": "Jim Power - The Lost Dimension in 3D",
+  "year": 1993,
+  "developer": "Loriciel",
+  "releases": [
+    {
+      "id": "RVR-0004446",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Jim Power - The Lost Dimension in 3D (Europe) (Proto)",
+          "hash": "b21879350ba7f3c4cf4d624479ce3396",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jim Power - The Lost Dimension in 3D (USA)",
+          "hash": "15cfcc91489c344d82afe791a3f17261",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jim Power - The Lost Dimension in 3D (World) (Piko Interactive)",
+          "hash": "73ff5eab8894ae3bb1f09d75e063d064",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jim Power - The Lost Dimension in 3D (World) (Piko Interactive) (Enhanced)",
+          "hash": "43a52c684b49748772ac4fd2a3b324f3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jim Power - The Lost Dimension in 3D (World) (QUByte Classics)",
+          "hash": "318cd0a7e9d2936f366dbafae1fd1139",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024360",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Jim Power - The Lost Dimension in 3D (World)",
+          "hash": "41a3e2f168651ca46697457453d9b5b8",
+          "serial": "T-107036-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "RVG-0005326",
+  "title": "Super Donkey Kong",
+  "year": 1994,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0005365",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Super Donkey Kong (Japan)",
+          "hash": "a9b65f074001e139d42e80fa8e8bb023",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Donkey Kong (Japan) (Rev 1)",
+          "hash": "5d4890ace4f1ace435cbe9b74b0b16cd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Donkey Kong (Japan) (Rev 1) (Virtual Console, Classic Mini, Switch Online)",
+          "hash": "e07b40854a1947ef38951d8e2ceac3bd",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0012195",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Super Donkey Kong (Japan)",
+          "hash": "67b7e6fab2a954aba194be3c60aeacee",
+          "serial": "A5NJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

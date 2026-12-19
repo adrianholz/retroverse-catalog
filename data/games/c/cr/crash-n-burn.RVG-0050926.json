@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0050926",
+  "title": "Crash 'n Burn",
+  "releases": [
+    {
+      "id": "RVR-0051728",
+      "system": "3do",
+      "versions": [
+        {
+          "name": "Crash 'n Burn (Japan)",
+          "serial": "FZ-SJ1851",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash 'n Burn (USA) (Not for Resale)",
+          "serial": "DFJN5002ZAZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash 'n Burn (USA, Korea)",
+          "serial": "GDT-GA-081",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

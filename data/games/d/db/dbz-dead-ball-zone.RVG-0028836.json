@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028836",
+  "title": "DBZ - Dead Ball Zone",
+  "releases": [
+    {
+      "id": "RVR-0029500",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "DBZ - Dead Ball Zone (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-01040",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DBZ - Dead Ball Zone (USA) (En,Fr,De,Es,It)",
+          "serial": "SLUS-00658",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

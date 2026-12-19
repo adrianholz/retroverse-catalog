@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019600",
+  "title": "Lara Croft Tomb Raider - Legend",
+  "releases": [
+    {
+      "id": "RVR-0019851",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Lara Croft Tomb Raider - Legend (Europe)",
+          "serial": "DL-DOL-GL8P-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lara Croft Tomb Raider - Legend (France)",
+          "serial": "DL-DOL-GL8F-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lara Croft Tomb Raider - Legend (Germany)",
+          "serial": "DL-DOL-GL8D-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lara Croft Tomb Raider - Legend (USA)",
+          "serial": "DL-DOL-GL8E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

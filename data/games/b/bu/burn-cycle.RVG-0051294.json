@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0051294",
+  "title": "Burn-Cycle",
+  "releases": [
+    {
+      "id": "RVR-0052096",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Burn-Cycle (France) (Jeu)",
+          "serial": "812-0127",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burn-Cycle (Germany) (Das Spiel)",
+          "serial": "813-0118",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burn-Cycle (Italy) (Il Gioco)",
+          "serial": "815-0102",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burn-Cycle (Spain) (El Juego)",
+          "serial": "816-0057",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burn-Cycle (USA, Europe) (Disc 1) (The Game)",
+          "serial": "310690145-2, 810-0114",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

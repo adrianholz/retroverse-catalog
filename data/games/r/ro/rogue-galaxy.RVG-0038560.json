@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0038560",
+  "title": "Rogue Galaxy",
+  "releases": [
+    {
+      "id": "RVR-0039224",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Rogue Galaxy (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-54552",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rogue Galaxy (Japan)",
+          "serial": "SCPS-15102",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rogue Galaxy (Korea)",
+          "serial": "SCKA-30005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rogue Galaxy (USA)",
+          "serial": "SCUS-97490",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

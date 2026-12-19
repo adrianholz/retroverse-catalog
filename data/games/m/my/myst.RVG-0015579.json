@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015579",
+  "title": "Myst",
+  "releases": [
+    {
+      "id": "RVR-0015829",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Myst (Europe) (En,Fr,De)",
+          "serial": "YMYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myst (USA) (En,Fr)",
+          "serial": "YMYE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myst (USA) (En,Fr) (Rev 1)",
+          "serial": "YMYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

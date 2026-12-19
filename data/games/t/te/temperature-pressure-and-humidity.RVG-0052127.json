@@ -1,0 +1,17 @@
+{
+  "id": "RVG-0052127",
+  "title": "Temperature, Pressure and Humidity",
+  "releases": [
+    {
+      "id": "RVR-0052929",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Temperature, Pressure and Humidity (USA)",
+          "serial": "084011",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

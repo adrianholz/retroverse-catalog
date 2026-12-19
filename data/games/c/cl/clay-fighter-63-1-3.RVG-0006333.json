@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006333",
+  "title": "Clay Fighter 63 1-3",
+  "year": 1997,
+  "developer": "Interplay Productions",
+  "releases": [
+    {
+      "id": "RVR-0006379",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Clay Fighter 63 1-3 (Europe)",
+          "hash": "41965b533f3dd95663361d9df68b0c1f",
+          "serial": "NCFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Clay Fighter 63 1-3 (USA)",
+          "hash": "3207bf22e305c488109b09a03706f36f",
+          "serial": "NCFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

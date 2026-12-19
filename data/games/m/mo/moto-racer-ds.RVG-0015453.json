@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015453",
+  "title": "Moto Racer DS",
+  "releases": [
+    {
+      "id": "RVR-0015703",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Moto Racer DS (Europe) (En,Fr,De,Es,It)",
+          "serial": "CMTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Moto Racer DS (USA) (En,Fr,Es)",
+          "serial": "CMTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

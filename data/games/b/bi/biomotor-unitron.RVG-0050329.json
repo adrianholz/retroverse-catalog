@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0050329",
+  "title": "Biomotor Unitron",
+  "year": 1999,
+  "developer": "Yumekobo",
+  "releases": [
+    {
+      "id": "RVR-0051120",
+      "system": "ngpc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Biomotor Unitron (Japan)",
+          "hash": "c98b2b19971effcedac7bf2abaf3d485",
+          "serial": "0010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Biomotor Unitron (USA, Europe)",
+          "hash": "f4bbe8cf42074b75c8a911bf7b0562d5",
+          "serial": "0053",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

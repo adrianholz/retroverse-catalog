@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049101",
+  "title": "Blueprint",
+  "developer": "Zilec Electronics",
+  "releases": [
+    {
+      "id": "RVR-0049796",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Blueprint (Europe)",
+          "hash": "2432f33fd278dea5fe6ae94073627fcc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blueprint (USA)",
+          "hash": "33d68c3cd74e5bc4cf0df3716c5848bc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

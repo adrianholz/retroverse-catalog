@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041694",
+  "title": "Need for Speed - Undercover",
+  "releases": [
+    {
+      "id": "RVR-0042358",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Need for Speed - Undercover (Asia)",
+          "serial": "BLAS-50081",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Undercover (Europe)",
+          "serial": "BLES-00449",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Undercover (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi,Pl,Ru,Cs,Hu)",
+          "serial": "BLES-00450",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Undercover (Japan)",
+          "serial": "BLJM-60115",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Undercover (USA, Asia) (En,Fr,Es)",
+          "serial": "BLAS-50080, BLKS-20096, BLUS-30248",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

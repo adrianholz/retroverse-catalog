@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032923",
+  "title": "South Park",
+  "releases": [
+    {
+      "id": "RVR-0033587",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "South Park (Europe)",
+          "serial": "SLES-02158",
+          "source": "libretro-database"
+        },
+        {
+          "name": "South Park (USA)",
+          "serial": "SLUS-00936",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

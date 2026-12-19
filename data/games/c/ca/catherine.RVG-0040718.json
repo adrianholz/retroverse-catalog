@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040718",
+  "title": "Catherine",
+  "releases": [
+    {
+      "id": "RVR-0041382",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Catherine (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01459",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Catherine (Japan, Asia)",
+          "serial": "BCAS-20166, BLJM-60215",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Catherine (Korea)",
+          "serial": "BCKS-10161",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Catherine (USA)",
+          "serial": "BLUS-30428",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

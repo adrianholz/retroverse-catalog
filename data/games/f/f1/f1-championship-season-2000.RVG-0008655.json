@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0008655",
+  "title": "F1 Championship Season 2000",
+  "developer": "Tiertex",
+  "releases": [
+    {
+      "id": "RVR-0008858",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "F1 Championship Season 2000 (Brazil) (En,Fr,De,Es,It)",
+          "hash": "18d309e72aba521f792249f8ca0df5da",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 Championship Season 2000 (Europe) (En,Fr,De,Es,It)",
+          "hash": "4448c35bebf32629e23f64c61cc50565",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

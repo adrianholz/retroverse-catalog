@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034624",
+  "title": "Buzz! Brain of the World",
+  "releases": [
+    {
+      "id": "RVR-0035288",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Buzz! Brain of the World (Europe) (En,No,Da)",
+          "serial": "SCES-55423/NOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! Brain of the World (Europe) (En,Pl,Hr)",
+          "serial": "SCES-55424",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! Brain of the World (Scandinavia) (En,Sv,Fi)",
+          "serial": "SCES-55425/FIN",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

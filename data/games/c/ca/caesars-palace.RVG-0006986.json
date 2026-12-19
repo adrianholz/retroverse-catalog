@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0006986",
+  "title": "Caesars Palace",
+  "year": 1991,
+  "developer": "Magnin & Associates",
+  "releases": [
+    {
+      "id": "RVR-0007055",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Caesars Palace (Europe) (En,Fr,De,Es,It)",
+          "hash": "8425e6aa8e841b8a6192476ac600ea81",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Caesars Palace (Japan)",
+          "hash": "b0ef8b9f2ea3e0898b8298a6f076064a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Caesars Palace (USA)",
+          "hash": "ccd1192a634c3358352172abfeb7fb9e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Caesars Palace (USA) (Rev 1)",
+          "hash": "9c9679e4da4daa2ee22f1c35eef03cad",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

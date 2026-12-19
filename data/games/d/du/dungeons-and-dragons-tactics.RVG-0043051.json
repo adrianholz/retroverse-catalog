@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043051",
+  "title": "Dungeons & Dragons - Tactics",
+  "releases": [
+    {
+      "id": "RVR-0043715",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Dungeons & Dragons - Tactics (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00721",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dungeons & Dragons - Tactics (Korea)",
+          "serial": "ULKS-46124",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dungeons & Dragons - Tactics (USA)",
+          "serial": "ULUS-10232",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

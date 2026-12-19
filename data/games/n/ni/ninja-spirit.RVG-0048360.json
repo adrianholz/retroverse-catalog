@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048360",
+  "title": "Ninja Spirit",
+  "year": 1990,
+  "developer": "Irem",
+  "releases": [
+    {
+      "id": "RVR-0049040",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Ninja Spirit (USA)",
+          "hash": "adecf9e9d9be8a300818ad2cc09d49fe",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Spirit (USA, Europe) (Wii U Virtual Console)",
+          "hash": "a0db910d4d1f001711fa2b43d0e09506",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

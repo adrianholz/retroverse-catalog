@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0030810",
+  "title": "The Last Report",
+  "releases": [
+    {
+      "id": "RVR-0031474",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Last Report, The (Europe) (De,Nl)",
+          "serial": "SLES-00020",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Last Report, The (Europe) (En,Fr)",
+          "serial": "SLES-00889",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Last Report, The (Europe) (Es,It)",
+          "serial": "SLES-00029",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Last Report, The (Japan)",
+          "serial": "SLPS-00923",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

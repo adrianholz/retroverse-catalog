@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0002244",
+  "title": "The Escape from Atlantis",
+  "releases": [
+    {
+      "id": "RVR-0002244",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Escape from Atlantis, The (USA) (Aftermarket) (Unl)",
+          "hash": "c5ffeae3393107de5dec7852e5f02e6b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Escape from Atlantis, The (USA) (Proto 1) (Unl)",
+          "hash": "4c58c5403c0f3bb5eb9e4a130f4ad9ad",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Escape from Atlantis, The (USA) (Proto 2) (Unl)",
+          "hash": "473039c69061a1b5fca5c277c4a0622e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

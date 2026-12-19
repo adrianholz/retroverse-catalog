@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0048419",
+  "title": "Soldier Blade",
+  "year": 1992,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0049107",
+      "system": "pcengine",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Soldier Blade (Japan) (En)",
+          "hash": "e78e5212d85d614060ae31135e4f4bfe",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soldier Blade (Japan) (En) (Wii U Virtual Console)",
+          "hash": "2bf37a216d1a7aa60c637c74afdc9268",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soldier Blade (USA)",
+          "hash": "59d23b7af39ea827eceb1d7e2cc363c0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soldier Blade (USA, Europe) (Wii U Virtual Console)",
+          "hash": "441fea810ecb8e453d96ae9501e12e9c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

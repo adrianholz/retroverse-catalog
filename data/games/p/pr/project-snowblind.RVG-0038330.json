@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038330",
+  "title": "Project - Snowblind",
+  "releases": [
+    {
+      "id": "RVR-0038994",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Project - Snowblind (Europe) (Fr,De,Es,It)",
+          "serial": "SLES-53124",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Project - Snowblind (Europe, Australia)",
+          "serial": "SLES-52859",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Project - Snowblind (USA)",
+          "serial": "SLUS-21037, SLUS-21037F",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045865",
+  "title": "Sniper Elite",
+  "releases": [
+    {
+      "id": "RVR-0046529",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Sniper Elite (Europe) (En,Fr,De,Es,It)",
+          "serial": "MI-013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sniper Elite (Germany) (En,Fr,De,Es,It)",
+          "serial": "MI-013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sniper Elite (USA)",
+          "serial": "MI-013",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

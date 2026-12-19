@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0024505",
+  "title": "Baoxiao Sanguo",
+  "developer": "C&E",
+  "releases": [
+    {
+      "id": "RVR-0025152",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Baoxiao Sanguo (Taiwan) (Unl)",
+          "hash": "3e06ff4b7344ee11dc9cd15f307be6e3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baoxiao Sanguo (Taiwan) (Unl) (Alt)",
+          "hash": "3a128ffcb58d1e9c5a931eeb2802ad2f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

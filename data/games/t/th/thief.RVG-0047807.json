@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047807",
+  "title": "Thief",
+  "releases": [
+    {
+      "id": "RVR-0048471",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Thief (Europe) (En,De,It)",
+          "serial": "SQ-2051",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thief (Europe) (Pl,Ru)",
+          "serial": "SQ-2051",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thief (World) (En,Fr,Es)",
+          "serial": "SQ-2051",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

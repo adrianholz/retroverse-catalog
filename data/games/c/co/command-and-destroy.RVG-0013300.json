@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013300",
+  "title": "Command and Destroy",
+  "releases": [
+    {
+      "id": "RVR-0013550",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Command and Destroy (Europe) (En,Fr,De,Es,It)",
+          "serial": "YC5P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Command and Destroy (USA)",
+          "serial": "YC5E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0008232",
+  "title": "Minolta 2162 Adj. Program",
+  "releases": [
+    {
+      "id": "RVR-0008422",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Minolta 2162 Adj. Program (USA) (Unl)",
+          "hash": "bcdea9c2628c4913ee1036c161d69ce0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Minolta 2162 Adj. Program (USA) (Unl) (Alt)",
+          "hash": "4a50476f83a1755918d43b41dc869110",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

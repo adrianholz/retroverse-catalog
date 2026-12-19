@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011452",
+  "title": "Muppet Pinball Mayhem",
+  "year": 2002,
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0011691",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Muppet Pinball Mayhem (Europe)",
+          "hash": "3eac9cd691229b16662a9e124c8fbf66",
+          "serial": "AMWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Muppet Pinball Mayhem (USA)",
+          "hash": "8feee07008288e4df451d639168bf1d0",
+          "serial": "AMWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

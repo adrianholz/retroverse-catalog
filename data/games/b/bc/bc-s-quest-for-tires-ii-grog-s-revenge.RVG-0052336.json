@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0052336",
+  "title": "BC's Quest for Tires II - Grog's Revenge",
+  "developer": "Sydney Development",
+  "releases": [
+    {
+      "id": "RVR-0053141",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "BC's Quest for Tires II - Grog's Revenge (Canada)",
+          "hash": "dcc316df4898d4836c1e430692fd9fd5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BC's Quest for Tires II - Grog's Revenge (USA)",
+          "hash": "a67908b20a85451a47154bdbcf0cd4fd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

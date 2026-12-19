@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032097",
+  "title": "Porsche Challenge",
+  "releases": [
+    {
+      "id": "RVR-0032761",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Porsche Challenge (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-00409",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Porsche Challenge (Japan)",
+          "serial": "SIPS-60016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Porsche Challenge (USA) (En,Fr,Es)",
+          "serial": "SCUS-94187",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

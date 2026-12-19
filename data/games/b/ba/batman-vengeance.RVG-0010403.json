@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010403",
+  "title": "Batman - Vengeance",
+  "year": 2001,
+  "developer": "Ubi Soft Montreal",
+  "releases": [
+    {
+      "id": "RVR-0010626",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Batman - Vengeance (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "fffe680eff483b4d4366964eb7a150d8",
+          "serial": "ABTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman - Vengeance (USA) (En,Fr,Es)",
+          "hash": "06a6d7cd07281747cfe0300700a960fd",
+          "serial": "ABTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

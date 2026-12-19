@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005327",
+  "title": "Super Donkey Kong 2 - Dixie & Diddy",
+  "year": 1995,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0005366",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Super Donkey Kong 2 - Dixie & Diddy (Japan)",
+          "hash": "f65bde686bda6226aea555858a74bb7d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Donkey Kong 2 - Dixie & Diddy (Japan) (Rev 1)",
+          "hash": "b285148df1712acf50162bdbefdcf1e0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Donkey Kong 2 - Dixie & Diddy (Japan) (Rev 1) (Virtual Console)",
+          "hash": "59e89aa4d44ecccdf67070b8532de818",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

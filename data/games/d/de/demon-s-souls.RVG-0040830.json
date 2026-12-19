@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040830",
+  "title": "Demon's Souls",
+  "releases": [
+    {
+      "id": "RVR-0041494",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Demon's Souls (Asia) (En,Zh,Ko)",
+          "serial": "BCAS-20071, BCAS-20115, BCKS-10071",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Demon's Souls (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00932",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Demon's Souls (Japan)",
+          "serial": "BCJS-30022, BCJS-70013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Demon's Souls (USA)",
+          "serial": "BLUS-30443, BLUS-30443GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

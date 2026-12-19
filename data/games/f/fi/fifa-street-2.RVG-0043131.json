@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043131",
+  "title": "FIFA Street 2",
+  "releases": [
+    {
+      "id": "RVR-0043795",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "FIFA Street 2 (Europe) (En,Fr,De)",
+          "serial": "ULES-00264",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Street 2 (Japan)",
+          "serial": "ULJM-05141",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Street 2 (USA)",
+          "serial": "ULUS-10067",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

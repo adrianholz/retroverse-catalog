@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010769",
+  "title": "Extreme Ghostbusters - Code Ecto-1",
+  "year": 2002,
+  "developer": "Magic Pockets",
+  "releases": [
+    {
+      "id": "RVR-0011002",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Extreme Ghostbusters - Code Ecto-1 (Europe) (En,Fr,De,Es,It,Pt)",
+          "hash": "8cbbfc4bac6a08f33e91d7cd6408a660",
+          "serial": "AEGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Extreme Ghostbusters - Code Ecto-1 (USA)",
+          "hash": "ca03360842a7c269f9a46de25d5e779f",
+          "serial": "AEGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

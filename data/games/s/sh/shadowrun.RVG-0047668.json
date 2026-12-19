@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047668",
+  "title": "Shadowrun",
+  "releases": [
+    {
+      "id": "RVR-0048332",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Shadowrun (Europe) (En,Fr,De,It)",
+          "serial": "MS-2006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadowrun (Japan)",
+          "serial": "MS-2006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadowrun (USA) (En,Fr,Es)",
+          "serial": "MS-2006",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

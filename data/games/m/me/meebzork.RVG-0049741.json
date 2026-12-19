@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0049741",
+  "title": "Meebzork",
+  "year": 1983,
+  "releases": [
+    {
+      "id": "RVR-0050472",
+      "system": "atari5200",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Meebzork (USA) (Proto) (1983-05-03)",
+          "hash": "4899c7fb9aa7c3766d5afa887c6fc596",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Meebzork (USA) (Proto) (1983-05-18)",
+          "hash": "472db5b812b40d36a81bf4279cdaa20b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Meebzork (USA) (Proto) (1983-11-16)",
+          "hash": "f64adda6524b21543847b2a7cb90c3f8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

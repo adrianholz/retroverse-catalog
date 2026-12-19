@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017461",
+  "title": "Where the Wild Things Are",
+  "releases": [
+    {
+      "id": "RVR-0017712",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Where the Wild Things Are (Europe) (En,Fr,De,Es,It)",
+          "serial": "CWQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Where the Wild Things Are (USA) (En,Fr,Es)",
+          "serial": "CWQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

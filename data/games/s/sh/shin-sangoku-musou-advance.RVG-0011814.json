@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011814",
+  "title": "Shin Sangoku Musou Advance",
+  "year": 2005,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0012062",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Shin Sangoku Musou Advance (Japan)",
+          "hash": "b4da8d96a5701f91ef8934ee84b8358f",
+          "serial": "B36J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shin Sangoku Musou Advance (Japan) (Rev 1)",
+          "hash": "269015766de9f577b51f3b5c8623c738",
+          "serial": "B36J",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

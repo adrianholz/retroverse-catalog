@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019259",
+  "title": "Disney's Extreme Skate Adventure",
+  "releases": [
+    {
+      "id": "RVR-0019510",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Disney's Extreme Skate Adventure (Europe)",
+          "serial": "DL-DOL-GEXP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's Extreme Skate Adventure (Europe) (Es,It)",
+          "serial": "DL-DOL-GEXY-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's Extreme Skate Adventure (Europe) (Fr,De)",
+          "serial": "DL-DOL-GEXX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's Extreme Skate Adventure (USA)",
+          "serial": "DL-DOL-GEXE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

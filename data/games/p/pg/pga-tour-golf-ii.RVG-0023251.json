@@ -1,0 +1,49 @@
+{
+  "id": "RVG-0023251",
+  "title": "PGA Tour Golf II",
+  "year": 1993,
+  "developer": "Polygames",
+  "releases": [
+    {
+      "id": "RVR-0023600",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "PGA Tour Golf II (USA, Europe)",
+          "hash": "4efd19d797aaa235a397b286debb7a5a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024609",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "PGA Tour Golf II (Japan)",
+          "hash": "2fbdef7aaec61d9b57b425e6a2068295",
+          "serial": "T-106113-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PGA Tour Golf II (USA) (HeartBeat Catalyst)",
+          "hash": "c0f0040844938b88b4ab5f318f6f5610",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PGA Tour Golf II (USA, Europe)",
+          "hash": "a8a4ac77c66d60e862a0dc3b65e2b14d",
+          "serial": "T-50486-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PGA Tour Golf II (USA, Europe) (Rev 1)",
+          "hash": "adb33c74e368ef21b04903eadc6244cf",
+          "serial": "T-50486-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

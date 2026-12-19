@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004949",
+  "title": "Power Piggs of the Dark Age",
+  "year": 1996,
+  "developer": "Radical Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0004982",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Power Piggs of the Dark Age (Europe)",
+          "hash": "5f8560f63751cb09a7aea104b17881e6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Piggs of the Dark Age (USA)",
+          "hash": "d23b8d046b0f29bea0f838ae7d31559a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Piggs of the Dark Age (World) (Evercade)",
+          "hash": "998f04f150c6d34ccb2c41f5b427c787",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

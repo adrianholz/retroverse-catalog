@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033276",
+  "title": "Surf Riders",
+  "releases": [
+    {
+      "id": "RVR-0033940",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Surf Riders (Europe)",
+          "serial": "SLES-02838",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Surf Riders (USA)",
+          "serial": "SLUS-01190",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

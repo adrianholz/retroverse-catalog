@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029913",
+  "title": "Gallop Racer",
+  "releases": [
+    {
+      "id": "RVR-0030577",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Gallop Racer (Japan)",
+          "serial": "SLPS-00507",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gallop Racer (USA)",
+          "serial": "SLUS-00942",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0049567",
+  "title": "Star Trek - Strategic Operations Simulator",
+  "developer": "Sega",
+  "releases": [
+    {
+      "id": "RVR-0050274",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Star Trek - Strategic Operations Simulator (USA)",
+          "hash": "03c3f7ba4585e349dd12bfa7b34b7729",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050507",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Star Trek - Strategic Operations Simulator (USA)",
+          "hash": "c959b65be720a03b5479650a3af5a511",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Trek - Strategic Operations Simulator (USA) (Alt)",
+          "hash": "003646954d3fab877818d0ada756ced1",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053260",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Star Trek - Strategic Operations Simulator (USA)",
+          "hash": "45006eaf52ee16ddcadd1dca68b265c8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

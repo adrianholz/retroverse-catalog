@@ -1,0 +1,49 @@
+{
+  "id": "RVG-0010503",
+  "title": "Cars",
+  "developer": "Helixe",
+  "releases": [
+    {
+      "id": "RVR-0010731",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Cars (Europe) (Es,Pt)",
+          "hash": "0e9df95d854d56a7bed63b79bab40bc1",
+          "serial": "BCAY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cars (Europe) (Fr,Nl)",
+          "hash": "94cda1aa3381f457186908ac3fe82f24",
+          "serial": "BCAX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cars (Europe) (Sv,No,Da,Fi)",
+          "hash": "99581023cbb348a577d461e328646218",
+          "serial": "BCAZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cars (Germany)",
+          "hash": "7031e05fea8257a2658683436b0e3db1",
+          "serial": "BCAD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cars (Japan)",
+          "hash": "2dd75f1b7e8095ab41918fccdd64e1ae",
+          "serial": "BCAJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cars (USA, Europe)",
+          "hash": "214047ac78c08eb59e256f54df9522f2",
+          "serial": "BCAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

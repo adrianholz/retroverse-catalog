@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0019344",
+  "title": "FIFA Football 2004",
+  "releases": [
+    {
+      "id": "RVR-0019595",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "FIFA Football 2004 (Europe)",
+          "serial": "DL-DOL-GXFP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Football 2004 (France)",
+          "serial": "DL-DOL-GXFF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Football 2004 (Germany)",
+          "serial": "DL-DOL-GXFD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Football 2004 (Italy)",
+          "serial": "DL-DOL-GXFI-ITA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Football 2004 (Spain)",
+          "serial": "DL-DOL-GXFS-ESP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

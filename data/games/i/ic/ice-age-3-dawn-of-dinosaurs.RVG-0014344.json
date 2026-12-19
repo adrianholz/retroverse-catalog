@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014344",
+  "title": "Ice Age 3 - Dawn of the Dinosaurs",
+  "releases": [
+    {
+      "id": "RVR-0014594",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Ice Age 3 - Dawn of the Dinosaurs (Europe) (De,Es)",
+          "serial": "CI3X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ice Age 3 - Dawn of the Dinosaurs (Europe) (En,Sv)",
+          "serial": "CI3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ice Age 3 - Dawn of the Dinosaurs (Europe) (Fr,Nl)",
+          "serial": "CI3Y",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

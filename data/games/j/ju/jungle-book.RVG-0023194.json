@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023194",
+  "title": "The Jungle Book",
+  "year": 1994,
+  "developer": "Syrox Developments, Ltd.",
+  "releases": [
+    {
+      "id": "RVR-0023518",
+      "system": "gamegear",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Jungle Book, The (Europe)",
+          "hash": "895e858a9ed0204284fdf247542eb706",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jungle Book, The (USA)",
+          "hash": "9212dda9031449afffa6903921286bea",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

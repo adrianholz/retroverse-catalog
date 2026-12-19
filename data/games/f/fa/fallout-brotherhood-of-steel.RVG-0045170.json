@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045170",
+  "title": "Fallout - Brotherhood of Steel",
+  "releases": [
+    {
+      "id": "RVR-0045834",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Fallout - Brotherhood of Steel (Europe) (En,Es,It)",
+          "serial": "IP-008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fallout - Brotherhood of Steel (Europe) (En,Fr,De)",
+          "serial": "IP-008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fallout - Brotherhood of Steel (USA)",
+          "serial": "IP-008",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

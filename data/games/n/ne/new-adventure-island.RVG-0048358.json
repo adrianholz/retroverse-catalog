@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048358",
+  "title": "New Adventure Island",
+  "year": 1992,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0049036",
+      "system": "pcengine",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "New Adventure Island (USA)",
+          "hash": "254434d0b15618dcff7c88d5ebdde248",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New Adventure Island (USA, Europe) (Wii U Virtual Console)",
+          "hash": "ba0b49331b376dc19e93f77dfa6425d2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

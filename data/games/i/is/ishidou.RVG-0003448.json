@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0003448",
+  "title": "Ishidou",
+  "year": 1990,
+  "developer": "Software Resources International",
+  "releases": [
+    {
+      "id": "RVR-0003456",
+      "system": "fds",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Ishidou (Japan) (Disk Writer)",
+          "hash": "47858572048a5cb0b9801ea7ee51461a",
+          "serial": "ISD",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

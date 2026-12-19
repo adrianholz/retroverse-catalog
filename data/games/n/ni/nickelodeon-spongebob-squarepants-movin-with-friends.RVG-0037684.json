@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037684",
+  "title": "Nickelodeon SpongeBob SquarePants - Movin' with Friends",
+  "releases": [
+    {
+      "id": "RVR-0038348",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Nickelodeon SpongeBob SquarePants - Movin' with Friends (Europe)",
+          "serial": "SLES-52906",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon SpongeBob SquarePants - Movin' with Friends (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-52907/GER",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon SpongeBob SquarePants - Movin' with Friends (Korea)",
+          "serial": "SLKA-25245",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

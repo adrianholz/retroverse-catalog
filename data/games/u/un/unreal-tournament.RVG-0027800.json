@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027800",
+  "title": "Unreal Tournament",
+  "releases": [
+    {
+      "id": "RVR-0028464",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Unreal Tournament (Europe)",
+          "serial": "T-15113D-05, T-15113D-09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Unreal Tournament (USA) (En,Fr,De,Es,It)",
+          "serial": "T-15125N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

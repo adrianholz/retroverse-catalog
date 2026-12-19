@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028631",
+  "title": "Chicken Run",
+  "releases": [
+    {
+      "id": "RVR-0029295",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Chicken Run (Europe)",
+          "serial": "SLES-03188",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chicken Run (Europe) (Fr,De,Es,It)",
+          "serial": "SLES-03285",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chicken Run (USA)",
+          "serial": "SLUS-01304",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

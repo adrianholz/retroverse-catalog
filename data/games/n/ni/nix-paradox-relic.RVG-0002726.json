@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0002726",
+  "title": "Nix - The Paradox Relic",
+  "releases": [
+    {
+      "id": "RVR-0002726",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Nix - The Paradox Relic (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "91b228fcf85e329ec9b3ecd2908e68fd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nix - The Paradox Relic (World) (Demo 2) (Byte-Off 2019) (Aftermarket) (Unl)",
+          "hash": "f845402845c9f23b90e59129b126fa73",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nix - The Paradox Relic (World) (Demo 3) (Aftermarket) (Unl)",
+          "hash": "3411a081d5211003d708c00545723ffb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

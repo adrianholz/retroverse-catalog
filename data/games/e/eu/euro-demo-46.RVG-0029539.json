@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029539",
+  "title": "Euro Demo 46",
+  "releases": [
+    {
+      "id": "RVR-0030203",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Euro Demo 46 (Europe)",
+          "serial": "SCED-01820",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 46 (France)",
+          "serial": "SCED-02650",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

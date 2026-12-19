@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036384",
+  "title": "International Superstar Soccer",
+  "releases": [
+    {
+      "id": "RVR-0037048",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "International Superstar Soccer (Europe) (En,De)",
+          "serial": "SLES-50039",
+          "source": "libretro-database"
+        },
+        {
+          "name": "International Superstar Soccer (Europe) (Fr,Es,It)",
+          "serial": "SLES-50060",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

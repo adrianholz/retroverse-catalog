@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015039",
+  "title": "M&M's - Break 'em",
+  "releases": [
+    {
+      "id": "RVR-0015289",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "M&M's - Break 'em (Europe) (En,Fr,De,Es,It)",
+          "serial": "A2VP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "M&M's - Break 'em (USA)",
+          "serial": "A2VE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "M&M's - Break 'em (USA) (Rev 1)",
+          "serial": "A2VE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

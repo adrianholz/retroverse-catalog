@@ -1,0 +1,112 @@
+{
+  "id": "RVG-0001149",
+  "title": "Pac-Man",
+  "year": 1990,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0001149",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Pac-Man (Europe)",
+          "hash": "397164fddfbb1ba87734f6f56887dfab",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man (Japan) (En)",
+          "hash": "991118f99cde0ad3fb2bf452d038e93b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man (Japan) (En) (Rev 1)",
+          "hash": "e4cc2e365fe5d0a43bb538981ab37bfd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man (Japan) (En) (Rev 2)",
+          "hash": "10a12b5840a13e8f3a61885c44bf3b8d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man (USA) (Namco)",
+          "hash": "ca606bd8a875a396d52735c3bb84fa67",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man (USA) (Namco) (Virtual Console)",
+          "hash": "bf3a94cd5fc5a8a5733fb5776831fb62",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man (USA) (Tengen)",
+          "hash": "c4ae6cc4e981a8316429572409018dc8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man (World) (Evercade)",
+          "hash": "ee0ceaec71ea26a22cef74d77b4a675d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man (World) (Rev 1) (Namcot Collection, Namco Museum Archives Vol 1)",
+          "hash": "a9cbf8f3becf919a0228abb8b88ecf9c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0003503",
+      "system": "fds",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Pac-Man (Japan) (Disk Writer)",
+          "hash": "f1b5db7482fed253196ca299b67db218",
+          "serial": "PAC",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007741",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Pac-Man (Europe)",
+          "hash": "cd9027e147f4605f26ee261c537441b3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man (Japan) (En)",
+          "hash": "1a76705a7617c4f2c54ecf60d89bd0ae",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man (USA)",
+          "hash": "f6b898bfaa367ac1b0782a363cd098c7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023602",
+      "system": "gamegear",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Pac-Man (Japan) (En)",
+          "hash": "e6985998d25d6c4fe36c2b8041244bb4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man (USA)",
+          "hash": "8b8663cf7ef0a0bd595306fe28957441",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

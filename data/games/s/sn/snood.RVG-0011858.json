@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011858",
+  "title": "Snood",
+  "year": 2001,
+  "developer": "Rebellion",
+  "releases": [
+    {
+      "id": "RVR-0012106",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Snood (Europe) (En,Fr,De,Es,It)",
+          "hash": "a9572991316ac2e105abfec80aaeb02e",
+          "serial": "ASQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Snood (USA)",
+          "hash": "66f4a5a101822a779fdfecf366e73c96",
+          "serial": "ASQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

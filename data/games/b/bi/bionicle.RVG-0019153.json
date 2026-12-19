@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019153",
+  "title": "Bionicle",
+  "releases": [
+    {
+      "id": "RVR-0019404",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Bionicle (Europe) (En,Fr,De,Es,It,Da)",
+          "serial": "DL-DOL-GVOP-EUR, DL-DOL-GVOP-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bionicle (USA)",
+          "serial": "DL-DOL-GVOE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0010672",
+  "title": "Donkey Kong Country 2",
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0010902",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Donkey Kong Country 2 (Europe) (En,Fr,De,Es,It)",
+          "hash": "86a1c5aae8afe04acaf1ae475249e9ba",
+          "serial": "B2DP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong Country 2 (USA)",
+          "hash": "a1f160ee30ed36edea341a6f1c6a4efc",
+          "serial": "B2DE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

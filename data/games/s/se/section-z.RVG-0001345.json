@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0001345",
+  "title": "Section-Z",
+  "year": 1987,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0001345",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Section-Z (Europe)",
+          "hash": "1a0f1ade26eb0cbcb01c8bcc9ef9a8c9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Section-Z (USA)",
+          "hash": "0240c05847a7dbe19068779ad1512ee9",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0003524",
+      "system": "fds",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Section-Z (Japan)",
+          "hash": "068af7ea21cce8574f1c835c579571ae",
+          "serial": "SCZ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

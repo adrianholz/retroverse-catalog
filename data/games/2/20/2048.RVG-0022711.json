@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0022711",
+  "title": "2048",
+  "releases": [
+    {
+      "id": "RVR-0022982",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "2048 (World) (Aftermarket) (Unl)",
+          "hash": "133fddd53399cd899eb27b5a064e680e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "2048 (World) (v1.01) (Aftermarket) (Unl)",
+          "hash": "8cdf437c503d8a70adb626c0b3b44873",
+          "source": "libretro-database"
+        },
+        {
+          "name": "2048 (World) (v1.02) (Aftermarket) (Unl)",
+          "hash": "bf9eb8c06389d211cb71e0408a86677d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

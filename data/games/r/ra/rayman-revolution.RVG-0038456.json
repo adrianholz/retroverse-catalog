@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038456",
+  "title": "Rayman Revolution",
+  "releases": [
+    {
+      "id": "RVR-0039120",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Rayman Revolution (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50044",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman Revolution (Japan)",
+          "serial": "SLPS-25029",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman Revolution (Korea) (En,Fr,De,Es,It)",
+          "serial": "SLPM-67519",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

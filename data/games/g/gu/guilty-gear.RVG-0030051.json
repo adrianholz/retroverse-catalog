@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0030051",
+  "title": "Guilty Gear",
+  "releases": [
+    {
+      "id": "RVR-0030715",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Guilty Gear (Europe)",
+          "serial": "SLES-02494",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear (Japan)",
+          "serial": "SLPS-01357",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear (Japan) (Rev 1)",
+          "serial": "SLPS-02273",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear (Japan) (Taikenban)",
+          "serial": "SLPM-80302",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear (USA)",
+          "serial": "SLUS-00772",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear (USA) (Rev 1)",
+          "serial": "SLUS-00772",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

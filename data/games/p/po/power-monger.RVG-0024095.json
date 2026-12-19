@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0024095",
+  "title": "Power Monger",
+  "developer": "Bullfrog",
+  "releases": [
+    {
+      "id": "RVR-0024661",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Power Monger (Japan, Korea) (Ja)",
+          "hash": "4096d4e55de03b6999e1663a91b89b74",
+          "serial": "T-106103-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Monger (USA, Europe)",
+          "hash": "72db40c6dd4046e02fa068ccce6f21b1",
+          "serial": "T-50426-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

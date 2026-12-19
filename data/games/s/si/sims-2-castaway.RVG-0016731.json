@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016731",
+  "title": "The Sims 2 - Castaway",
+  "releases": [
+    {
+      "id": "RVR-0016981",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Sims 2, The - Castaway (Europe) (En,Fr,De,Es,It,Nl,Pt)",
+          "serial": "YS2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sims 2, The - Castaway (Korea)",
+          "serial": "YS2K",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sims 2, The - Castaway (USA) (En,Fr,De,Es,It,Nl,Pt)",
+          "serial": "YS2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

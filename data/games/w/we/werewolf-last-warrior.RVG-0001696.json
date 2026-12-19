@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0001696",
+  "title": "Werewolf - The Last Warrior",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0001696",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Werewolf - The Last Warrior (Europe)",
+          "hash": "8fc182dc7847bf0b2c5dbf4da47146b1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Werewolf - The Last Warrior (USA)",
+          "hash": "eb0030981c6ce9066ae9735d9a3b7273",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010344",
+  "title": "Around the World in 80 Days",
+  "year": 2004,
+  "developer": "Saffire",
+  "releases": [
+    {
+      "id": "RVR-0010567",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Around the World in 80 Days (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "34254b26f28ea5cec1463576ff474fe8",
+          "serial": "B8DP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Around the World in 80 Days (USA)",
+          "hash": "ff81ee924f0b66ca6e1743c056ea0782",
+          "serial": "B8DE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

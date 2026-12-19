@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002288",
+  "title": "Filthy Kitchen",
+  "releases": [
+    {
+      "id": "RVR-0002288",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Filthy Kitchen (World) (NESDev 2016) (Aftermarket) (Unl)",
+          "hash": "857ebc9a634932a4ae4bf799f734f6e5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Filthy Kitchen (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "e3172d7217a5da161618e1bd30034331",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

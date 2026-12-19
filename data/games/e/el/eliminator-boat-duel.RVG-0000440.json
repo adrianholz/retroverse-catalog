@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0000440",
+  "title": "Eliminator Boat Duel",
+  "year": 1991,
+  "developer": "Sculptured Software",
+  "releases": [
+    {
+      "id": "RVR-0000440",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Eliminator Boat Duel (Europe)",
+          "hash": "9d2152b6afb83eebd9ad783d504d3970",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eliminator Boat Duel (USA)",
+          "hash": "3b74debfb73b6c2df4e986ea7a44ac34",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eliminator Boat Duel (World) (Evercade)",
+          "hash": "f79b6117a52fcd638f272dc1f11b9f22",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024945",
+  "title": "Until Dawn",
+  "releases": [
+    {
+      "id": "RVR-0025597",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Until Dawn (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "f3ba5e4a8117978346ab90d5d3cf3e21",
+          "serial": "00000005-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Until Dawn (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "f1265c46caa8b432c69650ec7b65c617",
+          "serial": "00000005-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

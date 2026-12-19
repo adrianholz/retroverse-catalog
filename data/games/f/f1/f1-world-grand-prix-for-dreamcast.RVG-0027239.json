@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027239",
+  "title": "F1 World Grand Prix for Dreamcast",
+  "releases": [
+    {
+      "id": "RVR-0027903",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "F1 World Grand Prix for Dreamcast (Europe) (En,Fr,De,Es)",
+          "serial": "950-0017-50, T-3001D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 World Grand Prix for Dreamcast (Japan)",
+          "serial": "T-3001M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 World Grand Prix for Dreamcast (Japan) (Rev A)",
+          "serial": "T-3001M",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

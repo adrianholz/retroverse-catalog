@@ -1,0 +1,65 @@
+{
+  "id": "RVG-0004745",
+  "title": "NBA Jam - Tournament Edition",
+  "year": 1995,
+  "developer": "Iguana Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0004775",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "NBA Jam - Tournament Edition (Europe)",
+          "hash": "fd9cccc7d07699e79d6f634bd5c3e0d5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Jam - Tournament Edition (Japan) (En)",
+          "hash": "c9c9ea0e0855c282c27fecd491cd4365",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Jam - Tournament Edition (USA)",
+          "hash": "503965fc09952186f79dd89d730d8d7f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023578",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "NBA Jam - Tournament Edition (World)",
+          "hash": "cfb2427a59cf67223e25ab2c46abca3e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024532",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "NBA Jam - Tournament Edition (World)",
+          "hash": "edeb01f0aa8aed3868db1179670db22f",
+          "serial": "T-81406-00",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025658",
+      "system": "sega32x",
+      "versions": [
+        {
+          "name": "NBA Jam - Tournament Edition (World)",
+          "hash": "966a5e00dd7bcdc70b05c5a0c0e8f7aa",
+          "serial": "T-8104B-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

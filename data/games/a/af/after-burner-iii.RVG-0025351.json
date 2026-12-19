@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025351",
+  "title": "After Burner III",
+  "releases": [
+    {
+      "id": "RVR-0026015",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "After Burner III (Europe)",
+          "serial": "4415",
+          "source": "libretro-database"
+        },
+        {
+          "name": "After Burner III (Japan)",
+          "serial": "T-68014",
+          "source": "libretro-database"
+        },
+        {
+          "name": "After Burner III (USA)",
+          "serial": "4415",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

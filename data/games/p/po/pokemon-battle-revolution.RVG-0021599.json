@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0021599",
+  "title": "Pokemon Battle Revolution",
+  "releases": [
+    {
+      "id": "RVR-0021850",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Pokemon Battle Revolution (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "RVL-RPBP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Battle Revolution (Japan)",
+          "serial": "RVL-RPBJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Battle Revolution (Japan) (Rev 1)",
+          "serial": "RVL-RPBJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Battle Revolution (Japan) (Rev 2)",
+          "serial": "RVL-RPBJ-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Battle Revolution (USA)",
+          "serial": "RVL-RPBE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

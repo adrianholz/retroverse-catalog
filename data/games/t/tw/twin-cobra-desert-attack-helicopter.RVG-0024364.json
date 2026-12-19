@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024364",
+  "title": "Twin Cobra - Desert Attack Helicopter",
+  "year": 1991,
+  "developer": "Toaplan",
+  "releases": [
+    {
+      "id": "RVR-0024991",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Twin Cobra - Desert Attack Helicopter (USA)",
+          "hash": "0006c0c0db9b334b79f1ed20eeb8b9bf",
+          "serial": "MK-1128",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Twin Cobra - Desert Attack Helicopter (USA) (Toaplan Arcade Garage)",
+          "hash": "0f431b5461c2d753cbfbfc4f34617cf1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

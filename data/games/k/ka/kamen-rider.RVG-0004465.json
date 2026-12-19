@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004465",
+  "title": "Kamen Rider",
+  "year": 1993,
+  "developer": "Sun L",
+  "releases": [
+    {
+      "id": "RVR-0004494",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Kamen Rider (Japan)",
+          "hash": "d5e83ce15bb7895376ae59eedfa2455d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kamen Rider (Japan) (Rev 1)",
+          "hash": "6044449557166cbea0197620688fa3d2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

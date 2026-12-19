@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019809",
+  "title": "Pikmin 2",
+  "releases": [
+    {
+      "id": "RVR-0020060",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Pikmin 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GPVP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pikmin 2 (Japan)",
+          "serial": "DL-DOL-GPVJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pikmin 2 (USA)",
+          "serial": "DL-DOL-GPVE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

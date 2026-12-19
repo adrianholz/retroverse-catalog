@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041910",
+  "title": "Prototype",
+  "releases": [
+    {
+      "id": "RVR-0042574",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Prototype (Europe) (En,Fr,Es,It)",
+          "serial": "BLES-00269",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prototype (USA, Korea) (En,Fr)",
+          "serial": "BLKS-20132, BLUS-30145",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

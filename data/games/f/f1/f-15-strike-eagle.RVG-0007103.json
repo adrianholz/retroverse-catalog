@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0007103",
+  "title": "F-15 Strike Eagle",
+  "developer": "NMS Software",
+  "releases": [
+    {
+      "id": "RVR-0007194",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "F-15 Strike Eagle (USA, Europe)",
+          "hash": "a8b74d14e66f7a3049e79ca147141d52",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023451",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "F-15 Strike Eagle (USA, Europe)",
+          "hash": "69cc38014650bdd0af0a2b7d7e9c46ec",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

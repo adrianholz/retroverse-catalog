@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000333",
+  "title": "Dead Fox",
+  "year": 1990,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0000333",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Dead Fox (Japan)",
+          "hash": "05043f92ba4dafdb912422c6751492c4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Fox (Japan) (Sample)",
+          "hash": "70d42f1fbf7bd375b019acb207b2c8bc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

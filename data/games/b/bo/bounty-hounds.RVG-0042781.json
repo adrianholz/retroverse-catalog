@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0042781",
+  "title": "Bounty Hounds",
+  "releases": [
+    {
+      "id": "RVR-0043445",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Bounty Hounds (Asia)",
+          "serial": "UCAS-40037",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bounty Hounds (Japan)",
+          "serial": "ULJS-00021",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bounty Hounds (Japan) (Taikenban)",
+          "serial": "ULJM-91006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bounty Hounds (Korea)",
+          "serial": "ULKS-46103",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bounty Hounds (USA)",
+          "serial": "ULUS-10161",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

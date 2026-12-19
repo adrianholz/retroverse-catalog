@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0018476",
+  "title": "Mario Tennis Open",
+  "releases": [
+    {
+      "id": "RVR-0018727",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Mario Tennis Open (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru)",
+          "serial": "CTR-P-AGAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Tennis Open (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Rev 1)",
+          "serial": "CTR-P-AGAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Tennis Open (Japan)",
+          "serial": "CTR-P-AGAJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Tennis Open (Japan) (Rev 1)",
+          "serial": "CTR-P-AGAJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Tennis Open (Korea)",
+          "serial": "CTR-P-AGAK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Tennis Open (Taiwan) (Tw, Cn Region Lock)",
+          "serial": "CTR-P-AGAW",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Tennis Open (USA) (En,Fr,Es)",
+          "serial": "CTR-P-AGAE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Tennis Open (USA) (En,Fr,Es) (Rev 1)",
+          "serial": "CTR-P-AGAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

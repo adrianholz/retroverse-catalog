@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019920",
+  "title": "Sonic Gems Collection",
+  "releases": [
+    {
+      "id": "RVR-0020171",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Sonic Gems Collection (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-G2XP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Gems Collection (Japan)",
+          "serial": "DL-DOL-G2XJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Gems Collection (USA)",
+          "serial": "DL-DOL-G2XE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

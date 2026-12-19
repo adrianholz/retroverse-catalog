@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0008531",
+  "title": "Conker's Pocket Tales",
+  "developer": "Rareware",
+  "releases": [
+    {
+      "id": "RVR-0008729",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Conker's Pocket Tales (USA, Europe) (En,Fr,De) (SGB Enhanced) (GB Compatible)",
+          "hash": "fee6336f969c9e72e9b78be53d512c1e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Conker's Pocket Tales (World) (En,Fr,De) (Evercade) (SGB Enhanced) (GB Compatible)",
+          "hash": "8ba72cf123f7efdcec1e5f9f6d79810d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

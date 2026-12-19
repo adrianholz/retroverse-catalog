@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011785",
+  "title": "Sennen Kazoku",
+  "year": 2005,
+  "developer": "Indieszero",
+  "releases": [
+    {
+      "id": "RVR-0012031",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Sennen Kazoku (Japan)",
+          "hash": "914bd4b83ad1a0b426cb183132526431",
+          "serial": "BKAJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sennen Kazoku (Japan) (Rev 1)",
+          "hash": "04615a5e1b6aca1d2934c290cbd12cfa",
+          "serial": "BKAJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sennen Kazoku (Japan) (Rev 1) (Virtual Console)",
+          "hash": "bf9caf68637c74cea9bea4f16dac393c",
+          "serial": "BKAJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

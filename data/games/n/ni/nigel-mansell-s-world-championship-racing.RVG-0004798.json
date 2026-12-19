@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0004798",
+  "title": "Nigel Mansell's World Championship Racing",
+  "year": 1993,
+  "developer": "GameTek",
+  "releases": [
+    {
+      "id": "RVR-0004828",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Nigel Mansell's World Championship Racing (Europe)",
+          "hash": "e3b0efde9da342ea567a0647b162162f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nigel Mansell's World Championship Racing (Europe) (Rev 1)",
+          "hash": "af96904815cd2f8811bf25e7841b651a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nigel Mansell's World Championship Racing (Germany) (En)",
+          "hash": "e5ab2f72c3704132944f47fc427d222c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nigel Mansell's World Championship Racing (USA)",
+          "hash": "eaeadf3718805132ac2348c6bc093563",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

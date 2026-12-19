@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033068",
+  "title": "Street Fighter Zero 2",
+  "releases": [
+    {
+      "id": "RVR-0033732",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Street Fighter Zero 2 (Japan)",
+          "serial": "SLPS-00415",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter Zero 2 (Japan) (Rev 1)",
+          "serial": "SLPS-00415",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter Zero 2' (Japan)",
+          "serial": "SLPS-91105",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

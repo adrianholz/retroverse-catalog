@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012899",
+  "title": "Barbie Fashion Show - An Eye for Style",
+  "releases": [
+    {
+      "id": "RVR-0013149",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Barbie Fashion Show - An Eye for Style (Europe) (En,Fr,De)",
+          "serial": "CBFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie Fashion Show - An Eye for Style (Europe) (Es,It,Nl)",
+          "serial": "CBFX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie Fashion Show - An Eye for Style (USA) (En,Fr)",
+          "serial": "CBFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

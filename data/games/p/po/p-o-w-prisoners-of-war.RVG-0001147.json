@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0001147",
+  "title": "P.O.W. - Prisoners of War",
+  "year": 1989,
+  "releases": [
+    {
+      "id": "RVR-0001147",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "P.O.W. - Prisoners of War (Europe)",
+          "hash": "e1cca0fb99bf26e5c70d310cb177c292",
+          "source": "libretro-database"
+        },
+        {
+          "name": "P.O.W. - Prisoners of War (USA)",
+          "hash": "3575eb3971ba67970021d94185316416",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

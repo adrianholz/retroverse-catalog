@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0001820",
+  "title": "Action 52",
+  "releases": [
+    {
+      "id": "RVR-0001820",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Action 52 (USA) (Rev A) (Unl)",
+          "hash": "fb292af0e15cc20298dbce5caa40d075",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Action 52 (USA) (Rev B) (Unl)",
+          "hash": "2d8d742c968c4e32f85b6d288ae643c4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Action 52 (USA) (Unl)",
+          "hash": "233cddd94c3f3d5b9a9f4670a914e74d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

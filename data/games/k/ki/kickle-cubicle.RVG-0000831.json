@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000831",
+  "title": "Kickle Cubicle",
+  "year": 1990,
+  "developer": "Irem",
+  "releases": [
+    {
+      "id": "RVR-0000831",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Kickle Cubicle (Europe)",
+          "hash": "402f24161ebd8899d07474f6d887969b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kickle Cubicle (USA)",
+          "hash": "b764dcf61b2b9b3bedb4a3e1bf0ebfe7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

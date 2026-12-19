@@ -1,0 +1,41 @@
+{
+  "id": "RVG-0009352",
+  "title": "Super Mario Bros. Deluxe",
+  "year": 2000,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0009572",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Super Mario Bros. Deluxe (Europe) (Rev 2)",
+          "hash": "b5a71128227f5bc953fd55cb0025807f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. Deluxe (Japan) (NP)",
+          "hash": "8040970140b2e728a0078504c2bcd908",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. Deluxe (Japan) (Rev 1) (NP)",
+          "hash": "3dfc97eb20570f845bb07db304687666",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. Deluxe (USA, Europe)",
+          "hash": "ec764e03228d212ca794ac0b9df62857",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. Deluxe (USA, Europe) (Rev 1)",
+          "hash": "1fd75c2b798c04acd4b99ad2f1006280",
+          "serial": "AHYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

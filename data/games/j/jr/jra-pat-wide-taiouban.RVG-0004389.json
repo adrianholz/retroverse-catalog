@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004389",
+  "title": "JRA PAT - Wide Taiouban",
+  "year": 1996,
+  "developer": "NTT",
+  "releases": [
+    {
+      "id": "RVR-0004417",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "JRA PAT - Wide Taiouban (Japan) (TJDJ)",
+          "hash": "f8e661954bf8f574d4a4c9944452c197",
+          "source": "libretro-database"
+        },
+        {
+          "name": "JRA PAT - Wide Taiouban (Japan) (TJEJ)",
+          "hash": "5595a1051d085f7d88713b625b5111f0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

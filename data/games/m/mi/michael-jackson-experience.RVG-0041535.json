@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041535",
+  "title": "Michael Jackson - The Experience",
+  "releases": [
+    {
+      "id": "RVR-0042199",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Michael Jackson - The Experience (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BLES-01135",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Michael Jackson - The Experience (Europe) (Pl,Ru)",
+          "serial": "BLES-01230",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Michael Jackson - The Experience (Japan) (En,Ja)",
+          "serial": "BLJM-60335",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Michael Jackson - The Experience (UK)",
+          "serial": "BLES-01136",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Michael Jackson - The Experience (USA, Asia) (En,Fr,Es)",
+          "serial": "BLAS-50279, BLUS-30697",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

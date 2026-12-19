@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009121",
+  "title": "Pocket Monsters Gin",
+  "year": 1999,
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0009336",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Pocket Monsters Gin (Japan) (Rev 1) (SGB Enhanced) (GB Compatible)",
+          "hash": "75519c8b57cea3ac91133b3dec7658de",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Monsters Gin (Japan) (SGB Enhanced) (GB Compatible)",
+          "hash": "1abb25d01dbeb20f104e44364f56fe03",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

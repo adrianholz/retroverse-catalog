@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0010536",
+  "title": "ChuChu Rocket!",
+  "year": 2001,
+  "developer": "Sonic Team",
+  "releases": [
+    {
+      "id": "RVR-0010765",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "ChuChu Rocket! (Europe) (En,Ja,Fr,De,Es)",
+          "hash": "6957bac168ff27f70df74629751b3f5c",
+          "serial": "ACRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ChuChu Rocket! (Japan) (En,Ja,Fr,De,Es)",
+          "hash": "2f661853601455283f51e54fb85dea73",
+          "serial": "ACRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ChuChu Rocket! (Japan) (En,Ja,Fr,De,Es) (Virtual Console)",
+          "hash": "53b9e7eadc7c00e6d70929e938ec4d4b",
+          "serial": "ACRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ChuChu Rocket! (USA) (En,Ja,Fr,De,Es)",
+          "hash": "76bd3ac13808b1d6abea377815b10adb",
+          "serial": "ACRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

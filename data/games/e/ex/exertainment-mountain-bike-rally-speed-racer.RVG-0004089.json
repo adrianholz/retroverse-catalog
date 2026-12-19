@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004089",
+  "title": "Exertainment Mountain Bike Rally + Speed Racer",
+  "year": 1994,
+  "developer": "Life Fitness",
+  "releases": [
+    {
+      "id": "RVR-0004112",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Exertainment Mountain Bike Rally + Speed Racer (Europe) (En,Fr,De,Es,Nl)",
+          "hash": "8618fe6cded4580b438887de8e3e4407",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Exertainment Mountain Bike Rally + Speed Racer (USA)",
+          "hash": "9b3a17d9e27b10d15aab32cf7b8c82a7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

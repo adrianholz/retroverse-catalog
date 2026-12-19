@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0003736",
+  "title": "B.O.B.",
+  "year": 1993,
+  "developer": "Gray Matter",
+  "releases": [
+    {
+      "id": "RVR-0003751",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "B.O.B. (Europe)",
+          "hash": "164afc89980d3f5bb7a7760bfdf8bc32",
+          "source": "libretro-database"
+        },
+        {
+          "name": "B.O.B. (USA)",
+          "hash": "4691d08167f92779948f067d4b4a612f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023928",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "B.O.B. (USA, Europe)",
+          "hash": "6dd99077ae4e896155a88363b0649080",
+          "serial": "T-50586-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

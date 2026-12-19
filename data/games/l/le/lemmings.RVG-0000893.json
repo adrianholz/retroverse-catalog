@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000893",
+  "title": "Lemmings",
+  "year": 1992,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0000893",
+      "system": "nes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Lemmings (Europe)",
+          "hash": "e6b128e9cfac2560652b993d45114163",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lemmings (USA)",
+          "hash": "10efb60b347ba59d0003fa35f076dd49",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

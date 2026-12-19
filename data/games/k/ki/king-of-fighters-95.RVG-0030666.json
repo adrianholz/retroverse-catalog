@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030666",
+  "title": "The King of Fighters '95",
+  "releases": [
+    {
+      "id": "RVR-0031330",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "King of Fighters '95, The (Europe)",
+          "serial": "SCES-00562",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Fighters '95, The (Japan)",
+          "serial": "SLPS-00351, SLPS-91026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Fighters '95, The (USA)",
+          "serial": "SCUS-94205",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

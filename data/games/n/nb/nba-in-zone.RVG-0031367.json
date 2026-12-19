@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031367",
+  "title": "NBA in the Zone",
+  "releases": [
+    {
+      "id": "RVR-0032031",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NBA in the Zone (Europe)",
+          "serial": "SLES-00171",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA in the Zone (USA)",
+          "serial": "SLUS-00048",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

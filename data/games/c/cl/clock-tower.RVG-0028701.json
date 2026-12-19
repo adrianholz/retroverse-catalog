@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028701",
+  "title": "Clock Tower",
+  "releases": [
+    {
+      "id": "RVR-0029365",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Clock Tower (Europe)",
+          "serial": "SLES-00870",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Clock Tower (France)",
+          "serial": "SLES-00871",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Clock Tower (Germany)",
+          "serial": "SLES-00872",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Clock Tower (USA)",
+          "serial": "SLUS-00539",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

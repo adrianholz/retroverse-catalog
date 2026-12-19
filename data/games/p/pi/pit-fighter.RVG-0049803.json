@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0049803",
+  "title": "Pit Fighter",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050576",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Pit Fighter (USA) (Proto)",
+          "hash": "05f43244465943ce819780a71a5b572a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050727",
+      "system": "lynx",
+      "versions": [
+        {
+          "name": "Pit-Fighter (USA, Europe)",
+          "hash": "5565889a9a8817f99ec6dda322a70877",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044558",
+  "title": "Tiger Woods PGA Tour",
+  "releases": [
+    {
+      "id": "RVR-0045222",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour (Asia)",
+          "serial": "ULAS-42002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour (Japan)",
+          "serial": "ULJM-05010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour (USA)",
+          "serial": "ULUS-10009",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

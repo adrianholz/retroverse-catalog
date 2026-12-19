@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028243",
+  "title": "B-Movie",
+  "releases": [
+    {
+      "id": "RVR-0028907",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "B-Movie (Europe) (En,Es,It)",
+          "serial": "SLES-01260",
+          "source": "libretro-database"
+        },
+        {
+          "name": "B-Movie (Germany)",
+          "serial": "SLES-01550",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

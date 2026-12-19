@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027561",
+  "title": "Psychic Force 2012",
+  "releases": [
+    {
+      "id": "RVR-0028225",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Psychic Force 2012 (Europe)",
+          "serial": "T-8106D-05, T-8106D-18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Psychic Force 2012 (Japan)",
+          "serial": "T-1101M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Psychic Force 2012 (Japan) (Taikenban)",
+          "serial": "610-7112",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Psychic Force 2012 (USA)",
+          "serial": "T-31101N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

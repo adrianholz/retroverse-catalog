@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011241",
+  "title": "The Lord of the Rings - The Fellowship of the Ring",
+  "year": 2002,
+  "developer": "Pocket Studios",
+  "releases": [
+    {
+      "id": "RVR-0011478",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Lord of the Rings, The - The Fellowship of the Ring (Europe) (En,Fr,De,Es,It)",
+          "hash": "0d6241bf502d0cef1ca57870a1024e72",
+          "serial": "ALOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lord of the Rings, The - The Fellowship of the Ring (USA)",
+          "hash": "644712a277e801997624cece31b661a9",
+          "serial": "ALOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lord of the Rings, The - The Fellowship of the Ring (USA) (Rev 1)",
+          "hash": "fe2003b76cded94a19bc69fc44bfd525",
+          "serial": "ALOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

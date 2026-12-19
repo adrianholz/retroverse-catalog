@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0020215",
+  "title": "Barbie - Jet, Set & Style!",
+  "releases": [
+    {
+      "id": "RVR-0020466",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Barbie - Jet, Set & Style! (Australia) (En,Fr,Es) (S3EX)",
+          "serial": "RVL-S3EX-EUZ-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie - Jet, Set & Style! (Europe) (En,Fr,De,Es,It,Nl) (S3EP)",
+          "serial": "RVL-S3EP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie - Jet, Set & Style! (USA) (En,Fr,Es)",
+          "serial": "RVL-S3EE-USA-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie - Jet, Set & Style! (USA) (En,Fr,Es) (Rev 1)",
+          "serial": "RVL-S3EE-USA-B1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046721",
+  "title": "The Evil Within",
+  "releases": [
+    {
+      "id": "RVR-0047385",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Evil Within, The (Europe) (En,Ru)",
+          "serial": "BS-2036",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Evil Within, The (Europe) (Fr,De,Es,It)",
+          "serial": "BS-2036",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Evil Within, The (USA) (En,Fr,Es)",
+          "serial": "BS-2036",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

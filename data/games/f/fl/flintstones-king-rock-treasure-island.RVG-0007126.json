@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007126",
+  "title": "The Flintstones - King Rock Treasure Island",
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0007225",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Flintstones, The - King Rock Treasure Island (Japan) (Proto)",
+          "hash": "9013cecbec67b980010ac3979a042d8c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flintstones, The - King Rock Treasure Island (USA, Europe)",
+          "hash": "25dfaca5120462af05532aaf4756776a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

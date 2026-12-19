@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000991",
+  "title": "Metro-Cross",
+  "year": 1986,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0000991",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Metro-Cross (Japan)",
+          "hash": "107d74939c40ebeb2823f96277792b8e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metro-Cross (Japan) (Namcot Collection)",
+          "hash": "8f25e99264789ff13559cb0a5069dd9a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

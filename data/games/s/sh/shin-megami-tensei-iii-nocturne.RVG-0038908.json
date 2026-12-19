@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038908",
+  "title": "Shin Megami Tensei III - Nocturne",
+  "releases": [
+    {
+      "id": "RVR-0039572",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Shin Megami Tensei III - Nocturne (Japan) (Deluxe Pack)",
+          "serial": "SLPM-65241",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shin Megami Tensei III - Nocturne (Japan) (Tsutaya Original Version)",
+          "serial": "SLPM-65259",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shin Megami Tensei III - Nocturne (Japan, Asia)",
+          "serial": "SCAJ-20015, SLPM-65242, SLPM-74205",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

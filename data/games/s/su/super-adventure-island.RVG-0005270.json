@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005270",
+  "title": "Super Adventure Island",
+  "year": 1992,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0005309",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Super Adventure Island (Europe)",
+          "hash": "947f2b011533f99fe33fd2acffd35875",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Adventure Island (USA)",
+          "hash": "206e6c5c05ac1a83dde21400325a4a7d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

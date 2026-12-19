@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034449",
+  "title": "Batman - Rise of Sin Tzu",
+  "releases": [
+    {
+      "id": "RVR-0035113",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Batman - Rise of Sin Tzu (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51756",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman - Rise of Sin Tzu (Korea)",
+          "serial": "SLKA-25102",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman - Rise of Sin Tzu (USA) (En,Fr,Es)",
+          "serial": "SLUS-20709",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

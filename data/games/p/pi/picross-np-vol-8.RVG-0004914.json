@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004914",
+  "title": "Picross NP Vol. 8",
+  "year": 2000,
+  "developer": "Jupiter Multimedia",
+  "releases": [
+    {
+      "id": "RVR-0004947",
+      "system": "snes",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Picross NP Vol. 8 (Japan) (NP)",
+          "hash": "728878c15773d06b468dffae11b83e3f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Picross NP Vol. 8 (Japan) (Rev 1) (NP)",
+          "hash": "025e26bf17d70636264039070fa995e2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

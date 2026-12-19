@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040018",
+  "title": "Ultraman",
+  "releases": [
+    {
+      "id": "RVR-0040682",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Ultraman (Japan)",
+          "serial": "SLPS-73220",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultraman (Japan) (Taikenban)",
+          "serial": "SLPM-61080",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

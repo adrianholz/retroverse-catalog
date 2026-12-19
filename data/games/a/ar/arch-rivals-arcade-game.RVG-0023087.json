@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0023087",
+  "title": "Arch Rivals - The Arcade Game",
+  "developer": "Arc Developments",
+  "releases": [
+    {
+      "id": "RVR-0023367",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Arch Rivals - The Arcade Game (USA)",
+          "hash": "6ae0a492cc0427d4097a7b4336caedd2",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023910",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Arch Rivals - The Arcade Game (USA, Europe)",
+          "hash": "d97ddf989c558f01a1da1f23e728f935",
+          "serial": "T-081056-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

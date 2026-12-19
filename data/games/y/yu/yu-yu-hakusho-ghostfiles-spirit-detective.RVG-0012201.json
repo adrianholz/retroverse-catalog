@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012201",
+  "title": "Yu Yu Hakusho - Ghostfiles - Spirit Detective",
+  "year": 2003,
+  "developer": "Sensory Sweep",
+  "releases": [
+    {
+      "id": "RVR-0012451",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Yu Yu Hakusho - Ghostfiles - Spirit Detective (Europe) (En,Fr,De,Es,It)",
+          "hash": "ade79cc8fac2f433648fb95ca8c51164",
+          "serial": "BYYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yu Yu Hakusho - Ghostfiles - Spirit Detective (USA)",
+          "hash": "ffa7898ee8b3bc98e4156f3b5e7cdf63",
+          "serial": "BYYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

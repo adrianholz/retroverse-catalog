@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036303",
+  "title": "Hot Wheels - World Race",
+  "releases": [
+    {
+      "id": "RVR-0036967",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Hot Wheels - World Race (Europe, Australia)",
+          "serial": "SLES-51879",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hot Wheels - World Race (USA)",
+          "serial": "SLUS-20737",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

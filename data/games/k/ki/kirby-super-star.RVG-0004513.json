@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004513",
+  "title": "Kirby Super Star",
+  "year": 1996,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0004542",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Kirby Super Star (USA)",
+          "hash": "cb76ea8ac989e71210c89102d91c6c57",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby Super Star (USA) (Kirby's Dream Collection - Special Edition)",
+          "hash": "5e0be1a462ffaca1351d446b96b25b74",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034850",
+  "title": "Cold Winter",
+  "releases": [
+    {
+      "id": "RVR-0035514",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Cold Winter (Europe) (En,Fr,Es,It)",
+          "serial": "SLES-52963",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cold Winter (Germany)",
+          "serial": "SLES-53093",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cold Winter (USA)",
+          "serial": "SLUS-20845",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

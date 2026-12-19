@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010428",
+  "title": "Bionicle - Maze of Shadows",
+  "year": 2005,
+  "developer": "Razorback Developments",
+  "releases": [
+    {
+      "id": "RVR-0010652",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Bionicle - Maze of Shadows (Europe) (En,De)",
+          "hash": "8364f53c818449f93687ec490cd90120",
+          "serial": "BILP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bionicle - Maze of Shadows (Europe) (En,De) (Rev 1)",
+          "hash": "3b4b980b9031056501cfbfb7f8064df8",
+          "serial": "BILP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bionicle - Maze of Shadows (USA)",
+          "hash": "f4f51f42af0fcf96a1c33705f7f5ce08",
+          "serial": "BILE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

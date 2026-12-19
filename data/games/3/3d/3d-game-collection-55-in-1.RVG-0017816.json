@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017816",
+  "title": "3D Game Collection - 55-in-1",
+  "releases": [
+    {
+      "id": "RVR-0018067",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "3D Game Collection - 55-in-1 (Europe)",
+          "serial": "CTR-P-AD3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "3D Game Collection - 55-in-1 (Europe) (Fr,Nl)",
+          "serial": "CTR-P-AD3F",
+          "source": "libretro-database"
+        },
+        {
+          "name": "3D Game Collection - 55-in-1 (Germany) (Fr,De)",
+          "serial": "CTR-P-AD3D",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

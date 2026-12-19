@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022401",
+  "title": "Choplifter",
+  "year": 1985,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022659",
+      "system": "mastersystem",
+      "year": 1985,
+      "versions": [
+        {
+          "name": "Choplifter (Japan) (En) (Proto)",
+          "hash": "ba1b60b6d1fecf87e00cf0f4a2f19f54",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Choplifter (USA, Europe, Brazil) (En)",
+          "hash": "747a206eaaadf48714695e8b4ccead7e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0036369",
+  "title": "Initial D - Special Stage",
+  "releases": [
+    {
+      "id": "RVR-0037033",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Initial D - Special Stage (Japan) (Koudansha Kenshouhin)",
+          "serial": "SLPM-68509",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Initial D - Special Stage (Japan) (Taikenban)",
+          "serial": "SLPM-60204",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Initial D - Special Stage (Japan) (Tokubetsu Taikenban)",
+          "serial": "SLPM-60205",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Initial D - Special Stage (Japan) (v2.00)",
+          "serial": "SLPM-74420",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Initial D - Special Stage (Japan, Asia) (v1.01)",
+          "serial": "SLAJ-25008, SLPM-65268",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

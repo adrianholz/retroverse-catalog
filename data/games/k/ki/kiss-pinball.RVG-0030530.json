@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0030530",
+  "title": "KISS Pinball",
+  "releases": [
+    {
+      "id": "RVR-0031194",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "KISS Pinball (Europe) (En,Fr,De)",
+          "serial": "SLES-03211",
+          "source": "libretro-database"
+        },
+        {
+          "name": "KISS Pinball (USA)",
+          "serial": "SLUS-01366",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

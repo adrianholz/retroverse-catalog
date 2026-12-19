@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029132",
+  "title": "Disney Tarzan",
+  "releases": [
+    {
+      "id": "RVR-0029796",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Disney Tarzan (France)",
+          "serial": "SCES-01516",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Tarzan (Italy)",
+          "serial": "SCES-01518",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Tarzan (Spain)",
+          "serial": "SCES-01519",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

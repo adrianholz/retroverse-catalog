@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017231",
+  "title": "Top Spin 3",
+  "releases": [
+    {
+      "id": "RVR-0017482",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Top Spin 3 (Europe) (En,Fr,De,Es,It)",
+          "serial": "YUXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Spin 3 (Japan)",
+          "serial": "YUXJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Spin 3 (USA)",
+          "serial": "YUXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

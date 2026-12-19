@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0022623",
+  "title": "Sonic Chaos",
+  "year": 1993,
+  "developer": "Aspect",
+  "releases": [
+    {
+      "id": "RVR-0022891",
+      "system": "mastersystem",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Sonic Chaos (Europe, Brazil) (En)",
+          "hash": "1d661134b14eedf6b4ae1c907581fd96",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023682",
+      "system": "gamegear",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Sonic Chaos (USA, Europe, Brazil) (En)",
+          "hash": "895ca34f733c445341e5ca1642527690",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

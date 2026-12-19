@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012174",
+  "title": "Wizardry Summoner",
+  "year": 2001,
+  "developer": "Fupac",
+  "releases": [
+    {
+      "id": "RVR-0012424",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Wizardry Summoner (Japan)",
+          "hash": "a72a1d999e9c607144fa7f3c2145eb75",
+          "serial": "AWZJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wizardry Summoner (Japan) (Rev 1)",
+          "hash": "0a17a5e983e3ae92e31d4661318271d6",
+          "serial": "AWZJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

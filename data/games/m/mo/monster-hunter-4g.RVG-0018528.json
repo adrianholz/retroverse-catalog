@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018528",
+  "title": "Monster Hunter 4G",
+  "releases": [
+    {
+      "id": "RVR-0018779",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Monster Hunter 4G (Japan) (Rev 1)",
+          "serial": "CTR-P-BFGJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Hunter 4G (Korea)",
+          "serial": "CTR-P-BFGK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Hunter 4G (Taiwan) (Ja)",
+          "serial": "CTR-P-BFGZ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

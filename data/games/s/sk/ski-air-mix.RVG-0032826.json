@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032826",
+  "title": "Ski Air Mix",
+  "releases": [
+    {
+      "id": "RVR-0033490",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Ski Air Mix (Europe)",
+          "serial": "SLES-02947",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ski Air Mix (Japan)",
+          "serial": "SLPS-01476",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

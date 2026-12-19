@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049682",
+  "title": "Yars' Revenge",
+  "year": 1981,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050391",
+      "system": "atari2600",
+      "year": 1981,
+      "versions": [
+        {
+          "name": "Yars' Revenge (Europe)",
+          "hash": "e91d2ecf8803ae52b55bbf105af04d4b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yars' Revenge (USA)",
+          "hash": "c5930d0e8cdae3e037349bfa08e871be",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

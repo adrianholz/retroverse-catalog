@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0052315",
+  "title": "Zombie Dinos from Planet Zeltoid",
+  "releases": [
+    {
+      "id": "RVR-0053117",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Zombie Dinos from Planet Zeltoid (Europe)",
+          "serial": "811-0018",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zombie Dinos from Planet Zeltoid (USA)",
+          "serial": "310690084-2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zombie Dinos from Planet Zeltoid (USA, Europe) (Rev 1)",
+          "serial": "310-690-084-2, 310690084-2, 811-0018",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

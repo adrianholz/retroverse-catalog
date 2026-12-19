@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0008729",
+  "title": "Green Beret",
+  "releases": [
+    {
+      "id": "RVR-0008934",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Green Beret (Unknown) (Proto 1)",
+          "hash": "7aa123c53442881d101036559e704dca",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Green Beret (Unknown) (Proto 2)",
+          "hash": "37817f1d239b5c8b8c2dac4d49262d7d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Green Beret (Unknown) (Proto 3)",
+          "hash": "efeb35261663e96d216615704c469a77",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007641",
+  "title": "Pocket Bomberman",
+  "year": 1997,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0007797",
+      "system": "gb",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Pocket Bomberman (Europe) (SGB Enhanced)",
+          "hash": "3050cdf055b1d036f85c9c629b03fbf2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Bomberman (Japan) (SGB Enhanced)",
+          "hash": "50971f6cbb3e4395cb66213d7f096b46",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0024069",
+  "title": "Phantasy Star - Sennenki no Owari ni",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0024632",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Phantasy Star - Sennenki no Owari ni (Japan)",
+          "hash": "8d72fa4371e4084b645637ec9e5188de",
+          "serial": "G-5524-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star - Sennenki no Owari ni (Japan) (Mega Drive Mini, Genesis Mini)",
+          "hash": "705f36f4f50c49cc3dfa0999cc715cd9",
+          "serial": "G-5524-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star - Sennenki no Owari ni (Japan) (SEGA Classic Collection)",
+          "hash": "eca2b3133b23e02f29a484d7ae02177e",
+          "serial": "G-5524-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

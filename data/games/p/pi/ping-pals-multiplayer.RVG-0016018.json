@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016018",
+  "title": "Ping Pals - Multiplayer",
+  "releases": [
+    {
+      "id": "RVR-0016268",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Ping Pals - Multiplayer (Europe) (DS Broadcast)",
+          "serial": "APPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ping Pals - Multiplayer (France) (DS Broadcast)",
+          "serial": "APPF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ping Pals - Multiplayer (Germany) (DS Broadcast)",
+          "serial": "APPD",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

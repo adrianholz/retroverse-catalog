@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005522",
+  "title": "Super Tsumeshougi 1000",
+  "year": 1994,
+  "developer": "Bottom Up Interactive",
+  "releases": [
+    {
+      "id": "RVR-0005561",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Super Tsumeshougi 1000 (Japan)",
+          "hash": "5e991d3a42686a716b92a8b802cc6d85",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Tsumeshougi 1000 (Japan) (7-15)",
+          "hash": "a6773594796694e21aa2b43ce80998a9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Tsumeshougi 1000 (Japan) (8-30)",
+          "hash": "9f7f8c3503d9940bd0884ba310ac22fc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

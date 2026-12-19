@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038440",
+  "title": "Ratchet & Clank - Size Matters",
+  "releases": [
+    {
+      "id": "RVR-0039104",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Ratchet & Clank - Size Matters (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Hr)",
+          "serial": "SCES-55019",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratchet & Clank - Size Matters (USA)",
+          "serial": "SCUS-97615",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041821",
+  "title": "The Orange Box",
+  "releases": [
+    {
+      "id": "RVR-0042485",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Orange Box, The (Europe)",
+          "serial": "BLES-00153",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Orange Box, The (France)",
+          "serial": "BLES-00172",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Orange Box, The (Germany) (En,De)",
+          "serial": "BLES-00171",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Orange Box, The (USA, Asia)",
+          "serial": "BLAS-50034, BLKS-20015, BLUS-30055",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

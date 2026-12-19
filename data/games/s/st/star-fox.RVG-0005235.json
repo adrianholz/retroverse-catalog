@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0005235",
+  "title": "Star Fox",
+  "year": 1993,
+  "developer": "Nintendo EAD / Argonaut Software",
+  "releases": [
+    {
+      "id": "RVR-0005274",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Star Fox (Japan)",
+          "hash": "71e8a70dd4a17b8278d03d74c8372e77",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Fox (Japan) (Rev 1)",
+          "hash": "d84e0e30dadf7b1f1782d6c832b655ca",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Fox (USA)",
+          "hash": "9dce6a9dcbe4e304d67b9e8fd8999e7e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Fox (USA) (Rev 1)",
+          "hash": "5c911468efdcb9e3c6a7c4ddd0740550",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Fox (USA) (Rev 2)",
+          "hash": "def66db12f5e644c0cf00c42cfa7ae7b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

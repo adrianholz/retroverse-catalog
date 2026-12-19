@@ -1,0 +1,55 @@
+{
+  "id": "RVG-0001364",
+  "title": "Shadowgate",
+  "year": 1989,
+  "developer": "ICOM Simulations",
+  "releases": [
+    {
+      "id": "RVR-0001364",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Shadowgate (Europe)",
+          "hash": "7f809c8bb850d8dbb17f876344978713",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadowgate (France)",
+          "hash": "2d838f82d9225fa2ec6fc856183db74d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadowgate (Germany)",
+          "hash": "3bb3ae8978cad86310f5f877fb0274a2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadowgate (Japan)",
+          "hash": "18008d82dfd04edf598059f8bc539668",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadowgate (Sweden)",
+          "hash": "71b7941ace29af073e74dea8945658b1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadowgate (USA)",
+          "hash": "95a9917bf732ea61a10d74f190651878",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadowgate (USA) (Sample)",
+          "hash": "bdf423843049ba0320ee1b0ff1b7c091",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadowgate (World) (8-bit Adventure Anthology - Volume I)",
+          "hash": "08cb1b27043b0ff551d072b01ac26312",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

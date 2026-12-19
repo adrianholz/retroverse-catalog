@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0043898",
+  "title": "Need for Speed - Underground Rivals",
+  "year": 2005,
+  "releases": [
+    {
+      "id": "RVR-0044562",
+      "system": "psp",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Need for Speed - Underground Rivals (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "ULES-00025",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Underground Rivals (Japan)",
+          "serial": "ULJM-05008, ULJM-08003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Underground Rivals (Korea)",
+          "serial": "ULKS-46004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Underground Rivals (USA)",
+          "serial": "ULUS-10007",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

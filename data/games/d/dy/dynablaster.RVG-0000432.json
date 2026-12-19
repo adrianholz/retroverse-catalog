@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0000432",
+  "title": "Dynablaster",
+  "year": 1991,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0000432",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Dynablaster (Europe)",
+          "hash": "3a8982c987a93b2f7c7eb7de2c102192",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007184",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Dynablaster (Europe)",
+          "hash": "2eb9a6891fc79cd878d8bc12d04a0790",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

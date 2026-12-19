@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002764",
+  "title": "PR8",
+  "releases": [
+    {
+      "id": "RVR-0002764",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "PR8 (World) (v1.00) (Music Program) (Aftermarket) (Unl)",
+          "hash": "38da387870b361d20698e3ffb784fc8f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PR8 (World) (v1.01) (Music Program) (Aftermarket) (Unl)",
+          "hash": "d756537fef0fee85bac4abe8ac65e47f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

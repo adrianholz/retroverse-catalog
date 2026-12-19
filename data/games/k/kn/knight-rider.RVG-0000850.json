@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0000850",
+  "title": "Knight Rider",
+  "year": 1988,
+  "developer": "Pack In Video",
+  "releases": [
+    {
+      "id": "RVR-0000850",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Knight Rider (Europe)",
+          "hash": "bdfbd41c198b41f3fd8a88a8284451e5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Knight Rider (Japan)",
+          "hash": "29122ebe7b8bf4bfbd206c225c4e6f67",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Knight Rider (Japan) (FamicomBox)",
+          "hash": "436e4fbe52997096ab9a4014b9257030",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Knight Rider (USA)",
+          "hash": "d68a5022531260b1d4a807bebb7c93f9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

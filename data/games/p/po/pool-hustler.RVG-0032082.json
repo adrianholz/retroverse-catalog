@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032082",
+  "title": "Pool Hustler",
+  "releases": [
+    {
+      "id": "RVR-0032746",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Pool Hustler (Europe)",
+          "serial": "SLES-01688",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pool Hustler (USA)",
+          "serial": "SLUS-00758",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

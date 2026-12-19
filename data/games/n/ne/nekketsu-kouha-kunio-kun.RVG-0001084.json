@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001084",
+  "title": "Nekketsu Kouha Kunio-kun",
+  "year": 1987,
+  "developer": "Technos Japan Corp.",
+  "releases": [
+    {
+      "id": "RVR-0001084",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Nekketsu Kouha Kunio-kun (Japan)",
+          "hash": "c7bfecb24884ca7d2599b8de7f39ea68",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nekketsu Kouha Kunio-kun (Japan) (Virtual Console)",
+          "hash": "461452a648fe51662da7f622fc12557b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

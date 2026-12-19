@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0003700",
+  "title": "American Gladiators",
+  "year": 1993,
+  "developer": "Imagitec Design",
+  "releases": [
+    {
+      "id": "RVR-0003714",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "American Gladiators (USA)",
+          "hash": "8cf22b97ac6d18b72526a51be2cfbb5f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023898",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "American Gladiators (USA)",
+          "hash": "8603fdc3636eed216760d7a68b3f4a02",
+          "serial": "T-83056-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

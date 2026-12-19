@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048170",
+  "title": "Aero Blasters",
+  "year": 1990,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0048834",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Aero Blasters (Japan) (En)",
+          "hash": "3d3b872d9031fa3227d68f2239b00b82",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aero Blasters (USA)",
+          "hash": "b2b62baab5fefafc5db6538720b503c3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0043440",
+  "title": "Jeanne d'Arc",
+  "year": 2007,
+  "releases": [
+    {
+      "id": "RVR-0044104",
+      "system": "psp",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "Jeanne d'Arc (Japan)",
+          "serial": "UCJS-10048",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jeanne d'Arc (Japan) (Senkou Taikenban)",
+          "serial": "UCJX-90019",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jeanne d'Arc (Korea)",
+          "serial": "UCKS-45033",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jeanne d'Arc (USA)",
+          "serial": "UCUS-98700",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

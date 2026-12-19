@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034176",
+  "title": "AND 1 Streetball",
+  "releases": [
+    {
+      "id": "RVR-0034840",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "AND 1 Streetball (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-54016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "AND 1 Streetball (USA) (En,Fr,Es) (v1.03)",
+          "serial": "SLUS-21237",
+          "source": "libretro-database"
+        },
+        {
+          "name": "AND 1 Streetball (USA) (En,Fr,Es) (v2.00)",
+          "serial": "SLUS-21237",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0037187",
+  "title": "The Matrix - Path of Neo",
+  "releases": [
+    {
+      "id": "RVR-0037851",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Matrix, The - Path of Neo (Asia) (En,Ja,Zh)",
+          "serial": "SLAJ-25072",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Matrix, The - Path of Neo (Europe)",
+          "serial": "SLES-53759",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Matrix, The - Path of Neo (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53462",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Matrix, The - Path of Neo (Europe, Australia) (En,Fr,De,Es)",
+          "serial": "SLES-53799",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Matrix, The - Path of Neo (Japan)",
+          "serial": "SLPM-66177",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Matrix, The - Path of Neo (USA)",
+          "serial": "SLUS-21273",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

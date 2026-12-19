@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0006864",
+  "title": "Alien 3",
+  "year": 1993,
+  "developer": "Bits Studios",
+  "releases": [
+    {
+      "id": "RVR-0006918",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Alien 3 (Japan) (En)",
+          "hash": "4f5c4c439f1134177e02d72c794882ba",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien 3 (USA, Europe)",
+          "hash": "b3f3d35f58a0ea3affc0ec6d4ee1183d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

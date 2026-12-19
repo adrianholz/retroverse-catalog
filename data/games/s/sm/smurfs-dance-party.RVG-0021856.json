@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021856",
+  "title": "The Smurfs - Dance Party",
+  "releases": [
+    {
+      "id": "RVR-0022107",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Smurfs, The - Dance Party (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)",
+          "serial": "RVL-SDUP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Smurfs, The - Dance Party (USA)",
+          "serial": "RVL-SDUE-USA-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Smurfs, The - Dance Party (USA, Canada) (SDUX)",
+          "serial": "RVL-SDUX-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

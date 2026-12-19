@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006755",
+  "title": "WinBack",
+  "year": 1999,
+  "developer": "OMEGA Force",
+  "releases": [
+    {
+      "id": "RVR-0006802",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "WinBack (Japan)",
+          "hash": "ee3d3550acc463ca57408bf14e541f68",
+          "serial": "NWDJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WinBack (Japan) (Rev 1)",
+          "hash": "9789a48e1d9e42c2f69c59964371089f",
+          "serial": "NWDJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

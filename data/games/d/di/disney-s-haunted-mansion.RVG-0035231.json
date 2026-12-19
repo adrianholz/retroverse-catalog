@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035231",
+  "title": "Disney's The Haunted Mansion",
+  "releases": [
+    {
+      "id": "RVR-0035895",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Disney's The Haunted Mansion (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52216",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's The Haunted Mansion (Japan)",
+          "serial": "SLPM-65581",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's The Haunted Mansion (UK)",
+          "serial": "SLES-52214",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's The Haunted Mansion (USA)",
+          "serial": "SLUS-20681",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

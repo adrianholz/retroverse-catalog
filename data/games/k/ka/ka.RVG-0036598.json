@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036598",
+  "title": "Ka",
+  "releases": [
+    {
+      "id": "RVR-0037262",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Ka (Japan)",
+          "serial": "SCPS-11009, SCPS-19101",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ka (Japan) (Taikenban)",
+          "serial": "PAPX-90215",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ka (Japan) (Tentou Taikenban)",
+          "serial": "PCPX-96317",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

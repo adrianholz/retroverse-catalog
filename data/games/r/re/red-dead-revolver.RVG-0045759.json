@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045759",
+  "title": "Red Dead Revolver",
+  "releases": [
+    {
+      "id": "RVR-0046423",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Red Dead Revolver (Europe) (En,Fr,De,Es,It)",
+          "serial": "TT-026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Dead Revolver (Japan)",
+          "serial": "TT-026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Dead Revolver (USA)",
+          "serial": "TT-026",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

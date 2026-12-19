@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0008792",
+  "title": "Infinity",
+  "year": 2001,
+  "releases": [
+    {
+      "id": "RVR-0008999",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Infinity (USA) (Proto) (2001-03-22)",
+          "hash": "6d6507bd38c76a9baa90b8e305ebea13",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Infinity (World) (Incube8 Games)",
+          "hash": "c49df09f25c68b000ec1a8d0476a5f3a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Infinity (World) (v1.1) (Incube8 Games)",
+          "hash": "577564721cdcb0efb4734120bc328a67",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

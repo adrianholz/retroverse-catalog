@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0050393",
+  "title": "SNK Gals' Fighters",
+  "year": 2000,
+  "developer": "Yumekobo",
+  "releases": [
+    {
+      "id": "RVR-0051184",
+      "system": "ngpc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "SNK Gals' Fighters (Japan)",
+          "hash": "6beb5fe00811f44c456030b052b7a325",
+          "serial": "0065",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SNK Gals' Fighters (USA, Europe)",
+          "hash": "08922d2bdc6c80d56ddf50836ccad77c",
+          "serial": "0093",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

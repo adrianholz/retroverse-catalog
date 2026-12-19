@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004799",
+  "title": "Nightmare Busters",
+  "year": 1994,
+  "developer": "Arcade Zone",
+  "releases": [
+    {
+      "id": "RVR-0004829",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Nightmare Busters (Europe) (Proto 1) (1994-06-21)",
+          "hash": "2c420376771db1648c7a2e9320248688",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nightmare Busters (Europe) (Proto 2) (1994-09-04)",
+          "hash": "0f7b839fe94ec9542b4b3f1b8fb72421",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nightmare Busters (Europe) (Proto 3)",
+          "hash": "4306235aa81667c655b68aefd7af6e9b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

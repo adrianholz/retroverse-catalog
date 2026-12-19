@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020409",
+  "title": "Chrysler Classic Racing",
+  "releases": [
+    {
+      "id": "RVR-0020660",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Chrysler Classic Racing (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-R3CP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chrysler Classic Racing (USA) (En,Fr,De,Es,It)",
+          "serial": "RVL-R3CE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

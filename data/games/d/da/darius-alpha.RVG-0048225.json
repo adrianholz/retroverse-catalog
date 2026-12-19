@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048225",
+  "title": "Darius Alpha",
+  "year": 1990,
+  "developer": "Bits Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0048894",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Darius Alpha (Japan) (En) (SG Enhanced)",
+          "hash": "c87135a6af3344c9316fe06fccbcfd97",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Darius Alpha (World) (SG Enhanced) (Darius Cozmic Collection)",
+          "hash": "f98df7740f72fbab06e9252a0160a807",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0000278",
+  "title": "City Connection",
+  "year": 1988,
+  "developer": "Jaleco",
+  "releases": [
+    {
+      "id": "RVR-0000278",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "City Connection (Europe)",
+          "hash": "7d7bb00cbec8c213a8c33fc4f6498b68",
+          "source": "libretro-database"
+        },
+        {
+          "name": "City Connection (Europe) (Virtual Console)",
+          "hash": "1a6683adc7546f91f50cf7a1b9940714",
+          "source": "libretro-database"
+        },
+        {
+          "name": "City Connection (Japan) (En)",
+          "hash": "134fe480cbc5da83be53e5c4668ea11d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "City Connection (USA)",
+          "hash": "0c8c3b335a4a24f5fd4f04d049d35ccf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "City Connection (World) (Evercade)",
+          "hash": "7832f1555c2e27b394f63c9ef5f4a40b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

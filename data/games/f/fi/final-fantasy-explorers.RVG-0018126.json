@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018126",
+  "title": "Final Fantasy Explorers",
+  "releases": [
+    {
+      "id": "RVR-0018377",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Final Fantasy Explorers (Europe) (En,Fr)",
+          "serial": "CTR-P-BCEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy Explorers (Japan)",
+          "serial": "CTR-P-BCEJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy Explorers (USA)",
+          "serial": "CTR-P-BCEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

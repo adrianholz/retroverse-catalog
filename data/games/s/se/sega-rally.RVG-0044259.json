@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0044259",
+  "title": "Sega Rally",
+  "releases": [
+    {
+      "id": "RVR-0044923",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Sega Rally (Europe) (En,Fr,De,Es,It) (v1.00)",
+          "serial": "ULES-00910",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Rally (Europe) (En,Fr,De,Es,It) (v2.00)",
+          "serial": "ULES-00910",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Rally (Russia) (v1.00)",
+          "serial": "ULES-00911",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Rally (Russia) (v2.00)",
+          "serial": "ULES-00911/2.00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

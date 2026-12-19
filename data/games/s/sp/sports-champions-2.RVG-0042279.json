@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0042279",
+  "title": "Sports Champions 2",
+  "releases": [
+    {
+      "id": "RVR-0042943",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Sports Champions 2 (Asia)",
+          "serial": "BCAS-20254, BCKS-10231",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sports Champions 2 (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-01598",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sports Champions 2 (Japan)",
+          "serial": "BCJS-30086",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sports Champions 2 (UK)",
+          "serial": "BCES-01599",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sports Champions 2 (USA) (En,Fr,Es,Pt)",
+          "serial": "BCUS-98278",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

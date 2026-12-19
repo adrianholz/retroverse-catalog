@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031440",
+  "title": "Nanatsu no Hikan",
+  "releases": [
+    {
+      "id": "RVR-0032104",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Nanatsu no Hikan (Japan) (Disc 1)",
+          "serial": "SLPM-86179, SLPS-00410",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nanatsu no Hikan (Japan) (Disc 2)",
+          "serial": "SLPM-86180, SLPS-00411",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nanatsu no Hikan (Japan) (Disc 3)",
+          "serial": "SLPM-86181, SLPS-00412",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

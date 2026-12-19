@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012184",
+  "title": "Worms - World Party",
+  "year": 2002,
+  "developer": "Fluid Studios",
+  "releases": [
+    {
+      "id": "RVR-0012434",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Worms - World Party (Europe) (En,Fr,De,Es,It)",
+          "hash": "78724b3f7e5de9f1c931d5b196e7f19b",
+          "serial": "AWYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms - World Party (USA) (En,Fr,De,Es,It)",
+          "hash": "d81d39a2400a2651099a6d1aa2a461d5",
+          "serial": "AWYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

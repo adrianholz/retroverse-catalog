@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012494",
+  "title": "Red Alarm",
+  "year": 1995,
+  "developer": "Technical Engineering Support",
+  "releases": [
+    {
+      "id": "RVR-0012744",
+      "system": "virtualboy",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Red Alarm (Japan)",
+          "hash": "bc469bf797f4774bbb1678c7f500853b",
+          "serial": "VREJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Alarm (USA)",
+          "hash": "e56e85761f52a613b34079d5322088ce",
+          "serial": "VREE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

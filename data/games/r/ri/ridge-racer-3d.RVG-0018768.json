@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0018768",
+  "title": "Ridge Racer 3D",
+  "releases": [
+    {
+      "id": "RVR-0019019",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Ridge Racer 3D (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-ARRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ridge Racer 3D (Japan)",
+          "serial": "CTR-P-ARRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ridge Racer 3D (Japan) (Rev 2)",
+          "serial": "CTR-P-ARRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ridge Racer 3D (USA) (En,Fr,Es)",
+          "serial": "CTR-P-ARRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

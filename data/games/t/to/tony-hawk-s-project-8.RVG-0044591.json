@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0044591",
+  "title": "Tony Hawk's Project 8",
+  "releases": [
+    {
+      "id": "RVR-0045255",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Tony Hawk's Project 8 (Europe)",
+          "serial": "ULES-00625",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Project 8 (Europe) (Fr,De,Es,It)",
+          "serial": "ULES-00626",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Project 8 (USA) (v1.00)",
+          "serial": "ULUS-10197",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Project 8 (USA) (v2.03)",
+          "serial": "ULUS-10197, ULUS-10197GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

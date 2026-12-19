@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048389",
+  "title": "Power Sports",
+  "year": 1992,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0049071",
+      "system": "pcengine",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Power Sports (Japan)",
+          "hash": "bdda8c3ce16bce8080455535f992cbcb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Sports (Japan) (Wii U Virtual Console)",
+          "hash": "35f367cb0138c169c892e9aceba8e85b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

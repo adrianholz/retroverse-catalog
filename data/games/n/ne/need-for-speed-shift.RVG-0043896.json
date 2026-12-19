@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0043896",
+  "title": "Need for Speed - Shift",
+  "year": 2009,
+  "releases": [
+    {
+      "id": "RVR-0044560",
+      "system": "psp",
+      "year": 2009,
+      "versions": [
+        {
+          "name": "Need for Speed - Shift (Asia) (En,Fr,Es)",
+          "serial": "ULAS-42176",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Shift (Europe) (En,Fr,De,Es,It,Nl,Pl,Ru,Cs)",
+          "serial": "ULES-01275",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Shift (Japan)",
+          "serial": "ULJM-05494, ULJM-05738",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Shift (USA) (En,Fr,Es)",
+          "serial": "UCUS-98765, ULUS-10462",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

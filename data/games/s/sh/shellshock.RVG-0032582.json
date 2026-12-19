@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0032582",
+  "title": "Shellshock",
+  "releases": [
+    {
+      "id": "RVR-0033246",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Shellshock (Europe)",
+          "serial": "SLES-00026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shellshock (France)",
+          "serial": "SLES-00215",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shellshock (Germany)",
+          "serial": "SLES-00216",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shellshock (USA)",
+          "serial": "SLUS-00031",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0008755",
+  "title": "Harry Potter to Kenja no Ishi",
+  "year": 2001,
+  "developer": "Griptonite Games",
+  "releases": [
+    {
+      "id": "RVR-0008960",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Harry Potter to Kenja no Ishi (Japan)",
+          "hash": "34d61c282c372f97b55f8dae1ef94fb7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0011231",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Harry Potter to Kenja no Ishi (Japan)",
+          "hash": "6af04804f4fae08202becbbfc1cc9e98",
+          "serial": "AHRJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

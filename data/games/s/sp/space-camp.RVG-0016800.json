@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016800",
+  "title": "Space Camp",
+  "releases": [
+    {
+      "id": "RVR-0017050",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Space Camp (Europe) (En,Fr,De,Es,It)",
+          "serial": "C5AP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Camp (USA) (En,Fr)",
+          "serial": "C5AE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

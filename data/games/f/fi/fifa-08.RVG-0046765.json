@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0046765",
+  "title": "FIFA 08",
+  "releases": [
+    {
+      "id": "RVR-0047429",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "FIFA 08 (Asia) (En,Ko)",
+          "serial": "EA-2079",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 08 (Europe)",
+          "serial": "EA-2079",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 08 (Europe) (Es,Nl,Sv)",
+          "serial": "EA-2079",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 08 (Europe) (Fr,De,It)",
+          "serial": "EA-2079",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 08 (Russia)",
+          "serial": "EA-2079",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

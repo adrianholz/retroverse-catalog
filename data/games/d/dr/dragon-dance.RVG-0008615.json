@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008615",
+  "title": "Dragon Dance",
+  "year": 2000,
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0008814",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Dragon Dance (Europe) (Proto) (SGB Enhanced) (GB Compatible)",
+          "hash": "e027bb984964e07be2feeaa712715987",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Dance (USA) (SGB Enhanced) (GB Compatible)",
+          "hash": "0c6a0f2add131ca4afd24763fe3c3a04",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

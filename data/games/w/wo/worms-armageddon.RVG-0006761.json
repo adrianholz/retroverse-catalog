@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0006761",
+  "title": "Worms Armageddon",
+  "year": 2000,
+  "releases": [
+    {
+      "id": "RVR-0006808",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Worms Armageddon (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "44fc2a7f028f0b6f71b255f672c8b495",
+          "serial": "NWUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms Armageddon (USA) (En,Fr,Es)",
+          "hash": "491d4db6718302489bf05fb962c73651",
+          "serial": "NADE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms Armageddon (USA) (En,Fr,Es) (Limited Run Games)",
+          "hash": "096c6f823f32f931cc1319855578049d",
+          "serial": "NADE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

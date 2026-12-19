@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006271",
+  "title": "All Star Tennis '99",
+  "year": 1999,
+  "developer": "Smart Dog",
+  "releases": [
+    {
+      "id": "RVR-0006317",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "All Star Tennis '99 (Europe) (En,Fr,De,Es,It)",
+          "hash": "e3f4c868917a12bd5e84d94d1c260c7d",
+          "serial": "NTNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "All Star Tennis 99 (USA)",
+          "hash": "afc3dc9bb737d81903f6ce4875b63ae9",
+          "serial": "NTNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

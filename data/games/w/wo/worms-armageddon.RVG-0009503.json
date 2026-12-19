@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0009503",
+  "title": "Worms Armageddon",
+  "year": 1999,
+  "developer": "Infogrames",
+  "releases": [
+    {
+      "id": "RVR-0009725",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Worms Armageddon (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "b6b81d98a27596443792f47812f15b67",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms Armageddon (USA) (En,Fr,Es)",
+          "hash": "7e0df312ccd8f3e25bf3074e17d5aedf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms Armageddon (World) (Limited Run Games)",
+          "hash": "27ce588e0569efa0eb0b8e80049e7edb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

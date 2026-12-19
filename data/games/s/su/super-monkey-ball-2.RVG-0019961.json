@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019961",
+  "title": "Super Monkey Ball 2",
+  "releases": [
+    {
+      "id": "RVR-0020212",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Super Monkey Ball 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GM2P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Monkey Ball 2 (Japan)",
+          "serial": "DL-DOL-GM2J-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Monkey Ball 2 (Japan) (Taikenban)",
+          "serial": "DL-DOL-DM2J-DIS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Monkey Ball 2 (USA)",
+          "serial": "DL-DOL-GM2E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

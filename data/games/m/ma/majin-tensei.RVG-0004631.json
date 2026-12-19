@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004631",
+  "title": "Majin Tensei",
+  "year": 1994,
+  "developer": "Atlus",
+  "releases": [
+    {
+      "id": "RVR-0004660",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Majin Tensei (Japan)",
+          "hash": "0fe71f9a99ec8dfcb14e0195c9ac3940",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Majin Tensei (Japan) (Rev 1)",
+          "hash": "845739fbca42f73fe079743a2329b8e0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Majin Tensei (Japan) (Rev 2)",
+          "hash": "fdc72b52865167ccabea1e5e23aa2c6d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

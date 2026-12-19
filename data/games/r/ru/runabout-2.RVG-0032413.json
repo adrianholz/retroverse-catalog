@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0032413",
+  "title": "Runabout 2",
+  "releases": [
+    {
+      "id": "RVR-0033077",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Runabout 2 (Europe)",
+          "serial": "SLES-04015",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Runabout 2 (Japan)",
+          "serial": "SLPS-02403",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Runabout 2 (Japan) (Fukyuuban 1500)",
+          "serial": "SLPS-03033",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Runabout 2 (USA)",
+          "serial": "SLUS-01135",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

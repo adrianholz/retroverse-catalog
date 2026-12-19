@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0049663",
+  "title": "Wall Jump Ninja",
+  "year": 2015,
+  "releases": [
+    {
+      "id": "RVR-0050371",
+      "system": "atari2600",
+      "year": 2015,
+      "versions": [
+        {
+          "name": "Wall Jump Ninja (World) (PAL 60Hz)",
+          "hash": "2489359c38551a1d96cbaa4e52d8bb30",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wall Jump Ninja (World) (PAL)",
+          "hash": "195a8ddf9debcc1444a86aef82b9c26d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wall Jump Ninja (World) (v1.1) (PAL)",
+          "hash": "9490206ba47a11332488240f3b91c477",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

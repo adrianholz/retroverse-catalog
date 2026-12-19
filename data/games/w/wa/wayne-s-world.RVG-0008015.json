@@ -1,0 +1,20 @@
+{
+  "id": "RVG-0008015",
+  "title": "Wayne's World",
+  "year": 1993,
+  "developer": "Robert Fiorini & Associates",
+  "releases": [
+    {
+      "id": "RVR-0008201",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Wayne's World (USA)",
+          "hash": "a2b68b9472bde2d2fee32c2ec87ff017",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

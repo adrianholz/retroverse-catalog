@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0017928",
+  "title": "Bravely Second - End Layer",
+  "releases": [
+    {
+      "id": "RVR-0018179",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Bravely Second - End Layer (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-BSED",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bravely Second - End Layer (Japan)",
+          "serial": "CTR-P-BSEJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bravely Second - End Layer (Korea)",
+          "serial": "CTR-P-BSEK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bravely Second - End Layer (USA) (En,Fr,Es)",
+          "serial": "CTR-P-BSEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

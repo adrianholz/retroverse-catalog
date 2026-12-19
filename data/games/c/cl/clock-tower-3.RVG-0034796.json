@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0034796",
+  "title": "Clock Tower 3",
+  "releases": [
+    {
+      "id": "RVR-0035460",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Clock Tower 3 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51619",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Clock Tower 3 (Japan)",
+          "serial": "SLPM-65221",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Clock Tower 3 (Korea)",
+          "serial": "SLKA-25051",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Clock Tower 3 (USA)",
+          "serial": "SLUS-20633",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

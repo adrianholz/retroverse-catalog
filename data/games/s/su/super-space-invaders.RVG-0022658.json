@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022658",
+  "title": "Super Space Invaders",
+  "developer": "The Kremlin",
+  "releases": [
+    {
+      "id": "RVR-0022926",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Super Space Invaders (Europe)",
+          "hash": "f36e9758390ed2b781e9a8a7a958e7e3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023715",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Super Space Invaders (USA, Europe)",
+          "hash": "6367666402c51229d283ac0cf5bf3ffb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

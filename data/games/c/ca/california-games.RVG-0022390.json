@@ -1,0 +1,43 @@
+{
+  "id": "RVG-0022390",
+  "title": "California Games",
+  "year": 1989,
+  "developer": "Epyx",
+  "releases": [
+    {
+      "id": "RVR-0022648",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "California Games (USA, Europe, Brazil) (En)",
+          "hash": "182b179a1226fb5b1e1cf6bb2f351c50",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024014",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "California Games (USA, Europe)",
+          "hash": "6cb2871511f53a30996963f30839de75",
+          "serial": "MK-1207-00",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050681",
+      "system": "lynx",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "California Games (World)",
+          "hash": "73e02bb77dcf857a6578f0e24b4ecb9e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

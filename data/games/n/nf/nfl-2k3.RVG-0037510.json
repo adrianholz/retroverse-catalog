@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037510",
+  "title": "NFL 2K3",
+  "releases": [
+    {
+      "id": "RVR-0038174",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "NFL 2K3 (Europe)",
+          "serial": "SLES-51339",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NFL 2K3 (Japan)",
+          "serial": "SLPM-65224",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NFL 2K3 (USA)",
+          "serial": "SLUS-20457",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

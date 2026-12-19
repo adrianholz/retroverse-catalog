@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023775",
+  "title": "George Foreman's KO Boxing",
+  "year": 1992,
+  "developer": "Flying Edge",
+  "releases": [
+    {
+      "id": "RVR-0024266",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "George Foreman's KO Boxing (Europe)",
+          "hash": "3d4d833f4bddc33ef0483c8b9e9c1cc8",
+          "serial": "T-081116-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "George Foreman's KO Boxing (USA)",
+          "hash": "901918b93f0286a4c961ae60ab72d360",
+          "serial": "T-081116-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

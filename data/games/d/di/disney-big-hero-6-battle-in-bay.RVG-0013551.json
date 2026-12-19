@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013551",
+  "title": "Disney Big Hero 6 - Battle in the Bay",
+  "releases": [
+    {
+      "id": "RVR-0013801",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Disney Big Hero 6 - Battle in the Bay (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "TB6X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Big Hero 6 - Battle in the Bay (USA)",
+          "serial": "TB6E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Big Hero 6 - Battle in the Bay (United Kingdom)",
+          "serial": "TB6P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

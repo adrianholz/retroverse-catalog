@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039392",
+  "title": "Space Chimps",
+  "releases": [
+    {
+      "id": "RVR-0040056",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Space Chimps (Australia)",
+          "serial": "SLES-55348/ANZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Chimps (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-55340",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Chimps (USA)",
+          "serial": "SLUS-21783",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

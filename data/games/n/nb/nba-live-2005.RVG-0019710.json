@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019710",
+  "title": "NBA Live 2005",
+  "releases": [
+    {
+      "id": "RVR-0019961",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "NBA Live 2005 (Europe) (En,Fr)",
+          "serial": "DL-DOL-GLYP-EUR, DL-DOL-GLYP-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 2005 (USA)",
+          "serial": "DL-DOL-GLYE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

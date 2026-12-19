@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020260",
+  "title": "Big Beach Sports",
+  "releases": [
+    {
+      "id": "RVR-0020511",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Big Beach Sports (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RVVP-EUR-1, RVL-RVVP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Big Beach Sports (USA) (En,Fr,Es)",
+          "serial": "RVL-RVVE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

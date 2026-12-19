@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0011315",
+  "title": "Medabots - Rokusho",
+  "year": 2002,
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0011554",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Medabots - Rokusho (Europe)",
+          "hash": "bb040b4d930c1fc4be1067b9756a7c44",
+          "serial": "A9BP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medabots - Rokusho (Europe) (Virtual Console)",
+          "hash": "67453491be57a22f8ddfb33c83b56ea9",
+          "serial": "A9BP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medabots - Rokusho (Spain)",
+          "hash": "f04e0dbf730276bb548498efb2cc6dc5",
+          "serial": "A9BS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medabots - Rokusho (USA)",
+          "hash": "3f8a30aa55bf6eb8ed4e7fd9528f61e3",
+          "serial": "A9BE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medabots - Rokusho (USA) (Virtual Console)",
+          "hash": "f7d2a8559099d30d1cbf74d0d3a6415c",
+          "serial": "A9BE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

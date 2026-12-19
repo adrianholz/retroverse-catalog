@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0030155",
+  "title": "Herc's Adventures",
+  "releases": [
+    {
+      "id": "RVR-0030819",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Herc's Adventures (Europe)",
+          "serial": "SLES-00653",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Herc's Adventures (France)",
+          "serial": "SLES-00655",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Herc's Adventures (Germany)",
+          "serial": "SLES-00586",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Herc's Adventures (Italy)",
+          "serial": "SLES-00642",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Herc's Adventures (Spain)",
+          "serial": "SLES-00645",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Herc's Adventures (USA)",
+          "serial": "SLUS-00298",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

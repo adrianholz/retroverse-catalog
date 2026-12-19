@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036926",
+  "title": "Let's Bravo Music",
+  "releases": [
+    {
+      "id": "RVR-0037590",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Let's Bravo Music (Japan)",
+          "serial": "SCPS-11028",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Let's Bravo Music (Korea)",
+          "serial": "SCKA-20005",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047809",
+  "title": "Thrillville - Off the Rails",
+  "releases": [
+    {
+      "id": "RVR-0048473",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Thrillville - Off the Rails (Europe) (Es,It)",
+          "serial": "LA-2006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thrillville - Off the Rails (Europe) (Fr,De)",
+          "serial": "LA-2006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thrillville - Off the Rails (USA)",
+          "serial": "LA-2006",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

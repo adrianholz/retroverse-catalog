@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0006692",
+  "title": "Taz Express",
+  "year": 2000,
+  "developer": "Zed Two",
+  "releases": [
+    {
+      "id": "RVR-0006739",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Taz Express (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "192b715e8bc5972a4986df21dc8bf357",
+          "serial": "NTXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Taz Express (USA) (Proto) (2000-05-15)",
+          "hash": "b35bc17ed6d46feab1d308dab65d22fd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

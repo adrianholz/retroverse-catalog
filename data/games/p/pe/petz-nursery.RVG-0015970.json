@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015970",
+  "title": "Petz - Nursery",
+  "releases": [
+    {
+      "id": "RVR-0016220",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Petz - Nursery (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)",
+          "serial": "BNRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Petz - Nursery (USA) (En,Fr,De,Es,It,Nl,Sv,No,Da)",
+          "serial": "BNRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

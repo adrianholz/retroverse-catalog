@@ -1,0 +1,18 @@
+{
+  "id": "RVG-0012342",
+  "title": "GBA AV Adapter",
+  "releases": [
+    {
+      "id": "RVR-0012592",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "GBA AV Adapter (China) (Unl)",
+          "hash": "3947e65e24c82d023b94878fbebf3bcd",
+          "serial": "AGBJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

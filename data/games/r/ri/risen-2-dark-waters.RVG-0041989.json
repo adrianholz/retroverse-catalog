@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041989",
+  "title": "Risen 2 - Dark Waters",
+  "releases": [
+    {
+      "id": "RVR-0042653",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Risen 2 - Dark Waters (Europe) (En,Fr,De,Es,It,Pl,Ru)",
+          "serial": "BLES-01398",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Risen 2 - Dark Waters (Japan)",
+          "serial": "BLJM-60580",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Risen 2 - Dark Waters (USA) (En,Fr,De,Es,It,Pl,Ru)",
+          "serial": "BLUS-30800",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006599",
+  "title": "Pro Mahjong Kiwame 64",
+  "year": 1997,
+  "developer": "Athena",
+  "releases": [
+    {
+      "id": "RVR-0006645",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Pro Mahjong Kiwame 64 (Japan)",
+          "hash": "7995d76f4ce236b0f0289f47ae523d32",
+          "serial": "NKMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pro Mahjong Kiwame 64 (Japan) (Rev 1)",
+          "hash": "b42f62483f7ca2aac5af911175463db8",
+          "serial": "NKMJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0036329",
+  "title": "I.Q Remix+ - Intelligent Qube",
+  "releases": [
+    {
+      "id": "RVR-0036993",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "I.Q Remix+ - Intelligent Qube (Japan)",
+          "serial": "SCPS-11001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "I.Q Remix+ - Intelligent Qube (Japan) (Taikenban 1)",
+          "serial": "PAPX-90202",
+          "source": "libretro-database"
+        },
+        {
+          "name": "I.Q Remix+ - Intelligent Qube (Japan) (Taikenban 2)",
+          "serial": "PCPX-96301",
+          "source": "libretro-database"
+        },
+        {
+          "name": "I.Q Remix+ - Intelligent Qube (Korea)",
+          "serial": "SLKA-25060",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

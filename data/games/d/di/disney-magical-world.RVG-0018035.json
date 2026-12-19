@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0018035",
+  "title": "Disney Magical World",
+  "releases": [
+    {
+      "id": "RVR-0018286",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Disney Magical World (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-AMQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Magical World (USA)",
+          "serial": "CTR-P-AMQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

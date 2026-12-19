@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0043863",
+  "title": "NBA Live 10",
+  "year": 2009,
+  "releases": [
+    {
+      "id": "RVR-0044527",
+      "system": "psp",
+      "year": 2009,
+      "versions": [
+        {
+          "name": "NBA Live 10 (Asia)",
+          "serial": "ULAS-42187",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 10 (Europe) (En,De,It)",
+          "serial": "ULES-01308",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 10 (France)",
+          "serial": "ULES-01309",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 10 (Japan)",
+          "serial": "ULJM-05536, ULJM-05737",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 10 (Spain)",
+          "serial": "ULES-01310",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 10 (USA)",
+          "serial": "ULUS-10465",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

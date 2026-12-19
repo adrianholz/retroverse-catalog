@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042264",
+  "title": "Soulcalibur IV",
+  "releases": [
+    {
+      "id": "RVR-0042928",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Soulcalibur IV (Asia) (En,Ja,Fr,De,Es,It)",
+          "serial": "BCAS-20048, BCAS-20085",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur IV (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLES-00296",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur IV (Japan) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLJS-10026, BLJS-50007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur IV (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLUS-30160, BLUS-30160GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

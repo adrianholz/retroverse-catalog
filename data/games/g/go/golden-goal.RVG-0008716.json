@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0008716",
+  "title": "Golden Goal",
+  "developer": "Take 2 Interactive",
+  "releases": [
+    {
+      "id": "RVR-0008921",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Golden Goal (Europe) (En,Fr,De,Es,It,Nl,Sv) (GB Compatible)",
+          "hash": "51f21f61592f05e712b36a0bf10a34a6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golden Goal (Germany) (En,Fr,De,Es,It,Nl,Sv) (GB Compatible)",
+          "hash": "781afd1e98b3743c835fcc16df624895",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

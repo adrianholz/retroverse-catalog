@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012503",
+  "title": "Vertical Force",
+  "year": 1995,
+  "developer": "Hudson",
+  "releases": [
+    {
+      "id": "RVR-0012753",
+      "system": "virtualboy",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Vertical Force (Japan)",
+          "hash": "fa50ce1effb4ce1d66438f723be5c788",
+          "serial": "VH3J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vertical Force (USA)",
+          "hash": "87c38f66d5b9ead72af22f515a3a5f51",
+          "serial": "VH3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

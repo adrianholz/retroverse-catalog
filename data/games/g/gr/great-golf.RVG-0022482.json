@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022482",
+  "title": "Great Golf",
+  "year": 1986,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022742",
+      "system": "mastersystem",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Great Golf (Japan) (En)",
+          "hash": "c0a9a2261ea7ef93bf8120f5328deaec",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Great Golf (World)",
+          "hash": "763580f2af57ea7baddf671fb51787da",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0001187",
+  "title": "Pipe Dream",
+  "year": 1990,
+  "developer": "The Assembly Line",
+  "releases": [
+    {
+      "id": "RVR-0001187",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Pipe Dream (USA)",
+          "hash": "6ff5c5da9f7ff2600e18f0f168cd8389",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pipe Dream (USA) (Sample)",
+          "hash": "7a826fe64c57e487223fb81cd40e3e25",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007790",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Pipe Dream (Japan) (En)",
+          "hash": "d9bacb4b392a0ce4e8f9d29baa916b0b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pipe Dream (USA)",
+          "hash": "0f021462180b18436c21299e923cca91",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

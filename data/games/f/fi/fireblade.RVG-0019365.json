@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019365",
+  "title": "FireBlade",
+  "releases": [
+    {
+      "id": "RVR-0019616",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "FireBlade (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GFBP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FireBlade (USA)",
+          "serial": "DL-DOL-GFBE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

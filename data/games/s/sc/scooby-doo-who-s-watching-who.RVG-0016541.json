@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016541",
+  "title": "Scooby-Doo! - Who's Watching Who",
+  "releases": [
+    {
+      "id": "RVR-0016791",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Scooby-Doo! - Who's Watching Who (Europe)",
+          "serial": "AC6P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scooby-Doo! - Who's Watching Who (Europe) (Es,It)",
+          "serial": "AC6Y",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scooby-Doo! - Who's Watching Who (USA)",
+          "serial": "AC6E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

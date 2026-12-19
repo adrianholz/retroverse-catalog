@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009036",
+  "title": "NBA Show Time - NBA on NBC",
+  "year": 2000,
+  "developer": "Torus Games",
+  "releases": [
+    {
+      "id": "RVR-0009251",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "NBA Show Time - NBA on NBC (USA)",
+          "hash": "e89653bd33d07e1a50a3ff78c2818a53",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Show Time - NBA on NBC (USA) (Rev 1) (Proto)",
+          "hash": "88206c0a37bc9c6d42745211e0c18681",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

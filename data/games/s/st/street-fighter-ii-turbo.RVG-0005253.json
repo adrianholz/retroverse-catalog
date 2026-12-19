@@ -1,0 +1,55 @@
+{
+  "id": "RVG-0005253",
+  "title": "Street Fighter II Turbo",
+  "year": 1993,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0005292",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Street Fighter II Turbo (Europe)",
+          "hash": "cc7e42a7725d18cefb54a26eb5eb7a73",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter II Turbo (Europe) (Rev 1)",
+          "hash": "debca2150d348dd3440621e54bdd61e0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter II Turbo (Europe) (Rev 1) (Virtual Console)",
+          "hash": "b0235bd18a030021f010955fafc7a4e7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter II Turbo (Japan)",
+          "hash": "a92b83ff868b8972c3dd12a4f2bd4af3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter II Turbo (Japan) (Rev 1) (Virtual Console)",
+          "hash": "76f6c17bf97a42e0d7257b653fc3251a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter II Turbo (USA)",
+          "hash": "ac63bd5085b0f8f35e2cff59e9c34456",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter II Turbo (USA) (Rev 1)",
+          "hash": "014863e139f5a9e9fc8ecf59a133223b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter II Turbo (USA) (Rev 1) (Virtual Console)",
+          "hash": "7565f895c86e12491df2ad7b036865ac",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

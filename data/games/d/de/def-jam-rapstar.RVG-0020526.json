@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0020526",
+  "title": "Def Jam - Rapstar",
+  "releases": [
+    {
+      "id": "RVR-0020777",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Def Jam - Rapstar (Europe) (En,Fr,De,Es,It,Pt)",
+          "serial": "RVL-SJRZ-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Def Jam - Rapstar (France) (En,Fr,De,Es,It,Pt)",
+          "serial": "RVL-SJRY-EUT-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Def Jam - Rapstar (Germany) (En,Fr,De,Es,It,Pt)",
+          "serial": "RVL-SJRX-EUU-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Def Jam - Rapstar (UK) (En,Fr,De,Es,It,Pt)",
+          "serial": "RVL-SJRP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Def Jam - Rapstar (USA) (En,Fr,De,Es,It,Pt)",
+          "serial": "RVL-SJRE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

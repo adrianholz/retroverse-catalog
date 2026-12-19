@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028009",
+  "title": "Adidas Power Soccer",
+  "releases": [
+    {
+      "id": "RVR-0028673",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Adidas Power Soccer (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-00189",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Adidas Power Soccer (USA)",
+          "serial": "SCUS-94502",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

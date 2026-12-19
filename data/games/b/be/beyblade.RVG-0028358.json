@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028358",
+  "title": "Beyblade",
+  "releases": [
+    {
+      "id": "RVR-0029022",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Beyblade (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-04093",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beyblade (USA)",
+          "serial": "SLUS-01489",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

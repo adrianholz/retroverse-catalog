@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033008",
+  "title": "Star Wars - Episode I - Jedi Power Battles",
+  "releases": [
+    {
+      "id": "RVR-0033672",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Star Wars - Episode I - Jedi Power Battles (Europe)",
+          "serial": "SLES-02607",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Episode I - Jedi Power Battles (France)",
+          "serial": "SLES-02608",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Episode I - Jedi Power Battles (Germany)",
+          "serial": "SLES-02609",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Episode I - Jedi Power Battles (USA)",
+          "serial": "SLUS-01046, SLUS-01046GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

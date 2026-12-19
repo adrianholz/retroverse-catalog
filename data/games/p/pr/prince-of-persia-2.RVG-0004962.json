@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0004962",
+  "title": "Prince of Persia 2",
+  "year": 1996,
+  "developer": "Brøderbund Software",
+  "releases": [
+    {
+      "id": "RVR-0004995",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Prince of Persia 2 (Europe)",
+          "hash": "e16cb90295703d01771a87ea51f29ea0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia 2 (USA)",
+          "hash": "8eb86c3a88c4faa2cb17e53854f665e2",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024670",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Prince of Persia 2 (Europe) (Proto)",
+          "hash": "dc580653e3edc6c6b01cb1bfacc947b4",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

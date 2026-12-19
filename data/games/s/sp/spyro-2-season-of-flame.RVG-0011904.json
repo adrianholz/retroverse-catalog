@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011904",
+  "title": "Spyro 2 - Season of Flame",
+  "year": 2002,
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0012152",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Spyro 2 - Season of Flame (Europe) (En,Fr,De,Es,It)",
+          "hash": "b7236bf34d66ead26ba5b6c1cb16c5f0",
+          "serial": "A2SP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spyro 2 - Season of Flame (USA)",
+          "hash": "8d9fbf8bde7941ca97dcba7757d60e81",
+          "serial": "A2SE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0003775",
+  "title": "Battletoads in Battlemaniacs",
+  "year": 1993,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0003791",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Battletoads in Battlemaniacs (Europe)",
+          "hash": "866b25cc8a348525a6ce344dc37916bf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battletoads in Battlemaniacs (Japan)",
+          "hash": "4ac6353734bd0d3b1b11ac56edbdc9b0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battletoads in Battlemaniacs (USA)",
+          "hash": "e44b9987e33ef7237b24457a6c997723",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001261",
+  "title": "River City Ransom",
+  "year": 1990,
+  "developer": "Technos Japan Corp.",
+  "releases": [
+    {
+      "id": "RVR-0001261",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "River City Ransom (USA)",
+          "hash": "439a3420552a300089ddef13b7e83765",
+          "source": "libretro-database"
+        },
+        {
+          "name": "River City Ransom (World) (Evercade)",
+          "hash": "6743230d063d31530c8cb8f7d7cae6ce",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

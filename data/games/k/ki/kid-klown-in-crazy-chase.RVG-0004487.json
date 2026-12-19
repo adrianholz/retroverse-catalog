@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004487",
+  "title": "Kid Klown in Crazy Chase",
+  "year": 1994,
+  "developer": "Kemco",
+  "releases": [
+    {
+      "id": "RVR-0004516",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Kid Klown in Crazy Chase (Europe)",
+          "hash": "5a89fb48e20603ca989a8b8bee4c5299",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kid Klown in Crazy Chase (USA)",
+          "hash": "572fd9201f8c000abd16c4c84d9ddf98",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

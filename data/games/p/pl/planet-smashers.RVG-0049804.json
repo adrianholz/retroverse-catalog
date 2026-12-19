@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049804",
+  "title": "Planet Smashers",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050577",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Planet Smashers (Europe)",
+          "hash": "2837a8fd49b7fc7ccd70fd45b69c5099",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Planet Smashers (USA)",
+          "hash": "33aea1e2b6634a1dec8c7006d9afda22",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

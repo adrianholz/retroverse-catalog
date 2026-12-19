@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040904",
+  "title": "Dragon Age II",
+  "releases": [
+    {
+      "id": "RVR-0041568",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dragon Age II (Europe) (En,Fr,De,Es,It,Pl,Ru)",
+          "serial": "BLES-01084",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Age II (Japan)",
+          "serial": "BLJS-10161",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Age II (USA, Asia) (En,Fr,De,Es,It,Pl,Ru)",
+          "serial": "BLAS-50317, BLUS-30645",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

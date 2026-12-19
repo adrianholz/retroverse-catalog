@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028227",
+  "title": "Auto Destruct",
+  "releases": [
+    {
+      "id": "RVR-0028891",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Auto Destruct (Europe) (En,Fr,De,Es,Sv)",
+          "serial": "SLES-00909",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Auto Destruct (USA)",
+          "serial": "SLUS-00522",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

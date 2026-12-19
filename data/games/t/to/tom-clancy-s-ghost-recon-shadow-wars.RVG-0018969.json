@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018969",
+  "title": "Tom Clancy's Ghost Recon - Shadow Wars",
+  "releases": [
+    {
+      "id": "RVR-0019220",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Tom Clancy's Ghost Recon - Shadow Wars (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-AGRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon - Shadow Wars (Japan)",
+          "serial": "CTR-P-AGRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon - Shadow Wars (USA) (En,Fr,Es)",
+          "serial": "CTR-P-AGRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

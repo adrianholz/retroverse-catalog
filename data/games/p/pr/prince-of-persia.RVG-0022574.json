@@ -1,0 +1,50 @@
+{
+  "id": "RVG-0022574",
+  "title": "Prince of Persia",
+  "year": 1992,
+  "developer": "Domark",
+  "releases": [
+    {
+      "id": "RVR-0022840",
+      "system": "mastersystem",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Prince of Persia (Europe, Brazil) (En)",
+          "hash": "70e9b330dd6a91e7310f3c8d9a934ecc",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023627",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Prince of Persia (USA, Europe)",
+          "hash": "0d636c8d86dafd4f2c337e34e94b1e41",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024669",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Prince of Persia (Europe)",
+          "hash": "bb8dede1a266d8c48a8f2ea1e4d12e58",
+          "serial": "T-88076-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia (USA)",
+          "hash": "a942e336b5d2e9f962b289fc08b890c6",
+          "serial": "T-048286-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

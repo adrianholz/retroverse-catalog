@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032375",
+  "title": "Robotron X",
+  "releases": [
+    {
+      "id": "RVR-0033039",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Robotron X (Europe)",
+          "serial": "SLES-00539",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robotron X (Japan)",
+          "serial": "SLPS-00790",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robotron X (USA)",
+          "serial": "SLUS-00252",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023742",
+  "title": "Final Zone",
+  "developer": "Wolf Team",
+  "releases": [
+    {
+      "id": "RVR-0024225",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Final Zone (Japan, USA) (En)",
+          "hash": "0cbb16c044d7c8e7366d954b5e844d1a",
+          "serial": "T-32013-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Zone (World) (Evercade)",
+          "hash": "06b8026be1bc96a390e7d9f87619a26f",
+          "serial": "T-32013-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

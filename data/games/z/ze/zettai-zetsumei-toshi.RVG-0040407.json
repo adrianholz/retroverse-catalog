@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040407",
+  "title": "Zettai Zetsumei Toshi",
+  "releases": [
+    {
+      "id": "RVR-0041071",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Zettai Zetsumei Toshi (Japan) (Taikenban)",
+          "serial": "SLPM-60174",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zettai Zetsumei Toshi (Japan) (v1.05)",
+          "serial": "SLPS-25113",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zettai Zetsumei Toshi (Japan) (v2.00)",
+          "serial": "SLPS-73204",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

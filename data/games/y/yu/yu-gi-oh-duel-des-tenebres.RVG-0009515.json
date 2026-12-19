@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009515",
+  "title": "Yu-Gi-Oh! - Duel des Tenebres",
+  "year": 2002,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0009737",
+      "system": "gbc",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Yu-Gi-Oh! - Duel des Tenebres (France)",
+          "hash": "ca9d65eba8af25068242c946c50b6753",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yu-Gi-Oh! - Duel des Tenebres (World) (Fr) (Early Days Collection)",
+          "hash": "874b0bd243476ea3e499c4a197340b7a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

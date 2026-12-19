@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005707",
+  "title": "Utopia",
+  "year": 1993,
+  "developer": "Gremlin Interactive",
+  "releases": [
+    {
+      "id": "RVR-0005750",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Utopia (Germany)",
+          "hash": "45ce898bf6d5d2e6985c09ade904b1f7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Utopia (Japan)",
+          "hash": "4ec1f4febe8e9f33d87a57dc04c5a086",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

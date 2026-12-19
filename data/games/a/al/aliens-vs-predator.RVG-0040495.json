@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040495",
+  "title": "Aliens vs. Predator",
+  "releases": [
+    {
+      "id": "RVR-0041159",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Aliens vs. Predator (Asia) (En,Fr,De,Es,It)",
+          "serial": "BLAS-50183",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aliens vs. Predator (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00585",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aliens vs. Predator (Russia)",
+          "serial": "BLES-00586",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aliens vs. Predator (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30340",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0003519",
+  "title": "Smash Ping Pong",
+  "year": 1987,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0003529",
+      "system": "fds",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Smash Ping Pong (Japan)",
+          "hash": "e6bf27adea0837055f82fc204d9fbf98",
+          "serial": "PPN",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

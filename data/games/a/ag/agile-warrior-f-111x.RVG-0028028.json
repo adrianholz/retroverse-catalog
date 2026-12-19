@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028028",
+  "title": "Agile Warrior - F-111X",
+  "releases": [
+    {
+      "id": "RVR-0028692",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Agile Warrior - F-111X (Europe)",
+          "serial": "SLES-00124",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Agile Warrior - F-111X (Japan)",
+          "serial": "SLPS-00179",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Agile Warrior - F-111X (USA)",
+          "serial": "SLUS-00023",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

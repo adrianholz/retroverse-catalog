@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011653",
+  "title": "The Powerpuff Girls - Him and Seek",
+  "year": 2002,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0011895",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Powerpuff Girls, The - Him and Seek (Europe) (En,Fr,De,Es)",
+          "hash": "a668a8f0847a99d34463661563b4fc0f",
+          "serial": "AP5P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Powerpuff Girls, The - Him and Seek (USA)",
+          "hash": "e5911e8365d3fe871c7d58560a302938",
+          "serial": "AP5E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

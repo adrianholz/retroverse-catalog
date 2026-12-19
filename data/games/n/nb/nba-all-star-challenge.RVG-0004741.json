@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0004741",
+  "title": "NBA All-Star Challenge",
+  "year": 1992,
+  "releases": [
+    {
+      "id": "RVR-0004771",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "NBA All-Star Challenge (Europe)",
+          "hash": "b3695a686e32089d4555466a8c4bbb34",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA All-Star Challenge (Japan) (En)",
+          "hash": "067d9128bb7c3ac164cf184a880f6b12",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA All-Star Challenge (USA)",
+          "hash": "87e2235173dde35b21ae6816561e4e26",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

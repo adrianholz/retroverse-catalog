@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027713",
+  "title": "StarLancer",
+  "releases": [
+    {
+      "id": "RVR-0028377",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "StarLancer (Europe)",
+          "serial": "952-0141-50, T-17723D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "StarLancer (USA)",
+          "serial": "T-40209N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

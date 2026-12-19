@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004887",
+  "title": "Panel de Pon",
+  "year": 1995,
+  "developer": "Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0004918",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Panel de Pon (Japan)",
+          "hash": "ce9b7f3572867f3c1c6ff889b02a63a4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Panel de Pon (World) (Ja) (Rev 1) (Virtual Console, Switch Online)",
+          "hash": "55e35840634595f20484eb0eb6d2e5b0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0017577",
+  "title": "Yoshi's Island DS",
+  "releases": [
+    {
+      "id": "RVR-0017828",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Yoshi's Island DS (Europe) (En,Fr,De,Es,It)",
+          "serial": "AYWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yoshi's Island DS (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "AYWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yoshi's Island DS (Europe) (En,Fr,De,Es,It) (Rev 1) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yoshi's Island DS (Korea)",
+          "serial": "AYWK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yoshi's Island DS (USA)",
+          "serial": "AYWE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yoshi's Island DS (USA) (Rev 1)",
+          "serial": "AYWE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yoshi's Island DS (USA) (Rev 1) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

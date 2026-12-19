@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007170",
+  "title": "Gargoyle's Quest",
+  "year": 1990,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0007271",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Gargoyle's Quest (Europe) (Rev 1)",
+          "hash": "567b0045cc26135a54ca025b0af7e9ef",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gargoyle's Quest (USA, Europe)",
+          "hash": "63e3f5f4b90f17bdf6d2f2aed515e248",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

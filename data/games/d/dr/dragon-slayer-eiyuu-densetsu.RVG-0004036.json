@@ -1,0 +1,48 @@
+{
+  "id": "RVG-0004036",
+  "title": "Dragon Slayer - Eiyuu Densetsu",
+  "year": 1992,
+  "developer": "Nihon Falcom",
+  "releases": [
+    {
+      "id": "RVR-0004059",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Dragon Slayer - Eiyuu Densetsu (Japan)",
+          "hash": "ea889d9d47ec05b7d42a20630a452477",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Slayer - Eiyuu Densetsu (Japan) (5-12)",
+          "hash": "39b0bdae0367ca1451c10bb154e43cbb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Slayer - Eiyuu Densetsu (Japan) (5-14)",
+          "hash": "e312154e1845b1b277358cf71468a4c2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Slayer - Eiyuu Densetsu (Japan) (Rev 1) (NP)",
+          "hash": "67cd9968634f1eaf7d248b0e9d9d6922",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024143",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Dragon Slayer - Eiyuu Densetsu (Japan)",
+          "hash": "442792d738d31b3b7f512ff30b701ba9",
+          "serial": "G-5542-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

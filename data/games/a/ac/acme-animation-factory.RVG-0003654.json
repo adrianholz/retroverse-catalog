@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003654",
+  "title": "ACME Animation Factory",
+  "year": 1994,
+  "developer": "Probe Software",
+  "releases": [
+    {
+      "id": "RVR-0003665",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "ACME Animation Factory (Europe)",
+          "hash": "76392b4b33146fe4fac5b26358a9b9f4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ACME Animation Factory (USA)",
+          "hash": "4623fc6ecf936f67c21e2d4bcadabf80",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

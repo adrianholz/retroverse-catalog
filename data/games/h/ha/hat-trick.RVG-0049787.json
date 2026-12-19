@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049787",
+  "title": "Hat Trick",
+  "developer": "Bally Sente",
+  "releases": [
+    {
+      "id": "RVR-0050554",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Hat Trick (Europe)",
+          "hash": "0baec96787ce17f390e204de1a136e59",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hat Trick (USA)",
+          "hash": "fd9e78e201b6baafddfd3e1fbfe6ba31",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

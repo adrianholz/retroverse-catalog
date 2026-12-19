@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003458",
+  "title": "Kiki Kaikai - Dotou Hen",
+  "year": 1987,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0003466",
+      "system": "fds",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Kiki Kaikai - Dotou Hen (Japan)",
+          "hash": "395309f36c8c739318bb695f5a5fe37e",
+          "serial": "KIK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kiki Kaikai - Dotou Hen (Japan) (Rev 1) (Disk Writer)",
+          "hash": "50c982afdfe889fd33792539a5e90451",
+          "serial": "KIK",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

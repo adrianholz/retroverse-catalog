@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0003954",
+  "title": "Darius Twin",
+  "year": 1991,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0003977",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Darius Twin (Europe)",
+          "hash": "07ce711db81bd94433f59c8477320081",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Darius Twin (Japan)",
+          "hash": "2b34fad23451699fd5dfec418d0cc283",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Darius Twin (USA)",
+          "hash": "0e7c6781a6ae15d36a5885a03c132898",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Darius Twin (World) (En) (Darius Cozmic Collection)",
+          "hash": "0b36885799560a1593c15e04be7da331",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Darius Twin (World) (Ja) (Darius Cozmic Collection)",
+          "hash": "e5a049bb0e7d66cb7a7910380aee17a4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

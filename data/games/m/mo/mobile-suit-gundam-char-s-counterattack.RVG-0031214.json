@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031214",
+  "title": "Mobile Suit Gundam - Char's Counterattack",
+  "releases": [
+    {
+      "id": "RVR-0031878",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Mobile Suit Gundam - Char's Counterattack (Asia)",
+          "serial": "SCPS-45362",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mobile Suit Gundam - Char's Counterattack (Japan)",
+          "serial": "SLPS-01724, SLPS-03259",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mobile Suit Gundam - Char's Counterattack (Japan) (Tokubetsuban)",
+          "serial": "SLPM-80375",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

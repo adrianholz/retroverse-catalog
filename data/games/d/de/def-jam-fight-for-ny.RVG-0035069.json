@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035069",
+  "title": "Def Jam - Fight for NY",
+  "releases": [
+    {
+      "id": "RVR-0035733",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Def Jam - Fight for NY (Europe, Australia) (En,Fr)",
+          "serial": "SLES-52507",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Def Jam - Fight for NY (Japan)",
+          "serial": "SLPM-66463",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Def Jam - Fight for NY (USA)",
+          "serial": "SLUS-21004",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

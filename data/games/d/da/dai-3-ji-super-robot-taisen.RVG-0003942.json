@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0003942",
+  "title": "Dai-3-ji Super Robot Taisen",
+  "year": 1993,
+  "developer": "Banpresto",
+  "releases": [
+    {
+      "id": "RVR-0003965",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Dai-3-ji Super Robot Taisen (Japan)",
+          "hash": "b5974f5306e8daee96d5fc625e960f0a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dai-3-ji Super Robot Taisen (Japan) (Rev 1)",
+          "hash": "a39ea26f27df58ac1c8b507b425c9878",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dai-3-ji Super Robot Taisen (Japan) (Rev 2)",
+          "hash": "e207d0f97c8d8476bd7b58d81f78864d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dai-3-ji Super Robot Taisen (Japan) (Rev 3)",
+          "hash": "1075eb9a226dfbbc8bc8cc2fa3b96d4d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

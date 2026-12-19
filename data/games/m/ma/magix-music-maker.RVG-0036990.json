@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036990",
+  "title": "MAGIX Music Maker",
+  "releases": [
+    {
+      "id": "RVR-0037654",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "MAGIX Music Maker (Europe) (En,De)",
+          "serial": "SLES-50590",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MAGIX Music Maker (France) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-50765",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MAGIX Music Maker (USA) (Deluxe Edition)",
+          "serial": "SLUS-21034",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

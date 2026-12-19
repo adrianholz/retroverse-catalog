@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0000238",
+  "title": "Castlevania III - Dracula's Curse",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0000238",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Castlevania III - Dracula's Curse (Europe)",
+          "hash": "f77e4a020bc28af9faa6e95ed8cdfc6a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania III - Dracula's Curse (Europe) (Wii Virtual Console)",
+          "hash": "da989fd98ff9c15cc329ceff8e9218c3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania III - Dracula's Curse (USA)",
+          "hash": "bfc4d9791d9fe9c181dad794d66def4f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania III - Dracula's Curse (USA, Europe) (USA Wii Virtual Console, Wii U Virtual Console)",
+          "hash": "711b2bb41cf69d1e860df59c883e8f9b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania III - Dracula's Curse (World) (Castlevania Anniversary Collection)",
+          "hash": "ca131c2cf1788cb0b4e8e17e78afb436",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania III - Dracula's Curse (World) (Konami Collector's Series)",
+          "hash": "05e19bb4bc261b0d7f6d13263efef065",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

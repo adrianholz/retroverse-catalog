@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004927",
+  "title": "The Pirates of Dark Water",
+  "year": 1994,
+  "developer": "Sunsoft",
+  "releases": [
+    {
+      "id": "RVR-0004960",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Pirates of Dark Water, The (Europe)",
+          "hash": "cd4df66a9798365d5a766fcff18b4377",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pirates of Dark Water, The (USA)",
+          "hash": "e57ff9a6f8a23935a1171f871c0ce68f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

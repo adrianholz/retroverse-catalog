@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0029753",
+  "title": "Fighting Force 2",
+  "releases": [
+    {
+      "id": "RVR-0030417",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Fighting Force 2 (Europe) (En,Fr)",
+          "serial": "SLES-02233",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighting Force 2 (Europe) (Es,It)",
+          "serial": "SLES-02237",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighting Force 2 (Germany)",
+          "serial": "SLES-02235",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighting Force 2 (USA)",
+          "serial": "SLUS-00934",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

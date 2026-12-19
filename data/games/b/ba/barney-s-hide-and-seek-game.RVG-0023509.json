@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023509",
+  "title": "Barney's Hide & Seek Game",
+  "year": 1993,
+  "developer": "Realtime Associates",
+  "releases": [
+    {
+      "id": "RVR-0023941",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Barney's Hide & Seek Game (USA)",
+          "hash": "644dcd9ae972b6b63fce63c17d12620d",
+          "serial": "MK-1534-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barney's Hide & Seek Game (USA) (Sega Channel)",
+          "hash": "434fbd3020f98201cea85d7e602b5212",
+          "serial": "MK-1534-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

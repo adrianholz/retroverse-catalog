@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041207",
+  "title": "Heavy Rain - Move Edition",
+  "releases": [
+    {
+      "id": "RVR-0041871",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Heavy Rain - Move Edition (Asia) (En,Zh,Ko)",
+          "serial": "BCAS-25006, BCKS-15005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heavy Rain - Move Edition (Europe) (En,Fr,De,Es,It,Nl,Pt)",
+          "serial": "BCES-00797",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heavy Rain - Move Edition (Europe) (En,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-00802/E, BCES-00802/P, BCES-00802/RSC",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heavy Rain - Move Edition (UK)",
+          "serial": "BCES-00458",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

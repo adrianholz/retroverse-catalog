@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019227",
+  "title": "Dakar 2",
+  "releases": [
+    {
+      "id": "RVR-0019478",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Dakar 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GPDP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dakar 2 (USA) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GPDE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

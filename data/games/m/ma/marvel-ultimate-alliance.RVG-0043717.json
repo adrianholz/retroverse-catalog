@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0043717",
+  "title": "Marvel - Ultimate Alliance",
+  "year": 2006,
+  "releases": [
+    {
+      "id": "RVR-0044381",
+      "system": "psp",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Marvel - Ultimate Alliance (Europe) (En,It)",
+          "serial": "ULES-00542",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel - Ultimate Alliance (USA) (v1.02)",
+          "serial": "ULUS-10167",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel - Ultimate Alliance (USA) (v2.00)",
+          "serial": "ULUS-10167, ULUS-10167GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

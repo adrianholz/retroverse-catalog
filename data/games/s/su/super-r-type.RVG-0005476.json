@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005476",
+  "title": "Super R-Type",
+  "year": 1991,
+  "developer": "Irem",
+  "releases": [
+    {
+      "id": "RVR-0005515",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Super R-Type (Europe)",
+          "hash": "6db650d56a9d0fd2ac81838edf36fef0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super R-Type (Japan) (En)",
+          "hash": "07ed293977b29dffef1b30dd90531cca",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super R-Type (USA)",
+          "hash": "cfcd1ff3da5309e5021efaa58012058d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

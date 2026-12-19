@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046015",
+  "title": "Ty the Tasmanian Tiger",
+  "releases": [
+    {
+      "id": "RVR-0046679",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Ty the Tasmanian Tiger (Europe) (En,Fr,De,Es,It)",
+          "serial": "EA-041",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ty the Tasmanian Tiger (Korea) (En,Fr,De,Es,It)",
+          "serial": "EA-041",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ty the Tasmanian Tiger (USA)",
+          "serial": "EA-041",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

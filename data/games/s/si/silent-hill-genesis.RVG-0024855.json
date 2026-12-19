@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024855",
+  "title": "Silent Hill Genesis",
+  "releases": [
+    {
+      "id": "RVR-0025505",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Silent Hill Genesis (World) (En) (Proto) (Aftermarket) (Unl)",
+          "hash": "88dc05870e4a55c9290c32b9113daaba",
+          "serial": "00000005-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill Genesis (World) (Ru) (Proto) (Aftermarket) (Unl)",
+          "hash": "a1e22aeaac9a6683697b986a1bd36dc9",
+          "serial": "00000005-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

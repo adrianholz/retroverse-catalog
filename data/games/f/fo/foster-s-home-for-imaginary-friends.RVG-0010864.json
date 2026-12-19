@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010864",
+  "title": "Foster's Home for Imaginary Friends",
+  "year": 2006,
+  "developer": "Collision Studios",
+  "releases": [
+    {
+      "id": "RVR-0011097",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Foster's Home for Imaginary Friends (Europe)",
+          "hash": "784e266e768506888dd0f656fd7cf715",
+          "serial": "BFYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Foster's Home for Imaginary Friends (USA)",
+          "hash": "1207a415c9acfbd206e5580f34e73ba2",
+          "serial": "BFYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

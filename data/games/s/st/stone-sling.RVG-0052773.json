@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0052773",
+  "title": "Stone Sling",
+  "year": 1981,
+  "developer": "Philips",
+  "releases": [
+    {
+      "id": "RVR-0053664",
+      "system": "odyssey2",
+      "year": 1981,
+      "versions": [
+        {
+          "name": "Stone Sling (Europe)",
+          "hash": "a7bfd5fa3233a3df36742a368736727d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stone Sling (Europe)",
+          "hash": "db336a5d86cee7f8ffcc00c8cfd508da",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

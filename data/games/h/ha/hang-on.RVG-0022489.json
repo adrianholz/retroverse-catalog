@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022489",
+  "title": "Hang On",
+  "year": 1985,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022750",
+      "system": "mastersystem",
+      "year": 1985,
+      "versions": [
+        {
+          "name": "Hang On (Europe)",
+          "hash": "2864be0d35269c5030a7f297f70e3ac3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hang On (Japan) (En)",
+          "hash": "67849e734a1304799606ba5a22f840d2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

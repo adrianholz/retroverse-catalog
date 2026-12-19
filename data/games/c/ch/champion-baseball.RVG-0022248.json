@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022248",
+  "title": "Champion Baseball",
+  "year": 1983,
+  "developer": "ADK",
+  "releases": [
+    {
+      "id": "RVR-0022499",
+      "system": "sg1000",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Champion Baseball (Japan)",
+          "hash": "f70d4bcf91d3ad9313f9800f35b49536",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Champion Baseball (Japan, Australia, New Zealand) (Ja)",
+          "hash": "308e337a863bb9fa952426ef99180aa7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

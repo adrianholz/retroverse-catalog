@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0000144",
+  "title": "Batman Returns",
+  "year": 1993,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0000144",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Batman Returns (Europe)",
+          "hash": "31c34ae734b7737e77518af288175303",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman Returns (USA)",
+          "hash": "077aef22bae04dbf287ebbc03806da3c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0003770",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Batman Returns (Europe)",
+          "hash": "9f1f54ee804644b2f9c979e5f7ee69e0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman Returns (Japan) (En)",
+          "hash": "672b5c06058ee8d1c28ae36b44eb1d12",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman Returns (USA)",
+          "hash": "5ef8e1f3e88c86f149838c569a0c0328",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

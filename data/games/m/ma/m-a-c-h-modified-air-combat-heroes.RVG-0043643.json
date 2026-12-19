@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0043643",
+  "title": "M.A.C.H. - Modified Air Combat Heroes",
+  "releases": [
+    {
+      "id": "RVR-0044307",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "M.A.C.H. - Modified Air Combat Heroes (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00565",
+          "source": "libretro-database"
+        },
+        {
+          "name": "M.A.C.H. - Modified Air Combat Heroes (Japan)",
+          "serial": "ULJM-05202",
+          "source": "libretro-database"
+        },
+        {
+          "name": "M.A.C.H. - Modified Air Combat Heroes (Russia)",
+          "serial": "ULES-00566",
+          "source": "libretro-database"
+        },
+        {
+          "name": "M.A.C.H. - Modified Air Combat Heroes (USA)",
+          "serial": "ULUS-10180",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

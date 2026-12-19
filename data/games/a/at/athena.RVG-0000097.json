@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000097",
+  "title": "Athena",
+  "year": 1987,
+  "developer": "SNK",
+  "releases": [
+    {
+      "id": "RVR-0000097",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Athena (Japan) (En)",
+          "hash": "a473add2748fff337ac22993338d3edc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Athena (USA)",
+          "hash": "924d290aef716ae833de99d460e0fd37",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

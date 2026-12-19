@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0026896",
+  "title": "Wing Arms",
+  "releases": [
+    {
+      "id": "RVR-0027560",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Wing Arms (Europe)",
+          "serial": "MK81024-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wing Arms (USA) (5S)",
+          "serial": "81024",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008747",
+  "title": "Hamtaro - Ham-Hams Unite!",
+  "year": 2002,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0008952",
+      "system": "gbc",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Hamtaro - Ham-Hams Unite! (Europe) (En,Fr,De,Es,It)",
+          "hash": "06157785417d6fe5c73388eb573981dc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hamtaro - Ham-Hams Unite! (USA)",
+          "hash": "48ce279084e1fc7a9136cc211f4fad5d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019284",
+  "title": "Disney-Pixar The Incredibles",
+  "releases": [
+    {
+      "id": "RVR-0019535",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Disney-Pixar The Incredibles (Europe)",
+          "serial": "DL-DOL-GICP-ESP, DL-DOL-GICP-EUR, DL-DOL-GICP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar The Incredibles (Netherlands)",
+          "serial": "DL-DOL-GICH-HOL",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar The Incredibles (USA)",
+          "serial": "DL-DOL-GICE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

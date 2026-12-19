@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0001102",
+  "title": "Ninja Gaiden II - The Dark Sword of Chaos",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0001102",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Ninja Gaiden II - The Dark Sword of Chaos (USA)",
+          "hash": "2ec92e60e033b4d8aa5caa6b1f7838b5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Gaiden II - The Dark Sword of Chaos (USA) (Virtual Console)",
+          "hash": "bc99fd67cdaa0e48f4d93688c716c3ac",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

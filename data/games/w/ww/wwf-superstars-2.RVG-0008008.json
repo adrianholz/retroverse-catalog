@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008008",
+  "title": "WWF Superstars 2",
+  "year": 1993,
+  "developer": "Sculptured Software",
+  "releases": [
+    {
+      "id": "RVR-0008194",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "WWF Superstars 2 (Japan) (En)",
+          "hash": "c551445d0da819e3717e5bb600a81d06",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF Superstars 2 (USA, Europe)",
+          "hash": "07006fe2f7363d475e34fbf63e4e94d1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

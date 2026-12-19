@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0005688",
+  "title": "Ultimate Mortal Kombat 3",
+  "year": 1996,
+  "releases": [
+    {
+      "id": "RVR-0005730",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Ultimate Mortal Kombat 3 (Europe)",
+          "hash": "8085eeea42c0f7da8f91a37fdf683769",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Mortal Kombat 3 (USA)",
+          "hash": "0644da71f79d405a22934daa1474cefc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

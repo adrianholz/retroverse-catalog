@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0007491",
+  "title": "Monopoly",
+  "year": 1991,
+  "developer": "Sculptured Software",
+  "releases": [
+    {
+      "id": "RVR-0007626",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Monopoly (Europe) (En,Fr,De)",
+          "hash": "3ba194e36ddefbd8585d9e567e9f494d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monopoly (Japan)",
+          "hash": "1d5c3627f001d863e42dfa67c6c02ebc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monopoly (USA)",
+          "hash": "f7a896711997ea35d4f79f37ac0890bb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

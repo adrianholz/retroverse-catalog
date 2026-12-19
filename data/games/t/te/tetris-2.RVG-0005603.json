@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005603",
+  "title": "Tetris 2",
+  "year": 1994,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0005643",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Tetris 2 (Europe)",
+          "hash": "28d41f1b044aa415b094c48522afc7f1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris 2 (USA)",
+          "hash": "3a8bced70aa5afc873f0de1b2e2d388a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris 2 (USA) (Rev 1)",
+          "hash": "db2c468aa5888bb669938724abee691d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

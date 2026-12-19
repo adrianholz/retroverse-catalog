@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044337",
+  "title": "Silent Hill - Shattered Memories",
+  "releases": [
+    {
+      "id": "RVR-0045001",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Silent Hill - Shattered Memories (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-01352",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill - Shattered Memories (Japan) (En,Ja)",
+          "serial": "ULJM-05564, ULJM-05828",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill - Shattered Memories (USA)",
+          "serial": "ULUS-10450",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

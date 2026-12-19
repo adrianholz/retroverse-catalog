@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0026816",
+  "title": "True Pinball",
+  "releases": [
+    {
+      "id": "RVR-0027480",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "True Pinball (Europe)",
+          "serial": "T-16406H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "True Pinball (USA)",
+          "serial": "T-16406H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

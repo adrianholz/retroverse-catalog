@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049548",
+  "title": "Spider Fighter",
+  "developer": "Activision",
+  "releases": [
+    {
+      "id": "RVR-0050254",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Spider Fighter (Europe)",
+          "hash": "7778ac65d775a079f537e97cbdad541c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider Fighter (USA)",
+          "hash": "24d018c4a6de7e5bd19a36f2b879b335",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

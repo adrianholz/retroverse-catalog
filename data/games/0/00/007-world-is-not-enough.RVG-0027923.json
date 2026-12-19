@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027923",
+  "title": "007 - The World Is Not Enough",
+  "releases": [
+    {
+      "id": "RVR-0028587",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "007 - The World Is Not Enough (Europe)",
+          "serial": "SLES-03134",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - The World Is Not Enough (Sweden)",
+          "serial": "SLES-03138",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - The World Is Not Enough (USA)",
+          "serial": "SLUS-01272, SLUS-01272GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

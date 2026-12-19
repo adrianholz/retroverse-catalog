@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0001725",
+  "title": "World Class Track Meet",
+  "year": 1988,
+  "releases": [
+    {
+      "id": "RVR-0001725",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "World Class Track Meet (USA)",
+          "hash": "fa5753cbd1579ece147009dbe3dbb8da",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Class Track Meet (USA) (Rev 1)",
+          "hash": "cc5b16e64da9048dc5b0a227de6d423b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

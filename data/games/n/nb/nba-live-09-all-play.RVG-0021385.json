@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0021385",
+  "title": "NBA Live 09 - All-Play",
+  "releases": [
+    {
+      "id": "RVR-0021636",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "NBA Live 09 - All-Play (Europe) (En,De,It)",
+          "serial": "RVL-RQ9P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 09 - All-Play (France)",
+          "serial": "RVL-RQ9F-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 09 - All-Play (Spain)",
+          "serial": "RVL-RQ9S-ESP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 09 - All-Play (USA) (En,Fr)",
+          "serial": "RVL-RQ9E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020832",
+  "title": "The Golden Compass",
+  "releases": [
+    {
+      "id": "RVR-0021083",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Golden Compass, The (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-R5AP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golden Compass, The (Scandinavia) (En,Nl,Sv,No,Da)",
+          "serial": "RVL-R5AX-SCN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golden Compass, The (USA)",
+          "serial": "RVL-R5AE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

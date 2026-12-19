@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029155",
+  "title": "Disney's Donald Duck - Quack Attack",
+  "releases": [
+    {
+      "id": "RVR-0029819",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Disney's Donald Duck - Quack Attack (Europe) (En,Fr,De,It)",
+          "serial": "SLES-03095, SLES-030952",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's Donald Duck - Quack Attack (Netherlands)",
+          "serial": "SLES-03098",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's Donald Duck - Quack Attack (Scandinavia) (Sv,No,Da,Fi)",
+          "serial": "SLES-03097",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

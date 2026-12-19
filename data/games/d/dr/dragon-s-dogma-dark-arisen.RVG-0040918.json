@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040918",
+  "title": "Dragon's Dogma - Dark Arisen",
+  "releases": [
+    {
+      "id": "RVR-0041582",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dragon's Dogma - Dark Arisen (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLES-01794",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon's Dogma - Dark Arisen (Japan)",
+          "serial": "BLJM-61012",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon's Dogma - Dark Arisen (USA, Korea) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLKS-20418, BLUS-31155",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

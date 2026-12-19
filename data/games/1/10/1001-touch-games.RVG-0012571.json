@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0012571",
+  "title": "1001 Touch Games",
+  "releases": [
+    {
+      "id": "RVR-0012821",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "1001 Touch Games (Europe)",
+          "serial": "B8KP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "1001 Touch Games (Europe) (En,Fr,It,Nl)",
+          "serial": "B8KX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "1001 Touch Games (Germany)",
+          "serial": "B8KD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "1001 Touch Games (USA)",
+          "serial": "B8KE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

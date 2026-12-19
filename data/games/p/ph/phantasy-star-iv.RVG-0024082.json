@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0024082",
+  "title": "Phantasy Star IV",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0024645",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Phantasy Star IV (Europe)",
+          "hash": "58646828bbe100f37df663ccdc3ace0e",
+          "serial": "MK-1307",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star IV (USA)",
+          "hash": "84cbd0ff47f3c8e9d21d2c2fc39185fa",
+          "serial": "MK-1307-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star IV (USA) (Mega Drive Mini, Genesis Mini)",
+          "hash": "fb78e5fb68d21e38e5f11fd318db793c",
+          "serial": "MK-1307-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star IV (USA) (Sample)",
+          "hash": "aaaf987b1ebbdc9dac578439b0aefc14",
+          "serial": "MK-1307-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

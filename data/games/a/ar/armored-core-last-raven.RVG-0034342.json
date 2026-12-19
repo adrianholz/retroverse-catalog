@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0034342",
+  "title": "Armored Core - Last Raven",
+  "releases": [
+    {
+      "id": "RVR-0035006",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Armored Core - Last Raven (Europe)",
+          "serial": "SLES-53820",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core - Last Raven (Japan)",
+          "serial": "SLPS-25462, SLPS-73247",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core - Last Raven (Japan) (Champion Tokubetsuban)",
+          "serial": "SLPM-68520",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core - Last Raven (Japan) (Famitsuu Gentei Taikenban)",
+          "serial": "SLPM-61118",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core - Last Raven (Japan) (Machine Side Box)",
+          "serial": "SLPS-25730",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core - Last Raven (Japan) (Taikenban)",
+          "serial": "SLPM-61119",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core - Last Raven (USA)",
+          "serial": "SLUS-21338",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

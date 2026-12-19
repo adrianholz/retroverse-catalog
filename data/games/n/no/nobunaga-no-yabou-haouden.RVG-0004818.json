@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0004818",
+  "title": "Nobunaga no Yabou - Haouden",
+  "year": 1993,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0004848",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Nobunaga no Yabou - Haouden (Japan)",
+          "hash": "fa557c6b77c393c6d7796b0c5d445acb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nobunaga no Yabou - Haouden (Japan) (Rev 1)",
+          "hash": "f82bd76788a41937041d8a5dcdce368a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024582",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Nobunaga no Yabou - Haouden (Japan)",
+          "hash": "9f0097bdbda1dcfc09af8a505757e741",
+          "serial": "T-76153-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

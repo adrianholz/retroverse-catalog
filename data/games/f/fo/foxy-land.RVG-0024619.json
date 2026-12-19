@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0024619",
+  "title": "Foxy Land",
+  "releases": [
+    {
+      "id": "RVR-0025267",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Foxy Land (World) (Digital) (Aftermarket) (Unl)",
+          "hash": "7aa3e1a0737f5c51b0655b802954e589",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Foxy Land (World) (v1.1) (Evercade) (Aftermarket) (Unl)",
+          "hash": "c982af5c58299e2224c45cd3bb5c4d5c",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Foxy Land (World) (v1.1) (itch.io) (Aftermarket) (Unl)",
+          "hash": "686bbd6060ed574fb1a61cb61d61dbd0",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

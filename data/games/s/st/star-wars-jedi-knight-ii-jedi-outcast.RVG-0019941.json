@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019941",
+  "title": "Star Wars - Jedi Knight II - Jedi Outcast",
+  "releases": [
+    {
+      "id": "RVR-0020192",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Star Wars - Jedi Knight II - Jedi Outcast (Europe)",
+          "serial": "DL-DOL-GJKP-EUR, DL-DOL-GJKP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Jedi Knight II - Jedi Outcast (France)",
+          "serial": "DL-DOL-GJKF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Jedi Knight II - Jedi Outcast (Germany)",
+          "serial": "DL-DOL-GJKD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Jedi Knight II - Jedi Outcast (USA)",
+          "serial": "DL-DOL-GJKE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

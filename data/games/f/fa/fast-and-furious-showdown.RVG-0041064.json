@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041064",
+  "title": "Fast & Furious - Showdown",
+  "releases": [
+    {
+      "id": "RVR-0041728",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Fast & Furious - Showdown (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01810",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fast & Furious - Showdown (Russia)",
+          "serial": "BLES-01861",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fast & Furious - Showdown (USA) (En,Fr)",
+          "serial": "BLUS-31153",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

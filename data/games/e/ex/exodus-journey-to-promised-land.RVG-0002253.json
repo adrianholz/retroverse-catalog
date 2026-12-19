@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002253",
+  "title": "Exodus - Journey to the Promised Land",
+  "releases": [
+    {
+      "id": "RVR-0002253",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Exodus - Journey to the Promised Land (USA) (v4.0) (Unl)",
+          "hash": "0059f25604f553e1dfd3ecd12cbcc8dc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Exodus - Journey to the Promised Land (USA) (v5.0) (Unl)",
+          "hash": "28260abd8ec459ed60707694e8c4fe91",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

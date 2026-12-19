@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018656",
+  "title": "Petz Fantasy 3D",
+  "releases": [
+    {
+      "id": "RVR-0018907",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Petz Fantasy 3D (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)",
+          "serial": "CTR-P-APFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Petz Fantasy 3D (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da) (Rev 1)",
+          "serial": "CTR-P-APFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Petz Fantasy 3D (USA) (En,Fr,Es)",
+          "serial": "CTR-P-APFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

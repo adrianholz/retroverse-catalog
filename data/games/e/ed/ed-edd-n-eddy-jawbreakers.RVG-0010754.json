@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010754",
+  "title": "Ed, Edd n Eddy - Jawbreakers!",
+  "year": 2002,
+  "developer": "Climax Group",
+  "releases": [
+    {
+      "id": "RVR-0010986",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Ed, Edd n Eddy - Jawbreakers! (Europe) (En,Fr,De,Es,It)",
+          "hash": "9a819e0ce5e550bff890f8329b6986da",
+          "serial": "AE3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ed, Edd n Eddy - Jawbreakers! (USA)",
+          "hash": "9e3c1af23ea83cc4852c632525bea1c5",
+          "serial": "AE3E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ed, Edd n Eddy - Jawbreakers! (USA) (Rev 1)",
+          "hash": "e94540fb5d5e27d7a33c50076bd7628a",
+          "serial": "AE3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

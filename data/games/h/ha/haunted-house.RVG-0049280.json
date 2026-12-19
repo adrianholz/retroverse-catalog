@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049280",
+  "title": "Haunted House",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0049981",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Haunted House (Europe)",
+          "hash": "09e1ecf9bd2a3030d5670dba7a65e78d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Haunted House (USA)",
+          "hash": "f0a6e99f5875891246c3dbecbf2d2cea",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

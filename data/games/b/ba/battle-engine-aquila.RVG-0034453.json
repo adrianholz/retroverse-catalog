@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034453",
+  "title": "Battle Engine Aquila",
+  "releases": [
+    {
+      "id": "RVR-0035117",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Battle Engine Aquila (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50777",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battle Engine Aquila (USA)",
+          "serial": "SLUS-20495",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

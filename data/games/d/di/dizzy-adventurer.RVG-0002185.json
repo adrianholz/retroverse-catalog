@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002185",
+  "title": "Dizzy the Adventurer",
+  "releases": [
+    {
+      "id": "RVR-0002185",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Dizzy the Adventurer (USA) (Aladdin Compact Cartridge) (Unl)",
+          "hash": "5d7333dbbdd9a3140c9d060dbdc2b820",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dizzy the Adventurer (World) (Evercade) (Unl)",
+          "hash": "2c842e0a809017ee7467e33024bbe95a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

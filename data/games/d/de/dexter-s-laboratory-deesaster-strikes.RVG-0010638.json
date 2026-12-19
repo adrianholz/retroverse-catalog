@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010638",
+  "title": "Dexter's Laboratory - Deesaster Strikes!",
+  "year": 2001,
+  "developer": "Virtucraft",
+  "releases": [
+    {
+      "id": "RVR-0010867",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Dexter's Laboratory - Deesaster Strikes! (Europe) (En,Fr,De,Es,It)",
+          "hash": "5e42d25ee9c5c16a7169f1c5a35b9451",
+          "serial": "ADLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dexter's Laboratory - Deesaster Strikes! (USA) (En,Fr,De,Es,It)",
+          "hash": "8aa75eb2e94320c942e8c71cedcec97c",
+          "serial": "ADLE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dexter's Laboratory - Deesaster Strikes! (USA) (En,Fr,De,Es,It) (Rev 1)",
+          "hash": "c4e93a88ca2a79a051d8a93f2b879a46",
+          "serial": "ADLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

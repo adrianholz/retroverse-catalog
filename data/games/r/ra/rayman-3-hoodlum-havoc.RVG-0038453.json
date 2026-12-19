@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038453",
+  "title": "Rayman 3 - Hoodlum Havoc",
+  "releases": [
+    {
+      "id": "RVR-0039117",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Rayman 3 - Hoodlum Havoc (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51222, SLES-512222, SLES-512223",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman 3 - Hoodlum Havoc (Korea)",
+          "serial": "SLKA-25078",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman 3 - Hoodlum Havoc (USA) (En,Fr,De,Es,It)",
+          "serial": "SLUS-20601",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035302",
+  "title": "Dot Hack Part 1 - Infection",
+  "releases": [
+    {
+      "id": "RVR-0035966",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Dot Hack Part 1 - Infection (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52237",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dot Hack Part 1 - Infection (USA)",
+          "serial": "SLUS-20267",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dot Hack Part 1 - Infection (USA) (Trade Demo)",
+          "serial": "SLUS-28023",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

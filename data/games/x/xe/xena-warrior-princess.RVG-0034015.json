@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0034015",
+  "title": "Xena - Warrior Princess",
+  "releases": [
+    {
+      "id": "RVR-0034679",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Xena - Warrior Princess (Europe)",
+          "serial": "SLES-02265",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xena - Warrior Princess (France)",
+          "serial": "SLES-02266",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xena - Warrior Princess (Germany)",
+          "serial": "SLES-02267",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xena - Warrior Princess (Spain)",
+          "serial": "SLES-02268",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xena - Warrior Princess (USA)",
+          "serial": "SLUS-00977",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

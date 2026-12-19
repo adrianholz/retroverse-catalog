@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020837",
+  "title": "Grand Slam Tennis",
+  "releases": [
+    {
+      "id": "RVR-0021088",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Grand Slam Tennis (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-R5TP-EUR, RVL-R5TP-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Slam Tennis (Japan)",
+          "serial": "RVL-R5TJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Slam Tennis (USA) (En,Fr)",
+          "serial": "RVL-R5TE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

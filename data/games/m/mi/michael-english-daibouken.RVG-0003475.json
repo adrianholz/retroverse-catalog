@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0003475",
+  "title": "Michael English Daibouken",
+  "year": 1987,
+  "developer": "Scorpion Soft",
+  "releases": [
+    {
+      "id": "RVR-0003483",
+      "system": "fds",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Michael English Daibouken (Japan)",
+          "hash": "75aaa59eec0d4747593f9a758b1d483a",
+          "serial": "MEA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Michael English Daibouken (Japan) (Sample) (1987-03-25)",
+          "hash": "670e27f42d69fe8155587c11a9e4ba2c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

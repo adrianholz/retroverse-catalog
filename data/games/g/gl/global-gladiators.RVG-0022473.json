@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022473",
+  "title": "Global Gladiators",
+  "developer": "Krisalis Software",
+  "releases": [
+    {
+      "id": "RVR-0022733",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Global Gladiators (Europe, Brazil) (En)",
+          "hash": "73569d2abefb7cdcbe9a13456df525c2",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023486",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Global Gladiators (Europe)",
+          "hash": "d3a436b1fb64fd6295a30cc12ba6bed9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

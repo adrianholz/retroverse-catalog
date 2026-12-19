@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0043894",
+  "title": "Need for Speed - Most Wanted - 5-1-0",
+  "releases": [
+    {
+      "id": "RVR-0044558",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Need for Speed - Most Wanted - 5-1-0 (Asia)",
+          "serial": "ULAS-42031",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Most Wanted - 5-1-0 (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00196",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Most Wanted - 5-1-0 (Japan)",
+          "serial": "ULJM-05073, ULJM-05183",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Most Wanted - 5-1-0 (Korea)",
+          "serial": "ULKS-46044",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Most Wanted - 5-1-0 (USA)",
+          "serial": "ULUS-10036, ULUS-10036GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

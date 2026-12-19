@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019816",
+  "title": "Pokemon Colosseum",
+  "releases": [
+    {
+      "id": "RVR-0020067",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Pokemon Colosseum (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GC6P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Colosseum (Japan)",
+          "serial": "DL-DOL-GC6J-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Colosseum (USA)",
+          "serial": "DL-DOL-GC6E-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Colosseum (USA) (Bonus Disc)",
+          "serial": "DL-DOL-PC6E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

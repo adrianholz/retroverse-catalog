@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000445",
+  "title": "Empereur, L'",
+  "year": 1991,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0000445",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Empereur, L' (Japan)",
+          "hash": "b0c717c4cd146b682666fc22571e19ab",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Empereur, L' (USA)",
+          "hash": "f786fa0c6e82d032c399e0795e11ebdb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

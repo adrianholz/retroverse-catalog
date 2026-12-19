@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027953",
+  "title": "40 Winks",
+  "releases": [
+    {
+      "id": "RVR-0028617",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "40 Winks (Europe)",
+          "serial": "SLES-01937",
+          "source": "libretro-database"
+        },
+        {
+          "name": "40 Winks (Italy)",
+          "serial": "SLES-01940",
+          "source": "libretro-database"
+        },
+        {
+          "name": "40 Winks (Spain)",
+          "serial": "SLES-01941",
+          "source": "libretro-database"
+        },
+        {
+          "name": "40 Winks (USA)",
+          "serial": "SLUS-00874",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

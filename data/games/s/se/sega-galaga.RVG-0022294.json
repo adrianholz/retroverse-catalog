@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022294",
+  "title": "Sega-Galaga",
+  "year": 1983,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0022547",
+      "system": "sg1000",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Sega-Galaga (Japan)",
+          "hash": "7f7e1d564448fdce96d239ad9ebf37d6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega-Galaga (Japan, Australia) (Ja)",
+          "hash": "e2619cf7c307ac1916c534519f6043d9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

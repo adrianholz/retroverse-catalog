@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0008657",
+  "title": "F1 World Grand Prix II for Game Boy Color",
+  "year": 2000,
+  "developer": "ITL",
+  "releases": [
+    {
+      "id": "RVR-0008860",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "F1 World Grand Prix II for Game Boy Color (Europe) (En,Fr,De,Es)",
+          "hash": "5428271d0c9c5eb3dbf28078fafe2031",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 World Grand Prix II for Game Boy Color (Japan) (En,Ja)",
+          "hash": "bceeb4182da245db9402dd55eedba53f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 World Grand Prix II for Game Boy Color (USA) (En,Fr,De,Es)",
+          "hash": "69a6ebc942c7d0ecef2e514989debde6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

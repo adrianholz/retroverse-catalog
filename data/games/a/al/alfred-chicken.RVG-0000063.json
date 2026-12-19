@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0000063",
+  "title": "Alfred Chicken",
+  "year": 1993,
+  "developer": "Twilight",
+  "releases": [
+    {
+      "id": "RVR-0000063",
+      "system": "nes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Alfred Chicken (Europe)",
+          "hash": "9c2219c6f5a19be8392c11e98f542ac7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alfred Chicken (USA)",
+          "hash": "2eecae9e49165a67f2015cbe946dcc98",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0006917",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Alfred Chicken (Europe)",
+          "hash": "b83f3c669d22bc74c72743821ae3aaa3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alfred Chicken (Japan) (En) (SGB Enhanced)",
+          "hash": "a95e6579f8d6048c5e150c41d180c782",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alfred Chicken (USA)",
+          "hash": "cac921f8eec70d5ccd8a2db8f473a084",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

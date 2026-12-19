@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013821",
+  "title": "FIFA 10",
+  "releases": [
+    {
+      "id": "RVR-0014071",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "FIFA 10 (Europe) (En,Fr,De,Es,It)",
+          "serial": "BFAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 10 (Korea)",
+          "serial": "BFAK",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

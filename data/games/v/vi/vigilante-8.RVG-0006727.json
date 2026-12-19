@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0006727",
+  "title": "Vigilante 8",
+  "year": 1999,
+  "developer": "Luxoflux",
+  "releases": [
+    {
+      "id": "RVR-0006774",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Vigilante 8 (Europe)",
+          "hash": "df011e19f41b1b19c21f1e77e13780b7",
+          "serial": "NV8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vigilante 8 (France)",
+          "hash": "ff9f85c50982dbdba9853a8915321d31",
+          "serial": "NV8F",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vigilante 8 (Germany)",
+          "hash": "37b430ee16167831c6c6292994f93277",
+          "serial": "NV8D",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vigilante 8 (USA)",
+          "hash": "d616adf6441acbbd0e6bef023a8f6031",
+          "serial": "NV8E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

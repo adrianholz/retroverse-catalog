@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011855",
+  "title": "Smashing Drive",
+  "year": 2004,
+  "developer": "Raylight Studios",
+  "releases": [
+    {
+      "id": "RVR-0012103",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Smashing Drive (Europe) (En,Fr,De,Es,It)",
+          "hash": "a0a932c70a245ed923125d7e62b10f01",
+          "serial": "BSVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Smashing Drive (USA)",
+          "hash": "5e2e52c6bc979aa50efb59d9386faf08",
+          "serial": "BSVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

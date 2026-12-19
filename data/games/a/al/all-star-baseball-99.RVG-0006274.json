@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0006274",
+  "title": "All-Star Baseball 99",
+  "year": 1998,
+  "developer": "Iguana Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0006320",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "All-Star Baseball 99 (Europe)",
+          "hash": "ed5f1e12da36dbec8a0a24ed98d4aed5",
+          "serial": "NBSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "All-Star Baseball 99 (USA)",
+          "hash": "78551d23f230b58b9f449cdb4a285761",
+          "serial": "NBSE",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0006923",
+      "system": "gb",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "All-Star Baseball 99 (USA)",
+          "hash": "79492ce68c61ae8e29b96db1d2e2bf6f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

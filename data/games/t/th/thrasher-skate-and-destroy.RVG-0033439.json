@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033439",
+  "title": "Thrasher - Skate and Destroy",
+  "releases": [
+    {
+      "id": "RVR-0034103",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Thrasher - Skate and Destroy (Australia)",
+          "serial": "SLES-02556-ANZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thrasher - Skate and Destroy (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-02340",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thrasher - Skate and Destroy (USA)",
+          "serial": "SLUS-00935",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

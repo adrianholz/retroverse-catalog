@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011289",
+  "title": "Mario Golf - GBA Tour",
+  "year": 2004,
+  "developer": "Camelot Software Planning",
+  "releases": [
+    {
+      "id": "RVR-0011528",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Mario Golf - GBA Tour (Japan)",
+          "hash": "de0fd2e4e4c888eed0719511095efd22",
+          "serial": "BMGJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Golf - GBA Tour (Japan) (Virtual Console)",
+          "hash": "71b728433530fd17f4a7f86e15309734",
+          "serial": "BMGJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

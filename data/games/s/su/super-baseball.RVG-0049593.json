@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049593",
+  "title": "Super Baseball",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050300",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Super Baseball (USA)",
+          "hash": "0751f342ee4cf28f2c9a6e8467c901be",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Baseball (USA, Europe) (Atari Anthology)",
+          "hash": "7adbcf78399b19596671edbffc3d34aa",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

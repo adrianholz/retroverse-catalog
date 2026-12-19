@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0003498",
+  "title": "Pinball",
+  "year": 1989,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0003507",
+      "system": "fds",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Pinball (Japan) (Disk Writer)",
+          "hash": "6456efc70fefce18d61be2dff4a81106",
+          "serial": "PND",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

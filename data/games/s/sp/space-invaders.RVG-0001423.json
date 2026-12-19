@@ -1,0 +1,59 @@
+{
+  "id": "RVG-0001423",
+  "title": "Space Invaders",
+  "year": 1985,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0001423",
+      "system": "nes",
+      "year": 1985,
+      "versions": [
+        {
+          "name": "Space Invaders (Japan)",
+          "hash": "1f9cad5387058ba6f8c61bc00329266c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0005249",
+      "system": "snes",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Space Invaders (Australia)",
+          "hash": "a201dacb210cb8e85ae205dd2458d8e1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Invaders (USA)",
+          "hash": "925b7c04455633503842e524940a3676",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007992",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Space Invaders (Europe) (SGB Enhanced)",
+          "hash": "704cefb5c77dc74631b9acbaa2b19435",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Invaders (Japan) (En)",
+          "hash": "7c1ab6fe16bcf564c7f8e13e40f2b87d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Invaders (USA) (SGB Enhanced)",
+          "hash": "d32b9da8028d357e20c791b07ded4f86",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

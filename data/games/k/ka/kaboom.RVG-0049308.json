@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0049308",
+  "title": "Kaboom!",
+  "year": 1981,
+  "developer": "Activision",
+  "releases": [
+    {
+      "id": "RVR-0050009",
+      "system": "atari2600",
+      "year": 1981,
+      "versions": [
+        {
+          "name": "Kaboom! (USA)",
+          "hash": "5428cdfada281c569c74c7308c7f2c26",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050466",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Kaboom! (USA)",
+          "hash": "92fd2f43bc0adf2f704666b5244fadf1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

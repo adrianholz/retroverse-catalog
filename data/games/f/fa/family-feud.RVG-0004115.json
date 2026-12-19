@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004115",
+  "title": "Family Feud",
+  "year": 1993,
+  "developer": "Imagineering",
+  "releases": [
+    {
+      "id": "RVR-0004138",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Family Feud (USA)",
+          "hash": "d8461a815fbdb4660ada1f155cdebf37",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Family Feud (USA) (Rev 1)",
+          "hash": "07b716c2f413c7a0db5849f88ad1a7ff",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037458",
+  "title": "NBA 2K9",
+  "releases": [
+    {
+      "id": "RVR-0038122",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "NBA 2K9 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-55253",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K9 (Japan)",
+          "serial": "SLPS-25924",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K9 (USA)",
+          "serial": "SLUS-21745",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

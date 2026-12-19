@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001074",
+  "title": "Namco Classic II",
+  "year": 1992,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0001074",
+      "system": "nes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Namco Classic II (Japan)",
+          "hash": "7fe97fc2f596222eba5879264f8e60ba",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Classic II (Japan) (Namcot Collection)",
+          "hash": "cbf7c562e02d6a2fbe056d97836bb6f4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

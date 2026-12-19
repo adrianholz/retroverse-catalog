@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037972",
+  "title": "Onimusha 3",
+  "releases": [
+    {
+      "id": "RVR-0038636",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Onimusha 3 (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-51914",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Onimusha 3 (Japan)",
+          "serial": "SLPM-65413",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

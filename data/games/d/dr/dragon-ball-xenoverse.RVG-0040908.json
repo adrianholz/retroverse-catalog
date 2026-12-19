@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040908",
+  "title": "Dragon Ball Xenoverse",
+  "releases": [
+    {
+      "id": "RVR-0041572",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dragon Ball Xenoverse (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-02096",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Xenoverse (Japan)",
+          "serial": "BLJS-10292",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Xenoverse (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31507",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

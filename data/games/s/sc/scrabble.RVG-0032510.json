@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032510",
+  "title": "Scrabble",
+  "releases": [
+    {
+      "id": "RVR-0033174",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Scrabble (Europe) (En,De,Es)",
+          "serial": "SLES-03642",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scrabble (France)",
+          "serial": "SLES-03751",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scrabble (USA)",
+          "serial": "SLUS-00903",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

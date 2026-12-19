@@ -1,0 +1,20 @@
+{
+  "id": "RVG-0009155",
+  "title": "Pop'n Music GB",
+  "year": 2000,
+  "developer": "KCEK",
+  "releases": [
+    {
+      "id": "RVR-0009371",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Pop'n Music GB (Japan)",
+          "hash": "10e6dcd0a350076e28b9c598c278b6a2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

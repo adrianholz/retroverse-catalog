@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0000705",
+  "title": "The Hunt for Red October",
+  "year": 1991,
+  "developer": "Beam Software",
+  "releases": [
+    {
+      "id": "RVR-0000705",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Hunt for Red October, The (Europe)",
+          "hash": "d9f3543a6c026edd76ce5e50d4dbc52a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hunt for Red October, The (USA)",
+          "hash": "f78dcbafe5bfdee71261b21eb3f8440d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hunt for Red October, The (USA) (Rev 1)",
+          "hash": "92a038cf1fca32b2dc286564d95352f6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

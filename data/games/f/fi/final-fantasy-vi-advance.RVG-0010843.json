@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0010843",
+  "title": "Final Fantasy VI Advance",
+  "year": 2006,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0011076",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Final Fantasy VI Advance (Europe) (En,Fr,De,Es,It)",
+          "hash": "7f6bf3b4d84f113aa454136e5b53fd77",
+          "serial": "BZ6P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy VI Advance (Japan)",
+          "hash": "09daf6531ded19b7921367084e439b2f",
+          "serial": "BZ6J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy VI Advance (Japan) (Virtual Console)",
+          "hash": "1b19f74bc004de8267993711d304511b",
+          "serial": "BZ6J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy VI Advance (USA)",
+          "hash": "d1c3d1798a3f347fbab41f151c99dece",
+          "serial": "BZ6E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

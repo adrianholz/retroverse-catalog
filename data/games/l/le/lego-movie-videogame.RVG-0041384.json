@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041384",
+  "title": "The LEGO Movie - Videogame",
+  "releases": [
+    {
+      "id": "RVR-0042048",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "LEGO Movie, The - Videogame (Europe) (En,Fr,De,Es,It,Nl,Da,Pl,Ru) (v02.01)",
+          "serial": "BLES-01964",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Movie, The - Videogame (Europe) (En,Fr,Es,It,Nl,Da,Pl,Ru) (v01.00)",
+          "serial": "BLES-01964",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Movie, The - Videogame (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31373",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

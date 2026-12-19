@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0009183",
+  "title": "Puchi Carat",
+  "year": 2000,
+  "developer": "Eon Digital Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0009399",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Puchi Carat (Europe) (SGB Enhanced) (GB Compatible)",
+          "hash": "be7c823a2c6feba614afa32606edebe5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puchi Carat (Japan) (SGB Enhanced) (GB Compatible)",
+          "hash": "9f61847ddf25f5244257641bc971c1fd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puchi Carat (USA) (Proto 1) (SGB Enhanced) (GB Compatible)",
+          "hash": "67dd4724f032088506dc868078eb4e7e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puchi Carat (USA) (Proto 2) (SGB Enhanced) (GB Compatible)",
+          "hash": "6d1682824a006ddbde77527a2e62622a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

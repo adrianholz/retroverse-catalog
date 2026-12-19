@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022392",
+  "title": "Captain Silver",
+  "year": 1989,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022650",
+      "system": "mastersystem",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Captain Silver (Japan, Europe, Brazil) (En)",
+          "hash": "ccb76c009e52e32e2dcc528481f0e039",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Captain Silver (USA)",
+          "hash": "1dfaadbfe7d8019e73bd980fd4b819ea",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

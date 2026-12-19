@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029359",
+  "title": "ECW Anarchy Rulz",
+  "releases": [
+    {
+      "id": "RVR-0030023",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "ECW Anarchy Rulz (Europe)",
+          "serial": "SLES-02823",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ECW Anarchy Rulz (Germany)",
+          "serial": "SLES-03069",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ECW Anarchy Rulz (USA)",
+          "serial": "SLUS-01169",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

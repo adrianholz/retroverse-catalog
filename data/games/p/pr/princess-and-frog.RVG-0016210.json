@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016210",
+  "title": "The Princess and the Frog",
+  "releases": [
+    {
+      "id": "RVR-0016460",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Princess and the Frog, The (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BPFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Princess and the Frog, The (Europe) (En,Sv,No,Da)",
+          "serial": "BPFY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Princess and the Frog, The (USA) (En,Fr,Es)",
+          "serial": "BPFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

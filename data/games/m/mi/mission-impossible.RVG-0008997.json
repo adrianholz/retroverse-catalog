@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0008997",
+  "title": "Mission - Impossible",
+  "year": 2000,
+  "developer": "Rebellion",
+  "releases": [
+    {
+      "id": "RVR-0009212",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Mission - Impossible (Europe) (En,Fr,De,Es,It)",
+          "hash": "aff1aa8c293dc5e26fa704eb1693dc0c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mission - Impossible (Europe) (En,Fr,De,Es,It) (Rev 1) (Possible Proto)",
+          "hash": "9884397baf27070bf210138ac6b5c4e7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mission - Impossible (USA) (En,Fr,Es)",
+          "hash": "11454ce5a4ad703c29b3a8bdc8b5c3ab",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

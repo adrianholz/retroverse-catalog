@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0011225",
+  "title": "The Lion King",
+  "year": 2003,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0011462",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Lion King, The (Europe) (En,Fr,De,Es,It,Nl,Sv,Da)",
+          "hash": "3f1cb5398649ff0c43673e73cad3010e",
+          "serial": "BLKP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

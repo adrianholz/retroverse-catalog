@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010280",
+  "title": "3 Games in One - Darts + Roll-a-Ball + Shuffle Bowl",
+  "year": 2005,
+  "developer": "Skyworks Technologies",
+  "releases": [
+    {
+      "id": "RVR-0010502",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "3 Games in One - Darts + Roll-a-Ball + Shuffle Bowl (Europe)",
+          "hash": "178627a0a81f7e79f3549c4ef122e7d5",
+          "serial": "BRQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "3 Games in One - Darts + Roll-a-Ball + Shuffle Bowl (USA)",
+          "hash": "dcc2db8fafaf3bb28b8896b89b707175",
+          "serial": "BRQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

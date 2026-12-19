@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0033292",
+  "title": "Syphon Filter 3",
+  "releases": [
+    {
+      "id": "RVR-0033956",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Syphon Filter 3 (Europe, Australia)",
+          "serial": "SCES-03697",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Syphon Filter 3 (France)",
+          "serial": "SCES-03698",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Syphon Filter 3 (Germany)",
+          "serial": "SCES-03699",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Syphon Filter 3 (Italy)",
+          "serial": "SCES-03700",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Syphon Filter 3 (USA)",
+          "serial": "SCUS-94640",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

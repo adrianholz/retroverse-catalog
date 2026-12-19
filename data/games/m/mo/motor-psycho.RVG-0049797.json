@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049797",
+  "title": "Motor Psycho",
+  "developer": "BlueSky Software",
+  "releases": [
+    {
+      "id": "RVR-0050569",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Motor Psycho (Europe)",
+          "hash": "5330bfe428a6b601b7e76c2cfc4cd049",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Motor Psycho (USA)",
+          "hash": "3bc8f554cf86f8132a623cc2201a564b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

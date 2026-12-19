@@ -1,0 +1,41 @@
+{
+  "id": "RVG-0000951",
+  "title": "Mappy",
+  "year": 1991,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0000951",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Mappy (Japan) (En)",
+          "hash": "87ecd2cc23de21ffd69439db9a1ca778",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mappy (World) (Evercade)",
+          "hash": "1f931bb4b099f87759bee49b408dcd98",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mappy (World) (Namcot Collection, Namco Museum Archives Vol 1)",
+          "hash": "d4659a19e29fe64041bf9305078c82cc",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023553",
+      "system": "gamegear",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Mappy (Japan)",
+          "hash": "a15c5219f766d516d1b8d9a09b9a2bb4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031495",
+  "title": "The Next Tetris",
+  "releases": [
+    {
+      "id": "RVR-0032159",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Next Tetris, The (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-01987",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Next Tetris, The (Japan)",
+          "serial": "SLPS-01774, SLPS-02701",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Next Tetris, The (USA)",
+          "serial": "SLUS-00862",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

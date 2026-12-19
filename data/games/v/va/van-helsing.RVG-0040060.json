@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040060",
+  "title": "Van Helsing",
+  "releases": [
+    {
+      "id": "RVR-0040724",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Van Helsing (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-51908",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Van Helsing (Japan)",
+          "serial": "SLPM-65723",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Van Helsing (USA)",
+          "serial": "SLUS-20738",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

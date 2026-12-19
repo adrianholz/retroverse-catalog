@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024309",
+  "title": "Taz in Escape from Mars",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0024918",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Taz in Escape from Mars (Europe)",
+          "hash": "0cca15206dd1e2eb619d699f2e3f32b5",
+          "serial": "MK-1546-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Taz in Escape from Mars (USA)",
+          "hash": "6f8c3ca5a9c937eec69784c133d84e1d",
+          "serial": "MK-1546-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0000160",
+  "title": "Beetlejuice",
+  "year": 1991,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0000160",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Beetlejuice (USA)",
+          "hash": "36f9c268d5152085c914eb732392848e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0006995",
+      "system": "gb",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Beetlejuice (USA)",
+          "hash": "f6c1715b8b93356b8b8ad27f5574dc96",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

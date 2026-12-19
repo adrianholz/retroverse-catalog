@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013094",
+  "title": "Busy Scissors",
+  "releases": [
+    {
+      "id": "RVR-0013344",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Busy Scissors (Europe) (En,Fr,De,Es,It)",
+          "serial": "BBMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Busy Scissors (USA) (En,Fr,Es)",
+          "serial": "BBME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

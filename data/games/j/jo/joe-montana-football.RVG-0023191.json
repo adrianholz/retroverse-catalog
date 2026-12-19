@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0023191",
+  "title": "Joe Montana Football",
+  "developer": "BlueSky Software",
+  "releases": [
+    {
+      "id": "RVR-0023514",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Joe Montana Football (Japan, Brazil) (En) (Rev 1)",
+          "hash": "5227e282029d0e31bb16949b52a041ba",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Joe Montana Football (USA, Europe)",
+          "hash": "c74f379a93e9f667c375a316f8021afc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036915",
+  "title": "The Legend of Spyro - The Eternal Night",
+  "releases": [
+    {
+      "id": "RVR-0037579",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Legend of Spyro, The - The Eternal Night (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-54815",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Spyro, The - The Eternal Night (Russia)",
+          "serial": "SLES-54816",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Spyro, The - The Eternal Night (USA)",
+          "serial": "SLUS-21607",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

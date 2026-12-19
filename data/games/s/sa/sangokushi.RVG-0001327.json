@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0001327",
+  "title": "Sangokushi",
+  "year": 1988,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0001327",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Sangokushi (Japan)",
+          "hash": "5fb2af97cb4643b5e40cbf97388a3b64",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sangokushi (Japan) (Rev 1)",
+          "hash": "8902eea254f33850c307bbe2303a079d",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0012009",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Sangokushi (Japan)",
+          "hash": "10e33fd51bac0b0c3523eddbcd0eaf56",
+          "serial": "ASXJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

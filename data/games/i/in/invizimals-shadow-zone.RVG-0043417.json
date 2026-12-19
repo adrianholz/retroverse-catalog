@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043417",
+  "title": "Invizimals - Shadow Zone",
+  "releases": [
+    {
+      "id": "RVR-0044081",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Invizimals - Shadow Zone (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl)",
+          "serial": "UCES-01411",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Invizimals - Shadow Zone (Greece) (En,Es,Pt,El)",
+          "serial": "UCES-01581",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Invizimals - Shadow Zone (USA) (En,Fr,Es,Pt)",
+          "serial": "UCUS-98760",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0044497",
+  "title": "Taiko no Tatsujin Portable",
+  "year": 2005,
+  "releases": [
+    {
+      "id": "RVR-0045161",
+      "system": "psp",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Taiko no Tatsujin Portable (Japan) (v1.01)",
+          "serial": "ULJS-00020",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Taiko no Tatsujin Portable (Japan, Asia) (v2.00)",
+          "serial": "UCAS-40022, ULJS-00020",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042907",
+  "title": "Crazy Taxi - Fare Wars",
+  "releases": [
+    {
+      "id": "RVR-0043571",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Crazy Taxi - Fare Wars (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00811",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crazy Taxi - Fare Wars (USA) (v1.01)",
+          "serial": "ULUS-10273",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crazy Taxi - Fare Wars (USA) (v2.01)",
+          "serial": "ULUS-10273",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

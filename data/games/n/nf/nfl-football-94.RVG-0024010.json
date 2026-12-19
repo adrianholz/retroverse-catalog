@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024010",
+  "title": "NFL Football '94",
+  "year": 1994,
+  "developer": "High Score Productions",
+  "releases": [
+    {
+      "id": "RVR-0024547",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "NFL Football '94 (Japan) (En)",
+          "hash": "2a8f14351758e70f46774136879adcbb",
+          "serial": "MK-1225-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NFL Football '94 (Japan) (En) (Sega Channel)",
+          "hash": "bb610873a9d08a50fe8de19d2de13579",
+          "serial": "MK-1225-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

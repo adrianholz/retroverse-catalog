@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008820",
+  "title": "Jissen ni Yakudatsu Tsumego",
+  "year": 2000,
+  "developer": "Pony Canyon",
+  "releases": [
+    {
+      "id": "RVR-0009027",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Jissen ni Yakudatsu Tsumego (Japan) (Possible Proto)",
+          "hash": "145a22d327cc23d0c7f85c62fc46de77",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jissen ni Yakudatsu Tsumego (Japan) (Rev 1)",
+          "hash": "d315dc5767c97e99d3d2aec84d6ea226",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0035150",
+  "title": "Deus Ex",
+  "releases": [
+    {
+      "id": "RVR-0035814",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Deus Ex (Europe)",
+          "serial": "SLES-50804",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Deus Ex (France)",
+          "serial": "SLES-50806",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Deus Ex (Germany)",
+          "serial": "SLES-50805",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Deus Ex (Italy)",
+          "serial": "SLES-50807",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Deus Ex (Spain)",
+          "serial": "SLES-50808",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

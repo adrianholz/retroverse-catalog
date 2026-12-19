@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0010548",
+  "title": "Classic NES Series - Pac-Man",
+  "year": 2007,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0010777",
+      "system": "gba",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "Classic NES Series - Pac-Man (USA, Europe)",
+          "hash": "1597d0bff45a3722beae045d218d6649",
+          "serial": "FP7E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

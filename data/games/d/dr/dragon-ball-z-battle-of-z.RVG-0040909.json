@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040909",
+  "title": "Dragon Ball Z - Battle of Z",
+  "releases": [
+    {
+      "id": "RVR-0041573",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dragon Ball Z - Battle of Z (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-019412",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Z - Battle of Z (Japan, Asia)",
+          "serial": "BLAS-50684, BLJS-10234",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Z - Battle of Z (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31314",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

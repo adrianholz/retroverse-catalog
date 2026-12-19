@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005133",
+  "title": "Shin Momotarou Densetsu",
+  "year": 1993,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0005169",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Shin Momotarou Densetsu (Japan)",
+          "hash": "c0593388e3607e6e453c8bf76704689f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shin Momotarou Densetsu (Japan) (Rev 1)",
+          "hash": "2d936d947850bf14d69b9180868ad997",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

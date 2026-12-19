@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0037648",
+  "title": "Nick Jr. Go Diego Go! Safari Rescue",
+  "releases": [
+    {
+      "id": "RVR-0038312",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Nick Jr. Go Diego Go! Safari Rescue (Europe)",
+          "serial": "SLES-55111",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nick Jr. Go Diego Go! Safari Rescue (France) (En,Fr)",
+          "serial": "SLES-55189",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nick Jr. Go Diego Go! Safari Rescue (Netherlands) (En,Fr,Nl)",
+          "serial": "SLES-55289",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nick Jr. Go Diego Go! Safari Rescue (USA)",
+          "serial": "SLUS-21718",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

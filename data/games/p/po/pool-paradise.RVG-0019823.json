@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019823",
+  "title": "Pool Paradise",
+  "releases": [
+    {
+      "id": "RVR-0020074",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Pool Paradise (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GPRP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pool Paradise (USA)",
+          "serial": "DL-DOL-GPRE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

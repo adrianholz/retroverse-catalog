@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041435",
+  "title": "MAG",
+  "releases": [
+    {
+      "id": "RVR-0042099",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "MAG (Europe, Australia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ko,Pl,Ru)",
+          "serial": "BCES-00558",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MAG (Korea) (En,Ja,Fr,De,Es,It,Pt,Ko,Pl,Ru)",
+          "serial": "BCKS-10099",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MAG (UK)",
+          "serial": "BCES-00818",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MAG (USA)",
+          "serial": "BCUS-98110, BCUS-98110GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

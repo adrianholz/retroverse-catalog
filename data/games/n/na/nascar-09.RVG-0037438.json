@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037438",
+  "title": "NASCAR 09",
+  "releases": [
+    {
+      "id": "RVR-0038102",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "NASCAR 09 (Europe)",
+          "serial": "SLES-55199",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NASCAR 09 (USA, Canada)",
+          "serial": "SLUS-21744",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

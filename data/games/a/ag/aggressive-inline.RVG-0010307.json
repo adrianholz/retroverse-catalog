@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010307",
+  "title": "Aggressive Inline",
+  "year": 2002,
+  "developer": "Full Fat",
+  "releases": [
+    {
+      "id": "RVR-0010529",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Aggressive Inline (Europe) (En,Fr,De)",
+          "hash": "0c3521dc74150b501aba964d4c2a0fc3",
+          "serial": "AILP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aggressive Inline (USA)",
+          "hash": "4e8b17bb4b77cd5568b678596c55a8bb",
+          "serial": "AILE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

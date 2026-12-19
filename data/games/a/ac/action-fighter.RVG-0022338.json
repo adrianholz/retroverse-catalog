@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0022338",
+  "title": "Action Fighter",
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022593",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Action Fighter (Japan, Europe) (En)",
+          "hash": "7e08a9854d61fece23d3c4a39539f4e9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Action Fighter (USA, Europe, Brazil) (En) (Rev 1)",
+          "hash": "47d736575f9a22f7490d62c76ed7c933",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0004848",
+  "title": "Othello World",
+  "year": 1992,
+  "developer": "Dice",
+  "releases": [
+    {
+      "id": "RVR-0004879",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Othello World (Japan)",
+          "hash": "92790593e896dc5b3892c7468a42e74b",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007730",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Othello World (Japan) (SGB Enhanced)",
+          "hash": "bbee4bc313cf03c016129e1e00b50008",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

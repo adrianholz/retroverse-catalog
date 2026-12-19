@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0007795",
+  "title": "Shougi Saikyou",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0007959",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Shougi Saikyou (Japan) (Rev 1) (SGB Enhanced)",
+          "hash": "df91ed711fb8553d034d4952c666b3c6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shougi Saikyou (Japan) (SGB Enhanced)",
+          "hash": "f07094cb4398c3670d1da2f704895b95",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

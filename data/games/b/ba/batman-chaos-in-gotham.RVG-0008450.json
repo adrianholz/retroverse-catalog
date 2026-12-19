@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008450",
+  "title": "Batman - Chaos in Gotham",
+  "year": 2001,
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0008643",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Batman - Chaos in Gotham (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "4b64f2a44700d5bf9dc0a25a64a9ebb0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman - Chaos in Gotham (USA)",
+          "hash": "3d818762aa83330ce4426f8005cc374b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

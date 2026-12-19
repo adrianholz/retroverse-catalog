@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0005427",
+  "title": "Super Mario Collection",
+  "year": 1993,
+  "developer": "Nintendo EAD",
+  "releases": [
+    {
+      "id": "RVR-0005466",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Super Mario Collection (Japan)",
+          "hash": "0b6d70d07523a8804cbbb94b154510a2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Collection (Japan) (Rev 1) (NP)",
+          "hash": "41fcbc52ba98cb50ae1f87ba72e5b06c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Collection (Japan) (Rev 1) (Super Mario Collection - 25th Anniversary)",
+          "hash": "3f327dc75af4ce3d8e305c4f754d7bf1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Collection (Japan) (Rev 1) (Switch Online)",
+          "hash": "188b9ebeae451a5f78c229515f5326f4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Collection (Japan) (Rev 1) (Virtual Console)",
+          "hash": "6617e293c2cff674b11999e3f36c077d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

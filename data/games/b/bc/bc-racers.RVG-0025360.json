@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025360",
+  "title": "BC Racers",
+  "releases": [
+    {
+      "id": "RVR-0026024",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "BC Racers (Europe) (En,Fr,De)",
+          "serial": "T-115075-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BC Racers (USA)",
+          "serial": "T-115075",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

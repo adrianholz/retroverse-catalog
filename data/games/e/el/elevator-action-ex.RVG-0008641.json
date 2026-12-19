@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008641",
+  "title": "Elevator Action EX",
+  "year": 2000,
+  "developer": "Altron",
+  "releases": [
+    {
+      "id": "RVR-0008844",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Elevator Action EX (Europe) (En,Fr,De,Es,It)",
+          "hash": "f88959b615f284cc120cd17f5263d018",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Elevator Action EX (Japan)",
+          "hash": "0979556c11f2ee65a8d9a03b4a1c04d7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

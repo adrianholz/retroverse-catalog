@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0005694",
+  "title": "Ultraman",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0005736",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Ultraman (Europe)",
+          "hash": "56e5676449a9d9a9b2f12c6b90331dd8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultraman (Japan)",
+          "hash": "33bc8127561110b2776abc832ca1bc62",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultraman (USA)",
+          "hash": "e97ce9c40d286a71bdae7c6b7447eed2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

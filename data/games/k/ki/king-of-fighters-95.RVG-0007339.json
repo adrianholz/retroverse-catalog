@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007339",
+  "title": "The King of Fighters '95",
+  "year": 1997,
+  "developer": "SNK",
+  "releases": [
+    {
+      "id": "RVR-0007460",
+      "system": "gb",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "King of Fighters '95, The (Europe) (SGB Enhanced)",
+          "hash": "aa9d61a428c592030a88828ae80c8fb2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Fighters '95, The (USA) (SGB Enhanced)",
+          "hash": "b68c4141b4c4f778bd13100b9a3db82c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

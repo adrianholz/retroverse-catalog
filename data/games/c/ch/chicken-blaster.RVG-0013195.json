@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013195",
+  "title": "Chicken Blaster",
+  "releases": [
+    {
+      "id": "RVR-0013445",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Chicken Blaster (Europe) (En,Fr,De,Es,It)",
+          "serial": "BCHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chicken Blaster (USA) (En,Fr,Es)",
+          "serial": "BCHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0020364",
+  "title": "Call of Duty 3",
+  "releases": [
+    {
+      "id": "RVR-0020615",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Call of Duty 3 (Europe) (Fr,Es,It)",
+          "serial": "RVL-RCDX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 3 (Germany)",
+          "serial": "RVL-RCDD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 3 (UK, Australia)",
+          "serial": "RVL-RCDP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 3 (USA)",
+          "serial": "RVL-RCDE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

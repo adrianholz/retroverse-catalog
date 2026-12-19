@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041972",
+  "title": "Resident Evil 5 - Gold Edition",
+  "releases": [
+    {
+      "id": "RVR-0042636",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Resident Evil 5 - Gold Edition (Asia)",
+          "serial": "BLAS-50398",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 5 - Gold Edition (Europe) (En,Ja,Fr,De,Es,It) (v01.01)",
+          "serial": "BLES-00816",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 5 - Gold Edition (Europe) (En,Ja,Fr,De,Es,It) (v02.01)",
+          "serial": "BLES-00816/E/RUS, BLES-00816/V2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 5 - Gold Edition (USA) (En,Ja,Fr,De,Es,It) (v02.00)",
+          "serial": "BLUS-30491",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 5 - Gold Edition (USA, Asia) (En,Ja,Fr,De,Es,It) (v01.01)",
+          "serial": "BLAS-50178, BLKS-20189, BLUS-30491",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

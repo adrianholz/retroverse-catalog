@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040239",
+  "title": "World Heroes Anthology",
+  "releases": [
+    {
+      "id": "RVR-0040903",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "World Heroes Anthology (Europe)",
+          "serial": "SLES-55233",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Heroes Anthology (USA, Canada)",
+          "serial": "SLUS-21725, SLUS-21725F",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

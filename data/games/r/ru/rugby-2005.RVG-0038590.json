@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038590",
+  "title": "Rugby 2005",
+  "releases": [
+    {
+      "id": "RVR-0039254",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Rugby 2005 (Europe, Australia)",
+          "serial": "SLES-53094",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rugby 2005 (France)",
+          "serial": "SLES-53095",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rugby 2005 (USA)",
+          "serial": "SLUS-21158",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

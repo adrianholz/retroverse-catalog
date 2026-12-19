@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006277",
+  "title": "Army Men - Sarge's Heroes",
+  "year": 1999,
+  "developer": "The 3DO Company",
+  "releases": [
+    {
+      "id": "RVR-0006323",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Army Men - Sarge's Heroes (Europe) (En,Fr,De)",
+          "hash": "53e2872612760133ab7b2cc2e22b847c",
+          "serial": "NAMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Army Men - Sarge's Heroes (USA)",
+          "hash": "b8085c2edb1c6d23e52ed8c06d92b4f8",
+          "serial": "NAME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

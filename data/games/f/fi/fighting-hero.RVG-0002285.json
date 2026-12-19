@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0002285",
+  "title": "Fighting Hero",
+  "releases": [
+    {
+      "id": "RVR-0002285",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Fighting Hero (Taiwan) (En) (Unl)",
+          "hash": "6093ff986735ea417b19b39fb1346237",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighting Hero (Taiwan) (En) (v1.1) (Unl)",
+          "hash": "03d737d6b0e1991b7daa786b13bc17b7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighting Hero (Taiwan) (En) (v1.2) (Unl)",
+          "hash": "6bd0346d5a95ad7c86767a13aad37d9c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

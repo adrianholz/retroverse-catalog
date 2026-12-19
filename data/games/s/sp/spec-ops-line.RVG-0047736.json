@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047736",
+  "title": "Spec Ops - The Line",
+  "releases": [
+    {
+      "id": "RVR-0048400",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Spec Ops - The Line (Europe) (En,De,It)",
+          "serial": "TT-2115",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spec Ops - The Line (Japan)",
+          "serial": "TT-2115",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spec Ops - The Line (World) (En,Fr,Es)",
+          "serial": "TT-2115",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

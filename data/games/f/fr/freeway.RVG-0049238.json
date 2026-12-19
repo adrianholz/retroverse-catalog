@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049238",
+  "title": "Freeway",
+  "year": 1981,
+  "developer": "Activision",
+  "releases": [
+    {
+      "id": "RVR-0049939",
+      "system": "atari2600",
+      "year": 1981,
+      "versions": [
+        {
+          "name": "Freeway (Europe)",
+          "hash": "2ec6b045cfd7bc52d9cdfd1b1447d1e5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Freeway (USA)",
+          "hash": "8e0ab801b1705a740b476b7f588c6d16",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0006954",
+  "title": "Bokujou Monogatari GB",
+  "year": 1997,
+  "developer": "Victor Interactive",
+  "releases": [
+    {
+      "id": "RVR-0007018",
+      "system": "gb",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Bokujou Monogatari GB (Japan) (Rev 1) (SGB Enhanced)",
+          "hash": "275dc0712e83f34252c2fcd2eaefb72f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bokujou Monogatari GB (Japan) (SGB Enhanced)",
+          "hash": "6633ea57f86c4a117f0b027da68bda92",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bokujou Monogatari GB (Japan) (SGB Enhanced) (NP)",
+          "hash": "fbd26b166eb8a61c2617b878a22c204f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

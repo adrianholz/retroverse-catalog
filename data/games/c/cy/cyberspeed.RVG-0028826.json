@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028826",
+  "title": "CyberSpeed",
+  "releases": [
+    {
+      "id": "RVR-0029490",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "CyberSpeed (Europe) (En,Fr,De)",
+          "serial": "SLES-00114",
+          "source": "libretro-database"
+        },
+        {
+          "name": "CyberSpeed (Japan)",
+          "serial": "SLPS-00396",
+          "source": "libretro-database"
+        },
+        {
+          "name": "CyberSpeed (USA)",
+          "serial": "SLUS-00116",
+          "source": "libretro-database"
+        },
+        {
+          "name": "CyberSpeed (USA) (Rev 1)",
+          "serial": "SLUS-00116",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045462",
+  "title": "MotoGP",
+  "releases": [
+    {
+      "id": "RVR-0046126",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "MotoGP (Asia) (En,Fr,De,Es,It)",
+          "serial": "TQ-008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotoGP (Europe) (En,Fr,De,Es,It)",
+          "serial": "TQ-008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotoGP (USA)",
+          "serial": "TQ-008",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

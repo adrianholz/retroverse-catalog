@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010707",
+  "title": "Dragon Ball Z - The Legacy of Goku",
+  "year": 2002,
+  "developer": "Webfoot Technologies",
+  "releases": [
+    {
+      "id": "RVR-0010937",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Dragon Ball Z - The Legacy of Goku (Europe) (En,Fr,De,Es,It)",
+          "hash": "8246b72cb4b6872724836776c123cb55",
+          "serial": "ALGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Z - The Legacy of Goku (USA)",
+          "hash": "3100fc5a4427a7b0cc20b861134e60f2",
+          "serial": "ALGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

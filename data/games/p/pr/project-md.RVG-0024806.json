@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0024806",
+  "title": "Project MD",
+  "releases": [
+    {
+      "id": "RVR-0025456",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Project MD (World) (Aftermarket) (Unl)",
+          "hash": "78c7a9122a41cc5e912fbff13f06e48c",
+          "serial": "MB-75L7L-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Project MD (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "0d505fe394428c3699a0c7dd30501908",
+          "serial": "MB-75L7L-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Project MD (World) (v1.2) (Aftermarket) (Unl)",
+          "hash": "2105bd7e060a1cf318cc5f699079088e",
+          "serial": "MB-75L7L-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Project MD (World) (v1.3) (Aftermarket) (Unl)",
+          "hash": "44443e1bf4e989c8538202c513b02e64",
+          "serial": "MB-75L7L-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0008884",
+  "title": "Laura",
+  "year": 2000,
+  "developer": "Planet Interactive",
+  "releases": [
+    {
+      "id": "RVR-0009093",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Laura (Europe) (En,Fr,De,Es,It,Nl,Sv,Da)",
+          "hash": "1a787c328c66eea5a2b920b7c205b231",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Laura (Europe) (En,Fr,De,Es,It,Nl,Sv,Da) (Rev 1) (Proto)",
+          "hash": "a41843374fe3bce0b61a641fafd6f415",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Laura (USA)",
+          "hash": "637b90b33aeb3688187c6ac73db3488e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

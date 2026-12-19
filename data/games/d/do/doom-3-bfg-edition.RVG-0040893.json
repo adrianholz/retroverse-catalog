@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040893",
+  "title": "Doom 3 - BFG Edition",
+  "releases": [
+    {
+      "id": "RVR-0041557",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Doom 3 - BFG Edition (Europe)",
+          "serial": "BLES-01678",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doom 3 - BFG Edition (Europe) (Fr,De,Es,It)",
+          "serial": "BLES-01679",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doom 3 - BFG Edition (Japan)",
+          "serial": "BLJM-60512",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doom 3 - BFG Edition (USA, Asia) (En,Fr,Es)",
+          "serial": "BLAS-50531, BLUS-31024",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

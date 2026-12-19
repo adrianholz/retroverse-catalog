@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0037037",
+  "title": "Madden NFL 07",
+  "releases": [
+    {
+      "id": "RVR-0037701",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Madden NFL 07 (Europe)",
+          "serial": "SLES-54248",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 07 (Japan)",
+          "serial": "SLPM-66600",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 07 (USA)",
+          "serial": "SLUS-21476",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 07 (USA) (Hall of Fame Edition)",
+          "serial": "SLUS-21477",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

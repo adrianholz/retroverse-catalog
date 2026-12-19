@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004517",
+  "title": "Kirby's Dream Land 3",
+  "year": 1997,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0004546",
+      "system": "snes",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Kirby's Dream Land 3 (USA)",
+          "hash": "201e7658f6194458a3869dde36bf8ec2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby's Dream Land 3 (USA) (Kirby's Dream Collection - Special Edition)",
+          "hash": "e16973dbf9e17644ddb36290e8b7039a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

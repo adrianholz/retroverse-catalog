@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0050180",
+  "title": "Aircars",
+  "year": 1997,
+  "developer": "Midnite Entertainment Group",
+  "releases": [
+    {
+      "id": "RVR-0050970",
+      "system": "jaguar",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Aircars (World) (Aftermarket) (Unl)",
+          "hash": "0d6a65c6c0d108afcfdb22bb1d2b55cb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aircars (World) (Aftermarket) (Unl)",
+          "hash": "45e12558e1b9eda1b66b86f68f995f2a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0050132",
+  "title": "Club Drive",
+  "year": 1994,
+  "developer": "Atari Corporation",
+  "releases": [
+    {
+      "id": "RVR-0050920",
+      "system": "jaguar",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Club Drive (World)",
+          "hash": "403e9c8bf868213d1daae54f1be62cb2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Club Drive (World)",
+          "hash": "820866734a06f96e632151f2d9654dc6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042267",
+  "title": "South Park - The Stick of Truth",
+  "releases": [
+    {
+      "id": "RVR-0042931",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "South Park - The Stick of Truth (Australia)",
+          "serial": "BLES-02002/ANZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "South Park - The Stick of Truth (Europe) (En,Fr,De,Es,It,Pl)",
+          "serial": "BLES-01731",
+          "source": "libretro-database"
+        },
+        {
+          "name": "South Park - The Stick of Truth (Russia) (En,Ru)",
+          "serial": "BLES-02001/RUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "South Park - The Stick of Truth (USA) (En,Fr,De,Es,It,Pt)",
+          "serial": "BLUS-31191",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

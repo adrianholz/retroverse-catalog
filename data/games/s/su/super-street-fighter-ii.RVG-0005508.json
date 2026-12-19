@@ -1,0 +1,71 @@
+{
+  "id": "RVG-0005508",
+  "title": "Super Street Fighter II",
+  "year": 1993,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0005547",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Super Street Fighter II (Europe)",
+          "hash": "68f9192f7d9553327a976662af9c331d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter II (Europe) (Virtual Console)",
+          "hash": "ed03e331318aa91bb92102a8d1b2e99c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter II (USA)",
+          "hash": "02c9c7e7914f9808487704e122554d4c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter II (USA) (Rev 1)",
+          "hash": "884324d4a0ae66bc474bf9e2de5e77b0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter II (USA) (Rev 1) (Virtual Console)",
+          "hash": "66d91c908712e023079a2b75f5b7b0fe",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024895",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Super Street Fighter II (Europe)",
+          "hash": "4890fe7dbbed12d7db1ef029ca7d930a",
+          "serial": "MK-12056-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter II (Europe) (Virtual Console)",
+          "hash": "e7d06643e2e1311520a0e5a6c6aa5fe1",
+          "serial": "MK-12056-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter II (USA)",
+          "hash": "75950e3aa9357a21715ffe2fa51a454c",
+          "serial": "T-12056-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter II (USA) (Virtual Console)",
+          "hash": "af9df8b3ffe7fff3016e6541175d0a67",
+          "serial": "T-12056-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

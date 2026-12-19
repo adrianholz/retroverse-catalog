@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040663",
+  "title": "Brink",
+  "releases": [
+    {
+      "id": "RVR-0041327",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Brink (Europe)",
+          "serial": "BLES-00817",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brink (Europe) (Fr,De,Es,It)",
+          "serial": "BLES-01304",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brink (Japan)",
+          "serial": "BLJM-60355",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brink (USA, Korea) (En,Fr,Es)",
+          "serial": "BCKS-10165, BLUS-30310",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

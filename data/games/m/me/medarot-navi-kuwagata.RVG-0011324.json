@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011324",
+  "title": "Medarot Navi - Kuwagata",
+  "year": 2001,
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0011563",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Medarot Navi - Kuwagata (Japan)",
+          "hash": "2d93223a5f86759f02398226a4a8a054",
+          "serial": "AVIJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medarot Navi - Kuwagata (Japan) (Virtual Console)",
+          "hash": "c3de9a0198c010d29a88b1cf6a3b556e",
+          "serial": "AVIJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0015872",
+  "title": "Pac-Pix",
+  "releases": [
+    {
+      "id": "RVR-0016122",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Pac-Pix (Europe) (En,Fr,De,Es,It)",
+          "serial": "APCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Pix (Japan)",
+          "serial": "APCJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Pix (Korea)",
+          "serial": "APCK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Pix (USA)",
+          "serial": "APCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

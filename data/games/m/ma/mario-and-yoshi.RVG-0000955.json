@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0000955",
+  "title": "Mario & Yoshi",
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0000955",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Mario & Yoshi (Europe)",
+          "hash": "1f6e2285f934c04f896fd143f46de7fe",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007556",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Mario & Yoshi (Europe)",
+          "hash": "5cff00db388d27727a1c9fb4c303f40b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

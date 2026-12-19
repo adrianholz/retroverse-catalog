@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011662",
+  "title": "Prince of Persia - The Sands of Time",
+  "year": 2003,
+  "developer": "Ubisoft Montreal",
+  "releases": [
+    {
+      "id": "RVR-0011904",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Prince of Persia - The Sands of Time (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "69a9f59169766cda7ebc29be820a78a3",
+          "serial": "BPYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia - The Sands of Time (USA) (En,Fr,Es)",
+          "hash": "6d820b583b6ab2cc5c901d56b43e38cb",
+          "serial": "BPYE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia - The Sands of Time (USA) (En,Fr,Es) (Rev 1)",
+          "hash": "6cff8b06c18dfafdc44a2c5725f6efe2",
+          "serial": "BPYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

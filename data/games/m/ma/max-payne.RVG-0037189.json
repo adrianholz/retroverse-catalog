@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0037189",
+  "title": "Max Payne",
+  "releases": [
+    {
+      "id": "RVR-0037853",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Max Payne (Europe)",
+          "serial": "SLES-50325",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Max Payne (Europe) (En,Fr,Es,It)",
+          "serial": "SLES-50326",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Max Payne (Japan)",
+          "serial": "SLPS-25244",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Max Payne (USA)",
+          "serial": "SLUS-20230, SLUS-20230GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

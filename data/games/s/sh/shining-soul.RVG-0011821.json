@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0011821",
+  "title": "Shining Soul",
+  "year": 2003,
+  "developer": "Nex Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0012069",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Shining Soul (Europe) (En,Fr,De,Es,It)",
+          "hash": "5931b0b58d9da9b9aa1f82d28643e2f2",
+          "serial": "AHUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shining Soul (Japan)",
+          "hash": "0cb9989beb289f843cdb69bb0bd8c8be",
+          "serial": "AHUJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shining Soul (Japan) (Virtual Console)",
+          "hash": "eb0e2a6afcb5e50b2d90db9deba9af6e",
+          "serial": "AHUJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shining Soul (USA)",
+          "hash": "d9b338efe2c15f9493ca0b28714a679b",
+          "serial": "AHUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

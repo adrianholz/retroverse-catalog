@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0020582",
+  "title": "Disney-Pixar Cars",
+  "releases": [
+    {
+      "id": "RVR-0020833",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Disney-Pixar Cars (Europe) (De,It)",
+          "serial": "RVL-RCAY-EUU-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars (Europe) (Fr,Nl)",
+          "serial": "RVL-RCAX-FAH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars (Europe, Australia) (En,Es)",
+          "serial": "RVL-RCAP-EUR, RVL-RCAP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars (Japan)",
+          "serial": "RVL-RCAJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars (USA) (En,Es)",
+          "serial": "RVL-RCAE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

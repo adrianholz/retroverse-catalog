@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010522",
+  "title": "Charlotte's Web",
+  "year": 2006,
+  "developer": "Backbone Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0010751",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Charlotte's Web (Europe) (En,Fr,De,Es,It)",
+          "hash": "6dd36759f4b1229d2d66f1c28511417d",
+          "serial": "BCJP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Charlotte's Web (USA) (En,Fr,De,Es,It)",
+          "hash": "f090251d431126090195e54b6d963e2d",
+          "serial": "BCJE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

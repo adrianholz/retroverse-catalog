@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0036158",
+  "title": "Harry Potter and the Goblet of Fire",
+  "releases": [
+    {
+      "id": "RVR-0036822",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Harry Potter and the Goblet of Fire (Asia)",
+          "serial": "SLAJ-25076",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter and the Goblet of Fire (Europe)",
+          "serial": "SLES-53726",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter and the Goblet of Fire (Europe) (En,Nl,Sv,No,Da,Fi,Pl)",
+          "serial": "SLES-53727",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter and the Goblet of Fire (Europe) (Fr,De,Es,It,Pt)",
+          "serial": "SLES-53728",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter and the Goblet of Fire (Korea)",
+          "serial": "SLKA-25327",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter and the Goblet of Fire (USA)",
+          "serial": "SLUS-21325, SLUS-21325P3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

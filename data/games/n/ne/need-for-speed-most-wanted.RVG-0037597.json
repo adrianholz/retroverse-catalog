@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0037597",
+  "title": "Need for Speed - Most Wanted",
+  "releases": [
+    {
+      "id": "RVR-0038261",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Need for Speed - Most Wanted (Europe) (En,Es,It)",
+          "serial": "SLES-53559",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Most Wanted (Europe) (En,Fr,De,Nl,Sv,Da,Fi,Pl)",
+          "serial": "SLES-53558",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Most Wanted (Europe, Australia)",
+          "serial": "SLES-53557",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Most Wanted (Japan)",
+          "serial": "SLPM-66232, SLPM-66562",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Most Wanted (Korea)",
+          "serial": "SLKA-25334",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Most Wanted (USA) (v1.01)",
+          "serial": "SLUS-21267, SLUS-21267GH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Most Wanted (USA, Canada) (v2.00)",
+          "serial": "SLUS-21267GH, SLUS-21267P3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

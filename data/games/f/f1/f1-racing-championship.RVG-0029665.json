@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029665",
+  "title": "F1 Racing Championship",
+  "releases": [
+    {
+      "id": "RVR-0030329",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "F1 Racing Championship (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-02501",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 Racing Championship (USA) (En,Fr)",
+          "serial": "SLUS-01088",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

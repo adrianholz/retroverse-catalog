@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0038355",
+  "title": "The Punisher",
+  "releases": [
+    {
+      "id": "RVR-0039019",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Punisher, The (Europe)",
+          "serial": "SLES-53195",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Punisher, The (Europe) (En,Fr)",
+          "serial": "SLES-53047",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Punisher, The (Europe) (Es,It)",
+          "serial": "SLES-53049",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Punisher, The (Russia)",
+          "serial": "SLES-53203",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Punisher, The (USA)",
+          "serial": "SLUS-20864",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

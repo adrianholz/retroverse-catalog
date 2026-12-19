@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0042485",
+  "title": "WRC 5",
+  "releases": [
+    {
+      "id": "RVR-0043149",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "WRC 5 (Europe) (En,Fr,De,Es,It,Pt)",
+          "serial": "BLES-02165",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WRC 5 (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-31549",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

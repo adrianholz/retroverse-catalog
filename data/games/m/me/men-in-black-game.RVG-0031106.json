@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0031106",
+  "title": "Men in Black - The Game",
+  "releases": [
+    {
+      "id": "RVR-0031770",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Men in Black - The Game (Europe)",
+          "serial": "SLES-01047",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Men in Black - The Game (France)",
+          "serial": "SLES-01199",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Men in Black - The Game (Germany)",
+          "serial": "SLES-01200",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Men in Black - The Game (Italy)",
+          "serial": "SLES-01201",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

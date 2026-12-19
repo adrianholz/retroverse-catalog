@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0004150",
+  "title": "Fireteam Rogue",
+  "releases": [
+    {
+      "id": "RVR-0004174",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Fireteam Rogue (USA) (Proto 1)",
+          "hash": "6b06f156ca732b21fd8c7960e9634e90",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fireteam Rogue (USA) (Proto 2)",
+          "hash": "9a742da05b50914f9f3c0ae64a877f28",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

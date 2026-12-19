@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0037430",
+  "title": "Mystic Heroes",
+  "releases": [
+    {
+      "id": "RVR-0038094",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Mystic Heroes (Europe)",
+          "serial": "SLES-51358",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mystic Heroes (France)",
+          "serial": "SLES-51476",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mystic Heroes (Germany)",
+          "serial": "SLES-51477",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mystic Heroes (USA)",
+          "serial": "SLUS-20521",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038341",
+  "title": "Psi-Ops - The Mindgate Conspiracy",
+  "releases": [
+    {
+      "id": "RVR-0039005",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Psi-Ops - The Mindgate Conspiracy (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52702",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Psi-Ops - The Mindgate Conspiracy (Germany) (En,Fr,De,Es,It)",
+          "serial": "SLES-52703",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Psi-Ops - The Mindgate Conspiracy (USA)",
+          "serial": "SLUS-20688",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

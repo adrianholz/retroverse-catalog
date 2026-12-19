@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0002403",
+  "title": "Hey Reset",
+  "releases": [
+    {
+      "id": "RVR-0002403",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Hey Reset (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "388a2a555f7c8dcdf5118a583e70434e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hey Reset (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "d40ed24af08ff01061a8d029d203b5f6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hey Reset (World) (Demo 3) (Byte-Off 2019) (Aftermarket) (Unl)",
+          "hash": "11873018b51e8b37211852f8d60b522e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

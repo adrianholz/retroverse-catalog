@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033554",
+  "title": "Tony Hawk's Pro Skater",
+  "releases": [
+    {
+      "id": "RVR-0034218",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tony Hawk's Pro Skater (Japan)",
+          "serial": "SLPM-86429, SLPM-86943",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater (USA)",
+          "serial": "SLUS-00860, SLUS-00860GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

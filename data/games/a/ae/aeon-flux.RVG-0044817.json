@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044817",
+  "title": "Aeon Flux",
+  "releases": [
+    {
+      "id": "RVR-0045481",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Aeon Flux (Europe)",
+          "serial": "MJ-020",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aeon Flux (Europe) (En,Fr,De,Es)",
+          "serial": "MJ-020",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aeon Flux (USA)",
+          "serial": "MJ-020",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

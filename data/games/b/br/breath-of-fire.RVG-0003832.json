@@ -1,0 +1,55 @@
+{
+  "id": "RVG-0003832",
+  "title": "Breath of Fire",
+  "year": 1994,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0003850",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Breath of Fire (USA)",
+          "hash": "cdef890e99a0fb62c4d449d867c4244a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Breath of Fire (USA) (Capcom Town)",
+          "hash": "e2c9d685506d96e5d293a404f6ede2d6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Breath of Fire (USA, Europe) (Switch Online)",
+          "hash": "918732fe0d7b7349b7d75ad8878125d5",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0010696",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Breath of Fire (Europe)",
+          "hash": "1cb94e81dd0168c33e0eb8b070fddb6e",
+          "serial": "ABFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Breath of Fire (Europe) (En,Fr,De)",
+          "hash": "a413cf9036c03eac937539a255ac6949",
+          "serial": "ABFX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Breath of Fire (USA)",
+          "hash": "17a32cfa3d0a5c74f914281ef55c75cd",
+          "serial": "ABFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

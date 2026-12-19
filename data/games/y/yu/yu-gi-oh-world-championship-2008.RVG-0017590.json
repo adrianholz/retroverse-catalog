@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017590",
+  "title": "Yu-Gi-Oh! - World Championship 2008",
+  "releases": [
+    {
+      "id": "RVR-0017841",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Yu-Gi-Oh! - World Championship 2008 (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "YG8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yu-Gi-Oh! - World Championship 2008 (Korea) (En,Ja,Ko)",
+          "serial": "YG8K",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yu-Gi-Oh! - World Championship 2008 (USA) (En,Ja)",
+          "serial": "YG8E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046802",
+  "title": "FaceBreaker",
+  "releases": [
+    {
+      "id": "RVR-0047466",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "FaceBreaker (Europe) (En,Fr,De)",
+          "serial": "EA-2145",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FaceBreaker (Japan)",
+          "serial": "EA-2145",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FaceBreaker (USA) (En,Fr)",
+          "serial": "EA-2145",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

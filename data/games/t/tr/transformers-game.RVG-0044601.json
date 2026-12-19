@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0044601",
+  "title": "Transformers - The Game",
+  "releases": [
+    {
+      "id": "RVR-0045265",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Transformers - The Game (Europe)",
+          "serial": "ULES-00823",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Transformers - The Game (Europe) (De,It)",
+          "serial": "ULES-00824",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Transformers - The Game (Europe) (Fr,Es)",
+          "serial": "ULES-00825",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Transformers - The Game (Korea)",
+          "serial": "ULKS-46144",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Transformers - The Game (USA)",
+          "serial": "ULUS-10274, ULUS-10274GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

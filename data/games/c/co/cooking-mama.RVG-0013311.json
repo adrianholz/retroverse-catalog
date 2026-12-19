@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0013311",
+  "title": "Cooking Mama",
+  "releases": [
+    {
+      "id": "RVR-0013561",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Cooking Mama (Europe) (De,Es,It)",
+          "serial": "ACCX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cooking Mama (Europe) (En,Fr,It)",
+          "serial": "ACCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cooking Mama (Japan)",
+          "serial": "ACCJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cooking Mama (Korea)",
+          "serial": "ACCK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cooking Mama (USA)",
+          "serial": "ACCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

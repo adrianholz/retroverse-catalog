@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010996",
+  "title": "Harvest Moon - Friends of Mineral Town",
+  "year": 2003,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0011232",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Harvest Moon - Friends of Mineral Town (Europe)",
+          "hash": "02a9fddd43013966303a043db1c0a479",
+          "serial": "A4NP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harvest Moon - Friends of Mineral Town (Germany)",
+          "hash": "61d0616b30f8e111ccb68004be97d4eb",
+          "serial": "A4ND",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harvest Moon - Friends of Mineral Town (USA)",
+          "hash": "80355c831a7a25b0f70dc021ebd344f1",
+          "serial": "A4NE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0005024",
+  "title": "Revolution X",
+  "year": 1995,
+  "releases": [
+    {
+      "id": "RVR-0005058",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Revolution X (Europe)",
+          "hash": "e16c95dae29970e0bdb177fd1469139a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Revolution X (Germany) (En)",
+          "hash": "b75dca377cebbae23e39820952ef59e7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Revolution X (Japan) (En)",
+          "hash": "d5acdaa3e261efa816985a403d4ea533",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Revolution X (USA)",
+          "hash": "b4745109dfb032675c6a0cb83598607f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

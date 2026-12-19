@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0036087",
+  "title": "Gungrave",
+  "releases": [
+    {
+      "id": "RVR-0036751",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Gungrave (Europe) (En,Fr,De)",
+          "serial": "SLES-51236",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gungrave (Japan)",
+          "serial": "SLPM-65153, SLPM-65502",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gungrave (Japan) (Limited Edition)",
+          "serial": "SLPM-65152",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gungrave (Japan) (Taikenban)",
+          "serial": "SLPM-60184",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gungrave (Korea)",
+          "serial": "SCPS-56014",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gungrave (USA)",
+          "serial": "SLUS-20493",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gungrave (USA) (Trade Demo)",
+          "serial": "SLUS-28015",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

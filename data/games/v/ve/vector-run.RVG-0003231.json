@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003231",
+  "title": "Vector Run",
+  "releases": [
+    {
+      "id": "RVR-0003231",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Vector Run (World) (Aftermarket) (Unl)",
+          "hash": "05379eb0e033fdda1a33f6173577c0bc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vector Run (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "0945ddcc017dedd6ea27268c41a5d3a6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vector Run (World) (v1.2) (Aftermarket) (Unl)",
+          "hash": "b7c6d4046ab7dc2d99e9292c9597d6aa",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

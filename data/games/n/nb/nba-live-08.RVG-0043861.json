@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0043861",
+  "title": "NBA Live 08",
+  "year": 2007,
+  "releases": [
+    {
+      "id": "RVR-0044525",
+      "system": "psp",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "NBA Live 08 (Europe)",
+          "serial": "ULES-00920",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 08 (Europe) (En,Fr,Es,It)",
+          "serial": "ULES-00921",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 08 (Japan)",
+          "serial": "ULJM-05289, ULJM-05429",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 08 (Korea)",
+          "serial": "ULKS-46156",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 08 (USA)",
+          "serial": "ULUS-10294",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

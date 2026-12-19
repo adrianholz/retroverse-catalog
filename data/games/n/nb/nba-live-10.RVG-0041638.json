@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041638",
+  "title": "NBA Live 10",
+  "releases": [
+    {
+      "id": "RVR-0042302",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "NBA Live 10 (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00637",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 10 (Japan)",
+          "serial": "BLJM-60171, BLJM-60261",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 10 (USA) (En,Fr)",
+          "serial": "BLUS-30393",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

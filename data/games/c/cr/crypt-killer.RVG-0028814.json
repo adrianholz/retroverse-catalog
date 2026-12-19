@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028814",
+  "title": "Crypt Killer",
+  "releases": [
+    {
+      "id": "RVR-0029478",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Crypt Killer (Europe)",
+          "serial": "SLES-00292",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crypt Killer (USA)",
+          "serial": "SLUS-00335",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

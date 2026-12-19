@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0006151",
+  "title": "Panel de Pon - Event '98",
+  "year": 1997,
+  "developer": "Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0006197",
+      "system": "snes",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Panel de Pon - Event '98 (Japan) (1997-12-28)",
+          "hash": "cb2aee8e56fa50bbc4e4d9a1494c4699",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Panel de Pon - Event '98 (Japan) (1998-1-11)",
+          "hash": "4749a582c80c34ed8a2349d7ababce89",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

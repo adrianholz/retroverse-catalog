@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0007686",
+  "title": "Pri Pri - Primitive Princess!",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0007843",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Pri Pri - Primitive Princess! (Japan) (En)",
+          "hash": "24186cb8ef3210c00b9c227c71b9db73",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pri Pri - Primitive Princess! (World) (Evercade)",
+          "hash": "d6a9f6293c61e31c2962e8b3671809b1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024424",
+  "title": "World Championship Soccer II",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0025066",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "World Championship Soccer II (Europe)",
+          "hash": "8be67519c2417d36ca51576ff1ab043b",
+          "serial": "MK-1233-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Championship Soccer II (USA)",
+          "hash": "d0686cf7c1851ebc960c08c9f9908a31",
+          "serial": "MK-1233-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

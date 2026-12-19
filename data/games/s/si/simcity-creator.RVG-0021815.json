@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0021815",
+  "title": "SimCity Creator",
+  "releases": [
+    {
+      "id": "RVR-0022066",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "SimCity Creator (Australia) (En,Fr,De,Es,It,Nl) (Rev 1)",
+          "serial": "RVL-R4CP-AUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimCity Creator (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-R4CP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimCity Creator (Japan)",
+          "serial": "RVL-R4CJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimCity Creator (USA, Canada) (En,Fr,Es)",
+          "serial": "RVL-R4CE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

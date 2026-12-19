@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0050889",
+  "title": "UnderBabel",
+  "releases": [
+    {
+      "id": "RVR-0051691",
+      "system": "wonderswancolor",
+      "versions": [
+        {
+          "name": "UnderBabel (Main Data) (World) (Ja) (WonderWitch) (Unl)",
+          "hash": "4e9acacdba0bf646e9b8c04c72b9886a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UnderBabel (Supporting Data) (World) (Ja) (WonderWitch) (Unl)",
+          "hash": "d065349d5e7be26aee472e0a8a07337f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0007781",
+  "title": "Shanghai",
+  "year": 1989,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0007945",
+      "system": "gb",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Shanghai (Japan) (Activision)",
+          "hash": "72c0a7eb38ffc2ef65c0e2ffb1729aa5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shanghai (Japan) (HAL Laboratory)",
+          "hash": "fef106aa1596fe49144b02a837d7d9eb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shanghai (USA)",
+          "hash": "d11777331e12f55ae4bab2f6e0bda918",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

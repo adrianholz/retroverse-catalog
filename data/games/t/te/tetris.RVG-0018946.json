@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018946",
+  "title": "Tetris",
+  "releases": [
+    {
+      "id": "RVR-0019197",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Tetris (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CTR-P-ATLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)",
+          "serial": "CTR-P-ATLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris (Japan)",
+          "serial": "CTR-P-ATLJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

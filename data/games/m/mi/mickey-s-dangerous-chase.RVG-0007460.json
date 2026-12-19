@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007460",
+  "title": "Mickey's Dangerous Chase",
+  "developer": "Now Production",
+  "releases": [
+    {
+      "id": "RVR-0007593",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Mickey's Dangerous Chase (Europe)",
+          "hash": "b0195767bf5d839e4cc4c837a4709b54",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mickey's Dangerous Chase (USA)",
+          "hash": "16bc18ef00088094e9fad502e613be5e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

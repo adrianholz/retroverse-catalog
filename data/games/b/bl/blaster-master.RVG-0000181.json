@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0000181",
+  "title": "Blaster Master",
+  "year": 1988,
+  "developer": "Sunsoft",
+  "releases": [
+    {
+      "id": "RVR-0000181",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Blaster Master (Europe)",
+          "hash": "db37e37750352fb6c30f9eb714e90e9e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blaster Master (Europe) (Wii Virtual Console)",
+          "hash": "ee7ad64089a85f4e5af7afe5c67ffbed",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blaster Master (USA)",
+          "hash": "12b0dbc4f2b22a50d0bb53c4929217f0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blaster Master (USA, Europe) (Wii U Virtual Console)",
+          "hash": "268262cb3d7e89f693f300c43da39a03",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blaster Master (World) (Evercade)",
+          "hash": "ba4e5994535d47708a3da15ee1992168",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

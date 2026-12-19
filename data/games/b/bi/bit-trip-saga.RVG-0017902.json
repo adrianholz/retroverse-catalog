@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017902",
+  "title": "Bit.Trip Saga",
+  "releases": [
+    {
+      "id": "RVR-0018153",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Bit.Trip Saga (Europe)",
+          "serial": "CTR-P-ABTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bit.Trip Saga (USA)",
+          "serial": "CTR-P-ABTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

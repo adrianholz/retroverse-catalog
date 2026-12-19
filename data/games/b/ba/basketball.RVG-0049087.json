@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049087",
+  "title": "Basketball",
+  "year": 1978,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0049782",
+      "system": "atari2600",
+      "year": 1978,
+      "versions": [
+        {
+          "name": "Basketball (Europe)",
+          "hash": "218c0fe53dfaaa37f3c823f66eafd3fc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Basketball (USA)",
+          "hash": "ab4ac994865fb16ebb85738316309457",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

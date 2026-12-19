@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0038382",
+  "title": "R-Type Final",
+  "releases": [
+    {
+      "id": "RVR-0039046",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "R-Type Final (Europe) (En,Fr,De)",
+          "serial": "SLES-51952",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R-Type Final (Japan)",
+          "serial": "SLPS-25247, SLPS-73244",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R-Type Final (Japan) (Taikenban)",
+          "serial": "SLPM-60202",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R-Type Final (Korea)",
+          "serial": "SCKA-20009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R-Type Final (Korea) (Cheheompan)",
+          "serial": "SCKA-90009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R-Type Final (USA)",
+          "serial": "SLUS-20780",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

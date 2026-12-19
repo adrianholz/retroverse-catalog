@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044204",
+  "title": "SOCOM - U.S. Navy SEALs - Tactical Strike",
+  "releases": [
+    {
+      "id": "RVR-0044868",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "SOCOM - U.S. Navy SEALs - Tactical Strike (Europe) (En,Fr,De,Es,It,Nl,Ko)",
+          "serial": "UCES-00855",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SOCOM - U.S. Navy SEALs - Tactical Strike (Korea) (En,Fr,De,Es,It,Nl,Ko)",
+          "serial": "UCKS-45064",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SOCOM - U.S. Navy SEALs - Tactical Strike (USA)",
+          "serial": "UCUS-98649",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015494",
+  "title": "My Boyfriend",
+  "releases": [
+    {
+      "id": "RVR-0015744",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "My Boyfriend (Europe) (En,Fr,De,Es,It)",
+          "serial": "CFUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "My Boyfriend (Germany) (En,De)",
+          "serial": "CFUX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "My Boyfriend (Summer of My Life) (USA) (En,Fr,De,Es,It)",
+          "serial": "CFVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

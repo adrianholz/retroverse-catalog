@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018031",
+  "title": "Disney Infinity",
+  "releases": [
+    {
+      "id": "RVR-0018282",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Disney Infinity (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CTR-P-ADYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Infinity (Europe) (En,Sv,No,Da,Fi)",
+          "serial": "CTR-P-ADYZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Infinity (Japan)",
+          "serial": "CTR-P-ADYJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

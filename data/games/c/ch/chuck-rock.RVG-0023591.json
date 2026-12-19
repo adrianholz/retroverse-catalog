@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0023591",
+  "title": "Chuck Rock",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0024046",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Chuck Rock (Europe)",
+          "hash": "252f8da6fde4d425836a66c0fdc73bf2",
+          "serial": "T-70036-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chuck Rock (USA)",
+          "hash": "efd1546c7f4c8c76f36d6b3eeb9f5331",
+          "serial": "T-70036-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

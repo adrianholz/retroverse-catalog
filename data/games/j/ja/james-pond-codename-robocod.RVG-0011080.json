@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011080",
+  "title": "James Pond - Codename Robocod",
+  "year": 2005,
+  "developer": "Creature Labs",
+  "releases": [
+    {
+      "id": "RVR-0011317",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "James Pond - Codename Robocod (Europe) (En,Fr,De,Es,It,Nl,Pt)",
+          "hash": "36c2ff60e03639dcef8e67d9e2aa602b",
+          "serial": "AJDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "James Pond - Codename Robocod (USA) (En,Fr,Es,Pt)",
+          "hash": "4c2cdf7e90226f7ead473b1a2c67fbe6",
+          "serial": "AJDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

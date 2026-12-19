@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040905",
+  "title": "Dragon Ball - Raging Blast",
+  "releases": [
+    {
+      "id": "RVR-0041569",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dragon Ball - Raging Blast (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00693",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball - Raging Blast (Japan)",
+          "serial": "BLJS-10066",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball - Raging Blast (USA) (En,Fr,Es)",
+          "serial": "BLUS-30431",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

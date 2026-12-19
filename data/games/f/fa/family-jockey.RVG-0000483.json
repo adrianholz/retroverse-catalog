@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0000483",
+  "title": "Family Jockey",
+  "year": 1987,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0000483",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Family Jockey (Japan)",
+          "hash": "28dd4683bd206046a3e97ecd1abbd464",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Family Jockey (Japan) (Namcot Collection)",
+          "hash": "fb9879d7bc1209a3c4fc0e6de344103a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007202",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Family Jockey (Japan)",
+          "hash": "1bcace7d7315f384cd853df51e8bbef7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

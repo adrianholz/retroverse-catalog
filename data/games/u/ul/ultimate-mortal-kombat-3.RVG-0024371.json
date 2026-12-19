@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024371",
+  "title": "Ultimate Mortal Kombat 3",
+  "year": 1996,
+  "releases": [
+    {
+      "id": "RVR-0024998",
+      "system": "megadrive",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Ultimate Mortal Kombat 3 (Europe)",
+          "hash": "3dcf09e58870a2cf850f9788078684be",
+          "serial": "T-81616-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Mortal Kombat 3 (USA)",
+          "hash": "5a129779699f8b388e97c9c0d703d503",
+          "serial": "T-097146-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

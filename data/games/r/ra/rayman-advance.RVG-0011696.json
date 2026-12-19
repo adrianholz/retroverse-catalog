@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011696",
+  "title": "Rayman Advance",
+  "year": 2001,
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0011938",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Rayman Advance (Europe) (En,Fr,De,Es,It)",
+          "hash": "f2391ba88f816726e5a2ce4d321c5abf",
+          "serial": "ARYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman Advance (USA) (En,Fr,De,Es,It)",
+          "hash": "616f80f482ade86d88021b41587aa600",
+          "serial": "ARYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005455",
+  "title": "Super Okumanchouja Game",
+  "year": 1995,
+  "developer": "Takara",
+  "releases": [
+    {
+      "id": "RVR-0005494",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Super Okumanchouja Game (Japan)",
+          "hash": "864fea76885e76577e56378b56f47012",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Okumanchouja Game (Japan) (Rev 1)",
+          "hash": "471b32bed8a1b45ae295a7aa944d18a8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

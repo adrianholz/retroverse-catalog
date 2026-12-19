@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033780",
+  "title": "Viewpoint",
+  "releases": [
+    {
+      "id": "RVR-0034444",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Viewpoint (Europe)",
+          "serial": "SLES-00123",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Viewpoint (USA)",
+          "serial": "SLUS-00033",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

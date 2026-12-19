@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016362",
+  "title": "Real Adventures - Pet Vet",
+  "releases": [
+    {
+      "id": "RVR-0016612",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Real Adventures - Pet Vet (Europe) (De,Es,It)",
+          "serial": "YPZY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Real Adventures - Pet Vet (Europe) (En,Fr)",
+          "serial": "YPZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Real Adventures - Pet Vet (Europe) (En,Nl,Sv,No,Da)",
+          "serial": "YPZX",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

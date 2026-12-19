@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047623",
+  "title": "Sacred 2 - Fallen Angel",
+  "releases": [
+    {
+      "id": "RVR-0048287",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Sacred 2 - Fallen Angel (Europe) (Fr,De)",
+          "serial": "KM-2001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sacred 2 - Fallen Angel (Japan)",
+          "serial": "SD-2047",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sacred 2 - Fallen Angel (USA, Europe) (En,Fr,De,Es,It,Pl)",
+          "serial": "KM-2001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001189",
+  "title": "Pizza Pop!",
+  "year": 1992,
+  "developer": "Arc System Works",
+  "releases": [
+    {
+      "id": "RVR-0001189",
+      "system": "nes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Pizza Pop! (Japan)",
+          "hash": "0ba3d131e367a44bb1a6ff416869d4f7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pizza Pop! (USA, Europe) (Broke Studio)",
+          "hash": "4ca27054e10932335c6c18fa61d6596e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

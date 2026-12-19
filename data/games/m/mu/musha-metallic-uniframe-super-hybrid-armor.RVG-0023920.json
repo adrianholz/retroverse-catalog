@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023920",
+  "title": "MUSHA - Metallic Uniframe Super Hybrid Armor",
+  "year": 1990,
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0024440",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "MUSHA - Metallic Uniframe Super Hybrid Armor (USA)",
+          "hash": "d5ced66ba18ec2b8eb69b8b1a6baf0d0",
+          "serial": "T-35046-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MUSHA - Metallic Uniframe Super Hybrid Armor (USA, Europe) (Switch Online)",
+          "hash": "ff637ff16f31608375b0fc4b11c5c5b8",
+          "serial": "T-35046-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

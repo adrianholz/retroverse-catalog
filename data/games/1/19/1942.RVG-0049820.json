@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0049820",
+  "title": "1942",
+  "releases": [
+    {
+      "id": "RVR-0050601",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "1942 (Extended) (World) (Aftermarket) (Unl)",
+          "hash": "0fec9c1f5973c7a1dc55318ec97d8d17",
+          "source": "libretro-database"
+        },
+        {
+          "name": "1942 (Small) (World) (Aftermarket) (Unl)",
+          "hash": "0430094ad660d9900a8489c936fa2f20",
+          "source": "libretro-database"
+        },
+        {
+          "name": "1942 (World) (Aftermarket) (Unl)",
+          "hash": "fd9353d42cca5f81fe7af866592b94c3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

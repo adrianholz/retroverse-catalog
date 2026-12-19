@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041877",
+  "title": "PlayStation Move Heroes",
+  "releases": [
+    {
+      "id": "RVR-0042541",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "PlayStation Move Heroes (Asia)",
+          "serial": "BCAS-20163",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PlayStation Move Heroes (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-00956",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PlayStation Move Heroes (UK)",
+          "serial": "BCES-01180",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PlayStation Move Heroes (USA) (En,Fr,Es)",
+          "serial": "BCUS-98248",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

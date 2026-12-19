@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040264",
+  "title": "World Soccer Winning Eleven 7 - International",
+  "releases": [
+    {
+      "id": "RVR-0040928",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "World Soccer Winning Eleven 7 - International (China)",
+          "serial": "SCCS-40014",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Soccer Winning Eleven 7 - International (Japan) (En,Ja,Fr,De,Es,It)",
+          "serial": "SLPM-65498",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Soccer Winning Eleven 7 - International (Korea) (En,Ko)",
+          "serial": "SLKA-25117",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Soccer Winning Eleven 7 - International (USA) (En,Es)",
+          "serial": "SLUS-20863",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

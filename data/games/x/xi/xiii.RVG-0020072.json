@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020072",
+  "title": "XIII",
+  "releases": [
+    {
+      "id": "RVR-0020323",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "XIII (Europe)",
+          "serial": "DL-DOL-GX3P-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "XIII (Europe) (Fr,De,Es,It)",
+          "serial": "DL-DOL-GX3X-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "XIII (USA) (En,Fr,Es)",
+          "serial": "DL-DOL-GX3E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

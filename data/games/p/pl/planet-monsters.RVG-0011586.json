@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011586",
+  "title": "Planet Monsters",
+  "year": 2001,
+  "developer": "Planet Interactive",
+  "releases": [
+    {
+      "id": "RVR-0011826",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Planet Monsters (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "8f254384c3b1aa8ff118b4782d089267",
+          "serial": "APMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Planet Monsters (USA) (En,Fr,De,Es,It,Nl)",
+          "hash": "385dc0869879128befc52c0b30ff03ff",
+          "serial": "APME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

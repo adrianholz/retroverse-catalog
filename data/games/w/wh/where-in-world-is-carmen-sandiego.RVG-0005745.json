@@ -1,0 +1,43 @@
+{
+  "id": "RVG-0005745",
+  "title": "Where in the World Is Carmen Sandiego",
+  "year": 1993,
+  "developer": "Brøderbund Software",
+  "releases": [
+    {
+      "id": "RVR-0005789",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Where in the World Is Carmen Sandiego (Europe) (En,Fr,De,Es,It)",
+          "hash": "0f8be220e192be92be08fe0a6cffabc7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Where in the World Is Carmen Sandiego (USA) (En,Fr,De,Es,It)",
+          "hash": "dfccfa0a4411bb0bfb29f777cac53858",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025046",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Where in the World Is Carmen Sandiego (Brazil) (Es,Pt)",
+          "hash": "74b8fb79ad7b5e3a8c6d39d687fa5a88",
+          "serial": "T-50356-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Where in the World Is Carmen Sandiego (USA, Europe) (En,Fr,De,Es,It)",
+          "hash": "73b10dc65ef1e21e9aaf2b34d74dc7b2",
+          "serial": "T-50356-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

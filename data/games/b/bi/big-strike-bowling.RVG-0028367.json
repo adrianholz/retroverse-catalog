@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028367",
+  "title": "Big Strike Bowling",
+  "releases": [
+    {
+      "id": "RVR-0029031",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Big Strike Bowling (Europe) (En,De,It)",
+          "serial": "SLES-04025",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Big Strike Bowling (USA)",
+          "serial": "SLUS-01478",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

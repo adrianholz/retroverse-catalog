@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025000",
+  "title": "Metal Head",
+  "year": 1995,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0025654",
+      "system": "sega32x",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Metal Head (Europe) (En,Ja)",
+          "hash": "5ab011dae907f77e68eb764bec3870d8",
+          "serial": "MK-84511-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Head (Japan, USA) (En,Ja)",
+          "hash": "03cc5d7549d71ba4e9ddc1beae3805fb",
+          "serial": "MK-84511-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0022824",
+  "title": "Dragon Blaster",
+  "releases": [
+    {
+      "id": "RVR-0023096",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Dragon Blaster (World) (Proto 1) (Aftermarket) (Unl)",
+          "hash": "159ca84f3020513502dd4ef8f3c0e65c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Blaster (World) (Proto 2) (Aftermarket) (Unl)",
+          "hash": "780b727a8bdbd9b6072475ac966f651c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Blaster (World) (Proto 3) (Aftermarket) (Unl)",
+          "hash": "a1b2e7f600776efcd72dfd996b1c7388",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

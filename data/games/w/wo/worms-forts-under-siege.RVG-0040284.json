@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040284",
+  "title": "Worms Forts - Under Siege",
+  "releases": [
+    {
+      "id": "RVR-0040948",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Worms Forts - Under Siege (Europe) (En,Fr)",
+          "serial": "SLES-52342",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms Forts - Under Siege (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-52734",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms Forts - Under Siege (USA) (En,Fr)",
+          "serial": "SLUS-21093",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

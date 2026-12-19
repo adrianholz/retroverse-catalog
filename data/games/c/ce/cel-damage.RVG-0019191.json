@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019191",
+  "title": "Cel Damage",
+  "releases": [
+    {
+      "id": "RVR-0019442",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Cel Damage (Europe)",
+          "serial": "DL-DOL-GCLP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cel Damage (USA)",
+          "serial": "DL-DOL-GCLE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

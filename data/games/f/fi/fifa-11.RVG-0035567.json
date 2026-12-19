@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035567",
+  "title": "FIFA 11",
+  "releases": [
+    {
+      "id": "RVR-0036231",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "FIFA 11 (Europe) (En,De,Sv,No,Da)",
+          "serial": "SLES-55644",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 11 (Europe) (En,Es,Pt,Pl,Ru)",
+          "serial": "SLES-55643",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 11 (Europe, Australia) (En,Fr,It,Nl)",
+          "serial": "SLES-55642",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 11 (Korea) (En,Fr,Es)",
+          "serial": "SLKA-25475",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

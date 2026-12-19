@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040874",
+  "title": "Disney Universe",
+  "releases": [
+    {
+      "id": "RVR-0041538",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Disney Universe (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)",
+          "serial": "BLES-01354",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Universe (Europe) (Pl,Ru)",
+          "serial": "BLES-01366",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Universe (USA, Korea) (En,Fr,Es)",
+          "serial": "BCKS-10202, BLUS-30773",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

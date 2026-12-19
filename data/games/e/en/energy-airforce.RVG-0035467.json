@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0035467",
+  "title": "Energy Airforce",
+  "releases": [
+    {
+      "id": "RVR-0036131",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Energy Airforce (Europe)",
+          "serial": "SLES-52310",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Energy Airforce (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-51646",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Energy Airforce (Italy)",
+          "serial": "SLES-51647",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Energy Airforce (Japan)",
+          "serial": "SLPM-65177, SLPM-66774, SLPM-74414",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Energy Airforce (Japan) (Taikenban)",
+          "serial": "SLPM-60183",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Energy Airforce (Korea)",
+          "serial": "SLKA-25002",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

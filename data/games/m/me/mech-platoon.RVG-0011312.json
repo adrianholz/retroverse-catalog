@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011312",
+  "title": "Mech Platoon",
+  "year": 2002,
+  "developer": "Kemco",
+  "releases": [
+    {
+      "id": "RVR-0011551",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Mech Platoon (Europe) (En,Fr,De,Es,It)",
+          "hash": "1de4ebf40c819e8cfb20b84f6dcdf718",
+          "serial": "AKGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mech Platoon (USA)",
+          "hash": "ab0999e2d7c13ada9cf374cd0aa47f97",
+          "serial": "AKGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

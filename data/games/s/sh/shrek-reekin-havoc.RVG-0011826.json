@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011826",
+  "title": "Shrek - Reekin' Havoc",
+  "year": 2003,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0012074",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Shrek - Reekin' Havoc (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "57709c330edf8fe50cc52ce5fbfeb2f6",
+          "serial": "AOIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shrek - Reekin' Havoc (USA) (En,Fr,De,Es,It,Nl)",
+          "hash": "05d2d50f8aac9d4d6e1889432e197167",
+          "serial": "AOIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

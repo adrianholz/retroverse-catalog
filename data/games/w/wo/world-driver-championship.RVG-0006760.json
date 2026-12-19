@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006760",
+  "title": "World Driver Championship",
+  "year": 1999,
+  "developer": "Boss Game Studios",
+  "releases": [
+    {
+      "id": "RVR-0006807",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "World Driver Championship (Europe) (En,Fr,De,Es,It)",
+          "hash": "431de8f6611a8131b536f0ede1f330d9",
+          "serial": "NWOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Driver Championship (USA)",
+          "hash": "7c567a5bb1ad4cbe414fb6bbff66e336",
+          "serial": "NWOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

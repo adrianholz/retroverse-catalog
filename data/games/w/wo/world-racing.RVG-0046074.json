@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0046074",
+  "title": "World Racing",
+  "releases": [
+    {
+      "id": "RVR-0046738",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "World Racing (Europe) (En,Fr,De,Es,It)",
+          "serial": "TM-005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Racing (USA)",
+          "serial": "TM-005",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

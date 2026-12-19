@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037681",
+  "title": "Nickelodeon SpongeBob SquarePants - Creature from the Krusty Krab",
+  "releases": [
+    {
+      "id": "RVR-0038345",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Nickelodeon SpongeBob SquarePants - Creature from the Krusty Krab (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "serial": "SLES-54400",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon SpongeBob SquarePants - Creature from the Krusty Krab (Korea)",
+          "serial": "SCKA-20098",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon SpongeBob SquarePants - Creature from the Krusty Krab (USA)",
+          "serial": "SLUS-21391, SLUS-21391GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

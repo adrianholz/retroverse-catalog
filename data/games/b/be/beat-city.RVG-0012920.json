@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0012920",
+  "title": "Beat City",
+  "releases": [
+    {
+      "id": "RVR-0013170",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Beat City (Europe) (En,De,Es,It)",
+          "serial": "BEYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beat City (USA)",
+          "serial": "BEYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

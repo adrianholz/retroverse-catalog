@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026929",
+  "title": "Worms",
+  "releases": [
+    {
+      "id": "RVR-0027593",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Worms (Europe)",
+          "serial": "T-16403H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms (Japan)",
+          "serial": "T-22405G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms (USA)",
+          "serial": "T-16403H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

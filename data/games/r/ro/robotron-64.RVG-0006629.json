@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006629",
+  "title": "Robotron 64",
+  "year": 1998,
+  "developer": "Player 1",
+  "releases": [
+    {
+      "id": "RVR-0006675",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Robotron 64 (Europe)",
+          "hash": "2abcd1ad41b3356fbc1018ecb121283e",
+          "serial": "NRXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robotron 64 (USA)",
+          "hash": "c4a9bbf989ddfaf5f389e4adc6195dbc",
+          "serial": "NRXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

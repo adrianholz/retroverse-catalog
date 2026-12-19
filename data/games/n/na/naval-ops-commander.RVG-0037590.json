@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037590",
+  "title": "Naval Ops - Commander",
+  "releases": [
+    {
+      "id": "RVR-0038254",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Naval Ops - Commander (Europe)",
+          "serial": "SLES-52471",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Naval Ops - Commander (USA)",
+          "serial": "SLUS-20871",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

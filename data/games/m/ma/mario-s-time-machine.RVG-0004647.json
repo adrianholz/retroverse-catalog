@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004647",
+  "title": "Mario's Time Machine",
+  "year": 1993,
+  "developer": "The Software Toolworks",
+  "releases": [
+    {
+      "id": "RVR-0004676",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Mario's Time Machine (Europe)",
+          "hash": "b3b68501b890b87074e8aa9e4e7adf72",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario's Time Machine (Germany)",
+          "hash": "a2b37dcbc9729700137f2381553a25a6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario's Time Machine (USA)",
+          "hash": "f20ee859055845bffd2b3d1b2e9a4ec6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

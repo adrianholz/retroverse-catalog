@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000753",
+  "title": "Ivan 'Ironman' Stewart's Super Off Road",
+  "year": 1990,
+  "developer": "Leland Corp",
+  "releases": [
+    {
+      "id": "RVR-0000753",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Ivan 'Ironman' Stewart's Super Off Road (Europe)",
+          "hash": "4b74559c33a6af1ed9fd5546ff16e934",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ivan 'Ironman' Stewart's Super Off Road (USA)",
+          "hash": "c92a4fba5a8d328146e99402ff176735",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

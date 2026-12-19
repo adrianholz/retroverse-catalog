@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024810",
+  "title": "QuickFighter Remix",
+  "releases": [
+    {
+      "id": "RVR-0025460",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "QuickFighter Remix (World) (Aftermarket) (Unl)",
+          "hash": "3dfc26364f0e11e01b1ec395d7eb5907",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "QuickFighter Remix (World) (v2.0) (Aftermarket) (Unl)",
+          "hash": "fb5718e4a2749666d9c34cb74ec3ac5e",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

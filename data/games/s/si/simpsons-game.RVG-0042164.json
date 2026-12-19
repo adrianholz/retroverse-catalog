@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0042164",
+  "title": "The Simpsons Game",
+  "releases": [
+    {
+      "id": "RVR-0042828",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Simpsons Game, The (Europe) (En,Fr,Es,It)",
+          "serial": "BLES-00142",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons Game, The (USA, Asia)",
+          "serial": "BLAS-50033, BLUS-30065",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

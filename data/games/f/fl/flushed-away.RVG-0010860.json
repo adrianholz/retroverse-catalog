@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010860",
+  "title": "Flushed Away",
+  "year": 2006,
+  "developer": "Altron",
+  "releases": [
+    {
+      "id": "RVR-0011093",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Flushed Away (Europe) (En,Fr,De,Es,It)",
+          "hash": "47464b466905280cf769a6945bbac3da",
+          "serial": "BLHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flushed Away (USA)",
+          "hash": "db607f2427469e017560fd23fdc7ea70",
+          "serial": "BLHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

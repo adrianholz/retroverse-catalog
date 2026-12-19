@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031692",
+  "title": "One Piece Mansion",
+  "releases": [
+    {
+      "id": "RVR-0032356",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "One Piece Mansion (Europe)",
+          "serial": "SLES-03723",
+          "source": "libretro-database"
+        },
+        {
+          "name": "One Piece Mansion (Japan)",
+          "serial": "SLPM-86837",
+          "source": "libretro-database"
+        },
+        {
+          "name": "One Piece Mansion (USA)",
+          "serial": "SLUS-01406",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

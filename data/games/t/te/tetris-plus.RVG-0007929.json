@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007929",
+  "title": "Tetris Plus",
+  "year": 1996,
+  "developer": "Jaleco",
+  "releases": [
+    {
+      "id": "RVR-0008108",
+      "system": "gb",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Tetris Plus (Japan) (SGB Enhanced)",
+          "hash": "d9cb4470f5320cac32fc2bc17e1e9d7b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris Plus (USA, Europe) (SGB Enhanced)",
+          "hash": "4511333eeecb3c9f20874d595424447c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

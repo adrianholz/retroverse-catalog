@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0045215",
+  "title": "Galleon",
+  "releases": [
+    {
+      "id": "RVR-0045879",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Galleon (Europe) (En,Fr,De)",
+          "serial": "SC-011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Galleon (USA)",
+          "serial": "AT-004",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

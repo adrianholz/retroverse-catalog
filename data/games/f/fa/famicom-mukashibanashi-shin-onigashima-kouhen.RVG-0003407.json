@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003407",
+  "title": "Famicom Mukashibanashi - Shin Onigashima - Kouhen",
+  "year": 1987,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0003411",
+      "system": "fds",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Famicom Mukashibanashi - Shin Onigashima - Kouhen (Japan)",
+          "hash": "4ed16d918142773011f377f26f7025df",
+          "serial": "ON2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Famicom Mukashibanashi - Shin Onigashima - Kouhen (Japan) (Virtual Console)",
+          "hash": "21d1db2db96a6ea45435dc9c81d69d0c",
+          "serial": "ON2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

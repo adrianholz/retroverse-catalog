@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0000402",
+  "title": "Dragon Buster",
+  "year": 1987,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0000402",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Dragon Buster (Japan) (En)",
+          "hash": "f389b9365bf239366ea117e46ab1acab",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Buster (Japan) (Virtual Console)",
+          "hash": "68200e47eb647d4e36754163250382d4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Buster (World) (Namcot Collection, Namco Museum Archives Vol 1)",
+          "hash": "e10800d13400b36a577f50a248a872ed",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

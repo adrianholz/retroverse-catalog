@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021299",
+  "title": "Monopoly",
+  "releases": [
+    {
+      "id": "RVR-0021550",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Monopoly (Europe, Australia) (En,Fr,De,Es,Nl,Sv,Fi)",
+          "serial": "RVL-RWOP-AUS, RVL-RWOP-EUR, RVL-RWOP-NOE-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monopoly (Japan)",
+          "serial": "RVL-RWOJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monopoly (USA, Canada) (En,Fr,Es)",
+          "serial": "RVL-RWOE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

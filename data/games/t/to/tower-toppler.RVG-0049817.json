@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049817",
+  "title": "Tower Toppler",
+  "developer": "Hewson",
+  "releases": [
+    {
+      "id": "RVR-0050596",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Tower Toppler (Europe)",
+          "hash": "32a37244a9c6cc928dcdf02b45365aa8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tower Toppler (USA)",
+          "hash": "8d64763db3100aadc552db5e6868506a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

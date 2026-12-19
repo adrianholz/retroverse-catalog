@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0023255",
+  "title": "Pete Sampras Tennis",
+  "developer": "The Big Red Software Company",
+  "releases": [
+    {
+      "id": "RVR-0023609",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Pete Sampras Tennis (Europe)",
+          "hash": "8a033a243a35fef96e6ea99584fe1755",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pete Sampras Tennis (USA)",
+          "hash": "3bdd231599049c1f0c4b5e1344e8f5ca",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

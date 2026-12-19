@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008047",
+  "title": "Yogi Bear's Gold Rush",
+  "year": 1994,
+  "developer": "Entertainment Int",
+  "releases": [
+    {
+      "id": "RVR-0008235",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Yogi Bear's Gold Rush (Europe)",
+          "hash": "84fc4878829fdff7d1c6d92c67ae35ea",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yogi Bear's Gold Rush (USA)",
+          "hash": "1337510dc9de85723ff1778524c5007f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

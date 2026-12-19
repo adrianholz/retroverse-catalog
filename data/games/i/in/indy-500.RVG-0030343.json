@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0030343",
+  "title": "Indy 500",
+  "releases": [
+    {
+      "id": "RVR-0031007",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Indy 500 (Europe)",
+          "serial": "SLES-00135",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Indy 500 (Japan)",
+          "serial": "SLPS-00860",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0005472",
+  "title": "Super Puyo Puyo",
+  "year": 1993,
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0005511",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Super Puyo Puyo (Japan)",
+          "hash": "eff3d011ee28a5a58ccdb3487bf10a78",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Puyo Puyo (Japan) (11-24)",
+          "hash": "9ee71160ca3961bdaf4e3485a273315f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Puyo Puyo (Japan) (11-3)",
+          "hash": "5de25996b7690cab8531e5c10f3fd6d9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Puyo Puyo (Japan) (Rev 1)",
+          "hash": "997531b50a83c782eb2c612d3c536a46",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Puyo Puyo (Japan) (Rev 2)",
+          "hash": "db8f24c5d9f49317914c8216e0a818d7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

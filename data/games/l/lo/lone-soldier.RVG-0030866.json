@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030866",
+  "title": "Lone Soldier",
+  "releases": [
+    {
+      "id": "RVR-0031530",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Lone Soldier (Europe)",
+          "serial": "SLES-00131",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lone Soldier (Germany)",
+          "serial": "SLES-00142",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lone Soldier (Japan)",
+          "serial": "SLPS-00322",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

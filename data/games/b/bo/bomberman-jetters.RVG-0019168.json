@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019168",
+  "title": "Bomberman Jetters",
+  "releases": [
+    {
+      "id": "RVR-0019419",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Bomberman Jetters (Japan)",
+          "serial": "DL-DOL-GJBJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman Jetters (USA)",
+          "serial": "DL-DOL-GJBE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

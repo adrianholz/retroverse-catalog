@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024680",
+  "title": "The Klirk",
+  "releases": [
+    {
+      "id": "RVR-0025330",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Klirk, The (World) (NTSC) (Aftermarket) (Unl)",
+          "hash": "a91cb47f7742cb98757673b43d2dbcdd",
+          "serial": "54320669-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Klirk, The (World) (PAL) (Aftermarket) (Unl)",
+          "hash": "b1b3999875af434b99db7585de306ec9",
+          "serial": "54320669-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

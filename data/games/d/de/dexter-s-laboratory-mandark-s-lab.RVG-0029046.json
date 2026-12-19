@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029046",
+  "title": "Dexter's Laboratory - Mandark's Lab",
+  "releases": [
+    {
+      "id": "RVR-0029710",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Dexter's Laboratory - Mandark's Lab (Europe)",
+          "serial": "SLES-03627",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dexter's Laboratory - Mandark's Lab (Europe) (Fr,De)",
+          "serial": "SLES-03829",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dexter's Laboratory - Mandark's Lab (USA)",
+          "serial": "SLUS-01421",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

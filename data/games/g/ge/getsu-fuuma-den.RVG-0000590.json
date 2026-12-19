@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0000590",
+  "title": "Getsu Fuuma Den",
+  "year": 1987,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0000590",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Getsu Fuuma Den (Japan)",
+          "hash": "1dd21b592b6a3221b276828a75b6f321",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Getsu Fuuma Den (Japan) (Steam)",
+          "hash": "5f8bc3497c2528c7756a6fbfe5ebdf4b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Getsu Fuuma Den (Japan) (Virtual Console)",
+          "hash": "7d98b07a794e85afb323ee47a72457cb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0043864",
+  "title": "NBA Street Showdown",
+  "year": 2005,
+  "releases": [
+    {
+      "id": "RVR-0044528",
+      "system": "psp",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "NBA Street Showdown (Asia)",
+          "serial": "ULAS-42003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Street Showdown (Europe) (En,Fr,De)",
+          "serial": "ULES-00037",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Street Showdown (Japan)",
+          "serial": "ULJM-05046",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Street Showdown (USA)",
+          "serial": "ULUS-10010",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

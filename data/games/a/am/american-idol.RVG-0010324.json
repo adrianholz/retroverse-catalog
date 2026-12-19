@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0010324",
+  "title": "American Idol",
+  "year": 2003,
+  "developer": "Hothouse Creations",
+  "releases": [
+    {
+      "id": "RVR-0010547",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "American Idol (USA)",
+          "hash": "e140b67a8a610be8de419e4146940359",
+          "serial": "BIDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

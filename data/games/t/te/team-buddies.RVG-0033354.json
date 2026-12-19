@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033354",
+  "title": "Team Buddies",
+  "releases": [
+    {
+      "id": "RVR-0034018",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Team Buddies (Europe) (En,Es,It)",
+          "serial": "SCES-02986",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Team Buddies (Europe) (En,Fr,De)",
+          "serial": "SCES-01923",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Team Buddies (USA)",
+          "serial": "SLUS-00869",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "RVG-0049474",
+  "title": "River Raid",
+  "year": 1982,
+  "developer": "Activision",
+  "releases": [
+    {
+      "id": "RVR-0050180",
+      "system": "atari2600",
+      "year": 1982,
+      "versions": [
+        {
+          "name": "River Raid (Europe)",
+          "hash": "6ce2110ac5dd89ab398d9452891752ab",
+          "source": "libretro-database"
+        },
+        {
+          "name": "River Raid (USA)",
+          "hash": "393948436d1f4cc3192410bb918f9724",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053238",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "River Raid (USA)",
+          "hash": "aebf917b911086bcf0b818d7b888d87d",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053404",
+      "system": "intellivision",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "River Raid (USA, Europe)",
+          "hash": "13b129ad0fcdb79911ccbdf6b741201f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

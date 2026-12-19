@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037027",
+  "title": "MX Unleashed",
+  "releases": [
+    {
+      "id": "RVR-0037691",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "MX Unleashed (Europe)",
+          "serial": "SLES-52043",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MX Unleashed (USA)",
+          "serial": "SLUS-20767, SLUS-20767GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

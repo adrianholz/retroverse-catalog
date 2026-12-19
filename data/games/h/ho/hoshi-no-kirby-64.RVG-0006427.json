@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0006427",
+  "title": "Hoshi no Kirby 64",
+  "year": 2000,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0006473",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Hoshi no Kirby 64 (Japan)",
+          "hash": "b1a67aebc2be89a800e5eb60c0dfa968",
+          "serial": "NK4J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hoshi no Kirby 64 (Japan) (Rev 1)",
+          "hash": "ffdb4456f799722bcfe430632c3986ae",
+          "serial": "NK4J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hoshi no Kirby 64 (Japan) (Rev 2)",
+          "hash": "3ec0471e2cbee17471ddbf80c56606d5",
+          "serial": "NK4J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hoshi no Kirby 64 (Japan) (Rev 3)",
+          "hash": "35e039f8e79843917d02be06d00c457b",
+          "serial": "NK4J",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

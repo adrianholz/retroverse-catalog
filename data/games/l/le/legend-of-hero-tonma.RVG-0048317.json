@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048317",
+  "title": "Legend of Hero Tonma",
+  "year": 1991,
+  "developer": "Irem",
+  "releases": [
+    {
+      "id": "RVR-0048994",
+      "system": "pcengine",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Legend of Hero Tonma (Japan)",
+          "hash": "d4969ea433986e5dbea3b4892482f5ef",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Hero Tonma (USA)",
+          "hash": "cfaa094419809446cabfe739995e22ee",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

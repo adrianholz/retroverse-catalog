@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041977",
+  "title": "Resistance 3",
+  "releases": [
+    {
+      "id": "RVR-0042641",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Resistance 3 (Asia) (En,Ko)",
+          "serial": "BCAS-25012",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resistance 3 (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-01118",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resistance 3 (Japan) (En,Ja)",
+          "serial": "BCJS-37006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resistance 3 (UK)",
+          "serial": "BCES-01353",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resistance 3 (USA) (En,Fr,Es)",
+          "serial": "BCUS-98176",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0021930",
+  "title": "Super Mario Galaxy 2",
+  "releases": [
+    {
+      "id": "RVR-0022181",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Super Mario Galaxy 2 (Asia)",
+          "serial": "RVL-SB4W-CHT-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Galaxy 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-SB4P-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Galaxy 2 (Japan)",
+          "serial": "RVL-SB4J-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Galaxy 2 (USA) (En,Fr,Es)",
+          "serial": "RVL-SB4E-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

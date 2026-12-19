@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0023835",
+  "title": "J. League Pro Striker",
+  "year": 1993,
+  "releases": [
+    {
+      "id": "RVR-0024336",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "J. League Pro Striker (Japan)",
+          "hash": "dea9dd7a01d774ccdfe68c835fe55a8a",
+          "serial": "00005518-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "J. League Pro Striker (Japan) (Rev A)",
+          "hash": "f5f52249a5dc851864254935e185ea72",
+          "serial": "00005518-03",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

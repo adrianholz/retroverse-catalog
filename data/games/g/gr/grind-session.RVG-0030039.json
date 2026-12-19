@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030039",
+  "title": "Grind Session",
+  "releases": [
+    {
+      "id": "RVR-0030703",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Grind Session (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt)",
+          "serial": "SCES-02885",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grind Session (Scandinavia) (Sv,No,Da,Fi)",
+          "serial": "SCES-03114",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grind Session (USA)",
+          "serial": "SCUS-94568",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

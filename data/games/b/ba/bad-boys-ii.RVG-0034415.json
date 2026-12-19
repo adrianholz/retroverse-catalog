@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034415",
+  "title": "Bad Boys II",
+  "releases": [
+    {
+      "id": "RVR-0035079",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Bad Boys II (Europe)",
+          "serial": "SLES-51772",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bad Boys II (Europe) (Fr,Es,It)",
+          "serial": "SLES-52362",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bad Boys II (Germany)",
+          "serial": "SLES-52363",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

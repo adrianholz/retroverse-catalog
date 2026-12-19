@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010259",
+  "title": "2 Games in One! - Paperboy + Rampage",
+  "year": 2005,
+  "developer": "7th Sense",
+  "releases": [
+    {
+      "id": "RVR-0010481",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "2 Games in One! - Paperboy + Rampage (Europe) (En,Fr,De,Es,It)",
+          "hash": "27138132d4c085bbbc442618579558bc",
+          "serial": "B6BP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "2 Games in One! - Paperboy + Rampage (USA)",
+          "hash": "122ec4309cb7aa7a13f880de1ec3e703",
+          "serial": "B6BE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

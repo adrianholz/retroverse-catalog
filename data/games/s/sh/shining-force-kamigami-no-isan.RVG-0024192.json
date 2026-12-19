@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024192",
+  "title": "Shining Force - Kamigami no Isan",
+  "year": 1992,
+  "developer": "Climax Entertainment / Sonic! Software Planning",
+  "releases": [
+    {
+      "id": "RVR-0024781",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Shining Force - Kamigami no Isan (Japan)",
+          "hash": "72ab457fd395da1879ed4f6d29b09af1",
+          "serial": "G-5512-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shining Force - Kamigami no Isan (Japan) (Mega Drive Mini, Genesis Mini)",
+          "hash": "1c8b419c9b1b7fa60780ff1873a8a2e2",
+          "serial": "G-5512-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

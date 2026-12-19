@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0035541",
+  "title": "EyeToy - Play",
+  "releases": [
+    {
+      "id": "RVR-0036205",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "EyeToy - Play (China)",
+          "serial": "SCCS-40017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EyeToy - Play (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "SCES-51513",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EyeToy - Play (Japan)",
+          "serial": "SCPS-15070",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EyeToy - Play (Japan) (Doukonban)",
+          "serial": "SCPS-15061",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EyeToy - Play (Japan) (Tentou Taikenban)",
+          "serial": "PCPX-96638",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EyeToy - Play (Korea) (v1.02)",
+          "serial": "SCKA-20017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EyeToy - Play (Korea) (v2.01)",
+          "serial": "SCKA-20017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EyeToy - Play (USA)",
+          "serial": "SCUS-97319",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

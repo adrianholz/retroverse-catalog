@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006570",
+  "title": "Nushi Zuri 64",
+  "year": 1998,
+  "developer": "Pack In Video",
+  "releases": [
+    {
+      "id": "RVR-0006616",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Nushi Zuri 64 (Japan)",
+          "hash": "50c10082d0c077fdb5658ef5a6e3f54f",
+          "serial": "NUTJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nushi Zuri 64 (Japan) (Rev 1)",
+          "hash": "d2af6993e4d657d00520c2cce741480e",
+          "serial": "NUTJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

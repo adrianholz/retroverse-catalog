@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040500",
+  "title": "Alpha Protocol",
+  "releases": [
+    {
+      "id": "RVR-0041164",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Alpha Protocol (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00704",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alpha Protocol (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30341",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

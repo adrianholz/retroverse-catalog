@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004356",
+  "title": "Incantation",
+  "year": 1996,
+  "developer": "Titus France",
+  "releases": [
+    {
+      "id": "RVR-0004384",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Incantation (Europe)",
+          "hash": "7a4845697efd4491fa8f8476af9dc3c2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Incantation (USA)",
+          "hash": "849d26ac8cbbd1cd9ec80ebfec44dd19",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Incantation (World) (Evercade)",
+          "hash": "735266767e3b7df831c46b083436fe0a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

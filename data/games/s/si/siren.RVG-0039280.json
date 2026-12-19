@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0039280",
+  "title": "Siren",
+  "releases": [
+    {
+      "id": "RVR-0039944",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Siren (Asia)",
+          "serial": "SCAJ-30003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Siren (Japan)",
+          "serial": "SCPS-15053, SCPS-19305, SCPS-19312",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Siren (Japan) (Tentou Taiken & Houei-you ROM)",
+          "serial": "PCPX-96636",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Siren (Korea)",
+          "serial": "SCKA-20019",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Siren (USA)",
+          "serial": "SCUS-97355",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

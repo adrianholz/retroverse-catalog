@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0022952",
+  "title": "Platform Explorer",
+  "releases": [
+    {
+      "id": "RVR-0023227",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Platform Explorer (World) (Aftermarket) (Unl)",
+          "hash": "e908511554e2be6fe74ecc99f668e469",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Platform Explorer (World) (v2.0) (Aftermarket) (Unl)",
+          "hash": "966b05be5da4d3c325c9584a44932b8a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Platform Explorer (World) (v3.0) (Aftermarket) (Unl)",
+          "hash": "cbf70d1412b9e95c3b8eae02f8905bb4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

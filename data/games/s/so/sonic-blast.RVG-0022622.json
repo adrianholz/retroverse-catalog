@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0022622",
+  "title": "Sonic Blast",
+  "year": 1997,
+  "developer": "Aspect",
+  "releases": [
+    {
+      "id": "RVR-0022890",
+      "system": "mastersystem",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Sonic Blast (Brazil) (En)",
+          "hash": "ce7f314a657e0f0fe506fb7aea016f31",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023681",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Sonic Blast (World)",
+          "hash": "56e1561d981a9a7c240cdd8d5580ccf0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

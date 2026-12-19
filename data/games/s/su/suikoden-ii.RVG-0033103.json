@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0033103",
+  "title": "Suikoden II",
+  "releases": [
+    {
+      "id": "RVR-0033767",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Suikoden II (Europe)",
+          "serial": "SLES-02442",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Suikoden II (France)",
+          "serial": "SLES-02443",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Suikoden II (Germany)",
+          "serial": "SLES-02444",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Suikoden II (Italy)",
+          "serial": "SLES-02446",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Suikoden II (Spain)",
+          "serial": "SLES-02445",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Suikoden II (USA)",
+          "serial": "SLUS-00958",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

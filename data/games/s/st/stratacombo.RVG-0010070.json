@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0010070",
+  "title": "Stratacombo",
+  "releases": [
+    {
+      "id": "RVR-0010292",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Stratacombo (World) (v1.0) (Proto) (GB Compatible) (Aftermarket) (Unl)",
+          "hash": "2e6c427203c660a60849efecc1eaca8c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stratacombo (World) (v1.2) (Proto) (GB Compatible) (Aftermarket) (Unl)",
+          "hash": "ff3531643a965dd351b54f32c280c9c0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0039229",
+  "title": "SingStar Motown",
+  "releases": [
+    {
+      "id": "RVR-0039893",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "SingStar Motown (Europe)",
+          "serial": "SCES-55549",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar Motown (France)",
+          "serial": "SCES-55550",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar Motown (Germany)",
+          "serial": "SCES-55552",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar Motown (Italy)",
+          "serial": "SCES-55551",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar Motown (Netherlands)",
+          "serial": "SCES-55553",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

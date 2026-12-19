@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0004692",
+  "title": "Mickey's Ultimate Challenge",
+  "year": 1994,
+  "developer": "Master Designer Software",
+  "releases": [
+    {
+      "id": "RVR-0004721",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Mickey's Ultimate Challenge (USA)",
+          "hash": "37aa5231c5576678b244fe913254f518",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0022800",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Mickey's Ultimate Challenge (Brazil) (En)",
+          "hash": "7ffa8a70ce7bfc8aabfe10e206df2c29",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

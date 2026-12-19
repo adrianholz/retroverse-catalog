@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008492",
+  "title": "Bugs Bunny - Crazy Castle 3",
+  "year": 1999,
+  "developer": "Kemco",
+  "releases": [
+    {
+      "id": "RVR-0008687",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Bugs Bunny - Crazy Castle 3 (Japan) (GB Compatible)",
+          "hash": "8d4e41eb71dda41ef945512eb3b53fb3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bugs Bunny - Crazy Castle 3 (USA, Europe) (GB Compatible)",
+          "hash": "2ebf6f830013d8702eebf93955db52d5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

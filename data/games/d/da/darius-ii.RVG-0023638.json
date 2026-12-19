@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023638",
+  "title": "Darius II",
+  "year": 1990,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0024100",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Darius II (Japan)",
+          "hash": "4ab80160ba6811a48e0482c402941062",
+          "serial": "T-11083-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Darius II (World) (Ja) (Darius Cozmic Collection)",
+          "hash": "41857d72e4ff8a685ff3a50a5d06f2a5",
+          "serial": "T-11083-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

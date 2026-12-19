@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0001250",
+  "title": "Rampart",
+  "year": 1991,
+  "developer": "Jaleco",
+  "releases": [
+    {
+      "id": "RVR-0001250",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Rampart (Europe) (Jaleco)",
+          "hash": "f04876b5ff547515a43ded590ad10d07",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rampart (Japan) (Konami)",
+          "hash": "ecbe58e2ce9b56192fbddcc694a050df",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rampart (Japan) (Sample) (Konami)",
+          "hash": "9592655e447f7c4c8d5025415f9d8698",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rampart (USA) (Jaleco)",
+          "hash": "23a74004fa5058c337cc0c9c722d0e67",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

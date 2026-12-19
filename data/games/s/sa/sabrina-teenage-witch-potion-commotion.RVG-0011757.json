@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0011757",
+  "title": "Sabrina the Teenage Witch - Potion Commotion",
+  "year": 2002,
+  "releases": [
+    {
+      "id": "RVR-0012001",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Sabrina the Teenage Witch - Potion Commotion (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "10ebb8e13d6639e9425d172888389fa0",
+          "serial": "A3BP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sabrina the Teenage Witch - Potion Commotion (USA) (En,Fr,Es)",
+          "hash": "30af5ef768089d20ff9bc0d13effdaff",
+          "serial": "A3BE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

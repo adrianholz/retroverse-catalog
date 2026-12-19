@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042362",
+  "title": "Tiger Woods PGA Tour 13",
+  "releases": [
+    {
+      "id": "RVR-0043026",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 13 (Europe) (Masters Collector's Edition)",
+          "serial": "BLES-01490",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 13 (Europe, Australia)",
+          "serial": "BLES-01445",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 13 (USA)",
+          "serial": "BLUS-30854",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 13 (USA) (Masters Collector's Edition)",
+          "serial": "BLUS-30891",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

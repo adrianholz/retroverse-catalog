@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021321",
+  "title": "Monster Trux Offroad",
+  "releases": [
+    {
+      "id": "RVR-0021572",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Monster Trux Offroad (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RTQX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Trux Offroad (UK)",
+          "serial": "RVL-RTQP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Trux Offroad (USA)",
+          "serial": "RVL-RTQE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

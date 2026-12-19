@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013157",
+  "title": "Catz",
+  "releases": [
+    {
+      "id": "RVR-0013407",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Catz (Europe) (En,Fr,De,Es,It)",
+          "serial": "AC7P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Catz (Japan)",
+          "serial": "AC7J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Catz (USA)",
+          "serial": "AC7E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

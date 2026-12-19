@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024433",
+  "title": "World Series Baseball",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0025075",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "World Series Baseball (USA)",
+          "hash": "74c8f38a84ee82c9cd3edcdb710e82cd",
+          "serial": "MK-1222-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Series Baseball (USA) (Sega Channel)",
+          "hash": "ef01b2d44bfa373e6ef5b79e0442a0d9",
+          "serial": "MK-1222-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

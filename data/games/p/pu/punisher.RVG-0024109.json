@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024109",
+  "title": "The Punisher",
+  "year": 1994,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0024680",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Punisher, The (Europe)",
+          "hash": "e4361688368d9da9550b7e2443377232",
+          "serial": "T-12026-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Punisher, The (USA)",
+          "hash": "0711541847d139a7dae88958b68f92ee",
+          "serial": "T-12026-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

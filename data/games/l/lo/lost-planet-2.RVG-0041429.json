@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041429",
+  "title": "Lost Planet 2",
+  "releases": [
+    {
+      "id": "RVR-0042093",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Lost Planet 2 (Europe, Asia) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "BLAS-50173, BLES-00710, BLJM-55023, BLJM-60177",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lost Planet 2 (USA) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "BLUS-30434",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

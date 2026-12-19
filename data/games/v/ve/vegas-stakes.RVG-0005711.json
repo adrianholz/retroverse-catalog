@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005711",
+  "title": "Vegas Stakes",
+  "year": 1993,
+  "developer": "Imagineering",
+  "releases": [
+    {
+      "id": "RVR-0005754",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Vegas Stakes (Europe)",
+          "hash": "10561d1820eb4b294087d130d0783366",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vegas Stakes (USA)",
+          "hash": "6200c8cc3f28cf80a5181586ef92a7e1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023554",
+  "title": "Bubba 'N' Stix",
+  "year": 1993,
+  "developer": "Core Design",
+  "releases": [
+    {
+      "id": "RVR-0023998",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Bubba 'N' Stix (Europe)",
+          "hash": "444142cbf4012abe02d0d9420a2698e1",
+          "serial": "T-115026-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubba 'N' Stix (USA)",
+          "hash": "7f6f2774da5fb57435c31708a52d8738",
+          "serial": "T-115026-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

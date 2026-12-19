@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0043416",
+  "title": "Invizimals",
+  "year": 2010,
+  "releases": [
+    {
+      "id": "RVR-0044080",
+      "system": "psp",
+      "year": 2010,
+      "versions": [
+        {
+          "name": "Invizimals (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "UCES-01241",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Invizimals (USA) (En,Fr,Es,Pt)",
+          "serial": "UCUS-98746",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

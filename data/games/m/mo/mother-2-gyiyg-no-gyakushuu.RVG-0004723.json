@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004723",
+  "title": "Mother 2 - Gyiyg no Gyakushuu",
+  "year": 1994,
+  "developer": "Ape / HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0004753",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Mother 2 - Gyiyg no Gyakushuu (Japan)",
+          "hash": "a086f6648288c2858329b1c9c6e49d82",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mother 2 - Gyiyg no Gyakushuu (Japan) (Virtual Console)",
+          "hash": "1858a50761b499f4ec4b1ba87f9df2cf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

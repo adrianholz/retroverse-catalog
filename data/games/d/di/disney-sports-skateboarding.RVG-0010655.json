@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010655",
+  "title": "Disney Sports - Skateboarding",
+  "year": 2002,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0010884",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Disney Sports - Skateboarding (Europe) (En,Fr,De,Es,It)",
+          "hash": "dee39c7bcc84c236108ad7f36cf6dcc0",
+          "serial": "A4DP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Sports - Skateboarding (Japan)",
+          "hash": "1739ff2b55b034c58aa1618a2e49d4e8",
+          "serial": "A4DJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Sports - Skateboarding (USA)",
+          "hash": "2694632a5422d0c1553e298458798797",
+          "serial": "A4DE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

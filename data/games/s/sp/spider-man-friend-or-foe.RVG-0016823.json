@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016823",
+  "title": "Spider-Man - Friend or Foe",
+  "releases": [
+    {
+      "id": "RVR-0017073",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Spider-Man - Friend or Foe (Europe)",
+          "serial": "YSFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - Friend or Foe (USA)",
+          "serial": "YSFE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - Friend or Foe (USA) (Video)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

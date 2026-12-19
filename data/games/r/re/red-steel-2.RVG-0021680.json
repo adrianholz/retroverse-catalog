@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0021680",
+  "title": "Red Steel 2",
+  "releases": [
+    {
+      "id": "RVR-0021931",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Red Steel 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RD2X-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Steel 2 (Japan)",
+          "serial": "RVL-RD2J-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Steel 2 (Korea)",
+          "serial": "RVL-RD2K-KOR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Steel 2 (UK)",
+          "serial": "RVL-RD2P-UKV-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Steel 2 (USA) (En,Fr,Es)",
+          "serial": "RVL-RD2E-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

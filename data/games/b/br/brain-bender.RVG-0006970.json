@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0006970",
+  "title": "Brain Bender",
+  "developer": "Electro Brain",
+  "releases": [
+    {
+      "id": "RVR-0007035",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Brain Bender (Europe)",
+          "hash": "77c1e3543a7f4a75a50efbb91c2718c2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brain Bender (USA)",
+          "hash": "63bbfce4fb22f4b77e68cc67f02c4b05",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brain Bender (World) (Evercade)",
+          "hash": "0bba448287e67170bed475e5a31fa9c0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

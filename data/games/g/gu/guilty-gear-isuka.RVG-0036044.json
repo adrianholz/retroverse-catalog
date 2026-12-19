@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0036044",
+  "title": "Guilty Gear Isuka",
+  "releases": [
+    {
+      "id": "RVR-0036708",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Guilty Gear Isuka (Europe)",
+          "serial": "SLES-53284",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear Isuka (Japan)",
+          "serial": "SLPM-65644",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear Isuka (USA)",
+          "serial": "SLUS-20908",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear Isuka (USA) (Trade Demo)",
+          "serial": "SLUS-28046",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

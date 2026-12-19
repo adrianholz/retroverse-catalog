@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0024197",
+  "title": "Shinobi III - Return of the Ninja Master",
+  "year": 1993,
+  "developer": "Megasoft",
+  "releases": [
+    {
+      "id": "RVR-0024786",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Shinobi III - Return of the Ninja Master (Europe)",
+          "hash": "5a8f7c6437d239690b4a15287d841c26",
+          "serial": "MK-1136-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shinobi III - Return of the Ninja Master (USA)",
+          "hash": "691eeff9c5741724a8751ec0fa9cfbf0",
+          "serial": "MK-1136",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shinobi III - Return of the Ninja Master (USA) (Mega Drive Mini, Genesis Mini, Nintendo Classics)",
+          "hash": "96ce4719e6525b5411e449ddb38630ff",
+          "serial": "MK-1136",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

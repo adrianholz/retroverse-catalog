@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014525",
+  "title": "Jewel Master - Cradle of Persia",
+  "releases": [
+    {
+      "id": "RVR-0014775",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Jewel Master - Cradle of Persia (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "TCRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jewel Master - Cradle of Persia (Europe) (En,Fr,Es,It)",
+          "serial": "TCRX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jewel Master - Cradle of Persia (USA) (En,Fr,Es)",
+          "serial": "TCRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

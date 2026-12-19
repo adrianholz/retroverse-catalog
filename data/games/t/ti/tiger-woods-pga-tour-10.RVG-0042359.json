@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0042359",
+  "title": "Tiger Woods PGA Tour 10",
+  "releases": [
+    {
+      "id": "RVR-0043023",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 10 (Europe)",
+          "serial": "BLES-00530",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 10 (USA)",
+          "serial": "BLUS-30286",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

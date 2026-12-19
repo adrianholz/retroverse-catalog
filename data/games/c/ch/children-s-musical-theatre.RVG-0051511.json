@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0051511",
+  "title": "Children's Musical Theatre",
+  "releases": [
+    {
+      "id": "RVR-0052313",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Children's Musical Theatre (Europe)",
+          "serial": "310699008-2, 812-0009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Children's Musical Theatre (USA)",
+          "serial": "310690008-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

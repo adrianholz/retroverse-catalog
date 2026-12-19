@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023736",
+  "title": "Ferrari Grand Prix Challenge",
+  "year": 1992,
+  "developer": "Aisystem Tokyo",
+  "releases": [
+    {
+      "id": "RVR-0024219",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Ferrari Grand Prix Challenge (Europe)",
+          "hash": "f5cf4a91e074640f45c6396948085ccc",
+          "serial": "T-81016-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ferrari Grand Prix Challenge (USA)",
+          "hash": "60b0ef8eb30d5f455f2131f27cd18f46",
+          "serial": "T-81016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

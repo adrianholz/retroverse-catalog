@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032244",
+  "title": "Rageball",
+  "releases": [
+    {
+      "id": "RVR-0032908",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Rageball (Europe)",
+          "serial": "SLES-03511",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rageball (USA)",
+          "serial": "SLUS-01461",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0007818",
+  "title": "Solomon's Club",
+  "year": 1991,
+  "developer": "Graphic Research",
+  "releases": [
+    {
+      "id": "RVR-0007986",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Solomon's Club (Europe)",
+          "hash": "45ae101994d2dfb0cec87e8a97e2b5a8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Solomon's Club (Japan)",
+          "hash": "cc5fe746d5e216b4a1048453b2068a5d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Solomon's Club (USA)",
+          "hash": "8a5ccf172f31a0dbfa0600d40b388fdc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

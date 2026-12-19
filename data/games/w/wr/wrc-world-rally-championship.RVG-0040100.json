@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040100",
+  "title": "WRC - World Rally Championship",
+  "releases": [
+    {
+      "id": "RVR-0040764",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "WRC - World Rally Championship (Europe, Australia) (En,Fr,De,Es,It,Pt,Fi)",
+          "serial": "SCES-50139",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WRC - World Rally Championship (Japan) (En,Ja)",
+          "serial": "SLPM-74406, SLPS-25099",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WRC - World Rally Championship (USA)",
+          "serial": "SLUS-20419",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

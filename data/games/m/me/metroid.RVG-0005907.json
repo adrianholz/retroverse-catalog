@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0005907",
+  "title": "Metroid",
+  "releases": [
+    {
+      "id": "RVR-0005953",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Metroid (World) (REV-E) (NES Conversion) (Aftermarket) (Unl)",
+          "hash": "6111cc9fdbb903687328ed555a31181e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid (World) (REV-F) (NES Conversion) (Aftermarket) (Unl)",
+          "hash": "7fb92d6b2219951437a453bfef2742d6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid (World) (REV-G) (NES Conversion) (Aftermarket) (Unl)",
+          "hash": "abf0be7777b50c9f32d406ebaa9ed0ee",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0000052",
+  "title": "Airwolf",
+  "developer": "Beam Software",
+  "releases": [
+    {
+      "id": "RVR-0000052",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Airwolf (Europe) (Acclaim)",
+          "hash": "ee1394599010781a079009090d97fc5c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Airwolf (Japan) (Kyugo)",
+          "hash": "00e273757a917f9155ca6a3e3209f9ca",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Airwolf (USA) (Acclaim)",
+          "hash": "897d8c76da605d233212d01025b3327e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0024455",
+  "title": "Zero Tolerance",
+  "developer": "Accolade",
+  "releases": [
+    {
+      "id": "RVR-0025098",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Zero Tolerance (Germany) (En)",
+          "hash": "f457e76fe6ae2aaad888f3804c18ffd6",
+          "serial": "T-119146-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zero Tolerance (USA, Europe) (Rev A)",
+          "hash": "54427136beee5a270232445bbfd0341f",
+          "serial": "T-119146-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zero Tolerance (World) (Evercade, GOG)",
+          "hash": "2bcdd81203ccfa70f08e9d0d3bf8a528",
+          "serial": "T-119146-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zero Tolerance (World) (Switch)",
+          "hash": "9397d9b84bd888dcc022cc2411f2f81f",
+          "serial": "T-119146-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

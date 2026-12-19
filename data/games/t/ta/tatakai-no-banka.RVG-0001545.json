@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001545",
+  "title": "Tatakai no Banka",
+  "year": 1986,
+  "developer": "Romstar Incorporated",
+  "releases": [
+    {
+      "id": "RVR-0001545",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Tatakai no Banka (Japan)",
+          "hash": "e4b5ae6c40350d6a6e9ec9a22aaf1210",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tatakai no Banka (Japan) (Rev 1)",
+          "hash": "94c43ab7eba0ade5ba0ebadad055b136",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

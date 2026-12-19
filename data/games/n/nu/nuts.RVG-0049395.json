@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049395",
+  "title": "Nuts",
+  "developer": "TechnoVision",
+  "releases": [
+    {
+      "id": "RVR-0050099",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Nuts (Europe)",
+          "hash": "e3c35eac234537396a865d23bafb1c84",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nuts (USA)",
+          "hash": "de7a64108074098ba333cc0c70eef18a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

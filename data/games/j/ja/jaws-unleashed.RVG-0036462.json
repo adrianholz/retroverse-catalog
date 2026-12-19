@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036462",
+  "title": "Jaws Unleashed",
+  "releases": [
+    {
+      "id": "RVR-0037126",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Jaws Unleashed (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-54170",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jaws Unleashed (USA)",
+          "serial": "SLUS-21062GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

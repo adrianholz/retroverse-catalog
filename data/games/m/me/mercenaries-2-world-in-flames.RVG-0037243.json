@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0037243",
+  "title": "Mercenaries 2 - World in Flames",
+  "releases": [
+    {
+      "id": "RVR-0037907",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Mercenaries 2 - World in Flames (Europe, Australia)",
+          "serial": "SLES-54997",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mercenaries 2 - World in Flames (Germany)",
+          "serial": "SLES-55000",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mercenaries 2 - World in Flames (Japan)",
+          "serial": "SLPM-55110",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mercenaries 2 - World in Flames (Spain)",
+          "serial": "SLES-55001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mercenaries 2 - World in Flames (USA)",
+          "serial": "SLUS-21650",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016288",
+  "title": "Puzzle Quest - Challenge of the Warlords",
+  "releases": [
+    {
+      "id": "RVR-0016538",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Puzzle Quest - Challenge of the Warlords (Europe) (En,Fr,De,Es,It)",
+          "serial": "AQWX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puzzle Quest - Challenge of the Warlords (USA)",
+          "serial": "AQWE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puzzle Quest - Challenge of the Warlords (United Kingdom)",
+          "serial": "AQWP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

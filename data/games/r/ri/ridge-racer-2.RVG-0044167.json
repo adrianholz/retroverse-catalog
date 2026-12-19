@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0044167",
+  "title": "Ridge Racer 2",
+  "releases": [
+    {
+      "id": "RVR-0044831",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Ridge Racer 2 (Asia) (En,Fr,De,Es,It)",
+          "serial": "UCAS-40119, UCAS-40273, UCKS-45090",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ridge Racer 2 (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "UCES-00422",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

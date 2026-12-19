@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020074",
+  "title": "Yu-Gi-Oh! The Falsebound Kingdom",
+  "releases": [
+    {
+      "id": "RVR-0020325",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Yu-Gi-Oh! The Falsebound Kingdom (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GYFP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yu-Gi-Oh! The Falsebound Kingdom (USA)",
+          "serial": "DL-DOL-GYFE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0046826",
+  "title": "Farming Simulator",
+  "releases": [
+    {
+      "id": "RVR-0047490",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Farming Simulator (Europe) (En,Fr,De,Es,It,Nl,Pl)",
+          "serial": "FE-2012",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Farming Simulator (USA)",
+          "serial": "FE-2012",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

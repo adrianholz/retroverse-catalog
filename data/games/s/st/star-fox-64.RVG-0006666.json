@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0006666",
+  "title": "Star Fox 64",
+  "year": 1997,
+  "developer": "Nintendo EAD",
+  "releases": [
+    {
+      "id": "RVR-0006712",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Star Fox 64 (Japan)",
+          "hash": "446d5215c4d34eb8ab0f355f324b8d0e",
+          "serial": "NFXJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Fox 64 (Japan) (Rev 1) (Wii Virtual Console)",
+          "hash": "91fc4c63ca613530df22c8bb810cb2c3",
+          "serial": "NFXJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Fox 64 (USA)",
+          "hash": "caf9a78db13ee00002ff63a3c0c5eabb",
+          "serial": "NFXE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Fox 64 (USA) (LodgeNet)",
+          "hash": "4193b28348f4c294dfb07510e9ebd76b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Fox 64 (USA) (Rev 1)",
+          "hash": "741a94eee093c4c8684e66b89f8685e8",
+          "serial": "NFXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

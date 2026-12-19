@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012150",
+  "title": "Wario Land Advance - Youki no Otakara",
+  "year": 2001,
+  "developer": "Nintendo R&D1",
+  "releases": [
+    {
+      "id": "RVR-0012400",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Wario Land Advance - Youki no Otakara (Japan)",
+          "hash": "99c8ad779a16be513a9fdff502b6f5c2",
+          "serial": "AWAJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wario Land Advance - Youki no Otakara (Japan) (Virtual Console)",
+          "hash": "ffa917f29cb9b3c0b9d2594b7608beac",
+          "serial": "AWAJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

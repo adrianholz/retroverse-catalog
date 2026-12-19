@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0024508",
+  "title": "Batman Returns MD",
+  "releases": [
+    {
+      "id": "RVR-0025155",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Batman Returns MD (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "4abef35bff30678d1383e1fc1e3227ed",
+          "serial": "00000000-02",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman Returns MD (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "59884b65d5fc9be2c90cc49a89b3e7ca",
+          "serial": "00000000-02",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman Returns MD (World) (Demo 3) (Aftermarket) (Unl)",
+          "hash": "83910fbe56f65b4b63698d634d56a0a2",
+          "serial": "00000000-02",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

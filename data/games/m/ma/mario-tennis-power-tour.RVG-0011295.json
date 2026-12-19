@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011295",
+  "title": "Mario Tennis - Power Tour",
+  "year": 2005,
+  "developer": "Camelot Software Planning",
+  "releases": [
+    {
+      "id": "RVR-0011534",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Mario Tennis - Power Tour (USA) (En,Fr,De,Es,It) (Virtual Console)",
+          "hash": "d9adc18e11c3fea39b49a99abcdc41fc",
+          "serial": "BTME",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Tennis - Power Tour (USA, Australia) (En,Fr,De,Es,It)",
+          "hash": "928c0bd4cf82b3fd6f34b53d4fd02e69",
+          "serial": "BTME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

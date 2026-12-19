@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0000350",
+  "title": "Devil World",
+  "year": 1984,
+  "releases": [
+    {
+      "id": "RVR-0000350",
+      "system": "nes",
+      "year": 1984,
+      "versions": [
+        {
+          "name": "Devil World (Europe)",
+          "hash": "2f9c8345d73ec94d6dcd7220fb7b9e85",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Devil World (Japan)",
+          "hash": "7a6c790514130eec0fb368f74b07ad74",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Devil World (Japan) (Rev 1)",
+          "hash": "7bc1f99bf64ae561ec71f5564c1e321f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

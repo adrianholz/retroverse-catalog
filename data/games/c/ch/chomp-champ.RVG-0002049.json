@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0002049",
+  "title": "Chomp Champ",
+  "year": 2026,
+  "releases": [
+    {
+      "id": "RVR-0002049",
+      "system": "nes",
+      "year": 2026,
+      "versions": [
+        {
+          "name": "Chomp Champ (World) (2026-08-14) (Aftermarket) (Unl)",
+          "hash": "258950968437234433c734084b7dedc8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chomp Champ (World) (2026-08-17) (Aftermarket) (Unl)",
+          "hash": "3c20dde3c1d600e27e4bc2f1d2101560",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

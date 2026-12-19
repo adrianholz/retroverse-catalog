@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0043247",
+  "title": "God of War - Chains of Olympus",
+  "year": 2008,
+  "releases": [
+    {
+      "id": "RVR-0043911",
+      "system": "psp",
+      "year": 2008,
+      "versions": [
+        {
+          "name": "God of War - Chains of Olympus (Asia) (En,Zh)",
+          "serial": "UCAS-40198",
+          "source": "libretro-database"
+        },
+        {
+          "name": "God of War - Chains of Olympus (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "UCES-00842",
+          "source": "libretro-database"
+        },
+        {
+          "name": "God of War - Chains of Olympus (Korea) (En,Ko)",
+          "serial": "UCKS-45084, UCKS-45155",
+          "source": "libretro-database"
+        },
+        {
+          "name": "God of War - Chains of Olympus (USA)",
+          "serial": "UCUS-98653",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

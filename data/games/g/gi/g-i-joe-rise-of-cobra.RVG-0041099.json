@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041099",
+  "title": "G.I. Joe - The Rise of Cobra",
+  "releases": [
+    {
+      "id": "RVR-0041763",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "G.I. Joe - The Rise of Cobra (Asia)",
+          "serial": "BLAS-50133",
+          "source": "libretro-database"
+        },
+        {
+          "name": "G.I. Joe - The Rise of Cobra (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00590",
+          "source": "libretro-database"
+        },
+        {
+          "name": "G.I. Joe - The Rise of Cobra (USA) (En,Fr,Es)",
+          "serial": "BLUS-30326",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

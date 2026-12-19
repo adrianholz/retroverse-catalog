@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011866",
+  "title": "Sonic Pinball Party",
+  "year": 2003,
+  "developer": "Sonic Team / Jupiter",
+  "releases": [
+    {
+      "id": "RVR-0012114",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Sonic Pinball Party (Europe) (En,Ja,Fr,De,Es,It)",
+          "hash": "95ce5443198044f4546a42d9d67be0e2",
+          "serial": "A3VP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Pinball Party (Japan) (En,Ja,Fr,De,Es,It)",
+          "hash": "0c8060d8231b01fb2b6670a5e059122d",
+          "serial": "A86J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Pinball Party (USA) (En,Ja,Fr,De,Es,It)",
+          "hash": "de40b1738a7c670ca28ddf44bb908df6",
+          "serial": "A3VE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

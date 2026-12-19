@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039835",
+  "title": "Tiger Woods PGA Tour 2003",
+  "releases": [
+    {
+      "id": "RVR-0040499",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 2003 (Europe, Australia)",
+          "serial": "SLES-51282",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 2003 (USA)",
+          "serial": "SLUS-20572",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

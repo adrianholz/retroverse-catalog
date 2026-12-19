@@ -1,0 +1,20 @@
+{
+  "id": "RVG-0008937",
+  "title": "Mario Golf GB",
+  "year": 1999,
+  "developer": "Camelot Software",
+  "releases": [
+    {
+      "id": "RVR-0009151",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Mario Golf GB (Japan)",
+          "hash": "c43ce6e1c66e6fcfc259762a9244a63d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

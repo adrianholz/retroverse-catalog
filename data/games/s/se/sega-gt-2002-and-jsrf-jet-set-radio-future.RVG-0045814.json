@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045814",
+  "title": "Sega GT 2002 & JSRF - Jet Set Radio Future",
+  "releases": [
+    {
+      "id": "RVR-0046478",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Sega GT 2002 & JSRF - Jet Set Radio Future (Asia) (En,Ja)",
+          "serial": "MS-061",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega GT 2002 & JSRF - Jet Set Radio Future (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "MS-061",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega GT 2002 & JSRF - Jet Set Radio Future (USA) (En,Ja)",
+          "serial": "MS-061",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

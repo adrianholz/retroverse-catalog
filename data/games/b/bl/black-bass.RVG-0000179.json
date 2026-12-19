@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000179",
+  "title": "The Black Bass",
+  "year": 1988,
+  "developer": "Another",
+  "releases": [
+    {
+      "id": "RVR-0000179",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Black Bass, The (Japan)",
+          "hash": "d993d617a88019cdfcc7f0995a573db8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Black Bass, The (USA)",
+          "hash": "d02150fa6f56149cc42f30cada691dcf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

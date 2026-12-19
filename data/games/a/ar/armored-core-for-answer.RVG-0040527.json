@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040527",
+  "title": "Armored Core - For Answer",
+  "releases": [
+    {
+      "id": "RVR-0041191",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Armored Core - For Answer (Europe) (En,Fr,Es)",
+          "serial": "BLES-00370",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core - For Answer (Japan) (PlayStation 3 the Best)",
+          "serial": "BLJM-55005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core - For Answer (Japan, Asia)",
+          "serial": "BCAS-20034, BLJM-60066",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core - For Answer (USA) (En,Fr,Es)",
+          "serial": "BLUS-30187",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

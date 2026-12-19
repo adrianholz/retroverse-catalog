@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011762",
+  "title": "Samurai Deeper Kyo",
+  "year": 2002,
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0012006",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Samurai Deeper Kyo (Japan)",
+          "hash": "447bd53611ad8cf526895ccb46303f03",
+          "serial": "AOSJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Samurai Deeper Kyo (USA)",
+          "hash": "9d01c59abe3149ca2a9c0900571e6914",
+          "serial": "AOSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

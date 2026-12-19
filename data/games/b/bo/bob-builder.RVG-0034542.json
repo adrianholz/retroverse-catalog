@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0034542",
+  "title": "Bob the Builder",
+  "releases": [
+    {
+      "id": "RVR-0035206",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Bob the Builder (Europe)",
+          "serial": "SLES-54656",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bob the Builder (Europe) (En,De,Nl)",
+          "serial": "SLES-54825",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bob the Builder (Europe) (En,It,Nl)",
+          "serial": "SLES-54923",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bob the Builder (Europe) (En,Sv,No,Da,Fi)",
+          "serial": "SLES-54899",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bob the Builder (Italy) (En,It)",
+          "serial": "SLES-54900",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

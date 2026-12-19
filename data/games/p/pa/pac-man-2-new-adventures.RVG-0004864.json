@@ -1,0 +1,48 @@
+{
+  "id": "RVG-0004864",
+  "title": "Pac-Man 2 - The New Adventures",
+  "year": 1994,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0004895",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Pac-Man 2 - The New Adventures (Europe)",
+          "hash": "91f73099d4117dddc93a435a5149f8f0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man 2 - The New Adventures (France)",
+          "hash": "7a59016e163998cc7a487d49be235417",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man 2 - The New Adventures (Germany)",
+          "hash": "0e63f85594b7bb335f0676d624a5c01a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man 2 - The New Adventures (USA)",
+          "hash": "ed318ba5888f6e50851f166fee7023e2",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024612",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Pac-Man 2 - The New Adventures (USA)",
+          "hash": "b5ba9f464d3efced0354b9fe2f221125",
+          "serial": "T-14126-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

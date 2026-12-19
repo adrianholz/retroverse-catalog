@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0042820",
+  "title": "Buzz! Master Quiz",
+  "releases": [
+    {
+      "id": "RVR-0043484",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Buzz! Master Quiz (Europe)",
+          "serial": "UCES-01042",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! Master Quiz (Europe) (De,It)",
+          "serial": "UCES-01031",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! Master Quiz (Europe) (En,Pl)",
+          "serial": "UCES-01130",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! Master Quiz (Europe) (Es,Pt)",
+          "serial": "UCES-01032/POR, UCES-01032/SPA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! Master Quiz (Europe) (Fr,Nl)",
+          "serial": "UCES-01033",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! Master Quiz (Europe) (No,Da)",
+          "serial": "UCES-01034",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! Master Quiz (Europe) (Sv,Fi)",
+          "serial": "UCES-01041/9978053, UCES-01041/SWE/FIN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! Master Quiz (USA)",
+          "serial": "UCUS-98729",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0011221",
+  "title": "Lilo & Stitch",
+  "year": 2002,
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0011458",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Lilo & Stitch (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "3a1325d0afa9ec59246673fb01878a09",
+          "serial": "ALTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lilo & Stitch (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)",
+          "hash": "e7ead9536e55c3c6ff2448712cd77efb",
+          "serial": "ALTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lilo & Stitch (Japan)",
+          "hash": "7e7015a37c1a5aa3d1b626b2255d0b01",
+          "serial": "BLSJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lilo & Stitch (USA)",
+          "hash": "d2d38d0ca1c3594c71213e3b5f6bd6ec",
+          "serial": "ALTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

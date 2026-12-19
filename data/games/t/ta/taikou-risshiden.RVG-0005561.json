@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0005561",
+  "title": "Taikou Risshiden",
+  "year": 1993,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0005600",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Taikou Risshiden (Japan)",
+          "hash": "f7f884101b3afb0beb7905ef5b7bffbd",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024913",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Taikou Risshiden (Japan)",
+          "hash": "ef127d6c09f56274822771e83487be37",
+          "serial": "T-76123-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

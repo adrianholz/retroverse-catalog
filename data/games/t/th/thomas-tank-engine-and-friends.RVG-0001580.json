@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0001580",
+  "title": "Thomas the Tank Engine & Friends",
+  "year": 1993,
+  "developer": "Software Creations",
+  "releases": [
+    {
+      "id": "RVR-0001580",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Thomas the Tank Engine & Friends (USA) (Proto)",
+          "hash": "8095a12c1b6512e547e878d9e0ab3a95",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0005649",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Thomas the Tank Engine & Friends (Europe)",
+          "hash": "78e167b92c8f5bc10e62ecbeccc1c0b1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thomas the Tank Engine & Friends (USA)",
+          "hash": "923ec0c22b5083b6e3a32e54f822f4fb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010668",
+  "title": "Dokodemo Taikyoku - Yakuman Advance",
+  "year": 2001,
+  "developer": "NDcube",
+  "releases": [
+    {
+      "id": "RVR-0010897",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Dokodemo Taikyoku - Yakuman Advance (Japan)",
+          "hash": "76deaaafe8cd89891c8fb2d4e1b5deaf",
+          "serial": "AYAJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dokodemo Taikyoku - Yakuman Advance (Japan) (Rev 1)",
+          "hash": "790e80ab14b2bfba6e4b18954f5ac5d6",
+          "serial": "AYAJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

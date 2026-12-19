@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017822",
+  "title": "7th Dragon III Code - VFD",
+  "releases": [
+    {
+      "id": "RVR-0018073",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "7th Dragon III Code - VFD (Europe)",
+          "serial": "CTR-P-BD7P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "7th Dragon III Code - VFD (Japan)",
+          "serial": "CTR-P-BD7J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "7th Dragon III Code - VFD (USA)",
+          "serial": "CTR-P-BD7E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

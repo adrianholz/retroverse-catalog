@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020306",
+  "title": "Boogie",
+  "releases": [
+    {
+      "id": "RVR-0020557",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Boogie (Europe) (En,Fr,De,Es,It,Nl,Pt)",
+          "serial": "RVL-RBOP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Boogie (USA, Canada) (En,Fr,Es)",
+          "serial": "RVL-RBOE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

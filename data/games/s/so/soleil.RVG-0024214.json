@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0024214",
+  "title": "Soleil",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0024809",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Soleil (Europe)",
+          "hash": "49e6bf1adf3dd64dbd984250f340cfee",
+          "serial": "MK-01182-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soleil (France)",
+          "hash": "3e52fb2e8fc33f3a7d4942d3ff718465",
+          "serial": "MK-01182-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soleil (Germany)",
+          "hash": "c61bf2d959a4f6614554aa85945cb94c",
+          "serial": "MK-01182-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soleil (Spain)",
+          "hash": "6cbbb5d870ca386075a96bc727068ec2",
+          "serial": "MK-01182-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

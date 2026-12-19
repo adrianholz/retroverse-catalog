@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0024258",
+  "title": "Stone Protectors",
+  "developer": "Kemco",
+  "releases": [
+    {
+      "id": "RVR-0024860",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Stone Protectors (Japan) (Columbus Circle)",
+          "hash": "c2bafc0e74ff90848ef2ba62e23422e0",
+          "serial": "T-00000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stone Protectors (USA) (Proto)",
+          "hash": "82dd4abca945d4205e6774889d808380",
+          "serial": "T-00000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stone Protectors (World) (Steam)",
+          "hash": "ba64de2d13d7e7a94abda12c26acf6b8",
+          "serial": "T-00000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

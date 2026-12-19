@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003693",
+  "title": "Alien vs Predator",
+  "year": 1993,
+  "developer": "Jorudan",
+  "releases": [
+    {
+      "id": "RVR-0003707",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Alien vs Predator (Europe)",
+          "hash": "2ead975340211e3f6893fde8dd279689",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien vs Predator (USA)",
+          "hash": "1fc2ead45eadcac586d65e218b895912",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031054",
+  "title": "Maximum Force",
+  "releases": [
+    {
+      "id": "RVR-0031718",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Maximum Force (Europe) (En,Fr,Es,It)",
+          "serial": "SLES-01001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Maximum Force (USA)",
+          "serial": "SLUS-00503",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

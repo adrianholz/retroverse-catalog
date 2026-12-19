@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0049594",
+  "title": "Super Breakout",
+  "developer": "Turner / Nick / Shaw / Carol",
+  "releases": [
+    {
+      "id": "RVR-0050301",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Super Breakout (Europe)",
+          "hash": "ee4c186123d31a279ed7a84d3578df23",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Breakout (USA)",
+          "hash": "8885d0ce11c5b40c3a8a8d9ed28cefef",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Breakout (USA) (Alt)",
+          "hash": "0ad9a358e361256b94f3fb4f2fa5a3b1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

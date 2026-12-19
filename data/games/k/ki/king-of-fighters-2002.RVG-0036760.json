@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0036760",
+  "title": "The King of Fighters 2002",
+  "releases": [
+    {
+      "id": "RVR-0037424",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "King of Fighters 2002, The (Europe)",
+          "serial": "SLES-53381",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Fighters 2002, The (Japan) (SNK Best Collection)",
+          "serial": "SLPS-25573",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Fighters 2002, The (Japan, Asia)",
+          "serial": "SCAJ-20074, SLPS-25347",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Fighters 2002, The (Korea)",
+          "serial": "SLKA-25275",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

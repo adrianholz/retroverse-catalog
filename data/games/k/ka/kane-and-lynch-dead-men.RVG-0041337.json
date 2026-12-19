@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041337",
+  "title": "Kane & Lynch - Dead Men",
+  "releases": [
+    {
+      "id": "RVR-0042001",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Kane & Lynch - Dead Men (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00167",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kane & Lynch - Dead Men (Japan)",
+          "serial": "BLJS-10025, BLJS-10059",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kane & Lynch - Dead Men (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30102",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

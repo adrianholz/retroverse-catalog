@@ -1,0 +1,58 @@
+{
+  "id": "RVG-0007782",
+  "title": "Shanghai Pocket",
+  "year": 1998,
+  "developer": "Sunsoft",
+  "releases": [
+    {
+      "id": "RVR-0007946",
+      "system": "gb",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Shanghai Pocket (Japan) (SGB Enhanced)",
+          "hash": "c042681adbbe175b354d0abee3413219",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0009514",
+      "system": "gbc",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Shanghai Pocket (Europe) (Rev 1) (SGB Enhanced) (GB Compatible)",
+          "hash": "f7e13de010decf104efa3db865971f34",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shanghai Pocket (Europe) (SGB Enhanced) (GB Compatible)",
+          "hash": "08680aedc945591f81461c1bf459124e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shanghai Pocket (USA) (Rev 1) (Proto) (SGB Enhanced) (GB Compatible)",
+          "hash": "496820c003cbca91df5dcc266053e3c2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shanghai Pocket (USA) (SGB Enhanced) (GB Compatible)",
+          "hash": "f85593061b776695d8c0daf0d411eef8",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0051378",
+      "system": "wonderswan",
+      "versions": [
+        {
+          "name": "Shanghai Pocket (Japan)",
+          "hash": "37772a59d2fc13b07ba6260b3c4299da",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

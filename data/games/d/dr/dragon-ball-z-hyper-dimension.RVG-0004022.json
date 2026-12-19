@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0004022",
+  "title": "Dragon Ball Z - Hyper Dimension",
+  "year": 1996,
+  "releases": [
+    {
+      "id": "RVR-0004045",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Dragon Ball Z - Hyper Dimension (France)",
+          "hash": "ab22f03f34fd2ae041d48f8bc92e8880",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Z - Hyper Dimension (Japan)",
+          "hash": "ed18b3c3b148bcafdbe228e27e89bd2d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

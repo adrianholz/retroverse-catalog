@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034123",
+  "title": "007 - Quantum of Solace",
+  "releases": [
+    {
+      "id": "RVR-0034787",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "007 - Quantum of Solace (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-55345",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Quantum of Solace (Korea)",
+          "serial": "SLKA-25442",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Quantum of Solace (USA) (En,Fr)",
+          "serial": "SLUS-21813",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

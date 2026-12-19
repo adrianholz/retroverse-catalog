@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012188",
+  "title": "X-Men - The Official Game",
+  "year": 2006,
+  "developer": "WayForward Technologies",
+  "releases": [
+    {
+      "id": "RVR-0012438",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "X-Men - The Official Game (Europe) (En,Fr,Es,It)",
+          "hash": "d20a8685f12452c1699012e2cf1d9b79",
+          "serial": "B3XP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Men - The Official Game (USA)",
+          "hash": "2584c4d9c73888ffc9096a02fafea08c",
+          "serial": "B3XE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

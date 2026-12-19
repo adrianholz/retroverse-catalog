@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0011635",
+  "title": "Polarium Advance",
+  "year": 2006,
+  "developer": "Mitchell Corporation",
+  "releases": [
+    {
+      "id": "RVR-0011877",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Polarium Advance (Europe) (En,Fr,De,Es,It)",
+          "hash": "6b658df91f3ffc3a97db7e2bf9753a16",
+          "serial": "BIIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Polarium Advance (Europe) (En,Fr,De,Es,It) (Virtual Console)",
+          "hash": "d9b4f299622e896b85c84946e92c1e69",
+          "serial": "BIIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Polarium Advance (USA)",
+          "hash": "a3e8563f64ae52332c7a7eceec73f5ff",
+          "serial": "BIIE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Polarium Advance (USA) (Virtual Console)",
+          "hash": "52ef9fe877fcf5f5271af1985a275f33",
+          "serial": "BIIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

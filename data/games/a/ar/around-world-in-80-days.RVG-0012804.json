@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012804",
+  "title": "Around the World in 80 Days",
+  "releases": [
+    {
+      "id": "RVR-0013054",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Around the World in 80 Days (Europe) (En,Fr,De)",
+          "serial": "BW8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Around the World in 80 Days (Europe) (En,Fr,Nl)",
+          "serial": "BW8X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Around the World in 80 Days (Europe) (En,Fr,Nl) (Rev 1)",
+          "serial": "BW8X",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

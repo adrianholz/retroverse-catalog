@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0049328",
+  "title": "Lilly Adventure",
+  "releases": [
+    {
+      "id": "RVR-0050030",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Lilly Adventure (Europe)",
+          "hash": "ab10f2974dee73dab4579f0cab35fca6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lilly Adventure (USA)",
+          "hash": "3947eb7305b0c904256cdbc5c5956c0f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

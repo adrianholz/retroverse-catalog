@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0006676",
+  "title": "Starshot - Space Circus Fever",
+  "year": 1998,
+  "releases": [
+    {
+      "id": "RVR-0006722",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Starshot - Space Circus Fever (Europe) (En,Fr,De)",
+          "hash": "a9c393aa232b32798adf378f4318f99f",
+          "serial": "NSCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Starshot - Space Circus Fever (USA) (En,Fr,Es)",
+          "hash": "42af1992978229bbb5f560571708e25e",
+          "serial": "NSCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

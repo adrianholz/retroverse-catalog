@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037646",
+  "title": "Nick Jr. Dora the Explorer - Dora Saves the Mermaids",
+  "releases": [
+    {
+      "id": "RVR-0038310",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Nick Jr. Dora the Explorer - Dora Saves the Mermaids (Europe) (En,Fr,De,Nl)",
+          "serial": "SLES-55288",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nick Jr. Dora the Explorer - Dora Saves the Mermaids (Europe, Australia)",
+          "serial": "SLES-55112",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nick Jr. Dora the Explorer - Dora Saves the Mermaids (USA)",
+          "serial": "SLUS-21717",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

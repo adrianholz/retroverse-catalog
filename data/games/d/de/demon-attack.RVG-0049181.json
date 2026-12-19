@@ -1,0 +1,53 @@
+{
+  "id": "RVG-0049181",
+  "title": "Demon Attack",
+  "year": 1982,
+  "developer": "Imagic",
+  "releases": [
+    {
+      "id": "RVR-0049879",
+      "system": "atari2600",
+      "year": 1982,
+      "versions": [
+        {
+          "name": "Demon Attack (Europe)",
+          "hash": "4901c05068512828367fde3fb22199fe",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Demon Attack (USA) (Rev 1)",
+          "hash": "b12a7f63787a6bb08e683837a8ed3f18",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053327",
+      "system": "intellivision",
+      "year": 1982,
+      "versions": [
+        {
+          "name": "Demon Attack (USA, Europe)",
+          "hash": "9855aefcc210df151ba3373d869e8b66",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053591",
+      "system": "odyssey2",
+      "versions": [
+        {
+          "name": "Demon Attack (France)",
+          "hash": "2a2abbc819ae11e6cc7c4a7af3930f8f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Demon Attack (USA, Europe)",
+          "hash": "ef55af1c7164948a245eeb71f804bed8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

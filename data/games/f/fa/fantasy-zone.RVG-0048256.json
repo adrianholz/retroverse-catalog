@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0048256",
+  "title": "Fantasy Zone",
+  "year": 1988,
+  "developer": "Bits Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0048929",
+      "system": "pcengine",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Fantasy Zone (Japan) (En)",
+          "hash": "9f3078e85b7604f5df6d858dea879696",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantasy Zone (Japan) (En) (PC Engine Mini)",
+          "hash": "10919258a46d93985cefed8e4fcce547",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantasy Zone (USA)",
+          "hash": "0c5fc299491c50c2d2f532308597a159",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

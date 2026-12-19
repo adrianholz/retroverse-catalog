@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017743",
+  "title": "Ferrari GT - Evolution",
+  "releases": [
+    {
+      "id": "RVR-0017994",
+      "system": "dsi",
+      "versions": [
+        {
+          "name": "Ferrari GT - Evolution (Europe, Australia) (Rev 1)",
+          "serial": "KFRV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ferrari GT - Evolution (USA) (Rev 1)",
+          "serial": "KFRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

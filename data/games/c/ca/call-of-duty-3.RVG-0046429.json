@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0046429",
+  "title": "Call of Duty 3",
+  "releases": [
+    {
+      "id": "RVR-0047093",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Call of Duty 3 (Europe) (Fr,Es,It)",
+          "serial": "AV-2017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 3 (Germany)",
+          "serial": "AV-2017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 3 (Japan)",
+          "serial": "AV-2017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 3 (USA, Europe)",
+          "serial": "AV-2017",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

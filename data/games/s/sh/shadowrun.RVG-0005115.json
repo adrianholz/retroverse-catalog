@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0005115",
+  "title": "Shadowrun",
+  "year": 1993,
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0005151",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Shadowrun (Europe)",
+          "hash": "5c0746237abeacfa10088be8cd724257",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadowrun (Germany)",
+          "hash": "c3dac1984c06eee0f9889667f83dc869",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadowrun (Japan)",
+          "hash": "88bb1aa84cae4a4d4154689d72777a86",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadowrun (Sweden)",
+          "hash": "cd22a7ff4908575f2fe5bd9f1e34ffc8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadowrun (USA)",
+          "hash": "694be8df403ee59225c4b6b53c30fb7b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

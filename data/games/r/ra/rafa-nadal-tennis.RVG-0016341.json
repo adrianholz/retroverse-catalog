@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016341",
+  "title": "Rafa Nadal Tennis",
+  "releases": [
+    {
+      "id": "RVR-0016591",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Rafa Nadal Tennis (Europe) (En,Fr,De,Es,It)",
+          "serial": "ARAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rafa Nadal Tennis (USA) (En,Fr)",
+          "serial": "ARAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

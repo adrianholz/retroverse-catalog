@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0028167",
+  "title": "Armored Core",
+  "releases": [
+    {
+      "id": "RVR-0028831",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Armored Core (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-00842",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core (Japan)",
+          "serial": "SLPS-00900",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core (Japan) (Demo 1)",
+          "serial": "SLPM-80111",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core (Japan) (Demo 2)",
+          "serial": "SLPM-80118",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core (Japan) (Demo 3)",
+          "serial": "SLPM-80119",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core (Japan) (Rev 1)",
+          "serial": "SLPS-03581, SLPS-91064",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core (USA)",
+          "serial": "SCUS-94182",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core (USA) (Rerelease)",
+          "serial": "SLUS-01323",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

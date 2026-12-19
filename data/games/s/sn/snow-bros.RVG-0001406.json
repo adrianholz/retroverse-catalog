@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001406",
+  "title": "Snow Bros.",
+  "year": 1991,
+  "developer": "Toaplan",
+  "releases": [
+    {
+      "id": "RVR-0001406",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Snow Bros. (Japan)",
+          "hash": "b4180d139a98ed939e67ab0aae955ca2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Snow Bros. (Japan) (En) (Snow Bros. Classic Collection)",
+          "hash": "2e1f4c47f68952546d38bb8a7bf90ec0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Snow Bros. (Japan) (Ja) (Snow Bros. Classic Collection)",
+          "hash": "60805d0620d5e5b3d4af41962eade946",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

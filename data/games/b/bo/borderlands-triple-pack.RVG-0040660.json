@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040660",
+  "title": "Borderlands Triple Pack",
+  "releases": [
+    {
+      "id": "RVR-0041324",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Borderlands Triple Pack (Europe) (En,Fr,De,Es,It) (Add-On Installation Disc)",
+          "serial": "BLES-02218",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Borderlands Triple Pack (Europe) (En,Fr,De,Es,It) (Gameplay Disc)",
+          "serial": "BLES-82007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Borderlands Triple Pack (USA) (En,Fr,De,Es,It) (Add-On Installation Disc)",
+          "serial": "BLUS-82013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Borderlands Triple Pack (USA) (En,Fr,De,Es,It) (Gameplay Disc)",
+          "serial": "BLUS-82012",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

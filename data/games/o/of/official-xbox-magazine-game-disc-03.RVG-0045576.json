@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045576",
+  "title": "Official Xbox Magazine Game Disc 03",
+  "releases": [
+    {
+      "id": "RVR-0046240",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Official Xbox Magazine Game Disc 03 (Australia)",
+          "serial": "IM-003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official Xbox Magazine Game Disc 03 (Europe) (En,Fr,Es,It)",
+          "serial": "IM-003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official Xbox Magazine Game Disc 03 (USA)",
+          "serial": "IM-002",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028390",
+  "title": "Black Dawn",
+  "releases": [
+    {
+      "id": "RVR-0029054",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Black Dawn (Europe)",
+          "serial": "SLES-00407",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Black Dawn (Japan)",
+          "serial": "SLPS-00663",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Black Dawn (USA)",
+          "serial": "SLUS-00321",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041417",
+  "title": "LittleBigPlanet Karting",
+  "releases": [
+    {
+      "id": "RVR-0042081",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "LittleBigPlanet Karting (Asia) (En,Zh,Ko)",
+          "serial": "BCAS-20205",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LittleBigPlanet Karting (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-01422",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LittleBigPlanet Karting (Japan)",
+          "serial": "BCJS-30085",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LittleBigPlanet Karting (UK)",
+          "serial": "BCES-01423",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LittleBigPlanet Karting (USA, Brazil) (En,Fr,Es,Pt)",
+          "serial": "BCUS-98254, BCUS-99089",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

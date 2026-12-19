@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031282",
+  "title": "Motor Toon Grand Prix",
+  "releases": [
+    {
+      "id": "RVR-0031946",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Motor Toon Grand Prix (Japan)",
+          "serial": "SCPS-10001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Motor Toon Grand Prix (Japan) (Rev 1)",
+          "serial": "SCPS-10001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Motor Toon Grand Prix (USA)",
+          "serial": "SCUS-94355",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

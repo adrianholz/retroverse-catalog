@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0049765",
+  "title": "Super Pac-Man",
+  "year": 1984,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0050513",
+      "system": "atari5200",
+      "year": 1984,
+      "versions": [
+        {
+          "name": "Super Pac-Man (USA) (Proto) (1984-01-26)",
+          "hash": "7dab86351fe78c2f529010a1ac83a4cf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Pac-Man (USA) (Proto) (1984-03-15)",
+          "hash": "ddfc36db5f545c12cc76c089f9d585e3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Pac-Man (USA) (Proto) (Final)",
+          "hash": "d89669f026c34de7f0da2bcb75356e27",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

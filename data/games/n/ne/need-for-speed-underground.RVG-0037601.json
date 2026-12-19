@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0037601",
+  "title": "Need for Speed - Underground",
+  "releases": [
+    {
+      "id": "RVR-0038265",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Need for Speed - Underground (Asia)",
+          "serial": "SLAJ-25024",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Underground (Europe, Australia) (En,Fr,De,Es,It,Nl,Sv)",
+          "serial": "SLES-51967",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Underground (Japan)",
+          "serial": "SLPM-65471",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Underground (Korea) (Cheheompan)",
+          "serial": "SLKA-90503",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Underground (Korea) (En,Ko)",
+          "serial": "SLKA-25136, SLKA-25192",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Underground (USA, Canada)",
+          "serial": "SLUS-20811, SLUS-20811GH, SLUS-20811P3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

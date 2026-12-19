@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0009225",
+  "title": "Return of the Ninja",
+  "year": 2001,
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0009443",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Return of the Ninja (Europe)",
+          "hash": "9c1cb86cccb4fa2bbc6137a81d92a3b1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Return of the Ninja (USA)",
+          "hash": "178ea5a9eba6e7f35e894bad1ec34f77",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Return of the Ninja (World) (Limited Run Games)",
+          "hash": "8c0212d475d0ac89e5821291abf87816",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

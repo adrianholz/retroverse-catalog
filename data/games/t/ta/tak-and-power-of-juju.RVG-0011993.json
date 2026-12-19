@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011993",
+  "title": "Tak and the Power of Juju",
+  "year": 2003,
+  "developer": "Helixe",
+  "releases": [
+    {
+      "id": "RVR-0012242",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Tak and the Power of Juju (Europe) (En,Fr,De)",
+          "hash": "ab74d01622e145a4687ffc3e8af5f86b",
+          "serial": "BJUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tak and the Power of Juju (Europe) (Es,It)",
+          "hash": "dce9d2624293ec80bd9e2937d9d3d0f1",
+          "serial": "BJUX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tak and the Power of Juju (USA)",
+          "hash": "438be22c9e03529e2a03779a00d17b62",
+          "serial": "BJUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

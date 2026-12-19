@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0024279",
+  "title": "Super Hang-On",
+  "year": 1989,
+  "releases": [
+    {
+      "id": "RVR-0024884",
+      "system": "megadrive",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Super Hang-On (Europe) (En,Ja) (Rev A)",
+          "hash": "9b5d500a7ce1de56fba9c554bbf9a0b2",
+          "serial": "00004011-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Hang-On (Japan, USA) (En,Ja)",
+          "hash": "ff59ca57c4f2a6987042d4f53b5a20a4",
+          "serial": "00004011-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Hang-On (USA) (En,Ja) (Sega Smash Pack 2)",
+          "hash": "461c88b8dfde1469b8a5fee18d18a05b",
+          "serial": "00004011-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0000845",
+  "title": "Kirby's Adventure",
+  "year": 1993,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0000845",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Kirby's Adventure (Canada) (Fr)",
+          "hash": "f397d53818b0697e6a80ee5cc30d2a23",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby's Adventure (Europe)",
+          "hash": "09e21386297efe7e4bfd717b9c6a697d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby's Adventure (France)",
+          "hash": "fdf4bbe03b31ae0f5faf376ee0153079",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby's Adventure (Germany)",
+          "hash": "868635e8bbcc61c73aaa4a56ddbe677c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby's Adventure (USA)",
+          "hash": "36ffa102acba11b5c57427d8ac5ad98e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby's Adventure (USA) (Rev 1)",
+          "hash": "758744ec2d2fa3d1f2020586401f97e8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

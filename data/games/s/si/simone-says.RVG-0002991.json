@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002991",
+  "title": "Simone Says",
+  "releases": [
+    {
+      "id": "RVR-0002991",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Simone Says (World) (Proto 1) (Aftermarket) (Unl)",
+          "hash": "cd24512c0d75690cd68a1ba061622691",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simone Says (World) (Proto 2) (Aftermarket) (Unl)",
+          "hash": "18d391ebf3488d2d70a6c2f31497b31b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

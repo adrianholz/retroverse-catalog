@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024251",
+  "title": "Star Odyssey",
+  "year": 1991,
+  "developer": "Hot-B",
+  "releases": [
+    {
+      "id": "RVR-0024852",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Star Odyssey (USA) (Proto)",
+          "hash": "7fa5036db387a874e399e44659a28f96",
+          "serial": "T-47056-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Odyssey (USA) (Super Fighter Team)",
+          "hash": "2f1090251c3178c9136de360a13dfa1b",
+          "serial": "SF-004",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003829",
+  "title": "Brawl Brothers",
+  "year": 1993,
+  "developer": "Jaleco",
+  "releases": [
+    {
+      "id": "RVR-0003847",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Brawl Brothers (USA)",
+          "hash": "96c2f98baf38dd63c6a466688d7099f1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brawl Brothers (World) (Evercade)",
+          "hash": "eb1aa51369f39224f47507f562cf6f39",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

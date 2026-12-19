@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040395",
+  "title": "Zero",
+  "releases": [
+    {
+      "id": "RVR-0041059",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Zero (Japan)",
+          "serial": "SLPS-25074, SLPS-73255, SLPS-73405",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zero (Japan) (Taikenban)",
+          "serial": "SLPM-60167",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zero (Korea)",
+          "serial": "SCPS-56008",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0015206",
+  "title": "Marvel Super Hero Squad",
+  "releases": [
+    {
+      "id": "RVR-0015456",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Marvel Super Hero Squad (Europe) (En,Fr,De,Nl)",
+          "serial": "BMUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel Super Hero Squad (Europe) (Es,It)",
+          "serial": "BMUY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel Super Hero Squad (Korea) (En,Ko)",
+          "serial": "BMUK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel Super Hero Squad (USA) (En,Fr,Es)",
+          "serial": "BMUE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel Super Hero Squad (USA) (En,Fr,Es) (Walmart Edition)",
+          "serial": "BMUX",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

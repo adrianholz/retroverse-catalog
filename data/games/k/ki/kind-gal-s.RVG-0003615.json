@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003615",
+  "title": "Kind Gal's",
+  "year": 1987,
+  "developer": "HARD",
+  "releases": [
+    {
+      "id": "RVR-0003626",
+      "system": "fds",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Kind Gal's (Japan) (Disk 1) (Unl)",
+          "hash": "3ffc0f3046c94111b04be4b5d087a0b9",
+          "serial": "K2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kind Gal's (Japan) (Disk 2) (Unl)",
+          "hash": "10e1082e0a63fc3bc4c97aa965da71de",
+          "serial": "K2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

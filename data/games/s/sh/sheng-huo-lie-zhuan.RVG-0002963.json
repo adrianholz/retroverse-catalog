@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002963",
+  "title": "Sheng Huo Lie Zhuan",
+  "releases": [
+    {
+      "id": "RVR-0002963",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Sheng Huo Lie Zhuan (China) (Aftermarket) (Unl)",
+          "hash": "1cebbf34505310080f4426d8d4ca401c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sheng Huo Lie Zhuan (Taiwan) (Unl)",
+          "hash": "f8764658f90c0afda7615e7520e2feb8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

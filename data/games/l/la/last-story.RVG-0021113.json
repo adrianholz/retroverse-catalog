@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021113",
+  "title": "The Last Story",
+  "releases": [
+    {
+      "id": "RVR-0021364",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Last Story, The (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-SLSP-EUR-E0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Last Story, The (Japan)",
+          "serial": "RVL-SLSJ-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Last Story, The (USA) (En,Fr,Es)",
+          "serial": "RVL-SLSE-USA-E0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

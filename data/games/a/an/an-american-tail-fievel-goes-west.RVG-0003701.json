@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003701",
+  "title": "An American Tail - Fievel Goes West",
+  "year": 1994,
+  "developer": "Shimada Kikaku",
+  "releases": [
+    {
+      "id": "RVR-0003715",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "American Tail, An - Fievel Goes West (Europe)",
+          "hash": "8573481bf12f2fdd8e66610d2c7b6914",
+          "source": "libretro-database"
+        },
+        {
+          "name": "American Tail, An - Fievel Goes West (USA)",
+          "hash": "a2aabe7064ff072de65450d50d50ba93",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

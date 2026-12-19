@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0000096",
+  "title": "Astyanax",
+  "year": 1990,
+  "developer": "Jaleco",
+  "releases": [
+    {
+      "id": "RVR-0000096",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Astyanax (Europe)",
+          "hash": "631df04b0dba04e7d469ee5f0e91a3de",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Astyanax (USA)",
+          "hash": "94eafd1d52c7296cd5b9dad6316e5976",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Astyanax (World) (Evercade)",
+          "hash": "0872de322c459c77a4abb5e22026427a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

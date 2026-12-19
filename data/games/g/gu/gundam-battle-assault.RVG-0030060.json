@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030060",
+  "title": "Gundam Battle Assault",
+  "releases": [
+    {
+      "id": "RVR-0030724",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Gundam Battle Assault (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-03650",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gundam Battle Assault (Japan)",
+          "serial": "SLPM-86746",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gundam Battle Assault (USA)",
+          "serial": "SLUS-01226",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

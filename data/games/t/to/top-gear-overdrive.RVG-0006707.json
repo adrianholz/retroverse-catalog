@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006707",
+  "title": "Top Gear Overdrive",
+  "year": 1998,
+  "developer": "Snowblind Studios",
+  "releases": [
+    {
+      "id": "RVR-0006754",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Top Gear Overdrive (Europe)",
+          "hash": "6c65a252f227aef18df2dd3ce04cc821",
+          "serial": "NRCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Gear Overdrive (Japan)",
+          "hash": "b5691794a851d8b603f0c741d44aa244",
+          "serial": "NRCJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Gear Overdrive (USA)",
+          "hash": "7818696426c0a429fbfccc4efe8d5570",
+          "serial": "NRCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

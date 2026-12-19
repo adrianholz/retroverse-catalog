@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0009209",
+  "title": "Rampart",
+  "year": 1992,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0009426",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Rampart (USA)",
+          "hash": "2acefe79c9813460f0cc80c45d73d0ff",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050733",
+      "system": "lynx",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Rampart (USA, Europe)",
+          "hash": "d8045ed542d5e58c779c884e0930e16c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

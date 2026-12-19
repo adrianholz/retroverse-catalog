@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018105",
+  "title": "F1 2011",
+  "releases": [
+    {
+      "id": "RVR-0018356",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "F1 2011 (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-AF4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2011 (Japan)",
+          "serial": "CTR-P-AF4J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2011 (USA) (En,Fr,Es)",
+          "serial": "CTR-P-AF4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

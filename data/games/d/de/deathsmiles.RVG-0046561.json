@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0046561",
+  "title": "Deathsmiles",
+  "releases": [
+    {
+      "id": "RVR-0047225",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Deathsmiles (Europe)",
+          "serial": "TZ-2001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Deathsmiles (Japan)",
+          "serial": "CZ-2005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Deathsmiles (Japan) (Rev 1)",
+          "serial": "CZ-2005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Deathsmiles (USA)",
+          "serial": "AX-2008",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

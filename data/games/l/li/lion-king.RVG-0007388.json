@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0007388",
+  "title": "The Lion King",
+  "year": 1995,
+  "developer": "Dark Technologies",
+  "releases": [
+    {
+      "id": "RVR-0007517",
+      "system": "gb",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Lion King, The (Europe)",
+          "hash": "baf5068c926c2eabea4afe559f2e3cb0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lion King, The (USA)",
+          "hash": "fdab70df67c8941ed7b39a0405161545",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lion King, The (World) (Disney Classic Games)",
+          "hash": "73354c52e0315a279a4162d4f6c0586d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

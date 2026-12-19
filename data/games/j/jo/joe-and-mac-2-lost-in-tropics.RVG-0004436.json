@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004436",
+  "title": "Joe & Mac 2 - Lost in the Tropics",
+  "year": 1994,
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0004464",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Joe & Mac 2 - Lost in the Tropics (USA)",
+          "hash": "1e5fa71516afa912e0db1dd6ff07d2bc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Joe & Mac 2 - Lost in the Tropics (World) (Evercade)",
+          "hash": "5937237991576df306e9f1dcd8b889f2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

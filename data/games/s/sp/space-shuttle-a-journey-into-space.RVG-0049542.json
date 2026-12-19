@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0049542",
+  "title": "Space Shuttle - A Journey into Space",
+  "year": 1983,
+  "developer": "Activision",
+  "releases": [
+    {
+      "id": "RVR-0050248",
+      "system": "atari2600",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Space Shuttle - A Journey into Space (USA)",
+          "hash": "5894c9c0c1e7e29f3ab86c6d3f673361",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050503",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Space Shuttle - A Journey Into Space (USA)",
+          "hash": "802a11dfcba6229cc2f93f0f3aaeb3aa",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

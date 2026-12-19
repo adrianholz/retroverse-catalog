@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0036056",
+  "title": "Guitar Hero - Aerosmith",
+  "releases": [
+    {
+      "id": "RVR-0036720",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Guitar Hero - Aerosmith (Europe) (Fr,De,Es,It)",
+          "serial": "SLES-55200",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero - Aerosmith (Europe, Australia)",
+          "serial": "SLES-55191",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero - Aerosmith (Japan)",
+          "serial": "SLPS-25889",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero - Aerosmith (Korea) (En,Fr)",
+          "serial": "SLKA-25434",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero - Aerosmith (USA) (En,Fr)",
+          "serial": "SLUS-21740, SLUS-21740B",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041353",
+  "title": "Killer Is Dead",
+  "releases": [
+    {
+      "id": "RVR-0042017",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Killer Is Dead (Asia) (En,Ja,Zh)",
+          "serial": "BCAS-20292",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killer Is Dead (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLES-01856",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killer Is Dead (Japan)",
+          "serial": "BLJS-10215",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killer Is Dead (USA) (En,Ja)",
+          "serial": "BLUS-31186",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

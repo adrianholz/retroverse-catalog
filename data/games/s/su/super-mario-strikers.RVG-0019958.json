@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019958",
+  "title": "Super Mario Strikers",
+  "releases": [
+    {
+      "id": "RVR-0020209",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Super Mario Strikers (Japan)",
+          "serial": "DL-DOL-G4QJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Strikers (USA)",
+          "serial": "DL-DOL-G4QE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

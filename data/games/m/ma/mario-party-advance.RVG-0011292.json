@@ -1,0 +1,51 @@
+{
+  "id": "RVG-0011292",
+  "title": "Mario Party Advance",
+  "year": 2005,
+  "developer": "A.I",
+  "releases": [
+    {
+      "id": "RVR-0011531",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Mario Party Advance (Europe) (En,Fr,De,Es,It)",
+          "hash": "0acbc949fc02ec0abd9e1825c03b8973",
+          "serial": "B8MP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party Advance (Europe) (En,Fr,De,Es,It) (Virtual Console)",
+          "hash": "af4d91a53dd51e98e6c5249502897904",
+          "serial": "B8MP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party Advance (Japan)",
+          "hash": "e4e07fce7c412ecbb7117a58fa235409",
+          "serial": "B8MJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party Advance (Japan) (Virtual Console)",
+          "hash": "5e7f2849199ea37e6629b35948757d02",
+          "serial": "B8MJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party Advance (USA)",
+          "hash": "9d0d27345bf88de8b025aa24d54d6bad",
+          "serial": "B8ME",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party Advance (USA) (Virtual Console)",
+          "hash": "179ebcf3fa5934d89bdad8f970a391c9",
+          "serial": "B8ME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

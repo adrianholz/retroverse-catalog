@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023300",
+  "title": "Shining Force Gaiden - Final Conflict",
+  "year": 1995,
+  "developer": "Sonic! Software Planning",
+  "releases": [
+    {
+      "id": "RVR-0023666",
+      "system": "gamegear",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Shining Force Gaiden - Final Conflict (Japan)",
+          "hash": "35ef27f6b4b4ddc4a6ad6c78db8c890b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shining Force Gaiden - Final Conflict (Japan) (Virtual Console)",
+          "hash": "900fbe67db61b1453c7406fef7426d0e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

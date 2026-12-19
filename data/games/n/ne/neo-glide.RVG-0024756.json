@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024756",
+  "title": "Neo Glide",
+  "releases": [
+    {
+      "id": "RVR-0025406",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Neo Glide (World) (v1.01) (Aftermarket) (Unl)",
+          "hash": "6bec4cbb8451ef4a306977ed9d947d0b",
+          "serial": "00000001-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Neo Glide (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "ca91af54c23fba3b1d50e2972ea3adf2",
+          "serial": "00000001-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

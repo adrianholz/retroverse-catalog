@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0039892",
+  "title": "Tony Hawk's Underground",
+  "releases": [
+    {
+      "id": "RVR-0040556",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tony Hawk's Underground (Europe)",
+          "serial": "SLES-51848",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Underground (France)",
+          "serial": "SLES-51851",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Underground (Germany)",
+          "serial": "SLES-51852",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Underground (Italy)",
+          "serial": "SLES-51853",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Underground (Spain)",
+          "serial": "SLES-51854",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Underground (USA)",
+          "serial": "SLUS-20731, SLUS-20731GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

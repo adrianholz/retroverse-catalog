@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032062",
+  "title": "Pocket Fighter",
+  "releases": [
+    {
+      "id": "RVR-0032726",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Pocket Fighter (Europe)",
+          "serial": "SLES-01378",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Fighter (Japan)",
+          "serial": "SLPS-01360, SLPS-91191",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Fighter (USA)",
+          "serial": "SLUS-00653",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

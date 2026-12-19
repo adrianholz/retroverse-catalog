@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041920",
+  "title": "R.U.S.E.",
+  "releases": [
+    {
+      "id": "RVR-0042584",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "R.U.S.E. (Europe) (En,Fr,De,Es,It,Pl)",
+          "serial": "BLES-00785",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R.U.S.E. (Japan)",
+          "serial": "BLJM-60198",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R.U.S.E. (UK)",
+          "serial": "BLES-00786",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

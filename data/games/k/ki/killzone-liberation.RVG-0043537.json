@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0043537",
+  "title": "Killzone - Liberation",
+  "year": 2006,
+  "releases": [
+    {
+      "id": "RVR-0044201",
+      "system": "psp",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Killzone - Liberation (Europe) (En,Fr,De,Es,It,Nl,Pl,Ru)",
+          "serial": "UCES-00279",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killzone - Liberation (Korea)",
+          "serial": "UCKS-45041",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killzone - Liberation (USA) (En,Fr,De,Es,It,Nl,Pl,Ru)",
+          "serial": "UCUS-98646",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

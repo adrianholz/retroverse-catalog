@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0000403",
+  "title": "Dragon Buster II - Yami no Fuuin",
+  "releases": [
+    {
+      "id": "RVR-0000403",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Dragon Buster II - Yami no Fuuin (Japan) (En)",
+          "hash": "0887bc2bc717cfae22e1de8b3c4b4ae7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Buster II - Yami no Fuuin (USA, Europe) (Namco Museum Archives Vol 2)",
+          "hash": "781116a0c9d7828fcac927d3117f9452",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

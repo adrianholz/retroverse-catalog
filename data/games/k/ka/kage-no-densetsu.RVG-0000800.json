@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000800",
+  "title": "Kage no Densetsu",
+  "year": 1986,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0000800",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Kage no Densetsu (Japan)",
+          "hash": "e8493d946912655e3ea6819204a23245",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kage no Densetsu (Japan) (Virtual Console)",
+          "hash": "0770fe76f565209cc166b63c8e2ca7cf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

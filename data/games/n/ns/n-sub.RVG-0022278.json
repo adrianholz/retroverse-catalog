@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022278",
+  "title": "N-Sub",
+  "year": 1983,
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0022531",
+      "system": "sg1000",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "N-Sub (Japan) (Alt)",
+          "hash": "cfced1ba39adee6a75dc830ed9c12f73",
+          "source": "libretro-database"
+        },
+        {
+          "name": "N-Sub (Japan, Europe, Australia, New Zealand) (Ja)",
+          "hash": "56c559d0d82a3e6fb2e87230d39f32f4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

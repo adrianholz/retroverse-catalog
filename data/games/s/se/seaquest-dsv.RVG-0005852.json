@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005852",
+  "title": "seaQuest DSV",
+  "year": 1995,
+  "developer": "Malibu Games",
+  "releases": [
+    {
+      "id": "RVR-0005898",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "seaQuest DSV (Europe)",
+          "hash": "a26954790f921a3a4da44f40dff0c48b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "seaQuest DSV (USA)",
+          "hash": "7f419b8a17260c794c52e61030380856",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

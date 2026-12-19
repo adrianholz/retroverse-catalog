@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0046899",
+  "title": "Grand Theft Auto IV",
+  "releases": [
+    {
+      "id": "RVR-0047563",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Grand Theft Auto IV (Australia) (En,Fr,De,Es,It)",
+          "serial": "TT-2034",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto IV (Europe, Asia) (En,Fr,De,Es,It)",
+          "serial": "TT-2034",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto IV (Japan)",
+          "serial": "TT-2034",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto IV (USA) (En,Fr,De,Es,It)",
+          "serial": "TT-2034",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034553",
+  "title": "Bombastic",
+  "releases": [
+    {
+      "id": "RVR-0035217",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Bombastic (Europe)",
+          "serial": "SLES-51966-GER",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bombastic (USA)",
+          "serial": "SLUS-20764",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

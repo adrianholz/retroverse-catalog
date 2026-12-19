@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0007883",
+  "title": "Super Star Wars - Return of the Jedi",
+  "developer": "Realtime Associates",
+  "releases": [
+    {
+      "id": "RVR-0008057",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Super Star Wars - Return of the Jedi (USA, Europe) (SGB Enhanced)",
+          "hash": "55945a517d1e89003003d51c7ec938be",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023716",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Super Star Wars - Return of the Jedi (USA, Europe)",
+          "hash": "fc8d04e6975267cdc6bd49a0dea33c41",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

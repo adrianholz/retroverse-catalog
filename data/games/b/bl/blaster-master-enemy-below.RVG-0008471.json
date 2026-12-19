@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0008471",
+  "title": "Blaster Master - Enemy Below",
+  "developer": "Sunsoft",
+  "releases": [
+    {
+      "id": "RVR-0008666",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Blaster Master - Enemy Below (USA, Europe) (SGB Enhanced) (GB Compatible)",
+          "hash": "756664aa0c9418b200946aa4e1dddf53",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blaster Master - Enemy Below (World) (Evercade) (SGB Enhanced) (GB Compatible)",
+          "hash": "a36ce3ea544a70e7c559f7da2636751d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0001145",
+  "title": "Over Horizon",
+  "developer": "Hot-B",
+  "releases": [
+    {
+      "id": "RVR-0001145",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Over Horizon (Europe)",
+          "hash": "b589b0bb8f41bf2936ffd78eeda6b14d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Over Horizon (Japan) (En)",
+          "hash": "aa67d215ade8d289941aa896a8acc9a0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

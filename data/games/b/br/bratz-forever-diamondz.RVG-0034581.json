@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0034581",
+  "title": "Bratz - Forever Diamondz",
+  "releases": [
+    {
+      "id": "RVR-0035245",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Bratz - Forever Diamondz (Europe) (En,Fr)",
+          "serial": "SLES-54342",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - Forever Diamondz (Europe) (En,Sv,Da)",
+          "serial": "SLES-54344",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - Forever Diamondz (Europe, Australia) (En,Es,It)",
+          "serial": "SLES-54343",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - Forever Diamondz (USA)",
+          "serial": "SLUS-21470",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

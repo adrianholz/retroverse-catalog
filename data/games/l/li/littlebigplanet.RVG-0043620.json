@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0043620",
+  "title": "LittleBigPlanet",
+  "year": 2009,
+  "releases": [
+    {
+      "id": "RVR-0044284",
+      "system": "psp",
+      "year": 2009,
+      "versions": [
+        {
+          "name": "LittleBigPlanet (Asia) (En,Zh,Ko)",
+          "serial": "UCAS-40262, UCKS-45130",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LittleBigPlanet (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "UCES-01264",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LittleBigPlanet (USA) (En,Fr,De,Es,It,Pt)",
+          "serial": "UCUS-98744",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

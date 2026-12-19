@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041968",
+  "title": "Resident Evil - Operation Raccoon City",
+  "releases": [
+    {
+      "id": "RVR-0042632",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Resident Evil - Operation Raccoon City (Europe) (En,Fr,De,Es,It,Nl,Pl,Ru)",
+          "serial": "BLES-01288",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil - Operation Raccoon City (Germany) (En,Fr,De,Es,It)",
+          "serial": "BLES-01417",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil - Operation Raccoon City (USA, Asia) (En,Fr,De,Es,It,Nl,Pl,Ru)",
+          "serial": "BLAS-50431, BLKS-20337, BLUS-30750",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

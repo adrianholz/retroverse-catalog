@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040382",
+  "title": "Yu-Gi-Oh! The Duelists of the Roses",
+  "releases": [
+    {
+      "id": "RVR-0041046",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Yu-Gi-Oh! The Duelists of the Roses (Europe)",
+          "serial": "SLES-51579",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yu-Gi-Oh! The Duelists of the Roses (Europe) (Fr,De,Es,It)",
+          "serial": "SLES-52480",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yu-Gi-Oh! The Duelists of the Roses (USA)",
+          "serial": "SLUS-20515",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

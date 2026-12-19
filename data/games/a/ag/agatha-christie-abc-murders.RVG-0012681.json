@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012681",
+  "title": "Agatha Christie - The ABC Murders",
+  "releases": [
+    {
+      "id": "RVR-0012931",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Agatha Christie - The ABC Murders (Europe) (En,Fr,De,Es,It)",
+          "serial": "BAGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Agatha Christie - The ABC Murders (Europe) (En,Fr,De,Es,Nl)",
+          "serial": "BAGX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Agatha Christie - The ABC Murders (USA) (En,Fr,Es)",
+          "serial": "BAGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

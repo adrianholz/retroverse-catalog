@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041013",
+  "title": "F1 2013",
+  "releases": [
+    {
+      "id": "RVR-0041677",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "F1 2013 (Brazil) (En,Pt)",
+          "serial": "BLUS-31209CE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2013 (Europe, Asia) (En,Fr,De,Es,It,Pl,Ru)",
+          "serial": "BLAS-50633, BLES-01870",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2013 (Japan)",
+          "serial": "BLJM-61065",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2013 (USA) (En,Fr,Es)",
+          "serial": "BLUS-31208",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

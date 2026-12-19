@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034941",
+  "title": "Culdcept II Expansion",
+  "releases": [
+    {
+      "id": "RVR-0035605",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Culdcept II Expansion (Japan) (v1.01)",
+          "serial": "SLPM-65179",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Culdcept II Expansion (Japan) (v3.00)",
+          "serial": "SLPM-74411",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Culdcept II Expansion (Korea)",
+          "serial": "SLKA-25077",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

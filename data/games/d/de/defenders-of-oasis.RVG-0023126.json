@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023126",
+  "title": "Defenders of Oasis",
+  "year": 1992,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0023425",
+      "system": "gamegear",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Defenders of Oasis (USA, Europe)",
+          "hash": "8430050c60db46b3887cf7d7cf2f206f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Defenders of Oasis (USA, Europe) (Virtual Console)",
+          "hash": "92247960c4a8f0292c94e1e8fc8d4348",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

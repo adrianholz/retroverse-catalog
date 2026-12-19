@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010963",
+  "title": "Gyakuten Saiban 2",
+  "year": 2002,
+  "developer": "Capcom Production Studio 4",
+  "releases": [
+    {
+      "id": "RVR-0011197",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Gyakuten Saiban 2 (Japan)",
+          "hash": "41ae841d5771e442f7fb5393906cb898",
+          "serial": "A3GJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gyakuten Saiban 2 (Japan) (Virtual Console)",
+          "hash": "eb75712d8c0cf949f328e59993797a3f",
+          "serial": "A3GJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001642",
+  "title": "U.S. Championship V'Ball",
+  "year": 1989,
+  "developer": "Technos Japan Corp.",
+  "releases": [
+    {
+      "id": "RVR-0001642",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "U.S. Championship V'Ball (Japan)",
+          "hash": "92c5256d35e3c10295a9f0e95685eb47",
+          "source": "libretro-database"
+        },
+        {
+          "name": "U.S. Championship V'Ball (Japan) (Sample)",
+          "hash": "d49344c12514bcd5660dc7e9baa9f910",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

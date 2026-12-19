@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027734",
+  "title": "Super Runabout",
+  "releases": [
+    {
+      "id": "RVR-0028398",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Super Runabout (Japan)",
+          "serial": "T-22101M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Runabout (Japan) (Rev A)",
+          "serial": "T-22101M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Runabout (Japan) (Taikenban)",
+          "serial": "610-7803",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034212",
+  "title": "Aggressive Inline",
+  "releases": [
+    {
+      "id": "RVR-0034876",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Aggressive Inline (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-50480",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aggressive Inline (USA)",
+          "serial": "SLUS-20327",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0052730",
+  "title": "Loony Balloon",
+  "developer": "Magnavox",
+  "releases": [
+    {
+      "id": "RVR-0053621",
+      "system": "odyssey2",
+      "versions": [
+        {
+          "name": "Loony Balloon (Europe)",
+          "hash": "a8d4f8fb88816578582f966977e32360",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Loony Balloon (Europe) (Proto)",
+          "hash": "f7a034b2fca71a6d1a4ebba0b7af5870",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

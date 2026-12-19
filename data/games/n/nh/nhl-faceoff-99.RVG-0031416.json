@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031416",
+  "title": "NHL FaceOff 99",
+  "releases": [
+    {
+      "id": "RVR-0032080",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NHL FaceOff 99 (Europe)",
+          "serial": "SCES-01736",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL FaceOff 99 (USA)",
+          "serial": "SCUS-94235",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

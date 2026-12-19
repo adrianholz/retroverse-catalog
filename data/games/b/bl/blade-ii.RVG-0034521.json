@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034521",
+  "title": "Blade II",
+  "releases": [
+    {
+      "id": "RVR-0035185",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Blade II (Europe)",
+          "serial": "SLES-51013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blade II (France)",
+          "serial": "SLES-51014",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blade II (USA)",
+          "serial": "SLUS-20360",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

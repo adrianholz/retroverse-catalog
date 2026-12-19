@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011171",
+  "title": "Kong - King of Atlantis",
+  "year": 2005,
+  "developer": "Skyworks Technologies",
+  "releases": [
+    {
+      "id": "RVR-0011408",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Kong - King of Atlantis (Europe)",
+          "hash": "638785b5576628fbd39d47756779130d",
+          "serial": "BK7P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kong - King of Atlantis (USA)",
+          "hash": "d3100683634506761d3412b728617307",
+          "serial": "BK7E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

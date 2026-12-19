@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044360",
+  "title": "The Simpsons Game",
+  "releases": [
+    {
+      "id": "RVR-0045024",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Simpsons Game, The (Asia)",
+          "serial": "ULAS-42115",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons Game, The (Europe, Australia)",
+          "serial": "ULES-00975",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons Game, The (USA)",
+          "serial": "ULUS-10295",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

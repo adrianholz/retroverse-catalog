@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003246",
+  "title": "Virtua Agent",
+  "releases": [
+    {
+      "id": "RVR-0003246",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Virtua Agent (World) (Aftermarket) (Unl)",
+          "hash": "9b49b23b19f67800d8fc52d5ae23732d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Agent (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "ab9153a6cf5bbd1335ea604fc3a5360f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Agent (World) (v1.2) (Aftermarket) (Unl)",
+          "hash": "dc38b4990b961608adb57cf7f8e603a8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

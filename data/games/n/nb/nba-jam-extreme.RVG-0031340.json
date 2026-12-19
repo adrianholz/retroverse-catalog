@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031340",
+  "title": "NBA Jam Extreme",
+  "releases": [
+    {
+      "id": "RVR-0032004",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NBA Jam Extreme (Europe)",
+          "serial": "SLES-00529",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Jam Extreme (Japan)",
+          "serial": "SLPS-00699",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Jam Extreme (USA)",
+          "serial": "SLUS-00388",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006275",
+  "title": "Armorines - Project S.W.A.R.M.",
+  "year": 1999,
+  "developer": "Acclaim Studios London",
+  "releases": [
+    {
+      "id": "RVR-0006321",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Armorines - Project S.W.A.R.M. (Europe)",
+          "hash": "0c2cbafec6f184ad39ef29b2b5e0f44a",
+          "serial": "NARP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armorines - Project S.W.A.R.M. (Germany)",
+          "hash": "2bc48b3e6f61896b9bc7bef5205cc49c",
+          "serial": "NARD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armorines - Project S.W.A.R.M. (USA)",
+          "hash": "6e6e7a703c131adaddf4175e9037a2eb",
+          "serial": "NARE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

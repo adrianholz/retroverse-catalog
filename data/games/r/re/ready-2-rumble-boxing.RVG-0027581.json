@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027581",
+  "title": "Ready 2 Rumble Boxing",
+  "releases": [
+    {
+      "id": "RVR-0028245",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Ready 2 Rumble Boxing (Europe) (En,Fr,De)",
+          "serial": "T-9704D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ready 2 Rumble Boxing (UK)",
+          "serial": "T-9704D-05",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ready 2 Rumble Boxing (USA)",
+          "serial": "T-9704N",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ready 2 Rumble Boxing (USA) (Rerelease)",
+          "serial": "T-9704N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

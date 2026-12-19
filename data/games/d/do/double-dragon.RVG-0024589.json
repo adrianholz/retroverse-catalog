@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0024589",
+  "title": "Double Dragon",
+  "developer": "Tecmo",
+  "releases": [
+    {
+      "id": "RVR-0025236",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Double Dragon (USA, Europe) (Unl)",
+          "hash": "6c34e2fd2b6800194dfad16fadaef820",
+          "serial": "ACLD009-00",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050691",
+      "system": "lynx",
+      "versions": [
+        {
+          "name": "Double Dragon (USA, Europe)",
+          "hash": "0e91b7ed60bb47d569ba24df671ad3a3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

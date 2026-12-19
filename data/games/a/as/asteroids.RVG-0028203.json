@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0028203",
+  "title": "Asteroids",
+  "releases": [
+    {
+      "id": "RVR-0028867",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Asteroids (Europe)",
+          "serial": "SLES-01418",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asteroids (France)",
+          "serial": "SLES-01468",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asteroids (Germany)",
+          "serial": "SLES-01469",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asteroids (Italy)",
+          "serial": "SLES-01470",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asteroids (USA)",
+          "serial": "SLUS-00773",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

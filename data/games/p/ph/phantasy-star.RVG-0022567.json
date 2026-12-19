@@ -1,0 +1,50 @@
+{
+  "id": "RVG-0022567",
+  "title": "Phantasy Star",
+  "year": 1987,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022833",
+      "system": "mastersystem",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Phantasy Star (Brazil)",
+          "hash": "1b69716f9f4053e1533f654c091ae410",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star (Japan)",
+          "hash": "dfebc48dfe8165202b7f002d8bac477b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star (Japan) (Rev 1)",
+          "hash": "14c59604768b33175362cc592cb75ead",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star (USA, Europe)",
+          "hash": "5ba9114edea5deb5282fd9ad7d4b2d62",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star (USA, Europe) (Rev A)",
+          "hash": "1110938df80f4e44c8213d7f85cfb5e6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star (World) (En) (Sega Ages)",
+          "hash": "25bb6453a87521df1ea8d1bce4189da0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star (World) (Ja) (Sega Ages)",
+          "hash": "1777bf6df3331e2391835ed62a037de8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

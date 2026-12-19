@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0047336",
+  "title": "Need for Speed - Shift",
+  "releases": [
+    {
+      "id": "RVR-0048000",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Need for Speed - Shift (Europe) (En,Fr,De,Es,It,Nl,Pl,Ru,Cs,Hu)",
+          "serial": "EA-2228",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Shift (Europe, Australia)",
+          "serial": "EA-2228",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Shift (Japan)",
+          "serial": "EA-2228",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Shift (USA) (En,Fr,Es)",
+          "serial": "EA-2228",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0039816",
+  "title": "Thrillville",
+  "releases": [
+    {
+      "id": "RVR-0040480",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Thrillville (Europe)",
+          "serial": "SLES-54455",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thrillville (Europe) (En,Es,It)",
+          "serial": "SLES-54517",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thrillville (Europe) (Fr,De)",
+          "serial": "SLES-54516",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thrillville (USA) (v1.03)",
+          "serial": "SLUS-21413",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thrillville (USA) (v2.00)",
+          "serial": "SLUS-21413",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0008034",
+  "title": "World Bowling",
+  "developer": "Athena",
+  "releases": [
+    {
+      "id": "RVR-0008221",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "World Bowling (Japan) (En)",
+          "hash": "70daec5b8cdf7e870a8b21a1b1253945",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Bowling (USA)",
+          "hash": "e8d2a7833fd082f8cc62277d02e84a30",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

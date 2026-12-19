@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0036564",
+  "title": "Juiced",
+  "releases": [
+    {
+      "id": "RVR-0037228",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Juiced (Europe, Australia) (En,Fr,De,Es)",
+          "serial": "SLES-53044",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Juiced (Italy)",
+          "serial": "SLES-53151",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Juiced (Korea)",
+          "serial": "SLKA-25283",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Juiced (USA)",
+          "serial": "SLUS-20872, SLUS-20872GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

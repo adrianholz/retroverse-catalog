@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010916",
+  "title": "Gekido Advance - Kintaro's Revenge",
+  "year": 2002,
+  "developer": "NAPS Team",
+  "releases": [
+    {
+      "id": "RVR-0011150",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Gekido Advance - Kintaro's Revenge (Europe) (En,Fr,De,Es,It)",
+          "hash": "cdde24e4b71ac0cb1cf32bab1374f64a",
+          "serial": "AGEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gekido Advance - Kintaro's Revenge (USA)",
+          "hash": "f58a7e485676f66c1c88126675d57eff",
+          "serial": "AGEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

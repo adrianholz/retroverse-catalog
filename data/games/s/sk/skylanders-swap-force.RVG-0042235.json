@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042235",
+  "title": "Skylanders - Swap Force",
+  "releases": [
+    {
+      "id": "RVR-0042899",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Skylanders - Swap Force (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)",
+          "serial": "BLES-01860",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skylanders - Swap Force (Russia)",
+          "serial": "BLES-01966",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skylanders - Swap Force (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31076",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

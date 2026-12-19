@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0011352",
+  "title": "Megaman - Battle Network 5 - Team Protoman",
+  "developer": "Capcom Production Studio 2",
+  "releases": [
+    {
+      "id": "RVR-0011591",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Megaman - Battle Network 5 - Team Protoman (Europe)",
+          "hash": "a1b8d71fa43915d37b955a2b1a0ed80a",
+          "serial": "BRBP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Megaman - Battle Network 5 - Team Protoman (Europe) (Virtual Console)",
+          "hash": "5405a66d7b053281e4d48afb1e31c270",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

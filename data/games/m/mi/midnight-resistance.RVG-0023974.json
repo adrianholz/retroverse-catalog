@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0023974",
+  "title": "Midnight Resistance",
+  "year": 1990,
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0024500",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Midnight Resistance (Japan)",
+          "hash": "f02a5c603dd2f07864d5c85d21268d74",
+          "serial": "T-13043-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midnight Resistance (USA)",
+          "hash": "809534b635e726f57bf1d95f3e6d7468",
+          "serial": "T-13016-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midnight Resistance (World) (Evercade)",
+          "hash": "f4e3a8bde41d0da5134a4104f2d794c2",
+          "serial": "T-13016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

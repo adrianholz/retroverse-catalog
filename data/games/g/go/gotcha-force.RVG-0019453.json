@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019453",
+  "title": "Gotcha Force",
+  "releases": [
+    {
+      "id": "RVR-0019704",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Gotcha Force (Europe) (En,Fr,De)",
+          "serial": "DL-DOL-GG4P-EUR, DL-DOL-GG4P-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gotcha Force (Japan)",
+          "serial": "DL-DOL-GG4J-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gotcha Force (USA)",
+          "serial": "DL-DOL-GG4E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022624",
+  "title": "Sonic Spinball",
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022892",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Sonic Spinball (Europe, Brazil) (En)",
+          "hash": "21b4bcf6b259d4550912ad6f4aeaf550",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023686",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Sonic Spinball (USA, Europe, Brazil) (En)",
+          "hash": "8e3b44fda375ad9748b678e9c6b45502",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

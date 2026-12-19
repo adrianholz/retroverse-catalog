@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029152",
+  "title": "Disney's Dinosaur",
+  "releases": [
+    {
+      "id": "RVR-0029816",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Disney's Dinosaur (Europe) (En,Nl,Sv,No,Da,Fi)",
+          "serial": "SLES-02864",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's Dinosaur (USA)",
+          "serial": "SLUS-01167",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

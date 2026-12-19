@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044398",
+  "title": "Soulcalibur - Broken Destiny",
+  "releases": [
+    {
+      "id": "RVR-0045062",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Soulcalibur - Broken Destiny (Europe) (En,Ja,Fr,De,Es,It,Ru)",
+          "serial": "ULES-01298",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur - Broken Destiny (Japan, Asia) (En,Ja,Fr,De,Es,It,Ru)",
+          "serial": "UCAS-40275, UCKS-45126, ULJS-00202",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur - Broken Destiny (USA) (En,Ja,Fr,De,Es,It,Ru)",
+          "serial": "ULUS-10457",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

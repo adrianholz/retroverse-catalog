@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038270",
+  "title": "Pride FC - Fighting Championships",
+  "releases": [
+    {
+      "id": "RVR-0038934",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Pride FC - Fighting Championships (Europe)",
+          "serial": "SLES-51371",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pride FC - Fighting Championships (Korea)",
+          "serial": "SLKA-25059",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pride FC - Fighting Championships (USA)",
+          "serial": "SLUS-20406",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

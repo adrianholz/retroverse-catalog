@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011741",
+  "title": "Rockman Zero 3",
+  "year": 2004,
+  "developer": "Inti Creates",
+  "releases": [
+    {
+      "id": "RVR-0011985",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Rockman Zero 3 (Japan)",
+          "hash": "aa9aeea52de34b25351e76d70bfbe2b8",
+          "serial": "BZ3J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman Zero 3 (Japan) (Virtual Console)",
+          "hash": "6a4f0c3e9d9024ebcaebc29cc3692559",
+          "serial": "BZ3J",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

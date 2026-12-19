@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0005105",
+  "title": "Seiken Densetsu 2",
+  "developer": "Square",
+  "releases": [
+    {
+      "id": "RVR-0005141",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Seiken Densetsu 2 (Japan)",
+          "hash": "0836745a2275bad48e0f98a7925fe4a2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Seiken Densetsu 2 (Japan) (Rev 1) (Seiken Densetsu Collection)",
+          "hash": "df338637fe88ca841d4e1cad75b29b0a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Seiken Densetsu 2 (Japan) (Rev 1) (Virtual Console)",
+          "hash": "d78e16a0bb368a4a7e6c2dd0ce5589c6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

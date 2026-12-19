@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0023602",
+  "title": "Columns",
+  "releases": [
+    {
+      "id": "RVR-0024059",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Columns (Japan) (En)",
+          "hash": "2ac307fcd67ab5fc1cbd29bb245196a3",
+          "serial": "00054035-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Columns (USA, Europe)",
+          "hash": "b92d1477992ca143e02bf90ab2e2a118",
+          "serial": "00054035-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Columns (USA, Europe) (Sega Channel)",
+          "hash": "94b2079afe2a55e20135618bc5a947a9",
+          "serial": "00054035-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Columns (World) (Sega Ages)",
+          "hash": "7911c61746879d191497064ed7cda400",
+          "serial": "00054035-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

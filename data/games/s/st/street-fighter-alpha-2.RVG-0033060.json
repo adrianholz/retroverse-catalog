@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033060",
+  "title": "Street Fighter Alpha 2",
+  "releases": [
+    {
+      "id": "RVR-0033724",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Street Fighter Alpha 2 (Europe)",
+          "serial": "SLES-00496",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter Alpha 2 (USA)",
+          "serial": "SLUS-00258",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter Alpha 2 (USA) (Rev 1)",
+          "serial": "SLUS-00258",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

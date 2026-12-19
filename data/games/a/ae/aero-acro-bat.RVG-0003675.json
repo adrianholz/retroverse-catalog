@@ -1,0 +1,55 @@
+{
+  "id": "RVG-0003675",
+  "title": "Aero the Acro-Bat",
+  "year": 1993,
+  "developer": "Iguana Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0003687",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Aero the Acro-Bat (Europe)",
+          "hash": "9fa0ce0d6915e6fb1a25a44e1d9221d4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aero the Acro-Bat (USA)",
+          "hash": "055fb50b90ea0ef5946cbc191f3d2900",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aero the Acro-Bat (World) (Evercade)",
+          "hash": "17dadead27b05853459b205f2028ad9c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023875",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Aero the Acro-Bat (Europe)",
+          "hash": "dcab366c82c65fe8c463aac9f5c7a469",
+          "serial": "T-15056-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aero the Acro-Bat (Europe) (Sample)",
+          "hash": "4e6f3e3db882f24a377c44c64cf30564",
+          "serial": "T-15056-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aero the Acro-Bat (USA)",
+          "hash": "50f04f5c4c10158b757856f3d6845858",
+          "serial": "T-15056-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

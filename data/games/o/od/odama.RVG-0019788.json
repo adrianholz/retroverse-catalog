@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019788",
+  "title": "Odama",
+  "releases": [
+    {
+      "id": "RVR-0020039",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Odama (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GOOP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Odama (Japan) (Rev 1)",
+          "serial": "DL-DOL-GOOJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Odama (USA) (Rev 1)",
+          "serial": "DL-DOL-GOOE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

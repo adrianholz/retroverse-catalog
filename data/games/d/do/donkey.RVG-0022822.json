@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0022822",
+  "title": "Donkey",
+  "releases": [
+    {
+      "id": "RVR-0023094",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Donkey (World) (Aftermarket) (Unl)",
+          "hash": "f674466624b88035cd3ee41585b82f67",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "47280e4a33d4c354ab550222aadb606b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey (World) (v1.2) (Aftermarket) (Unl)",
+          "hash": "026f5013a431bdd5903506b7c43df84b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

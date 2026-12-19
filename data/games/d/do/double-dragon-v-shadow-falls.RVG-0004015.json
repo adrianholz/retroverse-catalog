@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0004015",
+  "title": "Double Dragon V - The Shadow Falls",
+  "year": 1994,
+  "developer": "Leland Interactive Media",
+  "releases": [
+    {
+      "id": "RVR-0004038",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Double Dragon V - The Shadow Falls (Europe)",
+          "hash": "43adb401c1003499df8665fa2cad3e85",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Double Dragon V - The Shadow Falls (USA)",
+          "hash": "306fe638317aee4843fdc8ede55f1c6f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024137",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Double Dragon V - The Shadow Falls (USA)",
+          "hash": "0b2d342a98a3436faceaf539cbedf698",
+          "serial": "T-97106-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

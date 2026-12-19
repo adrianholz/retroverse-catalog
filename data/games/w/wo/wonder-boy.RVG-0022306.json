@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0022306",
+  "title": "Wonder Boy",
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022559",
+      "system": "sg1000",
+      "versions": [
+        {
+          "name": "Wonder Boy (Japan) (Rev 1)",
+          "hash": "d26fabfe84ad40ae04a2cd3dc6cf75df",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wonder Boy (Japan, Australia) (Ja)",
+          "hash": "76f29fee0cd3af921e488a276dace636",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0022960",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Wonder Boy (Japan, Europe) (En)",
+          "hash": "a4e48850bf8799cfac74b1d33f5900b5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wonder Boy (USA, Europe, Brazil) (En) (Rev 1)",
+          "hash": "7e805aa51bfb5f206c950a32ebcdab7c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

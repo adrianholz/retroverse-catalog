@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0022400",
+  "title": "Cheese Cat-astrophe Starring Speedy Gonzales",
+  "year": 1995,
+  "developer": "Cryo Interactive",
+  "releases": [
+    {
+      "id": "RVR-0022658",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Cheese Cat-astrophe Starring Speedy Gonzales (Europe, Brazil) (En,Fr,De,Es)",
+          "hash": "f90b86478445d220d386460e55f3b74f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023407",
+      "system": "gamegear",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Cheese Cat-Astrophe Starring Speedy Gonzales (USA, Europe, Brazil) (En,Fr,De,Es)",
+          "hash": "63af90497bdac40ce4217c5133037a51",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

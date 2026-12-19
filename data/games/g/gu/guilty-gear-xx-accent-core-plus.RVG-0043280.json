@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043280",
+  "title": "Guilty Gear XX Accent Core Plus",
+  "releases": [
+    {
+      "id": "RVR-0043944",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Guilty Gear XX Accent Core Plus (Europe)",
+          "serial": "ULES-01394/E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear XX Accent Core Plus (Japan)",
+          "serial": "ULJM-05355",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear XX Accent Core Plus (USA)",
+          "serial": "ULUS-10409",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

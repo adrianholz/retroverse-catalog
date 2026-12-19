@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000934",
+  "title": "Magmax",
+  "year": 1986,
+  "developer": "Nihon Bussan",
+  "releases": [
+    {
+      "id": "RVR-0000934",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Magmax (Japan)",
+          "hash": "8ef1b34b31f5ae79e3a62ceaebcf80b5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magmax (USA)",
+          "hash": "acd1b9c97b312fe4ea6422a525c72dab",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

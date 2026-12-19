@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006497",
+  "title": "Major League Baseball Featuring Ken Griffey Jr.",
+  "year": 1998,
+  "developer": "Angel Studios",
+  "releases": [
+    {
+      "id": "RVR-0006543",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Major League Baseball Featuring Ken Griffey Jr. (Australia)",
+          "hash": "152b9939a5f50734d5401980028856b4",
+          "serial": "NKGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Major League Baseball Featuring Ken Griffey Jr. (USA)",
+          "hash": "764f22ad3d0f59667a7f083d2f789b31",
+          "serial": "NKGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

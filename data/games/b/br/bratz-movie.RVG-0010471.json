@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0010471",
+  "title": "Bratz - The Movie",
+  "year": 2007,
+  "developer": "Barking Lizard Technologies",
+  "releases": [
+    {
+      "id": "RVR-0010695",
+      "system": "gba",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "Bratz - The Movie (Europe)",
+          "hash": "e192f69d5fe9098cc0ee4f85aeedb4eb",
+          "serial": "BBUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - The Movie (Europe) (Es,It)",
+          "hash": "bf585f54686e2b5f55d97d624a8a3e28",
+          "serial": "BBUX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - The Movie (Germany)",
+          "hash": "794c177c712c030bce32a85dda73cb36",
+          "serial": "BBUD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - The Movie (USA)",
+          "hash": "33de786f427b47750aaed814c761c5b9",
+          "serial": "BBUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

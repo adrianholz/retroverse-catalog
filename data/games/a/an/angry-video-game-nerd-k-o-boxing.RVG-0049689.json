@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049689",
+  "title": "Angry Video Game Nerd K.O. Boxing",
+  "developer": "Devin Cook",
+  "releases": [
+    {
+      "id": "RVR-0050399",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Angry Video Game Nerd K.O. Boxing (World) (NTSC) (Aftermarket) (Unl)",
+          "hash": "6a7e6fc102bf7459f89419c548a79e2c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Angry Video Game Nerd K.O. Boxing (World) (PAL 60hz) (Aftermarket) (Unl)",
+          "hash": "27279303df0884b2423c2ed1fb7ddc92",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

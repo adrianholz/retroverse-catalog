@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023312",
+  "title": "Sonic Drift",
+  "year": 1994,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0023683",
+      "system": "gamegear",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Sonic Drift (Japan) (En)",
+          "hash": "8093ef0eeb147f2a938fae3e5a26d8b3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Drift (Japan) (En) (Auto Demo)",
+          "hash": "db3e87dc719c5d6f13859eee81cca297",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

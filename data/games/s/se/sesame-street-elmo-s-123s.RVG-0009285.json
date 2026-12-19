@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0009285",
+  "title": "Sesame Street - Elmo's 123s",
+  "developer": "Bonsai Entertainment Corp",
+  "releases": [
+    {
+      "id": "RVR-0009503",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Sesame Street - Elmo's 123s (Europe) (GB Compatible)",
+          "hash": "023b5dbe9c3dcb3bc11ab388e8a40fe3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sesame Street - Elmo's 123s (USA) (GB Compatible)",
+          "hash": "f7e5f82ff68aa678b92e41159db34e90",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

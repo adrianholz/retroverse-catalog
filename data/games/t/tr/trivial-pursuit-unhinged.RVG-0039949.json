@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039949",
+  "title": "Trivial Pursuit - Unhinged",
+  "releases": [
+    {
+      "id": "RVR-0040613",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Trivial Pursuit - Unhinged (Europe) (En,Es,It)",
+          "serial": "SLES-52544",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Trivial Pursuit - Unhinged (Europe) (En,Fr,De)",
+          "serial": "SLES-52504",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Trivial Pursuit - Unhinged (USA)",
+          "serial": "SLUS-20791",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

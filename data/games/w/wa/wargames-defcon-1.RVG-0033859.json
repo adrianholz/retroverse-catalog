@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033859",
+  "title": "WarGames - Defcon 1",
+  "releases": [
+    {
+      "id": "RVR-0034523",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "WarGames - Defcon 1 (Europe) (En,Fr,De)",
+          "serial": "SLES-00978",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WarGames - Defcon 1 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-00978",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WarGames - Defcon 1 (USA)",
+          "serial": "SLUS-00599",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

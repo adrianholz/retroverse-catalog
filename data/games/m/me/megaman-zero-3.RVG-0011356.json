@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011356",
+  "title": "Megaman Zero 3",
+  "year": 2004,
+  "developer": "Inti Creates",
+  "releases": [
+    {
+      "id": "RVR-0011595",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Megaman Zero 3 (Europe)",
+          "hash": "9ce73ff9aa1473f250d103c1bdbbd738",
+          "serial": "BZ3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Megaman Zero 3 (Europe) (Virtual Console)",
+          "hash": "cad17987af79a57e44ff18a892d1aa70",
+          "serial": "BZ3P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

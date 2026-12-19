@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0022277",
+  "title": "Monaco GP",
+  "year": 1983,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022530",
+      "system": "sg1000",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Monaco GP (Japan) (Rev 1)",
+          "hash": "74121fd6f1024ee3d3f5d1db29956d7d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monaco GP (Japan, Europe) (Ja) (Rev 2)",
+          "hash": "cda3731948a50bb396b380f7fc82ec12",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monaco GP (Japan, Europe, Australia, New Zealand) (Ja)",
+          "hash": "943bca1e51476b646f19c17a9d9ab42c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

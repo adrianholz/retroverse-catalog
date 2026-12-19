@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041396",
+  "title": "The Last of Us",
+  "releases": [
+    {
+      "id": "RVR-0042060",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Last of Us, The (Asia) (En,Zh,Ko)",
+          "serial": "BCAS-25015, BCKS-15013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Last of Us, The (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,El,Cs,Tr)",
+          "serial": "BCES-01584",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Last of Us, The (Europe) (En,Pl,Ru)",
+          "serial": "BCES-01585",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Last of Us, The (Japan) (En,Ja)",
+          "serial": "BCJS-37010, BCJS-75004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Last of Us, The (USA) (En,Fr,Es,Pt)",
+          "serial": "BCUS-98174",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

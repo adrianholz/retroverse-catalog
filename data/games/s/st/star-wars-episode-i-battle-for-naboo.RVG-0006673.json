@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006673",
+  "title": "Star Wars Episode I - Battle for Naboo",
+  "year": 2000,
+  "developer": "Factor 5",
+  "releases": [
+    {
+      "id": "RVR-0006719",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Star Wars Episode I - Battle for Naboo (Europe)",
+          "hash": "0bd1f7bb9f4b02520e4e9285c809f099",
+          "serial": "NNAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars Episode I - Battle for Naboo (USA)",
+          "hash": "3cb88b934572e7520f35e5458798775b",
+          "serial": "NNAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

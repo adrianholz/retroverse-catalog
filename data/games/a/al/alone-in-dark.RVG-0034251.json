@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0034251",
+  "title": "Alone in the Dark",
+  "releases": [
+    {
+      "id": "RVR-0034915",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Alone in the Dark (Europe)",
+          "serial": "SLES-54884",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alone in the Dark (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-55207",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alone in the Dark (Italy) (En,Fr,De,Es,It)",
+          "serial": "SLES-54883",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alone in the Dark (USA)",
+          "serial": "SLUS-21690",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

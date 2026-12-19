@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033569",
+  "title": "Total Eclipse Turbo",
+  "releases": [
+    {
+      "id": "RVR-0034233",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Total Eclipse Turbo (Europe)",
+          "serial": "SLES-00046",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Total Eclipse Turbo (Japan)",
+          "serial": "SLPS-00105",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Total Eclipse Turbo (USA)",
+          "serial": "SLUS-00021",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

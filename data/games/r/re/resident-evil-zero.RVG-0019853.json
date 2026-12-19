@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019853",
+  "title": "Resident Evil Zero",
+  "releases": [
+    {
+      "id": "RVR-0020104",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Resident Evil Zero (Europe) (En,Fr,De,Es,It) (Disc 1)",
+          "serial": "DL-DOL-GBZP-0-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil Zero (Europe) (En,Fr,De,Es,It) (Disc 2)",
+          "serial": "DL-DOL-GBZP-1-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil Zero (USA) (Disc 1)",
+          "serial": "DL-DOL-GBZE-0-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil Zero (USA) (Disc 2)",
+          "serial": "DL-DOL-GBZE-1-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

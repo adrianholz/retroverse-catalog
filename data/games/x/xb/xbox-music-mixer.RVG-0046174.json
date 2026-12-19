@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046174",
+  "title": "Xbox Music Mixer",
+  "releases": [
+    {
+      "id": "RVR-0046838",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Xbox Music Mixer (Europe, Australia) (En,Fr,De)",
+          "serial": "MS-090",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xbox Music Mixer (Japan) (En,Ja)",
+          "serial": "MS-090",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xbox Music Mixer (USA)",
+          "serial": "MS-090",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

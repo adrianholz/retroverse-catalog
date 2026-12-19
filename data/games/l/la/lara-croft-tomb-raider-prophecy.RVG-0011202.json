@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0011202",
+  "title": "Lara Croft Tomb Raider - The Prophecy",
+  "year": 2002,
+  "releases": [
+    {
+      "id": "RVR-0011439",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Lara Croft Tomb Raider - The Prophecy (Europe) (En,Fr,De,Es,It)",
+          "hash": "627fb1625974c4d04e9e38ced12795ce",
+          "serial": "AL9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lara Croft Tomb Raider - The Prophecy (Japan)",
+          "hash": "49e1af3afe0f16cd695def502120b380",
+          "serial": "AUTJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lara Croft Tomb Raider - The Prophecy (USA) (En,Fr,De,Es,It)",
+          "hash": "ba38712ad91c6c0287298d4c53ad48b1",
+          "serial": "AL9E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

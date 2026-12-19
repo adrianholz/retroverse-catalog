@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0008927",
+  "title": "Magi Nation",
+  "year": 2001,
+  "developer": "Interactive Imagination",
+  "releases": [
+    {
+      "id": "RVR-0009140",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Magi Nation (USA)",
+          "hash": "1624f857098ca278b15629914f48352b",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0011503",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Magi Nation (Japan)",
+          "hash": "27ebadff2f3b46ae0bf7a198b5f29952",
+          "serial": "A2IJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

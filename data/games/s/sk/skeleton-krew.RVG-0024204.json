@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024204",
+  "title": "Skeleton Krew",
+  "year": 1995,
+  "developer": "Front Street Publishing",
+  "releases": [
+    {
+      "id": "RVR-0024796",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Skeleton Krew (Europe)",
+          "hash": "7ded2700acc1715153f630fa266e0e89",
+          "serial": "T-115036-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skeleton Krew (USA)",
+          "hash": "7e9a79a887c4edf56574d7a1cd72c5fd",
+          "serial": "T-115036-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

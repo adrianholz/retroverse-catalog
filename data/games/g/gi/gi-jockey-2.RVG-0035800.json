@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0035800",
+  "title": "GI Jockey 2",
+  "releases": [
+    {
+      "id": "RVR-0036464",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "GI Jockey 2 (Japan)",
+          "serial": "SLPM-62020, SLPM-62262",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GI Jockey 2 (Japan) (Taikenban)",
+          "serial": "SLPM-60125",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

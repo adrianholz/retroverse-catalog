@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007046",
+  "title": "Desert Strike - Return to the Gulf",
+  "year": 1995,
+  "developer": "Electronic Arts",
+  "releases": [
+    {
+      "id": "RVR-0007131",
+      "system": "gb",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Desert Strike - Return to the Gulf (Europe) (SGB Enhanced)",
+          "hash": "6b371b815a02c5e90836f314b1625b21",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Desert Strike - Return to the Gulf (USA) (SGB Enhanced)",
+          "hash": "a926508282da0b7889ab4f0947916068",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

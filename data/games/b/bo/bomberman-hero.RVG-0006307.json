@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006307",
+  "title": "Bomberman Hero",
+  "year": 1998,
+  "developer": "AI",
+  "releases": [
+    {
+      "id": "RVR-0006353",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Bomberman Hero (Europe)",
+          "hash": "f79ef0813157880ffbad6199e07579be",
+          "serial": "NBDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman Hero (USA)",
+          "hash": "ef2453bff7ad0c4bfa9ab0bd6324ebf3",
+          "serial": "NBDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

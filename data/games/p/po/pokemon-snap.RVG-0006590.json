@@ -1,0 +1,74 @@
+{
+  "id": "RVG-0006590",
+  "title": "Pokemon Snap",
+  "year": 1999,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0006636",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Pokemon Snap (Australia)",
+          "hash": "e5a0ca3dc54b38ea7fcd927e3cffad3b",
+          "serial": "NPFU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Snap (Europe)",
+          "hash": "f2a8106403d2bf9350bfeab08689d54a",
+          "serial": "NPFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Snap (France)",
+          "hash": "e9028f9ccc307806695dd81742d05d5d",
+          "serial": "NPFF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Snap (Germany)",
+          "hash": "144b8906dc40534cfbef6d7b994a982b",
+          "serial": "NPFD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Snap (Italy)",
+          "hash": "8e1968191dd27655c03be812cf041a95",
+          "serial": "NPFI",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Snap (Japan)",
+          "hash": "fbdd74ed68e6a0cd734562d56ccb752d",
+          "serial": "NPFJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Snap (Japan) (Rev 1) (Wii Virtual Console)",
+          "hash": "33fdab9712d9fea793a3ae44293999c3",
+          "serial": "NPFJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Snap (Spain)",
+          "hash": "a45d7115be5a06fd1567f9f913c3bdf8",
+          "serial": "NPFS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Snap (USA)",
+          "hash": "fc3c9329b7cdd67cf7650abf63b9a580",
+          "serial": "NPFE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Snap (USA) (LodgeNet)",
+          "hash": "031775e93a108f310c8242f3e7e1e8b0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

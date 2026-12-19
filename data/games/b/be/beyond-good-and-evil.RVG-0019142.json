@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019142",
+  "title": "Beyond Good & Evil",
+  "releases": [
+    {
+      "id": "RVR-0019393",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Beyond Good & Evil (Europe) (De,It)",
+          "serial": "DL-DOL-GGEX-EUU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beyond Good & Evil (Europe) (En,Es)",
+          "serial": "DL-DOL-GGEP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beyond Good & Evil (Europe) (Fr,Nl)",
+          "serial": "DL-DOL-GGEY-FAH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beyond Good & Evil (USA) (En,Es)",
+          "serial": "DL-DOL-GGEE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

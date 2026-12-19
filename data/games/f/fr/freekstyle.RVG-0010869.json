@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010869",
+  "title": "Freekstyle",
+  "year": 2003,
+  "developer": "Full Fat",
+  "releases": [
+    {
+      "id": "RVR-0011102",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Freekstyle (Europe) (En,Fr,De,Es,It)",
+          "hash": "1b1d09ff352571dac46b1790e000876d",
+          "serial": "BFSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Freekstyle (USA)",
+          "hash": "11289eeb3326a826cda771cee60b6b7f",
+          "serial": "BFSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

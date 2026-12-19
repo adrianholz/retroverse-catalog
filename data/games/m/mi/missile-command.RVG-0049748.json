@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049748",
+  "title": "Missile Command",
+  "year": 1982,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050479",
+      "system": "atari5200",
+      "year": 1982,
+      "versions": [
+        {
+          "name": "Missile Command (Europe) (Proto) (1982-04-04)",
+          "hash": "4e57104382c1c940f07666b7e7b13903",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Missile Command (USA)",
+          "hash": "972b6c0dbf5501cacfdc6665e86a796c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

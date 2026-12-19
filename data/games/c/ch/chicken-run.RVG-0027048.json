@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027048",
+  "title": "Chicken Run",
+  "releases": [
+    {
+      "id": "RVR-0027712",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Chicken Run (Europe) (Fr,De,Es,It)",
+          "serial": "T-36814D-87",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chicken Run (UK)",
+          "serial": "T-36814D-05",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chicken Run (USA)",
+          "serial": "T-36811N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

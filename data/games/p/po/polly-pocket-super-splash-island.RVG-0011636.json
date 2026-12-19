@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0011636",
+  "title": "Polly Pocket! - Super Splash Island",
+  "year": 2003,
+  "developer": "Dice",
+  "releases": [
+    {
+      "id": "RVR-0011878",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Polly Pocket! - Super Splash Island (Europe) (En,Fr,De,Es,It) (DSI)",
+          "hash": "24bc3d8a0ae721d6bdc745c761422b50",
+          "serial": "B3FP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Polly Pocket! - Super Splash Island (Europe) (En,Fr,De,Es,It) (Vivendi)",
+          "hash": "fb55cc8ae270aa9a18871602d3ae36cc",
+          "serial": "AOTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Polly Pocket! - Super Splash Island (USA) (DSI)",
+          "hash": "0d2a4b08c87137212ef39a4c7e9d44cc",
+          "serial": "B3FE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Polly Pocket! - Super Splash Island (USA) (Vivendi)",
+          "hash": "d53ca7a7f09e222722e110445e1a4e6c",
+          "serial": "AOTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

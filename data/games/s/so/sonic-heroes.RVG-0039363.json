@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039363",
+  "title": "Sonic Heroes",
+  "releases": [
+    {
+      "id": "RVR-0040027",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Sonic Heroes (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-51950",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Heroes (Japan, Asia) (En,Ja,Fr,De,Es,It)",
+          "serial": "SLAJ-25027, SLPM-65431",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Heroes (Korea) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "SLKA-25122",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Heroes (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "SLUS-20718, SLUS-20718GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

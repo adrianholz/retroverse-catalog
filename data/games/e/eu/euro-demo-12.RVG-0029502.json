@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029502",
+  "title": "Euro Demo 12",
+  "releases": [
+    {
+      "id": "RVR-0030166",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Euro Demo 12 (Europe)",
+          "serial": "SCED-00364",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 12 (France)",
+          "serial": "SCED-00775",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 12 (Germany)",
+          "serial": "SCED-00677",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

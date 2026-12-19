@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049739",
+  "title": "The Last Starfighter",
+  "year": 1984,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050469",
+      "system": "atari5200",
+      "year": 1984,
+      "versions": [
+        {
+          "name": "Last Starfighter, The (USA) (Proto) (1984-05-08)",
+          "hash": "87f0f671a88d782860873b896c99a849",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Last Starfighter, The (USA) (Proto) (1984-05-21)",
+          "hash": "46264c86edf30666e28553bd08369b83",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

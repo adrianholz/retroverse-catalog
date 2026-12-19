@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002368",
+  "title": "Gruniozerca",
+  "releases": [
+    {
+      "id": "RVR-0002368",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Gruniozerca (World) (Pl) (NROM) (Aftermarket) (Unl)",
+          "hash": "4247a0ea00fba1013fbe195482127858",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gruniozerca (World) (Pl) (UOROM) (Aftermarket) (Unl)",
+          "hash": "678c840dd26a65418a56ca0073e6679e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

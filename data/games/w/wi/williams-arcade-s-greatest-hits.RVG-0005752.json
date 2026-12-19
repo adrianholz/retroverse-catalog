@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005752",
+  "title": "Williams Arcade's Greatest Hits",
+  "year": 1996,
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0005796",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Williams Arcade's Greatest Hits (Europe)",
+          "hash": "15af581af35fa1bbae2cee3de57a1662",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Williams Arcade's Greatest Hits (USA)",
+          "hash": "67f764afb3cd56cf3d96fb328353d511",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

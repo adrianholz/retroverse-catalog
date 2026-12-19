@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001678",
+  "title": "WWF King of the Ring",
+  "year": 1993,
+  "developer": "LJN",
+  "releases": [
+    {
+      "id": "RVR-0001678",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "WWF King of the Ring (Europe)",
+          "hash": "bd816c16307eebf34d0ec07cb539724f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF King of the Ring (USA)",
+          "hash": "611220fab4f1ef19c1ef8e76dc82502a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

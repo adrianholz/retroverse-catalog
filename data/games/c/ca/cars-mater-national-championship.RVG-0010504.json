@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010504",
+  "title": "Cars - Mater-National Championship",
+  "year": 2007,
+  "developer": "Tantalus Interactive",
+  "releases": [
+    {
+      "id": "RVR-0010732",
+      "system": "gba",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "Cars - Mater-National Championship (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "aaa5acb5b94fccc8f3de8fef3f1a22cb",
+          "serial": "BCPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cars - Mater-National Championship (USA) (En,Fr)",
+          "hash": "a9ed5e9ce8b27136133af666474fd42d",
+          "serial": "BCPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001404",
+  "title": "Snake's Revenge",
+  "year": 1990,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0001404",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Snake's Revenge (Europe)",
+          "hash": "d95bd864cffa3cdb5dbe1c450e799506",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Snake's Revenge (USA)",
+          "hash": "c381ae61ca0f76cbc68f9f6b71afe140",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Snake's Revenge (USA) (Metal Gear Solid Collection)",
+          "hash": "8873f1369a6d46d8af8c53d6880b2fa7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016727",
+  "title": "The Simpsons Game",
+  "releases": [
+    {
+      "id": "RVR-0016977",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Simpsons Game, The (Europe)",
+          "serial": "YSZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons Game, The (USA)",
+          "serial": "YSZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

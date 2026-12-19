@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007850",
+  "title": "StarHawk",
+  "developer": "NMS Software",
+  "releases": [
+    {
+      "id": "RVR-0008020",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "StarHawk (Europe)",
+          "hash": "c284b8a9019020336c89b680fb6552e4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "StarHawk (World) (Limited Run Games)",
+          "hash": "0e197969c69b529ebed89cfb736d1478",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

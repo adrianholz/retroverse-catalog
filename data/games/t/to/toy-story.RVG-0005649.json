@@ -1,0 +1,50 @@
+{
+  "id": "RVG-0005649",
+  "title": "Toy Story",
+  "year": 1995,
+  "developer": "Buena Vista Interactive",
+  "releases": [
+    {
+      "id": "RVR-0005691",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Toy Story (Europe) (En,Fr,De)",
+          "hash": "288555a2aafb42b3d44d7b2663d1a00b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toy Story (Europe) (En,Fr,De) (Toy Story Retro Roundup!)",
+          "hash": "7868b580fa19f11ee9d1a73b2414950a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toy Story (Japan)",
+          "hash": "fbce0804aa393ee5b6155b1e7553a5c1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toy Story (Japan) (Toy Story Retro Roundup!)",
+          "hash": "f15e7e3ff01006493069d262d4f7c10d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toy Story (USA)",
+          "hash": "df1d99115ce4a386054b511b62cd5cc6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toy Story (USA) (En,Fr,De) (Toy Story Retro Roundup!) (Definitive Edition)",
+          "hash": "a8dd17bbebd32c095e58db5d926ea40c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toy Story (USA) (Toy Story Retro Roundup!)",
+          "hash": "57669e0551dbef2d3de11d166f00cde9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

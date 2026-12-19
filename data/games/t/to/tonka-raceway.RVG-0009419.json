@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0009419",
+  "title": "Tonka Raceway",
+  "year": 1999,
+  "developer": "Morning Star Multimedia",
+  "releases": [
+    {
+      "id": "RVR-0009640",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Tonka Raceway (Europe)",
+          "hash": "618e8914445053d1bd0901ad5297f927",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tonka Raceway (USA)",
+          "hash": "476902451bd5da0f854a5c1681495b94",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tonka Raceway (USA) (Rumble Version)",
+          "hash": "e4e5488d10d69c4c12eb2a9a522ffc7b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

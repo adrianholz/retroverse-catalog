@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005308",
+  "title": "Super Buster Bros.",
+  "year": 1992,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0005347",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Super Buster Bros. (USA)",
+          "hash": "fd7addd338ead1937262e8d1b198bd09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Buster Bros. (USA) (Rev 1)",
+          "hash": "cd3b82704652014771ad1b86798676a2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

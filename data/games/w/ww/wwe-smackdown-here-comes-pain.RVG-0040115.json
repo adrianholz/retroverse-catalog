@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040115",
+  "title": "WWE SmackDown! Here Comes the Pain",
+  "releases": [
+    {
+      "id": "RVR-0040779",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "WWE SmackDown! Here Comes the Pain (Europe)",
+          "serial": "SLES-52036",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown! Here Comes the Pain (Korea)",
+          "serial": "SLKA-25116",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown! Here Comes the Pain (USA)",
+          "serial": "SLUS-20787",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

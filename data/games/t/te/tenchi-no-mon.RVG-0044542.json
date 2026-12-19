@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0044542",
+  "title": "Tenchi no Mon",
+  "year": 2005,
+  "releases": [
+    {
+      "id": "RVR-0045206",
+      "system": "psp",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Tenchi no Mon (Asia)",
+          "serial": "UCAS-40018",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tenchi no Mon (Japan)",
+          "serial": "UCJS-10010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tenchi no Mon (Japan) (Taikenban)",
+          "serial": "UCJM-95402",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

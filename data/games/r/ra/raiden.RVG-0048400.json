@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048400",
+  "title": "Raiden",
+  "year": 1991,
+  "developer": "Seibu Kaihatsu",
+  "releases": [
+    {
+      "id": "RVR-0049085",
+      "system": "pcengine",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Raiden (Japan) (En)",
+          "hash": "42a5e13cbfab0c54d30f8ca6831f62ed",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Raiden (USA)",
+          "hash": "5d08e419351cf3ee85e6536070cbb94f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

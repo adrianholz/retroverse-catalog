@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036597",
+  "title": "KOF2 - Maximum Impact II",
+  "releases": [
+    {
+      "id": "RVR-0037261",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "KOF2 - Maximum Impact II (Japan)",
+          "serial": "SLPS-25779",
+          "source": "libretro-database"
+        },
+        {
+          "name": "KOF2 - Maximum Impact II (Japan) (Shokai Seisanban)",
+          "serial": "SLPS-25609",
+          "source": "libretro-database"
+        },
+        {
+          "name": "KOF2 - Maximum Impact II (Japan) (Tentou-you Taikenban)",
+          "serial": "SLPM-61145",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

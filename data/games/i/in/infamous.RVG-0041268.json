@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0041268",
+  "title": "Infamous",
+  "releases": [
+    {
+      "id": "RVR-0041932",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Infamous (Asia) (En,Zh,Ko)",
+          "serial": "BCAS-20180, BCKS-10172",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Infamous (Europe) (Fr,De,Es,It,Nl)",
+          "serial": "BCES-00220",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Infamous (Europe, Australia) (En,Pt,Ru)",
+          "serial": "BCES-00609",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Infamous (Poland)",
+          "serial": "BCES-00591",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Infamous (USA) (En,Fr,Es) (v01.00)",
+          "serial": "BCUS-98119",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Infamous (USA, Canada) (En,Fr,Es) (v02.00)",
+          "serial": "BCUS-98119",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

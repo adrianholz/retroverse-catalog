@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040856",
+  "title": "Disney Bolt",
+  "releases": [
+    {
+      "id": "RVR-0041520",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Disney Bolt (Europe) (En,Es,It)",
+          "serial": "BLES-00414",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Bolt (Europe) (Fr,De,Nl)",
+          "serial": "BLES-00416",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Bolt (Russia)",
+          "serial": "BLES-00415",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Bolt (Scandinavia) (En,Sv,No,Da)",
+          "serial": "BLES-00417",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

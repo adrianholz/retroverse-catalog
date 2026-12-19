@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019184",
+  "title": "Capcom vs. SNK 2 EO",
+  "releases": [
+    {
+      "id": "RVR-0019435",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Capcom vs. SNK 2 EO (Japan) (Rev 1)",
+          "serial": "DL-DOL-GEOJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Capcom vs. SNK 2 EO (Japan) (Tentou Taikenban)",
+          "serial": "DL-DOL-DEOJ-DIS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Capcom vs. SNK 2 EO (USA)",
+          "serial": "DL-DOL-GEOE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

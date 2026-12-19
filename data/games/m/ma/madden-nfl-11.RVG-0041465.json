@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041465",
+  "title": "Madden NFL 11",
+  "releases": [
+    {
+      "id": "RVR-0042129",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Madden NFL 11 (Europe, Australia)",
+          "serial": "BLES-00916",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 11 (Japan)",
+          "serial": "BLJM-60259",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 11 (USA, Asia)",
+          "serial": "BLAS-50221, BLUS-30546",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

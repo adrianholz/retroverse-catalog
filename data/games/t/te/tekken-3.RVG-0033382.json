@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033382",
+  "title": "Tekken 3",
+  "releases": [
+    {
+      "id": "RVR-0034046",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tekken 3 (Europe, Australia)",
+          "serial": "SCES-01237",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken 3 (Japan) (Rev 1)",
+          "serial": "SLPS-91202",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken 3 (Japan, Asia)",
+          "serial": "SCPS-45213, SCPS-45215, SLPS-01300",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken 3 (USA)",
+          "serial": "SLUS-00402",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

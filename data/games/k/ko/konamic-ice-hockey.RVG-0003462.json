@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0003462",
+  "title": "Konamic Ice Hockey",
+  "year": 1988,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0003470",
+      "system": "fds",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Konamic Ice Hockey (Japan)",
+          "hash": "1794cd0f37280f8e2ccb5d79d381473f",
+          "serial": "HOC",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007490",
+      "system": "gb",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Konamic Ice Hockey (Japan)",
+          "hash": "127fd88142d69ac75368e9b59be70e05",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

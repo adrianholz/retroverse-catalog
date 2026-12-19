@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019613",
+  "title": "Looney Tunes - Back in Action",
+  "releases": [
+    {
+      "id": "RVR-0019864",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Looney Tunes - Back in Action (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GLNP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Looney Tunes - Back in Action (USA)",
+          "serial": "DL-DOL-GLNE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Looney Tunes - Back in Action (USA) (Rev 1)",
+          "serial": "DL-DOL-GLNE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

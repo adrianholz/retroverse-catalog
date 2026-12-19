@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046391",
+  "title": "Bulletstorm",
+  "releases": [
+    {
+      "id": "RVR-0047055",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Bulletstorm (Germany) (En,De)",
+          "serial": "EA-2287",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bulletstorm (Japan) (En,Ja)",
+          "serial": "EA-2287",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bulletstorm (USA, Europe) (En,Fr,De,Es,It,Pl,Ru)",
+          "serial": "EA-2287",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

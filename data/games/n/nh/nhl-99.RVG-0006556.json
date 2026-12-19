@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006556",
+  "title": "NHL 99",
+  "year": 1998,
+  "developer": "MBL Research",
+  "releases": [
+    {
+      "id": "RVR-0006602",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "NHL 99 (Europe) (En,De,Sv,Fi)",
+          "hash": "b7e41d34d209b6cfa92e3d622f911c4e",
+          "serial": "N9HP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 99 (USA)",
+          "hash": "a62fa044bcb5507d358424abda6419db",
+          "serial": "N9HE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

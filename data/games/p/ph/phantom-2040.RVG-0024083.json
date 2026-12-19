@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024083",
+  "title": "Phantom 2040",
+  "year": 1995,
+  "developer": "Viacom New Media",
+  "releases": [
+    {
+      "id": "RVR-0024646",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Phantom 2040 (Europe) (En,Fr,De)",
+          "hash": "46c86c8c4ab3dfd5db09fb23e2023b7b",
+          "serial": "T-139036-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantom 2040 (USA)",
+          "hash": "f2c111cae725e5b31775d04dd4c7b546",
+          "serial": "T-139036-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

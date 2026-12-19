@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0006976",
+  "title": "Bugs Bunny Collection",
+  "year": 1997,
+  "developer": "Kemco",
+  "releases": [
+    {
+      "id": "RVR-0007044",
+      "system": "gb",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Bugs Bunny Collection (Japan) (Rev 1) (SGB Enhanced)",
+          "hash": "d7da0896f856630a011ac160589912ce",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bugs Bunny Collection (Japan) (SGB Enhanced)",
+          "hash": "32628dd7b39919a3a5ab77b245cd6b63",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

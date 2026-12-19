@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049086",
+  "title": "Basic Math",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0049781",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Basic Math (Europe)",
+          "hash": "5f46d1ff6d7cdeb4b09c39d04dfd50a1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Basic Math (USA)",
+          "hash": "819aeeb9a2e11deb54e6de334f843894",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008793",
+  "title": "Inspector Gadget - Operation Madkactus",
+  "year": 2000,
+  "developer": "RFX Interactive",
+  "releases": [
+    {
+      "id": "RVR-0009000",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Inspector Gadget - Operation Madkactus (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "8b9a9f5125206b262348356be15bf598",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Inspector Gadget - Operation Madkactus (USA)",
+          "hash": "f9594360b2a4ed8745b63304063baabb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011298",
+  "title": "Marvel - Ultimate Alliance",
+  "year": 2006,
+  "developer": "Barking Lizards Technologies",
+  "releases": [
+    {
+      "id": "RVR-0011537",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Marvel - Ultimate Alliance (Europe) (En,It)",
+          "hash": "d64c95901c720f6dbf7b6dab929e617f",
+          "serial": "B4MP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel - Ultimate Alliance (USA)",
+          "hash": "1a9cc177b098fa1762b0e9872590916c",
+          "serial": "B4ME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

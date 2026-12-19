@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0052641",
+  "title": "Berzerk",
+  "year": 1982,
+  "developer": "Stern Electronics, Inc.",
+  "releases": [
+    {
+      "id": "RVR-0053529",
+      "system": "vectrex",
+      "year": 1982,
+      "versions": [
+        {
+          "name": "Berzerk (Europe) (Rev 2)",
+          "hash": "4cf69d28b334fb972b4c97397e92693a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Berzerk (USA)",
+          "hash": "640ae7bd4538bad11256999db68de5a0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

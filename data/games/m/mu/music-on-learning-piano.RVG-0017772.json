@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017772",
+  "title": "Music on - Learning Piano",
+  "releases": [
+    {
+      "id": "RVR-0018023",
+      "system": "dsi",
+      "versions": [
+        {
+          "name": "Music on - Learning Piano (Europe)",
+          "serial": "K88P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Music on - Learning Piano (USA)",
+          "serial": "K88E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

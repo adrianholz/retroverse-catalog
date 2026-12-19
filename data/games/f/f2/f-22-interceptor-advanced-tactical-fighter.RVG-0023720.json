@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0023720",
+  "title": "F-22 Interceptor - Advanced Tactical Fighter",
+  "year": 1991,
+  "developer": "Victor Interactive",
+  "releases": [
+    {
+      "id": "RVR-0024197",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "F-22 Interceptor - Advanced Tactical Fighter (Japan)",
+          "hash": "b89f6bc7f4983ab197d90b24fdcec4dc",
+          "serial": "T-50276-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-22 Interceptor - Advanced Tactical Fighter (USA) (Rev 1)",
+          "hash": "e9833cd1b7d9c1373b187871834c368e",
+          "serial": "T-50276-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-22 Interceptor - Advanced Tactical Fighter (USA, Europe) (F-202)",
+          "hash": "be69f522d81e1ce89ba7842d4216be76",
+          "serial": "T-50276-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

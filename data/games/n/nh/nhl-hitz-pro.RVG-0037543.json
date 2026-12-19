@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037543",
+  "title": "NHL Hitz Pro",
+  "releases": [
+    {
+      "id": "RVR-0038207",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "NHL Hitz Pro (Europe)",
+          "serial": "SLES-51840",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL Hitz Pro (USA)",
+          "serial": "SLUS-20691",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

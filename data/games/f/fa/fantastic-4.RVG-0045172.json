@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045172",
+  "title": "Fantastic 4",
+  "releases": [
+    {
+      "id": "RVR-0045836",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Fantastic 4 (Europe) (De,Nl)",
+          "serial": "AV-026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantastic 4 (Europe) (Fr,Es)",
+          "serial": "AV-026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantastic 4 (USA, Europe)",
+          "serial": "AV-026",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

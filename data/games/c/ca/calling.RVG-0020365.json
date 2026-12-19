@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020365",
+  "title": "Calling",
+  "releases": [
+    {
+      "id": "RVR-0020616",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Calling (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-SCAP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Calling (USA) (En,Fr,Es)",
+          "serial": "RVL-SCAE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

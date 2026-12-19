@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046194",
+  "title": "Yager",
+  "releases": [
+    {
+      "id": "RVR-0046858",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Yager (Europe) (En,Fr,De)",
+          "serial": "TQ-006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yager (Korea) (En,Fr,De)",
+          "serial": "TQ-006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yager (USA)",
+          "serial": "KB-006",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

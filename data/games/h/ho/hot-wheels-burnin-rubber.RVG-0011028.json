@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011028",
+  "title": "Hot Wheels - Burnin' Rubber",
+  "year": 2001,
+  "developer": "Altron",
+  "releases": [
+    {
+      "id": "RVR-0011264",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Hot Wheels - Burnin' Rubber (Europe) (En,Fr)",
+          "hash": "218700b79a0ae3e9d69abf00fe06eb97",
+          "serial": "AHWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hot Wheels - Burnin' Rubber (USA)",
+          "hash": "8ef10e6b20930b83f2ef3c11a1752793",
+          "serial": "AHWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

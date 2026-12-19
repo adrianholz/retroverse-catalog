@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0051843",
+  "title": "Lemmings",
+  "releases": [
+    {
+      "id": "RVR-0052645",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Lemmings (Europe)",
+          "serial": "810-0111, 810-0205, 810-0243",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lemmings (USA)",
+          "serial": "310690140-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

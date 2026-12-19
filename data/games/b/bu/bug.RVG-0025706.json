@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025706",
+  "title": "Bug!",
+  "releases": [
+    {
+      "id": "RVR-0026370",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Bug! (Europe)",
+          "serial": "MK81004-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bug! (USA)",
+          "serial": "81004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bug! (USA) (R)",
+          "serial": "81004",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0004755",
+  "title": "NCAA Final Four Basketball",
+  "year": 1994,
+  "developer": "Bitmasters",
+  "releases": [
+    {
+      "id": "RVR-0004785",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "NCAA Final Four Basketball (USA)",
+          "hash": "76a13ceb63c98ba797f7405c8bfe39e8",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024542",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "NCAA Final Four Basketball (USA)",
+          "hash": "6a76caa1fbe9c191ba614a3ebf807054",
+          "serial": "T-158016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

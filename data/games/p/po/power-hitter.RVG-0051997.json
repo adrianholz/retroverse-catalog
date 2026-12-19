@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0051997",
+  "title": "Power Hitter",
+  "releases": [
+    {
+      "id": "RVR-0052799",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Power Hitter (Europe)",
+          "serial": "810-0043, 814-0050, 815-0048",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Hitter (Europe) (Rev 1)",
+          "serial": "810-0043, 811-0017, 812-0060, 814-0050",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Hitter (USA)",
+          "serial": "310-690-081-2, 310690081-2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Hitter (USA) (Rev 1)",
+          "serial": "310690081-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

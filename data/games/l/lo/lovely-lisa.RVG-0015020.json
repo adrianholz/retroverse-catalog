@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015020",
+  "title": "Lovely Lisa",
+  "releases": [
+    {
+      "id": "RVR-0015270",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Lovely Lisa (Europe) (En,Fr,Es)",
+          "serial": "YLIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lovely Lisa (USA) (En,Fr,Es)",
+          "serial": "YLIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

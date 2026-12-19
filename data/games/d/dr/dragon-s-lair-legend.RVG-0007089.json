@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0007089",
+  "title": "Dragon's Lair - The Legend",
+  "year": 2001,
+  "developer": "MotiveTime",
+  "releases": [
+    {
+      "id": "RVR-0007176",
+      "system": "gb",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Dragon's Lair - The Legend (Europe)",
+          "hash": "c1ac652d62a6302d6c34814f7f703957",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon's Lair - The Legend (USA)",
+          "hash": "ae4fda03378a0584d45a4735c9d6290e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon's Lair - The Legend (World) (Incube8 Games)",
+          "hash": "9a715725639c7c9e6224812b68d372ae",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

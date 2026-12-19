@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039971",
+  "title": "Twin Caliber",
+  "releases": [
+    {
+      "id": "RVR-0040635",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Twin Caliber (Europe) (En,Fr,Es,It)",
+          "serial": "SLES-50986",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Twin Caliber (Germany) (En,Fr,De,Es,It)",
+          "serial": "SLES-51226",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Twin Caliber (Korea)",
+          "serial": "SLKA-25006",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

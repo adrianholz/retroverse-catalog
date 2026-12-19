@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041670",
+  "title": "Naruto Shippuden - Ultimate Ninja Storm 2",
+  "releases": [
+    {
+      "id": "RVR-0042334",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Naruto Shippuden - Ultimate Ninja Storm 2 (Asia)",
+          "serial": "BLAS-50262",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Naruto Shippuden - Ultimate Ninja Storm 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00952",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Naruto Shippuden - Ultimate Ninja Storm 2 (USA) (En,Fr,Es)",
+          "serial": "BLUS-30495",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "RVG-0000289",
+  "title": "Commando",
+  "year": 1985,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0000289",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Commando (USA)",
+          "hash": "7667cebf11c3d7a39575af91606bf412",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0049847",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Commando (Europe)",
+          "hash": "de1e9fb700baf8d2e5ae242bffe2dbda",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Commando (USA)",
+          "hash": "5d2cc33ca798783dee435eb29debf6d6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Commando (USA) (Alt)",
+          "hash": "61631c2f96221527e7da9802b4704f93",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050537",
+      "system": "atari7800",
+      "year": 1985,
+      "versions": [
+        {
+          "name": "Commando (Europe)",
+          "hash": "55da6c6c3974d013f517e725aa60f48e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Commando (USA)",
+          "hash": "2e8e28f6ad8b9b9267d518d880c73ebb",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053321",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Commando (USA)",
+          "hash": "9ff5833918a5accbfddc856258bc2d3b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

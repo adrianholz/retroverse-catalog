@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011104",
+  "title": "Justice League - Injustice for All",
+  "year": 2001,
+  "developer": "Saffire",
+  "releases": [
+    {
+      "id": "RVR-0011341",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Justice League - Injustice for All (Europe) (En,Fr,De,Es,It)",
+          "hash": "8d2f6a78e9cf3210ae22c5f111624e55",
+          "serial": "AJLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Justice League - Injustice for All (USA)",
+          "hash": "b2c954ccf09e408c55886b6686d39c6f",
+          "serial": "AJLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

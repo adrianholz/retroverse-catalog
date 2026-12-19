@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0045798",
+  "title": "SSX Tricky",
+  "releases": [
+    {
+      "id": "RVR-0046462",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "SSX Tricky (Europe) (En,Fr,De)",
+          "serial": "EA-004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX Tricky (Japan)",
+          "serial": "EA-004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX Tricky (Korea)",
+          "serial": "EA-004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX Tricky (USA)",
+          "serial": "EA-004",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

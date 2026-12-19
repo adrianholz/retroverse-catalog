@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003932",
+  "title": "Cybernator",
+  "year": 1993,
+  "developer": "Masaya Games",
+  "releases": [
+    {
+      "id": "RVR-0003955",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Cybernator (Europe)",
+          "hash": "38aeb2459240fde2affcc5c498721985",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cybernator (USA)",
+          "hash": "8376c1bfac08f6fbbf99f26abaee6da0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

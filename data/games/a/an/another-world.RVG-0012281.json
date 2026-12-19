@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0012281",
+  "title": "Another World",
+  "developer": "Magic Productions",
+  "releases": [
+    {
+      "id": "RVR-0012531",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Another World (World) (En,Fr) (v2.1) (Unl)",
+          "hash": "9cef2ca9fba8a4532629f8c7e7c9ddf8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Another World (World) (Fr) (v1.2) (Unl)",
+          "hash": "3b4b6b130e527beffed75f5bfc66552b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

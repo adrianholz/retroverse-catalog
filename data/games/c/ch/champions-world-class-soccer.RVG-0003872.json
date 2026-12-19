@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0003872",
+  "title": "Champions - World Class Soccer",
+  "year": 1994,
+  "developer": "Park Place Productions",
+  "releases": [
+    {
+      "id": "RVR-0003891",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Champions - World Class Soccer (Europe) (En,Fr,De,Es)",
+          "hash": "8e76a5e840d694c29b239f6483b646b0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Champions - World Class Soccer (Japan)",
+          "hash": "ff64d3429cc7d3920afb6414f1c875f6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Champions - World Class Soccer (USA) (En,Fr,De,Es)",
+          "hash": "6c28bac6c9d6d554782940f8d95b2391",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024028",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Champions World Class Soccer (World) (En,Fr,De,Es)",
+          "hash": "c54221bede5aef9e1cbba5b851e0ebdf",
+          "serial": "T-081296-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008938",
+  "title": "Mario Tennis",
+  "year": 2000,
+  "developer": "Camelot Software",
+  "releases": [
+    {
+      "id": "RVR-0009152",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Mario Tennis (Europe)",
+          "hash": "a320f9de83767bb1bc1bbbc6fbd96011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Tennis (USA)",
+          "hash": "50af67f7321d84bd052f0e793ee0613c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

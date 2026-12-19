@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017414",
+  "title": "Virtual Piano",
+  "releases": [
+    {
+      "id": "RVR-0017665",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Virtual Piano (USA) (Proto 1)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtual Piano (USA) (Proto 2)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

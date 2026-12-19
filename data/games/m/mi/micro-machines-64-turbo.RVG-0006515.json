@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006515",
+  "title": "Micro Machines 64 Turbo",
+  "year": 1999,
+  "developer": "Codemasters",
+  "releases": [
+    {
+      "id": "RVR-0006561",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Micro Machines 64 Turbo (Europe) (En,Fr,De,Es,It)",
+          "hash": "9a8465e302263d635557a14aa197fe3c",
+          "serial": "NV3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Micro Machines 64 Turbo (USA)",
+          "hash": "74eb415e16c333b252847a8e09432fd9",
+          "serial": "NV3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

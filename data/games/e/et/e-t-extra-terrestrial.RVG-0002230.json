@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002230",
+  "title": "E.T. - The Extra Terrestrial",
+  "releases": [
+    {
+      "id": "RVR-0002230",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "E.T. - The Extra Terrestrial (USA) (Aftermarket) (Unl)",
+          "hash": "e60b99e76c3cd11b6e12dd1a59f899ea",
+          "source": "libretro-database"
+        },
+        {
+          "name": "E.T. - The Extra Terrestrial (World) (Digital) (Aftermarket) (Unl)",
+          "hash": "d6b31d677dee46b922a37deb8d059dc3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

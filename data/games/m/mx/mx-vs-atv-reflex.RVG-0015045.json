@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015045",
+  "title": "MX vs ATV Reflex",
+  "releases": [
+    {
+      "id": "RVR-0015295",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "MX vs ATV Reflex (Europe) (En,Fr,De,Es,It)",
+          "serial": "BMXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MX vs ATV Reflex (USA) (En,Fr)",
+          "serial": "BMXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0017295",
+  "title": "Toy Story 3",
+  "releases": [
+    {
+      "id": "RVR-0017546",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Toy Story 3 (Europe) (En,Fr,De,Es,It,Nl) (NDSi Enhanced)",
+          "serial": "VT3V",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toy Story 3 (Europe) (En,Sv,No,Da,Fi) (NDSi Enhanced)",
+          "serial": "VT3X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toy Story 3 (Japan) (NDSi Enhanced)",
+          "serial": "VT3J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toy Story 3 (USA) (En,Fr,Es) (NDSi Enhanced)",
+          "serial": "VT3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

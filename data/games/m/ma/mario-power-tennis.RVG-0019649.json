@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019649",
+  "title": "Mario Power Tennis",
+  "releases": [
+    {
+      "id": "RVR-0019900",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Mario Power Tennis (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GOMP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Power Tennis (USA)",
+          "serial": "DL-DOL-GOME-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Power Tennis (USA) (Rev 1)",
+          "serial": "DL-DOL-GOME-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029532",
+  "title": "Euro Demo 39",
+  "releases": [
+    {
+      "id": "RVR-0030196",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Euro Demo 39 (Europe, Australia)",
+          "serial": "SCED-01149",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 39 (France)",
+          "serial": "SCED-01859",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

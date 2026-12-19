@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016972",
+  "title": "Superman Returns",
+  "releases": [
+    {
+      "id": "RVR-0017222",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Superman Returns (Europe) (En,Fr,De,Es,It)",
+          "serial": "ARPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Superman Returns (USA) (En,Fr,De,Es,It)",
+          "serial": "ARPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

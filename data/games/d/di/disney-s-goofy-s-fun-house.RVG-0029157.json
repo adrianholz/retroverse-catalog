@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029157",
+  "title": "Disney's Goofy's Fun House",
+  "releases": [
+    {
+      "id": "RVR-0029821",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Disney's Goofy's Fun House (Europe)",
+          "serial": "SLES-03178",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's Goofy's Fun House (Germany)",
+          "serial": "SLES-03639",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's Goofy's Fun House (USA)",
+          "serial": "SLUS-01209",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

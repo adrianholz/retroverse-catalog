@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0005093",
+  "title": "Sangokushi IV",
+  "year": 1994,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0005129",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Sangokushi IV (Japan)",
+          "hash": "9b333ba9c6010751229d38c4a4e0a46b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sangokushi IV (Japan) (Rev 1)",
+          "hash": "71d723637d25fef604c67c3d922bc63a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025664",
+      "system": "sega32x",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Sangokushi IV (Japan)",
+          "hash": "f4bb8844d77442dbb5bee78d0246b456",
+          "serial": "T-7601A-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

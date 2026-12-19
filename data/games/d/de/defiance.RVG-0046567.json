@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046567",
+  "title": "Defiance",
+  "releases": [
+    {
+      "id": "RVR-0047231",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Defiance (France) (En,Fr,De)",
+          "serial": "TY-2001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Defiance (Germany) (En,Fr,De)",
+          "serial": "TY-2001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Defiance (USA, Europe) (En,Fr,De)",
+          "serial": "TY-2001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

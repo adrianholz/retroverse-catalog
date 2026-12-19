@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0000943",
+  "title": "Maison Ikkoku",
+  "year": 1988,
+  "developer": "Micro Cabin",
+  "releases": [
+    {
+      "id": "RVR-0000943",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Maison Ikkoku (Japan)",
+          "hash": "bd6a7f2e7ad00feeb1dcf4cd27f155e4",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0049005",
+      "system": "pcengine",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Maison Ikkoku (Japan)",
+          "hash": "9a0a0e759f27f05f674e0830bfd2e835",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035404",
+  "title": "Dynasty Warriors 4 - Empires",
+  "releases": [
+    {
+      "id": "RVR-0036068",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Dynasty Warriors 4 - Empires (Europe)",
+          "serial": "SLES-52591",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dynasty Warriors 4 - Empires (France)",
+          "serial": "SLES-52593",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dynasty Warriors 4 - Empires (Germany)",
+          "serial": "SLES-52592",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dynasty Warriors 4 - Empires (USA)",
+          "serial": "SLUS-20938",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

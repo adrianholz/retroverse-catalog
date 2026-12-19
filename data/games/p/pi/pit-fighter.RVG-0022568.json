@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022568",
+  "title": "Pit-Fighter",
+  "year": 1990,
+  "developer": "The Kremlin",
+  "releases": [
+    {
+      "id": "RVR-0022834",
+      "system": "mastersystem",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Pit-Fighter (Brazil) (En)",
+          "hash": "5535108813e568e4dd84a425ff2e928b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pit-Fighter (Europe)",
+          "hash": "585aed13ba548d0258a457cd6768511b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

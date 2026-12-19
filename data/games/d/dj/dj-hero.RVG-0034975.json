@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034975",
+  "title": "DJ Hero",
+  "releases": [
+    {
+      "id": "RVR-0035639",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "DJ Hero (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-55577",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DJ Hero (USA) (En,Fr)",
+          "serial": "SLUS-21909, SLUS-21909B",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

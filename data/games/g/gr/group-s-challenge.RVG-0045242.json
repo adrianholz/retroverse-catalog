@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0045242",
+  "title": "Group S Challenge",
+  "releases": [
+    {
+      "id": "RVR-0045906",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Group S Challenge (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CC-005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Group S Challenge (USA)",
+          "serial": "CC-005",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0009312",
+  "title": "Snoopy Tennis",
+  "year": 2001,
+  "developer": "Mermaid Studios",
+  "releases": [
+    {
+      "id": "RVR-0009531",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Snoopy Tennis (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "d3c6c44a4f6021b4d5a6454a87af9a6c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Snoopy Tennis (Japan)",
+          "hash": "6def7d77e305997838c4b64b5163e3c2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Snoopy Tennis (USA) (En,Fr,Es)",
+          "hash": "56cbf668af5095a073e205a07987c82a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

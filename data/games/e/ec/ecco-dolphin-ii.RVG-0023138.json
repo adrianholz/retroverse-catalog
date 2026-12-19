@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0023138",
+  "title": "Ecco the Dolphin II",
+  "year": 1994,
+  "developer": "Novotrade",
+  "releases": [
+    {
+      "id": "RVR-0023446",
+      "system": "gamegear",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Ecco the Dolphin II (Japan)",
+          "hash": "e4e654aa1730565220120844dad6b444",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024176",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Ecco the Dolphin II (Japan)",
+          "hash": "0a18051c31d44d61cbf7a27dfc2a8d32",
+          "serial": "G-4123-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

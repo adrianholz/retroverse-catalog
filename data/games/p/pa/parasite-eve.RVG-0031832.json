@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0031832",
+  "title": "Parasite Eve",
+  "releases": [
+    {
+      "id": "RVR-0032496",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Parasite Eve (Japan) (Disc 1)",
+          "serial": "SLPS-01230",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Parasite Eve (Japan) (Disc 2)",
+          "serial": "SLPS-01231",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Parasite Eve (USA) (Disc 1)",
+          "serial": "SLUS-00662",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Parasite Eve (USA) (Disc 2)",
+          "serial": "SLUS-00668",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

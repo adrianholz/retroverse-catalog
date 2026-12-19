@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035319",
+  "title": "Dr. Dolittle",
+  "releases": [
+    {
+      "id": "RVR-0035983",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Dr. Dolittle (Australia)",
+          "serial": "SLES-54433/ANZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dr. Dolittle (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-54381",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dr. Dolittle (Europe) (En,Pt,Sv,No,Da,Fi,Pl)",
+          "serial": "SLES-54424",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

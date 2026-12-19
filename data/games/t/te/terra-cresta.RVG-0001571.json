@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001571",
+  "title": "Terra Cresta",
+  "year": 1986,
+  "developer": "Nichibutsu",
+  "releases": [
+    {
+      "id": "RVR-0001571",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Terra Cresta (Japan)",
+          "hash": "1f07276342128ac3e0ad1763fa2b403c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Terra Cresta (USA)",
+          "hash": "5f240c7ab89b7b45d14556b53a3863f8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

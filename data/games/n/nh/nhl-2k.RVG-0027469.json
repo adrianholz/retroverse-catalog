@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027469",
+  "title": "NHL 2K",
+  "releases": [
+    {
+      "id": "RVR-0028133",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "NHL 2K (Europe)",
+          "serial": "MK-51025-06, MK-51025-89",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 2K (USA, Canada)",
+          "serial": "51025, 51124",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0013954",
+  "title": "G-Force",
+  "releases": [
+    {
+      "id": "RVR-0014204",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "G-Force (Europe) (De,It)",
+          "serial": "CFAX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "G-Force (Europe) (En,Fr,Es,Nl)",
+          "serial": "CFAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "G-Force (Europe) (En,Sv,No,Da)",
+          "serial": "CFAY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "G-Force (USA) (En,Fr,Es)",
+          "serial": "CFAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

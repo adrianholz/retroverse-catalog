@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0052429",
+  "title": "Video Hustler",
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0053284",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Video Hustler (USA) (Proto 1)",
+          "hash": "95f8000444fd86ef02ee39ae265bdba0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Video Hustler (USA) (Proto 2)",
+          "hash": "7f8bbd4a62aedab44e4cc115a6edc637",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

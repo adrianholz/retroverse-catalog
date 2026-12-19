@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034730",
+  "title": "Catz",
+  "releases": [
+    {
+      "id": "RVR-0035394",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Catz (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)",
+          "serial": "SLES-54950",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Catz (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-54949",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

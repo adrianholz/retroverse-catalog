@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020602",
+  "title": "Dogz",
+  "releases": [
+    {
+      "id": "RVR-0020853",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Dogz (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RDOP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dogz (Scandinavia) (En,Fr,De,Es,It,Nl,Sv,No,Da)",
+          "serial": "RVL-RDOX-EUU",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

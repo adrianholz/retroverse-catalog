@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0003726",
+  "title": "Art of Fighting",
+  "year": 1993,
+  "developer": "SNK",
+  "releases": [
+    {
+      "id": "RVR-0003741",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Art of Fighting (Europe)",
+          "hash": "a29c0a3e8a340aaa7672b00b190be396",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Art of Fighting (USA)",
+          "hash": "9e379f323acc381163edb6c6a24f9c1a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023916",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Art of Fighting (Europe)",
+          "hash": "e81c004b80d1b39690ecf301dc24e0dc",
+          "serial": "MK-01146-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Art of Fighting (USA)",
+          "hash": "3b878b854302596cb197602878d0cf07",
+          "serial": "MK-1146-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

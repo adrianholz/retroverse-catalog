@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016160",
+  "title": "Poptropica Adventures",
+  "releases": [
+    {
+      "id": "RVR-0016410",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Poptropica Adventures (Europe)",
+          "serial": "TPUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Poptropica Adventures (USA) (En,Fr)",
+          "serial": "TPUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

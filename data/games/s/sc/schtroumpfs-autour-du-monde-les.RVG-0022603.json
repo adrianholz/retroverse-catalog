@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0022603",
+  "title": "Schtroumpfs Autour du Monde, Les",
+  "year": 1996,
+  "developer": "Virtual Studio",
+  "releases": [
+    {
+      "id": "RVR-0022870",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Schtroumpfs Autour du Monde, Les (Europe) (En,Fr,De,Es)",
+          "hash": "86806bba2acf7a07aad125f6ef02cd51",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024756",
+      "system": "megadrive",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Schtroumpfs Autour du Monde, Les (Europe) (En,Fr,De,Es)",
+          "hash": "2c6b31e67e9310a9a6fffc5408f85d9c",
+          "serial": "T-151046-50",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

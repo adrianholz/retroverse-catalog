@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033978",
+  "title": "Worms Armageddon",
+  "releases": [
+    {
+      "id": "RVR-0034642",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Worms Armageddon (Europe)",
+          "serial": "SLES-02217",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms Armageddon (Europe) (Fr,Nl,Sv,No,Da)",
+          "serial": "SLES-02332",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms Armageddon (Germany)",
+          "serial": "SLES-02331",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms Armageddon (USA)",
+          "serial": "SLUS-00888",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

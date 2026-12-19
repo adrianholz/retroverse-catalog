@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034749",
+  "title": "Charlotte's Web",
+  "releases": [
+    {
+      "id": "RVR-0035413",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Charlotte's Web (Australia)",
+          "serial": "SLES-54809/ANZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Charlotte's Web (Europe)",
+          "serial": "SLES-54657",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Charlotte's Web (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "SLES-54719",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

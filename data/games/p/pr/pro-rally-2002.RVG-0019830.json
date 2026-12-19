@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019830",
+  "title": "Pro Rally 2002",
+  "releases": [
+    {
+      "id": "RVR-0020081",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Pro Rally 2002 (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GRLP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pro Rally 2002 (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "DL-DOL-GRLP-EUR-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pro Rally 2002 (USA) (En,Fr,Es)",
+          "serial": "DL-DOL-GRLE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

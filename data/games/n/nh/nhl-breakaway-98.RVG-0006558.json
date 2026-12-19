@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006558",
+  "title": "NHL Breakaway 98",
+  "year": 1998,
+  "developer": "Sculptured Software",
+  "releases": [
+    {
+      "id": "RVR-0006604",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "NHL Breakaway 98 (Europe)",
+          "hash": "46476a5626cd99b3749ac1ee1e234fac",
+          "serial": "NHLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL Breakaway 98 (USA)",
+          "hash": "b62076fa1421b8e7fdec2b4f8a910ea3",
+          "serial": "NHLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

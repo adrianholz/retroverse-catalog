@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0038639",
+  "title": "SSX Tricky",
+  "releases": [
+    {
+      "id": "RVR-0039303",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "SSX Tricky (Asia)",
+          "serial": "SLPM-65104",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX Tricky (Europe) (En,Fr,De)",
+          "serial": "SLES-50545",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX Tricky (Japan)",
+          "serial": "SLPS-25078",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX Tricky (Korea)",
+          "serial": "SLKA-29017, SLPM-67504",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX Tricky (USA)",
+          "serial": "SLUS-20326",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

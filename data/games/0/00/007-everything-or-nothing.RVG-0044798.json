@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0044798",
+  "title": "007 - Everything or Nothing",
+  "releases": [
+    {
+      "id": "RVR-0045462",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "007 - Everything or Nothing (Asia)",
+          "serial": "EA-066",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Everything or Nothing (Europe) (En,Es,It,Nl,Sv)",
+          "serial": "EA-066",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Everything or Nothing (Europe) (Fr,De)",
+          "serial": "EA-066",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Everything or Nothing (USA)",
+          "serial": "EA-066",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

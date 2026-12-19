@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033410",
+  "title": "Test Drive 5",
+  "releases": [
+    {
+      "id": "RVR-0034074",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Test Drive 5 (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "serial": "SLES-01165",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Test Drive 5 (Japan)",
+          "serial": "SLPS-01964",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Test Drive 5 (USA)",
+          "serial": "SLUS-00610",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

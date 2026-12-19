@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0050976",
+  "title": "Gridders",
+  "releases": [
+    {
+      "id": "RVR-0051778",
+      "system": "3do",
+      "versions": [
+        {
+          "name": "Gridders (Japan)",
+          "serial": "IMP-SJ0202",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gridders (USA, Korea)",
+          "serial": "GDT-GA141",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

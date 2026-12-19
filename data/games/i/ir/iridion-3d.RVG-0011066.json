@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011066",
+  "title": "Iridion 3D",
+  "developer": "Shin'en Multimedia",
+  "releases": [
+    {
+      "id": "RVR-0011303",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Iridion 3D (USA, Europe)",
+          "hash": "f88df40fedb9d31a6e59dba4a9be1b2a",
+          "serial": "AI3E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Iridion 3D (World) (Steam, GOG)",
+          "hash": "c68975d3d2cf8aafb150a3b97d020a80",
+          "serial": "AI3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

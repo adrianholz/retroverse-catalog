@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028505",
+  "title": "Buggy",
+  "releases": [
+    {
+      "id": "RVR-0029169",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Buggy (Europe) (En,Fr,De,Es,It,Pt)",
+          "serial": "SLES-00174",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buggy (Europe) (En,Fr,De,Es,It,Pt) (EDC)",
+          "serial": "SLES-00174",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

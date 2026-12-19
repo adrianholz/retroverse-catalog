@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023575",
+  "title": "Centurion - Defender of Rome",
+  "developer": "Bits of Magic",
+  "releases": [
+    {
+      "id": "RVR-0024025",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Centurion - Defender of Rome (USA, Europe)",
+          "hash": "5a8ef8e6f3dbd98e88daf8f63a935928",
+          "serial": "T-50146-11",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Centurion - Defender of Rome (USA, Europe) (Sega Channel)",
+          "hash": "558a34d41b278717b1214c56a99dccd4",
+          "serial": "T-50146-11",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

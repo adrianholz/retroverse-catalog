@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019793",
+  "title": "Open Season",
+  "releases": [
+    {
+      "id": "RVR-0020044",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Open Season (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GOSX-EUU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Open Season (Europe) (En,Fr,Es)",
+          "serial": "DL-DOL-GOSP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Open Season (USA) (En,Fr,Es)",
+          "serial": "DL-DOL-GOSE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

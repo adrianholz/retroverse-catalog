@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036773",
+  "title": "King's Field IV",
+  "releases": [
+    {
+      "id": "RVR-0037437",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "King's Field IV (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50920",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King's Field IV (Japan)",
+          "serial": "SLPS-25057, SLPS-25725",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

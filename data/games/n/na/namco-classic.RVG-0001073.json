@@ -1,0 +1,20 @@
+{
+  "id": "RVG-0001073",
+  "title": "Namco Classic",
+  "year": 1988,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0001073",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Namco Classic (Japan)",
+          "hash": "00a4cd4d55ba9340c20746bb2b616240",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

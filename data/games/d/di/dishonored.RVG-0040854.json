@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0040854",
+  "title": "Dishonored",
+  "releases": [
+    {
+      "id": "RVR-0041518",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dishonored (Europe)",
+          "serial": "BLES-01674",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dishonored (Europe) (Fr,De,Es,It)",
+          "serial": "BLES-01675",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dishonored (Europe) (Pl,Ru,Cs,Hu)",
+          "serial": "BLES-01714",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dishonored (Japan)",
+          "serial": "BLJM-60520",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dishonored (USA) (En,Fr,Es)",
+          "serial": "BLUS-30501, BLUS-30501F, BLUS-30501GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

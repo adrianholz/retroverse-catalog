@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0005846",
+  "title": "Zombies",
+  "year": 1994,
+  "developer": "LucasArts",
+  "releases": [
+    {
+      "id": "RVR-0005892",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Zombies (Europe)",
+          "hash": "8b1d78752f37754726595b677211fc47",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zombies (Europe) (Virtual Console)",
+          "hash": "a4972f90602c0a86855a861df59afb22",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025103",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Zombies (Europe)",
+          "hash": "f34c4d65295980bbf7c1c0dde433b154",
+          "serial": "T-95086-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017428",
+  "title": "WWE SmackDown vs Raw 2008 Featuring ECW",
+  "releases": [
+    {
+      "id": "RVR-0017679",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "WWE SmackDown vs Raw 2008 Featuring ECW (Europe) (En,De,Es,It)",
+          "serial": "AW8X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown vs Raw 2008 Featuring ECW (USA)",
+          "serial": "AW8E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown vs Raw 2008 Featuring ECW (United Kingdom)",
+          "serial": "AW8P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

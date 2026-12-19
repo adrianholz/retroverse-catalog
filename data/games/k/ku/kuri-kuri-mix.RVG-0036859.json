@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036859",
+  "title": "Kuri Kuri Mix",
+  "releases": [
+    {
+      "id": "RVR-0037523",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Kuri Kuri Mix (Europe) (En,Fr,De)",
+          "serial": "SLES-50224",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kuri Kuri Mix (Japan)",
+          "serial": "SLPS-25013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kuri Kuri Mix (Japan) (Taikenban)",
+          "serial": "SLPM-60127",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

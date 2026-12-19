@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015416",
+  "title": "Monopoly",
+  "releases": [
+    {
+      "id": "RVR-0015666",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Monopoly (Europe) (En,Fr,De)",
+          "serial": "BEFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monopoly (USA) (En,Fr)",
+          "serial": "BEFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

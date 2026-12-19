@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0003434",
+  "title": "Golf - US Course",
+  "year": 1987,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0003440",
+      "system": "fds",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Golf - US Course (Japan)",
+          "hash": "c71912d90dc39b2ee41bfa05c83783f8",
+          "serial": "GFUE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golf - US Course (Japan) (DV 1)",
+          "hash": "a4a7cb14010e85a2d6280960a4b8ef6c",
+          "serial": "GFUE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golf - US Course (Japan) (DV 2) (Disk Writer)",
+          "hash": "9942a61cfd95af14c2c66dba4cc979ca",
+          "serial": "GFUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

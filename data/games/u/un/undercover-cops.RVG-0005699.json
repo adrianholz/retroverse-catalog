@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005699",
+  "title": "Undercover Cops",
+  "year": 1995,
+  "developer": "Varie Corporation",
+  "releases": [
+    {
+      "id": "RVR-0005742",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Undercover Cops (Japan)",
+          "hash": "1a0bef681793f1f9a57e3935c64c36df",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Undercover Cops (USA) (Retro-Bit)",
+          "hash": "e7a8d61520fd7d53979e68f53ab2dd8c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

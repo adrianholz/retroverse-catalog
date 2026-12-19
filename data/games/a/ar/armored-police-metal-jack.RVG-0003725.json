@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0003725",
+  "title": "Armored Police - Metal Jack",
+  "year": 1992,
+  "developer": "Atlus",
+  "releases": [
+    {
+      "id": "RVR-0003740",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Armored Police - Metal Jack (Japan)",
+          "hash": "f5b848b97dc28b0b2f794c637c785518",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Police - Metal Jack (USA) (Proto 1)",
+          "hash": "b24b9ad6cd7cff9e7da940fb59af5507",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Police - Metal Jack (USA) (Proto 2)",
+          "hash": "23431bf7c8ed8175f22433f43bc1e5ba",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0010663",
+  "title": "Dogz 2",
+  "year": 2007,
+  "developer": "M2TO",
+  "releases": [
+    {
+      "id": "RVR-0010892",
+      "system": "gba",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "Dogz 2 (Europe)",
+          "hash": "fa99e7be703b7f204c33ab8ea7a69e67",
+          "serial": "BIMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dogz 2 (Europe) (En,Fr,De,It)",
+          "hash": "839f44aec4456b2be03a1bdec90ae7f7",
+          "serial": "BIMX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dogz 2 (USA)",
+          "hash": "60619052b2bfde557f3b873fe29ecf21",
+          "serial": "BIME",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dogz 2 (USA) (Rev 1)",
+          "hash": "426a1353d8ec1d3f2e11f1f0ee943fdc",
+          "serial": "BIME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

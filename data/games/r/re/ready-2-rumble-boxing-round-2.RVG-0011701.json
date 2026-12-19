@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011701",
+  "title": "Ready 2 Rumble Boxing - Round 2",
+  "year": 2001,
+  "developer": "Crawfish Interactive",
+  "releases": [
+    {
+      "id": "RVR-0011944",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Ready 2 Rumble Boxing - Round 2 (Europe) (En,Fr,De)",
+          "hash": "ed8221d6853e1c7b070866d3ca3267ea",
+          "serial": "AR2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ready 2 Rumble Boxing - Round 2 (USA)",
+          "hash": "ba428f9d19ecad3a4297b8e23481e6b0",
+          "serial": "AR2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

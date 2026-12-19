@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003703",
+  "title": "Andre Agassi Tennis",
+  "year": 1993,
+  "developer": "Radiance Software",
+  "releases": [
+    {
+      "id": "RVR-0003717",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Andre Agassi Tennis (Japan) (En)",
+          "hash": "16607ea102e62021f127d081d97cf24b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Andre Agassi Tennis (USA)",
+          "hash": "9ebdfa25aa896e5e3d3aec1dd8d9db07",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

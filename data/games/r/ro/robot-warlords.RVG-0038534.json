@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038534",
+  "title": "Robot Warlords",
+  "releases": [
+    {
+      "id": "RVR-0039198",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Robot Warlords (Europe)",
+          "serial": "SLES-50136",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robot Warlords (France)",
+          "serial": "SLES-50137",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robot Warlords (Germany)",
+          "serial": "SLES-50138",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

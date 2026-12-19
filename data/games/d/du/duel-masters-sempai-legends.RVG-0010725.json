@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010725",
+  "title": "Duel Masters - Sempai Legends",
+  "year": 2004,
+  "developer": "Mistic Software",
+  "releases": [
+    {
+      "id": "RVR-0010956",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Duel Masters - Sempai Legends (Europe) (En,Fr,De,Es,It)",
+          "hash": "5f412f4e7ed5603152bced92f5b6884a",
+          "serial": "AA9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Duel Masters - Sempai Legends (USA)",
+          "hash": "2adeb64ff470fb08a472f3cb6f5d7d44",
+          "serial": "AA9E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

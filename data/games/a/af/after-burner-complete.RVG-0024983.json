@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024983",
+  "title": "After Burner Complete",
+  "year": 1995,
+  "developer": "Rutubo Games",
+  "releases": [
+    {
+      "id": "RVR-0025635",
+      "system": "sega32x",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "After Burner Complete (Europe)",
+          "hash": "a8e05bd3cdf97e1811ebd6d52c4371a7",
+          "serial": "MK-84507-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "After Burner Complete (Japan, USA) (En)",
+          "hash": "ec9529858cc7961b39f5382b2f657b8f",
+          "serial": "MK-84507-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

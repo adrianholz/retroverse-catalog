@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004359",
+  "title": "Indiana Jones' Greatest Adventures",
+  "year": 1995,
+  "developer": "Factor 5",
+  "releases": [
+    {
+      "id": "RVR-0004387",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Indiana Jones' Greatest Adventures (Europe)",
+          "hash": "308df3b476634b314fd279369f1c984a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Indiana Jones' Greatest Adventures (Japan)",
+          "hash": "81d92bd000f16015c2c031b9aaec0589",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Indiana Jones' Greatest Adventures (USA)",
+          "hash": "77c5cb84c9768756c13fa8f956bfb11e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

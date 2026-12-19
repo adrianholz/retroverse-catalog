@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019492",
+  "title": "Homeland",
+  "releases": [
+    {
+      "id": "RVR-0019743",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Homeland (Japan)",
+          "serial": "DL-DOL-GHEJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Homeland (Japan) (Rev 1)",
+          "serial": "DL-DOL-GHEJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Homeland (Japan) (Test Disc)",
+          "serial": "DL-DOL-PHEJ-JPN",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

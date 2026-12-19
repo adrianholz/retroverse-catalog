@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027500",
+  "title": "The Nomad Soul",
+  "releases": [
+    {
+      "id": "RVR-0028164",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Nomad Soul, The (Europe) (En,Fr,De,Es,It)",
+          "serial": "T-36805D-05, T-36805D-60",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nomad Soul, The (France) (En,Fr,De,Es,It)",
+          "serial": "T-36805D-09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nomad Soul, The (Germany) (En,Fr,De,Es,It)",
+          "serial": "T-36805D-18",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

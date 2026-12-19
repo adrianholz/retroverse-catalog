@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040293",
+  "title": "X Squad",
+  "releases": [
+    {
+      "id": "RVR-0040957",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "X Squad (Europe)",
+          "serial": "SLES-50031",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X Squad (USA)",
+          "serial": "SLUS-20094",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

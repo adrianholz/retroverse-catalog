@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0004670",
+  "title": "Mega Man X2",
+  "year": 1995,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0004699",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Mega Man X2 (Europe)",
+          "hash": "c36bb9677a1e428a2613a1a68e6efd8d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man X2 (USA)",
+          "hash": "67905b989b00046db06df3434ed79f04",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man X2 (USA) (Mega Man X Collection)",
+          "hash": "e584a5c488b0f622722d9fb11a20e4c9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man X2 (World) (En) (Mega Man X Legacy Collection)",
+          "hash": "a8aa24df75686a5bb1a08a27d1876f5f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

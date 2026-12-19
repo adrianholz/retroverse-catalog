@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0000207",
+  "title": "The Bugs Bunny Crazy Castle",
+  "year": 1989,
+  "developer": "Kemco",
+  "releases": [
+    {
+      "id": "RVR-0000207",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Bugs Bunny Crazy Castle, The (USA)",
+          "hash": "6bc8f54dc358aa35f6259715e5143b37",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007046",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Bugs Bunny Crazy Castle, The (USA, Europe)",
+          "hash": "43189b859c0036119f233d46b1f2e9fd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

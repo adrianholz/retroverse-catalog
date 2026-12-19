@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0037711",
+  "title": "Ninja Assault",
+  "releases": [
+    {
+      "id": "RVR-0038375",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Ninja Assault (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-50889",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Assault (Japan, Asia)",
+          "serial": "SCPS-51014, SLPS-20218",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Assault (Korea)",
+          "serial": "SCPS-56015",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Assault (USA)",
+          "serial": "SLUS-20492",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

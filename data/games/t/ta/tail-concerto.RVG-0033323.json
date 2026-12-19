@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033323",
+  "title": "Tail Concerto",
+  "releases": [
+    {
+      "id": "RVR-0033987",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tail Concerto (France)",
+          "serial": "SLES-01390",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tail Concerto (Japan, Asia)",
+          "serial": "SCPS-45224, SLPS-01299",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tail Concerto (USA)",
+          "serial": "SLUS-00660",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

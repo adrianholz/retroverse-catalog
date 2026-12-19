@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0006674",
+  "title": "Star Wars Episode I - Racer",
+  "year": 1999,
+  "developer": "LucasArts",
+  "releases": [
+    {
+      "id": "RVR-0006720",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Star Wars Episode I - Racer (Europe) (En,Fr,De)",
+          "hash": "6ef9fed309f28bd59b605f128869aa00",
+          "serial": "NEPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars Episode I - Racer (Japan)",
+          "hash": "7579ab0e79b1011479b88f2bf39d48e0",
+          "serial": "NEPJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars Episode I - Racer (USA)",
+          "hash": "1ee8800a4003e7f9688c5a35f929d01b",
+          "serial": "NEPE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars Episode I - Racer (USA) (Rev 1) (Limited Run Games)",
+          "hash": "0b2b4d3c38426763059d68aa53b86fdf",
+          "serial": "NEPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

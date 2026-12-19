@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0009504",
+  "title": "X-Men - Mutant Academy",
+  "year": 2001,
+  "developer": "Crawfish Interactive Ltd.",
+  "releases": [
+    {
+      "id": "RVR-0009726",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "X-Men - Mutant Academy (Japan)",
+          "hash": "814042bfbc1ec31e5f992bde98ed613e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Men - Mutant Academy (USA, Europe)",
+          "hash": "cc17f52e5140c0d1ad892d1856d05212",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Men - Mutant Academy (USA, Europe) (Rev 1)",
+          "hash": "6774580db542b838eff5a155128b7413",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

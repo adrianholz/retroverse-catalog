@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040846",
+  "title": "Dirt 3",
+  "releases": [
+    {
+      "id": "RVR-0041510",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dirt 3 (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01287",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dirt 3 (Japan)",
+          "serial": "BLJM-60362",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dirt 3 (USA, Canada) (En,Fr,Es)",
+          "serial": "BLUS-30724, BLUS-30724F",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

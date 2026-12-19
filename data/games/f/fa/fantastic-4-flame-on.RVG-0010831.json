@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0010831",
+  "title": "Fantastic 4 - Flame On",
+  "year": 2005,
+  "releases": [
+    {
+      "id": "RVR-0011064",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Fantastic 4 - Flame On (Europe) (En,Fr,Es,It)",
+          "hash": "2a48cfc3bf07c4f64cd267489d46dca8",
+          "serial": "BH4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantastic 4 - Flame On (USA)",
+          "hash": "098752d6f195ab8c34e0eebad3a0a779",
+          "serial": "BH4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

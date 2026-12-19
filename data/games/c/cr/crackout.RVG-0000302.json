@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0000302",
+  "title": "Crackout",
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0000302",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Crackout (Europe)",
+          "hash": "a4b859ce2ad39774e2a33a620d1aa02d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crackout (USA) (Proto) (PAL)",
+          "hash": "e8c73423d613ec7f9ed134dce6eafa29",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

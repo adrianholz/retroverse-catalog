@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019136",
+  "title": "Batman Begins",
+  "releases": [
+    {
+      "id": "RVR-0019387",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Batman Begins (Europe) (En,Fr,De,Es,Nl)",
+          "serial": "DL-DOL-GINX-EUR, DL-DOL-GINX-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman Begins (USA)",
+          "serial": "DL-DOL-GINE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

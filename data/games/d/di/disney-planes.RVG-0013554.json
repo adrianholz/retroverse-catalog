@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0013554",
+  "title": "Disney Planes",
+  "releases": [
+    {
+      "id": "RVR-0013804",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Disney Planes (Europe) (En,Es)",
+          "serial": "TPDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Planes (Europe) (En,Sv,Fi)",
+          "serial": "TPDY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Planes (Europe) (Fr,De,It)",
+          "serial": "TPDD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Planes (Europe) (Fr,Nl)",
+          "serial": "TPDF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Planes (Europe) (Sv,No,Da)",
+          "serial": "TPDX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Planes (USA) (En,Fr,Es)",
+          "serial": "TPDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

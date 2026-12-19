@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0018705",
+  "title": "Pro Evolution Soccer 2013 3D",
+  "releases": [
+    {
+      "id": "RVR-0018956",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Pro Evolution Soccer 2013 3D (Europe) (En,Sv,No,Ru,Tr)",
+          "serial": "CTR-P-AWTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pro Evolution Soccer 2013 3D (Europe) (Es,It,Pt,El)",
+          "serial": "CTR-P-AWTI",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pro Evolution Soccer 2013 3D (Europe) (Fr,De)",
+          "serial": "CTR-P-AWTD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pro Evolution Soccer 2013 3D (USA) (En,Fr,Es,Pt)",
+          "serial": "CTR-P-AWTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

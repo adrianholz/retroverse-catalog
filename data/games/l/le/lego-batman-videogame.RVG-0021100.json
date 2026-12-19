@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021100",
+  "title": "LEGO Batman - The Videogame",
+  "releases": [
+    {
+      "id": "RVR-0021351",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "LEGO Batman - The Videogame (Europe) (En,Fr,De,Es,It,Da) (Rev 1)",
+          "serial": "RVL-RLBP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Batman - The Videogame (Europe, Australia) (En,Fr,De,Es,It,Da)",
+          "serial": "RVL-RLBP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Batman - The Videogame (USA, Canada) (En,Fr,Es)",
+          "serial": "RVL-RLBE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011787",
+  "title": "Serious Sam Advance",
+  "year": 2004,
+  "developer": "Climax Group",
+  "releases": [
+    {
+      "id": "RVR-0012033",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Serious Sam Advance (Europe) (En,Fr,De)",
+          "hash": "b57e44b1f52647510caa08f09cfb8e1b",
+          "serial": "AENP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Serious Sam Advance (USA) (En,Fr,De)",
+          "hash": "327f1553f9c9bc510069d9eaabb0f6fb",
+          "serial": "AENE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

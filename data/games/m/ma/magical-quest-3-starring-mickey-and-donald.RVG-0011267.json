@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011267",
+  "title": "Magical Quest 3 Starring Mickey & Donald",
+  "year": 2005,
+  "developer": "Klein Computer Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0011506",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Magical Quest 3 Starring Mickey & Donald (Europe) (En,Fr,De)",
+          "hash": "941e3164cd26480ed03eeb997c7d95c3",
+          "serial": "BMQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magical Quest 3 Starring Mickey & Donald (USA) (En,Fr,De)",
+          "hash": "47fe0fe1ee054ac37e286fb909e49be0",
+          "serial": "BMQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

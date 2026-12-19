@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0022900",
+  "title": "Lander1",
+  "releases": [
+    {
+      "id": "RVR-0023174",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Lander1 (World) (v1.2) (Aftermarket) (Unl)",
+          "hash": "469b835c18eebc4c146fc5f12c776c5c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lander1 (World) (v1.3) (Aftermarket) (Unl)",
+          "hash": "f74be34b3577eac8bf2e3ab801b79185",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lander1 (World) (v1.4) (Aftermarket) (Unl)",
+          "hash": "a1c32e5580e07b0a543a8d12e05f24d8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

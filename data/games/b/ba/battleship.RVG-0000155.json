@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000155",
+  "title": "Battleship",
+  "year": 1993,
+  "developer": "Milton Bradley",
+  "releases": [
+    {
+      "id": "RVR-0000155",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Battleship (Europe) (En,Fr,De,Es)",
+          "hash": "74d574aabc46363950606cba497e5779",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battleship (USA)",
+          "hash": "ebaf268d47a21f47e04863a7d5413972",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

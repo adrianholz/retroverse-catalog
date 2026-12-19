@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039644",
+  "title": "Syphon Filter - The Omega Strain",
+  "releases": [
+    {
+      "id": "RVR-0040308",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Syphon Filter - The Omega Strain (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SCES-52033",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Syphon Filter - The Omega Strain (Korea)",
+          "serial": "SCKA-20032",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Syphon Filter - The Omega Strain (USA)",
+          "serial": "SCUS-97264",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019985",
+  "title": "Tiger Woods PGA Tour 06",
+  "releases": [
+    {
+      "id": "RVR-0020236",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 06 (Europe) (En,Fr,De)",
+          "serial": "DL-DOL-G6WP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 06 (USA)",
+          "serial": "DL-DOL-G6WE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0034595",
+  "title": "Britney's Dance Beat",
+  "releases": [
+    {
+      "id": "RVR-0035259",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Britney's Dance Beat (Europe) (En,Es,It)",
+          "serial": "SLES-50948",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Britney's Dance Beat (Europe) (En,Fr,De)",
+          "serial": "SLES-50947",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Britney's Dance Beat (Japan)",
+          "serial": "SLPM-65174",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Britney's Dance Beat (UK)",
+          "serial": "SLES-50946",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Britney's Dance Beat (USA)",
+          "serial": "SLUS-20402",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

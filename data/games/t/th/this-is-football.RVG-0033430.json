@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033430",
+  "title": "This Is Football",
+  "releases": [
+    {
+      "id": "RVR-0034094",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "This Is Football (Europe)",
+          "serial": "SCES-01700",
+          "source": "libretro-database"
+        },
+        {
+          "name": "This Is Football (Europe) (Fr,Nl)",
+          "serial": "SCES-01882",
+          "source": "libretro-database"
+        },
+        {
+          "name": "This Is Football (Italy)",
+          "serial": "SCES-01703",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

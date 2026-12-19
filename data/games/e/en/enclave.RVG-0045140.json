@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045140",
+  "title": "Enclave",
+  "releases": [
+    {
+      "id": "RVR-0045804",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Enclave (Europe) (En,Fr,De)",
+          "serial": "SW-001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Enclave (Germany) (En,Fr,De)",
+          "serial": "SW-001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Enclave (USA) (En,Fr,De)",
+          "serial": "VU-014",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

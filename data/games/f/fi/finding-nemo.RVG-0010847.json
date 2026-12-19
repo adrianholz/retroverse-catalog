@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0010847",
+  "title": "Finding Nemo",
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0011080",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Finding Nemo (Europe) (Es,It)",
+          "hash": "b7a094f8568555602158dcee3750179f",
+          "serial": "AZIY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Finding Nemo (Europe) (Fr,Nl)",
+          "hash": "4c863f423cd8052bb3d780da001745b0",
+          "serial": "AZIX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Finding Nemo (Japan)",
+          "hash": "c5ec72000373809a4d43bfee2911745f",
+          "serial": "BFNJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Finding Nemo (USA, Europe)",
+          "hash": "c824e72aa57e94eea86343e107b0dca2",
+          "serial": "AZIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

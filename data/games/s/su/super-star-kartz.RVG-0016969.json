@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016969",
+  "title": "Super Star Kartz",
+  "releases": [
+    {
+      "id": "RVR-0017219",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Super Star Kartz (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "serial": "BZAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Star Kartz (USA) (En,Fr)",
+          "serial": "BZAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

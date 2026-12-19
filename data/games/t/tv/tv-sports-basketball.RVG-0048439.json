@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048439",
+  "title": "TV Sports Basketball",
+  "year": 1991,
+  "developer": "Cinemaware",
+  "releases": [
+    {
+      "id": "RVR-0049128",
+      "system": "pcengine",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "TV Sports Basketball (Japan)",
+          "hash": "6bfe35219d3e479489befb2921a5ea7b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TV Sports Basketball (USA)",
+          "hash": "36da17b2e751ec8660bb12f9cb2eb6b2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

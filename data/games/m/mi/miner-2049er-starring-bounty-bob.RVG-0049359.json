@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049359",
+  "title": "Miner 2049er - Starring Bounty Bob",
+  "developer": "Big Five Software",
+  "releases": [
+    {
+      "id": "RVR-0050062",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Miner 2049er - Starring Bounty Bob (Europe)",
+          "hash": "c517144e3d3ac5c06f2f682ebf212dd7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Miner 2049er - Starring Bounty Bob (USA)",
+          "hash": "3b040ed7d1ef8acb4efdeebebdaa2052",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

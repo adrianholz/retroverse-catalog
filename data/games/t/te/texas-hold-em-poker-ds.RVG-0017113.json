@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017113",
+  "title": "Texas Hold 'em Poker DS",
+  "releases": [
+    {
+      "id": "RVR-0017363",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Texas Hold 'em Poker DS (Europe) (En,Fr,De)",
+          "serial": "ATHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Texas Hold 'em Poker DS (USA)",
+          "serial": "ATHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

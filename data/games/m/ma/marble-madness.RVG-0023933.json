@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023933",
+  "title": "Marble Madness",
+  "year": 1993,
+  "developer": "Electronic Arts",
+  "releases": [
+    {
+      "id": "RVR-0024455",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Marble Madness (Japan) (En)",
+          "hash": "23d2c1d23612890ffd137f56e0d37f30",
+          "serial": "T-48113-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marble Madness (USA, Europe)",
+          "hash": "ab99c73cffd808ddd93c43e2f52cc92d",
+          "serial": "T-50306-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

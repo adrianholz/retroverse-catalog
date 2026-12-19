@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037384",
+  "title": "MotoGP 07",
+  "releases": [
+    {
+      "id": "RVR-0038048",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "MotoGP 07 (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-54959",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotoGP 07 (Japan)",
+          "serial": "SLPM-66867",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotoGP 07 (USA) (En,Es)",
+          "serial": "SLUS-21688",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

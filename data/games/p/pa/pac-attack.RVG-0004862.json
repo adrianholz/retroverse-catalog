@@ -1,0 +1,66 @@
+{
+  "id": "RVG-0004862",
+  "title": "Pac-Attack",
+  "year": 1993,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0004893",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Pac-Attack (Europe)",
+          "hash": "28584f11a658883e23c01df728645023",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Attack (USA)",
+          "hash": "dd7dac19618d89c1735885b65a1efcdd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Attack (World) (Evercade)",
+          "hash": "945a8980e9a1cbfa970fc6873c5c5d79",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007739",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Pac-Attack (USA) (SGB Enhanced)",
+          "hash": "8a0430cf49abda1fc055c16d2bbea387",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023601",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Pac-Attack (USA)",
+          "hash": "948ad3bc6014caf8c52c3c626dd70cee",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024611",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Pac-Attack (USA)",
+          "hash": "c3e152bcacad48d4cae994f27639a8a8",
+          "serial": "T-14116-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

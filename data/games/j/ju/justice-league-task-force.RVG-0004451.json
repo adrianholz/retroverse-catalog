@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004451",
+  "title": "Justice League Task Force",
+  "year": 1995,
+  "developer": "Sunsoft",
+  "releases": [
+    {
+      "id": "RVR-0004480",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Justice League Task Force (Europe)",
+          "hash": "5582ca677f7cda196bba3533b416c121",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Justice League Task Force (Japan) (En)",
+          "hash": "4b38181fa7bfeea2ef8cb3180b8d26d5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Justice League Task Force (USA)",
+          "hash": "2078b064bdf300eb656971946c26430f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

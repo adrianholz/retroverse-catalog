@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031364",
+  "title": "NBA Showtime - NBA on NBC",
+  "releases": [
+    {
+      "id": "RVR-0032028",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NBA Showtime - NBA on NBC (Europe)",
+          "serial": "SLES-02336",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Showtime - NBA on NBC (USA)",
+          "serial": "SLUS-00948",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

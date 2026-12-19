@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0003025",
+  "title": "Solar Wars",
+  "releases": [
+    {
+      "id": "RVR-0003025",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Solar Wars (World) (Aftermarket) (Unl)",
+          "hash": "5092305874cee3e4d2a1957cb2635813",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Solar Wars (World) (v1.3) (Aftermarket) (Unl)",
+          "hash": "406badbe6271affda582f53a2b332380",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Solar Wars (World) (v1.5) (CNROM) (Aftermarket) (Unl)",
+          "hash": "92f0bbda16912c08709550fc6bc200fc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Solar Wars (World) (v1.5) (UNROM) (Aftermarket) (Unl)",
+          "hash": "1212635ea746c3a49fab799da166f857",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

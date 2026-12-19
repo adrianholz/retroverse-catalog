@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0011328",
+  "title": "Mega Man & Bass",
+  "year": 2003,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0011567",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Mega Man & Bass (Europe)",
+          "hash": "1ff9f0809c7766f72e67378cb14a430a",
+          "serial": "A6MP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man & Bass (Europe) (Virtual Console)",
+          "hash": "e6d2b51ebe0420817d16acad4f89bf7a",
+          "serial": "A6MP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man & Bass (USA)",
+          "hash": "88792ae1fbc74f4a5425d0c6f0482023",
+          "serial": "A6ME",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man & Bass (USA) (Virtual Console)",
+          "hash": "89c23bad78a30d9d1065262da512594f",
+          "serial": "A6ME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0026058",
+  "title": "Hexen",
+  "releases": [
+    {
+      "id": "RVR-0026722",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Hexen (Europe) (En,Fr,De,Es,It)",
+          "serial": "T-25405H-50, T-25405H-51",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hexen (USA)",
+          "serial": "T-25406H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

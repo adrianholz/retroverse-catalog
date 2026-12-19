@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024919",
+  "title": "Thundercats",
+  "releases": [
+    {
+      "id": "RVR-0025570",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Thundercats (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "8bb1e6527f1fcbb8a77e2eba5fe67a42",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thundercats (World) (v2.25) (Aftermarket) (Unl)",
+          "hash": "5c5839795610084736062fb7e30654cb",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

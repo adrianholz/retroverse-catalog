@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040812",
+  "title": "Dead Rising 2",
+  "releases": [
+    {
+      "id": "RVR-0041476",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dead Rising 2 (Asia) (En,Ja,Fr,Es,It,Ko)",
+          "serial": "BLAS-50230, BLKS-20213",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Rising 2 (Europe) (En,Ja,Fr,Es,It,Ko)",
+          "serial": "BLES-00948",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Rising 2 (Japan)",
+          "serial": "BLJM-55035, BLJM-60221",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Rising 2 (USA) (En,Ja,Fr,Es,It,Ko)",
+          "serial": "BLUS-30439, BLUS-30439GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "RVG-0000064",
+  "title": "Alien 3",
+  "year": 1992,
+  "developer": "Probe Software",
+  "releases": [
+    {
+      "id": "RVR-0000064",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Alien 3 (Europe)",
+          "hash": "7209ec7a29818e8bd48ad1c5670acae8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien 3 (USA)",
+          "hash": "76e7bc449ae572c68a9fc4f397901924",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0003706",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Alien 3 (Europe)",
+          "hash": "0f10ec520fbdbb009f97333b59ff8d49",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien 3 (Japan)",
+          "hash": "ed460cfdb52936cc0c850ffc71a89a8a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien 3 (USA)",
+          "hash": "09120ba8c0052997481117683b4e70db",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien 3 (USA) (Rev 1)",
+          "hash": "730bef426e194a06a2f61e703e0719ca",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0022606",
+      "system": "mastersystem",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Alien 3 (Europe, Brazil) (En)",
+          "hash": "7d6b3351e820b6afa7cf80713dc139e3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023363",
+      "system": "gamegear",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Alien 3 (Japan) (En)",
+          "hash": "25decd5633847246b38fb9188496d2c8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien 3 (USA, Europe)",
+          "hash": "653310b476cab68eeb8d3520c26b9755",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

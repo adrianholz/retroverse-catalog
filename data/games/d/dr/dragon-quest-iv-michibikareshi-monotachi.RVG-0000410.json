@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0000410",
+  "title": "Dragon Quest IV - Michibikareshi Monotachi",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0000410",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Dragon Quest IV - Michibikareshi Monotachi (Japan)",
+          "hash": "80d5683ac95537401f2f003a76379b8e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Quest IV - Michibikareshi Monotachi (Japan) (Rev 1)",
+          "hash": "192f2997b7f5123ebc81b7b8c469c1ea",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

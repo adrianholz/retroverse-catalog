@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019355",
+  "title": "FIFA World Cup Germany 2006",
+  "releases": [
+    {
+      "id": "RVR-0019606",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "FIFA World Cup Germany 2006 (Europe)",
+          "serial": "DL-DOL-G6FP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA World Cup Germany 2006 (France)",
+          "serial": "DL-DOL-G6FF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA World Cup Germany 2006 (Latin America)",
+          "serial": "DL-DOL-G6GE-MSA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA World Cup Germany 2006 (USA)",
+          "serial": "DL-DOL-G6FE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

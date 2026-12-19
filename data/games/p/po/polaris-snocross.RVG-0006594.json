@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006594",
+  "title": "Polaris SnoCross",
+  "year": 2000,
+  "developer": "Vicarious Vision",
+  "releases": [
+    {
+      "id": "RVR-0006640",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Polaris SnoCross (USA)",
+          "hash": "bbdc4c4f1c474298189312008a1768c4",
+          "serial": "NPXE",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0009368",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Polaris SnoCross (USA) (Rumble Version)",
+          "hash": "d0ca48aee3ffb5fd44fc4d4359c5d44b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

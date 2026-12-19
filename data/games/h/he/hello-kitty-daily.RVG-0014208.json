@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0014208",
+  "title": "Hello Kitty - Daily",
+  "releases": [
+    {
+      "id": "RVR-0014458",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Hello Kitty - Daily (Europe)",
+          "serial": "YSRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hello Kitty - Daily (France)",
+          "serial": "YSRF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hello Kitty - Daily (Germany)",
+          "serial": "YSRD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hello Kitty - Daily (Italy)",
+          "serial": "YSRI",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hello Kitty - Daily (Spain)",
+          "serial": "YSRS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hello Kitty - Daily (USA)",
+          "serial": "YSRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

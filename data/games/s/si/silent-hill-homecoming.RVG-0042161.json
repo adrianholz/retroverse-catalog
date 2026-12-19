@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042161",
+  "title": "Silent Hill - Homecoming",
+  "releases": [
+    {
+      "id": "RVR-0042825",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Silent Hill - Homecoming (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00307",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill - Homecoming (Germany) (En,Fr,De,Es,It)",
+          "serial": "BLES-00460",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill - Homecoming (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30169",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

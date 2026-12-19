@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0004538",
+  "title": "Krusty's Super Fun House",
+  "year": 1992,
+  "developer": "Audiogenic Software",
+  "releases": [
+    {
+      "id": "RVR-0004567",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Krusty's Super Fun House (Europe)",
+          "hash": "9c4bf518b07a2914e1e12794289eb264",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Krusty's Super Fun House (Europe) (Rev 1)",
+          "hash": "273250971219d09855caafaa3588c562",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Krusty's Super Fun House (USA)",
+          "hash": "46c90dcb8efc0e1c89bcdcdb969146f3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Krusty's Super Fun House (USA) (Rev 1)",
+          "hash": "1b977c1e3af2666a1d348cc0b9cc4a94",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

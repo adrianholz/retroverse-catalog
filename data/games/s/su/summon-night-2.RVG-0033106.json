@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033106",
+  "title": "Summon Night 2",
+  "releases": [
+    {
+      "id": "RVR-0033770",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Summon Night 2 (Japan) (Disc 1)",
+          "serial": "SLPS-03237",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Summon Night 2 (Japan) (Disc 1) (Rev 1)",
+          "serial": "SLPS-03237, SLPS-91517",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Summon Night 2 (Japan) (Disc 2)",
+          "serial": "SLPS-03238",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Summon Night 2 (Japan) (Disc 2) (Rev 1)",
+          "serial": "SLPS-03238, SLPS-91518",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

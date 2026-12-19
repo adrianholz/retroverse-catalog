@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0018439",
+  "title": "Madden NFL Football",
+  "releases": [
+    {
+      "id": "RVR-0018690",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Madden NFL Football (Europe)",
+          "serial": "CTR-P-AMDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL Football (USA)",
+          "serial": "CTR-P-AMDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

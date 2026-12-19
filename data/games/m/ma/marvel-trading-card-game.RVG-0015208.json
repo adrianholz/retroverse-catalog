@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015208",
+  "title": "Marvel Trading Card Game",
+  "releases": [
+    {
+      "id": "RVR-0015458",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Marvel Trading Card Game (Europe) (En,Fr,De,Es,It)",
+          "serial": "AMLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel Trading Card Game (USA)",
+          "serial": "AMLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

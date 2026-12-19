@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021585",
+  "title": "Pitfall - The Big Adventure",
+  "releases": [
+    {
+      "id": "RVR-0021836",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Pitfall - The Big Adventure (Australia) (En,Fr,De,Es,It)",
+          "serial": "RVL-RPFU-AUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pitfall - The Big Adventure (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RPFP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pitfall - The Big Adventure (USA) (En,Fr)",
+          "serial": "RVL-RPFE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

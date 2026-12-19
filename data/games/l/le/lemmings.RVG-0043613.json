@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0043613",
+  "title": "Lemmings",
+  "year": 2006,
+  "releases": [
+    {
+      "id": "RVR-0044277",
+      "system": "psp",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Lemmings (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)",
+          "serial": "UCES-00109",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lemmings (Japan)",
+          "serial": "UCJS-10028",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lemmings (USA)",
+          "serial": "UCUS-98647",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0022633",
+  "title": "Speedball",
+  "developer": "The Bitmap Brothers",
+  "releases": [
+    {
+      "id": "RVR-0022901",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Speedball (Europe)",
+          "hash": "ccbb21ff7484d5569bc823168edc8628",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Speedball (Europe) (Rev 1)",
+          "hash": "ae579fba63e0da9cb969980ac172a600",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Speedball (World) (Evercade)",
+          "hash": "f51169110f50ecfa924e7aae5c1ab8e2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0050902",
+  "title": "Alone in the Dark 2",
+  "releases": [
+    {
+      "id": "RVR-0051704",
+      "system": "3do",
+      "versions": [
+        {
+          "name": "Alone in the Dark 2 (Europe)",
+          "serial": "ALON2UG7011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alone in the Dark 2 (France)",
+          "serial": "ALON2FR7011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alone in the Dark 2 (Japan)",
+          "serial": "E3D-7023",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

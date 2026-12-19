@@ -1,0 +1,62 @@
+{
+  "id": "RVG-0019852",
+  "title": "Resident Evil 4",
+  "releases": [
+    {
+      "id": "RVR-0020103",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Resident Evil 4 (Australia) (En,Fr,De,Es,It) (Bonus Disc)",
+          "serial": "DL-DOL-D4BU-AUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 4 (Europe) (En,Fr,De,Es,It) (Bonus Disc)",
+          "serial": "DL-DOL-D4BP-EUR, DL-DOL-D4BP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 4 (Europe) (En,Fr,De,Es,It) (Disc 1)",
+          "serial": "DL-DOL-G4BP-0-EUR, DL-DOL-G4BP-0-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 4 (Europe) (En,Fr,De,Es,It) (Disc 2)",
+          "serial": "DL-DOL-G4BP-1-EUR, DL-DOL-G4BP-1-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 4 (Germany) (En,Fr,De,Es,It) (Bonus Disc)",
+          "serial": "DL-DOL-D4BD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 4 (Germany) (En,Fr,De,Es,It) (Disc 1)",
+          "serial": "DL-DOL-G4BD-0-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 4 (Germany) (En,Fr,De,Es,It) (Disc 2)",
+          "serial": "DL-DOL-G4BD-1-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 4 (USA) (Disc 1)",
+          "serial": "DL-DOL-G4BE-0-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 4 (USA) (Disc 2)",
+          "serial": "DL-DOL-G4BE-1-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 4 (USA) (Preview Disc)",
+          "serial": "DL-DOL-D4BE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

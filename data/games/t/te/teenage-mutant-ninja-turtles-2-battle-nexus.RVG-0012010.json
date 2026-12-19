@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0012010",
+  "title": "Teenage Mutant Ninja Turtles 2 - Battle Nexus",
+  "year": 2004,
+  "releases": [
+    {
+      "id": "RVR-0012259",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Teenage Mutant Ninja Turtles 2 - Battle Nexus (Europe) (En,Fr,De,Es,It)",
+          "hash": "eef855d3f529ad51a0ef8bb6f028f31d",
+          "serial": "BT2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles 2 - Battle Nexus (USA)",
+          "hash": "da96ce67d0ddad72e032632c8fd9994a",
+          "serial": "BT2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

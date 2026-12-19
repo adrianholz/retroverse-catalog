@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042157",
+  "title": "Sid Meier's Civilization Revolution",
+  "releases": [
+    {
+      "id": "RVR-0042821",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Sid Meier's Civilization Revolution (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00238",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sid Meier's Civilization Revolution (Japan)",
+          "serial": "BLJM-60123, BLJM-60170",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sid Meier's Civilization Revolution (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30130",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

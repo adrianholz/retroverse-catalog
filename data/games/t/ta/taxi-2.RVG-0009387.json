@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009387",
+  "title": "Taxi 2",
+  "year": 2000,
+  "developer": "Visual Impact",
+  "releases": [
+    {
+      "id": "RVR-0009607",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Taxi 2 (Europe) (En,Fr,De,Es,It,Nl) (Proto)",
+          "hash": "916042289eeb231324ccd9bc57c7c254",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Taxi 2 (France)",
+          "hash": "400d3090f58e68e3fc7d186c370c74be",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

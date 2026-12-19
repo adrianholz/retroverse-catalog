@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040839",
+  "title": "Devil May Cry - HD Collection",
+  "releases": [
+    {
+      "id": "RVR-0041503",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Devil May Cry - HD Collection (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLES-01228",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Devil May Cry - HD Collection (Japan, Asia) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLAS-50461, BLJM-60363, BLJM-60569, BLJM-61198",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Devil May Cry - HD Collection (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLUS-30764",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011325",
+  "title": "Medarot Ni Core - Kabuto",
+  "year": 2002,
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0011564",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Medarot Ni Core - Kabuto (Japan)",
+          "hash": "c98531def6532b3ed048a5ebc0ab4c3c",
+          "serial": "A5KJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medarot Ni Core - Kabuto (Japan) (Rev 1)",
+          "hash": "bc69fb3645301ff9622f3289512614e6",
+          "serial": "A5KJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medarot Ni Core - Kabuto (Japan) (Rev 1) (Virtual Console)",
+          "hash": "ba04ccbbd2a60d3f19fa9c938ebea9b6",
+          "serial": "A5KJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

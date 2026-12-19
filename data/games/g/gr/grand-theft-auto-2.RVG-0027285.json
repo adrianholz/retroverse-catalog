@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027285",
+  "title": "Grand Theft Auto 2",
+  "releases": [
+    {
+      "id": "RVR-0027949",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Grand Theft Auto 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "T-40502D-18, T-40502D-61",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto 2 (France)",
+          "serial": "T-40502D-09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto 2 (USA)",
+          "serial": "T-42102N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

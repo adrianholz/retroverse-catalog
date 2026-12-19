@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018722",
+  "title": "Professor Layton vs Phoenix Wright - Ace Attorney",
+  "releases": [
+    {
+      "id": "RVR-0018973",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Professor Layton vs Phoenix Wright - Ace Attorney (Europe) (En,Es,It)",
+          "serial": "CTR-P-AVSZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Professor Layton vs Phoenix Wright - Ace Attorney (Europe) (En,Fr,De,Nl)",
+          "serial": "CTR-P-AVSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Professor Layton vs. Phoenix Wright - Ace Attorney (USA) (En,Fr,Es)",
+          "serial": "CTR-P-AVSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

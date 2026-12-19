@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0023633",
+  "title": "Daimakaimura",
+  "year": 1989,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0024094",
+      "system": "megadrive",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Daimakaimura (Japan)",
+          "hash": "203213c107fc17731dc7953343b5ffab",
+          "serial": "00004013-00",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0049224",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Daimakaimura (Japan) (En)",
+          "hash": "6d9ff6f70608166c88fd2553d44ca17a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019279",
+  "title": "Disney-Pixar Monsters, Inc. - Scream Arena",
+  "releases": [
+    {
+      "id": "RVR-0019530",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Disney-Pixar Monsters, Inc. - Scream Arena (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GMNP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Monsters, Inc. - Scream Arena (USA)",
+          "serial": "DL-DOL-GMNE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

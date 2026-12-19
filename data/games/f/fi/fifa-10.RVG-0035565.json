@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0035565",
+  "title": "FIFA 10",
+  "releases": [
+    {
+      "id": "RVR-0036229",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "FIFA 10 (Europe) (En,Es,It,Nl,Pt)",
+          "serial": "SLES-55581",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 10 (Europe) (En,Pl,Ru,Cs,Hu)",
+          "serial": "SLES-55584",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 10 (Europe) (En,Sv,No,Da)",
+          "serial": "SLES-55583",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 10 (Europe) (Fr,De)",
+          "serial": "SLES-55582",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 10 (Europe, Australia)",
+          "serial": "SLES-55585",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 10 (Korea) (En,Fr,Es)",
+          "serial": "SLKA-25464",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

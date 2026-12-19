@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036900",
+  "title": "Le Mans 24 Hours",
+  "releases": [
+    {
+      "id": "RVR-0037564",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Le Mans 24 Hours (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50131",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Le Mans 24 Hours (Japan)",
+          "serial": "SLPM-62128, SLPM-62465",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Le Mans 24 Hours (USA) (En,Fr,Es)",
+          "serial": "SLUS-20207",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

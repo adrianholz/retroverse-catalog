@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017941",
+  "title": "Cars 2",
+  "releases": [
+    {
+      "id": "RVR-0018192",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Cars 2 (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CTR-P-AAZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cars 2 (Europe) (En,Sv,No,Da,Fi)",
+          "serial": "CTR-P-AAZZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cars 2 (USA) (En,Fr,Es)",
+          "serial": "CTR-P-AAZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

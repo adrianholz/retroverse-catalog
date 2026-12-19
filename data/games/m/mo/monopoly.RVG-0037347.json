@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037347",
+  "title": "Monopoly",
+  "releases": [
+    {
+      "id": "RVR-0038011",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Monopoly (Europe) (En,De,Sv,Fi)",
+          "serial": "SLES-55278",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monopoly (Europe, Australia) (En,Fr,Es,Nl)",
+          "serial": "SLES-55209",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monopoly (USA, Canada) (En,Fr)",
+          "serial": "SLUS-21753",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

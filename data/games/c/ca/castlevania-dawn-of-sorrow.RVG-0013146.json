@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0013146",
+  "title": "Castlevania - Dawn of Sorrow",
+  "year": 2005,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0013396",
+      "system": "nds",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Castlevania - Dawn of Sorrow (Europe) (En,Fr,De,Es,It)",
+          "serial": "ACVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania - Dawn of Sorrow (USA)",
+          "serial": "ACVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

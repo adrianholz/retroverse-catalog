@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0017151",
+  "title": "Tinker Bell and the Lost Treasure",
+  "releases": [
+    {
+      "id": "RVR-0017401",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Tinker Bell and the Lost Treasure (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BTBX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tinker Bell and the Lost Treasure (Europe) (En,Sv,No,Da)",
+          "serial": "BTBY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tinker Bell and the Lost Treasure (USA) (En,Fr,Es)",
+          "serial": "BTBE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tinker Bell and the Lost Treasure (United Kingdom)",
+          "serial": "BTBP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

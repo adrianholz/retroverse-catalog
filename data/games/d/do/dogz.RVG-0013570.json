@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013570",
+  "title": "Dogz",
+  "releases": [
+    {
+      "id": "RVR-0013820",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Dogz (Europe) (En,Fr,De,Es,It)",
+          "serial": "AKKX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dogz (USA)",
+          "serial": "AKKE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dogz (United Kingdom)",
+          "serial": "AKKP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

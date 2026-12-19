@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034976",
+  "title": "DJbox",
+  "releases": [
+    {
+      "id": "RVR-0035640",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "DJbox (Japan)",
+          "serial": "SCPS-15082",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DJbox (Japan) (Premium Kit)",
+          "serial": "SCPS-15075",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

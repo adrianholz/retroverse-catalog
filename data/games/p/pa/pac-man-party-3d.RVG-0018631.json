@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018631",
+  "title": "Pac-Man Party 3D",
+  "releases": [
+    {
+      "id": "RVR-0018882",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Pac-Man Party 3D (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-AP9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man Party 3D (Japan)",
+          "serial": "CTR-P-AP9J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man Party 3D (USA) (En,Fr,Es)",
+          "serial": "CTR-P-AP9E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

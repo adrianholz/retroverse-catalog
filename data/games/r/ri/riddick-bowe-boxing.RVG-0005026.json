@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005026",
+  "title": "Riddick Bowe Boxing",
+  "year": 1993,
+  "developer": "Malibu Games",
+  "releases": [
+    {
+      "id": "RVR-0005060",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Riddick Bowe Boxing (Japan) (En)",
+          "hash": "8d4794a6af6fc3a363a749d02ecdc838",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Riddick Bowe Boxing (USA)",
+          "hash": "757a4f4bcb7fa4781ebd083e2e0cd71c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

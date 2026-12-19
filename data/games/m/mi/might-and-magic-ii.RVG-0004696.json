@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0004696",
+  "title": "Might and Magic II",
+  "year": 1993,
+  "developer": "New World Computing",
+  "releases": [
+    {
+      "id": "RVR-0004725",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Might and Magic II (Europe)",
+          "hash": "b05bcb14251f61abf83d666a36bd4a0f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Might and Magic II (Germany)",
+          "hash": "369419ba2f81aa46eacfb9036ee12cdf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Might and Magic II (USA) (Proto 1)",
+          "hash": "564961f35b4237978e90469d96e55fa5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Might and Magic II (USA) (Proto 2)",
+          "hash": "934e96159c2bf9e93d9d8bafc2d58da2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

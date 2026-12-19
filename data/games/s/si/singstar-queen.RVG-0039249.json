@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0039249",
+  "title": "SingStar Queen",
+  "releases": [
+    {
+      "id": "RVR-0039913",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "SingStar Queen (Europe, Australia)",
+          "serial": "SCES-55453",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar Queen (Germany)",
+          "serial": "SCES-55454",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar Queen (Italy)",
+          "serial": "SCES-55485",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar Queen (Spain)",
+          "serial": "SCES-55455",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar Queen (USA)",
+          "serial": "SCUS-97643",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

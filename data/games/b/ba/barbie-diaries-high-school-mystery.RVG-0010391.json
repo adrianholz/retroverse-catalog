@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010391",
+  "title": "The Barbie Diaries - High School Mystery",
+  "year": 2006,
+  "developer": "Gorilla Systems",
+  "releases": [
+    {
+      "id": "RVR-0010614",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Barbie Diaries, The - High School Mystery (Europe)",
+          "hash": "8e1c2672225640d441932424b5e11243",
+          "serial": "BBIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie Diaries, The - High School Mystery (USA)",
+          "hash": "85bbf8a6f95b9d2d463d0a55f2b69d35",
+          "serial": "BBIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

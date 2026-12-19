@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009037",
+  "title": "NBA in the Zone",
+  "year": 1999,
+  "developer": "KCEK",
+  "releases": [
+    {
+      "id": "RVR-0009252",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "NBA in the Zone (USA) (Possible Proto) (SGB Enhanced) (GB Compatible)",
+          "hash": "61e893ad650d4f7003cd76ff55d244b4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA in the Zone (USA) (Rev 1) (SGB Enhanced) (GB Compatible)",
+          "hash": "b3a3b81d16bf534afe80200995dfc683",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

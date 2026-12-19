@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009398",
+  "title": "Thunderbirds",
+  "year": 2000,
+  "developer": "Pukka Games",
+  "releases": [
+    {
+      "id": "RVR-0009618",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Thunderbirds (Europe)",
+          "hash": "5164521245f41b0f3a51cffe0704d21d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thunderbirds (Europe) (En,Fr,De,Es,It)",
+          "hash": "543fe119633338174899829b6d4c571f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

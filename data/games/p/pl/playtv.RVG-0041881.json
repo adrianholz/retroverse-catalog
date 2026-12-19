@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041881",
+  "title": "PlayTV",
+  "releases": [
+    {
+      "id": "RVR-0042545",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "PlayTV (Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Cs,Sk,Eu,Ca,Gl,Cy,Ga,Gd)",
+          "serial": "BCES-00096/ANZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PlayTV (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Eu,Ca,Gl,Cy,Ga,Gd)",
+          "serial": "BCES-00096",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PlayTV (New Zealand) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Cs,Sk,Eu,Ca,Gl,Cy,Ga,Gd)",
+          "serial": "BCES-00096/NZ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

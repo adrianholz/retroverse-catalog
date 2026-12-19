@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0025231",
+  "title": "Pocahontas",
+  "releases": [
+    {
+      "id": "RVR-0025895",
+      "system": "pico",
+      "versions": [
+        {
+          "name": "Pocahontas (Brazil)",
+          "hash": "1eb991ce2eb02872d9db7b40a8b2f7e6",
+          "serial": "MPR-18808",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocahontas (Europe)",
+          "hash": "99b591162383355a437d589e03380528",
+          "serial": "MK-49030-05",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

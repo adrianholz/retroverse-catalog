@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020305",
+  "title": "Bomberman Land Wii",
+  "releases": [
+    {
+      "id": "RVR-0020556",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Bomberman Land Wii (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RBBP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman Land Wii (Japan)",
+          "serial": "RVL-RBBJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman Land Wii (Japan) (Rev 1)",
+          "serial": "RVL-RBBJ-JPN-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "RVG-0000920",
+  "title": "Mach Rider",
+  "developer": "HAL Labs",
+  "releases": [
+    {
+      "id": "RVR-0000920",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Mach Rider (Europe)",
+          "hash": "6aed8e56765891b9d4c5bbb766150ddd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mach Rider (Europe) (Virtual Console)",
+          "hash": "cc781251fb5eba207af5a1bbfed954e9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mach Rider (Japan, USA) (En)",
+          "hash": "0256e02693147fad9383190528ff0576",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mach Rider (Japan, USA) (En) (Rev 1)",
+          "hash": "70648d346f902e599f943963667f65ce",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mach Rider (Japan, USA) (En) (Rev 1) (Virtual Console)",
+          "hash": "ce483284d638493f92a0f9de3789c7f8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mach Rider (Japan, USA) (En) (Virtual Console)",
+          "hash": "03160660a33af18c133926c078211440",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

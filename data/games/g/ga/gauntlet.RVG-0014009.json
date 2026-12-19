@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0014009",
+  "title": "Gauntlet",
+  "releases": [
+    {
+      "id": "RVR-0014259",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Gauntlet (Europe) (En,Fr,De,Es,It) (Proto)",
+          "serial": "YGNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gauntlet (USA) (En,Fr,Es) (Proto)",
+          "serial": "YGNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

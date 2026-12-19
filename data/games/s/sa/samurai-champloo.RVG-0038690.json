@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038690",
+  "title": "Samurai Champloo",
+  "releases": [
+    {
+      "id": "RVR-0039354",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Samurai Champloo (Japan)",
+          "serial": "SLPS-25600",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Samurai Champloo (Korea)",
+          "serial": "SLKA-25360",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

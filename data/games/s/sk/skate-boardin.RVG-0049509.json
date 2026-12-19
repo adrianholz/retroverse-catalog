@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049509",
+  "title": "Skate Boardin'",
+  "developer": "Absolute Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0050215",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Skate Boardin' (USA)",
+          "hash": "f847fb8dba6c6d66d13724dbe5d95c4d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skate Boardin' (USA) (Activision Anthology - Remix Edition)",
+          "hash": "7f9fbe3e00a21ea06e6ae5e0e5db2143",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001499",
+  "title": "Super Spike V'Ball",
+  "year": 1990,
+  "developer": "Technos Japan Corp.",
+  "releases": [
+    {
+      "id": "RVR-0001499",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Super Spike V'Ball (Europe)",
+          "hash": "22b5f34f3ab7b287eecb40bbae1cb64d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Spike V'Ball (USA)",
+          "hash": "17c68997fbe55f42a8db4581d82f0949",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Spike V'Ball (World) (Evercade)",
+          "hash": "2323e2bc96b4733f136b2463e6bdfa17",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

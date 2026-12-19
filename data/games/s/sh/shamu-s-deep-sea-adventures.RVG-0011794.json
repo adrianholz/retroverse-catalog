@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0011794",
+  "title": "Shamu's Deep Sea Adventures",
+  "year": 2005,
+  "developer": "Humagade",
+  "releases": [
+    {
+      "id": "RVR-0012040",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Shamu's Deep Sea Adventures (Europe)",
+          "hash": "16f99099d8674858400004a0052f31ba",
+          "serial": "BBAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shamu's Deep Sea Adventures (USA)",
+          "hash": "c06c0fc7fa844f14930c59453fa998d4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

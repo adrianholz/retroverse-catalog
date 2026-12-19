@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0034942",
+  "title": "Curious George",
+  "releases": [
+    {
+      "id": "RVR-0035606",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Curious George (Asia)",
+          "serial": "SCAJ-20176",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Curious George (Europe)",
+          "serial": "SLES-54474",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Curious George (Europe) (En,Fr,De,Es,It,Sv,Da)",
+          "serial": "SLES-54364",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Curious George (USA)",
+          "serial": "SLUS-21354, SLUS-21354P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0037250",
+  "title": "Metal Gear Solid 2 - Substance",
+  "releases": [
+    {
+      "id": "RVR-0037914",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Metal Gear Solid 2 - Substance (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-82009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Solid 2 - Substance (Japan) (En,Ja)",
+          "serial": "SLPM-67002, SLPM-67008, SLPM-74901",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Solid 2 - Substance (Korea) (En,Ko)",
+          "serial": "SLKA-35001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Solid 2 - Substance (USA)",
+          "serial": "SLUS-20554, SLUS-20554P3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014139",
+  "title": "Hamsterz 2",
+  "releases": [
+    {
+      "id": "RVR-0014389",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Hamsterz 2 (Europe)",
+          "serial": "AH3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hamsterz 2 (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)",
+          "serial": "AH3X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hamsterz 2 (Europe) (En,Fr,De,Es,It,Nl) (Rev 2)",
+          "serial": "AH3X",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

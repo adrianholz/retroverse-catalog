@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012084",
+  "title": "Tron 2.0 - Killer App",
+  "year": 2004,
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0012334",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Tron 2.0 - Killer App (Europe)",
+          "hash": "6d36b3e2ea32702bbe2c9ff16426a644",
+          "serial": "BTNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tron 2.0 - Killer App (USA)",
+          "hash": "5c332a3e712b41e8cf61240034b8d4c4",
+          "serial": "BTNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

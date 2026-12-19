@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037281",
+  "title": "Mike Tyson Heavyweight Boxing",
+  "releases": [
+    {
+      "id": "RVR-0037945",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Mike Tyson Heavyweight Boxing (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50396",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mike Tyson Heavyweight Boxing (USA) (En,Fr,Es)",
+          "serial": "SLUS-20345",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

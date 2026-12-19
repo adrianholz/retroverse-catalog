@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000779",
+  "title": "Jimmy Connors Tennis",
+  "year": 1993,
+  "developer": "NMS Software",
+  "releases": [
+    {
+      "id": "RVR-0000779",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Jimmy Connors Tennis (Europe)",
+          "hash": "9d44dbe3103272095e627722936ffb87",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jimmy Connors Tennis (USA)",
+          "hash": "1bddc3b9473d6bd1e5cad34a805845de",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

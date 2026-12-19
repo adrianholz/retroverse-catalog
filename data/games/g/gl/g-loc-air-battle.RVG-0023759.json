@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0023759",
+  "title": "G-LOC - Air Battle",
+  "releases": [
+    {
+      "id": "RVR-0024245",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "G-LOC - Air Battle (USA) (Sega Channel)",
+          "hash": "466f9b8bff4b267ae64a0c62dd78c1a5",
+          "serial": "MK-1120-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "G-LOC - Air Battle (World)",
+          "hash": "59b8fcc1e0c2113d841025e7ee0d152f",
+          "serial": "MK-1120-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

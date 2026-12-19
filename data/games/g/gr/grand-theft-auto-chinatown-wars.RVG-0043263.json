@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043263",
+  "title": "Grand Theft Auto - Chinatown Wars",
+  "releases": [
+    {
+      "id": "RVR-0043927",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Grand Theft Auto - Chinatown Wars (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-01347",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - Chinatown Wars (Japan)",
+          "serial": "ULJM-05604, ULJM-05804",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - Chinatown Wars (USA)",
+          "serial": "ULUS-10490",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

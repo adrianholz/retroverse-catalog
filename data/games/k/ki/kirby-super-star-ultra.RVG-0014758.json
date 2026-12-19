@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014758",
+  "title": "Kirby Super Star Ultra",
+  "releases": [
+    {
+      "id": "RVR-0015008",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Kirby Super Star Ultra (Europe) (En,Fr,De,Es,It)",
+          "serial": "YKWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby Super Star Ultra (USA)",
+          "serial": "YKWE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby Super Star Ultra (USA) (Video)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

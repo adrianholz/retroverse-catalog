@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040625",
+  "title": "Bionic Commando",
+  "releases": [
+    {
+      "id": "RVR-0041289",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Bionic Commando (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00465",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bionic Commando (Japan)",
+          "serial": "BLJM-60124",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bionic Commando (USA) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "BLUS-30255",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

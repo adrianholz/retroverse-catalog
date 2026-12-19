@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0000797",
+  "title": "Kabuki - Quantum Fighter",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0000797",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Kabuki - Quantum Fighter (Europe)",
+          "hash": "799e73f222351393dc3ee4eeb57447f7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kabuki - Quantum Fighter (USA)",
+          "hash": "7de9c960328015874a4ce4a1e6136d46",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028306",
+  "title": "Batman Forever - The Arcade Game",
+  "releases": [
+    {
+      "id": "RVR-0028970",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Batman Forever - The Arcade Game (Europe)",
+          "serial": "SLES-00525",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman Forever - The Arcade Game (Japan)",
+          "serial": "SLPS-00698",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman Forever - The Arcade Game (USA)",
+          "serial": "SLUS-00387",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

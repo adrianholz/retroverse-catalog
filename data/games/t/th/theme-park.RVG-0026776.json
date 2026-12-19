@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026776",
+  "title": "Theme Park",
+  "releases": [
+    {
+      "id": "RVR-0027440",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Theme Park (Europe) (En,Fr,De,Es,Sv)",
+          "serial": "T-5001H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Theme Park (Japan)",
+          "serial": "T-10605G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Theme Park (USA)",
+          "serial": "T-5001H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

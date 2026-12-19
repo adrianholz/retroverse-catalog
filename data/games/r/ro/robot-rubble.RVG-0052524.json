@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0052524",
+  "title": "Robot Rubble",
+  "year": 1983,
+  "developer": "Activision",
+  "releases": [
+    {
+      "id": "RVR-0053405",
+      "system": "intellivision",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Robot Rubble (USA) (Proto 1)",
+          "hash": "c58665b14aa2fb3003c3d153aa37984e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robot Rubble (USA) (Proto 2)",
+          "hash": "69c4e7bd55d70a04c4cdf48fb5170cf7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robot Rubble (USA) (Proto 3)",
+          "hash": "4f20eb32cebcf182a57d28482a8fc4ad",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

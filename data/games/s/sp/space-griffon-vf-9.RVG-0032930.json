@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032930",
+  "title": "Space Griffon VF-9",
+  "releases": [
+    {
+      "id": "RVR-0033594",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Space Griffon VF-9 (Japan)",
+          "serial": "SLPS-00012",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Griffon VF-9 (Japan) (Rev 1)",
+          "serial": "SLPS-00012",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Griffon VF-9 (USA)",
+          "serial": "SLUS-00153",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

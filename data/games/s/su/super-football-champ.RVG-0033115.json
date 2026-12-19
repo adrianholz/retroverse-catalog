@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033115",
+  "title": "Super Football Champ",
+  "releases": [
+    {
+      "id": "RVR-0033779",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Super Football Champ (Europe)",
+          "serial": "SLES-00715",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Football Champ (Japan)",
+          "serial": "SLPS-00569",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

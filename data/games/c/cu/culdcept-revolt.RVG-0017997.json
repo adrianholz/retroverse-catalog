@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017997",
+  "title": "Culdcept Revolt",
+  "releases": [
+    {
+      "id": "RVR-0018248",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Culdcept Revolt (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-AY3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Culdcept Revolt (Japan) (Rev 2)",
+          "serial": "CTR-P-AY3J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Culdcept Revolt (USA)",
+          "serial": "CTR-P-AY3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0043623",
+  "title": "LocoRoco 2",
+  "year": 2009,
+  "releases": [
+    {
+      "id": "RVR-0044287",
+      "system": "psp",
+      "year": 2009,
+      "versions": [
+        {
+          "name": "LocoRoco 2 (Asia) (En,Zh,Ko)",
+          "serial": "UCAS-40222, UCKS-45103",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LocoRoco 2 (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ru)",
+          "serial": "UCES-01059",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LocoRoco 2 (Japan)",
+          "serial": "UCJS-10087",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LocoRoco 2 (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ko,Ru)",
+          "serial": "UCUS-98731",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0003431",
+  "title": "Golf",
+  "year": 1986,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0003437",
+      "system": "fds",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Golf (Japan)",
+          "hash": "b61f0557bc844e25bfa389647babfff8",
+          "serial": "GLF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golf (Japan) (Rev 1)",
+          "hash": "5518478491d4405d98298bc012da86a4",
+          "serial": "GLF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golf (Japan) (Rev 2) (Possible Proto)",
+          "hash": "9e30b10fb1f5546e3e451964f8d603e7",
+          "serial": "GLF",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

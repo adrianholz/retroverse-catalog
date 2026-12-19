@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039554",
+  "title": "Super Puzzle Bobble 2",
+  "releases": [
+    {
+      "id": "RVR-0040218",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Super Puzzle Bobble 2 (China)",
+          "serial": "SCCS-40010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Puzzle Bobble 2 (Japan, Asia)",
+          "serial": "SCPS-51015, SLPM-62229",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Puzzle Bobble 2 (Korea)",
+          "serial": "SLPM-64550",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0026862",
+  "title": "Virtua Racing",
+  "releases": [
+    {
+      "id": "RVR-0027526",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Virtua Racing (Japan)",
+          "serial": "T-4803G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Racing (USA) (15S)",
+          "serial": "T-4801H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

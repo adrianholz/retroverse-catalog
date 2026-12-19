@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016813",
+  "title": "Speed Racer - The Videogame",
+  "releases": [
+    {
+      "id": "RVR-0017063",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Speed Racer - The Videogame (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "YYRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Speed Racer - The Videogame (USA) (En,Fr,Es,Pt)",
+          "serial": "YYRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007596",
+  "title": "Pac-Panic",
+  "year": 1994,
+  "developer": "Now Production",
+  "releases": [
+    {
+      "id": "RVR-0007742",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Pac-Panic (Europe) (SGB Enhanced)",
+          "hash": "e2e76c7e50d4463f9e628df2933bb79a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Panic (Japan) (En) (SGB Enhanced)",
+          "hash": "f683f5e516c1f267d4d16dc0e697f746",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

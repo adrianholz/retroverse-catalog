@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019642",
+  "title": "Mario Golf - Toadstool Tour",
+  "releases": [
+    {
+      "id": "RVR-0019893",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Mario Golf - Toadstool Tour (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GFTP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Golf - Toadstool Tour (Korea)",
+          "serial": "DL-DOL-GFTE-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Golf - Toadstool Tour (USA)",
+          "serial": "DL-DOL-GFTE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0038856",
+  "title": "Shadow Hearts - From the New World",
+  "releases": [
+    {
+      "id": "RVR-0039520",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Shadow Hearts - From the New World (Europe, Australia)",
+          "serial": "SLES-54711",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow Hearts - From the New World (Japan)",
+          "serial": "SLPM-66071",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow Hearts - From the New World (Japan) (Premium Box)",
+          "serial": "SLPM-66070",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow Hearts - From the New World (Japan) (Taikenban)",
+          "serial": "SLPM-60264",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow Hearts - From the New World (USA)",
+          "serial": "SLUS-21326",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

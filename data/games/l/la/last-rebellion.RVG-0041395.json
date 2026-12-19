@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041395",
+  "title": "Last Rebellion",
+  "releases": [
+    {
+      "id": "RVR-0042059",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Last Rebellion (Europe)",
+          "serial": "BLES-00861",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Last Rebellion (Japan)",
+          "serial": "BLJS-10070",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Last Rebellion (USA, Asia)",
+          "serial": "BCAS-20114, BLUS-30512",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

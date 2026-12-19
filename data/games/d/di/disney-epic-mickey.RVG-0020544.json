@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0020544",
+  "title": "Disney Epic Mickey",
+  "releases": [
+    {
+      "id": "RVR-0020795",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Disney Epic Mickey (Europe) (De,Es,It) (Rev 1)",
+          "serial": "RVL-SEMX-EUU-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Epic Mickey (Europe) (En,Fr,Nl)",
+          "serial": "RVL-SEMP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Epic Mickey (Scandinavia) (En,Sv,Da)",
+          "serial": "RVL-SEMY-EUT-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Epic Mickey (Scandinavia) (Sv,No,Da)",
+          "serial": "RVL-SEMZ-SCN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Epic Mickey (USA, Canada) (En,Fr,Es)",
+          "serial": "RVL-SEME-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

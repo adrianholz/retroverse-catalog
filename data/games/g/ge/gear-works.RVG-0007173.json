@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0007173",
+  "title": "Gear Works",
+  "year": 1993,
+  "developer": "Teque",
+  "releases": [
+    {
+      "id": "RVR-0007274",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Gear Works (USA, Europe)",
+          "hash": "16af858484041d572299b501ead2b788",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023484",
+      "system": "gamegear",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Gear Works (USA)",
+          "hash": "da9d059d844104d2a4d05f01aa4ff9fc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012119",
+  "title": "The Urbz - Sims in the City",
+  "year": 2004,
+  "developer": "Griptonite Games",
+  "releases": [
+    {
+      "id": "RVR-0012369",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Urbz, The - Sims in the City (Japan)",
+          "hash": "ff36188d91f68626d9d8b9dd9b3571e7",
+          "serial": "BOCJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Urbz, The - Sims in the City (USA, Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "0821eea9bf87804ec1d700ec458a04e5",
+          "serial": "BOCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

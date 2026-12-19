@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031941",
+  "title": "Play with the Teletubbies",
+  "releases": [
+    {
+      "id": "RVR-0032605",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Play with the Teletubbies (Europe)",
+          "serial": "SLES-02374",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Play with the Teletubbies (USA)",
+          "serial": "SLUS-00959",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

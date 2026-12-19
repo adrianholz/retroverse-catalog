@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040528",
+  "title": "Armored Core - Verdict Day",
+  "releases": [
+    {
+      "id": "RVR-0041192",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Armored Core - Verdict Day (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01898",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core - Verdict Day (Japan)",
+          "serial": "BLJM-61014",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core - Verdict Day (USA) (En,Fr,Es)",
+          "serial": "BLUS-31194",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

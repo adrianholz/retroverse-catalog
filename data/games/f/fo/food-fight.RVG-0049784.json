@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049784",
+  "title": "Food Fight",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050550",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Food Fight (Europe)",
+          "hash": "de0d4f5a9bf1c1bddee3ed2f7ec51209",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Food Fight (USA)",
+          "hash": "cf76b00244105b8e03cdc37677ec1073",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

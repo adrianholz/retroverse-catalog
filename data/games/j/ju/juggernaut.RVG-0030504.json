@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030504",
+  "title": "Juggernaut",
+  "releases": [
+    {
+      "id": "RVR-0031168",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Juggernaut (USA) (Disc 1)",
+          "serial": "SLUS-00894",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Juggernaut (USA) (Disc 2)",
+          "serial": "SLUS-00988",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Juggernaut (USA) (Disc 3)",
+          "serial": "SLUS-00989",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

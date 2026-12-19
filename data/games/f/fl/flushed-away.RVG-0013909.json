@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0013909",
+  "title": "Flushed Away",
+  "releases": [
+    {
+      "id": "RVR-0014159",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Flushed Away (Europe)",
+          "serial": "ALHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flushed Away (Europe) (De,It)",
+          "serial": "ALHY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flushed Away (Europe) (Fr,Es)",
+          "serial": "ALHX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flushed Away (USA)",
+          "serial": "ALHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

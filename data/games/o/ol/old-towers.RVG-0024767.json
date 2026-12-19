@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0024767",
+  "title": "Old Towers",
+  "year": 2019,
+  "developer": "Denis Grachev",
+  "releases": [
+    {
+      "id": "RVR-0025417",
+      "system": "megadrive",
+      "year": 2019,
+      "versions": [
+        {
+          "name": "Old Towers (USA) (Piepacker) (Aftermarket) (Unl)",
+          "hash": "29752fa42e9a5eaa58b058a9ea57bf2a",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Old Towers (World) (Aftermarket) (Unl)",
+          "hash": "0aa8a042c39abbb99a0bf636addcaaba",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Old Towers (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "03872b3d97cf129edf3767cee0d559af",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Old Towers (World) (v1.2) (Aftermarket) (Unl)",
+          "hash": "96216acdb9b8eb86f8fa7209a5cc5619",
+          "serial": "76334511-12",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011473",
+  "title": "Namco Museum - 50th Anniversary",
+  "year": 2005,
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0011712",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Namco Museum - 50th Anniversary (Europe) (En,Fr,De,Es,It)",
+          "hash": "26c807fa46179e4820318ef8d7b460dc",
+          "serial": "B5NP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum - 50th Anniversary (USA)",
+          "hash": "65389f698fd274e4b9a6b799fb6fbd2b",
+          "serial": "B5NE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

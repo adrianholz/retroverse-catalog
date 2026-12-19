@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010952",
+  "title": "Gremlins - Stripe vs Gizmo",
+  "year": 2002,
+  "developer": "Magic Pockets",
+  "releases": [
+    {
+      "id": "RVR-0011186",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Gremlins - Stripe vs Gizmo (Europe) (En,Fr,De,Es,It,Pt)",
+          "hash": "66c238ea31904c09e2ee06bc465a8342",
+          "serial": "AGGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gremlins - Stripe vs Gizmo (USA)",
+          "hash": "e1303fccc44bdb8524e904f6b15b9856",
+          "serial": "AGGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

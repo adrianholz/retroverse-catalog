@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019711",
+  "title": "NBA Street",
+  "releases": [
+    {
+      "id": "RVR-0019962",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "NBA Street (Japan)",
+          "serial": "DL-DOL-GNSJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Street (USA)",
+          "serial": "DL-DOL-GNSE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

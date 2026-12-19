@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011963",
+  "title": "Super Monkey Ball Jr.",
+  "year": 2002,
+  "developer": "Realism / Creations",
+  "releases": [
+    {
+      "id": "RVR-0012212",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Super Monkey Ball Jr. (Europe) (En,Fr,De,Es,It)",
+          "hash": "1e5a3679bb64a87ea2e23774a672ca7d",
+          "serial": "ALUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Monkey Ball Jr. (USA)",
+          "hash": "77edf4f506b3343e15efe61d64944eba",
+          "serial": "ALUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

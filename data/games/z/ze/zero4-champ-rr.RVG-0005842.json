@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005842",
+  "title": "Zero4 Champ RR",
+  "year": 1994,
+  "developer": "Media Rings",
+  "releases": [
+    {
+      "id": "RVR-0005888",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Zero4 Champ RR (Japan)",
+          "hash": "120f5e57adfc69885cdedad4433d3efe",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zero4 Champ RR (Japan) (Rev 1)",
+          "hash": "43fad4683fe691c4fa3d50f73a70499e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

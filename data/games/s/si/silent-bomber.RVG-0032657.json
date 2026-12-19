@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0032657",
+  "title": "Silent Bomber",
+  "releases": [
+    {
+      "id": "RVR-0033321",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Silent Bomber (Europe)",
+          "serial": "SLES-02792",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Bomber (France)",
+          "serial": "SLES-02989",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Bomber (Germany)",
+          "serial": "SLES-02990",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Bomber (Italy)",
+          "serial": "SLES-02991",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Bomber (Japan)",
+          "serial": "SLPS-02334",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Bomber (Spain)",
+          "serial": "SLES-02992",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Bomber (USA)",
+          "serial": "SLUS-00902",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015035",
+  "title": "Lux-Pain",
+  "releases": [
+    {
+      "id": "RVR-0015285",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Lux-Pain (Europe)",
+          "serial": "A3IP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lux-Pain (Japan)",
+          "serial": "A3IJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lux-Pain (USA)",
+          "serial": "A3IE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

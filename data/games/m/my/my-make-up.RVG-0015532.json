@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015532",
+  "title": "My Make-Up",
+  "releases": [
+    {
+      "id": "RVR-0015782",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "My Make-Up (Europe) (En,Fr,De,Es,It,Sv,No,Da,Fi)",
+          "serial": "CMUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "My Make-Up (USA)",
+          "serial": "CMUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

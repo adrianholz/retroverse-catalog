@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000216",
+  "title": "California Games",
+  "year": 1989,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0000216",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "California Games (Europe)",
+          "hash": "7c48aba0c9cb43d62f69f19c9589db50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "California Games (USA)",
+          "hash": "19a9d66a9d9c1c736316957c344eee95",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

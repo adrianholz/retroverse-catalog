@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024283",
+  "title": "Super League",
+  "year": 1989,
+  "releases": [
+    {
+      "id": "RVR-0024888",
+      "system": "megadrive",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Super League (Europe)",
+          "hash": "fe966e29f7dda9084261fdfd648c3f50",
+          "serial": "00004006-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super League (Japan)",
+          "hash": "731d1675352961fa7254a720432c0bbb",
+          "serial": "00004006-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

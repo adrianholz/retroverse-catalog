@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003885",
+  "title": "Choplifter III - Rescue-Survive",
+  "year": 1994,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0003906",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Choplifter III - Rescue-Survive (Japan) (En)",
+          "hash": "e084ffec81b78b8962caa8343b66fb34",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Choplifter III - Rescue-Survive (USA)",
+          "hash": "c8cde268069b410a72ec4d012cff1695",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

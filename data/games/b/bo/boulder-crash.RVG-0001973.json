@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001973",
+  "title": "Boulder Crash",
+  "releases": [
+    {
+      "id": "RVR-0001973",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Boulder Crash (World) (Proto 1) (Aftermarket) (Unl)",
+          "hash": "7a1c2968ad7e5a36a7afd08bc9cee139",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Boulder Crash (World) (Proto 2) (Aftermarket) (Unl)",
+          "hash": "30c3883b23720c3476e3a5ebb0728d8f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

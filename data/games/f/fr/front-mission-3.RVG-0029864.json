@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029864",
+  "title": "Front Mission 3",
+  "releases": [
+    {
+      "id": "RVR-0030528",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Front Mission 3 (Europe)",
+          "serial": "SLES-02423",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Front Mission 3 (Japan)",
+          "serial": "SLPM-87332, SLPM-87399, SLPS-02222, SLPS-02772, SLPS-91447",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Front Mission 3 (USA)",
+          "serial": "SLUS-01011",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

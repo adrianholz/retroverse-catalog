@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005650",
+  "title": "Toys - Let the Toy Wars begin!",
+  "year": 1993,
+  "developer": "Imagineering",
+  "releases": [
+    {
+      "id": "RVR-0005692",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Toys - Let the Toy Wars begin! (Europe)",
+          "hash": "0bb20f827b0b0d82c01fe5d14575b9bb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toys - Let the Toy Wars begin! (USA)",
+          "hash": "a568d9a73a7c8c6ab1e2e88669c81d6d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

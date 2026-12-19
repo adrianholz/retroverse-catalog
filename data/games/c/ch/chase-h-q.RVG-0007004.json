@@ -1,0 +1,43 @@
+{
+  "id": "RVG-0007004",
+  "title": "Chase H.Q.",
+  "year": 1991,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0007077",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Chase H.Q. (USA, Europe)",
+          "hash": "6884a31366f565ca25935e1fba52efbc",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023406",
+      "system": "gamegear",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Chase H.Q. (USA)",
+          "hash": "c72556c76d431b545dd56bdcc536a89f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0048876",
+      "system": "pcengine",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Chase H.Q. (USA)",
+          "hash": "b6098cef5a4729009d446603c650e323",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

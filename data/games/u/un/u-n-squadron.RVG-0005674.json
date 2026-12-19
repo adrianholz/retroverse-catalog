@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005674",
+  "title": "U.N. Squadron",
+  "year": 1991,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0005716",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "U.N. Squadron (Europe)",
+          "hash": "aa18343ae98c65fb116fe8b557281599",
+          "source": "libretro-database"
+        },
+        {
+          "name": "U.N. Squadron (USA)",
+          "hash": "affecaf49a6bd32188f62d9ad1f833ea",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

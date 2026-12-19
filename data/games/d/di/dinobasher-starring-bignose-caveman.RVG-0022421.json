@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0022421",
+  "title": "Dinobasher Starring Bignose the Caveman",
+  "year": 1993,
+  "developer": "Optimus Software",
+  "releases": [
+    {
+      "id": "RVR-0022680",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Dinobasher Starring Bignose the Caveman (Europe) (Proto)",
+          "hash": "bb448ca5ce1ec7d86636c6571d6e94cb",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023430",
+      "system": "gamegear",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Dinobasher Starring Bignose the Caveman (Europe) (Proto)",
+          "hash": "7b03e5e3d8b5ccf8edbfa5bc1366b2c7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

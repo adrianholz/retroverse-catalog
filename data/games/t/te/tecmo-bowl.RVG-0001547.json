@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0001547",
+  "title": "Tecmo Bowl",
+  "year": 1989,
+  "developer": "Tecmo",
+  "releases": [
+    {
+      "id": "RVR-0001547",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Tecmo Bowl (Japan)",
+          "hash": "c937acabb9fb5781363489d8d14f0a70",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tecmo Bowl (USA)",
+          "hash": "0d19f64b4c98b5fc9dcc448d8b7f7a05",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tecmo Bowl (USA) (Rev 1)",
+          "hash": "ed7a1a12f557ff5c6376defc7d4dc637",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tecmo Bowl (World) (Rev 1) (Virtual Console, Classic Mini, Switch Online)",
+          "hash": "bab81b51380b335c23102825aa925fd1",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008084",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Tecmo Bowl (USA)",
+          "hash": "dc2732dba9121aad355fa2e1dfbbb069",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

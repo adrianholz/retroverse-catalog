@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0011863",
+  "title": "Sonic Advance 2",
+  "year": 2002,
+  "developer": "Dimps / Sonic Team",
+  "releases": [
+    {
+      "id": "RVR-0012111",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Sonic Advance 2 (Europe) (En,Ja,Fr,De,Es,It)",
+          "hash": "6664b43c51935ea8f06f5b37ce83feca",
+          "serial": "A2NP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Advance 2 (Japan) (En,Ja,Fr,De,Es,It)",
+          "hash": "a219b3042eb65899baafa5143c53560c",
+          "serial": "A2NJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Advance 2 (Japan) (En,Ja,Fr,De,Es,It) (Virtual Console)",
+          "hash": "9cdc062badfcb4d0993c4455a4cf3c52",
+          "serial": "A2NJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Advance 2 (USA) (En,Ja,Fr,De,Es,It)",
+          "hash": "3fb865c5f142a8fc1f82105bfc6b8935",
+          "serial": "A2NE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025498",
+  "title": "Prince of Persia",
+  "releases": [
+    {
+      "id": "RVR-0026162",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Prince of Persia (Europe)",
+          "serial": "MK-4652-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia (Japan)",
+          "serial": "T-60014",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia (USA)",
+          "serial": "4652",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

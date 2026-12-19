@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013902",
+  "title": "Florist Shop",
+  "releases": [
+    {
+      "id": "RVR-0014152",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Florist Shop (Germany)",
+          "serial": "BFWD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Florist Shop (USA)",
+          "serial": "B2FE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

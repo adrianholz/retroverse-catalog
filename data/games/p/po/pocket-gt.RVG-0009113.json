@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009113",
+  "title": "Pocket GT",
+  "year": 1999,
+  "developer": "M2TO",
+  "releases": [
+    {
+      "id": "RVR-0009328",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Pocket GT (Japan)",
+          "hash": "0ee28078d6270df663647e8a3e3feaf6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket GT (USA) (Proto)",
+          "hash": "70a1de16d9a6b88f5ad6883eb658f285",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

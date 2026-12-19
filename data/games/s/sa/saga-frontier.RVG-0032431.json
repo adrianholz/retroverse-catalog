@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032431",
+  "title": "SaGa Frontier",
+  "releases": [
+    {
+      "id": "RVR-0033095",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "SaGa Frontier (Japan, Asia)",
+          "serial": "SCPS-45102, SLPM-87375, SLPS-00898, SLPS-91482",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SaGa Frontier (USA)",
+          "serial": "SCUS-94230",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

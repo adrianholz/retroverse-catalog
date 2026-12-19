@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0036938",
+  "title": "Linux",
+  "releases": [
+    {
+      "id": "RVR-0037602",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Linux (for PlayStation 2) Release 1.0 (Europe) (Disc 1) (Runtime Environment)",
+          "serial": "LDTL-00004, PBPX-95509",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Linux (for PlayStation 2) Release 1.0 (Europe) (Disc 2) (Software Packages)",
+          "serial": "LDTL-00004, PBPX-95510",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Linux (for PlayStation 2) Release 1.0 (Japan) (Disc 1) (Runtime Environment)",
+          "serial": "SCPS-17501",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Linux (for PlayStation 2) Release 1.0 (Japan) (Disc 2) (Software Packages)",
+          "serial": "SCPS-17502",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Linux (for PlayStation 2) Release 1.0 (USA) (Disc 1) (Runtime Environment)",
+          "serial": "LDTL-00003, PBPX-95507",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Linux (for PlayStation 2) Release 1.0 (USA) (Disc 2) (Software Packages)",
+          "serial": "LDTL-00003, PBPX-95508",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

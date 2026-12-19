@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033828",
+  "title": "Wacky Races",
+  "releases": [
+    {
+      "id": "RVR-0034492",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Wacky Races (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-02468",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wacky Races (Japan)",
+          "serial": "SLPM-86845",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

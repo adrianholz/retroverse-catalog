@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020463",
+  "title": "Cruis'n",
+  "releases": [
+    {
+      "id": "RVR-0020714",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Cruis'n (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RCRP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cruis'n (USA) (En,Fr,Es)",
+          "serial": "RVL-RCRE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007265",
+  "title": "Hyper Lode Runner",
+  "year": 1989,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0007375",
+      "system": "gb",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Hyper Lode Runner (Japan) (En) (Possible Proto)",
+          "hash": "9d20f9cc539c953a3da5962bea455d18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hyper Lode Runner (World) (Rev 1)",
+          "hash": "dc79b733997e469e961e2d850448db23",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0000087",
+  "title": "Arkanoid",
+  "year": 1986,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0000087",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Arkanoid (Japan) (En)",
+          "hash": "a930f9d4c59d8ab1dee39825db1f5555",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Arkanoid (USA)",
+          "hash": "0ccc1a2fe5214354c3fd75a6c81550cc",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0003738",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Arkanoid (Europe)",
+          "hash": "06effcf7fd688f89e63e83ae2369d1c5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

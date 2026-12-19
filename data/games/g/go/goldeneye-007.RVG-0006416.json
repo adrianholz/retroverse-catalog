@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0006416",
+  "title": "GoldenEye 007",
+  "year": 1997,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0006462",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "GoldenEye 007 (Europe)",
+          "hash": "cff69b70a8ad674a0efe5558765855c9",
+          "serial": "NGEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GoldenEye 007 (Japan)",
+          "hash": "1880da358f875c0740d4a6731e110109",
+          "serial": "NGEJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GoldenEye 007 (Japan) (Switch Online)",
+          "hash": "d41f3ef8f65cedfa0d262d25fa968bba",
+          "serial": "NGEJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GoldenEye 007 (USA)",
+          "hash": "70c525880240c1e838b8b1be35666c3b",
+          "serial": "NGEE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GoldenEye 007 (USA, Europe) (Switch Online)",
+          "hash": "ea0e3e6aefa58738a12906298373218b",
+          "serial": "NGEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

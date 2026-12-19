@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046909",
+  "title": "Guilty Gear 2 - Overture",
+  "releases": [
+    {
+      "id": "RVR-0047573",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Guilty Gear 2 - Overture (Europe)",
+          "serial": "AW-2001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear 2 - Overture (Japan)",
+          "serial": "AW-2001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear 2 - Overture (USA)",
+          "serial": "AW-2001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

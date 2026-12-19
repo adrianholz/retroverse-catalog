@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0000748",
+  "title": "IronSword - Wizards & Warriors II",
+  "year": 1989,
+  "releases": [
+    {
+      "id": "RVR-0000748",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "IronSword - Wizards & Warriors II (Europe)",
+          "hash": "d68d7250f9f927c3ae5c9eb9e538ebda",
+          "source": "libretro-database"
+        },
+        {
+          "name": "IronSword - Wizards & Warriors II (USA)",
+          "hash": "cd28188ca6b0a4d1e7c34fa47285bec9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

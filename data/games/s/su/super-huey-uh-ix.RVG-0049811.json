@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049811",
+  "title": "Super Huey UH-IX",
+  "developer": "Cosmi Corporation",
+  "releases": [
+    {
+      "id": "RVR-0050589",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Super Huey UH-IX (Europe)",
+          "hash": "162f9c953f0657689cc74ab20b40280f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Huey UH-IX (USA)",
+          "hash": "cc18e3b37a507c4217eb6cb1de8c8538",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0034119",
+  "title": "007 - Everything or Nothing",
+  "releases": [
+    {
+      "id": "RVR-0034783",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "007 - Everything or Nothing (Asia)",
+          "serial": "SLAJ-25025",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Everything or Nothing (Europe) (En,Es,It,Nl,Sv)",
+          "serial": "SLES-52005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Everything or Nothing (Europe) (Fr,De)",
+          "serial": "SLES-52046",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Everything or Nothing (Japan)",
+          "serial": "SLPM-65446, SLPM-65725, SLPM-66616",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Everything or Nothing (Korea)",
+          "serial": "SLKA-25129",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Everything or Nothing (USA)",
+          "serial": "SLUS-20751, SLUS-20751GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

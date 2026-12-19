@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0039513",
+  "title": "The Suffering - Ties That Bind",
+  "releases": [
+    {
+      "id": "RVR-0040177",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Suffering, The - Ties That Bind (Austria, Switzerland) (En,De)",
+          "serial": "SLES-53626",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Suffering, The - Ties That Bind (Europe) (En,Es,It)",
+          "serial": "SLES-53527",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Suffering, The - Ties That Bind (France) (En,Fr)",
+          "serial": "SLES-53526",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Suffering, The - Ties That Bind (Germany)",
+          "serial": "SLES-53528",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Suffering, The - Ties That Bind (USA)",
+          "serial": "SLUS-21189",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

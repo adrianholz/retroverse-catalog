@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024564",
+  "title": "Crazy Driver",
+  "releases": [
+    {
+      "id": "RVR-0025211",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Crazy Driver (World) (Aftermarket) (Unl)",
+          "hash": "6e261c083223e747b0457d7bbd439edd",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crazy Driver (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "832ca2234c81c92472b79cad74e922fb",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

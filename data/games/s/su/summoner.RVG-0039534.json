@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039534",
+  "title": "Summoner",
+  "releases": [
+    {
+      "id": "RVR-0040198",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Summoner (Europe)",
+          "serial": "SLES-82001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Summoner (France)",
+          "serial": "SLES-82003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Summoner (Germany)",
+          "serial": "SLES-82005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Summoner (USA)",
+          "serial": "SLUS-20074",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

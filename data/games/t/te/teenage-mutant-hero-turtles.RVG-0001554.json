@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0001554",
+  "title": "Teenage Mutant Hero Turtles",
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0001554",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Teenage Mutant Hero Turtles (Europe)",
+          "hash": "8f3a5e02d1b424dbe2393f889215e76b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Hero Turtles (Europe) (Virtual Console)",
+          "hash": "e5a8459528e33503df955b0df80cd465",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

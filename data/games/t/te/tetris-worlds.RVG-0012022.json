@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0012022",
+  "title": "Tetris Worlds",
+  "year": 2001,
+  "developer": "3d6 Games",
+  "releases": [
+    {
+      "id": "RVR-0012271",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Tetris Worlds (Europe) (En,Es,It)",
+          "hash": "08aecb6882d9a73b2cac1316a5fbf31b",
+          "serial": "ATWY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris Worlds (Europe) (En,Fr,De,Nl)",
+          "hash": "3c29c1a26c74b8b1511e17fdd66956a6",
+          "serial": "ATWX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris Worlds (Japan)",
+          "hash": "0c1605d8447bf69a74dbd715d5fbe70f",
+          "serial": "ATWJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris Worlds (Japan) (Rev 1)",
+          "hash": "9861ab21a881684a50ec5ceaef04558c",
+          "serial": "ATWJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris Worlds (USA)",
+          "hash": "0c4fd4cf211b2b712fd090ef1b95adfd",
+          "serial": "ATWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

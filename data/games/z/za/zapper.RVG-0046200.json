@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046200",
+  "title": "Zapper",
+  "releases": [
+    {
+      "id": "RVR-0046864",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Zapper (Asia)",
+          "serial": "IG-018",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zapper (Europe) (En,Fr,De,Es,It)",
+          "serial": "IG-018",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zapper (USA)",
+          "serial": "IG-018",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

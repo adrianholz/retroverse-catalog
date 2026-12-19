@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0023501",
+  "title": "Baby Boom",
+  "developer": "Foley",
+  "releases": [
+    {
+      "id": "RVR-0023929",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Baby Boom (USA) (Proto 1)",
+          "hash": "3e5176ccdd2849fc2cd28d7a14978eee",
+          "serial": "MK-1145-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baby Boom (USA) (Proto 2)",
+          "hash": "5d768a29192443b67e21c01d03aee1d9",
+          "serial": "MK-1145-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baby Boom (USA) (Proto 3)",
+          "hash": "2dc49f8d7f371cdc003a296f379907a0",
+          "serial": "MK-1145-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

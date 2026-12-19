@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014524",
+  "title": "Jewel Master - Cradle of Egypt 2",
+  "releases": [
+    {
+      "id": "RVR-0014774",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Jewel Master - Cradle of Egypt 2 (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "TC2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jewel Master - Cradle of Egypt 2 (Europe) (En,Fr,Es,It)",
+          "serial": "TC2X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jewel Master - Cradle of Egypt 2 (USA) (En,Fr,Es,It)",
+          "serial": "TC2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

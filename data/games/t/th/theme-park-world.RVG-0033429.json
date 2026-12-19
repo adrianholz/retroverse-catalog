@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033429",
+  "title": "Theme Park World",
+  "releases": [
+    {
+      "id": "RVR-0034093",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Theme Park World (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "serial": "SLES-02688",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Theme Park World (Japan)",
+          "serial": "SLPS-02643",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

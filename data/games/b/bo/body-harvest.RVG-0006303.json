@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006303",
+  "title": "Body Harvest",
+  "year": 1998,
+  "developer": "DMA Design",
+  "releases": [
+    {
+      "id": "RVR-0006349",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Body Harvest (Europe) (En,Fr,De)",
+          "hash": "b27fa5e9ad0cb47bb3a74ffac7bc8edf",
+          "serial": "NBHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Body Harvest (USA)",
+          "hash": "3b8585ed03e8ddb89d7de456317545e7",
+          "serial": "NBHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

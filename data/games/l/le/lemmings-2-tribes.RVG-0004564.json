@@ -1,0 +1,49 @@
+{
+  "id": "RVG-0004564",
+  "title": "Lemmings 2 - The Tribes",
+  "year": 1994,
+  "developer": "DMA Design",
+  "releases": [
+    {
+      "id": "RVR-0004593",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Lemmings 2 - The Tribes (Europe)",
+          "hash": "374642fc7f368a7af262c7d945c26f9e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lemmings 2 - The Tribes (Japan)",
+          "hash": "3bcbd2878d937046ec2379c7433631db",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lemmings 2 - The Tribes (USA)",
+          "hash": "4269b8d0d9def1ac349faadf3b93bcef",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024424",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Lemmings 2 - The Tribes (Europe)",
+          "hash": "be93aaaaa9911651befda50cb916d6b9",
+          "serial": "T-113036-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lemmings 2 - The Tribes (USA)",
+          "hash": "95bc829e8a054853ca2f953a68dc531d",
+          "serial": "T-113036-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

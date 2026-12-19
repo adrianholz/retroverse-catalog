@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006434",
+  "title": "Iggy's Reckin' Balls",
+  "year": 1998,
+  "developer": "Iguana Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0006480",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Iggy's Reckin' Balls (Europe)",
+          "hash": "25b297143e9e5ccbb4b80a7fb6af399b",
+          "serial": "NWBP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Iggy's Reckin' Balls (USA)",
+          "hash": "464211abb602ee1005974d2d835a3bcf",
+          "serial": "NWBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

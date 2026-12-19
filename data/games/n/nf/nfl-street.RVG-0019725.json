@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019725",
+  "title": "NFL Street",
+  "releases": [
+    {
+      "id": "RVR-0019976",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "NFL Street (Europe)",
+          "serial": "DL-DOL-GNNP-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NFL Street (USA)",
+          "serial": "DL-DOL-GNNE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

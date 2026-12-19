@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005152",
+  "title": "Shodan Morita Shougi",
+  "year": 1991,
+  "developer": "Seta",
+  "releases": [
+    {
+      "id": "RVR-0005188",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Shodan Morita Shougi (Japan)",
+          "hash": "4b0030449fe7e995696d6a23ef6ef260",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shodan Morita Shougi (Japan)",
+          "hash": "60f78cf5a5b4831d8cd287df92ae6c2a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

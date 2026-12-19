@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006735",
+  "title": "WCW Mayhem",
+  "year": 1999,
+  "developer": "Kodiak Interactive",
+  "releases": [
+    {
+      "id": "RVR-0006782",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "WCW Mayhem (Europe)",
+          "hash": "9e943752bcf4fba9ca3028e596f4eb4a",
+          "serial": "NWMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WCW Mayhem (USA)",
+          "hash": "87bf3784709cd09693cd7bcc08460c63",
+          "serial": "NWME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

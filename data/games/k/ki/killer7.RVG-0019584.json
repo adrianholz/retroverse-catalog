@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0019584",
+  "title": "Killer7",
+  "releases": [
+    {
+      "id": "RVR-0019835",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Killer7 (Europe) (En,Fr,De) (Disc 1)",
+          "serial": "DL-DOL-GK7P-0-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killer7 (Europe) (En,Fr,De) (Disc 2)",
+          "serial": "DL-DOL-GK7P-1-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killer7 (Japan) (Disc 1) (Rev 2)",
+          "serial": "DL-DOL-GK7J-0-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killer7 (Japan) (Disc 2) (Rev 2)",
+          "serial": "DL-DOL-GK7J-1-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killer7 (USA) (Disc 1) (Rev 1)",
+          "serial": "DL-DOL-GK7E-0-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killer7 (USA) (Disc 2) (Rev 1)",
+          "serial": "DL-DOL-GK7E-1-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

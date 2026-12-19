@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033385",
+  "title": "Tempest X3",
+  "releases": [
+    {
+      "id": "RVR-0034049",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tempest X3 (Europe)",
+          "serial": "SLES-00316",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tempest X3 (USA)",
+          "serial": "SLUS-00283",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

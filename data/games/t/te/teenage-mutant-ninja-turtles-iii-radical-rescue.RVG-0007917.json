@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007917",
+  "title": "Teenage Mutant Ninja Turtles III - Radical Rescue",
+  "year": 1993,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0008094",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Teenage Mutant Ninja Turtles III - Radical Rescue (USA)",
+          "hash": "e6104df1feb1318ff1764c791eb4ce0e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles III - Radical Rescue (USA) (Cowabunga Collection, The)",
+          "hash": "af400bb2773ccbfcedfd1250cc801328",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

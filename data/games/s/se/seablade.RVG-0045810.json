@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0045810",
+  "title": "SeaBlade",
+  "releases": [
+    {
+      "id": "RVR-0046474",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "SeaBlade (Europe) (En,Fr,De)",
+          "serial": "TM-009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SeaBlade (USA)",
+          "serial": "VU-023",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

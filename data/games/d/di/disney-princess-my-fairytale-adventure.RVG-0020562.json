@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020562",
+  "title": "Disney Princess - My Fairytale Adventure",
+  "releases": [
+    {
+      "id": "RVR-0020813",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Disney Princess - My Fairytale Adventure (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-S3PP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Princess - My Fairytale Adventure (Scandinavia) (En,Sv,No,Da)",
+          "serial": "RVL-S3PX-SCN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Princess - My Fairytale Adventure (USA) (En,Fr,Es)",
+          "serial": "RVL-S3PE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

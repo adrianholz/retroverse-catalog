@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026906",
+  "title": "Wipeout",
+  "releases": [
+    {
+      "id": "RVR-0027570",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Wipeout (Europe)",
+          "serial": "T-11301H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wipeout (Japan) (2M)",
+          "serial": "T-18603G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wipeout (USA)",
+          "serial": "81211",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

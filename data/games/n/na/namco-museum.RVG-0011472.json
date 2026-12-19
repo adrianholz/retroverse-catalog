@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011472",
+  "title": "Namco Museum",
+  "year": 2001,
+  "developer": "Mass Media",
+  "releases": [
+    {
+      "id": "RVR-0011711",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Namco Museum (Europe)",
+          "hash": "0e7e7ed17b4e8e4d09e166d3bd923b40",
+          "serial": "ANMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum (Japan) (En)",
+          "hash": "e124a5cc941c7aba6a626f687c50fbf6",
+          "serial": "ANMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum (USA)",
+          "hash": "60ac7a006e8a00581b832ceb8a000305",
+          "serial": "ANME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

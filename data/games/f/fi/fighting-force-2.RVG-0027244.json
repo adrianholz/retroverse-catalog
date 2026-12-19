@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027244",
+  "title": "Fighting Force 2",
+  "releases": [
+    {
+      "id": "RVR-0027908",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Fighting Force 2 (Europe) (En,Fr)",
+          "serial": "T-36802D-05",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighting Force 2 (Germany)",
+          "serial": "T-36802D-18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighting Force 2 (USA)",
+          "serial": "T-36801N",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighting Force 2 (USA) (Rev A)",
+          "serial": "T-36801N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

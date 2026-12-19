@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046357",
+  "title": "BlazBlue - Continuum Shift",
+  "releases": [
+    {
+      "id": "RVR-0047021",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "BlazBlue - Continuum Shift (Europe)",
+          "serial": "AW-2010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BlazBlue - Continuum Shift (Japan)",
+          "serial": "AW-2010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BlazBlue - Continuum Shift (USA)",
+          "serial": "AW-2010",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

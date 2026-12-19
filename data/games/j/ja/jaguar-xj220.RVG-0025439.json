@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025439",
+  "title": "Jaguar XJ220",
+  "releases": [
+    {
+      "id": "RVR-0026103",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Jaguar XJ220 (Europe) (En,Ja)",
+          "serial": "4602",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jaguar XJ220 (Japan) (En,Ja)",
+          "serial": "T-60094",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jaguar XJ220 (USA)",
+          "serial": "T-6406",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028138",
+  "title": "Arc the Lad II",
+  "releases": [
+    {
+      "id": "RVR-0028802",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Arc the Lad II (Japan)",
+          "serial": "SCPS-10026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Arc the Lad II (Japan) (Rev 1)",
+          "serial": "SCPS-91071, SCPS-91310",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0040446",
+  "title": "007 - Quantum of Solace",
+  "releases": [
+    {
+      "id": "RVR-0041110",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "007 - Quantum of Solace (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00406",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Quantum of Solace (Europe) (En,Fr,De,Es,It) (Collector's Edition)",
+          "serial": "BLES-00411",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Quantum of Solace (Korea)",
+          "serial": "BLKS-20088",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Quantum of Solace (USA) (En,Fr)",
+          "serial": "BLUS-30198",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Quantum of Solace (USA) (En,Fr) (Collector's Edition)",
+          "serial": "BLUS-30199",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

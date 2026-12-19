@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004549",
+  "title": "Langrisser, Der",
+  "year": 1995,
+  "developer": "Masaya Games",
+  "releases": [
+    {
+      "id": "RVR-0004578",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Langrisser, Der (Japan)",
+          "hash": "e5bc92bccd1f5de77c41a9838b7d1f1b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Langrisser, Der (Japan) (Rev 1)",
+          "hash": "91d62c4cb790fc2fb38b10b68616e228",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

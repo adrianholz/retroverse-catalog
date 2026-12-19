@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003778",
+  "title": "Beavis and Butt-Head",
+  "year": 1994,
+  "developer": "Realtime Associates",
+  "releases": [
+    {
+      "id": "RVR-0003795",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Beavis and Butt-Head (Europe)",
+          "hash": "1b1775b0c5ef12d213253d5a8641d141",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beavis and Butt-Head (USA)",
+          "hash": "4f5421f540a109ea5d818c0af87f2ea8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

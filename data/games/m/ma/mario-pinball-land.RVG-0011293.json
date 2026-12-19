@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011293",
+  "title": "Mario Pinball Land",
+  "year": 2004,
+  "developer": "Fuse Games",
+  "releases": [
+    {
+      "id": "RVR-0011532",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Mario Pinball Land (USA) (Kiosk, GameCube)",
+          "hash": "16d337bbd90230ae5eed4cc1f5d72fd9",
+          "serial": "BMVE01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Pinball Land (USA) (Virtual Console)",
+          "hash": "0966c86597b2644a5e7c66ec59e9edb8",
+          "serial": "BMVE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Pinball Land (USA, Australia)",
+          "hash": "08c41541eb69a1d652937ed3f88824be",
+          "serial": "BMVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

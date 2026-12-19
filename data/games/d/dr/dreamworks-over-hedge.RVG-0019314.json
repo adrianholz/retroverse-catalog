@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019314",
+  "title": "DreamWorks Over the Hedge",
+  "releases": [
+    {
+      "id": "RVR-0019565",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "DreamWorks Over the Hedge (Europe)",
+          "serial": "DL-DOL-GH5P-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Over the Hedge (USA)",
+          "serial": "DL-DOL-GH5E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

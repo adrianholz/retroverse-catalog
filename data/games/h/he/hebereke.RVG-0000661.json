@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000661",
+  "title": "Hebereke",
+  "year": 1991,
+  "developer": "Sunsoft",
+  "releases": [
+    {
+      "id": "RVR-0000661",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Hebereke (Japan)",
+          "hash": "a65e9c06d97fc082fd6f0db5f7939be9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hebereke (Japan) (Virtual Console)",
+          "hash": "01dd866ced42bb03d346855bdb964c1e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

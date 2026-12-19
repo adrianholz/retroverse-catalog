@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034328",
+  "title": "Arcana Heart",
+  "releases": [
+    {
+      "id": "RVR-0034992",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Arcana Heart (Japan)",
+          "serial": "SLPM-55106, SLPM-66850",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Arcana Heart (USA)",
+          "serial": "SLUS-21720",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

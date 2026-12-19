@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049140",
+  "title": "China Syndrome",
+  "developer": "Spectravision",
+  "releases": [
+    {
+      "id": "RVR-0049836",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "China Syndrome (Europe)",
+          "hash": "e150f0d14f013a104b032305c0ce23ef",
+          "source": "libretro-database"
+        },
+        {
+          "name": "China Syndrome (USA)",
+          "hash": "749fec9918160921576f850b2375b516",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

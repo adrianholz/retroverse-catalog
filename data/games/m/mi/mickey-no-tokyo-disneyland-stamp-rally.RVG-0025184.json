@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0025184",
+  "title": "Mickey no Tokyo Disneyland Stamp Rally",
+  "releases": [
+    {
+      "id": "RVR-0025848",
+      "system": "pico",
+      "versions": [
+        {
+          "name": "Mickey no Tokyo Disneyland Stamp Rally (Japan)",
+          "hash": "b484045089e756f0747ae9297eb224b4",
+          "serial": "T-255010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mickey no Tokyo Disneyland Stamp Rally (Japan) (Rev A)",
+          "hash": "57c2e9e5e86724ccb286ca1d1744d96e",
+          "serial": "T-255010-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

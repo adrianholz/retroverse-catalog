@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000075",
+  "title": "Anticipation",
+  "year": 1988,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0000075",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Anticipation (Europe)",
+          "hash": "a51090f9622c4665b82937201c90d261",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Anticipation (USA)",
+          "hash": "b6d2c6c3196dca33a689df4f02c9832e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

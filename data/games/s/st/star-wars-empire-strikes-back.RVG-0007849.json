@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0007849",
+  "title": "Star Wars - The Empire Strikes Back",
+  "developer": "Sculptured Software",
+  "releases": [
+    {
+      "id": "RVR-0008019",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Star Wars - The Empire Strikes Back (USA)",
+          "hash": "05f7b63c25b4871440968fd4ce25440a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Empire Strikes Back (USA, Europe)",
+          "hash": "5664cdc54d539374c8d318c6da06969e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Empire Strikes Back (World) (Limited Run Games)",
+          "hash": "091e5208fbd182f3a9685990eb736b35",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

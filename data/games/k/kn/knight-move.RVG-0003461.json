@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003461",
+  "title": "Knight Move",
+  "year": 1990,
+  "developer": "JV Dialog",
+  "releases": [
+    {
+      "id": "RVR-0003469",
+      "system": "fds",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Knight Move (Japan)",
+          "hash": "c1defd5a1b78f409b5951ad8988d820e",
+          "serial": "KMV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Knight Move (Japan) (Rev 1) (Disk Writer)",
+          "hash": "1eb851f60fc09f3d5b61ea16e13b71c6",
+          "serial": "KMV",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

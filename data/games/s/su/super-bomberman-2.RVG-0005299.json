@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0005299",
+  "title": "Super Bomberman 2",
+  "year": 1994,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0005338",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Super Bomberman 2 (Europe)",
+          "hash": "084a8595dd56c37358f80edf6427938c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Bomberman 2 (Japan) (En)",
+          "hash": "3e0481ede2ce82e5faf297cc501e8b7d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Bomberman 2 (Japan) (En) (5-25)",
+          "hash": "b18b752a444f690569b4dbc56d597387",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Bomberman 2 (Japan) (En) (8-17)",
+          "hash": "791bd8bf2645d7c0b95cb541949810aa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Bomberman 2 (USA)",
+          "hash": "0990cda295bd51587c6e3f173bdadba8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

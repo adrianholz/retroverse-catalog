@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0049745",
+  "title": "Millipede",
+  "year": 1984,
+  "releases": [
+    {
+      "id": "RVR-0050476",
+      "system": "atari5200",
+      "year": 1984,
+      "versions": [
+        {
+          "name": "Millipede (USA) (Proto) (1984-01-04)",
+          "hash": "da8ca31c0e390a8f0706126a0db146ed",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Millipede (USA) (Proto) (1984-01-05)",
+          "hash": "4e3918b440efe11a51b1ac68fa064b2b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Millipede (USA) (Proto) (1984-01-31)",
+          "hash": "84d88bcdeffee1ab880a5575c6aca45e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

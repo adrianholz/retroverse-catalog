@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027568",
+  "title": "Quake III - Arena",
+  "releases": [
+    {
+      "id": "RVR-0028232",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Quake III - Arena (Europe) (En,Fr,De,Es)",
+          "serial": "952-0106-50, MK-51061-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Quake III - Arena (USA)",
+          "serial": "51061",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

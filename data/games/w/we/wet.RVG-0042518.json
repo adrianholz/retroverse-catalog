@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042518",
+  "title": "Wet",
+  "releases": [
+    {
+      "id": "RVR-0043182",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Wet (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00707",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wet (Germany) (En,De)",
+          "serial": "BLES-00708",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wet (Japan)",
+          "serial": "BLJS-10062",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wet (USA, Korea) (En,Fr,Es)",
+          "serial": "BCKS-10092, BLUS-30403",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

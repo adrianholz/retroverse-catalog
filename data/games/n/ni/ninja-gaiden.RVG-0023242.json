@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023242",
+  "title": "Ninja Gaiden",
+  "year": 1991,
+  "developer": "Japan System House",
+  "releases": [
+    {
+      "id": "RVR-0023588",
+      "system": "gamegear",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Ninja Gaiden (Japan)",
+          "hash": "51458678cbdc2405483b202786512afe",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Gaiden (USA, Europe, Brazil) (En)",
+          "hash": "764388b8b5dc2e762fab9badd0eca6ba",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

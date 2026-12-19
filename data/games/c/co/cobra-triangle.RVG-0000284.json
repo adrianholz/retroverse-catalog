@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0000284",
+  "title": "Cobra Triangle",
+  "year": 1989,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0000284",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Cobra Triangle (Europe)",
+          "hash": "4d40ce0e6f39220ac87470fa508a3d3a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cobra Triangle (USA)",
+          "hash": "81e7d9c694e20f75219b7c00ba66a618",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cobra Triangle (USA) (Evercade)",
+          "hash": "c186818400c2b9cad0122286314424ac",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

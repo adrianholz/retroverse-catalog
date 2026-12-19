@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016475",
+  "title": "SEGA Casino",
+  "releases": [
+    {
+      "id": "RVR-0016725",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "SEGA Casino (Europe) (En,Fr,De,Es,It)",
+          "serial": "ACAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SEGA Casino (USA) (En,Fr,De,Es,It)",
+          "serial": "ACAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

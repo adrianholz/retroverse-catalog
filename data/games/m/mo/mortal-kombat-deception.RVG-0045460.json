@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0045460",
+  "title": "Mortal Kombat - Deception",
+  "releases": [
+    {
+      "id": "RVR-0046124",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Mortal Kombat - Deception (Europe) (En,Fr,De,Es,It)",
+          "serial": "MW-035",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat - Deception (Germany) (En,Fr,De,Es,It)",
+          "serial": "MW-035",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat - Deception (USA)",
+          "serial": "MW-025",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat - Deception (USA) (Kollector's Edition Bonus Disc)",
+          "serial": "MW-025",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

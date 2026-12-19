@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0021533",
+  "title": "PES 2011 - Pro Evolution Soccer",
+  "releases": [
+    {
+      "id": "RVR-0021784",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "PES 2011 - Pro Evolution Soccer (Europe) (En,Nl,Sv,Ru,Tr)",
+          "serial": "RVL-SPVP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2011 - Pro Evolution Soccer (Europe) (Es,It,Pt)",
+          "serial": "RVL-SPVY-EUT-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2011 - Pro Evolution Soccer (Europe) (Es,It,Pt) (Rev 1)",
+          "serial": "RVL-SPVY-EUT-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2011 - Pro Evolution Soccer (Europe) (Fr,De,El)",
+          "serial": "RVL-SPVX-EUU-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2011 - Pro Evolution Soccer (USA) (En,Fr,Es,Pt)",
+          "serial": "RVL-SPVE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

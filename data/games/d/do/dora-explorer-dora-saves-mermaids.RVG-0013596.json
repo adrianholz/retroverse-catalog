@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0013596",
+  "title": "Dora the Explorer - Dora Saves the Mermaids",
+  "releases": [
+    {
+      "id": "RVR-0013846",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Dora the Explorer - Dora Saves the Mermaids (Europe) (En,Fr,De,Nl)",
+          "serial": "YDRX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dora the Explorer - Dora Saves the Mermaids (Europe) (Sv,No,Da,Fi)",
+          "serial": "YDRY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dora the Explorer - Dora Saves the Mermaids (USA)",
+          "serial": "YDRE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dora the Explorer - Dora Saves the Mermaids (United Kingdom)",
+          "serial": "YDRP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

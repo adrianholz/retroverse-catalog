@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025773",
+  "title": "Cyberia",
+  "releases": [
+    {
+      "id": "RVR-0026437",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Cyberia (Europe) (En,Fr,De)",
+          "serial": "T-12508H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cyberia (Japan)",
+          "serial": "T-12501G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cyberia (USA) (En,Fr,De)",
+          "serial": "T-12508H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

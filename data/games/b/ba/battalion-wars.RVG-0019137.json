@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019137",
+  "title": "Battalion Wars",
+  "releases": [
+    {
+      "id": "RVR-0019388",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Battalion Wars (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-G8WP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battalion Wars (USA, Canada)",
+          "serial": "DL-DOL-G8WE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

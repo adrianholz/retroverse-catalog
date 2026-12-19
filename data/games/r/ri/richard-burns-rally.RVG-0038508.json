@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038508",
+  "title": "Richard Burns Rally",
+  "releases": [
+    {
+      "id": "RVR-0039172",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Richard Burns Rally (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52323",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Richard Burns Rally (Japan)",
+          "serial": "SLPM-66068",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

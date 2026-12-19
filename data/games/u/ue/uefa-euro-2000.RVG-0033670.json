@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0033670",
+  "title": "UEFA Euro 2000",
+  "releases": [
+    {
+      "id": "RVR-0034334",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "UEFA Euro 2000 (Europe)",
+          "serial": "SLES-02704",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UEFA Euro 2000 (France)",
+          "serial": "SLES-02705",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UEFA Euro 2000 (Germany)",
+          "serial": "SLES-02706",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UEFA Euro 2000 (Italy)",
+          "serial": "SLES-02707",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UEFA Euro 2000 (Spain)",
+          "serial": "SLES-02708",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

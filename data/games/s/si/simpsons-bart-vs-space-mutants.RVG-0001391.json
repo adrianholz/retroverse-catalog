@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0001391",
+  "title": "The Simpsons - Bart vs. the Space Mutants",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0001391",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Simpsons, The - Bart vs. the Space Mutants (Europe)",
+          "hash": "c21b101e66df3d6b655373efd6ffdae3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons, The - Bart vs. the Space Mutants (USA)",
+          "hash": "420e5eb3b0b730620551cefd6b2154cd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons, The - Bart vs. the Space Mutants (USA) (Rev 1)",
+          "hash": "0d7648855b83eeb52072f20cc91ea1cf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

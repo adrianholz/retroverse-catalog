@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027207",
+  "title": "ESPN International Track & Field",
+  "releases": [
+    {
+      "id": "RVR-0027871",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "ESPN International Track & Field (Europe) (En,Fr,De)",
+          "serial": "T-9504D-76",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ESPN International Track & Field (USA)",
+          "serial": "T-9509N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

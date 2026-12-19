@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011137",
+  "title": "Kill Switch",
+  "year": 2004,
+  "developer": "Visual Impact",
+  "releases": [
+    {
+      "id": "RVR-0011374",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Kill Switch (Europe) (En,Fr,De,Es,It)",
+          "hash": "b106f85e2f6c3a460e8ca5cc2261c90b",
+          "serial": "BKHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kill Switch (USA)",
+          "hash": "9f9e47a8b37fb27c2f387654797c95a3",
+          "serial": "BKHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

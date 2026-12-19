@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0021223",
+  "title": "Mario Power Tennis",
+  "releases": [
+    {
+      "id": "RVR-0021474",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Mario Power Tennis (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "RVL-RMAP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Power Tennis (USA) (En,Fr,Es)",
+          "serial": "RVL-RMAE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

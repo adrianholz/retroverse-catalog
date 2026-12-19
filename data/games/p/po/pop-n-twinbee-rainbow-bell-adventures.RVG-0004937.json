@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0004937",
+  "title": "Pop'n TwinBee - Rainbow Bell Adventures",
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0004970",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Pop'n TwinBee - Rainbow Bell Adventures (Europe)",
+          "hash": "aa8d6780655a77652ca6e65c89befea3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pop'n TwinBee - Rainbow Bell Adventures (Germany) (En)",
+          "hash": "ae9fa79542609dd1561de3f44a9b997b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

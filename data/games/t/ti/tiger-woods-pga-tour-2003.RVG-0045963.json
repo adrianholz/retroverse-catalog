@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045963",
+  "title": "Tiger Woods PGA Tour 2003",
+  "releases": [
+    {
+      "id": "RVR-0046627",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 2003 (Europe)",
+          "serial": "EA-033",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 2003 (Korea)",
+          "serial": "EA-033",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 2003 (USA)",
+          "serial": "EA-033",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "RVG-0049192",
+  "title": "Donkey Kong Junior",
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0049891",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Donkey Kong Junior (Australia) (En,De)",
+          "hash": "2091af29b4e7b86914d79d9aaa4cbd20",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong Junior (USA)",
+          "hash": "c8fa5d69d9e555eb16068ef87b1c9c45",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050544",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Donkey Kong Junior (Europe)",
+          "hash": "4dc5f88243250461bd61053b13777060",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong Junior (USA)",
+          "hash": "5e332fbfc1e0fc74223d2e73271ce650",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053167",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Donkey Kong Junior (USA, Europe)",
+          "hash": "1eb2b9c2d1d113f3860f345a07baeb42",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053334",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Donkey Kong Junior (USA, Europe)",
+          "hash": "4f16342d203da7af060cc6eec3d103f7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

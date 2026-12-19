@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015418",
+  "title": "Monster Bomber",
+  "releases": [
+    {
+      "id": "RVR-0015668",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Monster Bomber (Europe) (En,Fr,De,Es,It)",
+          "serial": "AB9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Bomber (Japan)",
+          "serial": "AB9J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Bomber (USA)",
+          "serial": "AB9E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

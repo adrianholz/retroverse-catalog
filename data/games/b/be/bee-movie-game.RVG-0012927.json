@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0012927",
+  "title": "Bee Movie Game",
+  "releases": [
+    {
+      "id": "RVR-0013177",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Bee Movie Game (Europe)",
+          "serial": "YB4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bee Movie Game (Italy)",
+          "serial": "YB4I",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bee Movie Game (Netherlands)",
+          "serial": "YB4H",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bee Movie Game (Spain)",
+          "serial": "YB4S",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bee Movie Game (USA)",
+          "serial": "YB4E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bee Movie Game (USA) (Video)",
+          "serial": "AH5E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

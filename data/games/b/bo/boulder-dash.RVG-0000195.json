@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0000195",
+  "title": "Boulder Dash",
+  "year": 1990,
+  "developer": "SAS Sakata",
+  "releases": [
+    {
+      "id": "RVR-0000195",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Boulder Dash (Europe)",
+          "hash": "0dd3f6b42ce67f5e66acad3768275eb2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Boulder Dash (Japan) (En)",
+          "hash": "ac7c5d28e9bcb3851b9914b0bd0940dd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Boulder Dash (USA)",
+          "hash": "62fac46407453317683fcbdeffdb15ab",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

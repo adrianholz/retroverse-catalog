@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0003543",
+  "title": "Super Mario Bros. 2",
+  "year": 1986,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0003554",
+      "system": "fds",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Super Mario Bros. 2 (Japan) (En)",
+          "hash": "7f38210a8a2befb8d347523b4ff6ae7c",
+          "serial": "SMB",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. 2 (Japan) (En) (DV 2)",
+          "hash": "f62909ad7125ed94ef0fc1d44164a518",
+          "serial": "SMB",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. 2 (Japan) (En) (Game & Watch - Super Mario Bros.)",
+          "hash": "2a322bd3832945cf8d5f71644a9e2135",
+          "serial": "SMB",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. 2 (World) (GameCube, Wii and Wii U Virtual Console)",
+          "hash": "b210c0f117d46819cc81720ff521d762",
+          "serial": "SMB",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

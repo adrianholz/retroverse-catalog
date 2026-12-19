@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017537",
+  "title": "Wreck-It Ralph",
+  "releases": [
+    {
+      "id": "RVR-0017788",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Wreck-It Ralph (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "serial": "TRWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wreck-It Ralph (USA) (En,Fr)",
+          "serial": "TRWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

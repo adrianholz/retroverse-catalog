@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042365",
+  "title": "Time Crisis 4",
+  "releases": [
+    {
+      "id": "RVR-0043029",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Time Crisis 4 (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "BCES-00057",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Crisis 4 (Japan)",
+          "serial": "BLJS-10010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Crisis 4 (USA, Asia)",
+          "serial": "BCAS-20026, BLUS-30093",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

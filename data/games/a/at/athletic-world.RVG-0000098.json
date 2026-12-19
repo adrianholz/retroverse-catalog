@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000098",
+  "title": "Athletic World",
+  "year": 1987,
+  "developer": "TRY",
+  "releases": [
+    {
+      "id": "RVR-0000098",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Athletic World (Europe)",
+          "hash": "5884d6f8ebe71b16e28d3d93c1c41108",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Athletic World (USA)",
+          "hash": "930371365f634becefa5538d0c3065c5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

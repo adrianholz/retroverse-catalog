@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005615",
+  "title": "Timecop",
+  "year": 1995,
+  "developer": "JVC",
+  "releases": [
+    {
+      "id": "RVR-0005656",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Timecop (Europe)",
+          "hash": "a516b85a0889d6c54f2c51bcd9d2bc4c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Timecop (Japan)",
+          "hash": "57e9f0654b636c6c6b158ead518d54c4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Timecop (USA)",
+          "hash": "3c5cd507217a032bbe99eb01a2aee824",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0022151",
+  "title": "Wii Fit Plus",
+  "releases": [
+    {
+      "id": "RVR-0022402",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Wii Fit Plus (Asia)",
+          "serial": "RVL-RFPW-CHT-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wii Fit Plus (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "RVL-RFPP-EUR-B0, RVL-RFPP-NOE-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wii Fit Plus (Japan)",
+          "serial": "RVL-RFPJ-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wii Fit Plus (Korea)",
+          "serial": "RVL-RFPK-KOR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wii Fit Plus (USA) (En,Fr,Es)",
+          "serial": "RVL-RFPE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002847",
+  "title": "Pyramid",
+  "releases": [
+    {
+      "id": "RVR-0002847",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Pyramid (USA) (NINA-03) (Unl)",
+          "hash": "ccf2aeab6cbe985cec52fb26ebcbc44d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pyramid (USA) (NINA-06) (Unl)",
+          "hash": "472e4f023b0dccedd343a046679710fe",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

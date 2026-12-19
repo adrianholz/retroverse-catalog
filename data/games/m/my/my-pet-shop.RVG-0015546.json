@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015546",
+  "title": "My Pet Shop",
+  "releases": [
+    {
+      "id": "RVR-0015796",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "My Pet Shop (Europe) (En,Fr,De,Es,It)",
+          "serial": "YP4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "My Pet Shop (USA) (En,Fr,De,Es,It)",
+          "serial": "YP4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

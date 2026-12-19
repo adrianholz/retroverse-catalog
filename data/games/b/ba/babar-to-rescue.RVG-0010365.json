@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010365",
+  "title": "Babar to the Rescue",
+  "year": 2006,
+  "developer": "Sirius",
+  "releases": [
+    {
+      "id": "RVR-0010588",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Babar to the Rescue (Europe) (En,Fr,De,Da)",
+          "hash": "7f92ca61a904f2902fa44b622ce2601a",
+          "serial": "BBVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Babar to the Rescue (USA) (En,Fr,Es)",
+          "hash": "91ba6a4571e20dd9c7604d685d134607",
+          "serial": "BBVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

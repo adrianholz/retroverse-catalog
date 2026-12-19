@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009462",
+  "title": "Uno",
+  "year": 1999,
+  "developer": "HotGen Ltd.",
+  "releases": [
+    {
+      "id": "RVR-0009683",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Uno (Europe) (En,Fr,De,Es,It,Nl) (GB Compatible)",
+          "hash": "f1e27ad24bb3bf71d1d7b048ae21f0b5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Uno (USA) (GB Compatible)",
+          "hash": "c720b196e885fe116d8b0c2154438c0e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

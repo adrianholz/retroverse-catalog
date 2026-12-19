@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0038563",
+  "title": "Rogue Ops",
+  "releases": [
+    {
+      "id": "RVR-0039227",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Rogue Ops (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-52002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rogue Ops (Japan)",
+          "serial": "SLPM-65534",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rogue Ops (USA)",
+          "serial": "SLUS-20746",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rogue Ops (USA) (Trade Demo)",
+          "serial": "SLUS-28039",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

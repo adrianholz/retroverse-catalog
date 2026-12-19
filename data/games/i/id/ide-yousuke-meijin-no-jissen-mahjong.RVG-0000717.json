@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000717",
+  "title": "Ide Yousuke Meijin no Jissen Mahjong",
+  "year": 1987,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0000717",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Ide Yousuke Meijin no Jissen Mahjong (Japan)",
+          "hash": "cef07181389059709cba75be3d98baca",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ide Yousuke Meijin no Jissen Mahjong (Japan) (Rev 1)",
+          "hash": "4774ab9aa61e59c6d1b8721a68346ff7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

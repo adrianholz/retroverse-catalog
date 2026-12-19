@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040214",
+  "title": "Without Warning",
+  "releases": [
+    {
+      "id": "RVR-0040878",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Without Warning (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53716",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Without Warning (USA) (En,Fr,Es)",
+          "serial": "SLUS-21156",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

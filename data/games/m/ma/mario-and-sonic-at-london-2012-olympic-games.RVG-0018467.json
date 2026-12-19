@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018467",
+  "title": "Mario & Sonic at the London 2012 Olympic Games",
+  "releases": [
+    {
+      "id": "RVR-0018718",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Mario & Sonic at the London 2012 Olympic Games (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CTR-P-ACMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario & Sonic at the London 2012 Olympic Games (USA) (En,Fr,Es)",
+          "serial": "CTR-P-ACME",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario & Sonic at the London 2012 Olympic Games (USA) (En,Fr,Es) (Rev 1)",
+          "serial": "CTR-P-ACME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

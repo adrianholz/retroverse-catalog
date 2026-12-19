@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010305",
+  "title": "Agassi Tennis Generation",
+  "year": 2003,
+  "developer": "Aqua Pacific",
+  "releases": [
+    {
+      "id": "RVR-0010527",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Agassi Tennis Generation (Europe) (En,Fr,De,Es,It)",
+          "hash": "d9ea8c0a5cb934ddc7801389faba43e2",
+          "serial": "ACEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Agassi Tennis Generation (USA)",
+          "hash": "4411d6ac05f6e818a16409894d1ec943",
+          "serial": "ACEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

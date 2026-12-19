@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027822",
+  "title": "WWF Royal Rumble",
+  "releases": [
+    {
+      "id": "RVR-0028486",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "WWF Royal Rumble (Europe)",
+          "serial": "952-0086-50, T-10003D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF Royal Rumble (Japan)",
+          "serial": "T-45101M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF Royal Rumble (USA)",
+          "serial": "T-10005N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

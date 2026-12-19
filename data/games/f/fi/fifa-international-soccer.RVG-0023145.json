@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023145",
+  "title": "FIFA International Soccer",
+  "year": 1995,
+  "developer": "Tiertex",
+  "releases": [
+    {
+      "id": "RVR-0023454",
+      "system": "gamegear",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "FIFA International Soccer (Japan)",
+          "hash": "6b60449b8c589aa2361ff6e67eae18f6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA International Soccer (USA, Europe) (En,Fr,De,Es)",
+          "hash": "9a70ade3cc8647ee1a926ae71bb7fe52",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

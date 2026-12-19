@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0004600",
+  "title": "MVP Baseball",
+  "year": 1993,
+  "developer": "Sculptured Software",
+  "releases": [
+    {
+      "id": "RVR-0004629",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "MVP Baseball (Japan) (En)",
+          "hash": "5880425952e1a279cf4c2cbe1505835c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007535",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "MVP Baseball (Japan) (En)",
+          "hash": "7b040899fa8b62f4c27115c21a4ea881",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

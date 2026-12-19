@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020444",
+  "title": "Counter Force",
+  "releases": [
+    {
+      "id": "RVR-0020695",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Counter Force (Europe)",
+          "serial": "RVL-RCTP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Counter Force (USA)",
+          "serial": "RVL-RCTE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

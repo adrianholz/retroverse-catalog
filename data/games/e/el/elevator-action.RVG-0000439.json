@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0000439",
+  "title": "Elevator Action",
+  "year": 1987,
+  "developer": "Micronics",
+  "releases": [
+    {
+      "id": "RVR-0000439",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Elevator Action (Japan) (En)",
+          "hash": "2a0df2f8887c57bbbd64889cc75dd9e0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Elevator Action (Japan) (En) (Rev 1)",
+          "hash": "2acf27bf884101d2eb303f51f3579503",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Elevator Action (Japan) (En) (Rev 1) (Virtual Console)",
+          "hash": "af9bd2eec705490293d7e3b9d66cc37d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Elevator Action (USA)",
+          "hash": "370f5862746b67637087b3b4cd64b163",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Elevator Action (USA) (Virtual Console)",
+          "hash": "cb1cfe4e6894f998f9102a2dc077cd49",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

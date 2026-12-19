@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020309",
+  "title": "Boom Blox Bash Party",
+  "releases": [
+    {
+      "id": "RVR-0020560",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Boom Blox Bash Party (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RYBP-AUS, RVL-RYBP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Boom Blox Bash Party (USA) (En,Fr,Es)",
+          "serial": "RVL-RYBE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

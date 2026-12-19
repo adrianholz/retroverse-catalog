@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029748",
+  "title": "The Fifth Element",
+  "releases": [
+    {
+      "id": "RVR-0030412",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Fifth Element, The (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-01285",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fifth Element, The (Japan)",
+          "serial": "SLPS-01555",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fifth Element, The (USA)",
+          "serial": "SLUS-00711",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

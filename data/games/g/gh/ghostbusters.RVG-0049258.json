@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049258",
+  "title": "Ghostbusters",
+  "developer": "Activision",
+  "releases": [
+    {
+      "id": "RVR-0049959",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Ghostbusters (Europe)",
+          "hash": "b53d928db880c6c08b75deec02f25317",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghostbusters (USA)",
+          "hash": "e314b42761cd13c03def744b4afc7b1b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

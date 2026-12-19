@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0023903",
+  "title": "Landstalker - The Treasures of King Nole",
+  "developer": "Climax Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0024415",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Landstalker - The Treasures of King Nole (Europe)",
+          "hash": "6397f7029f90f59881bdc4174eafb52f",
+          "serial": "MK-1353-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Landstalker - The Treasures of King Nole (Europe) (Mega Drive Mini, Genesis Mini)",
+          "hash": "4feae5987b0c552b84620f3d48bd8c4b",
+          "serial": "MK-1353-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Landstalker - The Treasures of King Nole (Europe) (SEGA Classic Collection)",
+          "hash": "290b6e63095a05ddffff33edc21df7fd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

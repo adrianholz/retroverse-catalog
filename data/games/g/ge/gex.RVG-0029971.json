@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0029971",
+  "title": "Gex",
+  "releases": [
+    {
+      "id": "RVR-0030635",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Gex (Europe)",
+          "serial": "SLES-00133",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gex (Japan)",
+          "serial": "SLPS-00244",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gex (USA)",
+          "serial": "SLUS-00042",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gex (USA) (Rev 1)",
+          "serial": "SLUS-00042",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

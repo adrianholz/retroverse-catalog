@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0023610",
+  "title": "Cool Spot",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0024067",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Cool Spot (Europe)",
+          "hash": "fe5d4230dde728a3f7e0da5cb6c17bc3",
+          "serial": "T-70196-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cool Spot (Japan, Korea) (En)",
+          "hash": "202349abae72c5328b46f75ab0e65d0a",
+          "serial": "T-70013-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cool Spot (USA)",
+          "hash": "74aeac0e83d75842ebee4cb86a89acd1",
+          "serial": "T-70196-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

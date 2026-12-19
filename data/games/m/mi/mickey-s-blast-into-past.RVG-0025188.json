@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0025188",
+  "title": "Mickey's Blast into the Past",
+  "releases": [
+    {
+      "id": "RVR-0025852",
+      "system": "pico",
+      "versions": [
+        {
+          "name": "Mickey's Blast into the Past (USA)",
+          "hash": "f9e23f3b23d4653c8914906265c571a3",
+          "serial": "MK-49024-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mickey's Blast into the Past (United Kingdom)",
+          "hash": "9d3795cadc0c036a89137497d5fe76d4",
+          "serial": "MK-49024-05",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

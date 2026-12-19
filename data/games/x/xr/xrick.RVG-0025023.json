@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0025023",
+  "title": "xRick",
+  "releases": [
+    {
+      "id": "RVR-0025687",
+      "system": "sega32x",
+      "versions": [
+        {
+          "name": "xRick (World) (Aftermarket) (Unl)",
+          "hash": "f642e289bfb670022e0ae001786bdf94",
+          "serial": "MK-0000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "xRick (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "b3836ed6ad6a07e99de0f8e5896d17cf",
+          "serial": "MK-0000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

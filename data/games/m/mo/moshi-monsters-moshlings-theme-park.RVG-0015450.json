@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015450",
+  "title": "Moshi Monsters - Moshlings Theme Park",
+  "releases": [
+    {
+      "id": "RVR-0015700",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Moshi Monsters - Moshlings Theme Park (Europe)",
+          "serial": "TMNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Moshi Monsters - Moshlings Theme Park (USA)",
+          "serial": "TMNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

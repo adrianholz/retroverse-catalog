@@ -1,0 +1,48 @@
+{
+  "id": "RVG-0022573",
+  "title": "Predator 2",
+  "year": 1992,
+  "developer": "Teeny Weeny Games",
+  "releases": [
+    {
+      "id": "RVR-0022839",
+      "system": "mastersystem",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Predator 2 (Brazil) (En)",
+          "hash": "069349d2bf4db0bd1382070a2d7f11b0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Predator 2 (Europe)",
+          "hash": "1389419d90834d3700b772e984143fde",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023624",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Predator 2 (USA, Europe)",
+          "hash": "886649dc63aca898ce30a32348192cd5",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024664",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Predator 2 (USA, Europe)",
+          "hash": "6413bc568d7750b308fe06a3c85e6ec8",
+          "serial": "T-081076-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

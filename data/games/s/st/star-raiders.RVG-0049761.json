@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0049761",
+  "title": "Star Raiders",
+  "year": 1983,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050506",
+      "system": "atari5200",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Star Raiders (Europe) (Proto) (1983-02-23)",
+          "hash": "ef3adae5f0fe96a8fe001fe18ff6e983",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Raiders (USA)",
+          "hash": "e2d3a3e52bb4e3f7e489acd9974d68e2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Raiders (USA) (Alt)",
+          "hash": "64579ed5a28e3174262aa5283e41b66a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

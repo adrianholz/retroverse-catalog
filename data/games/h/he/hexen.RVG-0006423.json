@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0006423",
+  "title": "Hexen",
+  "year": 1997,
+  "developer": "Raven Software",
+  "releases": [
+    {
+      "id": "RVR-0006469",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Hexen (Europe)",
+          "hash": "2080262a251d270f9ce819887f2104a7",
+          "serial": "NHXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hexen (France)",
+          "hash": "a5921c00111200257284ce0aba0904ca",
+          "serial": "NHXF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hexen (Germany)",
+          "hash": "08cbb141dec604e4dad2787f237d57a2",
+          "serial": "NHXD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hexen (Japan)",
+          "hash": "672152cf4dcb5d0a19662c11eff71452",
+          "serial": "NHXJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hexen (USA)",
+          "hash": "eb98f1b8c6898af7417f6882946da9b3",
+          "serial": "NHXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

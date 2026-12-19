@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006501",
+  "title": "Mario Golf 64",
+  "year": 1999,
+  "developer": "Camelot Software Planning",
+  "releases": [
+    {
+      "id": "RVR-0006547",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Mario Golf 64 (Japan)",
+          "hash": "cd87ba2998d63c13b4366eb2c54e1eb6",
+          "serial": "NMFJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Golf 64 (Japan) (Rev 1)",
+          "hash": "570b4f55a3005b709e6ed5d625981b90",
+          "serial": "NMFJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

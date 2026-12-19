@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039184",
+  "title": "The Sims 2 - Pets",
+  "releases": [
+    {
+      "id": "RVR-0039848",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Sims 2, The - Pets (Europe, Australia) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi,Pl) (v1.00)",
+          "serial": "SLES-54347",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sims 2, The - Pets (Europe, Australia) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi,Pl) (v2.00)",
+          "serial": "SLES-54347",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sims 2, The - Pets (Korea)",
+          "serial": "SLKA-25399",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sims 2, The - Pets (USA)",
+          "serial": "SLUS-21536",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

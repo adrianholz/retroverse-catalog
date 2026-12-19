@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0012931",
+  "title": "Bejeweled Twist",
+  "releases": [
+    {
+      "id": "RVR-0013181",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Bejeweled Twist (Australia) (En,Fr,De,Es,It,Nl) (NDSi Enhanced)",
+          "serial": "VBTU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bejeweled Twist (Europe) (En,Fr,De,Es,It,Nl) (MSL) (NDSi Enhanced)",
+          "serial": "VBTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bejeweled Twist (Europe) (En,Fr,De,Es,It,Nl) (Rondomedia) (NDSi Enhanced)",
+          "serial": "VBTX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bejeweled Twist (USA) (NDSi Enhanced)",
+          "serial": "VBTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

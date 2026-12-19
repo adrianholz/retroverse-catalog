@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0051083",
+  "title": "Pebble Beach Golf Links",
+  "releases": [
+    {
+      "id": "RVR-0051885",
+      "system": "3do",
+      "versions": [
+        {
+          "name": "Pebble Beach Golf Links (USA, Canada) (Rev 1)",
+          "serial": "FZ-SC0101, FZ-SM0101",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pebble Beach Golf Links (USA, Korea)",
+          "serial": "FZ-SM0101, GDT-GA-031",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

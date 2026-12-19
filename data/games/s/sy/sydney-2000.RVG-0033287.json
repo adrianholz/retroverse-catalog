@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0033287",
+  "title": "Sydney 2000",
+  "releases": [
+    {
+      "id": "RVR-0033951",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Sydney 2000 (Australia)",
+          "serial": "SLES-02862",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sydney 2000 (Europe)",
+          "serial": "SLES-02857",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sydney 2000 (France)",
+          "serial": "SLES-02858",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sydney 2000 (Germany)",
+          "serial": "SLES-02859",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sydney 2000 (Italy)",
+          "serial": "SLES-02860",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sydney 2000 (Japan)",
+          "serial": "SLPM-86626",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sydney 2000 (Spain)",
+          "serial": "SLES-02861",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sydney 2000 (USA)",
+          "serial": "SLUS-01177",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

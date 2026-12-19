@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007772",
+  "title": "Seiken Densetsu - Final Fantasy Gaiden",
+  "year": 1991,
+  "developer": "Square",
+  "releases": [
+    {
+      "id": "RVR-0007936",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Seiken Densetsu - Final Fantasy Gaiden (Japan)",
+          "hash": "3b359e9fec183bff5f964e25b599b246",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Seiken Densetsu - Final Fantasy Gaiden (Japan) (Seiken Densetsu Collection)",
+          "hash": "a0cbb8db8757203fe42d47591c5ca982",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

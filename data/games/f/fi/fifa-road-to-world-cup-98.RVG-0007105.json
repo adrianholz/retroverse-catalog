@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007105",
+  "title": "FIFA - Road to World Cup 98",
+  "year": 1998,
+  "developer": "Tiertex Design Studios",
+  "releases": [
+    {
+      "id": "RVR-0007197",
+      "system": "gb",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "FIFA - Road to World Cup 98 (Europe) (Rev 1) (SGB Enhanced)",
+          "hash": "0980a1650ad5e23a27202a58fc792ec8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA - Road to World Cup 98 (Europe) (SGB Enhanced)",
+          "hash": "3552eada6ea2db722fab1048e3ec654f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005550",
+  "title": "Syndicate",
+  "year": 1995,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0005589",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Syndicate (Europe) (En,Fr,De)",
+          "hash": "1f801d72860e3488ac3c314674c2e934",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Syndicate (Japan)",
+          "hash": "4b70a19d7ed67b9caeeab9c5a536d2ed",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Syndicate (USA)",
+          "hash": "5699a71da776e5fd8901582c61f3d3cf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

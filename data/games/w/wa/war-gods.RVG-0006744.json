@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006744",
+  "title": "War Gods",
+  "year": 1997,
+  "developer": "Eurocom Entertainment Software",
+  "releases": [
+    {
+      "id": "RVR-0006791",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "War Gods (Europe)",
+          "hash": "d25dd15903bdcb7724a2e8a02561987f",
+          "serial": "NWAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "War Gods (USA)",
+          "hash": "9ff2ba3c8408de9f0edb6d764a97c197",
+          "serial": "NWAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

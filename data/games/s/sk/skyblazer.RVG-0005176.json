@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005176",
+  "title": "Skyblazer",
+  "year": 1994,
+  "developer": "Ukiyotei",
+  "releases": [
+    {
+      "id": "RVR-0005214",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Skyblazer (Europe)",
+          "hash": "9c170ba816526ed046b9429b6b7f5033",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skyblazer (USA)",
+          "hash": "5dd2c9f0a933e6a43b7e38e6ef0769ba",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

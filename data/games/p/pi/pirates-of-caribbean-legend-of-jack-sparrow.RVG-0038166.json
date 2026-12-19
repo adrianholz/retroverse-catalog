@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0038166",
+  "title": "Pirates of the Caribbean - The Legend of Jack Sparrow",
+  "releases": [
+    {
+      "id": "RVR-0038830",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Pirates of the Caribbean - The Legend of Jack Sparrow (Europe)",
+          "serial": "SLES-54083",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pirates of the Caribbean - The Legend of Jack Sparrow (Europe) (En,Fr,De,Es,It) (v1.00)",
+          "serial": "SLES-54237",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pirates of the Caribbean - The Legend of Jack Sparrow (Europe) (En,Fr,De,Es,It) (v2.00)",
+          "serial": "SLES-54237",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pirates of the Caribbean - The Legend of Jack Sparrow (USA)",
+          "serial": "SLUS-21110",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

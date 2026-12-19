@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024435",
+  "title": "World Trophy Soccer",
+  "year": 1992,
+  "developer": "Krisalis Software",
+  "releases": [
+    {
+      "id": "RVR-0025077",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "World Trophy Soccer (USA)",
+          "hash": "dbf5f8e9346a4bd2eb84dc5dd2dd1ea8",
+          "serial": "T-70046-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Trophy Soccer (World) (Evercade)",
+          "hash": "de2dd3b74e58f84b9403d582b45f8ca3",
+          "serial": "T-70046-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

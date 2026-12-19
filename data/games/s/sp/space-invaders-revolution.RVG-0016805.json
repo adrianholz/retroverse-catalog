@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016805",
+  "title": "Space Invaders Revolution",
+  "releases": [
+    {
+      "id": "RVR-0017055",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Space Invaders Revolution (Europe) (En,Fr,De,Es,It)",
+          "serial": "AISP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Invaders Revolution (USA) (En,Fr,De,Es,It)",
+          "serial": "AISE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

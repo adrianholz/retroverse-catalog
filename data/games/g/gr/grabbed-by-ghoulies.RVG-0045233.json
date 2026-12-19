@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045233",
+  "title": "Grabbed by the Ghoulies",
+  "releases": [
+    {
+      "id": "RVR-0045897",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Grabbed by the Ghoulies (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "MS-083",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grabbed by the Ghoulies (Japan, Asia) (En,Ja,Zh,Ko)",
+          "serial": "MS-083",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grabbed by the Ghoulies (USA) (En,Fr,De,Es,It)",
+          "serial": "MS-083",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

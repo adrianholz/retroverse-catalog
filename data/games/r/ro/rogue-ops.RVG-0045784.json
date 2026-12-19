@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045784",
+  "title": "Rogue Ops",
+  "releases": [
+    {
+      "id": "RVR-0046448",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Rogue Ops (Europe) (En,Fr,De,Es,It)",
+          "serial": "KB-004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rogue Ops (Japan)",
+          "serial": "KB-003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rogue Ops (USA)",
+          "serial": "KB-004",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

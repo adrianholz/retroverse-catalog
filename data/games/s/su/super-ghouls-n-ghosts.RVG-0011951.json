@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011951",
+  "title": "Super Ghouls'n Ghosts",
+  "year": 2002,
+  "developer": "Affect",
+  "releases": [
+    {
+      "id": "RVR-0012200",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Super Ghouls'n Ghosts (USA) (Virtual Console)",
+          "hash": "10974dab2afea1b3d981568451fe60da",
+          "serial": "AG5E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Ghouls'n Ghosts (USA, Europe)",
+          "hash": "37ff7a1de0322b72a6b41dea0ba53673",
+          "serial": "AG5E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

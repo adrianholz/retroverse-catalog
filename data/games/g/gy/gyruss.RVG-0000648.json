@@ -1,0 +1,60 @@
+{
+  "id": "RVG-0000648",
+  "title": "Gyruss",
+  "year": 1988,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0000648",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Gyruss (USA)",
+          "hash": "1b994bda62ba9a8bf0893133fa012831",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0003445",
+      "system": "fds",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Gyruss (Japan)",
+          "hash": "feb7399972c2908687d2a39dfb646daf",
+          "serial": "GRS",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050459",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Gyruss (USA)",
+          "hash": "dacc0a82e8ee0c086971f9d9bac14127",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gyruss (USA) (Rev 1)",
+          "hash": "9983ab618fac2469f82bac1fc19f895b",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053191",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Gyruss (USA)",
+          "hash": "fd499d2d7ed864f81c6f01a9ad4b4442",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

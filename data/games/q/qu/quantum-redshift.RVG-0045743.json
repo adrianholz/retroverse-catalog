@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045743",
+  "title": "Quantum Redshift",
+  "releases": [
+    {
+      "id": "RVR-0046407",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Quantum Redshift (Europe, Australia) (En,Fr,De,It)",
+          "serial": "MS-021",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Quantum Redshift (Korea)",
+          "serial": "MS-021",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Quantum Redshift (USA)",
+          "serial": "MS-021",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

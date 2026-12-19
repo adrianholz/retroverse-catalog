@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0004587",
+  "title": "Lord Monarch",
+  "year": 1992,
+  "developer": "Aim Software",
+  "releases": [
+    {
+      "id": "RVR-0004616",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Lord Monarch (Japan)",
+          "hash": "818fe006f93e03ebbe27c8980a9de6ef",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lord Monarch (Japan) (6-1)",
+          "hash": "fa5a79f145fe3253aeb5199cc5b5de2a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lord Monarch (Japan) (8-2)",
+          "hash": "54c0822838d8a7289e59f793065ae892",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lord Monarch (Japan) (Rev 1) (NP)",
+          "hash": "f30190bbc6dbc8a14f231b34a4febf2e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

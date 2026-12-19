@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0000458",
+  "title": "F-15 Strike Eagle",
+  "year": 1992,
+  "developer": "MicroProse",
+  "releases": [
+    {
+      "id": "RVR-0000458",
+      "system": "nes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "F-15 Strike Eagle (Europe)",
+          "hash": "6bf9533ca1e20b46fc95acc42fc528be",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-15 Strike Eagle (Europe) (En,Sv,Da,Fi)",
+          "hash": "61d8e19cee58f1e97c619c941955e94c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-15 Strike Eagle (France) (En,Fr,Nl)",
+          "hash": "56d89f7ba9d8e5be1902adf7f0ffbe89",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-15 Strike Eagle (Germany)",
+          "hash": "d47c5bc894a2f6a19fd23f9dd8c6d2f6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-15 Strike Eagle (Italy) (En,It)",
+          "hash": "afa032dde22cd3dc36b4274e623ef8a4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-15 Strike Eagle (USA)",
+          "hash": "e0b8bb2d20d54bcfa01bee0da95f60ce",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

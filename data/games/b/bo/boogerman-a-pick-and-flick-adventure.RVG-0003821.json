@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0003821",
+  "title": "Boogerman - A Pick and Flick Adventure",
+  "year": 1995,
+  "developer": "Interplay Productions",
+  "releases": [
+    {
+      "id": "RVR-0003838",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Boogerman - A Pick and Flick Adventure (Europe)",
+          "hash": "8b37076e92b5c9f7a3055998c67b3807",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Boogerman - A Pick and Flick Adventure (USA)",
+          "hash": "148dbe529816bb0721190b1d4b7af4f4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Boogerman - A Pick and Flick Adventure (World) (Evercade)",
+          "hash": "ac1e0ff7e8769ac7dba59c816469c38d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

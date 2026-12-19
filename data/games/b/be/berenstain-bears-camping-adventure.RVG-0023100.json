@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0023100",
+  "title": "The Berenstain Bears' Camping Adventure",
+  "year": 1994,
+  "developer": "Realtime Associates",
+  "releases": [
+    {
+      "id": "RVR-0023386",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Berenstain Bears' Camping Adventure, The (USA)",
+          "hash": "0063255819682649ed682a50a0e8a440",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023966",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Berenstain Bears' Camping Adventure, The (USA)",
+          "hash": "9c60d0a0dc49a0e9f076b7e6ed922c2f",
+          "serial": "MK-1548-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Berenstain Bears' Camping Adventure, The (USA) (Sega Channel)",
+          "hash": "517e4182f7549e29c79488f3b50c9b02",
+          "serial": "MK-1548-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

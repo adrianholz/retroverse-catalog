@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0002211",
+  "title": "Driar",
+  "releases": [
+    {
+      "id": "RVR-0002211",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Driar (World) (NTSC) (Aftermarket) (Unl)",
+          "hash": "48411dece038360c01b540d0901f7ca1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Driar (World) (PAL) (Aftermarket) (Unl)",
+          "hash": "ac6adbbc2f43faa64a86463c1a594aee",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Driar (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "689b0c246d6844d806779992a31ae918",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

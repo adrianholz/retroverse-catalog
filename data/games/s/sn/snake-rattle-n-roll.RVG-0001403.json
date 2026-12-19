@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0001403",
+  "title": "Snake Rattle n Roll",
+  "year": 1990,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0001403",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Snake Rattle n Roll (Europe)",
+          "hash": "f97da510b23d2778fdb9621ff0d61001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Snake Rattle n Roll (USA)",
+          "hash": "7b8b76e5688c7d21d40fe3692861ce1e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024804",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Snake Rattle n Roll (Europe)",
+          "hash": "07c019dd98033e0402309f1f484f217c",
+          "serial": "MK-1541-50",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0015026",
+  "title": "Luminous Arc",
+  "developer": "imageepoch",
+  "releases": [
+    {
+      "id": "RVR-0015276",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Luminous Arc (Europe)",
+          "serial": "ANIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Luminous Arc (Japan)",
+          "serial": "ANIJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Luminous Arc (USA)",
+          "serial": "ANIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

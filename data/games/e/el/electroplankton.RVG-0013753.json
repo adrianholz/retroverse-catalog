@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013753",
+  "title": "Electroplankton",
+  "releases": [
+    {
+      "id": "RVR-0014003",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Electroplankton (Europe) (En,Fr,De,Es,It)",
+          "serial": "ATIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Electroplankton (Japan)",
+          "serial": "ATIJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Electroplankton (USA)",
+          "serial": "ATIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

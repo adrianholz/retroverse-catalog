@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006613",
+  "title": "Rampage - World Tour",
+  "year": 1998,
+  "developer": "Saffire",
+  "releases": [
+    {
+      "id": "RVR-0006659",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Rampage - World Tour (Europe)",
+          "hash": "08e02f52e0547686a9bfac7cbb03c129",
+          "serial": "NRPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rampage - World Tour (USA)",
+          "hash": "4645672a0cf00ada9b5e37cfde8b024e",
+          "serial": "NRPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

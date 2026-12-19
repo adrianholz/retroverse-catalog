@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033288",
+  "title": "Syndicate Wars",
+  "releases": [
+    {
+      "id": "RVR-0033952",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Syndicate Wars (Europe) (En,Fr,Es,It,Sv)",
+          "serial": "SLES-00213",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Syndicate Wars (Germany)",
+          "serial": "SLES-00212",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Syndicate Wars (USA)",
+          "serial": "SLUS-00262",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

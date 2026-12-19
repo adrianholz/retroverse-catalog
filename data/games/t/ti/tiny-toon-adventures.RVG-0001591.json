@@ -1,0 +1,70 @@
+{
+  "id": "RVG-0001591",
+  "title": "Tiny Toon Adventures",
+  "year": 1991,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0001591",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Tiny Toon Adventures (Europe)",
+          "hash": "22c6313956bb85405b7f5a9fce27fd9f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiny Toon Adventures (Japan)",
+          "hash": "f570e47b8a9f205add0581bec6744e5f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiny Toon Adventures (USA)",
+          "hash": "b1170dcab773c74cadc45f92b40adaf2",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0005663",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Tiny Toon Adventures (Japan)",
+          "hash": "19a1e55f30354ff715d9e2bba705efc8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiny Toon Adventures (Japan) (Rev 1)",
+          "hash": "e09d7a243ff5e944f058dafbaa60f107",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008111",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Tiny Toon Adventures (Japan)",
+          "hash": "1ceb3148a1b68b2ba9eada0393f987fc",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024957",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Tiny Toon Adventures (Korea) (En)",
+          "hash": "c1e16666cac05be073583ce0c4869dc9",
+          "serial": "T-95036-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010390",
+  "title": "Barbie - The Princess and the Pauper",
+  "year": 2004,
+  "developer": "WayForward Technologies",
+  "releases": [
+    {
+      "id": "RVR-0010613",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Barbie - The Princess and the Pauper (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "8a12b6c9298e5f9874df68f62cc23b48",
+          "serial": "BAUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie - The Princess and the Pauper (USA)",
+          "hash": "64082d14d8a4abe32fb8b062d9c0b9ed",
+          "serial": "BAUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038919",
+  "title": "Shin Sangoku Musou 3",
+  "releases": [
+    {
+      "id": "RVR-0039583",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Shin Sangoku Musou 3 (Japan) (Series Collection Joukan)",
+          "serial": "SLPM-65375, SLPM-66305, SLPM-74217",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shin Sangoku Musou 3 (Japan, Asia)",
+          "serial": "SLAJ-25011, SLPM-65248, SLPM-66522, SLPM-74215",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033080",
+  "title": "Strider",
+  "releases": [
+    {
+      "id": "RVR-0033744",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Strider (Europe)",
+          "serial": "SLES-12867",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Strider (USA)",
+          "serial": "SLUS-01142",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

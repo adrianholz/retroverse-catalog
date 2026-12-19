@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001296",
+  "title": "Romancia",
+  "year": 1987,
+  "developer": "Nihon Falcom",
+  "releases": [
+    {
+      "id": "RVR-0001296",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Romancia (Japan)",
+          "hash": "a8ce434a290b5995a7e7a126586f4093",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Romancia (Japan) (Rev 1) (Possible Proto)",
+          "hash": "7e041ded9459148fe652ea1a850c43d7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

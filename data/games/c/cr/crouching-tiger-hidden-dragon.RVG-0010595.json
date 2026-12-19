@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010595",
+  "title": "Crouching Tiger, Hidden Dragon",
+  "year": 2003,
+  "developer": "Ubi Soft Shanghai",
+  "releases": [
+    {
+      "id": "RVR-0010824",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Crouching Tiger, Hidden Dragon (Europe) (En,Fr,De,Es,It)",
+          "hash": "7df46d6dc76d9d84dbed120655d5f69e",
+          "serial": "AQDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crouching Tiger, Hidden Dragon (USA) (En,Fr,Es)",
+          "hash": "109b5dab2c9472d26e9b68cabfac0d4f",
+          "serial": "AQDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

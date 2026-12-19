@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008668",
+  "title": "Formula One 2000",
+  "year": 2000,
+  "developer": "Tarantula Studios",
+  "releases": [
+    {
+      "id": "RVR-0008871",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Formula One 2000 (Europe) (En,Fr,De,Es,It) (Proto)",
+          "hash": "5dda88b002742dc16fd232ad569dc4c8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula One 2000 (USA)",
+          "hash": "3e7736b358b7750bb451d505816d8b11",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

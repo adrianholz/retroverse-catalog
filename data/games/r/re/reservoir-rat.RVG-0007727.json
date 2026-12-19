@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0007727",
+  "title": "Reservoir Rat",
+  "year": 1998,
+  "developer": "Tarantula Studios",
+  "releases": [
+    {
+      "id": "RVR-0007889",
+      "system": "gb",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Reservoir Rat (Europe) (En,Fr,De,Es,It)",
+          "hash": "fee2cfb63e4491e395b6f3438c48aca2",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0009440",
+      "system": "gbc",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Reservoir Rat (Europe) (En,Fr,De,Es,It) (GB Compatible)",
+          "hash": "15b3cbe9a6ffd5b7c5047764798ea911",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

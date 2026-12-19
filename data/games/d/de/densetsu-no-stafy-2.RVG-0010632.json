@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010632",
+  "title": "Densetsu no Stafy 2",
+  "year": 2003,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0010861",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Densetsu no Stafy 2 (Japan)",
+          "hash": "0635251b85657f9c1de295546da09aeb",
+          "serial": "AVFJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Densetsu no Stafy 2 (Japan) (Virtual Console)",
+          "hash": "bc76f616bd8a9dfb36538d5da1891ea5",
+          "serial": "AVFJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

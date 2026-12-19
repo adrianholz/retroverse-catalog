@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0004756",
+  "title": "NCAA Football",
+  "year": 1994,
+  "developer": "The Software Toolworks",
+  "releases": [
+    {
+      "id": "RVR-0004786",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "NCAA Football (USA)",
+          "hash": "2ae8390a41f010a5c97a16c28839a76c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024544",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "NCAA Football (USA)",
+          "hash": "6e38acfb80ed7e0b1343fa4ffdc6477d",
+          "serial": "T-87106-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

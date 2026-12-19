@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0052109",
+  "title": "Striker Pro",
+  "releases": [
+    {
+      "id": "RVR-0052911",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Striker Pro (Europe)",
+          "serial": "810-0186, 810-0187, 811-0044",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Striker Pro (USA)",
+          "serial": "310-690-143-2, 310690143-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019025",
+  "title": "Yo-Kai Watch",
+  "releases": [
+    {
+      "id": "RVR-0019276",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Yo-Kai Watch (Australia)",
+          "serial": "CTR-P-AYWZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yo-Kai Watch (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-AYWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yo-Kai Watch (Korea)",
+          "serial": "CTR-P-AYWK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yo-Kai Watch (USA)",
+          "serial": "CTR-P-AYWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040834",
+  "title": "Destiny",
+  "releases": [
+    {
+      "id": "RVR-0041498",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Destiny (Europe) (En,Fr,De,Es,It,Pt)",
+          "serial": "BLES-01857",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Destiny (Japan) (En,Ja,Fr,De,Es,It,Pt)",
+          "serial": "BCJS-35001, BCJS-35002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Destiny (USA, Korea) (En,Fr,De,Es,It,Pt)",
+          "serial": "BLAS-50738, BLUS-31181",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

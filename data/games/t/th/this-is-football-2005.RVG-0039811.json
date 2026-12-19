@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039811",
+  "title": "This Is Football 2005",
+  "releases": [
+    {
+      "id": "RVR-0040475",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "This Is Football 2005 (Belgium) (Fr,Nl)",
+          "serial": "SCES-52432",
+          "source": "libretro-database"
+        },
+        {
+          "name": "This Is Football 2005 (Europe) (En,Es,Pt,Ar)",
+          "serial": "SCES-52426",
+          "source": "libretro-database"
+        },
+        {
+          "name": "This Is Football 2005 (Europe) (Fr,De,It,Nl)",
+          "serial": "SCES-52427",
+          "source": "libretro-database"
+        },
+        {
+          "name": "This Is Football 2005 (Scandinavia) (Sv,No,Da,Fi)",
+          "serial": "SCES-52429/P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

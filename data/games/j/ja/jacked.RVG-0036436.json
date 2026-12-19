@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036436",
+  "title": "Jacked",
+  "releases": [
+    {
+      "id": "RVR-0037100",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Jacked (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-53778",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jacked (Korea)",
+          "serial": "SLKA-25349",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

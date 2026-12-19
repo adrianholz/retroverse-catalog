@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007458",
+  "title": "Mickey Mouse V",
+  "year": 1993,
+  "developer": "Kemco",
+  "releases": [
+    {
+      "id": "RVR-0007591",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Mickey Mouse V (Japan)",
+          "hash": "b1864ab2fa592aa7e8337c308df08047",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mickey Mouse V (Japan) (Rev 1)",
+          "hash": "d9e0e5c51f4a60855d701c3c9deec74f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

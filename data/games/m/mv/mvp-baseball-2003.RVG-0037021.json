@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037021",
+  "title": "MVP Baseball 2003",
+  "releases": [
+    {
+      "id": "RVR-0037685",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "MVP Baseball 2003 (Japan)",
+          "serial": "SLPS-25251",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MVP Baseball 2003 (Korea)",
+          "serial": "SLKA-25029",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MVP Baseball 2003 (USA)",
+          "serial": "SLUS-20650",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

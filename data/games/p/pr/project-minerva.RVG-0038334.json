@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038334",
+  "title": "Project Minerva",
+  "releases": [
+    {
+      "id": "RVR-0038998",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Project Minerva (Japan)",
+          "serial": "SLPM-65165",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Project Minerva (Korea)",
+          "serial": "SLPM-67545",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

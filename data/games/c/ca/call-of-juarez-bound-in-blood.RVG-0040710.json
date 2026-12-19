@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040710",
+  "title": "Call of Juarez - Bound in Blood",
+  "releases": [
+    {
+      "id": "RVR-0041374",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Call of Juarez - Bound in Blood (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "BLES-00556",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Juarez - Bound in Blood (Japan)",
+          "serial": "BLJM-60153",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Juarez - Bound in Blood (USA) (En,Fr,Es)",
+          "serial": "BLUS-30347",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

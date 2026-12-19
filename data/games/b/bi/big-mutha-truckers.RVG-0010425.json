@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010425",
+  "title": "Big Mutha Truckers",
+  "year": 2005,
+  "developer": "Raylight Studios",
+  "releases": [
+    {
+      "id": "RVR-0010649",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Big Mutha Truckers (Europe) (En,Fr,De,Es,It)",
+          "hash": "34f00ecb5b316478806eeca84cf62e55",
+          "serial": "B63P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Big Mutha Truckers (USA)",
+          "hash": "f1be09ac4b8d6a9e2c955cab741669ef",
+          "serial": "B63E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

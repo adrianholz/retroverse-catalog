@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005577",
+  "title": "Taz-Mania",
+  "year": 1993,
+  "developer": "Visual Concepts",
+  "releases": [
+    {
+      "id": "RVR-0005616",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Taz-Mania (Europe)",
+          "hash": "d193730faa0e90e231025ed108d5261a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Taz-Mania (USA)",
+          "hash": "40ba81f7a10b6a2f718d4bcc09fbdf14",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Taz-Mania (USA) (Rev 1)",
+          "hash": "35a085f1e81b5f7d57ddf6b88533d4e2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

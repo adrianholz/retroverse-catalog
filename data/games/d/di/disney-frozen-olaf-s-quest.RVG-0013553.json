@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013553",
+  "title": "Disney Frozen - Olaf's Quest",
+  "releases": [
+    {
+      "id": "RVR-0013803",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Disney Frozen - Olaf's Quest (Europe) (En,Fr,De,It,Nl)",
+          "serial": "TFBX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Frozen - Olaf's Quest (USA)",
+          "serial": "TFBE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Frozen - Olaf's Quest (United Kingdom)",
+          "serial": "TFBP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

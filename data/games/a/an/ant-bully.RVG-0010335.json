@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010335",
+  "title": "The Ant Bully",
+  "year": 2006,
+  "developer": "Artificial Mind & Movement",
+  "releases": [
+    {
+      "id": "RVR-0010558",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Ant Bully, The (Europe) (En,Fr,De,Es,It)",
+          "hash": "b9d1da4a076ac3ff5f08fc3a2ab76fc9",
+          "serial": "BUYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ant Bully, The (USA) (En,Fr)",
+          "hash": "3a64d744d25a221e3f10099a5d55f155",
+          "serial": "BUYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

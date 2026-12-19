@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006741",
+  "title": "WWF War Zone",
+  "year": 1998,
+  "developer": "Iguana West",
+  "releases": [
+    {
+      "id": "RVR-0006788",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "WWF War Zone (Europe)",
+          "hash": "ebc0cf55fc58845c6ee86cf8b2d87303",
+          "serial": "NWWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF War Zone (USA)",
+          "hash": "2322da2b9e7dc74678cd683b7a246b49",
+          "serial": "NWWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

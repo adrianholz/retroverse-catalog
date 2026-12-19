@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004268",
+  "title": "Harley's Humongous Adventure",
+  "year": 1993,
+  "developer": "Visual Concepts",
+  "releases": [
+    {
+      "id": "RVR-0004296",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Harley's Humongous Adventure (Europe)",
+          "hash": "b770fc3185f98f411a3e6a36b0f00026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harley's Humongous Adventure (USA)",
+          "hash": "c8ec889cc6be02aafe8cc15dbf3e84b3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

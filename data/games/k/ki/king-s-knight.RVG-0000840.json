@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0000840",
+  "title": "King's Knight",
+  "year": 1986,
+  "developer": "Square",
+  "releases": [
+    {
+      "id": "RVR-0000840",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "King's Knight (Japan)",
+          "hash": "6bf1f13095cdbe84478223376090cc73",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King's Knight (Japan) (Virtual Console)",
+          "hash": "ae0637f18605db5a4a7b56fc89016909",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King's Knight (USA)",
+          "hash": "2a9e90b76233cfd148fed0e8eb2ebcdc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King's Knight (USA) (Virtual Console)",
+          "hash": "cfe46067700a192553331aa593801641",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0031525",
+  "title": "Nickelodeon Rugrats - Studio Tour",
+  "releases": [
+    {
+      "id": "RVR-0032189",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Nickelodeon Rugrats - Studio Tour (Europe)",
+          "serial": "SLES-02525",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Rugrats - Studio Tour (Germany)",
+          "serial": "SLES-02523",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Rugrats - Studio Tour (Italy)",
+          "serial": "SLES-02912",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Rugrats - Studio Tour (USA)",
+          "serial": "SLUS-00880",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

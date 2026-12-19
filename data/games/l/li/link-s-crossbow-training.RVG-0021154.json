@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021154",
+  "title": "Link's Crossbow Training",
+  "releases": [
+    {
+      "id": "RVR-0021405",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Link's Crossbow Training (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "RVL-RZPP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Link's Crossbow Training (USA) (En,Fr,Es)",
+          "serial": "RVL-RZPE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Link's Crossbow Training (USA) (En,Fr,Es) (Rev 1)",
+          "serial": "RVL-RZPE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

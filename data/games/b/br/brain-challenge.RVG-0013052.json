@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013052",
+  "title": "Brain Challenge",
+  "releases": [
+    {
+      "id": "RVR-0013302",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Brain Challenge (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "YBCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brain Challenge (USA) (En,Fr,Es)",
+          "serial": "YBCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001548",
+  "title": "Tecmo Cup - Football Game",
+  "releases": [
+    {
+      "id": "RVR-0001548",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Tecmo Cup - Football Game (Europe)",
+          "hash": "b54e0312fae240c961d150e9d276b3d0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tecmo Cup - Football Game (Spain)",
+          "hash": "4e0eb275b271de182082638a727341db",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

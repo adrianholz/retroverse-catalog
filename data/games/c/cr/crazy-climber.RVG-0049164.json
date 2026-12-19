@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0049164",
+  "title": "Crazy Climber",
+  "developer": "Nichibutsu",
+  "releases": [
+    {
+      "id": "RVR-0049862",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Crazy Climber (USA)",
+          "hash": "55ef7b65066428367844342ed59f956c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0051308",
+      "system": "wonderswan",
+      "versions": [
+        {
+          "name": "Crazy Climber (Japan)",
+          "hash": "0ed3a08a3a9858f65d1487889645dc55",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

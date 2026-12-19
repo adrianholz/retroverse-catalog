@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034515",
+  "title": "Black & Bruised",
+  "releases": [
+    {
+      "id": "RVR-0035179",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Black & Bruised (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51620",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Black & Bruised (USA)",
+          "serial": "SLUS-20506",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Black & Bruised (USA) (Trade Demo)",
+          "serial": "SLUS-28027",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

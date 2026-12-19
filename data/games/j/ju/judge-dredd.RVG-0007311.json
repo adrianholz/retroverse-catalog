@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007311",
+  "title": "Judge Dredd",
+  "developer": "Probe Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0007427",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Judge Dredd (Japan) (En)",
+          "hash": "c7f41e40a9e5a9141ca80be614e0907b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Judge Dredd (USA, Europe)",
+          "hash": "7e9d69eacd6b4c82527065bcf63e474b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

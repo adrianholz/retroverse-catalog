@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018630",
+  "title": "Pac-Man & Galaga Dimensions",
+  "releases": [
+    {
+      "id": "RVR-0018881",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Pac-Man & Galaga Dimensions (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-APGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man & Galaga Dimensions (Japan)",
+          "serial": "CTR-P-APGJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man & Galaga Dimensions (USA) (En,Fr,Es)",
+          "serial": "CTR-P-APGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

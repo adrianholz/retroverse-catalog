@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011954",
+  "title": "Super Mario Advance - Super Mario USA + Mario Brothers",
+  "year": 2001,
+  "developer": "Nintendo R&D2",
+  "releases": [
+    {
+      "id": "RVR-0012203",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Super Mario Advance - Super Mario USA + Mario Brothers (Japan)",
+          "hash": "c5240b871426f8bef985a540b9fcadfe",
+          "serial": "AMAJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Advance - Super Mario USA + Mario Brothers (Japan) (Virtual Console)",
+          "hash": "a88efbbba70ec2bb2a9a82ea127a17d1",
+          "serial": "AMAJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

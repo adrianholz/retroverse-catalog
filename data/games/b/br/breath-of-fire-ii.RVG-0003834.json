@@ -1,0 +1,49 @@
+{
+  "id": "RVG-0003834",
+  "title": "Breath of Fire II",
+  "year": 1995,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0003852",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Breath of Fire II (Europe)",
+          "hash": "fe075d38db46d0f9f5a575a021efe86f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Breath of Fire II (USA)",
+          "hash": "e1ff1ed4ad5dbdbe86774920dfb5e9d4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Breath of Fire II (USA, Europe) (Virtual Console, Switch Online)",
+          "hash": "7933cac3ca64de83d6addfe1a9d19159",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0010698",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Breath of Fire II (Europe)",
+          "hash": "433ce4c6d525c74e3e60cdc197f6abfb",
+          "serial": "AB2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Breath of Fire II (USA)",
+          "hash": "2132b06357239d4e6a0716d963f46597",
+          "serial": "AB2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

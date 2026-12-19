@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039177",
+  "title": "The Simpsons Game",
+  "releases": [
+    {
+      "id": "RVR-0039841",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Simpsons Game, The (Europe) (Es,It)",
+          "serial": "SLES-54906",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons Game, The (Europe, Australia) (En,No,Da,Fi)",
+          "serial": "SLES-54904",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons Game, The (USA, Canada)",
+          "serial": "SLUS-21665",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

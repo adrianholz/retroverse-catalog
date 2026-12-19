@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0032499",
+  "title": "Saru! Get You!",
+  "releases": [
+    {
+      "id": "RVR-0033163",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Saru! Get You! (Japan) (Rev 1)",
+          "serial": "SCPS-91196",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saru! Get You! (Japan) (Tentou-you Taikenban)",
+          "serial": "PCPX-96166",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saru! Get You! (Japan, Asia)",
+          "serial": "SCPS-10091, SCPS-45411",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saru! Get You! (Japan, Asia) (Taikenban)",
+          "serial": "PAPX-90079, PAPX-90110, SCPS-10084, SCPS-45396",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

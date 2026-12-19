@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0010730",
+  "title": "Duke Nukem Advance",
+  "year": 2002,
+  "developer": "Torus Games",
+  "releases": [
+    {
+      "id": "RVR-0010961",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Duke Nukem Advance (Europe) (En,Fr,De,It)",
+          "hash": "54bc72ab1f56930ddb05c66f118d7608",
+          "serial": "AD9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Duke Nukem Advance (USA)",
+          "hash": "dfca43fb18b5ee86b3ecab2631862d6f",
+          "serial": "AD9E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Duke Nukem Advance (World) (En,Fr,De,It) (Evercade)",
+          "hash": "bffd02ca80738dc0201fece3dcb8b4ce",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

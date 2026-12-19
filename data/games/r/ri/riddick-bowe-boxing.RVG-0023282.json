@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023282",
+  "title": "Riddick Bowe Boxing",
+  "year": 1994,
+  "developer": "Micronet",
+  "releases": [
+    {
+      "id": "RVR-0023644",
+      "system": "gamegear",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Riddick Bowe Boxing (Japan) (En)",
+          "hash": "5a1d0daee3dc3582b0c69ec4bcca3ca9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Riddick Bowe Boxing (USA)",
+          "hash": "e63ff3a1086c16f7e3b2c4c63371e551",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

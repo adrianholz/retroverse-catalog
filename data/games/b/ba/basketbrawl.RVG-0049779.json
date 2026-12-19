@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049779",
+  "title": "Basketbrawl",
+  "year": 1990,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050534",
+      "system": "atari7800",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Basketbrawl (Europe)",
+          "hash": "fba002089fcfa176454ab507e0eb76cb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Basketbrawl (USA)",
+          "hash": "f5f6b69c5eb4b55fc163158d1a6b423e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

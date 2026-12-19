@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039486",
+  "title": "Stolen",
+  "releases": [
+    {
+      "id": "RVR-0040150",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Stolen (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52882",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stolen (USA) (En,Fr,Es)",
+          "serial": "SLUS-21099",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

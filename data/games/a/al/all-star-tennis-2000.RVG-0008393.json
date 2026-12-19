@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0008393",
+  "title": "All Star Tennis 2000",
+  "year": 1999,
+  "developer": "Smart Dog",
+  "releases": [
+    {
+      "id": "RVR-0008585",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "All Star Tennis 2000 (Europe) (AZTP) (GB Compatible)",
+          "hash": "c5e3bb77000c5d3755e816f6c0eed489",
+          "source": "libretro-database"
+        },
+        {
+          "name": "All Star Tennis 2000 (Europe) (AZTX) (Proto) (GB Compatible)",
+          "hash": "6bbdbc468d32a31d21727ec0136ee419",
+          "source": "libretro-database"
+        },
+        {
+          "name": "All Star Tennis 2000 (USA) (Proto) (GB Compatible)",
+          "hash": "9aa127615d6f0de4ccc534774fe54c37",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

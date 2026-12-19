@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027784",
+  "title": "TrickStyle",
+  "releases": [
+    {
+      "id": "RVR-0028448",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "TrickStyle (Europe) (En,Fr,De,Es,It)",
+          "serial": "T-8101D-05, T-8101D-06, T-8101D-13, T-8101D-18, T-8101D-59",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TrickStyle (USA)",
+          "serial": "T-8102N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

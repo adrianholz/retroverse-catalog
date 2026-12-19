@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001679",
+  "title": "WWF WrestleMania",
+  "releases": [
+    {
+      "id": "RVR-0001679",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "WWF WrestleMania (Europe)",
+          "hash": "da0c061e8f37713d841306442814fa31",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF WrestleMania (USA)",
+          "hash": "55387193c8b9d61abb019bf984ff5361",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

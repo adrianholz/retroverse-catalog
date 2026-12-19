@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033305",
+  "title": "TOCA Touring Car Championship",
+  "releases": [
+    {
+      "id": "RVR-0033969",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "TOCA Touring Car Championship (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-00376",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TOCA Touring Car Championship (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "SLES-00376",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TOCA Touring Car Championship (Japan)",
+          "serial": "SLPS-01410",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

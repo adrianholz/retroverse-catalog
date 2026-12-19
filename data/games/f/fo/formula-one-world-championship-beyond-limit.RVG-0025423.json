@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025423",
+  "title": "Formula One World Championship - Beyond the Limit",
+  "releases": [
+    {
+      "id": "RVR-0026087",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Formula One World Championship - Beyond the Limit (Europe)",
+          "serial": "4608-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula One World Championship - Beyond the Limit (USA)",
+          "serial": "4608",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

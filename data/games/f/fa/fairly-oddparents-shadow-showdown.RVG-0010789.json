@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010789",
+  "title": "The Fairly OddParents! - Shadow Showdown",
+  "year": 2004,
+  "developer": "Helixe",
+  "releases": [
+    {
+      "id": "RVR-0011022",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Fairly OddParents!, The - Shadow Showdown (Europe)",
+          "hash": "12b7a60b8faba2b44b1fdf1396578037",
+          "serial": "BF2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fairly OddParents!, The - Shadow Showdown (USA)",
+          "hash": "2d7e907c4e4741f1a2fcf4c4caae030e",
+          "serial": "BF2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0037481",
+  "title": "NBA Street Vol. 2",
+  "releases": [
+    {
+      "id": "RVR-0038145",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "NBA Street Vol. 2 (Asia)",
+          "serial": "SLAJ-25009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Street Vol. 2 (Europe) (En,Fr)",
+          "serial": "SLES-51481",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Street Vol. 2 (Korea)",
+          "serial": "SLKA-25027",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Street Vol. 2 (USA)",
+          "serial": "SLUS-20651",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

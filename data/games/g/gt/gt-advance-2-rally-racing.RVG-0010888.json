@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010888",
+  "title": "GT Advance 2 - Rally Racing",
+  "year": 2001,
+  "developer": "MTO",
+  "releases": [
+    {
+      "id": "RVR-0011122",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "GT Advance 2 - Rally Racing (Europe)",
+          "hash": "93c6a92b841b2f3cad5cdc4e62112e61",
+          "serial": "AGWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GT Advance 2 - Rally Racing (USA)",
+          "hash": "c0b296efea186b82f921cf0e9a6a6ef4",
+          "serial": "AGWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

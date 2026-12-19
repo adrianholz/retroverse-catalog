@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032566",
+  "title": "Shadow Master",
+  "releases": [
+    {
+      "id": "RVR-0033230",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Shadow Master (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-00888",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow Master (USA)",
+          "serial": "SLUS-00545",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

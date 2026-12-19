@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041379",
+  "title": "LEGO Jurassic World",
+  "releases": [
+    {
+      "id": "RVR-0042043",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "LEGO Jurassic World (Europe, Australia) (En,Fr,De,Es,It,Nl,Da,Pl,Ru)",
+          "serial": "BLES-02132",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Jurassic World (Japan)",
+          "serial": "BLJM-61298",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Jurassic World (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31518",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

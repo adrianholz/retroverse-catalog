@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0020052",
+  "title": "Wario World",
+  "releases": [
+    {
+      "id": "RVR-0020303",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Wario World (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GWWP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wario World (Japan)",
+          "serial": "DL-DOL-GWWJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wario World (Korea)",
+          "serial": "DL-DOL-GWWE-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wario World (USA)",
+          "serial": "DL-DOL-GWWE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

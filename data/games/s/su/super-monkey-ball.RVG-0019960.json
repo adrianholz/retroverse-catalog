@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019960",
+  "title": "Super Monkey Ball",
+  "releases": [
+    {
+      "id": "RVR-0020211",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Super Monkey Ball (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GMBP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Monkey Ball (Japan) (Rev 2)",
+          "serial": "DL-DOL-GMBJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Monkey Ball (USA)",
+          "serial": "DL-DOL-GMBE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

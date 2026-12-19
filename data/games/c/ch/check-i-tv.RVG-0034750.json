@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034750",
+  "title": "Check-i-TV",
+  "releases": [
+    {
+      "id": "RVR-0035414",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Check-i-TV (Japan)",
+          "serial": "SCPS-11011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Check-i-TV (Japan) (Kyou kara Check! Pack)",
+          "serial": "SCPS-11015",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

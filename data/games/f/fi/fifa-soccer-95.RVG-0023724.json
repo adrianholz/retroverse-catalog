@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023724",
+  "title": "FIFA Soccer 95",
+  "developer": "Extended Play Productions",
+  "releases": [
+    {
+      "id": "RVR-0024203",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "FIFA Soccer 95 (Korea) (En,Fr,De,Es)",
+          "hash": "698a2fcf165e8c9bc5166aecf23771d2",
+          "serial": "T-50916-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Soccer 95 (USA, Europe) (En,Fr,De,Es)",
+          "hash": "26ac4f884df64349dcf46344db85812b",
+          "serial": "T-50916-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

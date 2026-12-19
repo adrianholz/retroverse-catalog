@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015999",
+  "title": "Phoenix Wright - Ace Attorney - Justice for All",
+  "releases": [
+    {
+      "id": "RVR-0016249",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Phoenix Wright - Ace Attorney - Justice for All (Europe) (En,Fr,De)",
+          "serial": "A2GP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phoenix Wright - Ace Attorney - Justice for All (Europe) (Es,It)",
+          "serial": "A2GX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phoenix Wright - Ace Attorney - Justice for All (USA)",
+          "serial": "A2GE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

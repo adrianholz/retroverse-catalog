@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003459",
+  "title": "Kinnikuman - Kinnikusei Oui Soudatsusen",
+  "year": 1987,
+  "developer": "Bandai Namco",
+  "releases": [
+    {
+      "id": "RVR-0003467",
+      "system": "fds",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Kinnikuman - Kinnikusei Oui Soudatsusen (Japan)",
+          "hash": "043f08ec047af5b29763d6af3f07af96",
+          "serial": "KNM",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kinnikuman - Kinnikusei Oui Soudatsusen (Japan) (Rev 1) (Disk Writer)",
+          "hash": "e5237686150960dd8817bacb7fb34f9b",
+          "serial": "KNM",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

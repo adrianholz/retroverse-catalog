@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032119",
+  "title": "Poy Poy",
+  "releases": [
+    {
+      "id": "RVR-0032783",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Poy Poy (Europe)",
+          "serial": "SLES-00785",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Poy Poy (USA)",
+          "serial": "SLUS-00486",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

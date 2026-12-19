@@ -1,0 +1,50 @@
+{
+  "id": "RVG-0012054",
+  "title": "Tony Hawk's American Sk8land",
+  "year": 2005,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0012304",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Tony Hawk's American Sk8land (Europe)",
+          "hash": "c95509097d14323904489a65d51014ac",
+          "serial": "BH9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's American Sk8land (Europe) (Fr,De,Es,It)",
+          "hash": "5b2675fb3b642cdbeb563672e96480c7",
+          "serial": "BH9X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's American Sk8land (USA)",
+          "hash": "6408c0c1af0e89d5408970cfeb744644",
+          "serial": "BH9E",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0017469",
+      "system": "nds",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Tony Hawk's American Sk8land (Europe) (En,Fr,De,Es,It)",
+          "serial": "AH9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's American Sk8land (USA)",
+          "serial": "AH9E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

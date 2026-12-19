@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0003677",
+  "title": "Aerobiz",
+  "year": 1992,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0003689",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Aerobiz (USA)",
+          "hash": "b51bbaa7644dd8b432a66d11352e9c68",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023877",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Aerobiz (USA)",
+          "hash": "d111e3b10e610d54c97ce445fdfcdefe",
+          "serial": "T-76046-10",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

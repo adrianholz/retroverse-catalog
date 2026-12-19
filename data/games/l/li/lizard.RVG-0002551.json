@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0002551",
+  "title": "Lizard",
+  "releases": [
+    {
+      "id": "RVR-0002551",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Lizard (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "0099d4dd894099d8fcff9131fd956838",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lizard (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "36ef65bb582b929d095aa8fb4aa7a155",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lizard (World) (Demo 3) (Aftermarket) (Unl)",
+          "hash": "aad0355cd4974cce8e1c2409396e7862",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

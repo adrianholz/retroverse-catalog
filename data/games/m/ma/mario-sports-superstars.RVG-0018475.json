@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0018475",
+  "title": "Mario Sports Superstars",
+  "releases": [
+    {
+      "id": "RVR-0018726",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Mario Sports Superstars (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CTR-P-AUNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Sports Superstars (Japan)",
+          "serial": "CTR-P-AUNJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Sports Superstars (Korea)",
+          "serial": "CTR-P-AUNK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Sports Superstars (USA)",
+          "serial": "CTR-P-AUNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

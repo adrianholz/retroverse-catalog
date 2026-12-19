@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023840",
+  "title": "James Bond 007 - The Duel",
+  "year": 1993,
+  "developer": "Domark",
+  "releases": [
+    {
+      "id": "RVR-0024341",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "James Bond 007 - The Duel (Europe)",
+          "hash": "b81db9e2ae0f50bfc484e03a2caac95c",
+          "serial": "T-088016-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "James Bond 007 - The Duel (USA)",
+          "hash": "d7937eee5a0fa4fabb035a2862bcd78d",
+          "serial": "T-048156-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

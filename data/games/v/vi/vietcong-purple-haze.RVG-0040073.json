@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040073",
+  "title": "Vietcong - Purple Haze",
+  "releases": [
+    {
+      "id": "RVR-0040737",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Vietcong - Purple Haze (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-52798",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vietcong - Purple Haze (Italy) (En,It)",
+          "serial": "SLES-52799",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vietcong - Purple Haze (USA)",
+          "serial": "SLUS-21068",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

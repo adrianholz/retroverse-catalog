@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028599",
+  "title": "Centipede",
+  "releases": [
+    {
+      "id": "RVR-0029263",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Centipede (Europe) (En,Es,Sv)",
+          "serial": "SLES-01664",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Centipede (Europe) (Fr,De,It,Nl)",
+          "serial": "SLES-01900",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Centipede (USA)",
+          "serial": "SLUS-00807",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

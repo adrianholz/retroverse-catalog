@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009424",
+  "title": "Toonsylvania",
+  "year": 2000,
+  "developer": "RFX Interactive",
+  "releases": [
+    {
+      "id": "RVR-0009645",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Toonsylvania (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "91fd1e446ef8af51080409b7940391e9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toonsylvania (USA)",
+          "hash": "f70756d7502b1374e05c7fce48a4d283",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

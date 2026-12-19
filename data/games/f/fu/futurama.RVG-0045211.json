@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0045211",
+  "title": "Futurama",
+  "releases": [
+    {
+      "id": "RVR-0045875",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Futurama (Europe) (En,Fr,De,Es,It)",
+          "serial": "FI-002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Futurama (USA)",
+          "serial": "VU-008",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

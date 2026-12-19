@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0026759",
+  "title": "Tempest 2000",
+  "releases": [
+    {
+      "id": "RVR-0027423",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Tempest 2000 (Europe)",
+          "serial": "T-12516H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tempest 2000 (USA)",
+          "serial": "T-12516H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

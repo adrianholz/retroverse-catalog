@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033272",
+  "title": "Supercross",
+  "releases": [
+    {
+      "id": "RVR-0033936",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Supercross (Europe)",
+          "serial": "SLES-03399",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Supercross (USA)",
+          "serial": "SLUS-01319",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

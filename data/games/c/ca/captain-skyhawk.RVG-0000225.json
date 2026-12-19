@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0000225",
+  "title": "Captain Skyhawk",
+  "year": 1990,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0000225",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Captain Skyhawk (Europe)",
+          "hash": "b801e0fca499d14231be90216ea96180",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Captain Skyhawk (USA)",
+          "hash": "10e8581f578531495dc00ee62528776e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Captain Skyhawk (USA) (Rev 1)",
+          "hash": "44beb044f7c2df6ed784ce4a60146c3c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

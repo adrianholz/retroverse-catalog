@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001415",
+  "title": "Solomon's Key",
+  "year": 1987,
+  "developer": "Tecmo",
+  "releases": [
+    {
+      "id": "RVR-0001415",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Solomon's Key (Europe)",
+          "hash": "cfeb9c8504683c01efc4e3c6930ccc67",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Solomon's Key (USA)",
+          "hash": "fbbf30b1260fc9f0b837e52fe3d6ae12",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

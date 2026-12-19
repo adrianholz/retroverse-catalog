@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041548",
+  "title": "Mirror's Edge",
+  "releases": [
+    {
+      "id": "RVR-0042212",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Mirror's Edge (Europe, Australia) (En,Fr,De,Es,It,Ru)",
+          "serial": "BLES-00322",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mirror's Edge (Japan)",
+          "serial": "BLJM-60104",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mirror's Edge (Korea)",
+          "serial": "BLKS-20094",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mirror's Edge (USA, Canada) (En,Fr,Es)",
+          "serial": "BLUS-30179",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

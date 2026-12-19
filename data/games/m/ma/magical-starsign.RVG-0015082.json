@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015082",
+  "title": "Magical Starsign",
+  "releases": [
+    {
+      "id": "RVR-0015332",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Magical Starsign (Europe) (En,Fr,De,Es,It)",
+          "serial": "AVCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magical Starsign (USA)",
+          "serial": "AVCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

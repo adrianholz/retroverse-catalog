@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0026184",
+  "title": "Layer Section",
+  "releases": [
+    {
+      "id": "RVR-0026848",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Layer Section (Japan) (6M)",
+          "serial": "T-1101G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Layer Section (Japan) (Rev A) (11M)",
+          "serial": "T-1112G",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

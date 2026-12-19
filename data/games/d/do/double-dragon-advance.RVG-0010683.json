@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010683",
+  "title": "Double Dragon Advance",
+  "year": 2003,
+  "developer": "Tecmo",
+  "releases": [
+    {
+      "id": "RVR-0010913",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Double Dragon Advance (Japan)",
+          "hash": "98b3619a09eb08c2c6816c6cd2747527",
+          "serial": "BDDJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Double Dragon Advance (USA)",
+          "hash": "9f738e440d5a6ebbe5e5dcf8b727bbb3",
+          "serial": "BDDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

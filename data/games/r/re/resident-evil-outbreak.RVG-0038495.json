@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038495",
+  "title": "Resident Evil - Outbreak",
+  "releases": [
+    {
+      "id": "RVR-0039159",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Resident Evil - Outbreak (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-51589",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil - Outbreak (USA) (v1.01)",
+          "serial": "SLUS-20765",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil - Outbreak (USA) (v2.00)",
+          "serial": "SLUS-20765",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

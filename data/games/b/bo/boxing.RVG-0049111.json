@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049111",
+  "title": "Boxing",
+  "year": 1980,
+  "developer": "Activision",
+  "releases": [
+    {
+      "id": "RVR-0049806",
+      "system": "atari2600",
+      "year": 1980,
+      "versions": [
+        {
+          "name": "Boxing (Europe)",
+          "hash": "25f2e760cd7f56b88aac88d63757d41b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Boxing (USA)",
+          "hash": "c3ef5c4653212088eda54dc91d787870",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

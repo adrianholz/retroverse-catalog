@@ -1,0 +1,57 @@
+{
+  "id": "RVG-0022150",
+  "title": "Wii Fit",
+  "releases": [
+    {
+      "id": "RVR-0022401",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Wii Fit (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "RVL-RFNP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wii Fit (Europe, Australia) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "RVL-RFNP-EUR-1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wii Fit (Japan)",
+          "serial": "RVL-RFNJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wii Fit (Japan) (Rev 1)",
+          "serial": "RVL-RFNJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wii Fit (Japan) (Taikenban)",
+          "serial": "RVL-DFNJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wii Fit (Korea)",
+          "serial": "RVL-RFNK-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wii Fit (Taiwan)",
+          "serial": "RVL-RFNW-TWN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wii Fit (USA) (En,Fr,Es)",
+          "serial": "RVL-RFNE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wii Fit (USA) (En,Fr,Es) (Rev 1)",
+          "serial": "RVL-RFNE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

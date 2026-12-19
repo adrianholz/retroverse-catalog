@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0039878",
+  "title": "Tom Clancy's Splinter Cell - Pandora Tomorrow",
+  "releases": [
+    {
+      "id": "RVR-0040542",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tom Clancy's Splinter Cell - Pandora Tomorrow (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-52149",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell - Pandora Tomorrow (Japan)",
+          "serial": "SLPM-65815",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell - Pandora Tomorrow (Korea)",
+          "serial": "SLKA-25180",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell - Pandora Tomorrow (USA) (v1.02)",
+          "serial": "SLUS-20958",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell - Pandora Tomorrow (USA) (v2.01)",
+          "serial": "SLUS-20958GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

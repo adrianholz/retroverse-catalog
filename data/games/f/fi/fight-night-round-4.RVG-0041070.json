@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041070",
+  "title": "Fight Night Round 4",
+  "releases": [
+    {
+      "id": "RVR-0041734",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Fight Night Round 4 (Europe) (En,Fr,De)",
+          "serial": "BLES-00538",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fight Night Round 4 (Japan)",
+          "serial": "BLJM-60309",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fight Night Round 4 (USA) (En,Fr)",
+          "serial": "BLUS-30285, BLUS-30285GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

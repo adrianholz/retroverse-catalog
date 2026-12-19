@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019672",
+  "title": "Metal Arms - Glitch in the System",
+  "releases": [
+    {
+      "id": "RVR-0019923",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Metal Arms - Glitch in the System (Europe)",
+          "serial": "DL-DOL-GM5P-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Arms - Glitch in the System (France)",
+          "serial": "DL-DOL-GM5F-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Arms - Glitch in the System (Germany)",
+          "serial": "DL-DOL-GM5D-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Arms - Glitch in the System (USA)",
+          "serial": "DL-DOL-GM5E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

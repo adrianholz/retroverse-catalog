@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004250",
+  "title": "HAL's Hole in One Golf",
+  "year": 1991,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0004278",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "HAL's Hole in One Golf (Europe)",
+          "hash": "fac9826d4f59d6c530a705e8db25e2a7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "HAL's Hole in One Golf (USA)",
+          "hash": "e64a9a001fc38a9fef507734d2e1aaef",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

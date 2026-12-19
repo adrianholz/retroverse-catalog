@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0042237",
+  "title": "Sleeping Dogs",
+  "releases": [
+    {
+      "id": "RVR-0042901",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Sleeping Dogs (Europe) (En,Fr,De)",
+          "serial": "BLES-01661",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sleeping Dogs (Europe) (Es,It)",
+          "serial": "BLES-01662",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sleeping Dogs (Europe) (Pl,Ru)",
+          "serial": "BLES-01639",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sleeping Dogs (Germany) (En,Fr,De)",
+          "serial": "BLES-01704/E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sleeping Dogs (USA, Asia) (En,Fr,Es)",
+          "serial": "BCAS-20250, BCKS-10227, BLUS-30927",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023295",
+  "title": "Shanghai II",
+  "year": 1990,
+  "developer": "Sun Electronics",
+  "releases": [
+    {
+      "id": "RVR-0023661",
+      "system": "gamegear",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Shanghai II (Japan) (En)",
+          "hash": "a9d1712dca313ba021844f62eec8a08c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shanghai II (Japan) (En) (Rev A)",
+          "hash": "c228d31cf77bd03ac457e2d22f5b2bd1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

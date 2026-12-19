@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0048357",
+  "title": "Neutopia II",
+  "year": 1991,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0049035",
+      "system": "pcengine",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Neutopia II (Japan)",
+          "hash": "d04cabf4a80ce7cef46b7700cd469487",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Neutopia II (Japan) (Wii U Virtual Console)",
+          "hash": "afb15503c503d3508424c829027a51e0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Neutopia II (USA)",
+          "hash": "36678d3ec3b9eb534d9807be79587c8c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Neutopia II (USA, Europe) (Wii U Virtual Console)",
+          "hash": "53afd4cc91184a984a65a223e24cade3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

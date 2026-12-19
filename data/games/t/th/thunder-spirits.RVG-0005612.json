@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005612",
+  "title": "Thunder Spirits",
+  "year": 1991,
+  "developer": "Technosoft",
+  "releases": [
+    {
+      "id": "RVR-0005653",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Thunder Spirits (Japan) (En)",
+          "hash": "4dcb347551a5d8a232e972f3adbe9c23",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thunder Spirits (USA)",
+          "hash": "b8249a26bfedeb4c723cc021c23f2652",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

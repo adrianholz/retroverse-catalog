@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003943",
+  "title": "Dai-4-ji Super Robot Taisen",
+  "year": 1995,
+  "developer": "Banpresto",
+  "releases": [
+    {
+      "id": "RVR-0003966",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Dai-4-ji Super Robot Taisen (Japan)",
+          "hash": "fbe42000fe3a8bd0cfab52cbdacc691b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dai-4-ji Super Robot Taisen (Japan) (Rev 1)",
+          "hash": "2254b2224ce90ce08cf9f9863168865d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

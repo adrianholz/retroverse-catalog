@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0023541",
+  "title": "Body Count",
+  "year": 1993,
+  "releases": [
+    {
+      "id": "RVR-0023983",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Body Count (Brazil) (En)",
+          "hash": "6251cf2d9e84f5f2407fefb1e933b27a",
+          "serial": "MK-1533-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Body Count (Europe) (En,Fr,De,Es,It)",
+          "hash": "5128015e3441f5bbc9f8a59d9cfbe76b",
+          "serial": "MK-1533-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Body Count (USA) (Sega Channel)",
+          "hash": "d638685cacfe463b6121a2939f5a1395",
+          "serial": "MK-1533-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

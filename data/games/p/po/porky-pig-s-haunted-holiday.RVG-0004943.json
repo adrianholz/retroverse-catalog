@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004943",
+  "title": "Porky Pig's Haunted Holiday",
+  "year": 1995,
+  "developer": "Phoenix Games",
+  "releases": [
+    {
+      "id": "RVR-0004976",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Porky Pig's Haunted Holiday (Europe)",
+          "hash": "76aebca9b2fbb20a72401f8529088793",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Porky Pig's Haunted Holiday (USA)",
+          "hash": "c2d261ebd5de2021f272023700ae8bbf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

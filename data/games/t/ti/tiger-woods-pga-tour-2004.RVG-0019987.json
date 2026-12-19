@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0019987",
+  "title": "Tiger Woods PGA Tour 2004",
+  "releases": [
+    {
+      "id": "RVR-0020238",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 2004 (Europe) (Disc 1)",
+          "serial": "DL-DOL-GW4P-0-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 2004 (Europe) (Disc 1) (Rev 1)",
+          "serial": "DL-DOL-GW4P-0-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 2004 (Europe) (Disc 2)",
+          "serial": "DL-DOL-GW4P-1-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 2004 (Europe) (Disc 2) (Rev 1)",
+          "serial": "DL-DOL-GW4P-1-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 2004 (USA) (Disc 1)",
+          "serial": "DL-DOL-GW4E-0-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 2004 (USA) (Disc 2)",
+          "serial": "DL-DOL-GW4E-1-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

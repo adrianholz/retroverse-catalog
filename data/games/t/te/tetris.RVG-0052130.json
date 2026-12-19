@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0052130",
+  "title": "Tetris",
+  "releases": [
+    {
+      "id": "RVR-0052932",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Tetris (Japan)",
+          "serial": "31J690188-2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris (Japan) (Alt)",
+          "serial": "PCIM-00031",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris (USA, Europe)",
+          "serial": "310-690-188-2, 310690188-2, 690-1882, 810-0040, 812-0054, 813-0048",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

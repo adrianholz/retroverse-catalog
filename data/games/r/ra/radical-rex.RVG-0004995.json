@@ -1,0 +1,54 @@
+{
+  "id": "RVG-0004995",
+  "title": "Radical Rex",
+  "year": 1994,
+  "developer": "Beam Software",
+  "releases": [
+    {
+      "id": "RVR-0005029",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Radical Rex (Europe)",
+          "hash": "b10f2d8f4d46cb00677c944674c6f48e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Radical Rex (USA)",
+          "hash": "d3664d3f30be16b2586b74108f8f3914",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Radical Rex (World) (QUByte Classics)",
+          "hash": "520ad5d30d24d5193557797c2a784c08",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024699",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Radical Rex (Europe)",
+          "hash": "3873eff5958db95da3fcc64e9ab1151a",
+          "serial": "T-130026-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Radical Rex (USA)",
+          "hash": "41b34e2f22ca4cfffb2d6190fad878e4",
+          "serial": "T-130026-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Radical Rex (World) (QUByte Classics)",
+          "hash": "b4b11cf39f08840be30497763df7f84d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

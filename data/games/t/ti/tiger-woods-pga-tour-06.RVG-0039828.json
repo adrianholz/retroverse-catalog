@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039828",
+  "title": "Tiger Woods PGA Tour 06",
+  "releases": [
+    {
+      "id": "RVR-0040492",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 06 (Europe) (En,Fr,De,Sv)",
+          "serial": "SLES-53541",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 06 (Japan)",
+          "serial": "SLPM-66191",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 06 (USA)",
+          "serial": "SLUS-21264",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

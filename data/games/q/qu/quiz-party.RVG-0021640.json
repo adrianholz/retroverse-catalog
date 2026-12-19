@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021640",
+  "title": "Quiz Party",
+  "releases": [
+    {
+      "id": "RVR-0021891",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Quiz Party (France)",
+          "serial": "RVL-SQUF-FRA-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Quiz Party (Germany)",
+          "serial": "RVL-SQUD-GER-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Quiz Party (UK)",
+          "serial": "RVL-SQUP-UKV-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

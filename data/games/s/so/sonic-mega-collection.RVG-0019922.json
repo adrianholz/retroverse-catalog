@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019922",
+  "title": "Sonic Mega Collection",
+  "releases": [
+    {
+      "id": "RVR-0020173",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Sonic Mega Collection (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GSOP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Mega Collection (Japan)",
+          "serial": "DL-DOL-GSOJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Mega Collection (USA)",
+          "serial": "DL-DOL-GSOE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

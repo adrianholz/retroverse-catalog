@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028236",
+  "title": "Azito",
+  "releases": [
+    {
+      "id": "RVR-0028900",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Azito (Japan)",
+          "serial": "SLPS-00683",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Azito (Japan) (Major Wave)",
+          "serial": "SLPM-87284",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

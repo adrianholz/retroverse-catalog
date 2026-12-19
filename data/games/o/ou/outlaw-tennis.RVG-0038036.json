@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038036",
+  "title": "Outlaw Tennis",
+  "releases": [
+    {
+      "id": "RVR-0038700",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Outlaw Tennis (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53490",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Outlaw Tennis (USA)",
+          "serial": "SLUS-21190",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

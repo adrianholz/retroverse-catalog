@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0049721",
+  "title": "Ballblazer",
+  "year": 1988,
+  "developer": "Lucasfilm Games",
+  "releases": [
+    {
+      "id": "RVR-0050433",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Ballblazer (USA)",
+          "hash": "f5cd178cbea0ae7d8cf65b30cfd04225",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050531",
+      "system": "atari7800",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Ballblazer (Europe)",
+          "hash": "b558814d54904ce0582e2f6a801d03af",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ballblazer (USA)",
+          "hash": "8fc3a695eaea3984912d98ed4a543376",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

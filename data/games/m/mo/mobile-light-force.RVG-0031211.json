@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031211",
+  "title": "Mobile Light Force",
+  "releases": [
+    {
+      "id": "RVR-0031875",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Mobile Light Force (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-04087",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mobile Light Force (USA)",
+          "serial": "SLUS-01525",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

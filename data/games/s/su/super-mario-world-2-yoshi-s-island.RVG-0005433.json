@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0005433",
+  "title": "Super Mario World 2 - Yoshi's Island",
+  "year": 1995,
+  "developer": "Nintendo EAD",
+  "releases": [
+    {
+      "id": "RVR-0005472",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Super Mario World 2 - Yoshi's Island (Europe) (En,Fr,De)",
+          "hash": "cef1055e9b4a2be56ea7810c07976c17",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario World 2 - Yoshi's Island (Europe) (En,Fr,De) (Rev 1)",
+          "hash": "9f235e4c17cf9762a49b83e82794d278",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario World 2 - Yoshi's Island (Europe) (En,Fr,De) (Rev 2)",
+          "hash": "8de2ee0b0bdbdde16aefedecfb837971",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario World 2 - Yoshi's Island (USA)",
+          "hash": "cb472164c5a71ccd3739963390ec6a50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario World 2 - Yoshi's Island (USA) (Rev 1)",
+          "hash": "ce1e3e33b6e39d37b43d7de599f9e785",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

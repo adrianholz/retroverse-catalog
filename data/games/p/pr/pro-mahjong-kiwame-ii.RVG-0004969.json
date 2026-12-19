@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004969",
+  "title": "Pro Mahjong Kiwame II",
+  "year": 1994,
+  "developer": "Athena",
+  "releases": [
+    {
+      "id": "RVR-0005002",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Pro Mahjong Kiwame II (Japan)",
+          "hash": "db6a219a02663a18dc83bcaee22d392f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pro Mahjong Kiwame II (Japan) (Rev 1)",
+          "hash": "ce087eeaa4cd5ecfea3e6925606fe61d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

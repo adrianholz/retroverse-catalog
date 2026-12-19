@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011022",
+  "title": "Home on the Range",
+  "year": 2004,
+  "developer": "Artificial Mind & Movement",
+  "releases": [
+    {
+      "id": "RVR-0011258",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Home on the Range (Europe) (En,Fr,De,Es)",
+          "hash": "bc03898ada9ffdafca44c74c3dfeed8d",
+          "serial": "BHMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Home on the Range (USA) (En,Fr)",
+          "hash": "39a7715143dcb10b6e56427bea2f7333",
+          "serial": "BHME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

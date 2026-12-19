@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020238",
+  "title": "Battleship",
+  "releases": [
+    {
+      "id": "RVR-0020489",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Battleship (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-SVBP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battleship (USA) (En,Fr)",
+          "serial": "RVL-SVBE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

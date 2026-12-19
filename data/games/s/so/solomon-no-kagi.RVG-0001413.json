@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0001413",
+  "title": "Solomon no Kagi",
+  "year": 1986,
+  "developer": "Tecmo",
+  "releases": [
+    {
+      "id": "RVR-0001413",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Solomon no Kagi (Japan)",
+          "hash": "67318a1d3a36bfd2b91e0520f4b6c7e1",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0003531",
+      "system": "fds",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Solomon no Kagi (Japan) (Disk Writer)",
+          "hash": "cb0538f24eb64bda28bc8cc36cbd9b58",
+          "serial": "SKD",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032223",
+  "title": "R-Type Delta",
+  "releases": [
+    {
+      "id": "RVR-0032887",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "R-Type Delta (Europe)",
+          "serial": "SCES-01762",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R-Type Delta (Japan)",
+          "serial": "SLPS-01688, SLPS-03311",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R-Type Delta (USA)",
+          "serial": "SLUS-00877",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

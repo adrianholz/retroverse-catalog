@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010617",
+  "title": "Dave Mirra Freestyle BMX 2",
+  "year": 2001,
+  "developer": "Full Fat",
+  "releases": [
+    {
+      "id": "RVR-0010846",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Dave Mirra Freestyle BMX 2 (Europe) (En,Fr,De,Es,It)",
+          "hash": "dc5f5d4a85fee39dc0a6ebd59cd566e7",
+          "serial": "AX2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dave Mirra Freestyle BMX 2 (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "hash": "b5aaa0329d150452520aa0dec5599aad",
+          "serial": "AX2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dave Mirra Freestyle BMX 2 (USA)",
+          "hash": "87faeacbfe02c12d1fa89b41ef1d676e",
+          "serial": "AX2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

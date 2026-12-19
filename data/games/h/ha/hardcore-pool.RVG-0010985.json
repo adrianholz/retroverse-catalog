@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010985",
+  "title": "Hardcore Pool",
+  "year": 2003,
+  "developer": "Frontline Studios",
+  "releases": [
+    {
+      "id": "RVR-0011219",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Hardcore Pool (Europe) (En,De,Es,It)",
+          "hash": "a4bf3aa27a7c5c3ffd0dcaf27da99486",
+          "serial": "BHOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hardcore Pool (France)",
+          "hash": "185ea59c28f2d64063865ac94744635d",
+          "serial": "BHOF",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

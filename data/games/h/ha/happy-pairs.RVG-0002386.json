@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002386",
+  "title": "Happy Pairs",
+  "releases": [
+    {
+      "id": "RVR-0002386",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Happy Pairs (Asia) (En) (Unl)",
+          "hash": "2e2310d16151e395c32b8d69e2ff9c05",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Happy Pairs (Taiwan) (En) (Unl)",
+          "hash": "f960e0d238f650d10176cf0759bd3f0a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

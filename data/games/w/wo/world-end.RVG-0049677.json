@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049677",
+  "title": "World End",
+  "developer": "Gem International",
+  "releases": [
+    {
+      "id": "RVR-0050385",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "World End (Europe)",
+          "hash": "130c5742cd6cbe4877704d733d5b08ca",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World End (USA)",
+          "hash": "e62e60a3e6cb5563f72982fcd83de25a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015305",
+  "title": "Meteos - Vs. Firen",
+  "releases": [
+    {
+      "id": "RVR-0015555",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Meteos - Vs. Firen (Europe) (DS Broadcast)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Meteos - Vs. Firen (Japan) (DS Broadcast)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Meteos - Vs. Firen (USA) (DS Broadcast)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031270",
+  "title": "Mortal Kombat 3",
+  "releases": [
+    {
+      "id": "RVR-0031934",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Mortal Kombat 3 (Europe)",
+          "serial": "SCES-00060",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat 3 (Japan)",
+          "serial": "SIPS-60006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat 3 (USA)",
+          "serial": "SCUS-94201",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

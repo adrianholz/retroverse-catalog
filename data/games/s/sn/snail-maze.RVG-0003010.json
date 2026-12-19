@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003010",
+  "title": "Snail Maze",
+  "releases": [
+    {
+      "id": "RVR-0003010",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Snail Maze (World) (Airwalk Studios) (Aftermarket) (Unl)",
+          "hash": "e4e6f4b6e1675c6b9b775d64425bb95b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Snail Maze (World) (Robert L Bryant) (Aftermarket) (Unl)",
+          "hash": "e19fe10d3ffd68cfe283d5fd0aa4fe38",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Snail Maze (World) (Sly Dog Studios) (Aftermarket) (Unl)",
+          "hash": "7afa94b34e21b9022b330344d0fdd351",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

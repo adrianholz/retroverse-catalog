@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0049668",
+  "title": "Wing War",
+  "developer": "Imagic",
+  "releases": [
+    {
+      "id": "RVR-0050376",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Wing War (Europe)",
+          "hash": "4e02880beeb8dbd4da724a3f33f0971f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053287",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Wing War (USA)",
+          "hash": "70672a0737c4986d31589b1ed0108cb1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

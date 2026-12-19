@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0046271",
+  "title": "Armored Core 4",
+  "releases": [
+    {
+      "id": "RVR-0046935",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Armored Core 4 (Asia)",
+          "serial": "FS-2006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core 4 (Europe) (En,Fr,It)",
+          "serial": "FS-2006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core 4 (Japan, Korea)",
+          "serial": "FS-2006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core 4 (USA)",
+          "serial": "FS-2006",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

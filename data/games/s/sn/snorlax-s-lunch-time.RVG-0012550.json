@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0012550",
+  "title": "Snorlax's Lunch Time",
+  "releases": [
+    {
+      "id": "RVR-0012800",
+      "system": "pokemini",
+      "versions": [
+        {
+          "name": "Snorlax's Lunch Time (Europe) (GameCube)",
+          "hash": "0823b8d49dc88033659f0d4eae114907",
+          "serial": "MLTE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Snorlax's Lunch Time (Japan) (GameCube)",
+          "hash": "96f6a0cedc7471a0357271dc799ed342",
+          "serial": "MLTJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

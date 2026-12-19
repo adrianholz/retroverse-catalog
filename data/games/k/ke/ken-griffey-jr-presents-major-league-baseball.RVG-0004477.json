@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004477",
+  "title": "Ken Griffey Jr. Presents Major League Baseball",
+  "year": 1994,
+  "developer": "Software Creations",
+  "releases": [
+    {
+      "id": "RVR-0004506",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Ken Griffey Jr. Presents Major League Baseball (USA)",
+          "hash": "0a4344f76d59e3fa5176224dfc5dcabd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ken Griffey Jr. Presents Major League Baseball (USA) (Rev 1)",
+          "hash": "2116a2b7ca5e7a8ae2e0c9a7bd77b518",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0005882",
+  "title": "Game Saver",
+  "releases": [
+    {
+      "id": "RVR-0005928",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Game Saver (Europe) (v1.6) (Unl)",
+          "hash": "f672008235e46d786c4683d3fa136210",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Game Saver (Europe) (v1.7) (Unl)",
+          "hash": "78ca9ae5fcbbb83019b05e29d447c6f5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

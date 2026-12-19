@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028375",
+  "title": "Biohazard 2",
+  "releases": [
+    {
+      "id": "RVR-0029039",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Biohazard 2 (Japan) (Disc 1) (Leon-hen)",
+          "serial": "SLPS-01222",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Biohazard 2 (Japan) (Disc 2) (Claire-hen)",
+          "serial": "SLPS-01223",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Biohazard 2 (Japan) (Trial Edition)",
+          "serial": "SLPS-00999",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

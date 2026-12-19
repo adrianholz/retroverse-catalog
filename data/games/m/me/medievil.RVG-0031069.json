@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0031069",
+  "title": "MediEvil",
+  "releases": [
+    {
+      "id": "RVR-0031733",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "MediEvil (Europe)",
+          "serial": "SCES-00311",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MediEvil (France)",
+          "serial": "SCES-01492",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MediEvil (Germany)",
+          "serial": "SCES-01493",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MediEvil (Italy)",
+          "serial": "SCES-01494",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MediEvil (Spain)",
+          "serial": "SCES-01495",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MediEvil (USA)",
+          "serial": "SCUS-94227",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0022367",
+  "title": "Astro Warrior & Pit Pot",
+  "year": 1986,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022623",
+      "system": "mastersystem",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Astro Warrior & Pit Pot (Brazil) (En) (Master System Evolution)",
+          "hash": "c547a896147b5cb3450527f602359144",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Astro Warrior & Pit Pot (Europe)",
+          "hash": "8712366da97ab80f4cd2aa36203a5885",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Astro Warrior & Pit Pot (Europe) (Sample)",
+          "hash": "53e2ddbb65d2ed44afcb5c05ea3f2bfc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

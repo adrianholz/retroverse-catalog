@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0010562",
+  "title": "Contra Advance - The Alien Wars EX",
+  "year": 2002,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0010791",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Contra Advance - The Alien Wars EX (Europe)",
+          "hash": "7b279ff2f8f00274542386674384b1fc",
+          "serial": "AAWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Contra Advance - The Alien Wars EX (Europe) (Virtual Console)",
+          "hash": "3700b0ed17c59b333b19d2fbc7d37ef9",
+          "serial": "AAWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Contra Advance - The Alien Wars EX (USA)",
+          "hash": "78672ead9f35f00e467f8c7d308acdfc",
+          "serial": "AAWE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Contra Advance - The Alien Wars EX (USA) (Virtual Console)",
+          "hash": "afa41ce5b29fae6464ca878691edb46b",
+          "serial": "AAWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016907",
+  "title": "Style Savvy",
+  "releases": [
+    {
+      "id": "RVR-0017157",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Style Savvy (USA)",
+          "serial": "AZLE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Style Savvy (USA) (Video)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Style Savvy (USA) (Wii U Virtual Console)",
+          "serial": "WUP-N-DA6E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

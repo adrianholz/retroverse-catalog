@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011522",
+  "title": "Open Season",
+  "year": 2006,
+  "developer": "Ubisoft Montreal",
+  "releases": [
+    {
+      "id": "RVR-0011761",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Open Season (Europe) (En,Fr,De,Es,It,Sv,No,Da,Fi)",
+          "hash": "5048d3110f72b4ba40f0b98936413a0b",
+          "serial": "BOAX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Open Season (Europe) (En,Fr,Es,Nl)",
+          "hash": "0ffa05e57cfeeca8807b62578fd80fb1",
+          "serial": "BOAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Open Season (USA) (En,Fr,Es)",
+          "hash": "64b19adca4ba8ebfca983c39c7f21c8c",
+          "serial": "BOAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

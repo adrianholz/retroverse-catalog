@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001903",
+  "title": "Baby Boomer",
+  "releases": [
+    {
+      "id": "RVR-0001903",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Baby Boomer (Korea) (En) (Unl)",
+          "hash": "15e05b3318f7681e73fbb7969c53f81d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baby Boomer (USA) (Unl)",
+          "hash": "06d42e38b367823f7a44b18ec449e172",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

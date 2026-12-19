@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0005943",
+  "title": "Super Mario Bros.",
+  "releases": [
+    {
+      "id": "RVR-0005989",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Super Mario Bros. (World) (REV-A) (NES Conversion) (Aftermarket) (Unl)",
+          "hash": "9ec934238ff2e8d2572452beb1966e46",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. (World) (REV-C) (NES Conversion) (Aftermarket) (Unl)",
+          "hash": "db3e6611a6aecb681c32f0789c7a350c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

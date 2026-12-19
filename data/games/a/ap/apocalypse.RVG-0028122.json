@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0028122",
+  "title": "Apocalypse",
+  "releases": [
+    {
+      "id": "RVR-0028786",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Apocalypse (Europe)",
+          "serial": "SLES-00460",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Apocalypse (France)",
+          "serial": "SLES-00834",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Apocalypse (Germany)",
+          "serial": "SLES-00835",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Apocalypse (Italy)",
+          "serial": "SLES-01463",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Apocalypse (Japan)",
+          "serial": "SLPM-86879",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Apocalypse (USA)",
+          "serial": "SLUS-00373",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

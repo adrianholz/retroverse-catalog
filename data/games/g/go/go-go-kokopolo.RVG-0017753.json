@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017753",
+  "title": "Go! Go! Kokopolo",
+  "releases": [
+    {
+      "id": "RVR-0018004",
+      "system": "dsi",
+      "versions": [
+        {
+          "name": "Go! Go! Kokopolo (Europe) (Rev 1)",
+          "serial": "K3GP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Go! Go! Kokopolo (USA)",
+          "serial": "K3GE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

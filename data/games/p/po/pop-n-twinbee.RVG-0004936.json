@@ -1,0 +1,41 @@
+{
+  "id": "RVG-0004936",
+  "title": "Pop'n TwinBee",
+  "year": 1993,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0004969",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Pop'n TwinBee (Europe)",
+          "hash": "ed9c32231cd480448f355c4ed54b1bae",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pop'n TwinBee (Japan)",
+          "hash": "38888b0cb0609e19b09abc2a1adfbfef",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pop'n TwinBee (USA, Europe) (Switch Online)",
+          "hash": "10af6ccea28eeb16c0d8abd7c2a265db",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007833",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Pop'n TwinBee (Europe)",
+          "hash": "05d5cf3404868efc22ac06e22ab5ba89",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

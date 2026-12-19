@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000467",
+  "title": "Famicom Meijin Sen",
+  "year": 1988,
+  "developer": "ADK",
+  "releases": [
+    {
+      "id": "RVR-0000467",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Famicom Meijin Sen (Japan)",
+          "hash": "7fe882bca84ac9353a910990fa38a2e7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Famicom Meijin Sen (Japan) (Rev 1)",
+          "hash": "cdde1b2ad45c15ebce38192de5de1413",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

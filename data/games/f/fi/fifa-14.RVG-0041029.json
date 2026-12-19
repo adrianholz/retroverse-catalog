@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041029",
+  "title": "FIFA 14",
+  "releases": [
+    {
+      "id": "RVR-0041693",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "FIFA 14 (Brazil) (En,Pt)",
+          "serial": "BLUS-31190",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 14 (Europe, Asia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Pl,Ru,Cs,Hu)",
+          "serial": "BLAS-50637, BLES-01876",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 14 (Latin America)",
+          "serial": "BLUS-31323",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 14 (USA) (En,Fr,Es)",
+          "serial": "BLUS-31189",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

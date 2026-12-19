@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011919",
+  "title": "Starsky & Hutch",
+  "year": 2003,
+  "developer": "Spellbound",
+  "releases": [
+    {
+      "id": "RVR-0012167",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Starsky & Hutch (Europe) (En,Fr,De,Es,It)",
+          "hash": "47cdd40b09021b6a7283e37b94185979",
+          "serial": "AYHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Starsky & Hutch (USA)",
+          "hash": "7642f18e0d52aaa52245d20692827de9",
+          "serial": "AYHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

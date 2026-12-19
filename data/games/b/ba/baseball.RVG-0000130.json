@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0000130",
+  "title": "Baseball",
+  "year": 1983,
+  "releases": [
+    {
+      "id": "RVR-0000130",
+      "system": "nes",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Baseball (Japan) (En)",
+          "hash": "e7ad2eec634820b0ce3fd11bc76e64c4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baseball (Japan) (En) (Animal Crossing)",
+          "hash": "dbdb425c059be472dfce6826400926b0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baseball (USA) (e-Reader)",
+          "hash": "4ec67ea5901b457b3f5b1d3bacc0441d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baseball (USA, Europe)",
+          "hash": "576ab245b4f04c670ac312ab0d441697",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baseball (USA, Europe) (Animal Crossing)",
+          "hash": "108fea367dc5ba9a691b3500fc1464b4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

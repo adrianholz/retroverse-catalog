@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017268",
+  "title": "TouchMaster 3",
+  "releases": [
+    {
+      "id": "RVR-0017519",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "TouchMaster 3 (Europe) (En,Fr,De,Es,It)",
+          "serial": "C6MP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TouchMaster 3 (USA) (En,Fr)",
+          "serial": "C6ME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

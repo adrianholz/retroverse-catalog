@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027675",
+  "title": "Silent Scope",
+  "releases": [
+    {
+      "id": "RVR-0028339",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Silent Scope (Europe) (En,Fr,De,Es,It)",
+          "serial": "952-0108-50, T-9505D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Scope (Japan)",
+          "serial": "T-9513M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Scope (USA)",
+          "serial": "T-9507N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

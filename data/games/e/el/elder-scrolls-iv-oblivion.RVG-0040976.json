@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040976",
+  "title": "The Elder Scrolls IV - Oblivion",
+  "releases": [
+    {
+      "id": "RVR-0041640",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Elder Scrolls IV, The - Oblivion (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00048",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Elder Scrolls IV, The - Oblivion (Japan)",
+          "serial": "BLJM-60032, BLJS-50005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Elder Scrolls IV, The - Oblivion (USA)",
+          "serial": "BLUS-30007, BLUS-30007GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

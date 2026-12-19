@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040312",
+  "title": "XIII",
+  "releases": [
+    {
+      "id": "RVR-0040976",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "XIII (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-51244",
+          "source": "libretro-database"
+        },
+        {
+          "name": "XIII (Japan) (Taikenban)",
+          "serial": "PAPX-90235, SLPM-60244",
+          "source": "libretro-database"
+        },
+        {
+          "name": "XIII (USA)",
+          "serial": "SLUS-20677",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018893",
+  "title": "Stella Glow",
+  "releases": [
+    {
+      "id": "RVR-0019144",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Stella Glow (Europe)",
+          "serial": "CTR-P-BS3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stella Glow (Japan)",
+          "serial": "CTR-P-BS3J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stella Glow (USA)",
+          "serial": "CTR-P-BS3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

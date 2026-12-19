@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0014001",
+  "title": "Gardening Mama",
+  "releases": [
+    {
+      "id": "RVR-0014251",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Gardening Mama (Europe) (En,Fr,De,Es,It)",
+          "serial": "CG3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gardening Mama (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "CG3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gardening Mama (Japan)",
+          "serial": "CG3J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gardening Mama (USA)",
+          "serial": "CG3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

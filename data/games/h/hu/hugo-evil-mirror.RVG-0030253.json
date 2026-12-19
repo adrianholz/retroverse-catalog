@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0030253",
+  "title": "Hugo - The Evil Mirror",
+  "releases": [
+    {
+      "id": "RVR-0030917",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Hugo - The Evil Mirror (Europe) (En,Da,Pl)",
+          "serial": "SLES-03836",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hugo - The Evil Mirror (Europe) (Es,It,Pt)",
+          "serial": "SLES-03839",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hugo - The Evil Mirror (Europe) (Fr,De,Nl)",
+          "serial": "SLES-03838",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hugo - The Evil Mirror (Scandinavia) (Sv,No,Fi)",
+          "serial": "SLES-03837",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hugo - The Evil Mirror (USA) (En,Es)",
+          "serial": "SLUS-01559",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

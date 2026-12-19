@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001286",
+  "title": "Rod Land",
+  "releases": [
+    {
+      "id": "RVR-0001286",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Rod Land (World) (Retro-Bit) (256KiB)",
+          "hash": "fd399aaace5060d3bea6fa1abfa07c92",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rod Land (World) (Retro-Bit) (512KiB)",
+          "hash": "67a4f41d19dfa5ae5e6c9db19ccaa744",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

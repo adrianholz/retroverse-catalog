@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0043318",
+  "title": "Hannah Montana - Rock Out the Show",
+  "year": 2009,
+  "releases": [
+    {
+      "id": "RVR-0043982",
+      "system": "psp",
+      "year": 2009,
+      "versions": [
+        {
+          "name": "Hannah Montana - Rock Out the Show (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-01303",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hannah Montana - Rock Out the Show (Europe) (En,Sv,No,Da,Ru)",
+          "serial": "ULES-01304",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hannah Montana - Rock Out the Show (USA) (En,Fr)",
+          "serial": "ULUS-10431",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

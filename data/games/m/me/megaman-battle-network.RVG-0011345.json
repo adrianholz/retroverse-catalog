@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011345",
+  "title": "Megaman - Battle Network",
+  "year": 2001,
+  "developer": "Capcom Production Studio 2",
+  "releases": [
+    {
+      "id": "RVR-0011584",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Megaman - Battle Network (Europe)",
+          "hash": "62e32a9ccf6c31850041555cb8151440",
+          "serial": "AREP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Megaman - Battle Network (Europe) (Virtual Console)",
+          "hash": "fd80c3ad287ca570ce26c425237d1902",
+          "serial": "AREP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

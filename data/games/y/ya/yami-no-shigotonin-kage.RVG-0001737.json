@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001737",
+  "title": "Yami no Shigotonin Kage",
+  "year": 1990,
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0001737",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Yami no Shigotonin Kage (Japan)",
+          "hash": "7d102af8d8fa4edcdfffda09dd0d03df",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yami no Shigotonin Kage (Japan) (Sample)",
+          "hash": "dc3447b36ffd14aa110f4aed10afadfd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

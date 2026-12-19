@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011773",
+  "title": "Scooby-Doo and the Cyber Chase",
+  "year": 2001,
+  "developer": "Software Creations",
+  "releases": [
+    {
+      "id": "RVR-0012019",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Scooby-Doo and the Cyber Chase (Europe) (En,Fr,De)",
+          "hash": "09e8523914aff2d72b1b4b840827829c",
+          "serial": "ASDX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scooby-Doo and the Cyber Chase (USA, Europe)",
+          "hash": "1e3fd614dc43edbbf9df51262057f2cc",
+          "serial": "ASDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

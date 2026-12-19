@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0001431",
+  "title": "Splatterhouse - Wanpaku Graffiti",
+  "year": 1989,
+  "releases": [
+    {
+      "id": "RVR-0001431",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Splatterhouse - Wanpaku Graffiti (Japan)",
+          "hash": "d48f63a48cf051a1f3261a29549ba173",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Splatterhouse - Wanpaku Graffiti (World) (Namcot Collection, Namco Museum Archives Vol 1)",
+          "hash": "7ab249168f3f943424837060991fa4d9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

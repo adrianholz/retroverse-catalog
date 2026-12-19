@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032201",
+  "title": "Q-bert",
+  "releases": [
+    {
+      "id": "RVR-0032865",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Q-bert (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-02214",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Q-bert (USA)",
+          "serial": "SLUS-00904",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

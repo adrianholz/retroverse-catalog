@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0029006",
+  "title": "Densha de Go! 2",
+  "releases": [
+    {
+      "id": "RVR-0029670",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Densha de Go! 2 (Japan)",
+          "serial": "SLPM-86142",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Densha de Go! 2 (Japan) (Demo 1)",
+          "serial": "SLPM-80346",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Densha de Go! 2 (Japan) (Demo 2)",
+          "serial": "SLPM-80406",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Densha de Go! 2 (Japan) (Rev 1)",
+          "serial": "SLPM-86615",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

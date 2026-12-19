@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024975",
+  "title": "Zabu",
+  "releases": [
+    {
+      "id": "RVR-0025627",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Zabu (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "da306a9e49421f7f9783c1a9151d824a",
+          "serial": "ZABU0001-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zabu (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "edc8752bd7cb11590206c51e9e9e3713",
+          "serial": "ZABU0001-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

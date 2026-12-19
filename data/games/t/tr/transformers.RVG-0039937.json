@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0039937",
+  "title": "Transformers",
+  "releases": [
+    {
+      "id": "RVR-0040601",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Transformers (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52388",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Transformers (Europe) (En,Fr,De,Es,It) (Director's Cut)",
+          "serial": "SLES-53309",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Transformers (Japan) (En,Ja)",
+          "serial": "SLPM-65917",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Transformers (Korea)",
+          "serial": "SLKA-25175",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Transformers (USA)",
+          "serial": "SLUS-20668",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Transformers (USA) (Trade Demo)",
+          "serial": "SLUS-28040",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

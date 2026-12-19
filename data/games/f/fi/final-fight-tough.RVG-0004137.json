@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004137",
+  "title": "Final Fight Tough",
+  "year": 1995,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0004161",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Final Fight Tough (Japan)",
+          "hash": "3561d8252459e3296de17e81f1c00d35",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight Tough (Japan) (Virtual Console)",
+          "hash": "8698dc3ef0e64b3485b904465d333d33",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

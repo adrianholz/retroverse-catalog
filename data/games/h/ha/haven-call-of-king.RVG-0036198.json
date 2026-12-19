@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036198",
+  "title": "Haven - Call of the King",
+  "releases": [
+    {
+      "id": "RVR-0036862",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Haven - Call of the King (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51209",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Haven - Call of the King (USA)",
+          "serial": "SLUS-20517",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Haven - Call of the King (USA) (Trade Demo)",
+          "serial": "SLUS-28019",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

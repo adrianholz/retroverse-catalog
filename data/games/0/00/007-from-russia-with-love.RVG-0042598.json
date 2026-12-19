@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0042598",
+  "title": "007 - From Russia with Love",
+  "year": 2006,
+  "releases": [
+    {
+      "id": "RVR-0043262",
+      "system": "psp",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "007 - From Russia with Love (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "ULES-00288",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - From Russia with Love (UK) (En,Fr,De,Es,It)",
+          "serial": "ULES-00290",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - From Russia with Love (USA)",
+          "serial": "ULUS-10080",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

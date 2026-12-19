@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0045236",
+  "title": "Grand Theft Auto III",
+  "releases": [
+    {
+      "id": "RVR-0045900",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Grand Theft Auto III (Australia)",
+          "serial": "TT-014",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto III (Europe) (En,Fr,De,Es,It)",
+          "serial": "TT-014",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto III (Germany)",
+          "serial": "TT-014",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto III (Japan)",
+          "serial": "TT-014",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto III (USA)",
+          "serial": "TT-014",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049168",
+  "title": "Crystal Castles",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0049866",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Crystal Castles (Europe)",
+          "hash": "ca7abc774a2fa95014688bc0849eee47",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crystal Castles (USA)",
+          "hash": "1c6eb740d3c485766cade566abab8208",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

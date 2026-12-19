@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001200",
+  "title": "Power Blade",
+  "year": 1991,
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0001200",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Power Blade (Europe)",
+          "hash": "1a305be0ef7295d57a13ee9d910d14e4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Blade (USA)",
+          "hash": "94411c05d00adc7f89b440fe5af4e87f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

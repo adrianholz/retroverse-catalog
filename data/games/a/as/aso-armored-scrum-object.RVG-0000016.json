@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0000016",
+  "title": "ASO - Armored Scrum Object",
+  "year": 1986,
+  "releases": [
+    {
+      "id": "RVR-0000016",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "ASO - Armored Scrum Object (Japan) (En)",
+          "hash": "b8029400410a45d0029db57760a9625f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ASO - Armored Scrum Object (Japan) (En) (Sample)",
+          "hash": "229bbd859e15ad2c0e993d9fde1f58af",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

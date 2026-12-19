@@ -1,0 +1,67 @@
+{
+  "id": "RVG-0001520",
+  "title": "Taito Chase H.Q.",
+  "year": 1989,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0001520",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Taito Chase H.Q. (Japan)",
+          "hash": "4de1b3e40990d7dabd498d6b5bd2f518",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008070",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Taito Chase H.Q. (Japan)",
+          "hash": "0a96c9c737a07148fd065b3c121dcbb2",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0022931",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Taito Chase H.Q. (Europe)",
+          "hash": "08511c5cf0df0941b10ebf28050afe51",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023726",
+      "system": "gamegear",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Taito Chase H.Q. (Japan) (En)",
+          "hash": "3cd1a4c27e330bba7703ee22ac83b856",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0049131",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Taito Chase H.Q. (Japan)",
+          "hash": "12d5098d64869e784cf10029838df21f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

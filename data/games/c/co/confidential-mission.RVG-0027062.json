@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027062",
+  "title": "Confidential Mission",
+  "releases": [
+    {
+      "id": "RVR-0027726",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Confidential Mission (Europe) (En,Ja,Fr,De,Es)",
+          "serial": "952-0152-50, MK-51160-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Confidential Mission (Japan) (En,Ja,Fr,De,Es)",
+          "serial": "HDR-0160",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Confidential Mission (USA) (En,Ja,Fr,De,Es)",
+          "serial": "51160",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0016241",
+  "title": "Professor Layton and the Curious Village",
+  "year": 2008,
+  "developer": "Level-5",
+  "releases": [
+    {
+      "id": "RVR-0016491",
+      "system": "nds",
+      "year": 2008,
+      "versions": [
+        {
+          "name": "Professor Layton and the Curious Village (Europe) (En,Fr,De,Es,It)",
+          "serial": "A5FP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Professor Layton and the Curious Village (USA) (Video) (DS Download Station Vol. 8)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Professor Layton and the Curious Village (USA) (Video) (DS Download Station Vol. 9 + 10)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Professor Layton and the Curious Village (USA, Australia)",
+          "serial": "A5FE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

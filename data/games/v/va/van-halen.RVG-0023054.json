@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0023054",
+  "title": "Van Halen",
+  "releases": [
+    {
+      "id": "RVR-0023330",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Van Halen (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "c8495337c79ebffd30d8bc95ec5095fa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Van Halen (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "1aef21627d3b9c82a7e81a2e47388d72",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

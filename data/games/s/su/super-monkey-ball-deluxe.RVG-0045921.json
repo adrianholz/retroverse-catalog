@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045921",
+  "title": "Super Monkey Ball Deluxe",
+  "releases": [
+    {
+      "id": "RVR-0046585",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Super Monkey Ball Deluxe (Europe) (En,Fr,De,Es,It)",
+          "serial": "SE-056",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Monkey Ball Deluxe (Japan)",
+          "serial": "SE-056",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Monkey Ball Deluxe (USA)",
+          "serial": "SE-056",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

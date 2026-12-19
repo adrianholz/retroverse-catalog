@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019631",
+  "title": "MX SuperFly",
+  "releases": [
+    {
+      "id": "RVR-0019882",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "MX SuperFly (Europe)",
+          "serial": "DL-DOL-GSVP-EUR-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MX SuperFly (USA)",
+          "serial": "DL-DOL-GSVE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

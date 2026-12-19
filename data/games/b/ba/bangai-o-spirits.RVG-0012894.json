@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012894",
+  "title": "Bangai-O Spirits",
+  "releases": [
+    {
+      "id": "RVR-0013144",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Bangai-O Spirits (Europe)",
+          "serial": "AY6P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bangai-O Spirits (Japan)",
+          "serial": "AY6J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bangai-O Spirits (USA)",
+          "serial": "AY6E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

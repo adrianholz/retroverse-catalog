@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042433",
+  "title": "Twisted Metal",
+  "releases": [
+    {
+      "id": "RVR-0043097",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Twisted Metal (Europe) (En,Fr,De,Es,It,Nl,Pt,Pl,Ru)",
+          "serial": "BCES-01010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Twisted Metal (UK)",
+          "serial": "BCES-01400",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Twisted Metal (USA) (En,Fr,Es)",
+          "serial": "BCUS-98106",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

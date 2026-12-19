@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031108",
+  "title": "Menkyo o Torou",
+  "releases": [
+    {
+      "id": "RVR-0031772",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Menkyo o Torou (Japan)",
+          "serial": "SLPS-02685, SLPS-91235",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Menkyo o Torou (Japan) (Demo 1)",
+          "serial": "SLPM-80549",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Menkyo o Torou (Japan) (Demo 2)",
+          "serial": "SLPM-80566",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

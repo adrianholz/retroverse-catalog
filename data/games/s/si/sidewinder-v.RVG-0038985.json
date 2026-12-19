@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038985",
+  "title": "Sidewinder V",
+  "releases": [
+    {
+      "id": "RVR-0039649",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Sidewinder V (Japan) (En,Ja)",
+          "serial": "SLPS-25271",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sidewinder V (Japan) (En,Ja) (Flight Box)",
+          "serial": "SLPS-25255",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sidewinder V (Japan) (Taikenban)",
+          "serial": "SLPM-61054",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

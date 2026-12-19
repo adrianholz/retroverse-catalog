@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041412",
+  "title": "LittleBigPlanet - Game of the Year Edition",
+  "releases": [
+    {
+      "id": "RVR-0042076",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "LittleBigPlanet - Game of the Year Edition (Asia) (En,Zh)",
+          "serial": "BCAS-20078",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LittleBigPlanet - Game of the Year Edition (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko,Pl,Ru)",
+          "serial": "BCES-00611",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LittleBigPlanet - Game of the Year Edition (USA, Canada) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko,Ru)",
+          "serial": "BCUS-98208",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

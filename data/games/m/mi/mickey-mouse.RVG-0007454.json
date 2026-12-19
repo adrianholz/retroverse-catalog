@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007454",
+  "title": "Mickey Mouse",
+  "year": 1991,
+  "developer": "Kemco",
+  "releases": [
+    {
+      "id": "RVR-0007587",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Mickey Mouse (Europe)",
+          "hash": "fecc3f5a95ccaec78f83892933d8159f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mickey Mouse (Japan) (En)",
+          "hash": "c58edffdb628ea2fc904d4b8c93b6cbc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

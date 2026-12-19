@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045708",
+  "title": "Playboy - The Mansion",
+  "releases": [
+    {
+      "id": "RVR-0046372",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Playboy - The Mansion (Asia)",
+          "serial": "AH-002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Playboy - The Mansion (Europe) (En,Fr,De,Es,It)",
+          "serial": "AH-002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Playboy - The Mansion (USA)",
+          "serial": "AH-002",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008649",
+  "title": "Evel Knievel",
+  "year": 1999,
+  "developer": "Tarantula Studios",
+  "releases": [
+    {
+      "id": "RVR-0008852",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Evel Knievel (Europe) (En,Fr,De,Es,It,Nl,Sv) (GB Compatible)",
+          "hash": "5e1b4969a76e069acf2622f7bb05d8d3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Evel Knievel (USA) (GB Compatible)",
+          "hash": "f9c554dfce8383f16e554b61083f0922",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

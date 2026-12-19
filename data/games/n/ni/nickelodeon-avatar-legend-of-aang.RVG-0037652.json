@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037652",
+  "title": "Nickelodeon Avatar - The Legend of Aang",
+  "releases": [
+    {
+      "id": "RVR-0038316",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Nickelodeon Avatar - The Legend of Aang (Europe) (En,Fr,De,Nl) (v1.00)",
+          "serial": "SLES-54188",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Avatar - The Legend of Aang (Europe, Australia) (En,Fr,De,Nl) (v2.01)",
+          "serial": "SLES-54188, SLES-541882",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

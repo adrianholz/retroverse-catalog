@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024223",
+  "title": "Sonic Compilation",
+  "year": 1995,
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0024818",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Sonic Compilation (Europe)",
+          "hash": "1e8c38878d4184977718b8b3c90642b8",
+          "serial": "MK-1190",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Compilation (USA, Europe, Korea) (En) (Rev A)",
+          "hash": "59a5029e58a43c40b715fb8906e6634f",
+          "serial": "MK-1190-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

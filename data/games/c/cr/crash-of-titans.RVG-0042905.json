@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0042905",
+  "title": "Crash of the Titans",
+  "releases": [
+    {
+      "id": "RVR-0043569",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Crash of the Titans (Europe)",
+          "serial": "ULES-00918",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash of the Titans (Europe) (De,Ru)",
+          "serial": "ULES-00917",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash of the Titans (Europe) (Es,It)",
+          "serial": "ULES-00915",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash of the Titans (Europe) (Fr,Nl)",
+          "serial": "ULES-00916",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash of the Titans (USA)",
+          "serial": "ULUS-10304",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

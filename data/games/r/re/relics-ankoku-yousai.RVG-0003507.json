@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0003507",
+  "title": "Relics - Ankoku Yousai",
+  "year": 1987,
+  "developer": "Bothtec",
+  "releases": [
+    {
+      "id": "RVR-0003516",
+      "system": "fds",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Relics - Ankoku Yousai (Japan)",
+          "hash": "24f045e80d1ff30cec6d9cc1f41764b5",
+          "serial": "RLC",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Relics - Ankoku Yousai (Japan) (Project EGG)",
+          "hash": "8026bb1081322b1a76432db417be00cd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

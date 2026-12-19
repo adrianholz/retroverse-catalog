@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045162",
+  "title": "FIFA Street",
+  "releases": [
+    {
+      "id": "RVR-0045826",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "FIFA Street (Europe) (En,Fr,De)",
+          "serial": "EA-114",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Street (Korea) (En,Es)",
+          "serial": "EA-114",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Street (USA)",
+          "serial": "EA-114",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

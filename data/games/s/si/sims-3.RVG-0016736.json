@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016736",
+  "title": "The Sims 3",
+  "releases": [
+    {
+      "id": "RVR-0016986",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Sims 3, The (Europe) (En,Fr,De,Es,It,Nl) (NDSi Enhanced)",
+          "serial": "VS3V",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sims 3, The (USA) (En,Fr,Es) (NDSi Enhanced)",
+          "serial": "VS3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

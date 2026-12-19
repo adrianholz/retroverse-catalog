@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0023895",
+  "title": "Kyuukyoku Tiger",
+  "year": 1989,
+  "developer": "Toaplan",
+  "releases": [
+    {
+      "id": "RVR-0024407",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Kyuukyoku Tiger (Japan) (En)",
+          "hash": "c7a3369029237556a342532ffc786a18",
+          "serial": "T-24033-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kyuukyoku Tiger (Japan) (En) (Toaplan Arcade Garage)",
+          "hash": "e1c2f7e606d71ada3816ac8c06e4bd03",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0048993",
+      "system": "pcengine",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Kyuukyoku Tiger (Japan) (En)",
+          "hash": "467c1ee6a921a3bbb4a94fc078f7353d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

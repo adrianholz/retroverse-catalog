@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042051",
+  "title": "Sacred 3",
+  "releases": [
+    {
+      "id": "RVR-0042715",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Sacred 3 (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01492",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sacred 3 (Japan)",
+          "serial": "BLJS-10283",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sacred 3 (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30876",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

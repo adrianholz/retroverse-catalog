@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025551",
+  "title": "Star Wars - Rebel Assault",
+  "releases": [
+    {
+      "id": "RVR-0026215",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Star Wars - Rebel Assault (Europe)",
+          "serial": "T-60075-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Rebel Assault (Japan)",
+          "serial": "T-60174",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Rebel Assault (USA) (Limited Run Games)",
+          "serial": "T-60075",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

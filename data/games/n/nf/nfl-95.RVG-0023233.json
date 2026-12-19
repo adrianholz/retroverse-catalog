@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0023233",
+  "title": "NFL '95",
+  "developer": "Double Diamond Sports",
+  "releases": [
+    {
+      "id": "RVR-0023579",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "NFL '95 (USA)",
+          "hash": "c2cb9ba471c5ca56acc4224b3efe535d",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024545",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "NFL '95 (USA)",
+          "hash": "035283320f792caa2b55129db21f0265",
+          "serial": "MK-1237-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

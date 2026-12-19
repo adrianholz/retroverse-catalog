@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036315",
+  "title": "Hulk",
+  "releases": [
+    {
+      "id": "RVR-0036979",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Hulk (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51508",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hulk (Japan)",
+          "serial": "SLPS-25272",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hulk (USA)",
+          "serial": "SLUS-20422",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

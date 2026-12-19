@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024308",
+  "title": "Task Force Harrier EX",
+  "year": 1991,
+  "developer": "UPL",
+  "releases": [
+    {
+      "id": "RVR-0024917",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Task Force Harrier EX (Japan) (En)",
+          "hash": "c8d5dda49171c0514b8260122f6f688c",
+          "serial": "T-24053",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Task Force Harrier EX (USA)",
+          "hash": "d5b0add1252ac8fd1ecec8b02cf51718",
+          "serial": "T-24036",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019171",
+  "title": "Bratz - Rock Angelz",
+  "releases": [
+    {
+      "id": "RVR-0019422",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Bratz - Rock Angelz (Europe)",
+          "serial": "DL-DOL-GR6P-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - Rock Angelz (France)",
+          "serial": "DL-DOL-GR6F-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - Rock Angelz (Germany)",
+          "serial": "DL-DOL-GR6D-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - Rock Angelz (USA)",
+          "serial": "DL-DOL-GR6E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

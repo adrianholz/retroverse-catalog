@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034665",
+  "title": "CID the Dummy",
+  "releases": [
+    {
+      "id": "RVR-0035329",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "CID the Dummy (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-550792",
+          "source": "libretro-database"
+        },
+        {
+          "name": "CID the Dummy (USA)",
+          "serial": "SLUS-21754",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

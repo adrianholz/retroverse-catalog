@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0043622",
+  "title": "LocoRoco",
+  "releases": [
+    {
+      "id": "RVR-0044286",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "LocoRoco (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ru)",
+          "serial": "UCES-00304",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LocoRoco (Japan)",
+          "serial": "UCJS-10041, UCJS-18011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LocoRoco (Japan) (Toku Toku Pack)",
+          "serial": "UCJB-98011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LocoRoco (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko,Ru)",
+          "serial": "UCUS-98662",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

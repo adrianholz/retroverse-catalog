@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0000602",
+  "title": "Goal!",
+  "year": 1989,
+  "developer": "Jaleco",
+  "releases": [
+    {
+      "id": "RVR-0000602",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Goal! (Europe)",
+          "hash": "ebdf9bf3a3e1d910fe929e738fc88873",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Goal! (USA)",
+          "hash": "a58ee614f9bc3f59393180bb52689ddc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Goal!! (Japan)",
+          "hash": "7b2af1f5bc48267cbd2a094004ce731d",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0004256",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Goal! (USA)",
+          "hash": "95088baf98fe3e9e50730dcf48db1b60",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

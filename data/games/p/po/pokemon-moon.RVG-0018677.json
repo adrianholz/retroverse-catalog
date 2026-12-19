@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0018677",
+  "title": "Pokemon Moon",
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0018928",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)",
+          "serial": "CTR-P-BNEA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Moon (Taiwan) (En,Ja,Fr,De,Es,It,Zh-Hant,Zh-Hans,Ko)",
+          "serial": "CTR-P-BNEA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Moon (USA) (En,Ja,Fr,De,Es,It,Zh,Ko)",
+          "serial": "CTR-P-BNEA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

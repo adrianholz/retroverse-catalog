@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015673",
+  "title": "Need for Speed - Nitro",
+  "releases": [
+    {
+      "id": "RVR-0015923",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Need for Speed - Nitro (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BNNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Nitro (Japan)",
+          "serial": "BNNJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Nitro (USA) (En,Fr,De,Es,It,Nl)",
+          "serial": "BNNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

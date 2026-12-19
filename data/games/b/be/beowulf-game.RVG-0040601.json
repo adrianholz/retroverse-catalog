@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040601",
+  "title": "Beowulf - The Game",
+  "releases": [
+    {
+      "id": "RVR-0041265",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Beowulf - The Game (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00161",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beowulf - The Game (Korea) (En,Fr,De,Es,It)",
+          "serial": "BCKS-10024",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beowulf - The Game (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30091",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

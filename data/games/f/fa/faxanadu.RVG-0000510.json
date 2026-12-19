@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0000510",
+  "title": "Faxanadu",
+  "year": 1987,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0000510",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Faxanadu (Europe)",
+          "hash": "da0dae68ce4220d669fd032dbf5937a6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Faxanadu (Japan)",
+          "hash": "80df264c2b4c0bfb69003935aad8f587",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Faxanadu (USA)",
+          "hash": "b3bb9296b5e1e0c83e90b6da9e8a41aa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Faxanadu (USA) (Rev 1)",
+          "hash": "28eb470f84bcd54320fa890003d26402",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011355",
+  "title": "Megaman Zero 2",
+  "developer": "Inti Creates",
+  "releases": [
+    {
+      "id": "RVR-0011594",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Megaman Zero 2 (Europe)",
+          "hash": "55dcbe18e02f7d2934c537508de532b6",
+          "serial": "A62P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Megaman Zero 2 (Europe) (Virtual Console)",
+          "hash": "efb231cca7699e588d9e9c3977a04b17",
+          "serial": "A62P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

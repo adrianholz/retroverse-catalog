@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013001",
+  "title": "Bleach - The 3rd Phantom",
+  "releases": [
+    {
+      "id": "RVR-0013251",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Bleach - The 3rd Phantom (Europe) (En,Fr)",
+          "serial": "YBTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bleach - The 3rd Phantom (Japan)",
+          "serial": "YBTJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bleach - The 3rd Phantom (USA)",
+          "serial": "YBTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

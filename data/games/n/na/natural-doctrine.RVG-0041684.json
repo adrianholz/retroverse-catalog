@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041684",
+  "title": "Natural Doctrine",
+  "releases": [
+    {
+      "id": "RVR-0042348",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Natural Doctrine (Europe)",
+          "serial": "BLES-02060",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Natural Doctrine (Japan)",
+          "serial": "BLJS-10268",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Natural Doctrine (USA)",
+          "serial": "BLUS-31453",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

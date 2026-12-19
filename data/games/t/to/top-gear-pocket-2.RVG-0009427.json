@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0009427",
+  "title": "Top Gear Pocket 2",
+  "year": 1999,
+  "developer": "Vision Works",
+  "releases": [
+    {
+      "id": "RVR-0009648",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Top Gear Pocket 2 (Japan) (Rev 1) (Proto) (Rumble Version)",
+          "hash": "77724acf2c481f29e2edb1f538a47892",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Gear Pocket 2 (Japan) (Rumble Version)",
+          "hash": "84ee1ac070c9695b6d422adb5525db85",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Gear Pocket 2 (USA)",
+          "hash": "7d9585c947a7637703fb8ccd6a691ed7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Gear Pocket 2 (USA) (Rev 1) (Proto)",
+          "hash": "97f3fb212fabe26392d110c13e053173",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

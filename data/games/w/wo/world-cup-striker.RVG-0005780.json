@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005780",
+  "title": "World Cup Striker",
+  "year": 1994,
+  "developer": "Rage Software",
+  "releases": [
+    {
+      "id": "RVR-0005824",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "World Cup Striker (Europe) (En,Fr,De)",
+          "hash": "ae748774dcb36a05609310318e313dcc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Cup Striker (Japan)",
+          "hash": "4f18a5f363066feaa1f7d83df726fc1f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

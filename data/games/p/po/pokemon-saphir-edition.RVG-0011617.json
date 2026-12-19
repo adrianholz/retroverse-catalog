@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011617",
+  "title": "Pokemon - Saphir-Edition",
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0011859",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Pokemon - Saphir-Edition (Germany)",
+          "hash": "43906c58afaf0760f62ec698ef10eafc",
+          "serial": "AXPD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - Saphir-Edition (Germany) (Rev 1)",
+          "hash": "9d816b369343d39b94af9a8b0ce7f63b",
+          "serial": "AXPD",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

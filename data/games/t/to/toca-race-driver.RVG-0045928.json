@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0045928",
+  "title": "TOCA Race Driver",
+  "releases": [
+    {
+      "id": "RVR-0046592",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "TOCA Race Driver (Europe) (En,Fr,Es)",
+          "serial": "CM-002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TOCA Race Driver (Europe) (Online Enabled)",
+          "serial": "CM-014",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TOCA Race Driver (Italy)",
+          "serial": "CM-002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TOCA Race Driver (Italy) (Online Enabled)",
+          "serial": "CM-014",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

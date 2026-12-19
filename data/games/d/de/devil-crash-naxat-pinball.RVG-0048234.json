@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048234",
+  "title": "Devil Crash - Naxat Pinball",
+  "year": 1990,
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0048903",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Devil Crash - Naxat Pinball (Japan) (En)",
+          "hash": "f677b6d9475fca8a07b66068ead12c24",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Devil Crash - Naxat Pinball (Japan) (En) (Wii U Virtual Console)",
+          "hash": "f376674ece7932ca729b2c60b7b1d682",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

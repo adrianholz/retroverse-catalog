@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011911",
+  "title": "Stadium Games",
+  "year": 2003,
+  "developer": "Ignition Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0012159",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Stadium Games (Europe)",
+          "hash": "9a8a6131e217cb00b270648ee1697a55",
+          "serial": "A9GP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stadium Games (USA)",
+          "hash": "47e02ac1a4cc0d5f7441426469015dd7",
+          "serial": "A9GE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

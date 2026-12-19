@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0016091",
+  "title": "Pokemon - Pearl Version",
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0016341",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Pokemon - Pearl Version (Europe) (Rev 5)",
+          "serial": "APAE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - Pearl Version (USA) (Rev 5)",
+          "serial": "APAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

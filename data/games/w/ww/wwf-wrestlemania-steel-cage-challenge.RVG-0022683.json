@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022683",
+  "title": "WWF Wrestlemania - Steel Cage Challenge",
+  "developer": "Teeny Weeny Games",
+  "releases": [
+    {
+      "id": "RVR-0022952",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "WWF Wrestlemania - Steel Cage Challenge (Europe, Brazil) (En)",
+          "hash": "5db168808d3b4756c8c5f8b836a7b05a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023750",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "WWF Wrestlemania - Steel Cage Challenge (USA, Europe)",
+          "hash": "93e08b96e19eb89c6ba7e2bf3824c990",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

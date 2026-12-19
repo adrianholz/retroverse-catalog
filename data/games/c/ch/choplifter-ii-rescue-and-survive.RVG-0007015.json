@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007015",
+  "title": "Choplifter II - Rescue & Survive",
+  "year": 1991,
+  "developer": "Beam Software",
+  "releases": [
+    {
+      "id": "RVR-0007088",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Choplifter II - Rescue & Survive (Europe)",
+          "hash": "24c35f0158e14746d45251b4216d8693",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Choplifter II - Rescue & Survive (USA)",
+          "hash": "d5f88d0799c85b6d59f12542da403691",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

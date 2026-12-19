@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0035055",
+  "title": "Dead to Rights II",
+  "releases": [
+    {
+      "id": "RVR-0035719",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Dead to Rights II (Europe) (En,Fr,Es,It)",
+          "serial": "SLES-53424",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead to Rights II (USA)",
+          "serial": "SLUS-20843",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

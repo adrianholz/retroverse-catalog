@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016836",
+  "title": "SpongeBob SquarePants - Creature from the Krusty Krab",
+  "releases": [
+    {
+      "id": "RVR-0017086",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "SpongeBob SquarePants - Creature from the Krusty Krab (Europe) (En,Fr,De,Nl)",
+          "serial": "AQ4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SpongeBob SquarePants - Creature from the Krusty Krab (USA)",
+          "serial": "AQ4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

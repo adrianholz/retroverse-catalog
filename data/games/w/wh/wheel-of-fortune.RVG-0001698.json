@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001698",
+  "title": "Wheel of Fortune",
+  "year": 1988,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0001698",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Wheel of Fortune (USA)",
+          "hash": "4957f64f5998bb9a6fdc2e3d5cff6d71",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wheel of Fortune (USA) (Rev 1)",
+          "hash": "01e50f38d5487b5d0c5d7dc2590ddd93",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010675",
+  "title": "Doom II",
+  "year": 2002,
+  "developer": "Torus Games",
+  "releases": [
+    {
+      "id": "RVR-0010905",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Doom II (Europe)",
+          "hash": "3df76eb314f21144d2d68758c11dea5f",
+          "serial": "A9DP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doom II (USA)",
+          "hash": "efefee9082a83fc6e49f87510746eac0",
+          "serial": "A9DE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

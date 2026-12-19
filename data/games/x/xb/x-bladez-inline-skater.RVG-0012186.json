@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012186",
+  "title": "X-Bladez - Inline Skater",
+  "year": 2002,
+  "developer": "The Code Monkeys",
+  "releases": [
+    {
+      "id": "RVR-0012436",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "X-Bladez - Inline Skater (Europe)",
+          "hash": "eff13bb745908c0d38ee5f4518da52aa",
+          "serial": "AXIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Bladez - Inline Skater (USA)",
+          "hash": "dd9d7f37441572d859092e715af804bd",
+          "serial": "AXIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

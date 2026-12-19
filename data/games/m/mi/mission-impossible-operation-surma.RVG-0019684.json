@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019684",
+  "title": "Mission - Impossible - Operation Surma",
+  "releases": [
+    {
+      "id": "RVR-0019935",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Mission - Impossible - Operation Surma (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GMIP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mission - Impossible - Operation Surma (Japan)",
+          "serial": "DL-DOL-GMIJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mission - Impossible - Operation Surma (USA)",
+          "serial": "DL-DOL-GMIE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

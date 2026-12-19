@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042298",
+  "title": "Street Fighter X Tekken",
+  "releases": [
+    {
+      "id": "RVR-0042962",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Street Fighter X Tekken (Europe) (En,Fr,De,Es,It,Ru)",
+          "serial": "BLES-01252",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter X Tekken (Japan, Asia) (En,Ja,Zh,Ko)",
+          "serial": "BLAS-50455, BLJM-60350, BLKS-20350",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter X Tekken (USA) (En,Fr,Es)",
+          "serial": "BLUS-30722",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029342",
+  "title": "Duke Nukem - Land of the Babes",
+  "releases": [
+    {
+      "id": "RVR-0030006",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Duke Nukem - Land of the Babes (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-03405",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Duke Nukem - Land of the Babes (France)",
+          "serial": "SLES-03440",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Duke Nukem - Land of the Babes (USA)",
+          "serial": "SLUS-01002",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

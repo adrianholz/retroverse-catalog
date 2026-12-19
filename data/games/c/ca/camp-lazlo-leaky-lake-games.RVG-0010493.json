@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0010493",
+  "title": "Camp Lazlo - Leaky Lake Games",
+  "year": 2006,
+  "releases": [
+    {
+      "id": "RVR-0010721",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Camp Lazlo - Leaky Lake Games (Europe)",
+          "hash": "28a966d194d788bf9ef4b5751ceee872",
+          "serial": "BLCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Camp Lazlo - Leaky Lake Games (USA)",
+          "hash": "6385b15433d8cd369cadec45e5d5a783",
+          "serial": "BLCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

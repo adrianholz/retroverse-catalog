@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0046172",
+  "title": "Xbox Live Starter Kit Disc",
+  "releases": [
+    {
+      "id": "RVR-0046836",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Xbox Live Starter Kit Disc (Europe) (Rev 1)",
+          "serial": "XL-007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xbox Live Starter Kit Disc (Europe) (Rev 3)",
+          "serial": "XL-016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xbox Live Starter Kit Disc (USA) (Rev 1)",
+          "serial": "XL-007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xbox Live Starter Kit Disc (USA) (Rev 3)",
+          "serial": "XL-016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xbox Live Starter Kit Disc (USA, Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "XL-007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xbox Live Starter Kit Disc (World) (En,Ja,Fr,De,Es,It) (Rev 2)",
+          "serial": "XL-007",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

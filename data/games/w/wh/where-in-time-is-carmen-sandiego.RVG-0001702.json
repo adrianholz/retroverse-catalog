@@ -1,0 +1,51 @@
+{
+  "id": "RVG-0001702",
+  "title": "Where in Time Is Carmen Sandiego",
+  "year": 1991,
+  "developer": "Brøderbund Software",
+  "releases": [
+    {
+      "id": "RVR-0001702",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Where in Time Is Carmen Sandiego (USA)",
+          "hash": "345239ef1a72c1a509ed1a06aec2fca6",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0005788",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Where in Time Is Carmen Sandiego (USA) (En,Fr,De,Es,It)",
+          "hash": "23c8b0aea8bc0dd0c03b252eaa98f8c6",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025045",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Where in Time Is Carmen Sandiego (Brazil) (Es,Pt)",
+          "hash": "f3a7f38fc5516e1de23e294137475564",
+          "serial": "T-50336-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Where in Time Is Carmen Sandiego (USA, Europe) (En,Fr,De,Es,It)",
+          "hash": "f7f6f16a56a5fad6c7a458b9a7822d77",
+          "serial": "T-50336-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

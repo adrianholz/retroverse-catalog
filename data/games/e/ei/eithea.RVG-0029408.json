@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0029408",
+  "title": "Eithea",
+  "releases": [
+    {
+      "id": "RVR-0030072",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Eithea (Japan) (Disc 1)",
+          "serial": "SLPM-87091, SLPS-03141",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eithea (Japan) (Disc 1) (Deluxe Pack)",
+          "serial": "SLPS-03058",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eithea (Japan) (Disc 2)",
+          "serial": "SLPM-87092, SLPS-03142",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eithea (Japan) (Disc 2) (Deluxe Pack)",
+          "serial": "SLPS-03059",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

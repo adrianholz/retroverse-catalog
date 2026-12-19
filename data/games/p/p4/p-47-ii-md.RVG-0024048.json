@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0024048",
+  "title": "P-47 II MD",
+  "releases": [
+    {
+      "id": "RVR-0024604",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "P-47 II MD (Japan) (En)",
+          "hash": "141493cbe281d42298c8668b9e80f200",
+          "source": "libretro-database"
+        },
+        {
+          "name": "P-47 II MD (USA, Europe)",
+          "hash": "8538243d591452261bf419581dd89ce5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

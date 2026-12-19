@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033994",
+  "title": "X Games Pro Boarder",
+  "releases": [
+    {
+      "id": "RVR-0034658",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "X Games Pro Boarder (Europe) (En,Fr,De,Es,It,Sv,No)",
+          "serial": "SCES-01556",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X Games Pro Boarder (Europe) (En,Fr,De,Es,It,Sv,No) (Rev 1)",
+          "serial": "SCES-01556",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X Games Pro Boarder (Japan)",
+          "serial": "SLPS-01944",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X Games Pro Boarder (USA)",
+          "serial": "SLUS-00704",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

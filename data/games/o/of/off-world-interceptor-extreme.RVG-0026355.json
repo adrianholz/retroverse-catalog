@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026355",
+  "title": "Off-World Interceptor Extreme",
+  "releases": [
+    {
+      "id": "RVR-0027019",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Off-World Interceptor Extreme (Europe)",
+          "serial": "T-15908H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Off-World Interceptor Extreme (Japan)",
+          "serial": "T-15901G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Off-World Interceptor Extreme (USA)",
+          "serial": "T-15908H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019102",
+  "title": "Aggressive Inline",
+  "releases": [
+    {
+      "id": "RVR-0019353",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Aggressive Inline (Europe) (En,Fr,De,Es)",
+          "serial": "DL-DOL-GILP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aggressive Inline (USA)",
+          "serial": "DL-DOL-GILE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

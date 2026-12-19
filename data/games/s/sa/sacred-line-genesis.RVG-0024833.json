@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024833",
+  "title": "Sacred Line Genesis",
+  "releases": [
+    {
+      "id": "RVR-0025483",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Sacred Line Genesis (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "c64289c8bc4569945cf8c9907bbddc5f",
+          "serial": "GM-00000005-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sacred Line Genesis (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "dfe7fa4bbfba4d9005f0e2cb35e252a5",
+          "serial": "GM-00000005-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

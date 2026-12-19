@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045968",
+  "title": "TimeSplitters 2",
+  "releases": [
+    {
+      "id": "RVR-0046632",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "TimeSplitters 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "ES-010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TimeSplitters 2 (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "ES-010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TimeSplitters 2 (USA)",
+          "serial": "ES-010",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

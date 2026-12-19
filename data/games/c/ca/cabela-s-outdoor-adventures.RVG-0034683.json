@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0034683",
+  "title": "Cabela's Outdoor Adventures",
+  "year": 2009,
+  "releases": [
+    {
+      "id": "RVR-0035347",
+      "system": "ps2",
+      "year": 2009,
+      "versions": [
+        {
+          "name": "Cabela's Outdoor Adventures (Australia)",
+          "serial": "SLES-53749/ANZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cabela's Outdoor Adventures (USA)",
+          "serial": "SLUS-21192",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cabela's Outdoor Adventures (USA) (2009)",
+          "serial": "SLUS-21906",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

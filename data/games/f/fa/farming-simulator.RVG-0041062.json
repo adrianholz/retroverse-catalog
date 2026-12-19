@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041062",
+  "title": "Farming Simulator",
+  "releases": [
+    {
+      "id": "RVR-0041726",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Farming Simulator (Europe) (En,Fr,De,Es,It,Nl,Pl)",
+          "serial": "BLES-01796",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Farming Simulator (Japan)",
+          "serial": "BLJM-61068",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Farming Simulator (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-31381",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

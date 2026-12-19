@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019917",
+  "title": "Sonic Adventure 2 - Battle",
+  "releases": [
+    {
+      "id": "RVR-0020168",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Sonic Adventure 2 - Battle (Europe) (En,Ja,Fr,De,Es)",
+          "serial": "DL-DOL-GSNP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Adventure 2 - Battle (Japan) (En,Ja,Fr,De,Es)",
+          "serial": "DL-DOL-GSBJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Adventure 2 - Battle (USA) (En,Ja,Fr,De,Es)",
+          "serial": "DL-DOL-GSNE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

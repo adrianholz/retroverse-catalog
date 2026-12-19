@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010637",
+  "title": "Dexter's Laboratory - Chess Challenge",
+  "year": 2002,
+  "developer": "Virtucraft",
+  "releases": [
+    {
+      "id": "RVR-0010866",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Dexter's Laboratory - Chess Challenge (Europe) (En,Fr,De,Es)",
+          "hash": "2a0d1bb21640a97228f334853b0289c3",
+          "serial": "ADXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dexter's Laboratory - Chess Challenge (USA)",
+          "hash": "da1471e76473766f201ead7c9c9e3595",
+          "serial": "ADXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

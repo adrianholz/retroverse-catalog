@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025474",
+  "title": "Mighty Morphin Power Rangers",
+  "releases": [
+    {
+      "id": "RVR-0026138",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Mighty Morphin Power Rangers (Europe)",
+          "serial": "4442-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mighty Morphin Power Rangers (USA)",
+          "serial": "4442",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

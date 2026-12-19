@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028032",
+  "title": "Air Combat",
+  "releases": [
+    {
+      "id": "RVR-0028696",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Air Combat (Europe)",
+          "serial": "SCES-00007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Air Combat (Europe) (EDC)",
+          "serial": "SCES-00007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Air Combat (USA)",
+          "serial": "SLUS-00001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

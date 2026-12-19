@@ -1,0 +1,41 @@
+{
+  "id": "RVG-0022625",
+  "title": "Sonic The Hedgehog",
+  "year": 1991,
+  "developer": "Ancient",
+  "releases": [
+    {
+      "id": "RVR-0022893",
+      "system": "mastersystem",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Sonic The Hedgehog (USA, Europe, Brazil) (En)",
+          "hash": "dc13a61eafe75c13c15b5ece419ac57b",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023687",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Sonic The Hedgehog (Japan, USA) (En)",
+          "hash": "8a95b36139206a5ba13a38bb626aee25",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic The Hedgehog (World) (Rev A)",
+          "hash": "b1de7027824c434ce8de59782705f5c9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic The Hedgehog (World) (Rev A) (Virtual Console)",
+          "hash": "37a20d660517de6a07b4981c253439ef",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

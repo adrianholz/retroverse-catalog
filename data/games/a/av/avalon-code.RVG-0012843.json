@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0012843",
+  "title": "Avalon Code",
+  "developer": "Matrix Software",
+  "releases": [
+    {
+      "id": "RVR-0013093",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Avalon Code (Europe) (En,Fr,De)",
+          "serial": "YOGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Avalon Code (Japan)",
+          "serial": "YOGJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Avalon Code (USA)",
+          "serial": "YOGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

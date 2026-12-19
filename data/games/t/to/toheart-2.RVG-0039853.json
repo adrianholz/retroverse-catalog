@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039853",
+  "title": "ToHeart 2",
+  "releases": [
+    {
+      "id": "RVR-0040517",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "ToHeart 2 (Japan)",
+          "serial": "SLPS-25414",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ToHeart 2 (Japan) (Gentei Deluxe Pack)",
+          "serial": "SLPS-25411",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ToHeart 2 (Japan) (Shokai Genteiban)",
+          "serial": "SLPS-25413",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

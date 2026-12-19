@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014492",
+  "title": "Jam Sessions - Sing & Play Guitar",
+  "releases": [
+    {
+      "id": "RVR-0014742",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Jam Sessions - Sing & Play Guitar (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "AHDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jam Sessions - Sing and Play Guitar (USA) (En,Fr,De,Es,It,Nl)",
+          "serial": "AHDE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jam Sessions - Sing and Play Guitar (USA) (En,Fr,De,Es,It,Nl) (Rev 1)",
+          "serial": "AHDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

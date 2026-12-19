@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016262",
+  "title": "Puchi Puchi Virus",
+  "releases": [
+    {
+      "id": "RVR-0016512",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Puchi Puchi Virus (Japan)",
+          "serial": "APVJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puchi Puchi Virus (USA)",
+          "serial": "APVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

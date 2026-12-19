@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041473",
+  "title": "Mafia II - Director's Cut",
+  "releases": [
+    {
+      "id": "RVR-0042137",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Mafia II - Director's Cut (Australia)",
+          "serial": "BLES-01166/ANZ/P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mafia II - Director's Cut (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01165/E, BLES-01165/P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mafia II - Director's Cut (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30712GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

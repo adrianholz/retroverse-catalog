@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0000045",
+  "title": "The Adventures of Rad Gravity",
+  "year": 1990,
+  "developer": "Interplay",
+  "releases": [
+    {
+      "id": "RVR-0000045",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Adventures of Rad Gravity, The (Europe)",
+          "hash": "feb23452635670f3bd163b35c3103499",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Adventures of Rad Gravity, The (USA)",
+          "hash": "37f89eee52ec642d38ff0ae3e2979c39",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Adventures of Rad Gravity, The (World) (Evercade)",
+          "hash": "0e3bf140b07c3cf5a1f0d5a7a03a4912",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

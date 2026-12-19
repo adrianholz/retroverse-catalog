@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0038991",
+  "title": "Silent Hill 2",
+  "releases": [
+    {
+      "id": "RVR-0039655",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Silent Hill 2 (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "SLES-50382, SLES-503824",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill 2 (Japan) (En,Ja)",
+          "serial": "SLPM-65051",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill 2 (Japan) (En,Ja) (Taikenban)",
+          "serial": "SLPM-61009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill 2 (Korea) (En,Fr,De,Es,It)",
+          "serial": "SLKA-25001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill 2 (USA) (En,Ja) (v1.20)",
+          "serial": "SLUS-20228",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill 2 (USA) (En,Ja,Fr,De,Es,It) (v2.01)",
+          "serial": "SLUS-20228GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

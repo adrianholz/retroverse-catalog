@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034757",
+  "title": "Chessmaster",
+  "releases": [
+    {
+      "id": "RVR-0035421",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Chessmaster (Europe)",
+          "serial": "SLES-51436",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chessmaster (France)",
+          "serial": "SLES-51504",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chessmaster (USA)",
+          "serial": "SLUS-20637",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

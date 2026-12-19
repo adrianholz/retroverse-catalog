@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0024759",
+  "title": "NightVein",
+  "releases": [
+    {
+      "id": "RVR-0025409",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "NightVein (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "021fffd88fe6904c68d98fb12feab794",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NightVein (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "aecb1886ae6b517b7a22944f3e0acc33",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NightVein (World) (Demo 3) (Aftermarket) (Unl)",
+          "hash": "9df961230cdd43a345bad7dbfd6718c7",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

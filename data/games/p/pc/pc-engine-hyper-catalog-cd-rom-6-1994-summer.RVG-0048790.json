@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0048790",
+  "title": "PC Engine Hyper Catalog CD-ROM 6 - 1994 Summer",
+  "releases": [
+    {
+      "id": "RVR-0049483",
+      "system": "pcenginecd",
+      "versions": [
+        {
+          "name": "PC Engine Hyper Catalog CD-ROM 6 - 1994 Summer (Japan) (Disc A)",
+          "serial": "SHCD-4006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PC Engine Hyper Catalog CD-ROM 6 - 1994 Summer (Japan) (Disc B)",
+          "serial": "SHCD-4007",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

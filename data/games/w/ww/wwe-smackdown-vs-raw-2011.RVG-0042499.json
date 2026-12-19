@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042499",
+  "title": "WWE SmackDown vs. Raw 2011",
+  "releases": [
+    {
+      "id": "RVR-0043163",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "WWE SmackDown vs. Raw 2011 (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01045",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown vs. Raw 2011 (Japan)",
+          "serial": "BLJM-60288",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown vs. Raw 2011 (USA) (En,Fr,Es)",
+          "serial": "BLUD-80023, BLUS-30621",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

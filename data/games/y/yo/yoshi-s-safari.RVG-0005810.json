@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005810",
+  "title": "Yoshi's Safari",
+  "year": 1993,
+  "developer": "Nintendo R&D1 / Tose",
+  "releases": [
+    {
+      "id": "RVR-0005856",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Yoshi's Safari (Europe)",
+          "hash": "044d6d9860e635d55bbb6192b5cbb121",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yoshi's Safari (USA)",
+          "hash": "70db2519602d9d6e6dc6fa0069ed54da",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

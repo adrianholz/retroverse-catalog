@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038582",
+  "title": "Routes PE",
+  "releases": [
+    {
+      "id": "RVR-0039246",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Routes PE (Japan)",
+          "serial": "SLPS-25727",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Routes PE (Japan) (Shokai Genteiban)",
+          "serial": "SLPS-25722",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

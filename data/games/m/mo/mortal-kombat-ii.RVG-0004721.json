@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0004721",
+  "title": "Mortal Kombat II",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0004751",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Mortal Kombat II (Europe)",
+          "hash": "cec1c21cdce0579d18b78a5caf517032",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat II (Europe) (Rev 1)",
+          "hash": "efb7c2ff3a042cef9653388a12075e68",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat II (USA)",
+          "hash": "9873c45bf77eb06262e9b8d8c4b841b4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat II (USA) (Rev 1)",
+          "hash": "a0b9bebbc80958e36292abd9b8fb758e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat II (USA) (Rev 1) (Sample)",
+          "hash": "5bcd66c569b62ee27a84dcd24efea2a1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

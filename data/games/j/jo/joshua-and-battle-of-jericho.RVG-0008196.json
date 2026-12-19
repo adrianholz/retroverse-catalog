@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0008196",
+  "title": "Joshua & the Battle of Jericho",
+  "year": 1993,
+  "developer": "Wisdom Tree",
+  "releases": [
+    {
+      "id": "RVR-0008386",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Joshua & the Battle of Jericho (USA) (Unl)",
+          "hash": "2c07caee51a1f0c91c72c7c6f380b0f6",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025321",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Joshua & the Battle of Jericho (USA) (Unl)",
+          "hash": "c3b02c8bfcfc274cc222378547308a8b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

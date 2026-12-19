@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011865",
+  "title": "Sonic Battle",
+  "year": 2003,
+  "developer": "Sonic Team",
+  "releases": [
+    {
+      "id": "RVR-0012113",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Sonic Battle (Europe) (En,Ja,Fr,De,Es,It)",
+          "hash": "7194f25da6be4548f7e0c80f73e3f628",
+          "serial": "BSBP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Battle (Japan) (En,Ja)",
+          "hash": "1c694783acdfd013bdd980a4d8f8f546",
+          "serial": "BSBJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Battle (USA) (En,Ja,Fr,De,Es,It)",
+          "hash": "100579ef01225c620560f88e65ca423a",
+          "serial": "BSBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

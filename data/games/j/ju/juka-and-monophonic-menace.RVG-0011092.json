@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011092",
+  "title": "Juka and the Monophonic Menace",
+  "year": 2006,
+  "developer": "Orbital Media",
+  "releases": [
+    {
+      "id": "RVR-0011329",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Juka and the Monophonic Menace (Europe) (En,Fr,De,Es,It)",
+          "hash": "7d098e6eab2ee1cfebdb12e60ac609be",
+          "serial": "BJKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Juka and the Monophonic Menace (USA) (En,Fr,Es)",
+          "hash": "86f5da57ec34ecf1c2710befa3d2c5de",
+          "serial": "BJKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

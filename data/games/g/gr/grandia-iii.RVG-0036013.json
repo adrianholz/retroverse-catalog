@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0036013",
+  "title": "Grandia III",
+  "releases": [
+    {
+      "id": "RVR-0036677",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Grandia III (Japan) (Disc 1)",
+          "serial": "SLPM-65976",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grandia III (Japan) (Disc 2)",
+          "serial": "SLPM-65977",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grandia III (USA) (Disc 1)",
+          "serial": "SLUS-21334",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grandia III (USA) (Disc 2)",
+          "serial": "SLUS-21345",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

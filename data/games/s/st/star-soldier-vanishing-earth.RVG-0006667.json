@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006667",
+  "title": "Star Soldier - Vanishing Earth",
+  "year": 1998,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0006713",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Star Soldier - Vanishing Earth (Japan) (En)",
+          "hash": "14a21928be46c18ba04161305e89f5de",
+          "serial": "NS6J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Soldier - Vanishing Earth (USA)",
+          "hash": "ee045a2e9f924cd8fd00018b50e46650",
+          "serial": "NS6E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019353",
+  "title": "FIFA Street",
+  "releases": [
+    {
+      "id": "RVR-0019604",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "FIFA Street (Europe) (En,Fr,De)",
+          "serial": "DL-DOL-GF8P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Street (USA) (En,Es)",
+          "serial": "DL-DOL-GF8E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

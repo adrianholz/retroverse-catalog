@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0010541",
+  "title": "Classic NES Series - Bomberman",
+  "year": 2004,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0010770",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Classic NES Series - Bomberman (USA, Europe)",
+          "hash": "e674bef244d677e175f5694a7006bfde",
+          "serial": "FBME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

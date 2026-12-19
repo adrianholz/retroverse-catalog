@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028618",
+  "title": "Checkmate",
+  "releases": [
+    {
+      "id": "RVR-0029282",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Checkmate (Europe)",
+          "serial": "SLES-02917",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Checkmate (Japan)",
+          "serial": "SLPS-01251",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Checkmate (Japan) (Renkaban)",
+          "serial": "SLPS-03136",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

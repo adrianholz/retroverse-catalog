@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019938",
+  "title": "Star Fox - Assault",
+  "releases": [
+    {
+      "id": "RVR-0020189",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Star Fox - Assault (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GF7P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Fox - Assault (Japan)",
+          "serial": "DL-DOL-GF7J-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Fox - Assault (USA)",
+          "serial": "DL-DOL-GF7E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

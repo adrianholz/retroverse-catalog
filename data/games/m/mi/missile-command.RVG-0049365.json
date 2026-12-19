@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049365",
+  "title": "Missile Command",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050068",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Missile Command (Europe)",
+          "hash": "9364ad51c321e0f15c96a8c0aff47ceb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Missile Command (USA)",
+          "hash": "3a2e2d0c6892aa14544083dfb7762782",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

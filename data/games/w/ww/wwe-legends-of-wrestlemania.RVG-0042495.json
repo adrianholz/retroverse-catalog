@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042495",
+  "title": "WWE Legends of WrestleMania",
+  "releases": [
+    {
+      "id": "RVR-0043159",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "WWE Legends of WrestleMania (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00492",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE Legends of WrestleMania (Japan)",
+          "serial": "BLJM-60146",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE Legends of WrestleMania (USA) (En,Fr)",
+          "serial": "BLUS-30269",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

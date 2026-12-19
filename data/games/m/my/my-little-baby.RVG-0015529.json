@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015529",
+  "title": "My Little Baby",
+  "releases": [
+    {
+      "id": "RVR-0015779",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "My Little Baby (Europe) (En,De)",
+          "serial": "YJLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "My Little Baby (Europe) (En,Fr,De,Es)",
+          "serial": "YJLX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "My Little Baby (Europe) (En,Fr,De,Es,It,Sv,No,Da)",
+          "serial": "YJLY",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

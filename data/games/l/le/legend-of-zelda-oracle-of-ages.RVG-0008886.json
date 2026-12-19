@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008886",
+  "title": "The Legend of Zelda - Oracle of Ages",
+  "year": 2001,
+  "developer": "Flagship Studios",
+  "releases": [
+    {
+      "id": "RVR-0009096",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Legend of Zelda, The - Oracle of Ages (Europe) (En,Fr,De,Es,It)",
+          "hash": "825de040ea4dff66661693f8712b1bdb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Oracle of Ages (USA, Australia)",
+          "hash": "c4639cc61c049e5a085526bb6cac03bb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

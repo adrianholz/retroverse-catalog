@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0003397",
+  "title": "Esper Dream",
+  "year": 1987,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0003401",
+      "system": "fds",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Esper Dream (Japan)",
+          "hash": "46f705409de0aac7289c269cc12ee558",
+          "serial": "ESP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Esper Dream (Japan) (Rev 1) (3DS Virtual Console)",
+          "hash": "37aec6af89447c6aa81bc160ccc1e50a",
+          "serial": "ESP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Esper Dream (Japan) (Rev 1) (Disk Writer)",
+          "hash": "6b6cf238668429511a027b1739403975",
+          "serial": "ESP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Esper Dream (Japan) (Rev 1) (Wii and Wii U Virtual Console)",
+          "hash": "bfcbf0f8614f9290c6dae6e1b13f33ab",
+          "serial": "ESP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

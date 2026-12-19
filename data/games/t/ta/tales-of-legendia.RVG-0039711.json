@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039711",
+  "title": "Tales of Legendia",
+  "releases": [
+    {
+      "id": "RVR-0040375",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tales of Legendia (Japan, Asia)",
+          "serial": "SCAJ-20145, SLPS-25533, SLPS-73242",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of Legendia (Korea)",
+          "serial": "SCKA-20050",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of Legendia (USA)",
+          "serial": "SLUS-21201",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

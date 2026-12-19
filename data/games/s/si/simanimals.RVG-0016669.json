@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0016669",
+  "title": "SimAnimals",
+  "releases": [
+    {
+      "id": "RVR-0016919",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "SimAnimals (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)",
+          "serial": "CM3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimAnimals (Japan) (En,Ja)",
+          "serial": "CM3J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimAnimals (Korea) (En,Ko)",
+          "serial": "CM3K",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimAnimals (USA) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)",
+          "serial": "CM3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0011145",
+  "title": "The King of Fighters EX - NeoBlood",
+  "year": 2002,
+  "developer": "Artoon",
+  "releases": [
+    {
+      "id": "RVR-0011382",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "King of Fighters EX, The - NeoBlood (Europe)",
+          "hash": "0632f298b6484b923c5e01d231ae4aa9",
+          "serial": "AKOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Fighters EX, The - NeoBlood (Japan)",
+          "hash": "f18631a6e0af3301981848e521f1de9a",
+          "serial": "AKOJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Fighters EX, The - NeoBlood (USA)",
+          "hash": "1266f7f9d73252d70b25ebfe966c9a2b",
+          "serial": "AKOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Fighters EX, The - NeoBlood (USA) (Rev 1)",
+          "hash": "6946574d398ca3ab0056af834bcb2bb3",
+          "serial": "AKOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

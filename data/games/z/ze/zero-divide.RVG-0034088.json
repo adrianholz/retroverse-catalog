@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034088",
+  "title": "Zero Divide",
+  "releases": [
+    {
+      "id": "RVR-0034752",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Zero Divide (Europe)",
+          "serial": "SLES-00159",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zero Divide (Japan)",
+          "serial": "SLPS-00083",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zero Divide (USA)",
+          "serial": "SLUS-00183",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

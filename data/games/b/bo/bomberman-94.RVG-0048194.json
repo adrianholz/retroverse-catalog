@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048194",
+  "title": "Bomberman '94",
+  "year": 1993,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0048860",
+      "system": "pcengine",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Bomberman '94 (Japan)",
+          "hash": "31a21937e7bda97ee54fd49f2475b6d3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman '94 (World) (Ja) (Wii U Virtual Console)",
+          "hash": "b8e9de07aadef68fdb306e4b1d97b928",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

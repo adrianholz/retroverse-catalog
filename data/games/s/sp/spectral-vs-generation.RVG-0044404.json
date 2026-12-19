@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0044404",
+  "title": "Spectral vs. Generation",
+  "releases": [
+    {
+      "id": "RVR-0045068",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Spectral vs. Generation (Europe)",
+          "serial": "ULES-00757",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spectral vs. Generation (Japan, Asia)",
+          "serial": "UCAS-40102, ULJM-05162",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

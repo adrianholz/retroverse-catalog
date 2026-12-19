@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007441",
+  "title": "Mega Man II",
+  "year": 1992,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0007574",
+      "system": "gb",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Mega Man II (Europe)",
+          "hash": "b9cfee05797beb8ff7e259ee77eaf2fb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man II (USA)",
+          "hash": "7fe07271d04ed9e0bc0663dde55a2ae4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

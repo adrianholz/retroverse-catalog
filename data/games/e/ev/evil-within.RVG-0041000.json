@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041000",
+  "title": "The Evil Within",
+  "releases": [
+    {
+      "id": "RVR-0041664",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Evil Within, The (Asia)",
+          "serial": "BCAS-20333",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Evil Within, The (Europe) (En,Ru)",
+          "serial": "BLES-01916",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Evil Within, The (Europe) (Fr,De,Es,It)",
+          "serial": "BLES-02093",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Evil Within, The (Korea)",
+          "serial": "BCKS-10276",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Evil Within, The (USA) (En,Fr,Es)",
+          "serial": "BLUS-31374",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019863",
+  "title": "Rocky",
+  "releases": [
+    {
+      "id": "RVR-0020114",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Rocky (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GRKP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rocky (USA)",
+          "serial": "DL-DOL-GRKE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

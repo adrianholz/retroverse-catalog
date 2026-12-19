@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019931",
+  "title": "Sphinx and the Cursed Mummy",
+  "releases": [
+    {
+      "id": "RVR-0020182",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Sphinx and the Cursed Mummy (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GXPP-EUR, DL-DOL-GXPP-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sphinx and the Cursed Mummy (USA)",
+          "serial": "DL-DOL-GXPE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

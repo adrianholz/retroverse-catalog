@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038128",
+  "title": "Persona 4",
+  "releases": [
+    {
+      "id": "RVR-0038792",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Persona 4 (Europe)",
+          "serial": "SLES-55474",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Persona 4 (Japan)",
+          "serial": "SLPM-66978, SLPM-74278",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

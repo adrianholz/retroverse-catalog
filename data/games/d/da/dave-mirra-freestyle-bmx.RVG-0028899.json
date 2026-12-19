@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0028899",
+  "title": "Dave Mirra Freestyle BMX",
+  "releases": [
+    {
+      "id": "RVR-0029563",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Dave Mirra Freestyle BMX (Europe)",
+          "serial": "SLES-02740",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dave Mirra Freestyle BMX (Europe) (En,Fr,De)",
+          "serial": "SLES-03249",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dave Mirra Freestyle BMX (Japan)",
+          "serial": "SLPM-86682",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dave Mirra Freestyle BMX (USA)",
+          "serial": "SLUS-01026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dave Mirra Freestyle BMX (USA) (Rev 1)",
+          "serial": "SLUS-01026, SLUS-01026GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

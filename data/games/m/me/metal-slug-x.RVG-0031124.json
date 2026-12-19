@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031124",
+  "title": "Metal Slug X",
+  "releases": [
+    {
+      "id": "RVR-0031788",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Metal Slug X (Europe)",
+          "serial": "SLES-03575",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Slug X (USA)",
+          "serial": "SLUS-01212",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

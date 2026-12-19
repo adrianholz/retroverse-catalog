@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0043635",
+  "title": "Lumines II",
+  "year": 2006,
+  "releases": [
+    {
+      "id": "RVR-0044299",
+      "system": "psp",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Lumines II (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00553",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lumines II (Japan)",
+          "serial": "ULJM-05232",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lumines II (Korea)",
+          "serial": "UCKS-45047",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lumines II (USA)",
+          "serial": "ULUS-10183",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

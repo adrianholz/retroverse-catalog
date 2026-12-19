@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007187",
+  "title": "Go! Go! Tank",
+  "year": 1991,
+  "developer": "Copya System",
+  "releases": [
+    {
+      "id": "RVR-0007289",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Go! Go! Tank (Japan) (En)",
+          "hash": "d7bc88e01b7722082b3a5ae729de170e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Go! Go! Tank (USA)",
+          "hash": "23824d72928a05e9fcf052d42f3c91c6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

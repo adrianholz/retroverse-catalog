@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011030",
+  "title": "Hot Wheels - Velocity X",
+  "year": 2002,
+  "developer": "Saffire",
+  "releases": [
+    {
+      "id": "RVR-0011266",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Hot Wheels - Velocity X (Europe)",
+          "hash": "b19314e2b31266364a7a12d9d4b00b85",
+          "serial": "AH8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hot Wheels - Velocity X (USA)",
+          "hash": "5ea3eec1d71c05f46321ce090ca791ee",
+          "serial": "AH8E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

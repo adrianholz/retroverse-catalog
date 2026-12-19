@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010511",
+  "title": "Castlevania - Byakuya no Concerto",
+  "year": 2002,
+  "developer": "Konami Computer Entertainment Tokyo",
+  "releases": [
+    {
+      "id": "RVR-0010740",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Castlevania - Byakuya no Concerto (Japan)",
+          "hash": "cade47def03ad1cc02a1bd97b5ea4e9f",
+          "serial": "ACHJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania - Byakuya no Concerto (Japan) (Castlevania Advance Collection)",
+          "hash": "5ebc0f4becb9e921af11a46653ff6d81",
+          "serial": "ACHJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

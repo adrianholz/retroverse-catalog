@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013651",
+  "title": "Dragonology",
+  "releases": [
+    {
+      "id": "RVR-0013901",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Dragonology (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CDAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragonology (USA) (En,Fr,De,Es,It)",
+          "serial": "CDAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

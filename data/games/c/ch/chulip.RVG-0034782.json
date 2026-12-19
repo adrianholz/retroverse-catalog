@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034782",
+  "title": "Chulip",
+  "releases": [
+    {
+      "id": "RVR-0035446",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Chulip (Japan)",
+          "serial": "SLPS-20230, SLPS-20283, SLPS-20471",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chulip (USA)",
+          "serial": "SLUS-20742",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

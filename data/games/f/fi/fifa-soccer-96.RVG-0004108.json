@@ -1,0 +1,71 @@
+{
+  "id": "RVG-0004108",
+  "title": "FIFA Soccer 96",
+  "year": 1995,
+  "developer": "Extended Play Productions",
+  "releases": [
+    {
+      "id": "RVR-0004131",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "FIFA Soccer 96 (Europe) (En,Fr,De,Es,It,Sv)",
+          "hash": "ee9652bef0f7930ba02ec06028dd5bd2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Soccer 96 (USA) (En,Fr,De,Es,It,Sv)",
+          "hash": "8b3448cce7440268d34fa7b4c46c5966",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007199",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "FIFA Soccer 96 (USA, Europe) (En,Fr,De,Es) (SGB Enhanced)",
+          "hash": "faacaf378b59452d81c4ef020f87db6d",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023455",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "FIFA Soccer 96 (USA, Europe) (En,Fr,De,Es)",
+          "hash": "4338306d35219da89e1f6cc4550fd8a3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024204",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "FIFA Soccer 96 (USA, Europe) (En,Fr,De,Es,It,Sv)",
+          "hash": "545b07c1c599f49ea93a4b7b2c7c3782",
+          "serial": "T-172086-00",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025645",
+      "system": "sega32x",
+      "versions": [
+        {
+          "name": "FIFA Soccer 96 (Europe) (En,Fr,De,Es,It,Sv)",
+          "hash": "24aaa6ef307d20147ce10e7610e59aa2",
+          "serial": "ROM-Version1.0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037035",
+  "title": "Mad Maestro!",
+  "releases": [
+    {
+      "id": "RVR-0037699",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Mad Maestro! (Europe) (En,Fr,Es,It)",
+          "serial": "SLES-50770",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mad Maestro! (USA)",
+          "serial": "SLUS-20376",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

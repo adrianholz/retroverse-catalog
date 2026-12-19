@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0004987",
+  "title": "R-Type III",
+  "year": 1994,
+  "developer": "Jaleco",
+  "releases": [
+    {
+      "id": "RVR-0005021",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "R-Type III (Europe)",
+          "hash": "cfbc0862e180bd09c7bcb155b8158992",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R-Type III (Europe) (Virtual Console)",
+          "hash": "a27610a42e2418805c86bb6b79a33b20",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R-Type III (USA)",
+          "hash": "cb4a282e8a7bde5e16103c4136f9491e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R-Type III (USA) (Virtual Console)",
+          "hash": "21406b3506f773eb2874528eab8c08c5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

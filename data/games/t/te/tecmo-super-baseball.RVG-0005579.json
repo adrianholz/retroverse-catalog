@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005579",
+  "title": "Tecmo Super Baseball",
+  "year": 1994,
+  "developer": "Tecmo",
+  "releases": [
+    {
+      "id": "RVR-0005618",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Tecmo Super Baseball (Japan) (En)",
+          "hash": "193f1d0f3838f392070db8bf215d131c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tecmo Super Baseball (USA)",
+          "hash": "e4fd6a93b8d2f666a5b24d46afb39df9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

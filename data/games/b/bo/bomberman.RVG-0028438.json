@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028438",
+  "title": "Bomberman",
+  "releases": [
+    {
+      "id": "RVR-0029102",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Bomberman (Europe)",
+          "serial": "SLES-01893",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman (Japan, Asia)",
+          "serial": "SCPS-45368, SLPM-86844, SLPS-01717",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

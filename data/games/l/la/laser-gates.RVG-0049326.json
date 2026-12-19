@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049326",
+  "title": "Laser Gates",
+  "developer": "Imagic",
+  "releases": [
+    {
+      "id": "RVR-0050028",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Laser Gates (Europe)",
+          "hash": "8e4cd60d93fcde8065c1a2b972a26377",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Laser Gates (USA)",
+          "hash": "1fa58679d4a39052bd9db059e8cda4ad",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

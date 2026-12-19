@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032224",
+  "title": "R-Types",
+  "releases": [
+    {
+      "id": "RVR-0032888",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "R-Types (Europe)",
+          "serial": "SLES-01355",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R-Types (Japan)",
+          "serial": "SLPS-01236",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R-Types (USA)",
+          "serial": "SLUS-00753",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

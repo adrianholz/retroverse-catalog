@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0014879",
+  "title": "LEGO The Lord of the Rings",
+  "releases": [
+    {
+      "id": "RVR-0015129",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "LEGO The Lord of the Rings (Europe) (En,Fr,De,Es,It,Nl,Da)",
+          "serial": "TLRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO The Lord of the Rings (France) (En,Fr,De,Es,It,Nl,Da)",
+          "serial": "TLRX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO The Lord of the Rings (Germany) (En,Fr,De,Es,It,Nl,Da)",
+          "serial": "TLRY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO The Lord of the Rings (Spain) (En,Fr,De,Es,It,Nl,Da)",
+          "serial": "TLRZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO The Lord of the Rings (USA) (En,Fr,Es,Pt)",
+          "serial": "TLRE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO The Lord of the Rings (USA) (En,Fr,Es-XL,Pt-BR)",
+          "serial": "TLRW",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

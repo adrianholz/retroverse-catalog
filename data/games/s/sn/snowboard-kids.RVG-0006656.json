@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006656",
+  "title": "Snowboard Kids",
+  "year": 1998,
+  "developer": "Atlus",
+  "releases": [
+    {
+      "id": "RVR-0006702",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Snowboard Kids (Europe, Australia)",
+          "hash": "ab4382e583ae139eedbafce5fa87e4c8",
+          "serial": "NSKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Snowboard Kids (USA)",
+          "hash": "eb31f4f9c1fe26a3a663f74e9790516e",
+          "serial": "NSKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027693",
+  "title": "Sonic Shuffle",
+  "releases": [
+    {
+      "id": "RVR-0028357",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Sonic Shuffle (Europe) (En,Fr,De,Es)",
+          "serial": "MK-51060-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Shuffle (Japan)",
+          "serial": "HDR-0125",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Shuffle (USA)",
+          "serial": "51060",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

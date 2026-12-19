@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041058",
+  "title": "Far Cry 3",
+  "releases": [
+    {
+      "id": "RVR-0041722",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Far Cry 3 (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)",
+          "serial": "BLES-01137",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Far Cry 3 (Europe, Asia) (En,Pl,Ru)",
+          "serial": "BLAS-50543, BLES-01138",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Far Cry 3 (Japan) (En,Ja)",
+          "serial": "BLJM-60532, BLJM-61164",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Far Cry 3 (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-30687, BLUS-30687BBFL, BLUS-30687GSL, BLUS-30687L",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

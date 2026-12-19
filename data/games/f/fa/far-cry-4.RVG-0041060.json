@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041060",
+  "title": "Far Cry 4",
+  "releases": [
+    {
+      "id": "RVR-0041724",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Far Cry 4 (Europe) (En,Ru)",
+          "serial": "BLES-02012",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Far Cry 4 (Europe, Korea) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ko,Pl,Cs)",
+          "serial": "BLES-02011, BLKS-20498",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Far Cry 4 (Japan)",
+          "serial": "BLJM-61179, BLJM-61336",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Far Cry 4 (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31420, BLUS-31420L",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

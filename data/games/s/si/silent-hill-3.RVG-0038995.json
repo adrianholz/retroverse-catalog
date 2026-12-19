@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0038995",
+  "title": "Silent Hill 3",
+  "releases": [
+    {
+      "id": "RVR-0039659",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Silent Hill 3 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51434, SLES-514342",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill 3 (Japan) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "SLPM-65257, SLPM-65622, SLPM-66018",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill 3 (Korea) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "SLKA-25065",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill 3 (USA) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "SLUS-20622",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

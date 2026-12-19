@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0020580",
+  "title": "Disney-Pixar Brave",
+  "releases": [
+    {
+      "id": "RVR-0020831",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Disney-Pixar Brave (Australia) (En,Fr,Es)",
+          "serial": "RVL-S6BX-EUZ-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Brave (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-S6BP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Brave (Scandinavia) (En,Sv,No,Da)",
+          "serial": "RVL-S6BY-SCN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Brave (USA) (En,Fr,Es)",
+          "serial": "RVL-S6BE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

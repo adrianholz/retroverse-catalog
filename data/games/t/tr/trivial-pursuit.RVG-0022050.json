@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0022050",
+  "title": "Trivial Pursuit",
+  "releases": [
+    {
+      "id": "RVR-0022301",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Trivial Pursuit (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "RVL-RYQP-AUS, RVL-RYQP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Trivial Pursuit (Scandinavia) (Sv,No,Da,Fi)",
+          "serial": "RVL-RYQX-SCN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Trivial Pursuit (USA) (En,Fr)",
+          "serial": "RVL-RYQE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

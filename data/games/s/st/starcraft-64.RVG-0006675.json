@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006675",
+  "title": "StarCraft 64",
+  "year": 2000,
+  "developer": "Mass Media",
+  "releases": [
+    {
+      "id": "RVR-0006721",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "StarCraft 64 (Australia)",
+          "hash": "72b60fac5ee257fa387b43c57632d50c",
+          "serial": "NSQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "StarCraft 64 (Germany) (Proto)",
+          "hash": "356a5d3d59e0adef6efae6096fc20f77",
+          "serial": "NSQD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "StarCraft 64 (USA)",
+          "hash": "559f71b861f639b6376d891e3023414b",
+          "serial": "NSQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

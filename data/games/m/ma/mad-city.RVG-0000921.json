@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000921",
+  "title": "Mad City",
+  "year": 1988,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0000921",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Mad City (Japan)",
+          "hash": "aa09257773299945cb969001155dad47",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mad City (Japan) (Virtual Console)",
+          "hash": "357818d62ff9e2f72b80968b15f41ae0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031074",
+  "title": "Mega Man 8",
+  "releases": [
+    {
+      "id": "RVR-0031738",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Mega Man 8 (Europe)",
+          "serial": "SLES-01064",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man 8 (USA)",
+          "serial": "SLUS-00453, SLUS-00453GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

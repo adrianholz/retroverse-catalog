@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044859",
+  "title": "Baldur's Gate - Dark Alliance II",
+  "releases": [
+    {
+      "id": "RVR-0045523",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Baldur's Gate - Dark Alliance II (Europe) (En,Es,It)",
+          "serial": "IP-010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baldur's Gate - Dark Alliance II (Europe) (En,Fr,De)",
+          "serial": "IP-010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baldur's Gate - Dark Alliance II (USA)",
+          "serial": "IP-010",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

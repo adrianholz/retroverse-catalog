@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0000030",
+  "title": "Adventure Island",
+  "year": 1988,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0000030",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Adventure Island (USA)",
+          "hash": "248ba1acbfed28be4e6839a858a5c60a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0006904",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Adventure Island (USA, Europe)",
+          "hash": "d67e58bf5f39d5fb073fed85c3d9bede",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037377",
+  "title": "Mortal Kombat - Shaolin Monks",
+  "releases": [
+    {
+      "id": "RVR-0038041",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Mortal Kombat - Shaolin Monks (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53524, SLES-535242",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat - Shaolin Monks (Germany) (En,De)",
+          "serial": "SLES-53525",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat - Shaolin Monks (USA)",
+          "serial": "SLUS-21087, SLUS-21087GH, SLUS-21087P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

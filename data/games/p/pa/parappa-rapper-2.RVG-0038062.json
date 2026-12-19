@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0038062",
+  "title": "PaRappa the Rapper 2",
+  "releases": [
+    {
+      "id": "RVR-0038726",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "PaRappa the Rapper 2 (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SCES-50408",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PaRappa the Rapper 2 (Japan) (En,Ja)",
+          "serial": "SCPS-15017, SCPS-19201",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PaRappa the Rapper 2 (Japan) (Tentou-you Taikenban)",
+          "serial": "PCPX-96320",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PaRappa the Rapper 2 (USA) (En,Ja)",
+          "serial": "SCUS-97167",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

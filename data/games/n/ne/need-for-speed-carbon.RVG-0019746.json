@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019746",
+  "title": "Need for Speed - Carbon",
+  "releases": [
+    {
+      "id": "RVR-0019997",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Need for Speed - Carbon (Europe)",
+          "serial": "DL-DOL-GW5P-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Carbon (France)",
+          "serial": "DL-DOL-GW5F-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Carbon (Germany)",
+          "serial": "DL-DOL-GW5D-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Carbon (USA)",
+          "serial": "DL-DOL-GW5E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

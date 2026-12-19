@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008887",
+  "title": "The Legend of Zelda - Oracle of Seasons",
+  "year": 2001,
+  "developer": "Flagship Studios",
+  "releases": [
+    {
+      "id": "RVR-0009097",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Legend of Zelda, The - Oracle of Seasons (Europe) (En,Fr,De,Es,It)",
+          "hash": "4ca44cbdd4e05c9b3c22da96d3de6338",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Oracle of Seasons (USA, Australia)",
+          "hash": "f2dc6c4e093e4f8c6cbea80e8dbd62cb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

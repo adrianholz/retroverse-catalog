@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035927",
+  "title": "Gitaroo Man",
+  "releases": [
+    {
+      "id": "RVR-0036591",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Gitaroo Man (Europe) (En,Fr,De)",
+          "serial": "SLES-50653",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gitaroo Man (Japan)",
+          "serial": "SLPM-65012, SLPM-65160",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gitaroo Man (Korea)",
+          "serial": "SLKA-25216, SLPM-67508",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gitaroo Man (USA)",
+          "serial": "SLUS-20294",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

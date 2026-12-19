@@ -1,0 +1,81 @@
+{
+  "id": "RVG-0005255",
+  "title": "Street Racer",
+  "year": 1994,
+  "developer": "Vivid Image",
+  "releases": [
+    {
+      "id": "RVR-0005294",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Street Racer (Europe)",
+          "hash": "395d3f386a12ce28d08ac5c96d13d150",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Racer (Europe) (Rev 1)",
+          "hash": "49faf656058152cec1c04e11810fc7e5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Racer (Japan) (En)",
+          "hash": "99d4998cb5d6a35796a6799b636dcd8e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Racer (USA)",
+          "hash": "75f7951686376738196110052dd86835",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Racer (World) (Evercade)",
+          "hash": "091f8cd02c6ed341a1869a26dc378aae",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Racer (World) (GOG)",
+          "hash": "0de39a09bbdc68955cfba0d4849f2d64",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008024",
+      "system": "gb",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Street Racer (Japan) (En)",
+          "hash": "4ea0a34a76da9ed232d514987ba89d90",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Racer (USA, Europe)",
+          "hash": "0bf2f0fe9537a2a6b6f8f2e037cb66b7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024866",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Street Racer (Europe)",
+          "hash": "c2967c23e72387743911bb28beb6f144",
+          "serial": "T-177016-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Racer (Europe) (Sample)",
+          "hash": "d240289db4df2ac27dfbc204652218c9",
+          "serial": "T-177016-50",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

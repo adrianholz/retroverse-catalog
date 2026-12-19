@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0000957",
+  "title": "Mario Open Golf",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0000957",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Mario Open Golf (Japan)",
+          "hash": "707d3f12540361a837142ba126a3e408",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Open Golf (Japan) (Rev 1)",
+          "hash": "b835ccc8e3e56d2c655409fb51c18a10",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Open Golf (Japan) (Rev 1) (Virtual Console)",
+          "hash": "a22e3b2dcc5355e0af20587467e70a3a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

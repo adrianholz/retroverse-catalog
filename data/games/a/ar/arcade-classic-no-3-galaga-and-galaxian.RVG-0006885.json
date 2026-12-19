@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0006885",
+  "title": "Arcade Classic No. 3 - Galaga & Galaxian",
+  "year": 1995,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0006940",
+      "system": "gb",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Arcade Classic No. 3 - Galaga & Galaxian (Europe) (SGB Enhanced)",
+          "hash": "08f46bb59e52562f08c76f4e6c0040c5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Arcade Classic No. 3 - Galaga & Galaxian (USA) (SGB Enhanced)",
+          "hash": "19fd29efaf7ea9e314bd613954a92169",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

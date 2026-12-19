@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019255",
+  "title": "Disney's Chicken Little",
+  "releases": [
+    {
+      "id": "RVR-0019506",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Disney's Chicken Little (Europe)",
+          "serial": "DL-DOL-GHCP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's Chicken Little (Japan)",
+          "serial": "DL-DOL-GHCJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's Chicken Little (USA)",
+          "serial": "DL-DOL-GHCE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

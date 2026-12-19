@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0011672",
+  "title": "Punch King - Arcade Boxing",
+  "year": 2002,
+  "developer": "Full Fat",
+  "releases": [
+    {
+      "id": "RVR-0011914",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Punch King - Arcade Boxing (Europe) (En,Fr,Es)",
+          "hash": "06f7ff2db5abcbd59e4f4816b1890dd9",
+          "serial": "APGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Punch King - Arcade Boxing (USA)",
+          "hash": "74d3fd11921e0cd02955a6b59fe75e0f",
+          "serial": "APGE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Punch King - Arcade Boxing (World) (Evercade)",
+          "hash": "308d1f33a1d96df55de6e16523dc9c8c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

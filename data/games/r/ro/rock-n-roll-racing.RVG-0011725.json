@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011725",
+  "title": "Rock 'N Roll Racing",
+  "year": 2003,
+  "developer": "Mass Media",
+  "releases": [
+    {
+      "id": "RVR-0011968",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Rock 'N Roll Racing (Europe)",
+          "hash": "4c56e0d7fd251ab8ebe562c25e0ddfdf",
+          "serial": "A4RP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rock 'N Roll Racing (USA)",
+          "hash": "25a0842e3db8b40eeb39de83285cc13a",
+          "serial": "A4RE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

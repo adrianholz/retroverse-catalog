@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0046453",
+  "title": "Chromehounds",
+  "releases": [
+    {
+      "id": "RVR-0047117",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Chromehounds (Japan)",
+          "serial": "SE-2004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chromehounds (USA, Europe) (En,Ja,Fr,De)",
+          "serial": "SE-2004",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

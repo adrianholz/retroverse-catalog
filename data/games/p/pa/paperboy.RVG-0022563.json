@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0022563",
+  "title": "Paperboy",
+  "year": 1990,
+  "developer": "Tiertex",
+  "releases": [
+    {
+      "id": "RVR-0022829",
+      "system": "mastersystem",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Paperboy (Europe)",
+          "hash": "a0a053017d9cae9dd8ce8676355b16b9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Paperboy (USA, Brazil) (En)",
+          "hash": "9b694d765038ffb87b36174412452588",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023605",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Paperboy (USA, Europe)",
+          "hash": "60e9482350815e3be5adc2a59234f05a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

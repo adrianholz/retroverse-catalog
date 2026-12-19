@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047464",
+  "title": "The Outfit",
+  "releases": [
+    {
+      "id": "RVR-0048128",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Outfit, The (Germany) (En,Fr,De,Es,It)",
+          "serial": "TQ-2002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Outfit, The (Japan)",
+          "serial": "TQ-2002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Outfit, The (USA, Europe) (En,Fr,De,Es,It)",
+          "serial": "TQ-2002",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

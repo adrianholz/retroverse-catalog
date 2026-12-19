@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0001109",
+  "title": "Ninja JaJaMaru-kun",
+  "year": 1985,
+  "developer": "Jaleco",
+  "releases": [
+    {
+      "id": "RVR-0001109",
+      "system": "nes",
+      "year": 1985,
+      "versions": [
+        {
+          "name": "Ninja JaJaMaru-kun (USA, Europe) (Ninja JaJaMaru Retro Collection) (Switch)",
+          "hash": "00ca360f034ef9bfb2c0ff92562126c8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Jajamaru-kun (Japan)",
+          "hash": "421a0c4b0b148b0a7f214f6f1b9cccda",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Jajamaru-kun (Japan) (Retro-Bit Generations)",
+          "hash": "4d0f52e6f177198560f1b39c5b748dd9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Jajamaru-kun (World) (Ja) (Virtual Console, Switch Online)",
+          "hash": "cbe97b1824e59c5505c87a7254bae303",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

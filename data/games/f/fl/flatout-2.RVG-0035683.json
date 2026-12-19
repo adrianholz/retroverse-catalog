@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035683",
+  "title": "FlatOut 2",
+  "releases": [
+    {
+      "id": "RVR-0036347",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "FlatOut 2 (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-54002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FlatOut 2 (Germany)",
+          "serial": "SLES-54003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FlatOut 2 (Korea)",
+          "serial": "SLKA-25401",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FlatOut 2 (USA)",
+          "serial": "SLUS-21251",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

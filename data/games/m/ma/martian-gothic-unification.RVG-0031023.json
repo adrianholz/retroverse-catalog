@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031023",
+  "title": "Martian Gothic - Unification",
+  "releases": [
+    {
+      "id": "RVR-0031687",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Martian Gothic - Unification (Europe) (En,Fr,Es,It)",
+          "serial": "SLES-01350",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Martian Gothic - Unification (Germany)",
+          "serial": "SLES-02998",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Martian Gothic - Unification (USA)",
+          "serial": "SLUS-01148",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

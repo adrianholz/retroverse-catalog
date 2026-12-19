@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013780",
+  "title": "Emma at the Farm",
+  "releases": [
+    {
+      "id": "RVR-0014030",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Emma at the Farm (Europe) (En,De,Sv,No,Da,Fi)",
+          "serial": "YM9X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Emma at the Farm (Europe) (En,Fr,De,Es,It,Nl,Pt)",
+          "serial": "YM9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Emma at the Farm (USA) (En,Fr,Es)",
+          "serial": "YM9E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

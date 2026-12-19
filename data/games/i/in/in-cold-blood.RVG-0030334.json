@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0030334",
+  "title": "In Cold Blood",
+  "releases": [
+    {
+      "id": "RVR-0030998",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "In Cold Blood (Europe) (Disc 1)",
+          "serial": "SCES-02149",
+          "source": "libretro-database"
+        },
+        {
+          "name": "In Cold Blood (Europe) (Disc 2)",
+          "serial": "SCES-12149",
+          "source": "libretro-database"
+        },
+        {
+          "name": "In Cold Blood (USA) (Disc 1)",
+          "serial": "SLUS-01294",
+          "source": "libretro-database"
+        },
+        {
+          "name": "In Cold Blood (USA) (Disc 2)",
+          "serial": "SLUS-01314",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

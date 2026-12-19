@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005436",
+  "title": "Super Momotarou Dentetsu DX",
+  "year": 1995,
+  "developer": "Make",
+  "releases": [
+    {
+      "id": "RVR-0005475",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Super Momotarou Dentetsu DX (Japan)",
+          "hash": "ad9b1606dad5c75f418ca79304720de8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Momotarou Dentetsu DX (Japan) (JR Nishi-Nihon Presents)",
+          "hash": "258de07703a9dbc29c56551ab5c748aa",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

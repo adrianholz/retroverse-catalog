@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020675",
+  "title": "Elebits",
+  "releases": [
+    {
+      "id": "RVR-0020926",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Elebits (Japan)",
+          "serial": "RVL-RELJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Elebits (Korea)",
+          "serial": "RVL-RELK-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Elebits (USA)",
+          "serial": "RVL-RELE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

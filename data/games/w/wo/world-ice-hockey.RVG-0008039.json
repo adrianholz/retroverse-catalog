@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008039",
+  "title": "World Ice Hockey",
+  "year": 1991,
+  "developer": "Athena",
+  "releases": [
+    {
+      "id": "RVR-0008227",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "World Ice Hockey (Japan) (En)",
+          "hash": "98e7d7fe08be476b3e8d5989fb8b301c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Ice Hockey (USA) (Proto)",
+          "hash": "efee88a2a4d0a7b9f5b886df04422017",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

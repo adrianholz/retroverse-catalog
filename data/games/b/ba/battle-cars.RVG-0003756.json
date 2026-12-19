@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003756",
+  "title": "Battle Cars",
+  "year": 1993,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0003772",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Battle Cars (USA)",
+          "hash": "0b14bd63104ab1e7c59e18b1e18b2002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battle Cars (World) (Evercade)",
+          "hash": "16a20d2f340371dbb69b4101753d2bc3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

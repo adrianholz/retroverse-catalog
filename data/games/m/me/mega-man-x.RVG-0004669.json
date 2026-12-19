@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0004669",
+  "title": "Mega Man X",
+  "year": 1994,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0004698",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Mega Man X (Europe)",
+          "hash": "f814205e841a8b865fdf8f2340bc8f0e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man X (USA)",
+          "hash": "a10071fa78554b57538d0b459e00d224",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man X (USA) (Capcom Town)",
+          "hash": "22028714cd18783f9ab6387b5c6f4c3d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man X (USA) (Mega Man X Collection)",
+          "hash": "3393b0655a488a5c82c5cf62a434aa46",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man X (USA) (Rev 1)",
+          "hash": "df1cc0c8c8c4b61e3b834cc03366611c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man X (World) (En) (Mega Man X Legacy Collection)",
+          "hash": "f1dfbbcdc3d8cdeafa4b4b9aa51a56d6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0023346",
+  "title": "VR Troopers",
+  "developer": "Syrox Developments, Ltd.",
+  "releases": [
+    {
+      "id": "RVR-0023745",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "VR Troopers (USA, Europe, Brazil) (En)",
+          "hash": "1093dbdc69a36330973cfb76c292c0ef",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025009",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "VR Troopers (USA, Europe)",
+          "hash": "674216dccb221b14c3df1007bd2e4388",
+          "serial": "MK-1576-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

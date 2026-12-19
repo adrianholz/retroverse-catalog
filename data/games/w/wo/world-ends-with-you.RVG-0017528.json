@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017528",
+  "title": "The World Ends with You",
+  "releases": [
+    {
+      "id": "RVR-0017779",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "World Ends with You, The (Europe)",
+          "serial": "AWLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Ends with You, The (USA)",
+          "serial": "AWLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

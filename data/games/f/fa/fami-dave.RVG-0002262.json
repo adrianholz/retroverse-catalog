@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0002262",
+  "title": "Fami Dave",
+  "releases": [
+    {
+      "id": "RVR-0002262",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Fami Dave (World) (Proto 1) (Aftermarket) (Unl)",
+          "hash": "b720722ea0b3db18ac67645e568070ee",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fami Dave (World) (Proto 2) (Aftermarket) (Unl)",
+          "hash": "00e1f89ef7d7e96b76e8e85db22973db",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fami Dave (World) (Proto 3) (Aftermarket) (Unl)",
+          "hash": "2d1df13a8af1410da6531acc4cb5ff49",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

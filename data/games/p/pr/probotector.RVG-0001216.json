@@ -1,0 +1,67 @@
+{
+  "id": "RVG-0001216",
+  "title": "Probotector",
+  "year": 1992,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0001216",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Probotector (Europe)",
+          "hash": "534045984318fdf989cd1d15dc8d1664",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007849",
+      "system": "gb",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Probotector (Europe)",
+          "hash": "298c80fe568bb2ff8bb7e4dfe5862a9d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Probotector (World) (Contra Anniversary Collection)",
+          "hash": "a6b8b5222f1cfc5162ce4fb1e29a8006",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024675",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Probotector (Europe) (En,Fr,De)",
+          "hash": "22289fe42b00a5fe5df3299747480fc0",
+          "serial": "T-95106-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Probotector (Europe) (En,Fr,De) (60 Hz) (Contra Anniversary Collection)",
+          "hash": "ad944a9fa2499391c115282a3b993a91",
+          "serial": "T-95106-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Probotector (Europe) (En,Fr,De) (Contra Anniversary Collection)",
+          "hash": "59b37a7b9936f11eb1eccc0daa715f45",
+          "serial": "T-95106-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Probotector (Europe) (En,Fr,De) (Mega Drive Mini, Genesis Mini)",
+          "hash": "a46bbf43a8f349cb42eec80199add3fc",
+          "serial": "T-95106-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

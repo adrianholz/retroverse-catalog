@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032264",
+  "title": "Rascal Racers",
+  "releases": [
+    {
+      "id": "RVR-0032928",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Rascal Racers (Europe)",
+          "serial": "SLES-04058",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rascal Racers (USA)",
+          "serial": "SLUS-01575",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

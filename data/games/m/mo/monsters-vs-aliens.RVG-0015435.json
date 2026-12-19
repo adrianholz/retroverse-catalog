@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0015435",
+  "title": "Monsters vs Aliens",
+  "releases": [
+    {
+      "id": "RVR-0015685",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Monsters vs Aliens (Europe) (En,Fr,Nl,Sv)",
+          "serial": "CLIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monsters vs Aliens (Europe) (Es,It)",
+          "serial": "CLIX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monsters vs Aliens (Germany)",
+          "serial": "CLID",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monsters vs Aliens (USA) (En,Fr)",
+          "serial": "CLIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027458",
+  "title": "NBA 2K2",
+  "releases": [
+    {
+      "id": "RVR-0028122",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "NBA 2K2 (Europe)",
+          "serial": "MK-51178-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K2 (Japan)",
+          "serial": "HDR-0197",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K2 (USA)",
+          "serial": "51178",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

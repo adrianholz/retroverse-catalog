@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025372",
+  "title": "Bram Stoker's Dracula",
+  "releases": [
+    {
+      "id": "RVR-0026036",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Bram Stoker's Dracula (USA)",
+          "serial": "T-93065",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bram Stoker's Dracula (USA) (Version 2.0)",
+          "serial": "T-93155",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034573",
+  "title": "Boogie",
+  "releases": [
+    {
+      "id": "RVR-0035237",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Boogie (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt)",
+          "serial": "SLES-55007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Boogie (USA) (En,Es,Fi)",
+          "serial": "SLUS-21681",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039940",
+  "title": "Trapt",
+  "releases": [
+    {
+      "id": "RVR-0040604",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Trapt (Europe)",
+          "serial": "SLES-53824",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Trapt (USA)",
+          "serial": "SLUS-21255",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

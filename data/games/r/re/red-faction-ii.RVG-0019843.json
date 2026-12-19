@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019843",
+  "title": "Red Faction II",
+  "releases": [
+    {
+      "id": "RVR-0020094",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Red Faction II (Europe)",
+          "serial": "DL-DOL-GRFP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Faction II (France)",
+          "serial": "DL-DOL-GRFF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Faction II (Germany)",
+          "serial": "DL-DOL-GRFD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Faction II (USA)",
+          "serial": "DL-DOL-GRFE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

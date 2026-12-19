@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041464",
+  "title": "Madden NFL 10",
+  "releases": [
+    {
+      "id": "RVR-0042128",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Madden NFL 10 (Europe)",
+          "serial": "BLES-00595",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 10 (USA, Asia)",
+          "serial": "BLAS-50134, BLUS-30375",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0048868",
+  "title": "Sherlock Holmes - Consulting Detective",
+  "releases": [
+    {
+      "id": "RVR-0049561",
+      "system": "pcenginecd",
+      "versions": [
+        {
+          "name": "Sherlock Holmes - Consulting Detective (Japan)",
+          "serial": "JCCD1004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sherlock Holmes - Consulting Detective (USA)",
+          "serial": "TGXCD1011",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

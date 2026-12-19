@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049120",
+  "title": "Bumper Bash",
+  "year": 1983,
+  "developer": "Spectravision",
+  "releases": [
+    {
+      "id": "RVR-0049815",
+      "system": "atari2600",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Bumper Bash (Europe)",
+          "hash": "16ee443c990215f61f7dd1e55a0d2256",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bumper Bash (USA)",
+          "hash": "aa1c41f86ec44c0a44eb64c332ce08af",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

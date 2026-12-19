@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028680",
+  "title": "Circuit Breakers",
+  "releases": [
+    {
+      "id": "RVR-0029344",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Circuit Breakers (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-00753",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Circuit Breakers (Europe) (En,Fr,De,Es,It) (Demo-Add-On Disc)",
+          "serial": "SLED-01403",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Circuit Breakers (USA)",
+          "serial": "SLUS-00697",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

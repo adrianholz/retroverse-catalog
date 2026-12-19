@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042228",
+  "title": "Skate 3",
+  "releases": [
+    {
+      "id": "RVR-0042892",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Skate 3 (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+          "serial": "BLES-00760",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skate 3 (Japan)",
+          "serial": "BLJM-60296, BLJM-60437",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skate 3 (USA, Asia) (En,Fr,Es)",
+          "serial": "BLAS-50208, BLUS-30464, BLUS-30464GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

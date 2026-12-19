@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042347",
+  "title": "Terminator Salvation",
+  "releases": [
+    {
+      "id": "RVR-0043011",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Terminator Salvation (Europe) (En,Fr,De,Es,It,Nl,Pt)",
+          "serial": "BLES-00537",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Terminator Salvation (Japan)",
+          "serial": "BLJM-60169",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Terminator Salvation (USA) (En,Fr,De,Es,It,Nl,Pt)",
+          "serial": "BLUS-30318",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

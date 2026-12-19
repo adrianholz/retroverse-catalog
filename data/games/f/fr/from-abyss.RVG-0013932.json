@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013932",
+  "title": "From the Abyss",
+  "releases": [
+    {
+      "id": "RVR-0014182",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "From the Abyss (Europe) (En,Fr,De,Es,It)",
+          "serial": "YVSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "From the Abyss (Japan)",
+          "serial": "YVSJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "From the Abyss (USA)",
+          "serial": "YVSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

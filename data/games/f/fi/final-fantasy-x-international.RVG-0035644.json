@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035644",
+  "title": "Final Fantasy X International",
+  "releases": [
+    {
+      "id": "RVR-0036308",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Final Fantasy X International (Asia)",
+          "serial": "SLPM-65115",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy X International (Japan) (En,Ja)",
+          "serial": "SLPM-66677, SLPS-25088",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy X International (Korea)",
+          "serial": "SLPM-67513",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

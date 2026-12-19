@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0034003",
+  "title": "X-Men - Mutant Academy",
+  "releases": [
+    {
+      "id": "RVR-0034667",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "X-Men - Mutant Academy (Europe)",
+          "serial": "SLES-02865",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Men - Mutant Academy (Germany)",
+          "serial": "SLES-02866",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Men - Mutant Academy (Japan)",
+          "serial": "SLPM-86765, SLPM-87081",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Men - Mutant Academy (USA)",
+          "serial": "SLUS-00774, SLUS-00774GH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Men - Mutant Academy (USA) (Trade Demo)",
+          "serial": "SLUS-81223",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

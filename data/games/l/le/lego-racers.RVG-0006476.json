@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006476",
+  "title": "LEGO Racers",
+  "year": 1999,
+  "developer": "High Voltage Software",
+  "releases": [
+    {
+      "id": "RVR-0006522",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "LEGO Racers (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)",
+          "hash": "6310c7173385ed2b06020f3b90158e9e",
+          "serial": "NLGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Racers (USA) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)",
+          "hash": "26b5eaa13dc5b5e35307fe8c0cf5b6ba",
+          "serial": "NLGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

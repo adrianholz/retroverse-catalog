@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019728",
+  "title": "NHL 06",
+  "releases": [
+    {
+      "id": "RVR-0019979",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "NHL 06 (Europe) (En,Fr)",
+          "serial": "DL-DOL-GN6P-EUR, DL-DOL-GN6P-FRA, DL-DOL-GN6P-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 06 (USA) (En,Fr)",
+          "serial": "DL-DOL-GN6E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

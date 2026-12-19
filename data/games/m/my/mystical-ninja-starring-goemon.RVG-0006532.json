@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0006532",
+  "title": "Mystical Ninja Starring Goemon",
+  "year": 1998,
+  "releases": [
+    {
+      "id": "RVR-0006578",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Mystical Ninja Starring Goemon (Europe)",
+          "hash": "698930c7ccd844673d77ffeccb3dd66e",
+          "serial": "NG5P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mystical Ninja Starring Goemon (USA)",
+          "hash": "643cce1ab06f97e9590241d27e5c2363",
+          "serial": "NG5E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

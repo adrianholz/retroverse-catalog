@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041696",
+  "title": "NeverDead",
+  "releases": [
+    {
+      "id": "RVR-0042360",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "NeverDead (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01303",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NeverDead (Japan)",
+          "serial": "BLJM-60354",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NeverDead (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30654",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006540",
+  "title": "NBA Live 99",
+  "year": 1998,
+  "developer": "NuFX",
+  "releases": [
+    {
+      "id": "RVR-0006586",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "NBA Live 99 (Europe) (En,Fr,De,Es,It)",
+          "hash": "226c19c8759314ac740420ddc3a34eb4",
+          "serial": "N9BP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 99 (USA) (En,Fr,De,Es,It)",
+          "hash": "dbe79ae6531b491b8f8ee8b2b814d665",
+          "serial": "N9BE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

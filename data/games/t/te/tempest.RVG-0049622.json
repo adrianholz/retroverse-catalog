@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049622",
+  "title": "Tempest",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050329",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Tempest (USA) (Proto)",
+          "hash": "c830f6ae7ee58bcc2a6712fb33e92d55",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tempest (USA) (Proto) (Atari Anthology)",
+          "hash": "18aa009ecec98106ac1cb3079a555a12",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

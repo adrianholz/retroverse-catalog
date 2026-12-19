@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041536",
+  "title": "Middle-Earth - Shadow of Mordor",
+  "releases": [
+    {
+      "id": "RVR-0042200",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Middle-Earth - Shadow of Mordor (Europe) (En,Fr,De,Es,It,Pl,Ru)",
+          "serial": "BLES-01745",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Middle-Earth - Shadow of Mordor (Japan)",
+          "serial": "BLJM-61270",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Middle-Earth - Shadow of Mordor (USA) (En,Fr,Es)",
+          "serial": "BLUS-31059",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

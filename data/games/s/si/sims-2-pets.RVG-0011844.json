@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011844",
+  "title": "The Sims 2 - Pets",
+  "developer": "Artificial Mind & Movement",
+  "releases": [
+    {
+      "id": "RVR-0012092",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Sims 2, The - Pets (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "58180e01eae5278b9a8dc355d80d21cd",
+          "serial": "B4OX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sims 2, The - Pets (USA, Europe)",
+          "hash": "1d1bb23346b8a9592316a63647c70d76",
+          "serial": "B4OE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

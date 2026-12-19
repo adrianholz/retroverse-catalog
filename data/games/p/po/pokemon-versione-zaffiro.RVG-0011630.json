@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011630",
+  "title": "Pokemon - Versione Zaffiro",
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0011872",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Pokemon - Versione Zaffiro (Italy)",
+          "hash": "f42847fa81d5d1cf30d1dd5b64924561",
+          "serial": "AXPI",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - Versione Zaffiro (Italy) (Rev 1)",
+          "hash": "b075dcf2b63a992e10204b553800ff40",
+          "serial": "AXPI",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

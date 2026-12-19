@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0007023",
+  "title": "Cool Hand",
+  "year": 1998,
+  "developer": "Tarantula Studios",
+  "releases": [
+    {
+      "id": "RVR-0007101",
+      "system": "gb",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Cool Hand (Europe)",
+          "hash": "0397dd31e902a4a04f04b847ad21317d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cool Hand (Europe) (Fr,De)",
+          "hash": "c2bd6566d434e175c308d99803922e3d",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008731",
+      "system": "gbc",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Cool Hand (Europe) (En,Fr,De) (GB Compatible)",
+          "hash": "3355dc278915f314e263ba0a8e91c8f7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

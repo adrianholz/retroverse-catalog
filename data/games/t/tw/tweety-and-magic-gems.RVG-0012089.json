@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0012089",
+  "title": "Tweety and the Magic Gems",
+  "year": 2001,
+  "developer": "Kemco",
+  "releases": [
+    {
+      "id": "RVR-0012339",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Tweety and the Magic Gems (Europe)",
+          "hash": "8e4687980914d70581c376f084ed8e06",
+          "serial": "ATMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tweety and the Magic Gems (Germany)",
+          "hash": "8ad8a16c66c9a755137635d84b08d5e9",
+          "serial": "ATMD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tweety and the Magic Gems (Netherlands)",
+          "hash": "dde1bc02ea274a721313a432333e832e",
+          "serial": "ATMH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tweety and the Magic Gems (USA)",
+          "hash": "2a76e96be1fdb58ea4e4bafa62556a5a",
+          "serial": "ATME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

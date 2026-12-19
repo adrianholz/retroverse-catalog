@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002982",
+  "title": "Shuihu Shenshou",
+  "releases": [
+    {
+      "id": "RVR-0002982",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Shuihu Shenshou (China) (Nanjing) (Aftermarket) (Unl)",
+          "hash": "b17178863a26df0349345685b00c21bc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shuihu Shenshou (China) (Waixing) (Aftermarket) (Unl)",
+          "hash": "b558552597faecb98055ad9f1fcd6f88",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

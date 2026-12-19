@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013887",
+  "title": "Fish Tycoon",
+  "releases": [
+    {
+      "id": "RVR-0014137",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Fish Tycoon (Europe) (En,Fr,De,Es,It)",
+          "serial": "YF7P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fish Tycoon (USA)",
+          "serial": "YF7E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

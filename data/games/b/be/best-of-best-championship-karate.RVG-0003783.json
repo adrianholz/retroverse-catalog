@@ -1,0 +1,61 @@
+{
+  "id": "RVG-0003783",
+  "title": "Best of the Best - Championship Karate",
+  "year": 1992,
+  "developer": "Loriciels",
+  "releases": [
+    {
+      "id": "RVR-0003800",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Best of the Best - Championship Karate (Europe)",
+          "hash": "06f38a041906426f5d6ecdfd31fe9454",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Best of the Best - Championship Karate (USA)",
+          "hash": "3e1afa72971094777d9733289c9043b6",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0006996",
+      "system": "gb",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Best of the Best - Championship Karate (Europe)",
+          "hash": "cd2caab38139f54145fc5a3ce1e01925",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Best of the Best - Championship Karate (USA)",
+          "hash": "91f7654109afd261df2b27bfdcd86898",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023967",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Best of the Best - Championship Karate (Europe) (Proto)",
+          "hash": "cf51fc9636aeef801b918f2d98831219",
+          "serial": "T-49143-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Best of the Best - Championship Karate (USA)",
+          "hash": "6f94c4d0e8591f11f03fd8710124fbab",
+          "serial": "T-107016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

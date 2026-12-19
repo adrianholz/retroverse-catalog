@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0001220",
+  "title": "Punch-Out!!",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0001220",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Punch-Out!! (Europe)",
+          "hash": "82fd9bf41b8bc6f583bf336e0eaa595a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Punch-Out!! (Europe) (Virtual Console)",
+          "hash": "ba69e34f05daf3dac07702c1553bdd5f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Punch-Out!! (Japan) (En) (FamicomBox)",
+          "hash": "d80522e605721420a93c7ae6ee3f225b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Punch-Out!! (Japan) (En) (Shouhin Golf Tournament US Course)",
+          "hash": "6288936a2c92b11096cb4f825f4d5070",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Punch-Out!! (Japan, USA) (En) (Virtual Console)",
+          "hash": "36feb05079c13bedd26a1d539cab8268",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Punch-Out!! (USA)",
+          "hash": "27b4479df4228d48986698ffb94e9f6b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

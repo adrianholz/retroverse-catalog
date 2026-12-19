@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0049755",
+  "title": "Road Runner",
+  "year": 1983,
+  "releases": [
+    {
+      "id": "RVR-0050499",
+      "system": "atari5200",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Road Runner (USA) (Proto) (1983-05-27)",
+          "hash": "7875e8cb58e5c4f579bc77aff9e1ee9d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Road Runner (USA) (Proto) (1983-06-03)",
+          "hash": "2675d546211aee22117641f83b72cc26",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

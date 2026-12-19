@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041627",
+  "title": "NBA 2K16",
+  "releases": [
+    {
+      "id": "RVR-0042291",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "NBA 2K16 (Europe) (En,Ja,Fr,De,Es,It,Zh)",
+          "serial": "BLES-02191",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K16 (Japan) (En,Ja,Fr,De,Es,It,Zh)",
+          "serial": "BLJS-10322",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K16 (USA) (En,Ja,Fr,De,Es,It,Zh)",
+          "serial": "BLUS-31542",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0004596",
+  "title": "Lufia",
+  "year": 1997,
+  "developer": "Neverland",
+  "releases": [
+    {
+      "id": "RVR-0004625",
+      "system": "snes",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Lufia (Europe)",
+          "hash": "0be6b99c33cfdcc4f0ca6172afb7683d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lufia (Germany)",
+          "hash": "8607561b2d3175b949ebd899aa12052b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lufia (Netherlands)",
+          "hash": "e5ba6b230aa1e4986b7cd3906c63b170",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lufia (Spain)",
+          "hash": "35505a978cf25e99c38806b634ff4bd0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

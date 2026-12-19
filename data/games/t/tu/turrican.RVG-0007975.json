@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0007975",
+  "title": "Turrican",
+  "year": 1991,
+  "developer": "Rainbow Arts",
+  "releases": [
+    {
+      "id": "RVR-0008158",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Turrican (USA, Europe)",
+          "hash": "6534eff4dff0000f66a0059f0b84e71e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0049155",
+      "system": "pcengine",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Turrican (USA)",
+          "hash": "52d40c4e0a8435308c22c69a54e4baae",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

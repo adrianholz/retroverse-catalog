@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005142",
+  "title": "The Shinri Game 2 - Magical Trip",
+  "year": 1995,
+  "developer": "Visit",
+  "releases": [
+    {
+      "id": "RVR-0005178",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Shinri Game 2, The - Magical Trip (Japan)",
+          "hash": "fe62d384810ccc424eb071ac87a5b800",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shinri Game 2, The - Magical Trip (Japan) (Rev 1)",
+          "hash": "81fe001a2e2d0e0d43709e6be0fedb14",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

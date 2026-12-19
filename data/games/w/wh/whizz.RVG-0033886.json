@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033886",
+  "title": "Whizz",
+  "releases": [
+    {
+      "id": "RVR-0034550",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Whizz (Europe)",
+          "serial": "SLES-00141",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Whizz (Japan)",
+          "serial": "SLPS-00939",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

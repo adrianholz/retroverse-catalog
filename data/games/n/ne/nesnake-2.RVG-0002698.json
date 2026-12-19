@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0002698",
+  "title": "NESnake 2",
+  "releases": [
+    {
+      "id": "RVR-0002698",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "NESnake 2 (World) (Aftermarket) (Unl)",
+          "hash": "864a8a57ff09301f342af4c44525ec07",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NESnake 2 (World) (v1.2) (NTSC) (Aftermarket) (Unl)",
+          "hash": "da19d809fdf503625d435da5846e5166",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NESnake 2 (World) (v1.2) (PAL) (Aftermarket) (Unl)",
+          "hash": "3218a5845bc42f63a9d5cd0c7a9ee536",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NESnake 2 (World) (v1.3) (Aftermarket) (Unl)",
+          "hash": "c177f230ba5f036e2366c9a18e964e66",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

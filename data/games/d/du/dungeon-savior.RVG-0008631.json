@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008631",
+  "title": "Dungeon Savior",
+  "year": 2000,
+  "developer": "Halloween",
+  "releases": [
+    {
+      "id": "RVR-0008834",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Dungeon Savior (Japan) (Rev 1) (Proto) (SGB Enhanced) (GB Compatible)",
+          "hash": "64e6738e474b22efd3132e786c18271f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dungeon Savior (Japan) (SGB Enhanced) (GB Compatible)",
+          "hash": "3f56e5776ff9a2b08a0c22f5eacf6017",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

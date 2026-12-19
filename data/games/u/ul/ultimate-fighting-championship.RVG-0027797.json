@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027797",
+  "title": "Ultimate Fighting Championship",
+  "releases": [
+    {
+      "id": "RVR-0028461",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Ultimate Fighting Championship (Europe)",
+          "serial": "952-0112-50, T-40203D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Fighting Championship (Japan)",
+          "serial": "T-1241M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Fighting Championship (USA)",
+          "serial": "T-40204N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

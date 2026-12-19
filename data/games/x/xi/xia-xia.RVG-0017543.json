@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017543",
+  "title": "Xia-Xia",
+  "releases": [
+    {
+      "id": "RVR-0017794",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Xia-Xia (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "TAXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xia-Xia (USA)",
+          "serial": "TAXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

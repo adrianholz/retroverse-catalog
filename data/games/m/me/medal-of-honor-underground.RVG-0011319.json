@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011319",
+  "title": "Medal of Honor - Underground",
+  "year": 2002,
+  "developer": "Rebellion",
+  "releases": [
+    {
+      "id": "RVR-0011558",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Medal of Honor - Underground (Europe) (En,Fr,Es,It) (Ubi Soft)",
+          "hash": "e84d4d9b8c1a68292e76a4c566e5040f",
+          "serial": "AUGX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Underground (Europe) (En,Fr,Es,It) (Zoo Digital)",
+          "hash": "2dc58ce50644d4029cd2a347f197973f",
+          "serial": "AUGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Underground (USA)",
+          "hash": "d15113e7b1843edfd258ad5f5051b418",
+          "serial": "AUGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019214",
+  "title": "Crash Bandicoot - The Wrath of Cortex",
+  "releases": [
+    {
+      "id": "RVR-0019465",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Crash Bandicoot - The Wrath of Cortex (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "DL-DOL-GCBP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash Bandicoot - The Wrath of Cortex (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)",
+          "serial": "DL-DOL-GCBP-EUR-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash Bandicoot - The Wrath of Cortex (USA)",
+          "serial": "DL-DOL-GCBE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

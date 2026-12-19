@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0023486",
+  "title": "Arcus Odyssey",
+  "year": 1991,
+  "developer": "Wolf Team",
+  "releases": [
+    {
+      "id": "RVR-0023911",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Arcus Odyssey (Japan)",
+          "hash": "607de52681638c39c080966b3c7d7f51",
+          "serial": "T-32053-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Arcus Odyssey (USA)",
+          "hash": "0cb745c9304423250a418552bc871e64",
+          "serial": "T-32053-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Arcus Odyssey (World) (Evercade)",
+          "hash": "b95605cdf1357c57f0352a531e3b4c1f",
+          "serial": "T-32053-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

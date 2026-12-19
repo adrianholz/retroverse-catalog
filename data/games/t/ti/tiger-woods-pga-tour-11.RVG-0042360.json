@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042360",
+  "title": "Tiger Woods PGA Tour 11",
+  "releases": [
+    {
+      "id": "RVR-0043024",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 11 (Europe)",
+          "serial": "BLES-00870",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 11 (Japan)",
+          "serial": "BLJM-60245",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 11 (USA)",
+          "serial": "BLUS-30489",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049073",
+  "title": "Atari Video Cube",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0049768",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Atari Video Cube (USA)",
+          "hash": "3f540a30fdee0b20aed7288e4a5ea528",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Atari Video Cube (USA, Europe) (Atari Anthology)",
+          "hash": "7e860c06fcd1ab31c6975daec7fa1e84",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

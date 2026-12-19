@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0035373",
+  "title": "DreamWorks Shark Tale",
+  "releases": [
+    {
+      "id": "RVR-0036037",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "DreamWorks Shark Tale (Europe)",
+          "serial": "SLES-52536",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Shark Tale (Europe) (Fr,De,Es)",
+          "serial": "SLES-52537",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Shark Tale (Italy)",
+          "serial": "SLES-52539",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Shark Tale (Japan)",
+          "serial": "SLPM-65901",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Shark Tale (USA)",
+          "serial": "SLUS-20925",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

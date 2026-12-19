@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010729",
+  "title": "Duel Masters 3",
+  "year": 2004,
+  "developer": "Amble",
+  "releases": [
+    {
+      "id": "RVR-0010960",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Duel Masters 3 (Japan)",
+          "hash": "0635910eceb7b59722a49c9d7d12bbc2",
+          "serial": "BDUJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Duel Masters 3 (Japan) (Rev 1)",
+          "hash": "9f06bd310c8d20249b745e38104067d9",
+          "serial": "BDUJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048467",
+  "title": "Veigues - Tactical Gladiator",
+  "year": 1990,
+  "developer": "Game Arts",
+  "releases": [
+    {
+      "id": "RVR-0049158",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Veigues - Tactical Gladiator (Japan) (En)",
+          "hash": "98e5da6e3b6bf779a419149e5d97a53c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Veigues - Tactical Gladiator (USA)",
+          "hash": "757754c27f380ce3f574bb861d641247",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

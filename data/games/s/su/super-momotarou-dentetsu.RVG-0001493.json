@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0001493",
+  "title": "Super Momotarou Dentetsu",
+  "year": 1989,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0001493",
+      "system": "nes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Super Momotarou Dentetsu (Japan)",
+          "hash": "f1e5a1b34635797f435de7881f757371",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0049121",
+      "system": "pcengine",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Super Momotarou Dentetsu (Japan)",
+          "hash": "f365369bf476cebccb48f3a38fe39cc6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Momotarou Dentetsu (Japan) (Alt)",
+          "hash": "ef3f7d0333b5ee8f09068c6a1bed71af",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

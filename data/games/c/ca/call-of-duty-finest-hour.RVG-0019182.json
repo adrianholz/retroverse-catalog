@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019182",
+  "title": "Call of Duty - Finest Hour",
+  "releases": [
+    {
+      "id": "RVR-0019433",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Call of Duty - Finest Hour (Europe)",
+          "serial": "DL-DOL-GCOP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Finest Hour (France)",
+          "serial": "DL-DOL-GCOF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Finest Hour (Germany)",
+          "serial": "DL-DOL-GCOD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Finest Hour (USA)",
+          "serial": "DL-DOL-GCOE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

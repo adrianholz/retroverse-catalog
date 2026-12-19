@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0034688",
+  "title": "Call of Duty - Finest Hour",
+  "releases": [
+    {
+      "id": "RVR-0035352",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Call of Duty - Finest Hour (Europe) (Fr,Es,It)",
+          "serial": "SLES-52783",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Finest Hour (Europe, Australia)",
+          "serial": "SLES-52782",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Finest Hour (Germany)",
+          "serial": "SLES-52784",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Finest Hour (Japan)",
+          "serial": "SLPM-66159",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Finest Hour (USA) (v1.04)",
+          "serial": "SLUS-20725",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty - Finest Hour (USA) (v2.02)",
+          "serial": "SLUS-20725GH, SLUS-20725P2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

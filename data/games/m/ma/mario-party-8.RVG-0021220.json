@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0021220",
+  "title": "Mario Party 8",
+  "releases": [
+    {
+      "id": "RVR-0021471",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Mario Party 8 (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RM8P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 8 (Europe, Australia) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "RVL-RM8P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 8 (Japan) (Rev 2)",
+          "serial": "RVL-RM8J-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 8 (Korea)",
+          "serial": "RVL-RM8K-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 8 (USA) (Rev 1)",
+          "serial": "RVL-RM8E-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 8 (USA, Asia) (Rev 2)",
+          "serial": "RVL-RM8E-MDE-B0, RVL-RM8E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

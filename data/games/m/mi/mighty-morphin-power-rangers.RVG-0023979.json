@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023979",
+  "title": "Mighty Morphin Power Rangers",
+  "year": 1994,
+  "developer": "Bandai Namco",
+  "releases": [
+    {
+      "id": "RVR-0024505",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Mighty Morphin Power Rangers (Europe)",
+          "hash": "822ad49995f8958d32f46948885f1564",
+          "serial": "MK-1570-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mighty Morphin Power Rangers (USA)",
+          "hash": "cdcfb24231942f535a18d2097ab5b68e",
+          "serial": "MK-1570-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

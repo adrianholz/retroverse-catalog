@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010879",
+  "title": "Fruits Mura no Doubutsu-tachi",
+  "year": 2004,
+  "developer": "TDK Core",
+  "releases": [
+    {
+      "id": "RVR-0011113",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Fruits Mura no Doubutsu-tachi (Japan)",
+          "hash": "69198ba531e06fa1cd9014d6d41ac0d4",
+          "serial": "BFDJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fruits Mura no Doubutsu-tachi (Japan) (Rev 1)",
+          "hash": "980f809ccc92dd1868ab151acd8a9a82",
+          "serial": "BFDJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fruits Mura no Doubutsu-tachi (Japan) (Rev 2)",
+          "hash": "a80a447ebde7c4bac73caf9d6910f9ee",
+          "serial": "BFDJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

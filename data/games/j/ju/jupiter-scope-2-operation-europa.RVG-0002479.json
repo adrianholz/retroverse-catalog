@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002479",
+  "title": "Jupiter Scope 2 - Operation Europa",
+  "releases": [
+    {
+      "id": "RVR-0002479",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Jupiter Scope 2 - Operation Europa (World) (NESDev 2016) (Aftermarket) (Unl)",
+          "hash": "81691bad687560ef01b607129715df01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jupiter Scope 2 - Operation Europa (World) (v1.1) (Action 53) (Aftermarket) (Unl)",
+          "hash": "6f090d1a31451f3baba0199df1f3fc39",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

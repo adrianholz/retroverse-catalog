@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008635",
+  "title": "E.T. - The Extra-Terrestrial and the Cosmic Garden",
+  "year": 2002,
+  "developer": "Zed Two",
+  "releases": [
+    {
+      "id": "RVR-0008838",
+      "system": "gbc",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "E.T. - The Extra-Terrestrial and the Cosmic Garden (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "46b9a55a3049a1113bc5430edaaf9401",
+          "source": "libretro-database"
+        },
+        {
+          "name": "E.T. - The Extra-Terrestrial and the Cosmic Garden (USA)",
+          "hash": "f1b1776986bbadfa4e6771395fbc6214",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0010842",
+  "title": "Final Fantasy V Advance",
+  "year": 2006,
+  "developer": "Square Enix",
+  "releases": [
+    {
+      "id": "RVR-0011075",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Final Fantasy V Advance (Europe) (En,Fr,De,Es,It)",
+          "hash": "ebc874a9ffabaacd7ea1a3e128dd97d3",
+          "serial": "BZ5P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy V Advance (Japan)",
+          "hash": "b8fb00c59242afc33b1a40d0d2b94ee7",
+          "serial": "BZ5J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy V Advance (Japan) (Virtual Console)",
+          "hash": "e6c6fa9ed05399d05b41806cfe76d4f1",
+          "serial": "BZ5J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy V Advance (USA)",
+          "hash": "9ed82843cc54876362be56faccb15d75",
+          "serial": "BZ5E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

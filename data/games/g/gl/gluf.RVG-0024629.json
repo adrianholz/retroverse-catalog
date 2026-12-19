@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024629",
+  "title": "Gluf",
+  "year": 2020,
+  "developer": "RetroSouls",
+  "releases": [
+    {
+      "id": "RVR-0025277",
+      "system": "megadrive",
+      "year": 2020,
+      "versions": [
+        {
+          "name": "Gluf (World) (Evercade) (Aftermarket) (Unl)",
+          "hash": "7855f06bed391e25cff67a84af480715",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gluf (World) (Itch.io) (Aftermarket) (Unl)",
+          "hash": "56683dad19390545ccfe0a73855fd116",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041831",
+  "title": "PES 2011 - Pro Evolution Soccer",
+  "releases": [
+    {
+      "id": "RVR-0042495",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "PES 2011 - Pro Evolution Soccer (Europe)",
+          "serial": "BLES-01020",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2011 - Pro Evolution Soccer (Europe) (En,Nl,Sv,Ru,Tr)",
+          "serial": "BLES-01021",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2011 - Pro Evolution Soccer (Europe) (Fr,De,Es,It,Pt,El)",
+          "serial": "BLES-01022",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2011 - Pro Evolution Soccer (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-30610",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

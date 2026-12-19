@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005001",
+  "title": "Ranma 1-2",
+  "year": 1992,
+  "developer": "Atelier Double",
+  "releases": [
+    {
+      "id": "RVR-0005035",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Ranma 1-2 (Europe)",
+          "hash": "00b4680caf2bc5c73d12466cecffad27",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ranma 1-2 (France)",
+          "hash": "0d4d5ed54ae085bd4e785cfa152fa0c9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

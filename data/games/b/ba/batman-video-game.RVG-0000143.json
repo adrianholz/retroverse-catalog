@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0000143",
+  "title": "Batman - The Video Game",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0000143",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Batman - The Video Game (Europe)",
+          "hash": "f483943a8fee4fb7d9bd636ada925a01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman - The Video Game (USA)",
+          "hash": "341f6fd28fcdc7e246ded2750dd1c1e9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

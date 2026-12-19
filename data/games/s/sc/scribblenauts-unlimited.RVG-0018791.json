@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018791",
+  "title": "Scribblenauts Unlimited",
+  "releases": [
+    {
+      "id": "RVR-0019042",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Scribblenauts Unlimited (Australia)",
+          "serial": "CTR-P-ASLX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scribblenauts Unlimited (Europe) (En,Fr,De,Es,It,Nl) (Rev 2)",
+          "serial": "CTR-P-ASLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scribblenauts Unlimited (USA) (En,Fr,Es,Pt)",
+          "serial": "CTR-P-ASLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

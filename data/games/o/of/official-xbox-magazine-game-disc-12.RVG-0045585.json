@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045585",
+  "title": "Official Xbox Magazine Game Disc 12",
+  "releases": [
+    {
+      "id": "RVR-0046249",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Official Xbox Magazine Game Disc 12 (Australia)",
+          "serial": "IM-014",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official Xbox Magazine Game Disc 12 (Europe) (En,Fr,Es,It)",
+          "serial": "IM-012",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official Xbox Magazine Game Disc 12 (USA)",
+          "serial": "IM-011",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

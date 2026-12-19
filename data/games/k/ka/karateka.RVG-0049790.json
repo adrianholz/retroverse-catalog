@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049790",
+  "title": "Karateka",
+  "developer": "Brøderbund Software",
+  "releases": [
+    {
+      "id": "RVR-0050560",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Karateka (Europe)",
+          "hash": "5e0a1e832bbcea6facb832fde23a440a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Karateka (USA)",
+          "hash": "c3a5a8692a423d43d9d28dd5b7d109d9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

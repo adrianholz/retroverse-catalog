@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034266",
+  "title": "American Chopper",
+  "releases": [
+    {
+      "id": "RVR-0034930",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "American Chopper (Europe, Australia)",
+          "serial": "SLES-53108",
+          "source": "libretro-database"
+        },
+        {
+          "name": "American Chopper (USA)",
+          "serial": "SLUS-21069",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

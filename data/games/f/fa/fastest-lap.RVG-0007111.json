@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007111",
+  "title": "Fastest Lap",
+  "year": 1992,
+  "developer": "Kindle Imagine Develop",
+  "releases": [
+    {
+      "id": "RVR-0007207",
+      "system": "gb",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Fastest Lap (Japan) (En)",
+          "hash": "e8db5b611f9bb6da2fffd9fc5a880472",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fastest Lap (USA)",
+          "hash": "ef2f6c817d762dab848362c4cf7c1c32",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

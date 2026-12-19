@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005099",
+  "title": "Saturday Night Slam Masters",
+  "year": 1994,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0005135",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Saturday Night Slam Masters (Europe)",
+          "hash": "59361b30b09dc94163a654616e328185",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saturday Night Slam Masters (USA)",
+          "hash": "c8dd52b075e1681f590d2f97ab5b4d7e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

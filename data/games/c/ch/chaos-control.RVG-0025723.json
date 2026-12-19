@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025723",
+  "title": "Chaos Control",
+  "releases": [
+    {
+      "id": "RVR-0026387",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Chaos Control (Europe) (En,Fr,De)",
+          "serial": "T-15102H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chaos Control (Japan)",
+          "serial": "T-7002G",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

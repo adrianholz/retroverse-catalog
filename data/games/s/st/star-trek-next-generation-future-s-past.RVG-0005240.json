@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005240",
+  "title": "Star Trek - The Next Generation - Future's Past",
+  "year": 1995,
+  "developer": "Spectrum Holobyte",
+  "releases": [
+    {
+      "id": "RVR-0005279",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Star Trek - The Next Generation - Future's Past (Europe)",
+          "hash": "5ad7b8cc37618f350faaadbaf8a013cb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Trek - The Next Generation - Future's Past (USA)",
+          "hash": "6a5200b72e82c8e376ef3f498d3c716f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

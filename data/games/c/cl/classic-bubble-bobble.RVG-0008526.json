@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008526",
+  "title": "Classic Bubble Bobble",
+  "year": 1999,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0008724",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Classic Bubble Bobble (Europe) (SGB Enhanced) (GB Compatible)",
+          "hash": "83f1b6f79b8f0fecc4427efc9fa7d732",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Classic Bubble Bobble (USA) (SGB Enhanced) (GB Compatible)",
+          "hash": "4bc8467ed91a94ba23648706b551cef5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

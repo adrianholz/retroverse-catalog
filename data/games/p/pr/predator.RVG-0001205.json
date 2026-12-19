@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0001205",
+  "title": "Predator",
+  "year": 1989,
+  "releases": [
+    {
+      "id": "RVR-0001205",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Predator (Australia)",
+          "hash": "108954931a684d040a2297c43c0c79b7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Predator (Japan)",
+          "hash": "26fdf8379106900b74333404973d044f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Predator (USA)",
+          "hash": "4aee9ad0ab740224fa4b2a624049d596",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

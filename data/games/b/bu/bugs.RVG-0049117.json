@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049117",
+  "title": "Bugs",
+  "developer": "Data Age",
+  "releases": [
+    {
+      "id": "RVR-0049812",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Bugs (Europe)",
+          "hash": "e61210293b14c9c4ecc91705072c6a7e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bugs (USA)",
+          "hash": "68597264c8e57ada93be3a5be4565096",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

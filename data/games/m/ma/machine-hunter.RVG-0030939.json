@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0030939",
+  "title": "Machine Hunter",
+  "releases": [
+    {
+      "id": "RVR-0031603",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Machine Hunter (Europe)",
+          "serial": "SLES-00630",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Machine Hunter (France)",
+          "serial": "SLES-00830",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Machine Hunter (Germany)",
+          "serial": "SLES-00831",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Machine Hunter (Italy)",
+          "serial": "SLES-00832",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Machine Hunter (Spain)",
+          "serial": "SLES-00833",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Machine Hunter (USA)",
+          "serial": "SLUS-00470",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

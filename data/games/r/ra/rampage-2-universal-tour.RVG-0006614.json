@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0006614",
+  "title": "Rampage 2 - Universal Tour",
+  "year": 1999,
+  "developer": "Avalanche Software",
+  "releases": [
+    {
+      "id": "RVR-0006660",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Rampage 2 - Universal Tour (Europe)",
+          "hash": "1492806f12d33c3ea0edb6848d43b1cc",
+          "serial": "N2PP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rampage 2 - Universal Tour (USA)",
+          "hash": "8113d0ea2008402d4631f241f625d16b",
+          "serial": "N2PE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rampage 2 - Universal Tour (USA) (LodgeNet)",
+          "hash": "6fc669845efbcef9ae45d67ba38d2fa6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

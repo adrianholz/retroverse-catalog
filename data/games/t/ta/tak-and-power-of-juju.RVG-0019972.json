@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019972",
+  "title": "Tak and the Power of Juju",
+  "releases": [
+    {
+      "id": "RVR-0020223",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Tak and the Power of Juju (Europe)",
+          "serial": "DL-DOL-GJUP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tak and the Power of Juju (Korea)",
+          "serial": "DL-DOL-GJUE-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tak and the Power of Juju (USA)",
+          "serial": "DL-DOL-GJUE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

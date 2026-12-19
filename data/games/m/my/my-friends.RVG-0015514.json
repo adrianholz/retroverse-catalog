@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015514",
+  "title": "My Friends",
+  "releases": [
+    {
+      "id": "RVR-0015764",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "My Friends (Europe) (En,Fr,De,Es,It)",
+          "serial": "CF5P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "My Friends (USA) (En,Fr,Es)",
+          "serial": "CF5E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

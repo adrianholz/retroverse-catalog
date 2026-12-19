@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011724",
+  "title": "Robots",
+  "year": 2005,
+  "developer": "Amaze Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0011967",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Robots (Europe) (En,Fr,De,Es,It)",
+          "hash": "538d0758f7d09a03f6631466b4d5a317",
+          "serial": "BRTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robots (Japan)",
+          "hash": "155753526498f1a93b7a2850368da3e4",
+          "serial": "BRTJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robots (USA)",
+          "hash": "d41363a54aa5ac45ecaff2dafcb9372b",
+          "serial": "BRTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

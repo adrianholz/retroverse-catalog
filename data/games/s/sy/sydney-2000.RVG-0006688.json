@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0006688",
+  "title": "Sydney 2000",
+  "year": 2000,
+  "developer": "Attention To Detail",
+  "releases": [
+    {
+      "id": "RVR-0006735",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Sydney 2000 (Europe) (Proto)",
+          "hash": "fc32007ba03ff2510020e979c7bdad4f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sydney 2000 (USA) (Proto)",
+          "hash": "2eea8d20bef26f88a5e82fdd39f87e75",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

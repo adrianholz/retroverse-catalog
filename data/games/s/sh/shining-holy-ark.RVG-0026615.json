@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026615",
+  "title": "Shining the Holy Ark",
+  "releases": [
+    {
+      "id": "RVR-0027279",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Shining the Holy Ark (Europe)",
+          "serial": "MK81306-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shining the Holy Ark (Japan) (2M, 3M)",
+          "serial": "T-33101G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shining the Holy Ark (USA)",
+          "serial": "81306",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

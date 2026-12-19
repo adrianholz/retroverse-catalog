@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0029032",
+  "title": "Destrega",
+  "releases": [
+    {
+      "id": "RVR-0029696",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Destrega (Europe)",
+          "serial": "SCES-01768",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Destrega (France)",
+          "serial": "SCES-01769",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Destrega (Germany)",
+          "serial": "SCES-01770",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Destrega (Italy)",
+          "serial": "SCES-01771",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Destrega (Japan)",
+          "serial": "SLPS-01591",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Destrega (Spain)",
+          "serial": "SCES-01772",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Destrega (USA)",
+          "serial": "SLUS-00732",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0007335",
+  "title": "The Kick Boxing",
+  "year": 1993,
+  "developer": "Loriciels",
+  "releases": [
+    {
+      "id": "RVR-0007454",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Kick Boxing, The (Japan) (En)",
+          "hash": "b00c32fc442b523cec2f2a26ffe9a1a4",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024388",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Kick Boxing, The (Japan, Korea) (En)",
+          "hash": "bb98f63238f108c1aedda815493c44c6",
+          "serial": "T-49143-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

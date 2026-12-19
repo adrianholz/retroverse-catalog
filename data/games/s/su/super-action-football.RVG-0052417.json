@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0052417",
+  "title": "Super Action Football",
+  "developer": "Coleco Industries",
+  "releases": [
+    {
+      "id": "RVR-0053266",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Super Action Football (Europe)",
+          "hash": "8aabed060476fde3cc706c6463f02980",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Action Football (USA)",
+          "hash": "bee90a110d14b29d2e64f0ff0f303bc6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

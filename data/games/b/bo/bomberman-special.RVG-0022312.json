@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022312",
+  "title": "Bomberman Special",
+  "year": 1986,
+  "developer": "Hudson",
+  "releases": [
+    {
+      "id": "RVR-0022565",
+      "system": "sg1000",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Bomberman Special (Taiwan) (Chinese Logo) (Unl)",
+          "hash": "cd87c1a8cd8bc137673a7fb057e2142e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman Special (Taiwan) (English Logo) (Unl)",
+          "hash": "25044d56bc18ad8b66a726c2f9d0b26b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

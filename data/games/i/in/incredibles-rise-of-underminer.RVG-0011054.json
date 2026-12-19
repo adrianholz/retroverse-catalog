@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011054",
+  "title": "The Incredibles - Rise of the Underminer",
+  "developer": "Helixe",
+  "releases": [
+    {
+      "id": "RVR-0011291",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Incredibles, The - Rise of the Underminer (Europe) (En,Fr,De,Es,It,Nl,Pt)",
+          "hash": "3908543e922f3185cd0b73cb774e0738",
+          "serial": "BIQX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Incredibles, The - Rise of the Underminer (USA, Europe)",
+          "hash": "50d0ca20b90c0b2e46fe5a33d9ea6d8b",
+          "serial": "BIQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0009010",
+  "title": "Monster Traveler",
+  "year": 2002,
+  "releases": [
+    {
+      "id": "RVR-0009225",
+      "system": "gbc",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Monster Traveler (Japan) (Possible Proto)",
+          "hash": "83e34702e7c38cd36b506d1084e5ab97",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Traveler (Japan) (Rev 1)",
+          "hash": "9d1067c75dcbce5aacabacabb06b95c4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

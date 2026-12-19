@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038983",
+  "title": "Sidewinder F",
+  "releases": [
+    {
+      "id": "RVR-0039647",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Sidewinder F (Japan)",
+          "serial": "SLPS-25076",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sidewinder F (Japan) (Taikenban)",
+          "serial": "PAPX-90224",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sidewinder F (Korea)",
+          "serial": "SLPM-67538",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011141",
+  "title": "Kim Possible 2 - Drakken's Demise",
+  "year": 2004,
+  "developer": "Artificial Mind & Movement",
+  "releases": [
+    {
+      "id": "RVR-0011378",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Kim Possible 2 - Drakken's Demise (Europe) (En,Fr,De,Es)",
+          "hash": "05da8d783575896e54f15104f1e87035",
+          "serial": "BKMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kim Possible 2 - Drakken's Demise (USA) (En,Fr)",
+          "hash": "5bec89f235c7a558f7f79d1760d648da",
+          "serial": "BKME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

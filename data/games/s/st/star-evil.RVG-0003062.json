@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003062",
+  "title": "Star Evil",
+  "releases": [
+    {
+      "id": "RVR-0003062",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Star Evil (World) (NESDev 2017) (Aftermarket) (Unl)",
+          "hash": "61d8bbb2b37a3cf30bfdca21f948dda8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Evil (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "1e0df2d2b13b05517e9b6d5ecea93b4e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

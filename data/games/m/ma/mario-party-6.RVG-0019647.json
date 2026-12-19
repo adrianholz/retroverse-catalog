@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019647",
+  "title": "Mario Party 6",
+  "releases": [
+    {
+      "id": "RVR-0019898",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Mario Party 6 (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GP6P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 6 (Japan)",
+          "serial": "DL-DOL-GP6J-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 6 (USA)",
+          "serial": "DL-DOL-GP6E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

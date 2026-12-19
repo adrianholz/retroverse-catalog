@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041090",
+  "title": "Fracture",
+  "releases": [
+    {
+      "id": "RVR-0041754",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Fracture (Europe) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "BLES-00329",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fracture (Japan)",
+          "serial": "BLJS-10037",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fracture (Korea) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "BLKS-20025",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fracture (USA) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "BLUS-30184",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

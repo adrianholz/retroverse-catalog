@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0016098",
+  "title": "Pokemon - SoulSilver Version",
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0016348",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Pokemon - SoulSilver Version (Europe)",
+          "serial": "IPGE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - SoulSilver Version (USA, Australia)",
+          "serial": "IPGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0005965",
+  "title": "Zelda II - The Adventure of Link",
+  "releases": [
+    {
+      "id": "RVR-0006011",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Zelda II - The Adventure of Link (World) (REV-G) (NES Conversion) (Aftermarket) (Unl)",
+          "hash": "c611796c835fd1c4ac56632b7be832e0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zelda II - The Adventure of Link (World) (REV-H) (NES Conversion) (Aftermarket) (Unl)",
+          "hash": "5090bba6065a550607591c6e6ff9f01c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

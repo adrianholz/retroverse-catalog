@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015061",
+  "title": "Madagascar Kartz",
+  "releases": [
+    {
+      "id": "RVR-0015311",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Madagascar Kartz (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "serial": "BMDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madagascar Kartz (USA) (En,Fr)",
+          "serial": "BMDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

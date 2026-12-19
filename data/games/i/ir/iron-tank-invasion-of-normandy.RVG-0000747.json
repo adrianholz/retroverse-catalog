@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0000747",
+  "title": "Iron Tank - The Invasion of Normandy",
+  "year": 1988,
+  "releases": [
+    {
+      "id": "RVR-0000747",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Iron Tank - The Invasion of Normandy (Europe)",
+          "hash": "5eb2741a0030a1adab646c8239e48236",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Iron Tank - The Invasion of Normandy (USA)",
+          "hash": "dae763df85b5f2746b0ce26fa2cebbcf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

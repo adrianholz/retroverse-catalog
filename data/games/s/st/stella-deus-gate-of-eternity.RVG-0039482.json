@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039482",
+  "title": "Stella Deus - The Gate of Eternity",
+  "releases": [
+    {
+      "id": "RVR-0040146",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Stella Deus - The Gate of Eternity (Europe)",
+          "serial": "SLES-53765",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stella Deus - The Gate of Eternity (USA)",
+          "serial": "SLUS-21132",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stella Deus - The Gate of Eternity (USA) (Trade Demo)",
+          "serial": "SLUS-28050",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

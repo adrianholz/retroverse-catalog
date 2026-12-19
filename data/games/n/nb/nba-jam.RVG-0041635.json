@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041635",
+  "title": "NBA Jam",
+  "releases": [
+    {
+      "id": "RVR-0042299",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "NBA Jam (Europe)",
+          "serial": "BLES-01162",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Jam (USA)",
+          "serial": "BLUS-30696",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

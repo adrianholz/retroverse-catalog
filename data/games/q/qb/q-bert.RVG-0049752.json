@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0049752",
+  "title": "Q-bert",
+  "developer": "D. Gottlieb & Co.",
+  "releases": [
+    {
+      "id": "RVR-0050490",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Q-bert (USA)",
+          "hash": "ce44d14341fcc5e7e4fb7a04f77ffec9",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053235",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Q-bert (USA)",
+          "hash": "249e88fa4361edea2a98056954371c72",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053401",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Q-bert (USA, Europe)",
+          "hash": "91cf4a3575c0d3cf1035174f06a36f67",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

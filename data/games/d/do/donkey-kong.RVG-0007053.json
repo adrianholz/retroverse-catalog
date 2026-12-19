@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0007053",
+  "title": "Donkey Kong",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0007140",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Donkey Kong (Japan, USA) (En) (SGB Enhanced)",
+          "hash": "60e55697da19bb160316ec290a7a7437",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong (World) (Rev 1) (SGB Enhanced)",
+          "hash": "4859ec2b18c4fabf489eb570c1d7d326",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

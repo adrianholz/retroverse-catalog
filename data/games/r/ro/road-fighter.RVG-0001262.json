@@ -1,0 +1,55 @@
+{
+  "id": "RVG-0001262",
+  "title": "Road Fighter",
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0001262",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Road Fighter (Europe)",
+          "hash": "98e6ceaaf5eaf6fec679be36b208318d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Road Fighter (Japan) (En)",
+          "hash": "efceb99991929decd1bb19fbe1ef4a38",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0022582",
+      "system": "sg1000",
+      "versions": [
+        {
+          "name": "Road Fighter (Taiwan) (Chinese Logo) (Unl)",
+          "hash": "e872bbe06fcee32e53fb9e11b61fe762",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Road Fighter (Taiwan) (English Logo) (Unl)",
+          "hash": "be975a2510125ff4b545bb162826ef26",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023250",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Road Fighter (Korea) (En) (Unl)",
+          "hash": "0e52a43c9a02ad26e2526706091dc78d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Road Fighter (World) (v1.2) (Aftermarket) (Unl)",
+          "hash": "8e44c1c5de1fdd2f8da7efe39726df88",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

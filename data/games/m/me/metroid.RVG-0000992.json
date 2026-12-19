@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0000992",
+  "title": "Metroid",
+  "year": 1986,
+  "releases": [
+    {
+      "id": "RVR-0000992",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Metroid (Europe)",
+          "hash": "51ab2ffd8583eaea3a92f6ff67d9e6ac",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid (Europe) (Virtual Console)",
+          "hash": "dcfd55a64ddf58fc9d90db2cfdc84ec2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid (USA)",
+          "hash": "b2d2d9ed68b3e5e0d29053ea525bd37c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid (USA) (Virtual Console)",
+          "hash": "2cf9b5d61a09460f29037593e0024cd5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

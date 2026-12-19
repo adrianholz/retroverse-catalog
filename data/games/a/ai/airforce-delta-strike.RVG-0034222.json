@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034222",
+  "title": "AirForce Delta Strike",
+  "releases": [
+    {
+      "id": "RVR-0034886",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "AirForce Delta Strike (Korea)",
+          "serial": "SLKA-25133",
+          "source": "libretro-database"
+        },
+        {
+          "name": "AirForce Delta Strike (USA)",
+          "serial": "SLUS-20703",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

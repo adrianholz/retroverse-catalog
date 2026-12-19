@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001196",
+  "title": "Popeye",
+  "releases": [
+    {
+      "id": "RVR-0001196",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Popeye (Japan)",
+          "hash": "170adb71cbbaa754008345d623eb804c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Popeye (World) (Rev 1)",
+          "hash": "c910907266b762500c7993a7cce2c63d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

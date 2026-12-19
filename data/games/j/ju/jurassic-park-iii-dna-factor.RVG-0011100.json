@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0011100",
+  "title": "Jurassic Park III - The DNA Factor",
+  "year": 2001,
+  "releases": [
+    {
+      "id": "RVR-0011337",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Jurassic Park III - The DNA Factor (Europe) (En,Fr,De,Es,It)",
+          "hash": "534b46bba804c9a81e9c20472c292e87",
+          "serial": "ADNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park III - The DNA Factor (USA)",
+          "hash": "d596b05b4f52d2880f36db3e7ec9a8e5",
+          "serial": "ADNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0022336",
+  "title": "Ace of Aces",
+  "year": 1988,
+  "developer": "Artech Studios",
+  "releases": [
+    {
+      "id": "RVR-0022591",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Ace of Aces (Europe, Brazil) (En)",
+          "hash": "ce26b4372655f35f1b7c9d0c3b700f93",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050527",
+      "system": "atari7800",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Ace of Aces (Europe)",
+          "hash": "aadde920b3aaba03bc10b40bd0619c94",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ace of Aces (USA)",
+          "hash": "0be996d25144966d5541c9eb4919b289",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

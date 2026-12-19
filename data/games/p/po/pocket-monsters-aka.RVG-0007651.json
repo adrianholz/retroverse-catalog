@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007651",
+  "title": "Pocket Monsters - Aka",
+  "year": 1996,
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0007807",
+      "system": "gb",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Pocket Monsters - Aka (Japan) (Rev 1) (SGB Enhanced)",
+          "hash": "4c44844f8d5aa3305a0cf2c95cf96333",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Monsters - Aka (Japan) (SGB Enhanced)",
+          "hash": "912d4f77d118390a2e2c42b2016a19d4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

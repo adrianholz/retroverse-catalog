@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035512",
+  "title": "Evil Dead - Regeneration",
+  "releases": [
+    {
+      "id": "RVR-0036176",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Evil Dead - Regeneration (Europe)",
+          "serial": "SLES-53457",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Evil Dead - Regeneration (Korea)",
+          "serial": "SLKA-25306",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Evil Dead - Regeneration (USA)",
+          "serial": "SLUS-21048",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

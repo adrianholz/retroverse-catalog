@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0048734",
+  "title": "Loom",
+  "releases": [
+    {
+      "id": "RVR-0049427",
+      "system": "pcenginecd",
+      "versions": [
+        {
+          "name": "Loom (Japan)",
+          "serial": "JCCD2009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Loom (USA)",
+          "serial": "TGXCD1017",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

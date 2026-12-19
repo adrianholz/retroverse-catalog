@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0043598",
+  "title": "LEGO Indiana Jones 2 - The Adventure Continues",
+  "releases": [
+    {
+      "id": "RVR-0044262",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "LEGO Indiana Jones 2 - The Adventure Continues (Europe) (En,Fr,De,Es,It,Pt)",
+          "serial": "ULES-01370, ULES-013702",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Indiana Jones 2 - The Adventure Continues (USA) (En,Fr,Es)",
+          "serial": "ULUS-10487",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0006472",
+  "title": "Kirby 64 - The Crystal Shards",
+  "year": 2000,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0006518",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Kirby 64 - The Crystal Shards (Europe)",
+          "hash": "a44b7a612964a6d6139d0426e569d9c9",
+          "serial": "NK4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby 64 - The Crystal Shards (USA)",
+          "hash": "d33e4254336383a17ff4728360562ada",
+          "serial": "NK4E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby 64 - The Crystal Shards (USA) (LodgeNet)",
+          "hash": "79748edc4fd32e263c5a18d73b519736",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

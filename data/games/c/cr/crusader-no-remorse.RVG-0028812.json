@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028812",
+  "title": "Crusader - No Remorse",
+  "releases": [
+    {
+      "id": "RVR-0029476",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Crusader - No Remorse (Europe)",
+          "serial": "SLES-00587",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crusader - No Remorse (France)",
+          "serial": "SLES-00588",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crusader - No Remorse (Germany)",
+          "serial": "SLES-00589",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crusader - No Remorse (USA)",
+          "serial": "SLUS-00268",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

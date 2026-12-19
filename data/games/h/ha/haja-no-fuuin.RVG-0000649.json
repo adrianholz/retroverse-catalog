@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0000649",
+  "title": "Haja no Fuuin",
+  "year": 1987,
+  "developer": "Kogado",
+  "releases": [
+    {
+      "id": "RVR-0000649",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Haja no Fuuin (Japan)",
+          "hash": "7757552a861c5de3f7752e1c073e05de",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0022747",
+      "system": "mastersystem",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Haja no Fuuin (Japan)",
+          "hash": "b54989c58520516f4c10ce4e7a446725",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

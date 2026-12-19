@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006625",
+  "title": "Road Rash 64",
+  "year": 1999,
+  "developer": "Pacific Coast Power & Light",
+  "releases": [
+    {
+      "id": "RVR-0006671",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Road Rash 64 (Europe)",
+          "hash": "ad922dae446a301e1aafe1dfbad75a2e",
+          "serial": "NROP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Road Rash 64 (USA)",
+          "hash": "28c2373f6d831eec81f6146a809e701b",
+          "serial": "NROE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0032975",
+  "title": "Spyro the Dragon",
+  "releases": [
+    {
+      "id": "RVR-0033639",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Spyro the Dragon (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SCES-01438",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spyro the Dragon (Japan)",
+          "serial": "SCPS-10085",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spyro the Dragon (Japan, Asia) (Shokai Genteiban)",
+          "serial": "SCPS-10083, SCPS-45395",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spyro the Dragon (USA)",
+          "serial": "SCUS-94228, SCUS-94228CE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

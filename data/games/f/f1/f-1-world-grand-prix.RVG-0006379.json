@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0006379",
+  "title": "F-1 World Grand Prix",
+  "year": 1998,
+  "developer": "Paradigm Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0006425",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "F-1 World Grand Prix (Europe)",
+          "hash": "fac450eaff8fa46a1414db02e6eeab9f",
+          "serial": "NFWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-1 World Grand Prix (France)",
+          "hash": "35f6c42d5a9284688284c24250f4d6be",
+          "serial": "NFWF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-1 World Grand Prix (Germany)",
+          "hash": "a8c78454c70bd73375aaf69c4078d5da",
+          "serial": "NFWD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-1 World Grand Prix (Japan)",
+          "hash": "f248f0aae609111ba9dff9fd7afbc485",
+          "serial": "NFWJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-1 World Grand Prix (USA)",
+          "hash": "a81b1de864df3f4bb0903760be673f21",
+          "serial": "NFWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006525",
+  "title": "Monster Truck Madness 64",
+  "year": 1999,
+  "developer": "Edge of Reality",
+  "releases": [
+    {
+      "id": "RVR-0006571",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Monster Truck Madness 64 (Europe) (En,Fr,De,Es,It)",
+          "hash": "e3b408997d7db91f8219f168c6d57d26",
+          "serial": "NM3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Truck Madness 64 (USA)",
+          "hash": "514d61d3b3d5e6326869783eb2e84a00",
+          "serial": "NM3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

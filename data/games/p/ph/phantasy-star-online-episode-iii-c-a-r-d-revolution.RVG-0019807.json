@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019807",
+  "title": "Phantasy Star Online Episode III - C.A.R.D. Revolution",
+  "releases": [
+    {
+      "id": "RVR-0020058",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Phantasy Star Online Episode III - C.A.R.D. Revolution (Europe) (En,Ja,Fr,De,Es)",
+          "serial": "DL-DOL-GPSP-EUR, DL-DOL-GPSP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star Online Episode III - C.A.R.D. Revolution (Japan)",
+          "serial": "DL-DOL-GPSJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star Online Episode III - C.A.R.D. Revolution (Japan) (Trial Edition)",
+          "serial": "DL-DOL-DPSJ-DIS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star Online Episode III - C.A.R.D. Revolution (USA) (En,Ja)",
+          "serial": "DL-DOL-GPSE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

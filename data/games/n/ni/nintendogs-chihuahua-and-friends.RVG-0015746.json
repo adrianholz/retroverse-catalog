@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0015746",
+  "title": "Nintendogs - Chihuahua & Friends",
+  "releases": [
+    {
+      "id": "RVR-0015996",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Nintendogs - Chihuahua & Friends (Europe) (En,Fr,De,Es,It)",
+          "serial": "AD2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nintendogs - Chihuahua & Friends (Japan)",
+          "serial": "AD2J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nintendogs - Chihuahua & Friends (Japan) (Rev 1)",
+          "serial": "AD2J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nintendogs - Chihuahua & Friends (USA)",
+          "serial": "AD2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

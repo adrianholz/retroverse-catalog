@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002872",
+  "title": "Rad Racket - Deluxe Tennis II",
+  "releases": [
+    {
+      "id": "RVR-0002872",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Rad Racket - Deluxe Tennis II (Taiwan) (En) (Unl)",
+          "hash": "6d44b2b0e95fbe0a52c729e3eaaf6e10",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rad Racket - Deluxe Tennis II (USA) (Unl)",
+          "hash": "872d694079c870777358e48c1b66e150",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

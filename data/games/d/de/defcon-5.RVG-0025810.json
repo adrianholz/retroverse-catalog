@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025810",
+  "title": "Defcon 5",
+  "releases": [
+    {
+      "id": "RVR-0026474",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Defcon 5 (Europe)",
+          "serial": "T-25401H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Defcon 5 (France)",
+          "serial": "T-25401H-09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Defcon 5 (Japan)",
+          "serial": "T-24101G",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

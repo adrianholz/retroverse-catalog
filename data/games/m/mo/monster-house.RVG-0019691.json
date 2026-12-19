@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019691",
+  "title": "Monster House",
+  "releases": [
+    {
+      "id": "RVR-0019942",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Monster House (Europe)",
+          "serial": "DL-DOL-GK5P-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster House (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GK5X-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster House (USA) (En,Fr)",
+          "serial": "DL-DOL-GK5E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

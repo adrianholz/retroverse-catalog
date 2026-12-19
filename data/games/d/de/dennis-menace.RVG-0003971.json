@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0003971",
+  "title": "Dennis the Menace",
+  "year": 1993,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0003994",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Dennis the Menace (USA)",
+          "hash": "0ef71b727646941dfa63b8e4c259038f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007130",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Dennis the Menace (USA)",
+          "hash": "f064bd662fdcb40a9f6926cc3baee116",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

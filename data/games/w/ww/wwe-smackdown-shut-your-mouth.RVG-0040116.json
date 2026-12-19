@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040116",
+  "title": "WWE SmackDown! Shut Your Mouth",
+  "releases": [
+    {
+      "id": "RVR-0040780",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "WWE SmackDown! Shut Your Mouth (Europe)",
+          "serial": "SLES-51283",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown! Shut Your Mouth (Korea)",
+          "serial": "SLKA-25030",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown! Shut Your Mouth (USA)",
+          "serial": "SLUS-20483",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

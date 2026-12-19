@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025586",
+  "title": "World Cup USA '94",
+  "releases": [
+    {
+      "id": "RVR-0026250",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "World Cup USA '94 (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv)",
+          "serial": "T-79025-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Cup USA '94 (USA) (En,Fr,De,Es,It,Nl,Pt,Sv)",
+          "serial": "T-79025",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

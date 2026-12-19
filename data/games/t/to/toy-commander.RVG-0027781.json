@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027781",
+  "title": "Toy Commander",
+  "releases": [
+    {
+      "id": "RVR-0028445",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Toy Commander (Europe) (En,Fr,De,Es)",
+          "serial": "950-0011-50, MK-51020-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toy Commander (USA) (En,Fr,De,Es)",
+          "serial": "51020",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

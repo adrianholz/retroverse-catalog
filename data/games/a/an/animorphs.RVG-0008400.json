@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008400",
+  "title": "Animorphs",
+  "year": 2000,
+  "developer": "Run and Gun!",
+  "releases": [
+    {
+      "id": "RVR-0008592",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Animorphs (Europe) (En,Fr,De,Es,It)",
+          "hash": "6d9ab3b90805908d732c275157e29c79",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Animorphs (USA)",
+          "hash": "12e82cb028ed40cdc0c80b2d2e3cf0cb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

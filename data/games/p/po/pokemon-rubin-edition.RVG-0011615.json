@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0011615",
+  "title": "Pokemon - Rubin-Edition",
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0011857",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Pokemon - Rubin-Edition (Germany)",
+          "hash": "1af28ea547d4116dc752c93f7f694239",
+          "serial": "AXVD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - Rubin-Edition (Germany) (Debug Version)",
+          "hash": "a93c24b102f9ffbd5676e18f2e4cb33c",
+          "serial": "AXVD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - Rubin-Edition (Germany) (Rev 1)",
+          "hash": "9aa6ac6fd369a686373a2e1bf8bb6aa3",
+          "serial": "AXVD",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

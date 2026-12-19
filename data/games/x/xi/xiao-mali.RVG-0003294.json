@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0003294",
+  "title": "Xiao Mali",
+  "releases": [
+    {
+      "id": "RVR-0003294",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Xiao Mali (Taiwan) (En) (C&E) (Unl)",
+          "hash": "c164b7374d106f84ef6f94951c6f62e8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xiao Mali (Taiwan) (En) (Idea-Tek) (Unl)",
+          "hash": "6f05a41a3e2b280b14b84ced3e225749",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xiao Mali (Taiwan) (En) (Nei-Hu) (Unl)",
+          "hash": "daebf09a0cfd92750258fbb94d305c43",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xiao Mali (USA) (Proto) (Unl)",
+          "hash": "283dcfcc193d25e5212bab3c1f908c20",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

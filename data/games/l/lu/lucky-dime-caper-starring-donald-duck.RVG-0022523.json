@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0022523",
+  "title": "The Lucky Dime Caper Starring Donald Duck",
+  "year": 1991,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022785",
+      "system": "mastersystem",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Lucky Dime Caper Starring Donald Duck, The (Europe, Brazil) (En)",
+          "hash": "653f10042a5ee5854ccf971456641a4d",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023538",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Lucky Dime Caper Starring Donald Duck, The (USA, Europe, Brazil) (En)",
+          "hash": "78a7964b341ccc4379a837ee998805c7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

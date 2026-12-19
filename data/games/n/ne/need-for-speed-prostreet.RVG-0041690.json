@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041690",
+  "title": "Need for Speed - ProStreet",
+  "releases": [
+    {
+      "id": "RVR-0042354",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Need for Speed - ProStreet (Europe)",
+          "serial": "BLES-00175",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)",
+          "serial": "BLES-00176",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (Japan)",
+          "serial": "BLJM-60059",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (Russia)",
+          "serial": "BLES-00177",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - ProStreet (USA)",
+          "serial": "BLUS-30066, BLUS-30066GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

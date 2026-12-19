@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0049175",
+  "title": "David Crane's Pitfall II - Lost Caverns",
+  "year": 1983,
+  "developer": "Activision",
+  "releases": [
+    {
+      "id": "RVR-0049873",
+      "system": "atari2600",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "David Crane's Pitfall II - Lost Caverns (USA)",
+          "hash": "6d842c96d5a01967be9680080dd5be54",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050448",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "David Crane's Pitfall II - Lost Caverns (USA)",
+          "hash": "7c27d225a13e178610babf331a0759c0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

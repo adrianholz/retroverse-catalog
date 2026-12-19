@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0036891",
+  "title": "Lara Croft Tomb Raider - Legend",
+  "releases": [
+    {
+      "id": "RVR-0037555",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Lara Croft Tomb Raider - Legend (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES---53908, SLES-53908-P, SLES-53908-P2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lara Croft Tomb Raider - Legend (Japan)",
+          "serial": "SLPM-66558, SLPS-25945",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lara Croft Tomb Raider - Legend (Japan) (Taikenban)",
+          "serial": "SLPM-61155",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lara Croft Tomb Raider - Legend (USA) (En,Fr,Es)",
+          "serial": "SLUS-21203",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

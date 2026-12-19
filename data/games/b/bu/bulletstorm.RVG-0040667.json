@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040667",
+  "title": "Bulletstorm",
+  "releases": [
+    {
+      "id": "RVR-0041331",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Bulletstorm (Europe, Australia) (En,Fr,De,Es,It,Pl,Ru)",
+          "serial": "BLES-01134",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bulletstorm (Germany) (En,De)",
+          "serial": "BLES-01212",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bulletstorm (Japan)",
+          "serial": "BLJM-60317",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bulletstorm (USA, Korea) (En,Ja,Fr,De,Es,It,Pl,Ru)",
+          "serial": "BLKS-20259, BLUS-30651",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

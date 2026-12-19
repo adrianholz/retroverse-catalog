@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0046936",
+  "title": "Hard Drive Transfer Disc",
+  "releases": [
+    {
+      "id": "RVR-0047600",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Hard Drive Transfer Disc (Europe)",
+          "serial": "XI-2001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hard Drive Transfer Disc (Europe) (Rev 1)",
+          "serial": "XI-2001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hard Drive Transfer Disc (USA)",
+          "serial": "XI-2001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hard Drive Transfer Disc (USA) (Rev 1)",
+          "serial": "XI-2001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

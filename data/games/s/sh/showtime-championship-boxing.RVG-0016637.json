@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016637",
+  "title": "Showtime Championship Boxing",
+  "releases": [
+    {
+      "id": "RVR-0016887",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Showtime Championship Boxing (Europe) (En,Fr,De,Es,It)",
+          "serial": "YSYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Showtime Championship Boxing (USA)",
+          "serial": "YSYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

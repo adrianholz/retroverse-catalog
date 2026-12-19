@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022701",
+  "title": "X-Men - Mojo World",
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022971",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "X-Men - Mojo World (Brazil) (En)",
+          "hash": "758a1e837e51669700c0a2379e90d993",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023770",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "X-Men - Mojo World (USA)",
+          "hash": "ca15f2ba2507ebd836c42d9d10231eb1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

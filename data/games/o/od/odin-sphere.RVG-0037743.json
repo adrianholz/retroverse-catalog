@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0037743",
+  "title": "Odin Sphere",
+  "releases": [
+    {
+      "id": "RVR-0038407",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Odin Sphere (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-55110",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Odin Sphere (Japan)",
+          "serial": "SLPM-66474, SLPM-74259",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Odin Sphere (Korea)",
+          "serial": "SCKA-20107",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Odin Sphere (USA)",
+          "serial": "SLUS-21577, SLUS-21577GH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Odin Sphere (USA) (Trade Demo)",
+          "serial": "SLUS-28065",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048173",
+  "title": "Alien Crush",
+  "year": 1988,
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0048837",
+      "system": "pcengine",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Alien Crush (Japan) (En)",
+          "hash": "6697cf388dd28e67c92276ce598dbec8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien Crush (USA)",
+          "hash": "0088d1d20861490677edb147d2de60bd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

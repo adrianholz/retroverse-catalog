@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0023354",
+  "title": "Woody Pop",
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0023761",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Woody Pop (Japan) (En)",
+          "hash": "c017baf7fa0de71219dfab91caa59f8f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Woody Pop (USA, Europe, Brazil) (En)",
+          "hash": "a23e89266ddad3c856e7401d04a49c6c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

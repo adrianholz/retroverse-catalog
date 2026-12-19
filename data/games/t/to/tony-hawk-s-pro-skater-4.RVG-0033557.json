@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033557",
+  "title": "Tony Hawk's Pro Skater 4",
+  "releases": [
+    {
+      "id": "RVR-0034221",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tony Hawk's Pro Skater 4 (Europe)",
+          "serial": "SLES-03954",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 4 (France)",
+          "serial": "SLES-03956-P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 4 (Germany)",
+          "serial": "SLES-03955",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 4 (USA)",
+          "serial": "SLUS-01485, SLUS-01485GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "RVG-0023467",
+  "title": "Aladdin",
+  "year": 1993,
+  "releases": [
+    {
+      "id": "RVR-0023888",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Aladdin (Europe)",
+          "hash": "9fbca26577b356e31c93ec55422697aa",
+          "serial": "MK-1058-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aladdin (Japan)",
+          "hash": "d20edfb6060bd750de56f2887356f59b",
+          "serial": "G-4111-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aladdin (USA)",
+          "hash": "a6fc42bd5d19e36e5d8a2d8c4f4e9d23",
+          "serial": "MK-1058-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aladdin (USA) (Final Cut)",
+          "hash": "aad85dbd002f68e59bea74942011ecf1",
+          "serial": "MK-1058-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aladdin (World) (En) (Disney Classic Games)",
+          "hash": "f182a37fdaec5bf065fa34ca9c468883",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aladdin (World) (Ja) (Disney Classic Games)",
+          "hash": "75db93dbcacdfbe1feb261cab0b4bb7d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

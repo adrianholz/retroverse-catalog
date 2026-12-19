@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013093",
+  "title": "Bust-A-Move DS",
+  "releases": [
+    {
+      "id": "RVR-0013343",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Bust-A-Move DS (Europe)",
+          "serial": "ABTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bust-A-Move DS (USA)",
+          "serial": "ABTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041620",
+  "title": "NBA 2K10",
+  "releases": [
+    {
+      "id": "RVR-0042284",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "NBA 2K10 (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "BLES-00655",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K10 (Japan) (En,Fr,De,Es,It)",
+          "serial": "BLJS-10064",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K10 (USA, Korea) (En,Fr,De,Es,It)",
+          "serial": "BLKS-20144, BLUS-30402",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001673",
+  "title": "Virus",
+  "releases": [
+    {
+      "id": "RVR-0001673",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Virus (USA) (Proto 1)",
+          "hash": "9d7eecaa5731ced18f6ad9b6591a4411",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virus (USA) (Proto 2)",
+          "hash": "0da7c7ea9a12c80a92475e2117febebf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

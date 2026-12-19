@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005449",
+  "title": "Super Ninja-kun",
+  "year": 1994,
+  "developer": "Jaleco",
+  "releases": [
+    {
+      "id": "RVR-0005488",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Super Ninja-kun (Japan)",
+          "hash": "ebbf4d87c6bf5256398d9b028bb0b9ab",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Ninja-kun (Japan) (6-1)",
+          "hash": "af7582ecc80e950295d5a9f3fb8ecc48",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Ninja-kun (Japan) (6-29)",
+          "hash": "57b53c8815a08ecaa986c96821453bc8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

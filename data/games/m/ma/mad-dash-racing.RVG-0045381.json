@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0045381",
+  "title": "Mad Dash Racing",
+  "releases": [
+    {
+      "id": "RVR-0046045",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Mad Dash Racing (Europe) (En,Fr,De,Es,It)",
+          "serial": "ES-001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mad Dash Racing (Japan)",
+          "serial": "ES-001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mad Dash Racing (Korea)",
+          "serial": "ES-001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mad Dash Racing (USA)",
+          "serial": "ES-001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

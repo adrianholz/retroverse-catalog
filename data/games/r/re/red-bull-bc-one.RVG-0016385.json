@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016385",
+  "title": "Red Bull BC One",
+  "releases": [
+    {
+      "id": "RVR-0016635",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Red Bull BC One (Europe) (En,Fr,De,Es,It)",
+          "serial": "CRDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Bull BC One (USA) (En,Fr,De,Es,It)",
+          "serial": "CRDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

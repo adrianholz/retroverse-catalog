@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0051508",
+  "title": "Chaos Control",
+  "releases": [
+    {
+      "id": "RVR-0052310",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Chaos Control (Europe)",
+          "serial": "810-0200",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chaos Control (Europe) (Rev 1)",
+          "serial": "810-0200, 810-0223",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chaos Control (France)",
+          "serial": "812-0035",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chaos Control (Germany)",
+          "serial": "813-0110",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chaos Control (USA)",
+          "serial": "310-690-137-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

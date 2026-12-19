@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031075",
+  "title": "Mega Man Legends",
+  "releases": [
+    {
+      "id": "RVR-0031739",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Mega Man Legends (Europe)",
+          "serial": "SLES-01485",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man Legends (USA)",
+          "serial": "SLUS-00603, SLUS-00603GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

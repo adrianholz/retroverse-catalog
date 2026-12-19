@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039384",
+  "title": "Soulcalibur II",
+  "releases": [
+    {
+      "id": "RVR-0040048",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Soulcalibur II (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51799",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur II (Japan, Asia)",
+          "serial": "SCAJ-20023, SLPS-25230",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur II (Korea)",
+          "serial": "SCKA-20016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur II (USA)",
+          "serial": "SLUS-20643, SLUS-20643GH, SLUS-20643P3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0006365",
+  "title": "Dr. Mario 64",
+  "year": 2001,
+  "developer": "Nintendo R&D1",
+  "releases": [
+    {
+      "id": "RVR-0006411",
+      "system": "n64",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Dr. Mario 64 (USA)",
+          "hash": "1a7936367413e5d6874abda6d623ad32",
+          "serial": "NN6E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dr. Mario 64 (USA) (LodgeNet)",
+          "hash": "697db27690b4f031cf91f28bc445a29f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

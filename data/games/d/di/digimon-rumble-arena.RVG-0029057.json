@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029057",
+  "title": "Digimon Rumble Arena",
+  "releases": [
+    {
+      "id": "RVR-0029721",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Digimon Rumble Arena (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-03841",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Digimon Rumble Arena (USA)",
+          "serial": "SLUS-01404, SLUS-01404GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

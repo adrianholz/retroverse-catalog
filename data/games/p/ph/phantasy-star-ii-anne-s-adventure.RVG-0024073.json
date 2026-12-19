@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024073",
+  "title": "Phantasy Star II - Anne's Adventure",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0024636",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Phantasy Star II - Anne's Adventure (Japan) (Game no Kanzume Vol. 2)",
+          "hash": "98c51bccc17af7bac4ad7be85936f627",
+          "serial": "00054503-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star II - Anne's Adventure (Japan) (Sega Game Toshokan)",
+          "hash": "10195dfcde401acafd406f2640e384de",
+          "serial": "00054503-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

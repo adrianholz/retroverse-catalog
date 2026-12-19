@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0043007",
+  "title": "Disney-Pixar Toy Story 3",
+  "releases": [
+    {
+      "id": "RVR-0043671",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Disney-Pixar Toy Story 3 (Europe) (En,Es) (v1.01)",
+          "serial": "ULES-01406",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Toy Story 3 (Europe) (En,Es) (v2.00)",
+          "serial": "ULES-01406",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Toy Story 3 (Europe) (Fr,De,It,Nl)",
+          "serial": "ULES-01405",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Toy Story 3 (USA) (En,Fr,Es)",
+          "serial": "ULUS-10507",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

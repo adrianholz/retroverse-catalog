@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0021362",
+  "title": "MySims",
+  "releases": [
+    {
+      "id": "RVR-0021613",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "MySims (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RSIP-EUR, RVL-RSIP-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MySims (USA, Canada) (En,Fr,Es)",
+          "serial": "RVL-RSIE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

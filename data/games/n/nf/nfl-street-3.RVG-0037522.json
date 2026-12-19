@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037522",
+  "title": "NFL Street 3",
+  "releases": [
+    {
+      "id": "RVR-0038186",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "NFL Street 3 (Europe, Australia)",
+          "serial": "SLES-54379",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NFL Street 3 (USA)",
+          "serial": "SLUS-21482",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

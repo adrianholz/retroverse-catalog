@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005747",
+  "title": "Whizz",
+  "year": 1996,
+  "developer": "Flair Software",
+  "releases": [
+    {
+      "id": "RVR-0005791",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Whizz (Europe)",
+          "hash": "dda430eecdcf0de63758193f60eeac0e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Whizz (USA)",
+          "hash": "8a31c324bca731a3f5614e66c371b165",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

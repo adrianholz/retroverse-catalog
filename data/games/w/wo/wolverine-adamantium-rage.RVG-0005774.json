@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005774",
+  "title": "Wolverine - Adamantium Rage",
+  "year": 1994,
+  "developer": "Bits Studios",
+  "releases": [
+    {
+      "id": "RVR-0005818",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Wolverine - Adamantium Rage (Europe)",
+          "hash": "b34d1223d4756aa1074069dd807a237f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wolverine - Adamantium Rage (USA)",
+          "hash": "8d2cfb56c792e03df5b423e73b86fec0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

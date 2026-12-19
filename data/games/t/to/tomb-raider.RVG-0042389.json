@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0042389",
+  "title": "Tomb Raider",
+  "releases": [
+    {
+      "id": "RVR-0043053",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Tomb Raider (Asia, Korea) (En,Zh,Ko)",
+          "serial": "BCAS-20272, BCKS-10241, BCKS-10262",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider (Europe) (En,Ar)",
+          "serial": "BLES-01834",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider (Europe) (En,Fr,De,Es,It,Nl,Pt)",
+          "serial": "BLES-01780",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider (Japan)",
+          "serial": "BLJM-60557",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider (Russia) (En,Pl,Ru)",
+          "serial": "BLES-01781/RUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31036",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

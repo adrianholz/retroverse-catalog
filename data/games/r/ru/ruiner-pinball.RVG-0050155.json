@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0050155",
+  "title": "Ruiner Pinball",
+  "year": 1995,
+  "developer": "High Voltage Software",
+  "releases": [
+    {
+      "id": "RVR-0050945",
+      "system": "jaguar",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Ruiner Pinball (USA, Europe)",
+          "hash": "60b7ae4d465e8577a3134f3c35929cef",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ruiner Pinball (USA, Europe)",
+          "hash": "c162738bf2c602144d78987498c68a49",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

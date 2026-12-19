@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007436",
+  "title": "Medarot - Kabuto Version",
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0007569",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Medarot - Kabuto Version (Japan) (Rev 1) (SGB Enhanced)",
+          "hash": "78c568cbfff6314b1416880d9efaeca6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medarot - Kabuto Version (Japan) (SGB Enhanced)",
+          "hash": "a849bc6810ae27de442ab9aa354ea594",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

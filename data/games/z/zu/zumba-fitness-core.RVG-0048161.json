@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0048161",
+  "title": "Zumba Fitness Core",
+  "releases": [
+    {
+      "id": "RVR-0048825",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Zumba Fitness Core (Europe)",
+          "serial": "MJ-2032",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zumba Fitness Core (Europe) (En,Es)",
+          "serial": "MJ-2032",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zumba Fitness Core (USA)",
+          "serial": "MJ-2032",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003279",
+  "title": "Wordle",
+  "releases": [
+    {
+      "id": "RVR-0003279",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Wordle (World) (v1.02) (Digital) (Aftermarket) (Unl)",
+          "hash": "be64bb0aae866248093554c923dddb23",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wordle (World) (v1.1) (Digital) (Aftermarket) (Unl)",
+          "hash": "edea63c0999c8712461ece58ac20a7ff",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

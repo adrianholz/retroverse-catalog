@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0030030",
+  "title": "The Granstream Saga",
+  "releases": [
+    {
+      "id": "RVR-0030694",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Granstream Saga, The (Europe)",
+          "serial": "SCES-01107",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Granstream Saga, The (France)",
+          "serial": "SCES-01321",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Granstream Saga, The (Germany)",
+          "serial": "SCES-01322",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Granstream Saga, The (USA)",
+          "serial": "SLUS-00597",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

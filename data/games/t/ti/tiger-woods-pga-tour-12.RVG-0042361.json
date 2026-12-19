@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042361",
+  "title": "Tiger Woods PGA Tour 12",
+  "releases": [
+    {
+      "id": "RVR-0043025",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 12 (Europe)",
+          "serial": "BLES-01177",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 12 (Europe) (Collector's Edition)",
+          "serial": "BLES-01270",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 12 (USA)",
+          "serial": "BLUS-30705",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 12 (USA) (Collector's Edition)",
+          "serial": "BLUS-30752",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

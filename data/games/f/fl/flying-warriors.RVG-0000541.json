@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000541",
+  "title": "Flying Warriors",
+  "year": 1991,
+  "developer": "Culture Brain",
+  "releases": [
+    {
+      "id": "RVR-0000541",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Flying Warriors (USA)",
+          "hash": "cb654601a4059c67177c0cb6414603cf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flying Warriors (USA) (Virtual Console)",
+          "hash": "87b4f733ed1384e4f319dcbc0c55a5db",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

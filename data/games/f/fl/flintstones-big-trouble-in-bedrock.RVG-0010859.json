@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010859",
+  "title": "The Flintstones - Big Trouble in Bedrock",
+  "year": 2001,
+  "developer": "H2O Interactive",
+  "releases": [
+    {
+      "id": "RVR-0011092",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Flintstones, The - Big Trouble in Bedrock (Europe) (En,Fr,De,Es,It)",
+          "hash": "2c66f51bd6546fb780d52f981a57106e",
+          "serial": "AFSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flintstones, The - Big Trouble in Bedrock (USA)",
+          "hash": "a73253d79628d92c2fee1e9d2bbd6ff5",
+          "serial": "AFSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

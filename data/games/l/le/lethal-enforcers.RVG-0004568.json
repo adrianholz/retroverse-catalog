@@ -1,0 +1,55 @@
+{
+  "id": "RVG-0004568",
+  "title": "Lethal Enforcers",
+  "year": 1993,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0004597",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Lethal Enforcers (Europe)",
+          "hash": "42f3084ce3f529b46090b9e1d781717d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lethal Enforcers (Japan)",
+          "hash": "3a33512ae5b1f2047bcd77e1d3e1ce4a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lethal Enforcers (USA)",
+          "hash": "928a0d7feeb4edee8d53203a575968e6",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024425",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Lethal Enforcers (Europe)",
+          "hash": "b837e85dc4a002a511ca4f2a33f4e1be",
+          "serial": "T-95096-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lethal Enforcers (Japan) (En)",
+          "hash": "63038691ac82a02290404745bce53b13",
+          "serial": "T-95073-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lethal Enforcers (USA)",
+          "hash": "849d73aedfd102fae1adc762bfbb6dcd",
+          "serial": "T-95096-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

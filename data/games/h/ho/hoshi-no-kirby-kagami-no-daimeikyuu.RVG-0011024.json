@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011024",
+  "title": "Hoshi no Kirby - Kagami no Daimeikyuu",
+  "year": 2004,
+  "developer": "Flagship",
+  "releases": [
+    {
+      "id": "RVR-0011260",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Hoshi no Kirby - Kagami no Daimeikyuu (Japan) (Rev 1)",
+          "hash": "9937b1fd45c37eec09188c1516da4cea",
+          "serial": "B8KJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hoshi no Kirby - Kagami no Daimeikyuu (Japan) (Rev 1) (Virtual Console)",
+          "hash": "0f0382627e439cf2f308986e3e921a28",
+          "serial": "B8KJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

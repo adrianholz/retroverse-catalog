@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018831",
+  "title": "Shin Megami Tensei IV",
+  "releases": [
+    {
+      "id": "RVR-0019082",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Shin Megami Tensei IV (Japan)",
+          "serial": "CTR-P-AMXJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shin Megami Tensei IV (Taiwan) (Ja)",
+          "serial": "CTR-P-AMXZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shin Megami Tensei IV (USA)",
+          "serial": "CTR-P-AMXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012937",
+  "title": "Ben 10 - Protector of Earth",
+  "releases": [
+    {
+      "id": "RVR-0013187",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Ben 10 - Protector of Earth (Europe)",
+          "serial": "AWOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ben 10 - Protector of Earth (Europe) (En,Fr,De,Es,It)",
+          "serial": "AWOX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ben 10 - Protector of Earth (USA)",
+          "serial": "AWOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

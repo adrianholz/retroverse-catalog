@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006385",
+  "title": "FIFA - Road to World Cup 98",
+  "year": 1997,
+  "developer": "EA Canada",
+  "releases": [
+    {
+      "id": "RVR-0006431",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "FIFA - Road to World Cup 98 (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "hash": "26b18d35984528ae2f90adbb2f2642f7",
+          "serial": "N8IP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA - Road to World Cup 98 (USA) (En,Fr,De,Es,It,Nl,Sv)",
+          "hash": "2c6d146a8473511cfcfbbe8518f49d71",
+          "serial": "N8IE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

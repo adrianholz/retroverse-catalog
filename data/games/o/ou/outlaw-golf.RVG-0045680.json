@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0045680",
+  "title": "Outlaw Golf",
+  "releases": [
+    {
+      "id": "RVR-0046344",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Outlaw Golf (Europe)",
+          "serial": "TM-006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Outlaw Golf (Europe) (En,Fr,De)",
+          "serial": "TM-006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Outlaw Golf (Japan)",
+          "serial": "VU-016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Outlaw Golf (USA)",
+          "serial": "VU-016",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

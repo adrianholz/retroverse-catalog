@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006304",
+  "title": "Bokujou Monogatari 2",
+  "year": 1999,
+  "developer": "Victor Interactive",
+  "releases": [
+    {
+      "id": "RVR-0006350",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Bokujou Monogatari 2 (Japan)",
+          "hash": "1cf31e7f6e0deb2c18c39ddd4eed9e51",
+          "serial": "NYWJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bokujou Monogatari 2 (Japan) (Rev 1)",
+          "hash": "e627b898a7692c08b595a8d2178e34a0",
+          "serial": "NYWJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bokujou Monogatari 2 (Japan) (Rev 2)",
+          "hash": "24e3ee6a54278db65c463804f2bb6223",
+          "serial": "NYWJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

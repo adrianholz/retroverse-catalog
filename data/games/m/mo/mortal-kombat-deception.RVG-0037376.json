@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0037376",
+  "title": "Mortal Kombat - Deception",
+  "releases": [
+    {
+      "id": "RVR-0038040",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Mortal Kombat - Deception (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-52705, SLES-527052",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat - Deception (Germany) (En,Fr,De,Es,It)",
+          "serial": "SLES-52706",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat - Deception (USA)",
+          "serial": "SLUS-20881, SLUS-20881GH, SLUS-20881P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat - Deception (USA) (Premium Pack Bonus Disc)",
+          "serial": "SLUS-21081",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

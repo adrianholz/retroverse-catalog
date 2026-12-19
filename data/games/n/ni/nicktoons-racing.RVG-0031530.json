@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031530",
+  "title": "Nicktoons Racing",
+  "releases": [
+    {
+      "id": "RVR-0032194",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Nicktoons Racing (Europe) (En,Fr,De,Es,It,Pt)",
+          "serial": "SLES-03153",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nicktoons Racing (USA)",
+          "serial": "SLUS-01047",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

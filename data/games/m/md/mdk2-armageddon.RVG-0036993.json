@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036993",
+  "title": "MDK2 - Armageddon",
+  "releases": [
+    {
+      "id": "RVR-0037657",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "MDK2 - Armageddon (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50248",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MDK2 - Armageddon (USA)",
+          "serial": "SLUS-20105",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

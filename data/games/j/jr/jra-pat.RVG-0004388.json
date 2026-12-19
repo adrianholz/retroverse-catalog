@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004388",
+  "title": "JRA PAT",
+  "year": 1996,
+  "developer": "NTT",
+  "releases": [
+    {
+      "id": "RVR-0004416",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "JRA PAT (Japan) (TJAJ)",
+          "hash": "597a48aa0a7b0a27e8da856dc4c4e772",
+          "source": "libretro-database"
+        },
+        {
+          "name": "JRA PAT (Japan) (TJBJ)",
+          "hash": "25a90e6090de6309beb46c330a1ce8d4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "JRA PAT (Japan) (TJCJ)",
+          "hash": "604824109beef87781fcacd68c024eea",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0019948",
+  "title": "Star Wars - The Clone Wars",
+  "releases": [
+    {
+      "id": "RVR-0020199",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Star Wars - The Clone Wars (Europe)",
+          "serial": "DL-DOL-GSXP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Clone Wars (France)",
+          "serial": "DL-DOL-GSXF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Clone Wars (Germany)",
+          "serial": "DL-DOL-GSXD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Clone Wars (Japan)",
+          "serial": "DL-DOL-GSXJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Clone Wars (USA)",
+          "serial": "DL-DOL-GSXE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

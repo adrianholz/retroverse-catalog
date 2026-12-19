@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010777",
+  "title": "F-Zero for Game Boy Advance",
+  "year": 2001,
+  "developer": "NDcube",
+  "releases": [
+    {
+      "id": "RVR-0011010",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "F-Zero for Game Boy Advance (Japan)",
+          "hash": "0915ac62d58a160028eb47141657013f",
+          "serial": "AFZJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-Zero for Game Boy Advance (Japan) (Virtual Console)",
+          "hash": "629729db859ae2f3f744f5dcd6937766",
+          "serial": "AFZJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

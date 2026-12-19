@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0037739",
+  "title": "Obscure",
+  "releases": [
+    {
+      "id": "RVR-0038403",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Obscure (Europe)",
+          "serial": "SLES-52737",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Obscure (Europe) (De,Es)",
+          "serial": "SLES-52508",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Obscure (Europe) (Fr,It)",
+          "serial": "SLES-52738",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Obscure (Russia)",
+          "serial": "SLES-53322",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Obscure (USA) (En,Fr,Es)",
+          "serial": "SLUS-20777",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

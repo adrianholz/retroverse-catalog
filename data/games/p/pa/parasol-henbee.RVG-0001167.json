@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0001167",
+  "title": "Parasol Henbee",
+  "year": 1991,
+  "developer": "SAS Sakata",
+  "releases": [
+    {
+      "id": "RVR-0001167",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Parasol Henbee (Japan)",
+          "hash": "a7c07517b45f07c742b60b45086162dc",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007767",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Parasol Henbee (Japan)",
+          "hash": "e0aadd04cf2c955ff60d9446b2b18931",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

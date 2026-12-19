@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040816",
+  "title": "Dead Space 3",
+  "releases": [
+    {
+      "id": "RVR-0041480",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dead Space 3 (Europe) (En,Fr,De,Es,It,Ru)",
+          "serial": "BLES-01733",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Space 3 (USA, Asia) (En,Fr,Es)",
+          "serial": "BLAS-50568, BLAS-50571, BLUS-31053LE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

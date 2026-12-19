@@ -1,0 +1,20 @@
+{
+  "id": "RVG-0000922",
+  "title": "Mad Max",
+  "year": 1990,
+  "developer": "Mindscape",
+  "releases": [
+    {
+      "id": "RVR-0000922",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Mad Max (USA)",
+          "hash": "e7d0721a4199a5b446bd02033e703a00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

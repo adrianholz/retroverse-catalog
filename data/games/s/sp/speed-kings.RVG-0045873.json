@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045873",
+  "title": "Speed Kings",
+  "releases": [
+    {
+      "id": "RVR-0046537",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Speed Kings (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "AC-011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Speed Kings (Korea) (En,Fr,De,Es,It)",
+          "serial": "AC-011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Speed Kings (USA)",
+          "serial": "AC-011",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

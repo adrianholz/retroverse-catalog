@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006695",
+  "title": "Tetrisphere",
+  "year": 1997,
+  "developer": "H2O Interactive",
+  "releases": [
+    {
+      "id": "RVR-0006742",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Tetrisphere (Europe)",
+          "hash": "765a330d5ce2dbe7120c6c8e18a1487d",
+          "serial": "NTPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetrisphere (USA)",
+          "hash": "3f88078e2d9dbf6c9372f6373cf9ae09",
+          "serial": "NTPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

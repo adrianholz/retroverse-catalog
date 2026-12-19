@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0005748",
+  "title": "Wild Guns",
+  "year": 1994,
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0005792",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Wild Guns (Europe)",
+          "hash": "d19a9d632845e4a654d803d0d4abd670",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wild Guns (Japan)",
+          "hash": "2a81f63573e78aa20dd3d5342cbbb86c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wild Guns (Japan)",
+          "hash": "86565e955fcc9c17811ab66be3b3e9c2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wild Guns (USA)",
+          "hash": "94d30063d9b17567d32079e766251569",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

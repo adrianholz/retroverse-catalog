@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045693",
+  "title": "Panzer Dragoon Orta",
+  "releases": [
+    {
+      "id": "RVR-0046357",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Panzer Dragoon Orta (Europe) (En,Fr,De,Es,It)",
+          "serial": "IG-043",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Panzer Dragoon Orta (Japan)",
+          "serial": "SE-007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Panzer Dragoon Orta (USA)",
+          "serial": "SE-007",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

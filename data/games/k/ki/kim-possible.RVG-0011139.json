@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011139",
+  "title": "Kim Possible",
+  "year": 2003,
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0011376",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Kim Possible (Europe) (En,Fr,De,Es)",
+          "hash": "b6af8c28bcb17fb7564aa638eda471ef",
+          "serial": "AEYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kim Possible (Europe) (En,Fr,De,Es) (Rev 1)",
+          "hash": "09bc6ab258b83508be5e9a0eb11417d4",
+          "serial": "AEYP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

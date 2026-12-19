@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049639",
+  "title": "Trick Shot",
+  "developer": "Imagic",
+  "releases": [
+    {
+      "id": "RVR-0050347",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Trick Shot (Europe)",
+          "hash": "097936b07e0e0117b9026ae6835eb168",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Trick Shot (USA)",
+          "hash": "24df052902aa9de21c2b2525eb84a255",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

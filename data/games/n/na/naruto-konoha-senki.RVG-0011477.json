@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011477",
+  "title": "Naruto - Konoha Senki",
+  "year": 2003,
+  "developer": "Tomy",
+  "releases": [
+    {
+      "id": "RVR-0011716",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Naruto - Konoha Senki (Japan)",
+          "hash": "96e56b4cf97be08b81750164890df648",
+          "serial": "AUEJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Naruto - Konoha Senki (Japan) (Rev 1)",
+          "hash": "f9acb6c92faeda7287646dcb354ca183",
+          "serial": "AUEJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

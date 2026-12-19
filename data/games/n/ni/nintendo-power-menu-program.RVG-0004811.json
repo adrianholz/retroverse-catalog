@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0004811",
+  "title": "Nintendo Power Menu Program",
+  "releases": [
+    {
+      "id": "RVR-0004841",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Nintendo Power Menu Program (Japan) (NP)",
+          "hash": "0049bfc70f2dfe730c7bbd702f4c615c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nintendo Power Menu Program (Japan) (Rev 1) (NP)",
+          "hash": "16d37b1bd624a10ff9fe476003019ad7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

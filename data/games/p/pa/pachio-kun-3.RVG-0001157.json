@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001157",
+  "title": "Pachio-kun 3",
+  "year": 1990,
+  "developer": "C-Dream",
+  "releases": [
+    {
+      "id": "RVR-0001157",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Pachio-kun 3 (Japan)",
+          "hash": "8cc255dedfdc7c9a5fb2b7ad5ad096f2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pachio-kun 3 (Japan) (Rev 1)",
+          "hash": "33891bbdc006adb4724760230356567b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

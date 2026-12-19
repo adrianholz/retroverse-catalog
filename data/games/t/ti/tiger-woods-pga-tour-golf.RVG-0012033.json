@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0012033",
+  "title": "Tiger Woods PGA Tour Golf",
+  "developer": "Rebellion",
+  "releases": [
+    {
+      "id": "RVR-0012283",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour Golf (Europe) (En,Fr,De,Es,It)",
+          "hash": "41a75032e074d588cd043cdd73bd9019",
+          "serial": "AT5X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour Golf (USA, Europe)",
+          "hash": "1040f372f0d2ed64f01e582dffa6d89b",
+          "serial": "AT5E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

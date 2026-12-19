@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0003508",
+  "title": "Replicart",
+  "year": 1988,
+  "developer": "Dual",
+  "releases": [
+    {
+      "id": "RVR-0003517",
+      "system": "fds",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Replicart (Japan)",
+          "hash": "76ec00807b76ae276fd216ec80879dda",
+          "serial": "REP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

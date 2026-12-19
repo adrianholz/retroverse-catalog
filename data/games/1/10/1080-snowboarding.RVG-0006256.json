@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0006256",
+  "title": "1080 Snowboarding",
+  "year": 1998,
+  "developer": "Nintendo EAD",
+  "releases": [
+    {
+      "id": "RVR-0006302",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "1080 Snowboarding (Europe) (En,Ja,Fr,De)",
+          "hash": "632c98cf281cda776e66685b278a4fa6",
+          "serial": "NTEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "1080 Snowboarding (Japan, USA) (En,Ja)",
+          "hash": "fa27089c425dbab99f19245c5c997613",
+          "serial": "NTEA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "1080 Snowboarding (USA) (En,Ja,Fr,De) (LodgeNet)",
+          "hash": "c6061ad1b4446c4db57cdf094da7c534",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

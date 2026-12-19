@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012023",
+  "title": "Texas Hold 'em Poker",
+  "year": 2005,
+  "developer": "Skyworks Technologies",
+  "releases": [
+    {
+      "id": "RVR-0012272",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Texas Hold 'em Poker (Europe) (Rev 1)",
+          "hash": "855cdf29fc72a4c55026aeaca8480bb9",
+          "serial": "BXAE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Texas Hold 'em Poker (USA)",
+          "hash": "07397d508982f2c340c296d2c057db8a",
+          "serial": "BXAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

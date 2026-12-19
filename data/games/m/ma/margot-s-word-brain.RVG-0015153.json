@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015153",
+  "title": "Margot's Word Brain",
+  "releases": [
+    {
+      "id": "RVR-0015403",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Margot's Word Brain (Europe) (En,Fr,De,Es,It)",
+          "serial": "CMIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Margot's Word Brain (USA) (En,Fr,Es)",
+          "serial": "CMIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045261",
+  "title": "Harry Potter and the Goblet of Fire",
+  "releases": [
+    {
+      "id": "RVR-0045925",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Harry Potter and the Goblet of Fire (Europe) (En,Nl,Sv,No,Fi)",
+          "serial": "EA-119",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter and the Goblet of Fire (Europe) (Fr,De,Es,It)",
+          "serial": "EA-119",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter and the Goblet of Fire (USA)",
+          "serial": "EA-119",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

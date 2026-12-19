@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042885",
+  "title": "Coded Arms - Contagion",
+  "releases": [
+    {
+      "id": "RVR-0043549",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Coded Arms - Contagion (Asia)",
+          "serial": "ULAS-42099",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Coded Arms - Contagion (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00718",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Coded Arms - Contagion (Japan)",
+          "serial": "ULJM-05243",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Coded Arms - Contagion (USA)",
+          "serial": "ULUS-10184",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0029183",
+  "title": "Disney-Pixar A Bug's Life",
+  "releases": [
+    {
+      "id": "RVR-0029847",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Disney-Pixar A Bug's Life (Europe)",
+          "serial": "SCES-01489",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar A Bug's Life (France)",
+          "serial": "SCES-01520",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar A Bug's Life (Japan)",
+          "serial": "SLPM-86330",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar A Bug's Life (USA)",
+          "serial": "SCUS-94288",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar A Bug's Life (USA) (Rerelease)",
+          "serial": "SLUS-01538, SLUS-01538CE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

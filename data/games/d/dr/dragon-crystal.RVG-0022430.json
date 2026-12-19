@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0022430",
+  "title": "Dragon Crystal",
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022689",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Dragon Crystal (Europe, Brazil) (En)",
+          "hash": "e05484f93011055c5b76ffabfea84367",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023439",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Dragon Crystal (USA, Europe)",
+          "hash": "8431baccd169025f79c9cbc44e31622d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Crystal (USA, Europe) (Virtual Console)",
+          "hash": "19bb76e91f6bdb94a9332135698227c2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

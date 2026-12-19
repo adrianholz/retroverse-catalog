@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021905",
+  "title": "Star Wars - The Force Unleashed",
+  "releases": [
+    {
+      "id": "RVR-0022156",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Star Wars - The Force Unleashed (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RSTP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Force Unleashed (Japan)",
+          "serial": "RVL-RSTJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Force Unleashed (USA) (En,Fr)",
+          "serial": "RVL-RSTE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

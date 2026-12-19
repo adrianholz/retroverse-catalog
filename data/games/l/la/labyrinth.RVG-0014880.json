@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0014880",
+  "title": "Labyrinth",
+  "releases": [
+    {
+      "id": "RVR-0015130",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Labyrinth (Europe) (En,Fr,De) (Ravensburger)",
+          "serial": "YVJP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Labyrinth (Europe) (En,Fr,De,Es,It)",
+          "serial": "ACMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Labyrinth (Europe) (En,Fr,De,It) (Rev 1) (Ravensburger)",
+          "serial": "YVJP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Labyrinth (Europe) (Fr,Nl) (Ravensburger)",
+          "serial": "BDOX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Labyrinth (USA)",
+          "serial": "ACME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

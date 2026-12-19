@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0031294",
+  "title": "Ms. Pac-Man Maze Madness",
+  "releases": [
+    {
+      "id": "RVR-0031958",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Ms. Pac-Man Maze Madness (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-03085",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ms. Pac-Man Maze Madness (Japan)",
+          "serial": "SLPS-03000",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ms. Pac-Man Maze Madness (USA)",
+          "serial": "SLUS-01018",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ms. Pac-Man Maze Madness (USA) (Rev 1)",
+          "serial": "SLUS-01018",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

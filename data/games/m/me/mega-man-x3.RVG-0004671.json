@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004671",
+  "title": "Mega Man X3",
+  "year": 1996,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0004700",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Mega Man X3 (Europe)",
+          "hash": "e81bedd2fc6b013538cdf4bd22fdeff6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man X3 (USA)",
+          "hash": "cfe8c11f0dce19e4fa5f3fd75775e47c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man X3 (World) (En) (Mega Man X Legacy Collection)",
+          "hash": "ff683b75e75e9b59f0c713c7512a016b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

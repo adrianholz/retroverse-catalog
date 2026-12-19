@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043142",
+  "title": "Fat Princess - Fistful of Cake",
+  "releases": [
+    {
+      "id": "RVR-0043806",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Fat Princess - Fistful of Cake (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Ru)",
+          "serial": "UCES-01312",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fat Princess - Fistful of Cake (Korea) (En,Zh,Ko)",
+          "serial": "UCKS-45137",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fat Princess - Fistful of Cake (USA)",
+          "serial": "UCUS-98740",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

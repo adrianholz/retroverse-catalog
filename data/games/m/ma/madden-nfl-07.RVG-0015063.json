@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015063",
+  "title": "Madden NFL 07",
+  "releases": [
+    {
+      "id": "RVR-0015313",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Madden NFL 07 (Europe)",
+          "serial": "ANFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 07 (USA)",
+          "serial": "ANFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

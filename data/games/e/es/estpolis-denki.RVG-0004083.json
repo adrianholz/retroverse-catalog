@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004083",
+  "title": "Estpolis Denki",
+  "year": 1993,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0004106",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Estpolis Denki (Japan)",
+          "hash": "4bd95374318351bc6047122cbe4a2ba8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Estpolis Denki (Japan)",
+          "hash": "a395a6664a1a0579d1cde0f16fe8ed49",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Estpolis Denki (Japan) (Rev 1)",
+          "hash": "4a703adfbf760a2861d6d6b2471eaa58",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

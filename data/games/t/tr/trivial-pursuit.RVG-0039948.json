@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039948",
+  "title": "Trivial Pursuit",
+  "releases": [
+    {
+      "id": "RVR-0040612",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Trivial Pursuit (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-55467",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Trivial Pursuit (Scandinavia) (Sv,No,Da,Fi)",
+          "serial": "SLES-55517",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Trivial Pursuit (USA)",
+          "serial": "SLUS-21869",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

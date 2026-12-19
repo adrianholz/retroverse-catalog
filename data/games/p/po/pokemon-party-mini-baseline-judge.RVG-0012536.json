@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0012536",
+  "title": "Pokemon Party Mini - Baseline Judge",
+  "releases": [
+    {
+      "id": "RVR-0012786",
+      "system": "pokemini",
+      "versions": [
+        {
+          "name": "Pokemon Party Mini - Baseline Judge (Europe) (GameCube)",
+          "hash": "e3af7c8142c2129387209ec61d0b778a",
+          "serial": "MPTE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Party Mini - Baseline Judge (Japan) (GameCube)",
+          "hash": "8cf7db86c6b1b27e0c1c2a3aae5c948b",
+          "serial": "MPTJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Party Mini - Baseline Judge (USA) (GameCube)",
+          "hash": "2dea1b54200cea6389357cda076933e5",
+          "serial": "MPTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

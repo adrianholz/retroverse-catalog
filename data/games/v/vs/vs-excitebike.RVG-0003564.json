@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003564",
+  "title": "Vs. Excitebike",
+  "year": 1988,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0003575",
+      "system": "fds",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Vs. Excitebike (Japan) (En)",
+          "hash": "8681dd0370e520d52274ebd5dd7eac24",
+          "serial": "EBD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vs. Excitebike (Japan, USA) (En) (Virtual Console)",
+          "hash": "d07f5f79e9fd1ccdd219637ee630aee6",
+          "serial": "EBD",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011916",
+  "title": "Star Wars - The New Droid Army",
+  "year": 2002,
+  "developer": "Helixe",
+  "releases": [
+    {
+      "id": "RVR-0012164",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Star Wars - The New Droid Army (Europe) (En,Fr,De,Es)",
+          "hash": "b7112785daa196847e610783cc2e9d8a",
+          "serial": "A2WP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The New Droid Army (USA)",
+          "hash": "e3d1f21b756890e2a68424173aa8cee5",
+          "serial": "A2WE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

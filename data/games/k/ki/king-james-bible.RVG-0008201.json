@@ -1,0 +1,20 @@
+{
+  "id": "RVG-0008201",
+  "title": "King James Bible",
+  "year": 1994,
+  "developer": "Wisdom Tree",
+  "releases": [
+    {
+      "id": "RVR-0008391",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "King James Bible (USA) (Unl)",
+          "hash": "ba2ac3587b3e1b36de52e740274071b0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

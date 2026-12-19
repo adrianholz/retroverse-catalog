@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0042148",
+  "title": "Shining Resonance",
+  "releases": [
+    {
+      "id": "RVR-0042812",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Shining Resonance (Asia)",
+          "serial": "BLAS-50745",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shining Resonance (Japan, Korea)",
+          "serial": "BLJM-61156, BLKS-20497",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0004248",
+  "title": "The Great Circus Mystery Starring Mickey & Minnie",
+  "year": 1994,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0004275",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Great Circus Mystery Starring Mickey & Minnie, The (Europe)",
+          "hash": "2dabcd70aabb6bcb286b398824da3ee7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Great Circus Mystery Starring Mickey & Minnie, The (USA)",
+          "hash": "a4d68c20ac1567834403cde9d590357f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024281",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Great Circus Mystery Starring Mickey & Minnie, The (USA)",
+          "hash": "b51204d15148b5856d41eb29d23d242c",
+          "serial": "T-12076-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049113",
+  "title": "Breakout",
+  "developer": "Sears",
+  "releases": [
+    {
+      "id": "RVR-0049808",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Breakout (Europe)",
+          "hash": "e500da5bf6e19f3d9335ed185e4d0046",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Breakout (Europe) (Rev 1)",
+          "hash": "6c76fe09aa8b39ee52035e0da6d0808b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

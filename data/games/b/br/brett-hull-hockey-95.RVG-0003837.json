@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0003837",
+  "title": "Brett Hull Hockey 95",
+  "year": 1994,
+  "developer": "Radical Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0003855",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Brett Hull Hockey 95 (USA)",
+          "hash": "0d280a8b8ab999ccf3ddc7296c021ab7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023994",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Brett Hull Hockey 95 (USA)",
+          "hash": "28fc33d71f9b55c5f8aa882b7aa006bb",
+          "serial": "T-119076-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038383",
+  "title": "RC Revenge Pro",
+  "releases": [
+    {
+      "id": "RVR-0039047",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "RC Revenge Pro (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-50077",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RC Revenge Pro (Japan)",
+          "serial": "SLPM-62044",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RC Revenge Pro (USA)",
+          "serial": "SLUS-20153",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

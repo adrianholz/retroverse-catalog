@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0039750",
+  "title": "Tenchu - Wrath of Heaven",
+  "releases": [
+    {
+      "id": "RVR-0040414",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tenchu - Wrath of Heaven (Europe)",
+          "serial": "SLES-50679",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tenchu - Wrath of Heaven (Germany)",
+          "serial": "SLES-51402, SLES-514022",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tenchu - Wrath of Heaven (Italy)",
+          "serial": "SLES-51401",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tenchu - Wrath of Heaven (Korea)",
+          "serial": "SLKA-25064",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tenchu - Wrath of Heaven (USA) (En,Ja)",
+          "serial": "SLUS-20397",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011760",
+  "title": "Salt Lake 2002",
+  "year": 2002,
+  "developer": "DC Studios",
+  "releases": [
+    {
+      "id": "RVR-0012004",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Salt Lake 2002 (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "75c1c26d74bf1ecd4e8c2d1e84db804f",
+          "serial": "AWGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Salt Lake 2002 (USA) (En,Fr,De,Es,It,Nl)",
+          "hash": "7a5b0f8f5ccc714dc754cef30190159e",
+          "serial": "AS5E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

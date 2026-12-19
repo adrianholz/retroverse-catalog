@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006296",
+  "title": "Beetle Adventure Racing!",
+  "year": 1999,
+  "developer": "Paradigm Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0006342",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Beetle Adventure Racing! (Europe) (En,Fr,De)",
+          "hash": "a94135d163e6091c960adc918c1fb8a7",
+          "serial": "NNSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beetle Adventure Racing! (Japan)",
+          "hash": "5ffd43089b7334072b2b74421618d973",
+          "serial": "NB8J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beetle Adventure Racing! (USA) (En,Fr,De)",
+          "hash": "cf97c336479ddbf1217e4dde89d9d2d3",
+          "serial": "NNSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039435",
+  "title": "SpyHunter - Nowhere to Run",
+  "releases": [
+    {
+      "id": "RVR-0040099",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "SpyHunter - Nowhere to Run (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-54130",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SpyHunter - Nowhere to Run (USA)",
+          "serial": "SLUS-21421",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

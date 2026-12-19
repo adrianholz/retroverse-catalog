@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005404",
+  "title": "Super Jinsei Game 3",
+  "year": 1996,
+  "developer": "Kindle Imagine Develop",
+  "releases": [
+    {
+      "id": "RVR-0005443",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Super Jinsei Game 3 (Japan)",
+          "hash": "b12a279063604fed8ab7db5d8a427b9e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Jinsei Game 3 (Japan) (Rev 1)",
+          "hash": "32582ab5d74eb5b4f7a2d3dc34107fce",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

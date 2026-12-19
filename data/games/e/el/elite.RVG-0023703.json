@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023703",
+  "title": "Elite",
+  "releases": [
+    {
+      "id": "RVR-0024180",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Elite (Europe) (Demo 1) (Game)",
+          "hash": "31df1696b7299515b5015cd1ddbc6971",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Elite (Europe) (Demo 2) (Soaker)",
+          "hash": "228506808713836096fc815e2e84b69c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Elite (Europe) (Demo 3) (Viewer)",
+          "hash": "fce6d8bd0d9f76fae2c26eb09159aae5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

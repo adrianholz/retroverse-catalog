@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0041015",
+  "title": "F1 2014",
+  "releases": [
+    {
+      "id": "RVR-0041679",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "F1 2014 (Asia)",
+          "serial": "BLAS-50752",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2014 (Brazil) (En,Pt)",
+          "serial": "BLUS-31472",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2014 (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-02080",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2014 (Japan)",
+          "serial": "BLJM-61219",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2014 (Poland)",
+          "serial": "BLES-02101",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2014 (USA) (En,Fr,Es)",
+          "serial": "BLUS-31471F, BLUS-31471S",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

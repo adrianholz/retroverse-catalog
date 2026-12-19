@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049082",
+  "title": "Bank Heist",
+  "developer": "Fox Video Games",
+  "releases": [
+    {
+      "id": "RVR-0049777",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Bank Heist (Europe)",
+          "hash": "e9c71f8cdba6037521c9a3c70819d171",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bank Heist (USA)",
+          "hash": "00ce0bdd43aed84a983bef38fe7f5ee3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

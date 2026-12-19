@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004154",
+  "title": "Flashback",
+  "year": 1993,
+  "developer": "Delphine Software International",
+  "releases": [
+    {
+      "id": "RVR-0004178",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Flashback (Europe) (En,Fr,De)",
+          "hash": "49930c477f99a4fe1e30151c9abad663",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flashback (Japan)",
+          "hash": "b41c0120bf96051d2a3ca3502a7d9823",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

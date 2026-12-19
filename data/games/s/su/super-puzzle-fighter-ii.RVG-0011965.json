@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011965",
+  "title": "Super Puzzle Fighter II",
+  "year": 2003,
+  "developer": "Atomic Planet Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0012214",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Super Puzzle Fighter II (Europe)",
+          "hash": "622addba536f937a1c5b66dddb20c8b7",
+          "serial": "AZ8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Puzzle Fighter II (USA)",
+          "hash": "f0de694021e61fbe5224d4a2e805e587",
+          "serial": "AZ8E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Puzzle Fighter II (USA) (Rev 1)",
+          "hash": "8ee6c58527204e7ba8eb54f397dd15b0",
+          "serial": "AZ8E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

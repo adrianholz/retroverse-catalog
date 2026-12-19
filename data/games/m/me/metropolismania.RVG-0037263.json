@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037263",
+  "title": "Metropolismania",
+  "releases": [
+    {
+      "id": "RVR-0037927",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Metropolismania (Europe)",
+          "serial": "SLES-51162",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metropolismania (USA)",
+          "serial": "SLUS-20377",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0042724",
+  "title": "Beaterator",
+  "releases": [
+    {
+      "id": "RVR-0043388",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Beaterator (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "ULES-01023",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beaterator (USA)",
+          "serial": "ULUS-10405",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

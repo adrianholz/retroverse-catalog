@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019140",
+  "title": "Beach Spikers - Virtua Beach Volleyball",
+  "releases": [
+    {
+      "id": "RVR-0019391",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Beach Spikers - Virtua Beach Volleyball (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GBSP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beach Spikers - Virtua Beach Volleyball (Japan) (Rev 1)",
+          "serial": "DL-DOL-GBSJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beach Spikers - Virtua Beach Volleyball (Japan) (Taikenban)",
+          "serial": "DL-DOL-DBSJ-DIS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beach Spikers - Virtua Beach Volleyball (USA)",
+          "serial": "DL-DOL-GBSE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

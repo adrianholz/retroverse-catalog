@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0030057",
+  "title": "Gunbarl",
+  "releases": [
+    {
+      "id": "RVR-0030721",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Gunbarl (Japan) (Rev 1)",
+          "serial": "SLPS-91195",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gunbarl (Japan, Asia)",
+          "serial": "SCPS-45299, SLPS-01500",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

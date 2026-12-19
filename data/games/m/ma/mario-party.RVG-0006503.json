@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006503",
+  "title": "Mario Party",
+  "year": 1998,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0006549",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Mario Party (Europe) (En,Fr,De)",
+          "hash": "9773150709bd804b8e57e35f1d6b0eed",
+          "serial": "NLBP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party (Japan)",
+          "hash": "3f556cc3b3a996cd2f471fa0d992d529",
+          "serial": "CLBJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party (USA)",
+          "hash": "8bc2712139fbf0c56c8ea835802c52dc",
+          "serial": "CLBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

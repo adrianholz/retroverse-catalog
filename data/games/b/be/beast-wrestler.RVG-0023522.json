@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023522",
+  "title": "Beast Wrestler",
+  "year": 1991,
+  "developer": "Riot Games",
+  "releases": [
+    {
+      "id": "RVR-0023960",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Beast Wrestler (USA)",
+          "hash": "7f4d8c08c1841e71c0d5222791d746ad",
+          "serial": "T-49116-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beast Wrestler (World) (Evercade)",
+          "hash": "a73539808c17b771cedf498c86787516",
+          "serial": "T-49116-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

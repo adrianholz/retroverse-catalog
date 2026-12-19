@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0016007",
+  "title": "Picross DS",
+  "releases": [
+    {
+      "id": "RVR-0016257",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Picross DS (Europe) (En,Fr,De,Es,It)",
+          "serial": "AXPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Picross DS (Japan)",
+          "serial": "AXPJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Picross DS (Korea)",
+          "serial": "AXPK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Picross DS (USA) (En,Fr,Es)",
+          "serial": "AXPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

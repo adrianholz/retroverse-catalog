@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0013599",
+  "title": "Dora's Cooking Club",
+  "releases": [
+    {
+      "id": "RVR-0013849",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Dora's Cooking Club (Canada) (En,Fr,Nl)",
+          "serial": "B5CX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dora's Cooking Club (Europe) (En,Fr,Es,Nl)",
+          "serial": "BNUX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dora's Cooking Club (Europe) (En,Fr,Nl)",
+          "serial": "BNUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dora's Cooking Club (USA)",
+          "serial": "B5CE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

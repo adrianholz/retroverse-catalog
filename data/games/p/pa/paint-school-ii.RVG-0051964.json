@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0051964",
+  "title": "Paint School II",
+  "releases": [
+    {
+      "id": "RVR-0052766",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Paint School II (Asia) (En,Ja,Zh,Ko)",
+          "serial": "810-0037",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Paint School II (Europe)",
+          "serial": "310690002-2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Paint School II (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)",
+          "serial": "812-0004, 813-0030, 815-0014, 816-0007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Paint School II (USA)",
+          "serial": "310690002-2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Paint School II (USA) (Rev 1)",
+          "serial": "310690002-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

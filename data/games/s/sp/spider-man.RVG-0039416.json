@@ -1,0 +1,67 @@
+{
+  "id": "RVG-0039416",
+  "title": "Spider-Man",
+  "releases": [
+    {
+      "id": "RVR-0040080",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Spider-Man (Europe)",
+          "serial": "SLES-50812",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (Europe, Australia) (Rev 1)",
+          "serial": "SLES-50812-ANZ-P, SLES-50812-P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (France)",
+          "serial": "SLES-50813",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (France) (Rev 1)",
+          "serial": "SLES-50813-P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (Germany)",
+          "serial": "SLES-50814",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (Germany) (Rev 1)",
+          "serial": "SLES-50814-P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (Japan)",
+          "serial": "SLPM-65205",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (Spain) (v1.00)",
+          "serial": "SLES-50965",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (Spain) (v2.01)",
+          "serial": "SLES-50965-P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (USA) (v1.00)",
+          "serial": "SLUS-20336",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (USA) (v2.01)",
+          "serial": "SLUS-20336GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

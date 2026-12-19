@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005243",
+  "title": "Starwing",
+  "year": 1993,
+  "developer": "Nintendo EAD / Argonaut Software",
+  "releases": [
+    {
+      "id": "RVR-0005282",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Starwing (Europe)",
+          "hash": "7fd753db14083bbd07282b4779cf30ae",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Starwing (Europe) (Rev 1)",
+          "hash": "e28e24f1d82d8e8392561571a000d2c2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Starwing (Germany)",
+          "hash": "f3daa875b6e20b01690617c9b8f6e843",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

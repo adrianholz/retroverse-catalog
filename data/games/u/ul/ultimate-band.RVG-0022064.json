@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0022064",
+  "title": "Ultimate Band",
+  "releases": [
+    {
+      "id": "RVR-0022315",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Ultimate Band (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RULP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Band (Russia)",
+          "serial": "RVL-RULR-RUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Band (USA) (En,Fr,Es)",
+          "serial": "RVL-RULE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

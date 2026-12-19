@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0019965",
+  "title": "Super Smash Bros. Melee",
+  "releases": [
+    {
+      "id": "RVR-0020216",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Super Smash Bros. Melee (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GALP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Smash Bros. Melee (Korea) (En,Ja)",
+          "serial": "DL-DOL-GALE-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Smash Bros. Melee (USA) (En,Ja)",
+          "serial": "DL-DOL-GALE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Smash Bros. Melee (USA) (En,Ja) (Rev 1)",
+          "serial": "DL-DOL-GALE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Smash Bros. Melee (USA) (En,Ja) (Rev 2)",
+          "serial": "DL-DOL-GALE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

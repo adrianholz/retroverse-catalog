@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015822",
+  "title": "Operation - Vietnam",
+  "releases": [
+    {
+      "id": "RVR-0016072",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Operation - Vietnam (Europe) (En,Fr,Es,It)",
+          "serial": "YVTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Operation - Vietnam (Germany)",
+          "serial": "YVTD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Operation - Vietnam (USA)",
+          "serial": "YVTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

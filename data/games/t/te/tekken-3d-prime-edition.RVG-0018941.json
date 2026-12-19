@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0018941",
+  "title": "Tekken 3D - Prime Edition",
+  "releases": [
+    {
+      "id": "RVR-0019192",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Tekken 3D - Prime Edition (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-ATKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken 3D - Prime Edition (Japan)",
+          "serial": "CTR-P-ATKJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken 3D - Prime Edition (Korea)",
+          "serial": "CTR-P-ATKK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken 3D - Prime Edition (USA) (En,Fr,Es)",
+          "serial": "CTR-P-ATKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

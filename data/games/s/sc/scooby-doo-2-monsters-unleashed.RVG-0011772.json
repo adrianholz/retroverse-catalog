@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011772",
+  "title": "Scooby-Doo 2 - Monsters Unleashed",
+  "developer": "Altron",
+  "releases": [
+    {
+      "id": "RVR-0012018",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Scooby-Doo 2 - Monsters Unleashed (Europe) (En,Fr,De,Es,It)",
+          "hash": "49c6c446c5f7bc6b61e158994f8896b0",
+          "serial": "BMUX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scooby-Doo 2 - Monsters Unleashed (USA, Europe)",
+          "hash": "36a7bb733c433afaf9e416e2c8c0ac9d",
+          "serial": "BMUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

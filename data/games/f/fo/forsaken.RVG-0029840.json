@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0029840",
+  "title": "Forsaken",
+  "releases": [
+    {
+      "id": "RVR-0030504",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Forsaken (Europe)",
+          "serial": "SLES-00745",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Forsaken (France)",
+          "serial": "SLES-01086",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Forsaken (Germany)",
+          "serial": "SLES-01087",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Forsaken (Italy)",
+          "serial": "SLES-01088",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Forsaken (Japan)",
+          "serial": "SLPM-86307",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Forsaken (Spain)",
+          "serial": "SLES-01089",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Forsaken (USA)",
+          "serial": "SLUS-00458",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

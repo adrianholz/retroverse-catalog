@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015306",
+  "title": "Meteos - Vs. Geolyte",
+  "releases": [
+    {
+      "id": "RVR-0015556",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Meteos - Vs. Geolyte (Europe) (DS Broadcast)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Meteos - Vs. Geolyte (Japan) (DS Broadcast)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Meteos - Vs. Geolyte (USA) (DS Broadcast)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

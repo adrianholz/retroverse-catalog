@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0022560",
+  "title": "PGA Tour Golf",
+  "developer": "Polygames",
+  "releases": [
+    {
+      "id": "RVR-0022826",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "PGA Tour Golf (Europe)",
+          "hash": "40c59c08df065e34fff1b379491e6013",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023599",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "PGA Tour Golf (USA) (Rev 1) (Putative Proto)",
+          "hash": "f8b93a57b35353fed3d5e5151e520609",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PGA Tour Golf (USA, Europe)",
+          "hash": "41350f8efdcb619d409090e7db66ac70",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

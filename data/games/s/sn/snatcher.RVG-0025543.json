@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025543",
+  "title": "Snatcher",
+  "releases": [
+    {
+      "id": "RVR-0026207",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Snatcher (Europe)",
+          "serial": "T-95035-05",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Snatcher (USA)",
+          "serial": "T-95035",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0001036",
+  "title": "Momotarou Densetsu Gaiden",
+  "year": 1993,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0001036",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Momotarou Densetsu Gaiden (Japan)",
+          "hash": "80b66998f473539485b9ece71c864af9",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007622",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Momotarou Densetsu Gaiden (Japan)",
+          "hash": "5526c1396e574e92ec8f467c0de80377",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

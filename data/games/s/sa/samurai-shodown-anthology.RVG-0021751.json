@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0021751",
+  "title": "Samurai Shodown Anthology",
+  "releases": [
+    {
+      "id": "RVR-0022002",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Samurai Shodown Anthology (Europe)",
+          "serial": "RVL-RSSP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Samurai Shodown Anthology (USA)",
+          "serial": "RVL-RSSE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

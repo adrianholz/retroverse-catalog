@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0008756",
+  "title": "Harvest Moon 2 GBC",
+  "year": 2000,
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0008961",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Harvest Moon 2 GBC (Europe) (SGB Enhanced) (GB Compatible)",
+          "hash": "74c9fe928dd97ae193e9f937ce340dcc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harvest Moon 2 GBC (Germany) (SGB Enhanced) (GB Compatible)",
+          "hash": "121cec82c0c9e7c476060ad2521739d4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harvest Moon 2 GBC (USA) (SGB Enhanced) (GB Compatible)",
+          "hash": "a539a7a02639395ad8d7723199c81eae",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

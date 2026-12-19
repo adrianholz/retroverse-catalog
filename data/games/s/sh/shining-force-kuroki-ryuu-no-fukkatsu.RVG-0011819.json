@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011819",
+  "title": "Shining Force - Kuroki Ryuu no Fukkatsu",
+  "year": 2004,
+  "developer": "Amusement Vision",
+  "releases": [
+    {
+      "id": "RVR-0012067",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Shining Force - Kuroki Ryuu no Fukkatsu (Japan)",
+          "hash": "f053f23d0fb4ae82952c6a0e84048fc3",
+          "serial": "AF5J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shining Force - Kuroki Ryuu no Fukkatsu (Japan) (Virtual Console)",
+          "hash": "2945f32214890f18db4474bc8626eeca",
+          "serial": "AF5J",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

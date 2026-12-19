@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045701",
+  "title": "Phantom Crash",
+  "releases": [
+    {
+      "id": "RVR-0046365",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Phantom Crash (Europe)",
+          "serial": "PL-001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantom Crash (Japan)",
+          "serial": "GE-003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantom Crash (USA)",
+          "serial": "PL-001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

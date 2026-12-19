@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032312",
+  "title": "Renegade Racers",
+  "releases": [
+    {
+      "id": "RVR-0032976",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Renegade Racers (Europe)",
+          "serial": "SLES-02274",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Renegade Racers (USA)",
+          "serial": "SLUS-01012",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

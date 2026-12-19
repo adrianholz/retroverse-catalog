@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0014757",
+  "title": "Kirby Mass Attack",
+  "releases": [
+    {
+      "id": "RVR-0015007",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Kirby Mass Attack (Europe) (En,Fr,De,Es,It)",
+          "serial": "TADP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby Mass Attack (Europe) (En,Fr,De,Es,It) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby Mass Attack (USA) (En,Fr,Es)",
+          "serial": "TADE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby Mass Attack (USA) (En,Fr,Es) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

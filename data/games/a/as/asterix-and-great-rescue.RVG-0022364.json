@@ -1,0 +1,56 @@
+{
+  "id": "RVG-0022364",
+  "title": "Asterix and the Great Rescue",
+  "year": 1993,
+  "developer": "Core Design",
+  "releases": [
+    {
+      "id": "RVR-0022620",
+      "system": "mastersystem",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Asterix and the Great Rescue (Europe, Brazil) (En,Fr,De,Es,It)",
+          "hash": "36bd5fe2e4d1620f5a43ea610c458c86",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023372",
+      "system": "gamegear",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Asterix and the Great Rescue (Europe) (En,Fr,De,Es,It)",
+          "hash": "2446abf366b4d28e88fd9431e84ac63f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asterix and the Great Rescue (USA, Brazil) (En)",
+          "hash": "21d000eba49fa3528eac46a2f9adc3a7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023918",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Asterix and the Great Rescue (Europe) (En,Fr,De,Es,It)",
+          "hash": "9aad38cfe5a2df30a85d8f9de1138bf4",
+          "serial": "MK-1532-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asterix and the Great Rescue (USA)",
+          "hash": "b93b38d6b5b2280bed4797c882b7ab3b",
+          "serial": "MK-1532-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

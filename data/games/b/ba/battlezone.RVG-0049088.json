@@ -1,0 +1,46 @@
+{
+  "id": "RVG-0049088",
+  "title": "Battlezone",
+  "year": 1983,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0049783",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Battlezone (Europe)",
+          "hash": "fbe554aa8f759226d251ba6b64a9cce4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battlezone (Europe) (Alt)",
+          "hash": "2319922df4d0c820b3e5f15faa870cc3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battlezone (Japan, USA) (En)",
+          "hash": "41f252a66c6301f1e8ab3612c19bc5d4",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050435",
+      "system": "atari5200",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Battlezone (USA) (Proto 1) (1983-09-15)",
+          "hash": "8576867c2cfc965cf152be0468f684a7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battlezone (USA) (Proto 2)",
+          "hash": "4e21f1c2473bd2bc5516cb732b9d298d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

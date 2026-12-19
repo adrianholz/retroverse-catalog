@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0004720",
+  "title": "Mortal Kombat 3",
+  "year": 1995,
+  "releases": [
+    {
+      "id": "RVR-0004750",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Mortal Kombat 3 (Europe)",
+          "hash": "afa64dd1c92d2138b2d723d136b1eb76",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat 3 (USA)",
+          "hash": "ec6fa27bfc201dd0ef0000f4c65fb57a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

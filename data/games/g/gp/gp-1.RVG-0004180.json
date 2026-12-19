@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004180",
+  "title": "GP-1",
+  "year": 1993,
+  "developer": "Atlus",
+  "releases": [
+    {
+      "id": "RVR-0004204",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "GP-1 (Europe)",
+          "hash": "a9eb00d00a4e94d79baf284c780241bb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GP-1 (Japan) (En)",
+          "hash": "3f110d28949c912994cf925a3f5ea327",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GP-1 (USA)",
+          "hash": "757036faf4f3403a88c7ac1191ad5e47",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

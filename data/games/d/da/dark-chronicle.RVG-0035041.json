@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035041",
+  "title": "Dark Chronicle",
+  "releases": [
+    {
+      "id": "RVR-0035705",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Dark Chronicle (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-51190",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Chronicle (Japan) (Taikenban)",
+          "serial": "PAPX-90506",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Chronicle (Japan) (v1.10)",
+          "serial": "SCPS-15033, SCPS-19215",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Chronicle (Japan) (v2.01)",
+          "serial": "SCPS-19306",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017300",
+  "title": "TrackMania Turbo",
+  "releases": [
+    {
+      "id": "RVR-0017551",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "TrackMania Turbo (Europe) (En,Fr,De,Es,It)",
+          "serial": "BT2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TrackMania Turbo (USA) (En,Fr,Es)",
+          "serial": "BT2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

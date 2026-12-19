@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0011337",
+  "title": "Mega Man - Battle Network 5 - Team Protoman",
+  "year": 2005,
+  "developer": "Capcom Production Studio 2",
+  "releases": [
+    {
+      "id": "RVR-0011576",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Mega Man - Battle Network 5 - Team Protoman (USA)",
+          "hash": "71b00ba406c522d3cec48311bd7bc760",
+          "serial": "BRBE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man - Battle Network 5 - Team Protoman (USA) (Virtual Console)",
+          "hash": "b03e618d511a7ed9ec3adc43bd58aa96",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

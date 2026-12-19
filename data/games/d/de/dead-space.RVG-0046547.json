@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0046547",
+  "title": "Dead Space",
+  "releases": [
+    {
+      "id": "RVR-0047211",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Dead Space (Europe) (En,Pl,Ru,Cs,Hu)",
+          "serial": "EA-2135",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Space (Europe) (Es,It)",
+          "serial": "EA-2135",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Space (Europe) (Fr,De)",
+          "serial": "EA-2135",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Space (Germany) (Fr,De)",
+          "serial": "EA-2135",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead Space (USA, Asia) (En,Fr,Es)",
+          "serial": "EA-2135",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

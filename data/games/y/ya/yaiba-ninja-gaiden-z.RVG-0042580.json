@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042580",
+  "title": "Yaiba - Ninja Gaiden Z",
+  "releases": [
+    {
+      "id": "RVR-0043244",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Yaiba - Ninja Gaiden Z (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLES-01892",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yaiba - Ninja Gaiden Z (Japan) (En,Ja,Fr,De,Es,It,Zh)",
+          "serial": "BLJM-61163",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yaiba - Ninja Gaiden Z (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLUS-31203",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

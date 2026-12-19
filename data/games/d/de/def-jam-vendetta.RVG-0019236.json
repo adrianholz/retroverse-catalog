@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019236",
+  "title": "Def Jam - Vendetta",
+  "releases": [
+    {
+      "id": "RVR-0019487",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Def Jam - Vendetta (Europe)",
+          "serial": "DL-DOL-GDTP-NOE, DL-DOL-GDTP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Def Jam - Vendetta (USA)",
+          "serial": "DL-DOL-GDTE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

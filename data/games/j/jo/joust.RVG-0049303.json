@@ -1,0 +1,56 @@
+{
+  "id": "RVG-0049303",
+  "title": "Joust",
+  "developer": "Williams",
+  "releases": [
+    {
+      "id": "RVR-0050004",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Joust (USA)",
+          "hash": "3276c777cbe97cdd2b4a63ffc16b7151",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050462",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Joust (USA)",
+          "hash": "25cfdef5bf9b126166d5394ae74a32e7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050559",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Joust (Europe)",
+          "hash": "f2dae0264a4b4a73762b9d7177e989f6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Joust (USA)",
+          "hash": "f18b3b897a25ab3885b43b4bd141b396",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050708",
+      "system": "lynx",
+      "versions": [
+        {
+          "name": "Joust (USA, Europe)",
+          "hash": "440462507cf5cffaa8d3d3a66f01ac6a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

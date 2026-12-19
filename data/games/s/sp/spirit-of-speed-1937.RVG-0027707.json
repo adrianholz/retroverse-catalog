@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027707",
+  "title": "Spirit of Speed 1937",
+  "releases": [
+    {
+      "id": "RVR-0028371",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Spirit of Speed 1937 (Europe) (En,Fr,De,Es)",
+          "serial": "952-0067-50, T-8117D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spirit of Speed 1937 (Japan)",
+          "serial": "T-8102M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spirit of Speed 1937 (USA) (En,Fr,De,Es)",
+          "serial": "T-8118N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

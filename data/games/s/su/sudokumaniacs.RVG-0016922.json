@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016922",
+  "title": "Sudokumaniacs",
+  "releases": [
+    {
+      "id": "RVR-0017172",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Sudokumaniacs (Europe) (En,De,Es,It)",
+          "serial": "AQMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sudokumaniacs (France)",
+          "serial": "AQMF",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

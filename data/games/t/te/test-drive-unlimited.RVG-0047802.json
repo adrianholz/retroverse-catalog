@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0047802",
+  "title": "Test Drive Unlimited",
+  "releases": [
+    {
+      "id": "RVR-0048466",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Test Drive Unlimited (Asia) (En,Zh,Ko)",
+          "serial": "IG-2004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Test Drive Unlimited (Europe) (En,Fr,De,Es,It)",
+          "serial": "IG-2004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Test Drive Unlimited (Japan) (En,Ja)",
+          "serial": "IG-2004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Test Drive Unlimited (USA) (En,Fr,De,Es,It)",
+          "serial": "IG-2004",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

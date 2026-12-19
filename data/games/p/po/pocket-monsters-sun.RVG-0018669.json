@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0018669",
+  "title": "Pocket Monsters Sun",
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0018920",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Pocket Monsters Sun (Japan) (En,Ja,Fr,De,Es,It,Zh-Hant,Zh-Hans,Ko)",
+          "serial": "CTR-P-BNDA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Monsters Sun (Korea)",
+          "serial": "CTR-P-BNDA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

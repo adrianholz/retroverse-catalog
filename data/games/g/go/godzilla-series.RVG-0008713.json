@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008713",
+  "title": "Godzilla - The Series",
+  "year": 2000,
+  "developer": "Crawfish Interactive Ltd.",
+  "releases": [
+    {
+      "id": "RVR-0008918",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Godzilla - The Series (Europe) (En,Fr,De) (GB Compatible)",
+          "hash": "149073afd1cf8ae83783143a166592f7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Godzilla - The Series (USA) (En,Fr,De) (GB Compatible)",
+          "hash": "7b4345daf8ebda416a84c5932bf817ec",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

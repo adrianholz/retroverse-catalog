@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049481",
+  "title": "Room of Doom",
+  "developer": "CommaVid",
+  "releases": [
+    {
+      "id": "RVR-0050187",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Room of Doom (Europe)",
+          "hash": "685e9668dc270b6deeb9cfbfd4d633c3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Room of Doom (USA)",
+          "hash": "67931b0d37dc99af250dd06f1c095e8d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

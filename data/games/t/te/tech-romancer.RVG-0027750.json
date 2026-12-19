@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027750",
+  "title": "Tech Romancer",
+  "releases": [
+    {
+      "id": "RVR-0028414",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Tech Romancer (Europe)",
+          "serial": "T-7009D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tech Romancer (USA)",
+          "serial": "T-1208N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

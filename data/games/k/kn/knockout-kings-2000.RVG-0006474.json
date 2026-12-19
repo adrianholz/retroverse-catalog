@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006474",
+  "title": "Knockout Kings 2000",
+  "year": 1999,
+  "developer": "Black Ops Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0006520",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Knockout Kings 2000 (Europe)",
+          "hash": "e95d73ff55fbb63e79aa9eab14608584",
+          "serial": "NKKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Knockout Kings 2000 (USA)",
+          "hash": "008b473841ce4d9ac050d55f99b4b5d4",
+          "serial": "NKKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

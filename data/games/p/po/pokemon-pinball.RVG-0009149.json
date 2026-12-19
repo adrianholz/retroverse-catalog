@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0009149",
+  "title": "Pokemon Pinball",
+  "year": 1999,
+  "developer": "Jupiter Corporation",
+  "releases": [
+    {
+      "id": "RVR-0009364",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Pokemon Pinball (Europe) (En,Fr,De,Es,It) (Rumble Version) (SGB Enhanced) (GB Compatible)",
+          "hash": "3757c89c36bec5e2093741a3e51d22df",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Pinball (Japan) (Rumble Version) (SGB Enhanced) (GB Compatible)",
+          "hash": "852d68f167a5957f5e73954763f36ada",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Pinball (USA, Australia) (Rumble Version) (SGB Enhanced) (GB Compatible)",
+          "hash": "fbe20570c2e52c937a9395024069ba3c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

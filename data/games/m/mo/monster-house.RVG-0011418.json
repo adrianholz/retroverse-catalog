@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011418",
+  "title": "Monster House",
+  "year": 2006,
+  "developer": "Artificial Mind & Movement",
+  "releases": [
+    {
+      "id": "RVR-0011657",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Monster House (Europe)",
+          "hash": "252037e0c434428271dc322b122612aa",
+          "serial": "BQ7P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster House (Europe) (En,Fr,De,Es)",
+          "hash": "1949b8e4a2f30f28be71e97b4d824b22",
+          "serial": "BQ7X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster House (USA) (En,Fr)",
+          "hash": "720a562a8174c520ff1571c5e3223b39",
+          "serial": "BQ7E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015012",
+  "title": "Lost in Blue",
+  "releases": [
+    {
+      "id": "RVR-0015262",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Lost in Blue (Europe) (En,Fr,De,Es,It)",
+          "serial": "ASKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lost in Blue (USA)",
+          "serial": "ASKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011875",
+  "title": "Spider-Man - Battle for New York",
+  "year": 2006,
+  "developer": "Torus Games",
+  "releases": [
+    {
+      "id": "RVR-0012123",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Spider-Man - Battle for New York (Europe) (En,Fr,De,Es,It)",
+          "hash": "02a1d4f4efd3553d9a890cad60ad62c4",
+          "serial": "BC9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - Battle for New York (USA)",
+          "hash": "833c3fac4ba420d0a3e4ade9184e2bf0",
+          "serial": "BC9E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

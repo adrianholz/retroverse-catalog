@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0030958",
+  "title": "Magic - The Gathering - BattleMage",
+  "releases": [
+    {
+      "id": "RVR-0031622",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Magic - The Gathering - BattleMage (Europe)",
+          "serial": "SLES-00282",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magic - The Gathering - BattleMage (France)",
+          "serial": "SLES-00787",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magic - The Gathering - BattleMage (Germany)",
+          "serial": "SLES-00788",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magic - The Gathering - BattleMage (USA)",
+          "serial": "SLUS-00247",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

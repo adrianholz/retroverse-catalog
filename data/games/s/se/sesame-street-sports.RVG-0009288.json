@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009288",
+  "title": "Sesame Street Sports",
+  "year": 2001,
+  "developer": "Bonsai Interactive",
+  "releases": [
+    {
+      "id": "RVR-0009506",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Sesame Street Sports (Europe)",
+          "hash": "821f70db4753f0b59a798b9de91cecfc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sesame Street Sports (USA)",
+          "hash": "6814576ee449d4119027dc4a85b92555",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

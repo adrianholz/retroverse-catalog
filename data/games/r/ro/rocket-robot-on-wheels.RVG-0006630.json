@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006630",
+  "title": "Rocket - Robot on Wheels",
+  "year": 1999,
+  "developer": "Sucker Punch Productions",
+  "releases": [
+    {
+      "id": "RVR-0006676",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Rocket - Robot on Wheels (Europe) (En,Fr,De)",
+          "hash": "427c5457d4a29a222811f0caa9cca7b9",
+          "serial": "NSUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rocket - Robot on Wheels (USA)",
+          "hash": "c2907eb2f9a350793317ece878a3b8e3",
+          "serial": "NSUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

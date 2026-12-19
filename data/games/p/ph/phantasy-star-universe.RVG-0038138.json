@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0038138",
+  "title": "Phantasy Star Universe",
+  "releases": [
+    {
+      "id": "RVR-0038802",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Phantasy Star Universe (Europe) (En,Fr,De)",
+          "serial": "SLES-54308",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star Universe (Japan)",
+          "serial": "SLPM-66031, SLPM-74244",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star Universe (Japan) (Premiere Disc) (Taikenban)",
+          "serial": "SLPM-68523",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star Universe (USA)",
+          "serial": "SLUS-21194",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

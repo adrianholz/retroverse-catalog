@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020448",
+  "title": "Cranium Kabookii",
+  "releases": [
+    {
+      "id": "RVR-0020699",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Cranium Kabookii (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RKBP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cranium Kabookii (USA) (En,Fr,Es)",
+          "serial": "RVL-RKBE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

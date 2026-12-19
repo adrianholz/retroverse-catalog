@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011335",
+  "title": "Mega Man - Battle Network 4 - Red Sun",
+  "year": 2004,
+  "developer": "Capcom Production Studio 2",
+  "releases": [
+    {
+      "id": "RVR-0011574",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Mega Man - Battle Network 4 - Red Sun (USA)",
+          "hash": "d0dee5c06972cb072391cd968a248d52",
+          "serial": "B4WE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man - Battle Network 4 - Red Sun (USA) (Virtual Console)",
+          "hash": "c055ae4f347bf3dfe626979c06133057",
+          "serial": "B4WE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

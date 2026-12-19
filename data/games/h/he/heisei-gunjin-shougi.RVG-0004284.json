@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004284",
+  "title": "Heisei Gunjin Shougi",
+  "year": 1996,
+  "developer": "Carrozzeria",
+  "releases": [
+    {
+      "id": "RVR-0004312",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Heisei Gunjin Shougi (Japan)",
+          "hash": "874d8b7c7ecc7cd65f4846ff6edf3299",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heisei Gunjin Shougi (Japan)",
+          "hash": "fe0046ec0e6f4bea38e5d2e4e1efd32a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

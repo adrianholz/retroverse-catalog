@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041514",
+  "title": "Medal of Honor - Airborne",
+  "releases": [
+    {
+      "id": "RVR-0042178",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Medal of Honor - Airborne (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00174",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Airborne (Japan)",
+          "serial": "BLJM-60114",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Airborne (USA)",
+          "serial": "BLUS-30067",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

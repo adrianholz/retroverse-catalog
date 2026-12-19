@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0018938",
+  "title": "Teenage Mutant Ninja Turtles",
+  "releases": [
+    {
+      "id": "RVR-0019189",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Teenage Mutant Ninja Turtles (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "serial": "CTR-P-BTWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles (USA) (En,Fr)",
+          "serial": "CTR-P-BNTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

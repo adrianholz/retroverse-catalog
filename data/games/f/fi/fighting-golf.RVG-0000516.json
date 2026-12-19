@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000516",
+  "title": "Fighting Golf",
+  "year": 1988,
+  "developer": "SNK",
+  "releases": [
+    {
+      "id": "RVR-0000516",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Fighting Golf (Japan)",
+          "hash": "375f7547323b16df21f454f5a79aa332",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighting Golf (Japan) (FamicomBox)",
+          "hash": "eb3db185cac18067d308e81ce73997ba",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

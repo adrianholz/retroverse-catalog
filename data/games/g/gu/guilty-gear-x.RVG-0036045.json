@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036045",
+  "title": "Guilty Gear X",
+  "releases": [
+    {
+      "id": "RVR-0036709",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Guilty Gear X (Europe)",
+          "serial": "SLES-50591",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear X (USA)",
+          "serial": "SLUS-20287",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

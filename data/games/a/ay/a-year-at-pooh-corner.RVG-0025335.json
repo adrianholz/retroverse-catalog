@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0025335",
+  "title": "A Year at Pooh Corner",
+  "releases": [
+    {
+      "id": "RVR-0025999",
+      "system": "pico",
+      "versions": [
+        {
+          "name": "Year at Pooh Corner, A (USA)",
+          "hash": "26d3a3d57e3d470712c71e55bf9322f0",
+          "serial": "MK-49021-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Year at Pooh Corner, A (United Kingdom)",
+          "hash": "be3fbe69b16e4bac2c69d2396d6de756",
+          "serial": "MK-49021-05",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

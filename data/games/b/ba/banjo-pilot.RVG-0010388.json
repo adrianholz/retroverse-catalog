@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010388",
+  "title": "Banjo-Pilot",
+  "year": 2005,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0010611",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Banjo-Pilot (Europe) (En,Fr,De,Es,It)",
+          "hash": "3ac5633408cb7ac50247cdba396c5536",
+          "serial": "BAJP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Banjo-Pilot (USA)",
+          "hash": "1d55a0e331301a7d36ac326f3d8dc007",
+          "serial": "BAJE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

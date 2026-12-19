@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011825",
+  "title": "Shrek - Hassle at the Castle",
+  "year": 2002,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0012073",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Shrek - Hassle at the Castle (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "0af58674e0fef09ca529a0a27aecf17a",
+          "serial": "AH4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shrek - Hassle at the Castle (USA) (En,Fr,De,Es,It,Nl)",
+          "hash": "f986d79271e685679f0b5ecb673e9dea",
+          "serial": "AH4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

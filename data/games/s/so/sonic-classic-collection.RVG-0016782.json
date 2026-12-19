@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016782",
+  "title": "Sonic Classic Collection",
+  "releases": [
+    {
+      "id": "RVR-0017032",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Sonic Classic Collection (Europe) (En,Fr,De,Es,It) (NDSi Enhanced)",
+          "serial": "VSOV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Classic Collection (USA) (En,Fr,Es) (NDSi Enhanced)",
+          "serial": "VSOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

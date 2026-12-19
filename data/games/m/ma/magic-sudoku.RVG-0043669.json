@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0043669",
+  "title": "Magic Sudoku",
+  "releases": [
+    {
+      "id": "RVR-0044333",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Magic Sudoku (Asia)",
+          "serial": "UCAS-40139",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magic Sudoku (Europe)",
+          "serial": "ULES-00621",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

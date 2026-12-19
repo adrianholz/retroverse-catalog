@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026199",
+  "title": "The Lost World - Jurassic Park",
+  "releases": [
+    {
+      "id": "RVR-0026863",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Lost World, The - Jurassic Park (Europe)",
+          "serial": "MK81065-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lost World, The - Jurassic Park (Japan)",
+          "serial": "GS-9162",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lost World, The - Jurassic Park (USA)",
+          "serial": "81065",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

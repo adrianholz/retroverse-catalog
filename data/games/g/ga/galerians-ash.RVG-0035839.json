@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035839",
+  "title": "Galerians - Ash",
+  "releases": [
+    {
+      "id": "RVR-0036503",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Galerians - Ash (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51343",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Galerians - Ash (Japan)",
+          "serial": "SLPS-25119",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Galerians - Ash (USA)",
+          "serial": "SLUS-20560",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

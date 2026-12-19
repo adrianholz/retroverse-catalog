@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027022",
+  "title": "Buggy Heat",
+  "releases": [
+    {
+      "id": "RVR-0027686",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Buggy Heat (Europe) (En,Fr,De,Es)",
+          "serial": "MK-54040-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buggy Heat (Japan)",
+          "serial": "T-6801M",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

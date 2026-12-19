@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0022314",
+  "title": "Cheril Perils Classic",
+  "developer": "Mojontwins",
+  "releases": [
+    {
+      "id": "RVR-0022567",
+      "system": "sg1000",
+      "versions": [
+        {
+          "name": "Cheril Perils Classic (World) (NTSC) (Aftermarket) (Unl)",
+          "hash": "dea9e4e5891fbdcd3e0df16fc840afbe",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cheril Perils Classic (World) (PAL) (Aftermarket) (Unl)",
+          "hash": "efcb8ebd3604d682d7a97c5585f8ee27",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

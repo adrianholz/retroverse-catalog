@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0014172",
+  "title": "Harry Potter and the Goblet of Fire",
+  "releases": [
+    {
+      "id": "RVR-0014422",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Harry Potter and the Goblet of Fire (Europe) (En,Fr,De,Es,It)",
+          "serial": "AHPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter and the Goblet of Fire (USA) (En,Fr,De,Es,It)",
+          "serial": "AHPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

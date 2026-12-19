@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006430",
+  "title": "Hybrid Heaven",
+  "year": 1999,
+  "developer": "Konami Computer Entertainment Osaka",
+  "releases": [
+    {
+      "id": "RVR-0006476",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Hybrid Heaven (Europe) (En,Fr,De)",
+          "hash": "da861c4d9202f661575466450a27c412",
+          "serial": "NHVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hybrid Heaven (Japan)",
+          "hash": "9946eff915fc947a226407ac1f7b35c4",
+          "serial": "NHYJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hybrid Heaven (USA)",
+          "hash": "c47e95bb32ab132c41d67bd243f9e02a",
+          "serial": "NHVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

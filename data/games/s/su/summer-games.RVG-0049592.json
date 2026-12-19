@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0049592",
+  "title": "Summer Games",
+  "developer": "Epyx",
+  "releases": [
+    {
+      "id": "RVR-0050299",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Summer Games (Europe)",
+          "hash": "12bca8305d5ab8ea51fe1cfd95d7ab0e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Summer Games (USA)",
+          "hash": "45027dde2be5bdd0cab522b80632717d",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050588",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Summer Games (USA)",
+          "hash": "cbb0746192540a13b4c7775c7ce2021f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

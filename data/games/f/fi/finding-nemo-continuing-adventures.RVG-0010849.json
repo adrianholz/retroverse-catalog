@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0010849",
+  "title": "Finding Nemo - The Continuing Adventures",
+  "developer": "Altron",
+  "releases": [
+    {
+      "id": "RVR-0011082",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Finding Nemo - The Continuing Adventures (Europe) (En,Es,It,Sv,Da)",
+          "hash": "89c2af08fb993266d8cd79af28aabce2",
+          "serial": "BZIX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Finding Nemo - The Continuing Adventures (Europe) (Fr,De,Nl)",
+          "hash": "b7685a523a772e659d992e071aa2cd1e",
+          "serial": "BZIY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Finding Nemo - The Continuing Adventures (USA, Europe)",
+          "hash": "68500bcbb838a9d361272f34fa20ce1a",
+          "serial": "BZIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

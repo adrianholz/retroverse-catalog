@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011832",
+  "title": "Shrek the Third",
+  "year": 2007,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0012080",
+      "system": "gba",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "Shrek the Third (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "62a40ea4f49b7dfd192696732306fba9",
+          "serial": "B3HP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shrek the Third (USA)",
+          "hash": "968c5daa71e6b41c71143852b27ae0b5",
+          "serial": "B3HE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

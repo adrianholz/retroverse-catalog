@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027700",
+  "title": "Space Channel 5",
+  "releases": [
+    {
+      "id": "RVR-0028364",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Space Channel 5 (Europe) (En,Fr,De,Es)",
+          "serial": "MK-51051-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Channel 5 (Japan)",
+          "serial": "HDR-0029, HDR-0140",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Channel 5 (Japan) (Taikenban)",
+          "serial": "610-7368",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Channel 5 (USA)",
+          "serial": "51051",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

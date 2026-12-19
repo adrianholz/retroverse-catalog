@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017159",
+  "title": "To-Fu Collection",
+  "releases": [
+    {
+      "id": "RVR-0017409",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "To-Fu Collection (Europe) (En,Fr,De,Es,It)",
+          "serial": "TCCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "To-Fu Collection (USA) (En,Fr,De,Es,It)",
+          "serial": "TCCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0038300",
+  "title": "Pro Evolution Soccer",
+  "releases": [
+    {
+      "id": "RVR-0038964",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Pro Evolution Soccer (Europe) (En,Fr,De) (v1.02)",
+          "serial": "SLES-50412",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pro Evolution Soccer (Europe) (En,Fr,De) (v2.00)",
+          "serial": "SLES-50412",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pro Evolution Soccer (Europe) (Es,It) (v1.02)",
+          "serial": "SLES-50462",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pro Evolution Soccer (Europe) (Es,It) (v2.00)",
+          "serial": "SLES-50462-P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

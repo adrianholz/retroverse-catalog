@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0046771",
+  "title": "FIFA 11",
+  "releases": [
+    {
+      "id": "RVR-0047435",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "FIFA 11 (Europe) (De,It,Hu)",
+          "serial": "EA-2291",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 11 (Europe) (En,Es,Sv,No,Da)",
+          "serial": "EA-2291",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 11 (Europe) (Pl,Ru,Cs)",
+          "serial": "EA-2291",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 11 (Europe, Asia) (En,Fr,Nl)",
+          "serial": "EA-2291",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

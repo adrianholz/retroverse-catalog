@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034450",
+  "title": "Batman - Vengeance",
+  "releases": [
+    {
+      "id": "RVR-0035114",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Batman - Vengeance (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-50355",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman - Vengeance (USA) (En,Fr)",
+          "serial": "SLUS-20226",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman - Vengeance (USA) (En,Fr) (Rev 1)",
+          "serial": "SLUS-20226",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

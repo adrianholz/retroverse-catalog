@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027039",
+  "title": "Carrier",
+  "releases": [
+    {
+      "id": "RVR-0027703",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Carrier (Europe) (En,Fr,De,Es)",
+          "serial": "T-44901D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Carrier (Japan)",
+          "serial": "T-5701M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Carrier (USA)",
+          "serial": "T-5701N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

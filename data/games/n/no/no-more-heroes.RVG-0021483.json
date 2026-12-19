@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0021483",
+  "title": "No More Heroes",
+  "releases": [
+    {
+      "id": "RVR-0021734",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "No More Heroes (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RNHP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "No More Heroes (Japan)",
+          "serial": "RVL-RNHJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "No More Heroes (Korea)",
+          "serial": "RVL-RNHK-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "No More Heroes (USA, Canada) (En,Fr,Es)",
+          "serial": "RVL-RNHE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

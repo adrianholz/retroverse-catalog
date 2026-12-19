@@ -1,0 +1,46 @@
+{
+  "id": "RVG-0007358",
+  "title": "Klustar",
+  "year": 1998,
+  "developer": "Rebellion",
+  "releases": [
+    {
+      "id": "RVR-0007480",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Klustar (Europe) (Proto)",
+          "hash": "909d684debea0c9fb04435178c55ced7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0009071",
+      "system": "gbc",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Klustar (Europe) (En,Fr,De,Es,It) (GB Compatible)",
+          "hash": "acb6b136fa26888d42b5f95871a75eaa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Klustar (Japan) (Proto 1) (GB Compatible)",
+          "hash": "bcf0f4e74c63c6f11e46353cf51c27dd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Klustar (Japan) (Proto 2) (GB Compatible)",
+          "hash": "ee5fe52488da10e838a123649d33d809",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Klustar (USA) (GB Compatible)",
+          "hash": "d0308455ba266cc5b0cd6ca9b671cb4b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

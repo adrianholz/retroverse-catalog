@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041976",
+  "title": "Resistance 2",
+  "releases": [
+    {
+      "id": "RVR-0042640",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Resistance 2 (Asia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ko)",
+          "serial": "BCAS-20055, BCAS-20110",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resistance 2 (Europe, Australia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ko)",
+          "serial": "BCES-00226",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resistance 2 (Japan) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ko)",
+          "serial": "BCJS-30029",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resistance 2 (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ko)",
+          "serial": "BCUS-90664, BCUS-98120, BCUS-98190",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

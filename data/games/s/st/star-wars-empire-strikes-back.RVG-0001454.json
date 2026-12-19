@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0001454",
+  "title": "Star Wars - The Empire Strikes Back",
+  "year": 1992,
+  "releases": [
+    {
+      "id": "RVR-0001454",
+      "system": "nes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Star Wars - The Empire Strikes Back (Europe)",
+          "hash": "cefef2c8ff6925bc603ae9f20f142f89",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Empire Strikes Back (Japan)",
+          "hash": "a7fa219de17cbd8b741e6fb4cffec311",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Empire Strikes Back (USA)",
+          "hash": "9f8286fb3cb61583bfc92c82d848e5d9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Empire Strikes Back (USA) (Limited Run Games)",
+          "hash": "61881ce43025eece6328db3436300f53",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

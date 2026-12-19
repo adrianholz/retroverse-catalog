@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0026531",
+  "title": "Scorcher",
+  "releases": [
+    {
+      "id": "RVR-0027195",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Scorcher (Europe)",
+          "serial": "MK81214-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scorcher (USA)",
+          "serial": "81214",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

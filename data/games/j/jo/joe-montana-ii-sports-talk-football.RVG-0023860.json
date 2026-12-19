@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0023860",
+  "title": "Joe Montana II - Sports Talk Football",
+  "releases": [
+    {
+      "id": "RVR-0024364",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Joe Montana II - Sports Talk Football (World)",
+          "hash": "00820ca4790d5a9de2c441f895f915ce",
+          "serial": "MK-1209-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Joe Montana II - Sports Talk Football (World) (Rev A)",
+          "hash": "853ca91d72d5ed10212cbc725dfb914f",
+          "serial": "MK-1209-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029820",
+  "title": "Ford Racing",
+  "releases": [
+    {
+      "id": "RVR-0030484",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Ford Racing (Europe)",
+          "serial": "SLES-03276",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ford Racing (USA)",
+          "serial": "SLUS-01301",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

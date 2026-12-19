@@ -1,0 +1,53 @@
+{
+  "id": "RVG-0005223",
+  "title": "Spider-Man - Venom - Maximum Carnage",
+  "year": 1994,
+  "developer": "Software Creations",
+  "releases": [
+    {
+      "id": "RVR-0005262",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Spider-Man - Venom - Maximum Carnage (Europe)",
+          "hash": "903287991e5215e66f403e5db6ed7b8a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - Venom - Maximum Carnage (Europe) (Sample)",
+          "hash": "39ab2a192402a284e3ca8593f6743aca",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - Venom - Maximum Carnage (USA)",
+          "hash": "c4f2fe9b3ec4fc5c9c5d1b8ae1bd8054",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - Venom - Maximum Carnage (World) (Marvel MaXimum Collection)",
+          "hash": "76b4558ee02f046168bd9e6b3f2642e7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024839",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Spider-Man - Venom - Maximum Carnage (World)",
+          "hash": "75af3f1e3b16d725cac258bfafaaea8a",
+          "serial": "T-081256-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - Venom - Maximum Carnage (World) (Marvel MaXimum Collection)",
+          "hash": "6f5baac0812db4ceeecdbb9a3062cf10",
+          "serial": "T-081256-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

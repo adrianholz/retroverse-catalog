@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024747",
+  "title": "Misplaced",
+  "year": 2019,
+  "developer": "Denis Grachev",
+  "releases": [
+    {
+      "id": "RVR-0025397",
+      "system": "megadrive",
+      "year": 2019,
+      "versions": [
+        {
+          "name": "Misplaced (World) (En) (Aftermarket) (Unl)",
+          "hash": "4b1019bdf1e20b32278c913ce9602d65",
+          "serial": "RS333444-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Misplaced (World) (Ru) (Aftermarket) (Unl)",
+          "hash": "329974a6315d191b7a9e7292f6a71133",
+          "serial": "RS333444-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

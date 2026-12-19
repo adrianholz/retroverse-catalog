@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020691",
+  "title": "Excite Truck",
+  "releases": [
+    {
+      "id": "RVR-0020942",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Excite Truck (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-REXP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Excite Truck (Japan)",
+          "serial": "RVL-REXJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Excite Truck (USA)",
+          "serial": "RVL-REXE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020872",
+  "title": "Happy Feet",
+  "releases": [
+    {
+      "id": "RVR-0021123",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Happy Feet (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RHFP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Happy Feet (USA) (En,Fr)",
+          "serial": "RVL-RHFE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

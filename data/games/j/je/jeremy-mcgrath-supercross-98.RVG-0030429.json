@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030429",
+  "title": "Jeremy McGrath Supercross 98",
+  "releases": [
+    {
+      "id": "RVR-0031093",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Jeremy McGrath Supercross 98 (Europe)",
+          "serial": "SLES-01281",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jeremy McGrath Supercross 98 (Japan)",
+          "serial": "SLPM-86306",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jeremy McGrath Supercross 98 (USA)",
+          "serial": "SLUS-00479",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

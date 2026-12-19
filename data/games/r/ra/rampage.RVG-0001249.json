@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0001249",
+  "title": "Rampage",
+  "year": 1988,
+  "developer": "Bally Midway",
+  "releases": [
+    {
+      "id": "RVR-0001249",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Rampage (USA)",
+          "hash": "7ea24bf75fd628a65dc7344de28893e3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050165",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Rampage! (USA)",
+          "hash": "5e1b4629426f4992cf3b2905a696e1a7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050580",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Rampage (USA)",
+          "hash": "ac03806cef2558fc795a7d5d8dba7bc0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

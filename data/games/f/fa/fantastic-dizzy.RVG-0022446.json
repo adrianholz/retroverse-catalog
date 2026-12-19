@@ -1,0 +1,43 @@
+{
+  "id": "RVG-0022446",
+  "title": "Fantastic Dizzy",
+  "year": 1993,
+  "developer": "Chameleon",
+  "releases": [
+    {
+      "id": "RVR-0022705",
+      "system": "mastersystem",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Fantastic Dizzy (Europe) (En,Fr,De,Es,It)",
+          "hash": "b8eb0cb6a9d16cfd08d9c03297fcd445",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023458",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Fantastic Dizzy (USA, Europe) (En,Fr,De,Es,It)",
+          "hash": "66a8e3133a047fa7d44968efd3c30720",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024209",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Fantastic Dizzy (USA, Europe) (En,Fr,De,Es,It)",
+          "hash": "2b3655b2935c727ee6400721fb5b4451",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

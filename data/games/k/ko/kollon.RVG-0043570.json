@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0043570",
+  "title": "Kollon",
+  "year": 2005,
+  "releases": [
+    {
+      "id": "RVR-0044234",
+      "system": "psp",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Kollon (Japan)",
+          "serial": "ULJS-00010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kollon (Korea)",
+          "serial": "ULKS-46001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

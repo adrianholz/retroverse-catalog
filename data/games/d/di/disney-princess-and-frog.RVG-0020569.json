@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0020569",
+  "title": "Disney The Princess and the Frog",
+  "releases": [
+    {
+      "id": "RVR-0020820",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Disney The Princess and the Frog (Europe) (En,De,It,Ru)",
+          "serial": "RVL-RU5P-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney The Princess and the Frog (Europe) (En,Fr,Es,Nl)",
+          "serial": "RVL-RU5X-EUU-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney The Princess and the Frog (Scandinavia) (En,Sv,No,Da)",
+          "serial": "RVL-RU5V-SCN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney The Princess and the Frog (USA) (En,Fr,Es)",
+          "serial": "RVL-RU5E-USA-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney The Princess and the Frog (USA) (En,Fr,Es) (Riverboat Jazz Edition)",
+          "serial": "RVL-RU5Y-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026014",
+  "title": "Golden Axe - The Duel",
+  "releases": [
+    {
+      "id": "RVR-0026678",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Golden Axe - The Duel (Europe)",
+          "serial": "MK81045-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golden Axe - The Duel (Japan) (2M)",
+          "serial": "GS-9041",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golden Axe - The Duel (USA)",
+          "serial": "81045",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

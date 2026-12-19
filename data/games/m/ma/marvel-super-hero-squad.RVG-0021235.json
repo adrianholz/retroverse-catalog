@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0021235",
+  "title": "Marvel Super Hero Squad",
+  "releases": [
+    {
+      "id": "RVR-0021486",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Marvel Super Hero Squad (Europe) (En,Fr,De,Nl)",
+          "serial": "RVL-R38P-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel Super Hero Squad (Europe) (Es,It)",
+          "serial": "RVL-R38Y-EUU-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel Super Hero Squad (USA) (En,Fr,Es)",
+          "serial": "RVL-R38E-USA-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel Super Hero Squad (USA) (En,Fr,Es) (Walmart)",
+          "serial": "RVL-R38X-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

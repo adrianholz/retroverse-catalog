@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037838",
+  "title": "Official PlayStation 2 Magazine Demo 72",
+  "releases": [
+    {
+      "id": "RVR-0038502",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Official PlayStation 2 Magazine Demo 72 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCED-54044",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official PlayStation 2 Magazine Demo 72 (France)",
+          "serial": "SCED-54144",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official PlayStation 2 Magazine Demo 72 (Germany)",
+          "serial": "SCED-54051",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

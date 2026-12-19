@@ -1,0 +1,43 @@
+{
+  "id": "RVG-0022690",
+  "title": "Wolfchild",
+  "year": 1993,
+  "developer": "Core Design",
+  "releases": [
+    {
+      "id": "RVR-0022959",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Wolfchild (Europe, Brazil) (En)",
+          "hash": "08eb9bf02f5eb4e238f791f27d65449a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023757",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Wolfchild (Europe)",
+          "hash": "eba13e76d02e0a051a36d54a8bb55f33",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025060",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Wolfchild (USA)",
+          "hash": "b2edbcc663643eab07d9101a855fd9e4",
+          "serial": "T-60016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

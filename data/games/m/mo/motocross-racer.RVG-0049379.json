@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0049379",
+  "title": "Motocross Racer",
+  "developer": "Xonox",
+  "releases": [
+    {
+      "id": "RVR-0050083",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Motocross Racer (USA)",
+          "hash": "de0173ed6be9de6fd049803811e5f1a8",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053218",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Motocross Racer (USA)",
+          "hash": "08dbf281e89c73802da5b508960c08f4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

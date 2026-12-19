@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019609",
+  "title": "Legends of Wrestling",
+  "releases": [
+    {
+      "id": "RVR-0019860",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Legends of Wrestling (Europe)",
+          "serial": "DL-DOL-GLWP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legends of Wrestling (USA)",
+          "serial": "DL-DOL-GLWE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

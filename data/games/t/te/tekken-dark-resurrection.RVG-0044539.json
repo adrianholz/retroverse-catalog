@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0044539",
+  "title": "Tekken - Dark Resurrection",
+  "year": 2006,
+  "releases": [
+    {
+      "id": "RVR-0045203",
+      "system": "psp",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Tekken - Dark Resurrection (Europe) (En,Fr,De,Es,It) (v1.00)",
+          "serial": "UCES-00356",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken - Dark Resurrection (Europe, Australia) (En,Fr,De,Es,It) (v2.00)",
+          "serial": "UCES-00356",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken - Dark Resurrection (Japan, Asia)",
+          "serial": "UCAS-40164, ULJS-00048",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken - Dark Resurrection (Korea)",
+          "serial": "UCKS-45027, UCKS-45069",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken - Dark Resurrection (USA) (En,Fr,De,Es,It)",
+          "serial": "ULUS-10139, ULUS-10139GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

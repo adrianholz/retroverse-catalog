@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0051074",
+  "title": "PaTaank",
+  "releases": [
+    {
+      "id": "RVR-0051876",
+      "system": "3do",
+      "versions": [
+        {
+          "name": "PaTaank (Japan)",
+          "serial": "FZ-SJ3154",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PaTaank (Korea)",
+          "serial": "GDT-GA211",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PaTaank (USA, Europe)",
+          "serial": "PTKUK1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

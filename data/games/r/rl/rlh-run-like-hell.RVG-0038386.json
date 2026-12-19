@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038386",
+  "title": "RLH - Run Like Hell",
+  "releases": [
+    {
+      "id": "RVR-0039050",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "RLH - Run Like Hell (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51345",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RLH - Run Like Hell (USA)",
+          "serial": "SLUS-20037",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022499",
+  "title": "The Incredible Hulk",
+  "developer": "Probe Software",
+  "releases": [
+    {
+      "id": "RVR-0022760",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Incredible Hulk, The (Europe, Brazil) (En)",
+          "hash": "285d996c1d7dbf38458df61c28bbaa01",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023503",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Incredible Hulk, The (USA, Europe)",
+          "hash": "7b239c8ae257cb78c46a8affa9bc8226",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

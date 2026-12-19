@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026699",
+  "title": "Striker 96",
+  "releases": [
+    {
+      "id": "RVR-0027363",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Striker 96 (Europe) (En,Fr,De,Es,It)",
+          "serial": "T-8133H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Striker 96 (Japan) (En,Fr,De,Es,It)",
+          "serial": "T-8114G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Striker 96 (USA) (En,Fr,De,Es,It)",
+          "serial": "T-8133H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

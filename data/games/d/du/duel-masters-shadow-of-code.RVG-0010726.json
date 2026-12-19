@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010726",
+  "title": "Duel Masters - Shadow of the Code",
+  "year": 2005,
+  "developer": "Mistic Software",
+  "releases": [
+    {
+      "id": "RVR-0010957",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Duel Masters - Shadow of the Code (Europe) (En,Fr,De,Es,It)",
+          "hash": "23aac6d60e04eef54cec26066fa2d4c3",
+          "serial": "BDUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Duel Masters - Shadow of the Code (USA)",
+          "hash": "7e4b22c8a115d33a30a3e130884cde5d",
+          "serial": "BDUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

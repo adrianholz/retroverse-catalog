@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030103",
+  "title": "Hard Boiled",
+  "releases": [
+    {
+      "id": "RVR-0030767",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Hard Boiled (Europe)",
+          "serial": "SLES-00033",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hard Boiled (France)",
+          "serial": "SLES-00851",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hard Boiled (Germany)",
+          "serial": "SLES-00852",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

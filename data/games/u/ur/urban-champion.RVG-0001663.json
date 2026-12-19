@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001663",
+  "title": "Urban Champion",
+  "releases": [
+    {
+      "id": "RVR-0001663",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Urban Champion (USA) (e-Reader)",
+          "hash": "772db2792f0530d3d0536ce76fb83f6d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Urban Champion (World)",
+          "hash": "cb7f1463c90cdcdf5ef315c125f12fe2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006396",
+  "title": "Forsaken",
+  "year": 1998,
+  "developer": "Iguana UK",
+  "releases": [
+    {
+      "id": "RVR-0006442",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Forsaken (Europe) (En,Fr,Es,It)",
+          "hash": "8286ded701dfa22436d311bd5b93bd29",
+          "serial": "NFOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Forsaken (Germany)",
+          "hash": "74650f7154e0b2dd7c364f511b0d6a77",
+          "serial": "NFOD",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

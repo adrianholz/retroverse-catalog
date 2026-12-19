@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0004916",
+  "title": "Pierre le Chef is... Out to Lunch",
+  "developer": "Mindscape",
+  "releases": [
+    {
+      "id": "RVR-0004949",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Pierre le Chef is... Out to Lunch (Europe)",
+          "hash": "630af84d172b4baae8b0e70c1e0ea793",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007781",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Pierre le Chef is... Out to Lunch (Europe)",
+          "hash": "e41aac285898754055eb3f0c3f280ea3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011581",
+  "title": "Pirates of the Caribbean - The Curse of the Black Pearl",
+  "year": 2003,
+  "developer": "Pocket Studios",
+  "releases": [
+    {
+      "id": "RVR-0011821",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Pirates of the Caribbean - The Curse of the Black Pearl (Europe) (En,Fr,De,Es,It)",
+          "hash": "def28c154a93987df372f1000a1584f2",
+          "serial": "A8QP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pirates of the Caribbean - The Curse of the Black Pearl (USA) (En,Fr,De,Es,It)",
+          "hash": "fc393954c63fa0e82ccfd7334491c2a7",
+          "serial": "A8QE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

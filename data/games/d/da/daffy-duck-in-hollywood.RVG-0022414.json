@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022414",
+  "title": "Daffy Duck in Hollywood",
+  "developer": "Psionic Systems",
+  "releases": [
+    {
+      "id": "RVR-0022673",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Daffy Duck in Hollywood (Europe, Brazil) (En,Fr,De,Es,It)",
+          "hash": "75955b8a2d2a2256523fb26dac62a5e2",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023422",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Daffy Duck in Hollywood (Europe, Brazil) (En,Fr,De,Es,It)",
+          "hash": "1b079ded7729472b4f4039612c3112f2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

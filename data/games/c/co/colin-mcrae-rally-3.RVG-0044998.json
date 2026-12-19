@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044998",
+  "title": "Colin McRae Rally 3",
+  "releases": [
+    {
+      "id": "RVR-0045662",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Colin McRae Rally 3 (Asia) (En,Fr,Es)",
+          "serial": "CM-001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Colin McRae Rally 3 (Europe) (En,Fr,De,Es,It)",
+          "serial": "CM-001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Colin McRae Rally 3 (USA)",
+          "serial": "CM-001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

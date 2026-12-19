@@ -1,0 +1,119 @@
+{
+  "id": "RVG-0000353",
+  "title": "Dig Dug",
+  "year": 1990,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0000353",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Dig Dug (Japan) (En)",
+          "hash": "6e5a474e52813c353a78d93630c27730",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dig Dug (World) (Evercade)",
+          "hash": "75dd5f4ade2ee077b54f3b5d3ab2c236",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dig Dug (World) (Namcot Collection, Namco Museum Archives Vol 1)",
+          "hash": "f379611982a7bb9a3142089d1b381d29",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0003388",
+      "system": "fds",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Dig Dug (Japan) (Disk Writer)",
+          "hash": "19d1c0e25237027ec23aa5aa27c5a194",
+          "serial": "DIG",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007135",
+      "system": "gb",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Dig Dug (Europe)",
+          "hash": "c4801ac17a34635fdce973354e85faef",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dig Dug (USA)",
+          "hash": "9719eaada417782a236a9d84805a512a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0049884",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Dig Dug (USA)",
+          "hash": "6dda84fb8e442ecf34241ac0d1d91d69",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050450",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Dig Dug (USA)",
+          "hash": "3abd0c057474bad46e45f3d4e96eecee",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050542",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Dig Dug (Europe)",
+          "hash": "408dca9fc40e2b5d805f403fa0509436",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dig Dug (USA)",
+          "hash": "731879ea82fc0ca245e39e036fe293e6",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053165",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Dig Dug (USA) (Proto)",
+          "hash": "03f9c4cbf079385c549c784105bd0c38",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053331",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Dig Dug (USA)",
+          "hash": "a8f2aee64d0163309bf17e90c69fe5b9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

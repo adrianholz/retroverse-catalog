@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035672",
+  "title": "Fire Pro Wrestling Returns",
+  "releases": [
+    {
+      "id": "RVR-0036336",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Fire Pro Wrestling Returns (Europe)",
+          "serial": "SLES-55041",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fire Pro Wrestling Returns (Japan)",
+          "serial": "SLPM-66082, SLPM-66388",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fire Pro Wrestling Returns (USA)",
+          "serial": "SLUS-21702",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

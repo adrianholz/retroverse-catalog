@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022581",
+  "title": "Quest for the Shaven Yak Starring Ren Hoek & Stimpy",
+  "developer": "Realtime Associates",
+  "releases": [
+    {
+      "id": "RVR-0022847",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Quest for the Shaven Yak Starring Ren Hoek & Stimpy (Brazil) (En)",
+          "hash": "58b89d62438407f242bbe713f1d945ca",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023638",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Quest for the Shaven Yak Starring Ren Hoek & Stimpy (USA, Europe)",
+          "hash": "42854dd79bf57019a26ddd73e12b68ac",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

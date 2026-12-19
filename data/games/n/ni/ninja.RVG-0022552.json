@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022552",
+  "title": "Ninja",
+  "year": 1986,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022817",
+      "system": "mastersystem",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Ninja (Japan)",
+          "hash": "41e20afe05c2fbe45ac5f3a9c8111047",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja, The (USA, Europe, Brazil) (En)",
+          "hash": "2c620ba64fcaac940b4b1566733037b3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

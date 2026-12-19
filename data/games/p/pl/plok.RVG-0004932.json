@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0004932",
+  "title": "Plok",
+  "year": 1993,
+  "developer": "Software Creations",
+  "releases": [
+    {
+      "id": "RVR-0004965",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Plok (Europe)",
+          "hash": "cb12e4fc8f2f0d3e2407284190ae39a0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Plok (France) (En,Fr)",
+          "hash": "7bed3a10e8e42d47b542637313eb96fe",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Plok (Germany)",
+          "hash": "43560f356fb0534d7e0e25aba1ca31e5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Plok (USA)",
+          "hash": "478a2723ff6db38428d9b26cf0d504bf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Plok! (Japan)",
+          "hash": "82f57aa2348fed1eab3377db42b2f3bb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

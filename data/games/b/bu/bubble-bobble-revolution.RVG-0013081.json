@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013081",
+  "title": "Bubble Bobble Revolution",
+  "releases": [
+    {
+      "id": "RVR-0013331",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Bubble Bobble Revolution (Europe) (En,Fr,De,Es,It)",
+          "serial": "AB6P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubble Bobble Revolution (USA)",
+          "serial": "AB6E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubble Bobble Revolution (USA) (Rev 1)",
+          "serial": "AB6E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

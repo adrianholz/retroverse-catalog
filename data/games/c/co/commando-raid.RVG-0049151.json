@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049151",
+  "title": "Commando Raid",
+  "developer": "U.S. Games",
+  "releases": [
+    {
+      "id": "RVR-0049848",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Commando Raid (Europe)",
+          "hash": "ce5524bb18e3bd8e092273ef22d36cb9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Commando Raid (USA)",
+          "hash": "f457674cef449cfd85f21db2b4f631a7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

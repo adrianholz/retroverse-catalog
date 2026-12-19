@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0022237",
+  "title": "uDraw Studio",
+  "releases": [
+    {
+      "id": "RVR-0022488",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "uDraw Studio (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt)",
+          "serial": "RVL-SUWP-EUR-B1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "uDraw Studio (USA) (En,Fr,Es)",
+          "serial": "RVL-SUWE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

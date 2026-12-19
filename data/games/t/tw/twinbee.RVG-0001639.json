@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001639",
+  "title": "TwinBee",
+  "releases": [
+    {
+      "id": "RVR-0001639",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "TwinBee (Japan) (En)",
+          "hash": "22fb493a8e19550a82b593982f8db840",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TwinBee (Japan) (En) (FamicomBox)",
+          "hash": "5cc195b999b0a375a940309482645460",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

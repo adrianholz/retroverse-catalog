@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029855",
+  "title": "Frogger",
+  "releases": [
+    {
+      "id": "RVR-0030519",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Frogger (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-00704",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Frogger (Japan)",
+          "serial": "SLPS-01399",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Frogger (USA)",
+          "serial": "SLUS-00506",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

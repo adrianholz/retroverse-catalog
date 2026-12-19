@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036145",
+  "title": "Happy Feet",
+  "releases": [
+    {
+      "id": "RVR-0036809",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Happy Feet (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-54421",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Happy Feet (USA)",
+          "serial": "SLUS-21455, SLUS-21455P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

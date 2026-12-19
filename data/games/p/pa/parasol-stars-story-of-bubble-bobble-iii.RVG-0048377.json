@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048377",
+  "title": "Parasol Stars - The Story of Bubble Bobble III",
+  "year": 1991,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0049058",
+      "system": "pcengine",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Parasol Stars - The Story of Bubble Bobble III (Japan) (En)",
+          "hash": "d3d67a165f433a50e7e27bfbf395e706",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Parasol Stars - The Story of Bubble Bobble III (USA)",
+          "hash": "dce241d9642866f75810f6ac3e3c6a4d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

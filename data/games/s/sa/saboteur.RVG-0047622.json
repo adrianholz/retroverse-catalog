@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047622",
+  "title": "The Saboteur",
+  "releases": [
+    {
+      "id": "RVR-0048286",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Saboteur, The (Europe) (En,Fr,De,It,Pl,Ru)",
+          "serial": "EA-2191",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saboteur, The (Germany)",
+          "serial": "EA-2191",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saboteur, The (USA, Europe) (En,Fr)",
+          "serial": "EA-2191",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

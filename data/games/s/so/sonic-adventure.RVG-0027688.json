@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027688",
+  "title": "Sonic Adventure",
+  "releases": [
+    {
+      "id": "RVR-0028352",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Sonic Adventure (Europe) (En,Ja,Fr,De,Es)",
+          "serial": "MK-51000-53",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Adventure (Japan)",
+          "serial": "HDR-0001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Adventure (USA) (En,Ja,Fr,De,Es)",
+          "serial": "51000",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Adventure (USA) (En,Ja,Fr,De,Es) (Rev A)",
+          "serial": "51000",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

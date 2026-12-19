@@ -1,0 +1,41 @@
+{
+  "id": "RVG-0007415",
+  "title": "Makai Toushi Sa-Ga",
+  "year": 1989,
+  "developer": "Square",
+  "releases": [
+    {
+      "id": "RVR-0007547",
+      "system": "gb",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Makai Toushi Sa-Ga (Japan)",
+          "hash": "6ef878ebc023775f09437a2588ac5e7d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Makai Toushi Sa-Ga (Japan) (Rev 1)",
+          "hash": "8831343566e891e0176b6781594a1c15",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Makai Toushi Sa-Ga (World) (Ja) (Rev 1) (Collection of SaGa)",
+          "hash": "07c383f24c790b204a24c0c0164bbb49",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0051553",
+      "system": "wonderswancolor",
+      "versions": [
+        {
+          "name": "Makai Toushi Sa-Ga (Japan)",
+          "hash": "957137e7d5249c02fecff063e0c86e87",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011736",
+  "title": "Rockman EXE 5 - Team of Colonel",
+  "year": 2005,
+  "developer": "Capcom Production Studio 2",
+  "releases": [
+    {
+      "id": "RVR-0011980",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Rockman EXE 5 - Team of Colonel (Japan)",
+          "hash": "504dc19d9f102f1f202ae76decb12998",
+          "serial": "BRKJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman EXE 5 - Team of Colonel (Japan) (Virtual Console)",
+          "hash": "6e7cab07891a9b580c228401120e8dd4",
+          "serial": "BRKJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

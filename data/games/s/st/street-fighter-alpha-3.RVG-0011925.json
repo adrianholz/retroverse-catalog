@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011925",
+  "title": "Street Fighter Alpha 3",
+  "year": 2002,
+  "developer": "Crawfish Interactive",
+  "releases": [
+    {
+      "id": "RVR-0012173",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Street Fighter Alpha 3 (Europe)",
+          "hash": "901d68257b8beda85240d55725529fe2",
+          "serial": "AZUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter Alpha 3 (USA)",
+          "hash": "91d5986bcb918e636f17e99eb73b923b",
+          "serial": "AZUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

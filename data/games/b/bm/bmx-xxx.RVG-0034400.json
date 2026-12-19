@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034400",
+  "title": "BMX XXX",
+  "releases": [
+    {
+      "id": "RVR-0035064",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "BMX XXX (Australia) (En,Fr,De,Es)",
+          "serial": "SLES-51365",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BMX XXX (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-50880",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BMX XXX (USA)",
+          "serial": "SLUS-20415",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

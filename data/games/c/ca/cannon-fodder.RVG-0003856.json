@@ -1,0 +1,56 @@
+{
+  "id": "RVG-0003856",
+  "title": "Cannon Fodder",
+  "year": 1994,
+  "developer": "Sensible Software",
+  "releases": [
+    {
+      "id": "RVR-0003874",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Cannon Fodder (Europe)",
+          "hash": "8a61ea1d3b53375aae00cc69367dec7e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008699",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Cannon Fodder (Europe) (En,Fr,De,Es,It)",
+          "hash": "3dd6b4dd7da7f2b412f92c2509b9f1df",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cannon Fodder (USA) (En,Fr,De,Es,It)",
+          "hash": "762d6c94874d8ac894ad100c0a4b50ab",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024016",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Cannon Fodder (Europe)",
+          "hash": "80c93623c29ab70da823860a5f46e70c",
+          "serial": "T-070366-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cannon Fodder (World) (Evercade)",
+          "hash": "f4ce487f368054bb08945702d3d6380c",
+          "serial": "T-070366-50",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

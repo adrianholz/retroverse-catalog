@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039432",
+  "title": "Spy Fiction",
+  "releases": [
+    {
+      "id": "RVR-0040096",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Spy Fiction (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52505",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spy Fiction (Japan)",
+          "serial": "SLPS-25311",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spy Fiction (Korea)",
+          "serial": "SLKA-25007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spy Fiction (USA)",
+          "serial": "SLUS-20856",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

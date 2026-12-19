@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013520",
+  "title": "Diego's Build and Rescue",
+  "releases": [
+    {
+      "id": "RVR-0013770",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Diego's Build and Rescue (Europe) (En,Fr,Nl)",
+          "serial": "B6GP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Diego's Build and Rescue (USA)",
+          "serial": "B6GE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

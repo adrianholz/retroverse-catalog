@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0049760",
+  "title": "Sport Goofy",
+  "year": 1983,
+  "releases": [
+    {
+      "id": "RVR-0050505",
+      "system": "atari5200",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Sport Goofy (USA) (Proto) (1983-03-28)",
+          "hash": "6d9c8e6a20b420bca7b3b6bbc6a552bf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sport Goofy (USA) (Proto) (1983-04-11)",
+          "hash": "993e3be7199ece5c3e03092e3b3c0d1d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

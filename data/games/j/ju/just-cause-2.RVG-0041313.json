@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041313",
+  "title": "Just Cause 2",
+  "releases": [
+    {
+      "id": "RVR-0041977",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Just Cause 2 (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "BLES-00517",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Just Cause 2 (Japan) (En,Ja)",
+          "serial": "BLJM-60232",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Just Cause 2 (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30400",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

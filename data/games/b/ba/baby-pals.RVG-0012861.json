@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0012861",
+  "title": "Baby Pals",
+  "releases": [
+    {
+      "id": "RVR-0013111",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Baby Pals (Europe) (En,Fr,De,Es,It)",
+          "serial": "YBRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baby Pals (USA)",
+          "serial": "YBRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

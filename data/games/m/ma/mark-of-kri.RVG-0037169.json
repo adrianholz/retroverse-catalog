@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037169",
+  "title": "The Mark of Kri",
+  "releases": [
+    {
+      "id": "RVR-0037833",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Mark of Kri, The (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-51164",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mark of Kri, The (Japan)",
+          "serial": "SLPM-65310",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mark of Kri, The (USA)",
+          "serial": "SCUS-97140, SCUS-97201",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

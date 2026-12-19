@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001237",
+  "title": "Racket Attack",
+  "year": 1988,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0001237",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Racket Attack (Europe)",
+          "hash": "e49f0ed47e26f65ff356d8a2fd4ada03",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Racket Attack (USA)",
+          "hash": "8ce65af78f80e1f2014245cf5fefb76c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

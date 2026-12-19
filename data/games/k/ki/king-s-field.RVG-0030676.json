@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030676",
+  "title": "King's Field",
+  "releases": [
+    {
+      "id": "RVR-0031340",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "King's Field (Europe) (En,Fr,De)",
+          "serial": "SCES-00510",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King's Field (Japan)",
+          "serial": "SLPS-00017, SLPS-03578, SLPS-91401",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King's Field (USA)",
+          "serial": "SLUS-00158",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

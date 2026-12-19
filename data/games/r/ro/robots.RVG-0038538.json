@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038538",
+  "title": "Robots",
+  "releases": [
+    {
+      "id": "RVR-0039202",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Robots (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-53052",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robots (Japan)",
+          "serial": "SLPM-66059",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robots (USA)",
+          "serial": "SLUS-20942",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

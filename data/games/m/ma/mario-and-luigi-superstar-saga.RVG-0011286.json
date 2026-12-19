@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0011286",
+  "title": "Mario & Luigi - Superstar Saga",
+  "year": 2003,
+  "developer": "AlphaDream",
+  "releases": [
+    {
+      "id": "RVR-0011525",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Mario & Luigi - Superstar Saga (Europe) (En,Fr,De,Es,It)",
+          "hash": "3b50b9f9e13e271ead33ee5a234650a9",
+          "serial": "A88P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario & Luigi - Superstar Saga (Europe) (En,Fr,De,Es,It) (Virtual Console)",
+          "hash": "93f18a489a5bd7129152a9e6dd42ac19",
+          "serial": "A88P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario & Luigi - Superstar Saga (USA)",
+          "hash": "4b1a5897d89d9e74ec7f630eefdfd435",
+          "serial": "A88E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario & Luigi - Superstar Saga (USA) (Virtual Console)",
+          "hash": "d84016c53084fd5539d53f48f89a84e5",
+          "serial": "A88E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

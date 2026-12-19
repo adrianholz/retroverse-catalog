@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028901",
+  "title": "David Beckham Soccer",
+  "releases": [
+    {
+      "id": "RVR-0029565",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "David Beckham Soccer (Europe)",
+          "serial": "SLES-03488",
+          "source": "libretro-database"
+        },
+        {
+          "name": "David Beckham Soccer (Europe) (Fr,De,Es,It)",
+          "serial": "SLES-03682",
+          "source": "libretro-database"
+        },
+        {
+          "name": "David Beckham Soccer (USA)",
+          "serial": "SLUS-01455",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

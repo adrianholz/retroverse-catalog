@@ -1,0 +1,60 @@
+{
+  "id": "RVG-0004107",
+  "title": "FIFA International Soccer",
+  "year": 1994,
+  "developer": "Extended Play Productions",
+  "releases": [
+    {
+      "id": "RVR-0004130",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "FIFA International Soccer (Europe)",
+          "hash": "a668ab370210847e7922c58a9ea7fddb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA International Soccer (Japan)",
+          "hash": "a04c2348002ecb96b0739ad2f7bdf51c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA International Soccer (USA)",
+          "hash": "ad986d7bcf92de548441e03fc60b4ee7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007198",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "FIFA International Soccer (USA, Europe) (En,Fr,De,Es) (SGB Enhanced)",
+          "hash": "49cce431c6aa61f97e650cfd83724f6e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024202",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "FIFA International Soccer (Japan) (En,Ja)",
+          "hash": "a1546250206aafa61536b434e31cd568",
+          "serial": "T--------00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA International Soccer (USA, Europe) (En,Fr,De,Es)",
+          "hash": "8a53e4db0da7ee312c1e89d449eb7b1e",
+          "serial": "T-50706-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

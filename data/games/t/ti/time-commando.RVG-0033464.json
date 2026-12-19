@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033464",
+  "title": "Time Commando",
+  "releases": [
+    {
+      "id": "RVR-0034128",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Time Commando (Australia)",
+          "serial": "SLES-00488",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Commando (Europe)",
+          "serial": "SLES-00224",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Commando (Japan)",
+          "serial": "SLPS-00556",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Commando (USA)",
+          "serial": "SLUS-00342",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

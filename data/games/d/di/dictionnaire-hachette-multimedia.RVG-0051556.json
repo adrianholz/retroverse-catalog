@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0051556",
+  "title": "Dictionnaire Hachette Multimedia",
+  "year": 1995,
+  "releases": [
+    {
+      "id": "RVR-0052358",
+      "system": "cdi",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Dictionnaire Hachette Multimedia (France)",
+          "serial": "812-0097, 818-0041",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dictionnaire Hachette Multimedia (France) (1995)",
+          "serial": "812-0141",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dictionnaire Hachette Multimedia (France) (Version Digital Video)",
+          "serial": "812-0130",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

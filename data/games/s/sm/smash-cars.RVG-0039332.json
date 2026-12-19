@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039332",
+  "title": "Smash Cars",
+  "releases": [
+    {
+      "id": "RVR-0039996",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Smash Cars (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51800",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Smash Cars (USA)",
+          "serial": "SLUS-20620",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

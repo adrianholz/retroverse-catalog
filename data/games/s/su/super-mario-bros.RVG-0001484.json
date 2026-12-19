@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0001484",
+  "title": "Super Mario Bros.",
+  "developer": "Nintendo R&D4",
+  "releases": [
+    {
+      "id": "RVR-0001484",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Super Mario Bros. (Europe)",
+          "hash": "ba39dde63ab209b1bc751e0535e72b18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. (World)",
+          "hash": "8e3630186e35d477231bf8fd50e54cdd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

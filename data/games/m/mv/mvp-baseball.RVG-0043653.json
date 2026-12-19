@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0043653",
+  "title": "MVP Baseball",
+  "releases": [
+    {
+      "id": "RVR-0044317",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "MVP Baseball (Korea)",
+          "serial": "ULKS-46006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MVP Baseball (USA)",
+          "serial": "ULUS-10012",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

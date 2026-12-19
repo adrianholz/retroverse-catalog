@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0034182",
+  "title": "ATV Offroad Fury 4",
+  "releases": [
+    {
+      "id": "RVR-0034846",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "ATV Offroad Fury 4 (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,El)",
+          "serial": "SCES-54688",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ATV Offroad Fury 4 (USA) (Demo 1)",
+          "serial": "SCUS-97553",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ATV Offroad Fury 4 (USA) (Demo 2)",
+          "serial": "SCUS-97579",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ATV Offroad Fury 4 (USA, Canada)",
+          "serial": "SCUS-97479",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

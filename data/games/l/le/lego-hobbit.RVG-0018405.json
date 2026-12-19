@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018405",
+  "title": "LEGO The Hobbit",
+  "releases": [
+    {
+      "id": "RVR-0018656",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "LEGO The Hobbit (Europe) (En,Fr,De,Es,It,Nl,Da)",
+          "serial": "CTR-P-BLHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO The Hobbit (France) (En,Fr,De,Es,It,Nl,Da)",
+          "serial": "CTR-P-BLHZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO The Hobbit (USA) (En,Fr,Es,Pt)",
+          "serial": "CTR-P-BLHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

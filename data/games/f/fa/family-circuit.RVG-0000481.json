@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000481",
+  "title": "Family Circuit",
+  "year": 1988,
+  "developer": "GAME STUDIO Inc.",
+  "releases": [
+    {
+      "id": "RVR-0000481",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Family Circuit (Japan)",
+          "hash": "769cfed947c7714bc5a5fa4f18f6ea17",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Family Circuit (Japan) (Namcot Collection)",
+          "hash": "9b245f9efd04f2d5b9aafe21d8b2b91e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

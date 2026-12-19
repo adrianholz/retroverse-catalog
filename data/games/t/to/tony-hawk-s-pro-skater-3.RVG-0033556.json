@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033556",
+  "title": "Tony Hawk's Pro Skater 3",
+  "releases": [
+    {
+      "id": "RVR-0034220",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tony Hawk's Pro Skater 3 (Europe)",
+          "serial": "SLES-03645",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 3 (France)",
+          "serial": "SLES-03646-P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 3 (Germany)",
+          "serial": "SLES-03647",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 3 (USA)",
+          "serial": "SLUS-01419, SLUS-01419GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

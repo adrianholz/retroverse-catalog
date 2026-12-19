@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042432",
+  "title": "Turok",
+  "releases": [
+    {
+      "id": "RVR-0043096",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Turok (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00187",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turok (Japan)",
+          "serial": "BLJM-60076",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turok (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30104",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031198",
+  "title": "Missile Command",
+  "releases": [
+    {
+      "id": "RVR-0031862",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Missile Command (Europe) (En,It)",
+          "serial": "SLES-02245",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Missile Command (Europe) (Fr,De)",
+          "serial": "SLES-02482",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Missile Command (USA)",
+          "serial": "SLUS-00992",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

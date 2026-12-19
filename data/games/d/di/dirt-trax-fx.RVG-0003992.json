@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003992",
+  "title": "Dirt Trax FX",
+  "year": 1995,
+  "developer": "Sculptured Software",
+  "releases": [
+    {
+      "id": "RVR-0004015",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Dirt Trax FX (Europe)",
+          "hash": "8746b7bddde64af9314e34b66e42c714",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dirt Trax FX (USA)",
+          "hash": "a67235f2e7cdf0f7d8aaa15aa74b0353",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

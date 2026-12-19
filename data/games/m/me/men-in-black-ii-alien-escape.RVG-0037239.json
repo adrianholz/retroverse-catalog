@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037239",
+  "title": "Men in Black II - Alien Escape",
+  "releases": [
+    {
+      "id": "RVR-0037903",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Men in Black II - Alien Escape (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-50789",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Men in Black II - Alien Escape (Korea)",
+          "serial": "SLPM-67533",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Men in Black II - Alien Escape (USA)",
+          "serial": "SLUS-20373",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

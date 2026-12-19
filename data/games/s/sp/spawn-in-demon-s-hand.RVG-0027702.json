@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027702",
+  "title": "Spawn - In the Demon's Hand",
+  "releases": [
+    {
+      "id": "RVR-0028366",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Spawn - In the Demon's Hand (Europe)",
+          "serial": "952-0136-50, T-36816D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spawn - In the Demon's Hand (Japan)",
+          "serial": "T-1216M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spawn - In the Demon's Hand (USA)",
+          "serial": "T-1216N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

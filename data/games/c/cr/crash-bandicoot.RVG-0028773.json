@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0028773",
+  "title": "Crash Bandicoot",
+  "releases": [
+    {
+      "id": "RVR-0029437",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Crash Bandicoot (Europe) (EDC)",
+          "serial": "SCES-00344",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash Bandicoot (Europe, Australia)",
+          "serial": "SCES-00344",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash Bandicoot (Japan) (Otameshi Disc)",
+          "serial": "PAPX-90010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash Bandicoot (Japan, Asia)",
+          "serial": "SCPS-10031, SCPS-45026, SCPS-91057, SCPS-91304",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash Bandicoot (USA)",
+          "serial": "SCUS-94900",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

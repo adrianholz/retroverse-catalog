@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030333",
+  "title": "Impact Racing",
+  "releases": [
+    {
+      "id": "RVR-0030997",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Impact Racing (Europe)",
+          "serial": "SLES-00235",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Impact Racing (Japan)",
+          "serial": "SLPS-00836",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Impact Racing (USA)",
+          "serial": "SLUS-00225",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

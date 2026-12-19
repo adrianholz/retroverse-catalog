@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024123",
+  "title": "R.B.I. Baseball 4",
+  "year": 1992,
+  "developer": "Tengen",
+  "releases": [
+    {
+      "id": "RVR-0024697",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "R.B.I. Baseball 4 (Japan) (En,Ja)",
+          "hash": "544f6ca30c8fb9ca41778632f811abfc",
+          "serial": "T-48063-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R.B.I. Baseball 4 (USA)",
+          "hash": "ea128e0d71ee2884fbdb0d24bb30e51f",
+          "serial": "T-48126-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

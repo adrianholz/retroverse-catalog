@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005791",
+  "title": "X Zone",
+  "year": 1993,
+  "developer": "Kemco",
+  "releases": [
+    {
+      "id": "RVR-0005835",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "X Zone (Europe)",
+          "hash": "966498b44281629893f0e5b5a6558cf2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X Zone (Japan, USA) (En)",
+          "hash": "a316475dfca41b864b7be021afbcad00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

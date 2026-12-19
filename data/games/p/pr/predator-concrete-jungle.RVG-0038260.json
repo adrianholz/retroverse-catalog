@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038260",
+  "title": "Predator - Concrete Jungle",
+  "releases": [
+    {
+      "id": "RVR-0038924",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Predator - Concrete Jungle (Europe)",
+          "serial": "SLES-53091",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Predator - Concrete Jungle (USA)",
+          "serial": "SLUS-20875",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

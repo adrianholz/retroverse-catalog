@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000874",
+  "title": "Kyuukyoku Tiger",
+  "year": 1989,
+  "developer": "Micronics",
+  "releases": [
+    {
+      "id": "RVR-0000874",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Kyuukyoku Tiger (Japan)",
+          "hash": "808192e39bb2ecbdc62a687bc34fb5c0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kyuukyoku Tiger (Japan) (Toaplan Arcade Garage)",
+          "hash": "17a88e49866e4b9eb09b98e92ec94e42",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

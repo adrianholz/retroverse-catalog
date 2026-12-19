@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0022689",
+  "title": "Winter Olympics",
+  "year": 1993,
+  "developer": "Tiertex",
+  "releases": [
+    {
+      "id": "RVR-0022958",
+      "system": "mastersystem",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Winter Olympics (Brazil) (En,Fr,De,Es,It,Pt,Sv,No)",
+          "hash": "d3bcf99a883e14a2f9df8dd92662710f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Winter Olympics (Europe) (En,Fr,De,Es,It,Pt,Sv,No)",
+          "hash": "6046d9ee439f3c76eb6713eea8ba984b",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023755",
+      "system": "gamegear",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Winter Olympics (Japan) (En,Fr,De,Es,It,Pt,Sv,No)",
+          "hash": "527a3eb0197dc9fb519bcb328a62b466",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Winter Olympics (USA, Europe) (En,Fr,De,Es,It,Pt,Sv,No)",
+          "hash": "6af2738b6b12780a017fa743485fc396",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

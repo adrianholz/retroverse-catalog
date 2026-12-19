@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019607",
+  "title": "The Legend of Zelda - The Wind Waker",
+  "releases": [
+    {
+      "id": "RVR-0019858",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Legend of Zelda, The - The Wind Waker (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GZLP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - The Wind Waker (Korea)",
+          "serial": "DL-DOL-GZLE-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - The Wind Waker (USA, Canada)",
+          "serial": "DL-DOL-GZLE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

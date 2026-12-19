@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035951",
+  "title": "The Godfather - The Game",
+  "releases": [
+    {
+      "id": "RVR-0036615",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Godfather, The - The Game (Asia)",
+          "serial": "SLAJ-25080",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Godfather, The - The Game (USA)",
+          "serial": "SLUS-21385, SLUS-21385GH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Godfather, The - The Game (USA) (Limited Edition)",
+          "serial": "SLUS-21406",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

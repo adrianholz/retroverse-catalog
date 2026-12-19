@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041069",
+  "title": "Fight Night Round 3",
+  "releases": [
+    {
+      "id": "RVR-0041733",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Fight Night Round 3 (Asia)",
+          "serial": "BLAS-50009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fight Night Round 3 (Europe) (En,Fr)",
+          "serial": "BLES-00026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fight Night Round 3 (Japan)",
+          "serial": "BLJM-60020, BLJM-60092",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fight Night Round 3 (Korea)",
+          "serial": "BLKS-20007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fight Night Round 3 (USA)",
+          "serial": "BLUS-30019, BLUS-30019GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

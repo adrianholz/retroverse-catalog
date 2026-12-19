@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011994",
+  "title": "Tales of Phantasia",
+  "year": 2003,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0012243",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Tales of Phantasia (Europe) (En,Fr,De,Es,It)",
+          "hash": "c3439dfd940adeab78b4f9d13599fd49",
+          "serial": "AN8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of Phantasia (Japan)",
+          "hash": "68bdd417dd5bf3d1c88fd0b2a800e17c",
+          "serial": "AN8J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of Phantasia (USA, Australia)",
+          "hash": "70fa9e5d34134d1b46d9abdb43fea624",
+          "serial": "AN8E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

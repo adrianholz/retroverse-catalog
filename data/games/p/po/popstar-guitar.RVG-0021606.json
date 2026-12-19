@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0021606",
+  "title": "PopStar Guitar",
+  "releases": [
+    {
+      "id": "RVR-0021857",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "PopStar Guitar (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RVPP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PopStar Guitar (USA)",
+          "serial": "RVL-RVPE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

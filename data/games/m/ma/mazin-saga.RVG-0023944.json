@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023944",
+  "title": "Mazin Saga",
+  "developer": "Almanic",
+  "releases": [
+    {
+      "id": "RVR-0024467",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Mazin Saga (Asia) (En)",
+          "hash": "a9979ae2dd33c6db2c2bd87a28d5ebde",
+          "serial": "G-4078-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mazin Saga (Japan, Korea) (Ja)",
+          "hash": "f3ae6147d9ad2d40e781a49c7263f746",
+          "serial": "G-4078-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

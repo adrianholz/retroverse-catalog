@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0040014",
+  "title": "Ultimate Spider-Man",
+  "releases": [
+    {
+      "id": "RVR-0040678",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Ultimate Spider-Man (Europe)",
+          "serial": "SLES-53390",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Spider-Man (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53391",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Spider-Man (Europe) (Limited Edition)",
+          "serial": "SLES-53672",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Spider-Man (Japan)",
+          "serial": "SLPM-66404",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Spider-Man (USA)",
+          "serial": "SLUS-20870",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Spider-Man (USA) (Limited Edition)",
+          "serial": "SLUS-21285",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0051112",
+  "title": "Scramble Cobra",
+  "releases": [
+    {
+      "id": "RVR-0051914",
+      "system": "3do",
+      "versions": [
+        {
+          "name": "Scramble Cobra (Europe)",
+          "serial": "FZ-SE0404",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scramble Cobra (Japan)",
+          "serial": "FZ-SJ0404",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scramble Cobra (USA)",
+          "serial": "FZ-SM0404",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

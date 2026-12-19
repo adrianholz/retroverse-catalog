@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040819",
+  "title": "Dead or Alive 5 Ultimate",
+  "releases": [
+    {
+      "id": "RVR-0041483",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dead or Alive 5 Ultimate (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLES-01907",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead or Alive 5 Ultimate (Japan)",
+          "serial": "BLJM-61085",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead or Alive 5 Ultimate (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLUS-31216",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

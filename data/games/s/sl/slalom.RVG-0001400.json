@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001400",
+  "title": "Slalom",
+  "year": 1987,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0001400",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Slalom (Europe)",
+          "hash": "c3410645b5a94b8cce90afd14d3532dc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Slalom (USA)",
+          "hash": "4d9a6662fd870a684b327046d0f13c60",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

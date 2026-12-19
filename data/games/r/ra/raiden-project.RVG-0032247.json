@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032247",
+  "title": "Raiden Project",
+  "releases": [
+    {
+      "id": "RVR-0032911",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Raiden Project (Japan)",
+          "serial": "SLPS-00013, SLPS-91002, SLPS-91144",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Raiden Project, The (Europe)",
+          "serial": "SLES-00051",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Raiden Project, The (USA)",
+          "serial": "SCUS-94402",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

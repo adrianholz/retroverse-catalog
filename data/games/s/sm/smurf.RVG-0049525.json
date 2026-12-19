@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0049525",
+  "title": "Smurf",
+  "releases": [
+    {
+      "id": "RVR-0050231",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Smurf (Europe)",
+          "hash": "24aff972d58990f9b88a6d787c796f1e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Smurf (Europe) (Alt)",
+          "hash": "b9426079e0fec5399cf8753d9bcaebf5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

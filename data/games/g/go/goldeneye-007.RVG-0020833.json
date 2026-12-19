@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020833",
+  "title": "GoldenEye 007",
+  "releases": [
+    {
+      "id": "RVR-0021084",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "GoldenEye 007 (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-SJBP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GoldenEye 007 (Japan)",
+          "serial": "RVL-SJBJ-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GoldenEye 007 (USA) (En,Fr)",
+          "serial": "RVL-SJBE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

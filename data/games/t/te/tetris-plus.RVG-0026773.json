@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026773",
+  "title": "Tetris Plus",
+  "releases": [
+    {
+      "id": "RVR-0027437",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Tetris Plus (Europe)",
+          "serial": "T-5704H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris Plus (Japan)",
+          "serial": "T-5708G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris Plus (USA)",
+          "serial": "T-5704H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

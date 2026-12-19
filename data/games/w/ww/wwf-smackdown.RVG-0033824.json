@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033824",
+  "title": "WWF SmackDown!",
+  "releases": [
+    {
+      "id": "RVR-0034488",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "WWF SmackDown! (Europe)",
+          "serial": "SLES-02619",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF SmackDown! (USA)",
+          "serial": "SLUS-00927, SLUS-00927GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

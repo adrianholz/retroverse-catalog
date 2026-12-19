@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0024967",
+  "title": "Xin Qigai Wangzi",
+  "developer": "Computer & Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0025619",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Xin Qigai Wangzi (Taiwan) (Unl)",
+          "hash": "528e171264ebfd90e53fd9667d1c61d1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xin Qigai Wangzi (Taiwan) (Unl) (Alt)",
+          "hash": "8094c9a1c0cf82b26621a382d3ee4724",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

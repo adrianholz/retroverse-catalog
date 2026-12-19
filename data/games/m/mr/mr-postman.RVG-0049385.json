@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0049385",
+  "title": "Mr. Postman",
+  "releases": [
+    {
+      "id": "RVR-0050089",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Mr. Postman (Europe)",
+          "hash": "603c7a0d12c935df5810f400f3971b67",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Postman (USA)",
+          "hash": "f0daaa966199ef2b49403e9a29d12c50",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

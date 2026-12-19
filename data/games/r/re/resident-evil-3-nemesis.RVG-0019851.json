@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019851",
+  "title": "Resident Evil 3 - Nemesis",
+  "releases": [
+    {
+      "id": "RVR-0020102",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Resident Evil 3 - Nemesis (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GLEP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 3 - Nemesis (USA)",
+          "serial": "DL-DOL-GLEE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

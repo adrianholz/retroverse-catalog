@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0024793",
+  "title": "Plants vs. Zombies",
+  "releases": [
+    {
+      "id": "RVR-0025443",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Plants vs. Zombies (Russia) (Aftermarket) (Unl)",
+          "hash": "7707910c826bdb7c3f3bae371e8c98c2",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Plants vs. Zombies (World) (Aftermarket) (Unl)",
+          "hash": "93f65a785937a53e75d01b43c0bc0f9d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

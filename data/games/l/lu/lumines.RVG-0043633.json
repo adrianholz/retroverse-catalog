@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043633",
+  "title": "Lumines",
+  "releases": [
+    {
+      "id": "RVR-0044297",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Lumines (Japan) (PSP the Best)",
+          "serial": "ULJS-19005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lumines (Japan, Korea)",
+          "serial": "ULJS-00005, ULKS-46005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lumines (Korea)",
+          "serial": "ULKS-46005",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

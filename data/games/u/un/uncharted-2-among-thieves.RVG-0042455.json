@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0042455",
+  "title": "Uncharted 2 - Among Thieves",
+  "releases": [
+    {
+      "id": "RVR-0043119",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Uncharted 2 - Among Thieves (Asia) (En,Zh,Ko)",
+          "serial": "BCAS-20097, BCAS-20142, BCKS-10190",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Uncharted 2 - Among Thieves (Europe) (En,Es,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-00757",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Uncharted 2 - Among Thieves (Europe) (En,Fr,De,It,Nl)",
+          "serial": "BCES-00509",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Uncharted 2 - Among Thieves (UK)",
+          "serial": "BCES-00727",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Uncharted 2 - Among Thieves (USA, Canada) (En,Fr,Es)",
+          "serial": "BCUS-98123, BCUS-98257",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

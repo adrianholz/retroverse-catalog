@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014829",
+  "title": "Kung Fu Panda 2",
+  "releases": [
+    {
+      "id": "RVR-0015079",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Kung Fu Panda 2 (Europe) (En,Fr,De,Es,It,Nl) (NDSi Enhanced)",
+          "serial": "VKUV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kung Fu Panda 2 (USA) (En,Fr) (VKUE) (NDSi Enhanced)",
+          "serial": "VKUE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kung Fu Panda 2 (USA) (En,Fr) (VKUY) (NDSi Enhanced)",
+          "serial": "VKUY",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

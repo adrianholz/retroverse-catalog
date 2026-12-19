@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000176",
+  "title": "Bionic Commando",
+  "year": 1988,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0000176",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Bionic Commando (Europe)",
+          "hash": "83dfd6f1677ae112f98f88ab5a8bd37f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bionic Commando (USA)",
+          "hash": "cc2e2aa46f56efa41c95ab81de7e05fd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

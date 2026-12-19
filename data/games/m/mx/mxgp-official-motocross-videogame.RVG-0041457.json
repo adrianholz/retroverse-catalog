@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041457",
+  "title": "MXGP - The Official Motocross Videogame",
+  "releases": [
+    {
+      "id": "RVR-0042121",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "MXGP - The Official Motocross Videogame (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01984",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MXGP - The Official Motocross Videogame (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31493",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

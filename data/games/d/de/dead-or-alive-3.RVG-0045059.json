@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0045059",
+  "title": "Dead or Alive 3",
+  "releases": [
+    {
+      "id": "RVR-0045723",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Dead or Alive 3 (Asia, Korea) (En,Fr,De,Es,It)",
+          "serial": "TC-001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead or Alive 3 (Europe, Australia) (En,Ja,Fr,De,Es,It)",
+          "serial": "MS-045",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead or Alive 3 (Japan) (En,Ja,Fr,De,Es,It)",
+          "serial": "TC-001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead or Alive 3 (Japan) (Taikenban)",
+          "serial": "TC-001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead or Alive 3 (USA) (En,Ja)",
+          "serial": "TC-001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

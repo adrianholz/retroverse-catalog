@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0033005",
+  "title": "Star Wars - Dark Forces",
+  "releases": [
+    {
+      "id": "RVR-0033669",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Star Wars - Dark Forces (Europe)",
+          "serial": "SLES-00585",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Dark Forces (Italy)",
+          "serial": "SLES-00640",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Dark Forces (Japan)",
+          "serial": "SLPS-00685",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Dark Forces (Spain)",
+          "serial": "SLES-00646",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Dark Forces (USA)",
+          "serial": "SLUS-00297, SLUS-00297GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

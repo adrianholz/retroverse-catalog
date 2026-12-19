@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012077",
+  "title": "The Tower SP",
+  "year": 2006,
+  "developer": "Vivarium",
+  "releases": [
+    {
+      "id": "RVR-0012327",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Tower SP, The (Japan)",
+          "hash": "a5b5b2b18363d37560f48a2fff83f471",
+          "serial": "BTRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tower SP, The (USA)",
+          "hash": "8e825b6048a72649a9b672858bfc388c",
+          "serial": "BTRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0052757",
+  "title": "Popeye",
+  "developer": "Magnavox",
+  "releases": [
+    {
+      "id": "RVR-0053648",
+      "system": "odyssey2",
+      "versions": [
+        {
+          "name": "Popeye (Brazil) (En)",
+          "hash": "3d8310d2ab62a5a7bcc0ecf088133291",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Popeye (Europe)",
+          "hash": "2a0a3e9aed2885a4e4798b380dbb64c3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

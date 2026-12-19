@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0013148",
+  "title": "Castlevania - Portrait of Ruin",
+  "year": 2007,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0013398",
+      "system": "nds",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "Castlevania - Portrait of Ruin (Europe) (En,Fr,De,Es,It)",
+          "serial": "ACBP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania - Portrait of Ruin (USA)",
+          "serial": "ACBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

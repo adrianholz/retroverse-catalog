@@ -1,0 +1,55 @@
+{
+  "id": "RVG-0001490",
+  "title": "Super Mario Bros. 3",
+  "year": 1988,
+  "developer": "Nintendo R&D4",
+  "releases": [
+    {
+      "id": "RVR-0001490",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Super Mario Bros. 3 (Europe)",
+          "hash": "bb8ab5b5bfd8da09d1872ca684001f4d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. 3 (Europe) (Virtual Console)",
+          "hash": "edaa057f9eac63b8d5c0ac27b8194bd4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. 3 (Japan)",
+          "hash": "41303108e5ce494c40c3cb6421a2971d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. 3 (Japan) (Rev 1)",
+          "hash": "57715a7f335801da27e6b3d86b0647a3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. 3 (Japan) (Rev 1) (Virtual Console)",
+          "hash": "d1424c7db4005ee04a556e25f48d5f2b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. 3 (USA)",
+          "hash": "b76f978ad3076ea67f2b0aca7399c9e9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. 3 (USA) (Rev 1)",
+          "hash": "55b7111567c1709e849c574078699577",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. 3 (USA) (Rev 1) (Virtual Console)",
+          "hash": "fe2eda84499a53c85572fc931fcb42eb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

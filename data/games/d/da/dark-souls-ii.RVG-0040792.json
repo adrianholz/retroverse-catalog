@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040792",
+  "title": "Dark Souls II",
+  "releases": [
+    {
+      "id": "RVR-0041456",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dark Souls II (Asia) (En,Zh,Ko)",
+          "serial": "BLAS-50640, BLKS-20471",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Souls II (Europe) (En,Fr,De,Es,It,Pl,Ru)",
+          "serial": "BLES-01959",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Souls II (Japan)",
+          "serial": "BLJM-61113",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Souls II (USA) (En,Fr,Es)",
+          "serial": "BLUS-41045",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

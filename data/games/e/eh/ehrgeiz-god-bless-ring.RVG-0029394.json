@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0029394",
+  "title": "Ehrgeiz - God Bless the Ring",
+  "releases": [
+    {
+      "id": "RVR-0030058",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Ehrgeiz - God Bless the Ring (Europe)",
+          "serial": "SLES-02111",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ehrgeiz - God Bless the Ring (Japan)",
+          "serial": "SLPS-01750, SLPS-02770, SLPS-91448",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ehrgeiz - God Bless the Ring (Japan) (Demo 1)",
+          "serial": "SLPM-80332",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ehrgeiz - God Bless the Ring (Japan) (Demo 2)",
+          "serial": "SLPM-80333",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ehrgeiz - God Bless the Ring (USA)",
+          "serial": "SLUS-00809",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034064",
+  "title": "Yuukyuu Gensoukyoku",
+  "releases": [
+    {
+      "id": "RVR-0034728",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Yuukyuu Gensoukyoku (Japan)",
+          "serial": "SLPS-00956, SLPS-02325",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yuukyuu Gensoukyoku (Japan) (Genteiban)",
+          "serial": "SLPS-00955",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yuukyuu Gensoukyoku (Japan) (Tentou Jitsuenban)",
+          "serial": "SLPM-80129",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043966",
+  "title": "OutRun 2006 - Coast 2 Coast",
+  "releases": [
+    {
+      "id": "RVR-0044630",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "OutRun 2006 - Coast 2 Coast (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00262",
+          "source": "libretro-database"
+        },
+        {
+          "name": "OutRun 2006 - Coast 2 Coast (Korea)",
+          "serial": "ULKS-46087",
+          "source": "libretro-database"
+        },
+        {
+          "name": "OutRun 2006 - Coast 2 Coast (USA)",
+          "serial": "ULUS-10064",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0003899",
+  "title": "Clay Fighter",
+  "year": 1993,
+  "developer": "Visual Concepts",
+  "releases": [
+    {
+      "id": "RVR-0003920",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Clay Fighter (Europe)",
+          "hash": "5d281dedab8bcb63624810b333da261a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Clay Fighter (USA)",
+          "hash": "90e90f2aae4770ee98130580a594e2bb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Clay Fighter (World) (Evercade) (Fixed)",
+          "hash": "5c3ddb2a03021ac442311656ebe583e8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024259",
+  "title": "Stormlord",
+  "year": 1990,
+  "developer": "Razorsoft",
+  "releases": [
+    {
+      "id": "RVR-0024861",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Stormlord (Japan) (En)",
+          "hash": "689634797f5da35d026593fb240f5fe0",
+          "serial": "T-49113-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stormlord (USA)",
+          "hash": "73070170122193915b7f8af945ef426c",
+          "serial": "T-56026-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

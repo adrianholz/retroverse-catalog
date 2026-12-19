@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015743",
+  "title": "Nintendo Zone Wireless Distribution Box DS Card",
+  "releases": [
+    {
+      "id": "RVR-0015993",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Nintendo Zone Wireless Distribution Box DS Card (USA, Europe) (Wi-Fi Kiosk)",
+          "serial": "AAFA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nintendo Zone Wireless Distribution Box DS Card (World) (Rev 1) (Wi-Fi Kiosk)",
+          "serial": "AAFA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nintendo Zone Wireless Distribution Box DS Card (World) (Rev 2) (Wi-Fi Kiosk)",
+          "serial": "AAFA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

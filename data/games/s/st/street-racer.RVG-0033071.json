@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033071",
+  "title": "Street Racer",
+  "releases": [
+    {
+      "id": "RVR-0033735",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Street Racer (Europe)",
+          "serial": "SLES-00296",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Racer (USA)",
+          "serial": "SLUS-00099",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

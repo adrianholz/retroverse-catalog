@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029420",
+  "title": "Eliminator",
+  "releases": [
+    {
+      "id": "RVR-0030084",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Eliminator (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-01364",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eliminator (USA)",
+          "serial": "SLUS-00699",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

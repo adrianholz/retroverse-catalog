@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042520",
+  "title": "Wheelman",
+  "releases": [
+    {
+      "id": "RVR-0043184",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Wheelman (Europe) (En,Fr,De,Es,It) (BLES-00480)",
+          "serial": "BLES-00480",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wheelman (Europe) (En,Fr,De,Es,It) (BLES-00557)",
+          "serial": "BLES-00557",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wheelman (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30262",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

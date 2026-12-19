@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002333",
+  "title": "Galactic Crusader",
+  "releases": [
+    {
+      "id": "RVR-0002333",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Galactic Crusader (Asia) (En) (Unl)",
+          "hash": "791b41d02fec7500d7e101998061cd14",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Galactic Crusader (USA) (Unl)",
+          "hash": "2eebc980df26b883774c39c481dad360",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

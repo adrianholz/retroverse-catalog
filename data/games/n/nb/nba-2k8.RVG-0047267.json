@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047267",
+  "title": "NBA 2K8",
+  "releases": [
+    {
+      "id": "RVR-0047931",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "NBA 2K8 (Europe) (En,Fr,De,Es,It)",
+          "serial": "TT-2060",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K8 (Japan)",
+          "serial": "TT-2083",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K8 (USA)",
+          "serial": "TT-2060",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

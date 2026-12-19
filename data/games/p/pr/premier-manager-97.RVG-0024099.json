@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024099",
+  "title": "Premier Manager 97",
+  "year": 1997,
+  "developer": "Gremlin Interactive",
+  "releases": [
+    {
+      "id": "RVR-0024666",
+      "system": "megadrive",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Premier Manager 97 (Europe)",
+          "hash": "69f31849f904350bbf05c9b453528643",
+          "serial": "MK-1280-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Premier Manager 97 (World) (Evercade)",
+          "hash": "2dd93baecc45de3bfb9d8f43efb8101b",
+          "serial": "MK-1280-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0052011",
+  "title": "Rand McNally's America - United States Atlas",
+  "releases": [
+    {
+      "id": "RVR-0052813",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Rand McNally's America - United States Atlas (Europe) (Rev 1)",
+          "serial": "699-014-2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rand McNally's America - United States Atlas (USA)",
+          "serial": "310690014-2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rand McNally's America - United States Atlas (USA, Europe)",
+          "serial": "310690014-2, 699-014-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

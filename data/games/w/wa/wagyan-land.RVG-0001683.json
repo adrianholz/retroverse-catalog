@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0001683",
+  "title": "Wagyan Land",
+  "year": 1989,
+  "developer": "Now Production",
+  "releases": [
+    {
+      "id": "RVR-0001683",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Wagyan Land (Japan)",
+          "hash": "60d03e838fc7c90cdf35c68cd265a0fa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wagyan Land (Japan) (Namcot Collection)",
+          "hash": "4d78c2f8b5b61e49c31e7e3188408750",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023751",
+      "system": "gamegear",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Wagyan Land (Japan)",
+          "hash": "8334e0d55380dd78eba5311cda6635de",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

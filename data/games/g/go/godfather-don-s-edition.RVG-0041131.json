@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041131",
+  "title": "The Godfather - The Don's Edition",
+  "releases": [
+    {
+      "id": "RVR-0041795",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Godfather, The - The Don's Edition (Europe)",
+          "serial": "BLES-00043",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Godfather, The - The Don's Edition (Japan)",
+          "serial": "BLJM-60043",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Godfather, The - The Don's Edition (USA)",
+          "serial": "BLUS-30023",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

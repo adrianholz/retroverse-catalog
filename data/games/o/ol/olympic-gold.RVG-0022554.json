@@ -1,0 +1,50 @@
+{
+  "id": "RVG-0022554",
+  "title": "Olympic Gold",
+  "year": 1992,
+  "developer": "U.S. Gold",
+  "releases": [
+    {
+      "id": "RVR-0022819",
+      "system": "mastersystem",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Olympic Gold (Brazil) (En,Fr,De,Es,It,Nl,Pt,Sv)",
+          "hash": "205b3543f300b96972bca5ce1d1f1f90",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Olympic Gold (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv)",
+          "hash": "2a0717f014b2fd99decd92308175658f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024588",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Olympic Gold (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv)",
+          "hash": "174187dc9772ec276fc1a69fc2fe2665",
+          "serial": "T-79016-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Olympic Gold (Japan, USA) (En,Fr,De,Es,It,Nl,Pt,Sv)",
+          "hash": "f21316a9608b25ae8a9e32c39b23a325",
+          "serial": "T-79016-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Olympic Gold (Japan, USA, Korea) (En,Fr,De,Es,It,Nl,Pt,Sv) (Rev A)",
+          "hash": "202b6acedd4070df596eb32f4bd5e17b",
+          "serial": "T-79016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

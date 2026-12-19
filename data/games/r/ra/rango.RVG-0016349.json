@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016349",
+  "title": "Rango",
+  "releases": [
+    {
+      "id": "RVR-0016599",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Rango (Europe) (En,Fr,De,Es,It)",
+          "serial": "BXGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rango (USA) (En,Fr,De,Es,It)",
+          "serial": "BXGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

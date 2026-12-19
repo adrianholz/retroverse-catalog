@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0034926",
+  "title": "Crimson Sea 2",
+  "releases": [
+    {
+      "id": "RVR-0035590",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Crimson Sea 2 (Europe)",
+          "serial": "SLES-52556",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crimson Sea 2 (France)",
+          "serial": "SLES-52557",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crimson Sea 2 (Germany)",
+          "serial": "SLES-52558",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crimson Sea 2 (Korea)",
+          "serial": "SLKA-25155",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crimson Sea 2 (USA)",
+          "serial": "SLUS-20877",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

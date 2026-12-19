@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038223",
+  "title": "The Polar Express",
+  "releases": [
+    {
+      "id": "RVR-0038887",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Polar Express, The (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-52685",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Polar Express, The (USA)",
+          "serial": "SLUS-20989",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

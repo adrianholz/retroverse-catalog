@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003573",
+  "title": "Yuushi no Monshou - Deep Dungeon",
+  "year": 1987,
+  "developer": "Hummingbird Soft",
+  "releases": [
+    {
+      "id": "RVR-0003584",
+      "system": "fds",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Yuushi no Monshou - Deep Dungeon (Japan)",
+          "hash": "e01786932621e53e749260d2a4a4b3ee",
+          "serial": "YSM",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yuushi no Monshou - Deep Dungeon (Japan) (Rev 1) (Disk Writer)",
+          "hash": "3ec9ffdfc07de369c9faf4de17d4d9e0",
+          "serial": "YSM",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

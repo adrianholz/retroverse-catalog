@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020718",
+  "title": "Family Fishing",
+  "releases": [
+    {
+      "id": "RVR-0020969",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Family Fishing (Japan)",
+          "serial": "RVL-S22J-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Family Fishing (Japan) (Rev 1)",
+          "serial": "RVL-S22J-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Family Fishing (Korea)",
+          "serial": "RVL-S22K-KOR-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0006647",
+  "title": "Shadowgate 64 - Trials of the Four Towers",
+  "year": 1999,
+  "developer": "Infinite Ventures",
+  "releases": [
+    {
+      "id": "RVR-0006693",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Shadowgate 64 - Trials of the Four Towers (Europe)",
+          "hash": "e8955c3b743fddfe403e52e769e9853f",
+          "serial": "NSGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadowgate 64 - Trials of the Four Towers (Europe) (Es,It)",
+          "hash": "a06e757cf1930b29fa4c0b5c9f31335f",
+          "serial": "NSGY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadowgate 64 - Trials of the Four Towers (Europe) (Fr,De,Nl)",
+          "hash": "11169a32d449ec3a8903ca8a9d69a6aa",
+          "serial": "NSGX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadowgate 64 - Trials of the Four Towers (Japan)",
+          "hash": "1960a3879fadf2c5eff5beb47e0e1441",
+          "serial": "NSGJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadowgate 64 - Trials of the Four Towers (USA) (En,Es)",
+          "hash": "407a1a18bd7dbe0485329296c3f84eb8",
+          "serial": "NSGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

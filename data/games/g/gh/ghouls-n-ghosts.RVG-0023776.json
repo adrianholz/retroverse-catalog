@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0023776",
+  "title": "Ghouls'n Ghosts",
+  "year": 1989,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0024268",
+      "system": "megadrive",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Ghouls'n Ghosts (Japan, USA) (En,Ja)",
+          "hash": "815aab1193bf534063e8f032ec76852a",
+          "serial": "00004013-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghouls'n Ghosts (World) (En,Ja) (Rev A)",
+          "hash": "c61ff4bcdf10813c74f36ab57e29f646",
+          "serial": "00004013-02",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghouls'n Ghosts (World) (En,Ja) (Rev A) (Sega Channel)",
+          "hash": "1b877b9ce4e46722e4a3a59719f579ba",
+          "serial": "00004013-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

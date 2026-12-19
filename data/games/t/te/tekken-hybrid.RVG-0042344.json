@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0042344",
+  "title": "Tekken Hybrid",
+  "releases": [
+    {
+      "id": "RVR-0043008",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Tekken Hybrid (Asia) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "BCAS-85001, BCKS-93001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken Hybrid (Europe) (En,Ja,Fr,De,Es,It,Ko) (FW3.70) (Rev 1)",
+          "serial": "BCES-01454",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken Hybrid (Europe) (En,Ja,Fr,De,Es,It,Ko) (FW3.73)",
+          "serial": "BCES-014542",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken Hybrid (Europe, Australia) (En,Ja,Fr,De,Es,It,Ko) (FW3.70)",
+          "serial": "BCES-01454",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken Hybrid (Japan) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "BLJS-93002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken Hybrid (USA) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "BLUS-30766",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

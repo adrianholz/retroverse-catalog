@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016270",
+  "title": "Puss in Boots",
+  "releases": [
+    {
+      "id": "RVR-0016520",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Puss in Boots (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "B6SP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puss in Boots (USA) (En,Fr,Es)",
+          "serial": "B6SE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

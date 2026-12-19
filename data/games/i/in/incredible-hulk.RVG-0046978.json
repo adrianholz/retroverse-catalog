@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046978",
+  "title": "The Incredible Hulk",
+  "releases": [
+    {
+      "id": "RVR-0047642",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Incredible Hulk, The (Europe) (En,Fr,De,Es,It)",
+          "serial": "SE-2033",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Incredible Hulk, The (USA) (En,Fr)",
+          "serial": "SE-2033",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Incredible Hulk, The (USA) (GameStop)",
+          "serial": "SE-2033",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

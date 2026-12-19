@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0025420",
+  "title": "Final Fight CD",
+  "releases": [
+    {
+      "id": "RVR-0026084",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Final Fight CD (Europe)",
+          "serial": "4410",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight CD (Japan)",
+          "serial": "G-6013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight CD (Japan) (Rev A)",
+          "serial": "G-6013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight CD (USA)",
+          "serial": "4410",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0047625",
+  "title": "Saints Row",
+  "releases": [
+    {
+      "id": "RVR-0048289",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Saints Row (Australia) (En,Fr,De,Es,It)",
+          "serial": "TQ-2001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saints Row (Germany) (En,Fr,De,Es,It)",
+          "serial": "TQ-2029",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saints Row (Japan)",
+          "serial": "TQ-2040",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saints Row (World) (En,Fr,De,Es,It)",
+          "serial": "TQ-2001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

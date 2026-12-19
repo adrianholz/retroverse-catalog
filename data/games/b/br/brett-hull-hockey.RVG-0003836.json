@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003836",
+  "title": "Brett Hull Hockey",
+  "year": 1994,
+  "developer": "Radical Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0003854",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Brett Hull Hockey (Europe)",
+          "hash": "5b91f0824fa43aab8cc9b5c894150e41",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brett Hull Hockey (USA)",
+          "hash": "fbc71d587c4926dd85077848b46f3048",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

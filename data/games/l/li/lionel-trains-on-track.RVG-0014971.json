@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0014971",
+  "title": "Lionel Trains - On Track",
+  "releases": [
+    {
+      "id": "RVR-0015221",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Lionel Trains - On Track (Europe) (En,Fr,De,Es,It)",
+          "serial": "ALTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lionel Trains - On Track (USA)",
+          "serial": "ALTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

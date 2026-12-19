@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0011150",
+  "title": "Kirby & The Amazing Mirror",
+  "year": 2004,
+  "developer": "Flagship",
+  "releases": [
+    {
+      "id": "RVR-0011387",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Kirby & The Amazing Mirror (Europe) (En,Fr,De,Es,It)",
+          "hash": "1c759edf84a20174989588664bbbec55",
+          "serial": "B8KP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby & The Amazing Mirror (Europe) (En,Fr,De,Es,It) (Virtual Console)",
+          "hash": "0c3d24b790a8212c779c85de3cde98a5",
+          "serial": "B8KP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby & The Amazing Mirror (USA)",
+          "hash": "df5efe075b35859529ebf82a4d824458",
+          "serial": "B8KE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby & The Amazing Mirror (USA) (Virtual Console)",
+          "hash": "941590a0d3e5de3e46cd2e9242349f56",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000926",
+  "title": "Magic Darts",
+  "year": 1991,
+  "developer": "Romstar Incorporated",
+  "releases": [
+    {
+      "id": "RVR-0000926",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Magic Darts (Japan)",
+          "hash": "574317026787ed57fc8f7ad470c7e3e7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magic Darts (USA)",
+          "hash": "d969b9784155ba24919dbf21568db82e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

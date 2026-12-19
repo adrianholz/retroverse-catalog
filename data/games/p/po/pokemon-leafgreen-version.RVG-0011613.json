@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011613",
+  "title": "Pokemon - LeafGreen Version",
+  "year": 2004,
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0011855",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Pokemon - LeafGreen Version (USA, Europe)",
+          "hash": "612ca9473451fa42b51d1711031ed5f6",
+          "serial": "BPGE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - LeafGreen Version (USA, Europe) (Rev 1)",
+          "hash": "9d33a02159e018d09073e700e1fd10fd",
+          "serial": "BPGE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - LeafGreen Version (USA, Europe) (Rev 10) (Switch)",
+          "hash": "b9f589a9454a8552202b062bee27f32f",
+          "serial": "BPGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032962",
+  "title": "Spin Jam",
+  "releases": [
+    {
+      "id": "RVR-0033626",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Spin Jam (Europe)",
+          "serial": "SLES-02790",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spin Jam (USA)",
+          "serial": "SLUS-01250",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

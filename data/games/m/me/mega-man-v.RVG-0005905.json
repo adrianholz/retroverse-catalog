@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0005905",
+  "title": "Mega Man V",
+  "releases": [
+    {
+      "id": "RVR-0005951",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Mega Man V (World) (REV-C) (NES Conversion) (Aftermarket) (Unl)",
+          "hash": "606b64bb051091f74af619ced544eccb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man V (World) (REV-E) (NES Conversion) (Aftermarket) (Unl)",
+          "hash": "344e82612ea9ddbbec58f6e2732b12d2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

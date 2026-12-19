@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025682",
+  "title": "Black Dawn",
+  "releases": [
+    {
+      "id": "RVR-0026346",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Black Dawn (Europe)",
+          "serial": "T-7027H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Black Dawn (Japan)",
+          "serial": "T-7013G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Black Dawn (USA)",
+          "serial": "T-7027H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

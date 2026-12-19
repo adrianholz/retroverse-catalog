@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044909",
+  "title": "Brute Force",
+  "releases": [
+    {
+      "id": "RVR-0045573",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Brute Force (Europe) (En,Fr,De,Es,It)",
+          "serial": "MS-030",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brute Force (Japan, Asia) (En,Ja,Ko)",
+          "serial": "MS-030",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brute Force (USA) (En,Fr,De,Es,It)",
+          "serial": "MS-030",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

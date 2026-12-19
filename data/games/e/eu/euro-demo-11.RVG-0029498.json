@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029498",
+  "title": "Euro Demo 11",
+  "releases": [
+    {
+      "id": "RVR-0030162",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Euro Demo 11 (Europe)",
+          "serial": "SCED-00363",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 11 (France)",
+          "serial": "SCED-00774",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 11 (Germany)",
+          "serial": "SCED-00676",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

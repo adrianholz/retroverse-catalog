@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023891",
+  "title": "Krusty's Super Fun House",
+  "developer": "Acclaim",
+  "releases": [
+    {
+      "id": "RVR-0024403",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Krusty's Super Fun House (USA, Europe)",
+          "hash": "59ee29408ff043dd4e0a7289f387ec89",
+          "serial": "T-081036-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Krusty's Super Fun House (USA, Europe) (Rev A)",
+          "hash": "8bd4d2f51f08380a1ba9ac6cd2070585",
+          "serial": "T-081036-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

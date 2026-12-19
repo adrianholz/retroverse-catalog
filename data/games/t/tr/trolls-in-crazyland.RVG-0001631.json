@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0001631",
+  "title": "The Trolls in Crazyland",
+  "developer": "Kindle Imagine Develop",
+  "releases": [
+    {
+      "id": "RVR-0001631",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Trolls in Crazyland, The (Europe)",
+          "hash": "9c9956cedc2e89e35bb537634887907a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Trolls in Crazyland, The (USA) (Proto)",
+          "hash": "b40c9bdca64c5f101323bc0753649cf2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

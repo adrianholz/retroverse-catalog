@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000803",
+  "title": "Kaijuu Monogatari",
+  "year": 1988,
+  "developer": "Birthday",
+  "releases": [
+    {
+      "id": "RVR-0000803",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Kaijuu Monogatari (Japan)",
+          "hash": "c064782f5729f32e6a858da551ba239e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kaijuu Monogatari (Japan) (Namcot Collection)",
+          "hash": "321fa75dbf26a311d4046f52535cf600",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

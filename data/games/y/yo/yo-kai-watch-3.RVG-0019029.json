@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0019029",
+  "title": "Yo-Kai Watch 3",
+  "releases": [
+    {
+      "id": "RVR-0019280",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Yo-Kai Watch 3 (Europe)",
+          "serial": "CTR-P-ALZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yo-Kai Watch 3 (France)",
+          "serial": "CTR-P-ALZF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yo-Kai Watch 3 (Germany)",
+          "serial": "CTR-P-ALZD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yo-Kai Watch 3 (Italy)",
+          "serial": "CTR-P-ALZI",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yo-Kai Watch 3 (Spain)",
+          "serial": "CTR-P-ALZS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yo-Kai Watch 3 (USA)",
+          "serial": "CTR-P-ALZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023993",
+  "title": "Mutant League Football",
+  "year": 1993,
+  "developer": "Mutant Productions",
+  "releases": [
+    {
+      "id": "RVR-0024523",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Mutant League Football (Japan)",
+          "hash": "d77a15e6bf146e064b1543e08a32fb5c",
+          "serial": "T-106183-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mutant League Football (USA, Europe)",
+          "hash": "4f5f65fe5f8219d791e7ddeb31a635ab",
+          "serial": "T-50566-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

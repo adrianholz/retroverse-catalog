@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040716",
+  "title": "Castlevania - Lords of Shadow",
+  "releases": [
+    {
+      "id": "RVR-0041380",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Castlevania - Lords of Shadow (Asia) (En,Fr,De,Es,It)",
+          "serial": "BLAS-50248",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania - Lords of Shadow (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01047",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania - Lords of Shadow (Japan)",
+          "serial": "BLJM-60284, BLJM-60302",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania - Lords of Shadow (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30339, BLUS-31382",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

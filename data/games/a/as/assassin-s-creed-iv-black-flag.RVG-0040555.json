@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0040555",
+  "title": "Assassin's Creed IV - Black Flag",
+  "releases": [
+    {
+      "id": "RVR-0041219",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Assassin's Creed IV - Black Flag (Europe) (En,Ar)",
+          "serial": "BLES-01884",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Assassin's Creed IV - Black Flag (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "BLES-01882",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Assassin's Creed IV - Black Flag (Europe) (Pl,Ru,Cs,Hu)",
+          "serial": "BLES-01883/E, BLES-01883/RUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Assassin's Creed IV - Black Flag (Japan, Asia) (En,Ja,Zh,Ko)",
+          "serial": "BLAS-50660, BLJM-61056, BLJM-61273",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Assassin's Creed IV - Black Flag (USA, Canada) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31193",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

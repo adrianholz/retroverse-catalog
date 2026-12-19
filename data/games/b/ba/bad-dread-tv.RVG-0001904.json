@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001904",
+  "title": "Bad Dread TV",
+  "releases": [
+    {
+      "id": "RVR-0001904",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Bad Dread TV (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "128dd2821f0bb571a6e4e0a7fe0029d2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bad Dread TV (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "1216f6f8d7c6f54fad2a25812b97bd15",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028898",
+  "title": "Darkstone",
+  "releases": [
+    {
+      "id": "RVR-0029562",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Darkstone (Australia)",
+          "serial": "SLES-03447",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Darkstone (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-00612",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Darkstone (USA)",
+          "serial": "SLUS-01182",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

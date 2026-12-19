@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041358",
+  "title": "The King of Fighters XII",
+  "releases": [
+    {
+      "id": "RVR-0042022",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "King of Fighters XII, The (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLES-00610",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Fighters XII, The (Japan, Asia)",
+          "serial": "BLAS-50127, BLJS-10045",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Fighters XII, The (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLUS-30353",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

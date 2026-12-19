@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0005379",
+  "title": "Super Ghouls 'N Ghosts",
+  "year": 1991,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0005418",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Super Ghouls 'N Ghosts (Europe)",
+          "hash": "18d84019bf24eb0b33221a7236e10d09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Ghouls 'N Ghosts (USA)",
+          "hash": "19b2d7a555ecef4c453a819e67e61574",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Ghouls 'N Ghosts (USA) (Capcom Town)",
+          "hash": "2ec154d3429237011cc87b9c7d5005b5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Ghouls 'N Ghosts (USA, Europe) (Virtual Console, Classic Mini, Switch Online)",
+          "hash": "13cc01659e28c2c23f5fe9fefde54d05",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000243",
+  "title": "Championship Bowling",
+  "year": 1989,
+  "developer": "Another",
+  "releases": [
+    {
+      "id": "RVR-0000243",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Championship Bowling (Japan) (En)",
+          "hash": "7b2e732f5033c89dff40efba56ed6d76",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Championship Bowling (USA)",
+          "hash": "64d6c109a571c7f6d582f4dfaec0eeaf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0038698",
+  "title": "Samurai Warriors",
+  "releases": [
+    {
+      "id": "RVR-0039362",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Samurai Warriors (Europe)",
+          "serial": "SLES-52551",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Samurai Warriors (France)",
+          "serial": "SLES-52552",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Samurai Warriors (Germany)",
+          "serial": "SLES-52553",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Samurai Warriors (Italy)",
+          "serial": "SLES-52554",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Samurai Warriors (Spain)",
+          "serial": "SLES-52555",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Samurai Warriors (USA)",
+          "serial": "SLUS-20878",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

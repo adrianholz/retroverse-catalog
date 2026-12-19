@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006637",
+  "title": "S.C.A.R.S.",
+  "year": 1998,
+  "developer": "Vivid Image",
+  "releases": [
+    {
+      "id": "RVR-0006683",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "S.C.A.R.S. (Europe) (En,Fr,De)",
+          "hash": "7ed3f10bc32cf76f172d8c31d15a2799",
+          "serial": "NCSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "S.C.A.R.S. (USA)",
+          "hash": "d0aa9d20a4b85fe514d2a3150d0133ea",
+          "serial": "NCSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

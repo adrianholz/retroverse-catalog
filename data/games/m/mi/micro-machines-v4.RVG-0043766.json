@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0043766",
+  "title": "Micro Machines V4",
+  "releases": [
+    {
+      "id": "RVR-0044430",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Micro Machines V4 (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00368",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Micro Machines V4 (USA)",
+          "serial": "ULUS-10129",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

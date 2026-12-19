@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048370",
+  "title": "PC Denjin - Punkic Cyborgs",
+  "year": 1992,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0049051",
+      "system": "pcengine",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "PC Denjin - Punkic Cyborgs (Japan)",
+          "hash": "7320bc8fb2a9417ee63cf77ada108753",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PC Denjin - Punkic Cyborgs (Japan) (Wii U Virtual Console)",
+          "hash": "c32cea0d8b1ca79840c12081d1c7e91f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

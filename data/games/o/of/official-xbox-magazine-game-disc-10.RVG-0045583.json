@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045583",
+  "title": "Official Xbox Magazine Game Disc 10",
+  "releases": [
+    {
+      "id": "RVR-0046247",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Official Xbox Magazine Game Disc 10 (Australia)",
+          "serial": "IM-010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official Xbox Magazine Game Disc 10 (Europe) (En,Fr,Es,It)",
+          "serial": "IM-010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official Xbox Magazine Game Disc 10 (USA)",
+          "serial": "IM-009",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

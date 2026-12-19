@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0039954",
+  "title": "True Crime - New York City",
+  "releases": [
+    {
+      "id": "RVR-0040618",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "True Crime - New York City (Europe) (Fr,Es,It)",
+          "serial": "SLES-53618",
+          "source": "libretro-database"
+        },
+        {
+          "name": "True Crime - New York City (Europe, Australia)",
+          "serial": "SLES-53616",
+          "source": "libretro-database"
+        },
+        {
+          "name": "True Crime - New York City (Germany)",
+          "serial": "SLES-53617",
+          "source": "libretro-database"
+        },
+        {
+          "name": "True Crime - New York City (Japan)",
+          "serial": "SLPM-66473, SLPM-74243",
+          "source": "libretro-database"
+        },
+        {
+          "name": "True Crime - New York City (USA)",
+          "serial": "SLUS-21106",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

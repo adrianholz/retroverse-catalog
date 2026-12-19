@@ -1,0 +1,51 @@
+{
+  "id": "RVG-0011370",
+  "title": "Metroid - Zero Mission",
+  "year": 2004,
+  "developer": "Nintendo R&D1",
+  "releases": [
+    {
+      "id": "RVR-0011609",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Metroid - Zero Mission (Europe) (En,Fr,De,Es,It)",
+          "hash": "07930e72d4824bd63827a1a823cc8829",
+          "serial": "BMXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid - Zero Mission (Europe) (En,Fr,De,Es,It) (Virtual Console)",
+          "hash": "a52ce4e5e4dd8761a15521712c7dddd1",
+          "serial": "BMXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid - Zero Mission (Japan)",
+          "hash": "650140ccae6e1ab7af44c74986002375",
+          "serial": "BMXJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid - Zero Mission (Japan) (Virtual Console)",
+          "hash": "c1b472a4ad0d7cd85ae92c7495198573",
+          "serial": "BMXJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid - Zero Mission (USA) (Virtual Console)",
+          "hash": "e23c14997c2ea4f11e5996908e577125",
+          "serial": "BMXE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid - Zero Mission (USA, Australia)",
+          "hash": "ebbce58109988b6da61ebb06c7a432d5",
+          "serial": "BMXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

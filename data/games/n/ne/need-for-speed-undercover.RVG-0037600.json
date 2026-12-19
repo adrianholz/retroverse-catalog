@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0037600",
+  "title": "Need for Speed - Undercover",
+  "releases": [
+    {
+      "id": "RVR-0038264",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Need for Speed - Undercover (Europe) (En,Nl,Pl,Ru,Cs,Hu)",
+          "serial": "SLES-55353",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Undercover (Europe) (Es,It)",
+          "serial": "SLES-55351",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Undercover (Europe) (Fr,De)",
+          "serial": "SLES-55350",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Undercover (Europe, Australia)",
+          "serial": "SLES-55349",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Undercover (Japan)",
+          "serial": "SLPM-55127",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Undercover (Korea)",
+          "serial": "SLKA-25446",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Undercover (Scandinavia) (En,Sv,Da,Fi)",
+          "serial": "SLES---55352",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Undercover (USA, Canada) (En,Fr,Es)",
+          "serial": "SLUS-21801",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

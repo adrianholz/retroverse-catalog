@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0000821",
+  "title": "Karnov",
+  "year": 1987,
+  "developer": "SAS Sakata",
+  "releases": [
+    {
+      "id": "RVR-0000821",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Karnov (Japan)",
+          "hash": "4d6d9e5f07895560bf8dcd46a9c29350",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Karnov (Japan) (Rev 1)",
+          "hash": "8dec91dbfff0bc707b1f7856d4c69402",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Karnov (USA)",
+          "hash": "f8827c14d1d0c489a8168a65aa9a19c5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

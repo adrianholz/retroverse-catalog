@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009004",
+  "title": "Monopoly",
+  "year": 1998,
+  "developer": "Majesco",
+  "releases": [
+    {
+      "id": "RVR-0009219",
+      "system": "gbc",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Monopoly (Japan) (SGB Enhanced) (GB Compatible)",
+          "hash": "92e01e78a83c86c22ee1dcbbf4c7c2f4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monopoly (USA) (GB Compatible)",
+          "hash": "5f1481260760c69843a61e9060ad7154",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001192",
+  "title": "Playbox BASIC",
+  "releases": [
+    {
+      "id": "RVR-0001192",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Playbox BASIC (Japan)",
+          "hash": "453fd6f2f8a783b00af38790585d92ee",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Playbox BASIC (Japan) (Sample)",
+          "hash": "ef20075d2e201bf010cdf9f33301ce08",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

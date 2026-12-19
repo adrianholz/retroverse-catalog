@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0000650",
+  "title": "Hammerin' Harry",
+  "developer": "Irem",
+  "releases": [
+    {
+      "id": "RVR-0000650",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Hammerin' Harry (Europe)",
+          "hash": "059d645d85934b82392fca72574d7b5e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hammerin' Harry (Europe) (Retro-Bit)",
+          "hash": "b308356dc3e244e116e615be7edc9aed",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023325",
+  "title": "Super Columns",
+  "year": 1995,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0023708",
+      "system": "gamegear",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Super Columns (Japan)",
+          "hash": "3696ab241bbe66846a0ad00a50ca289b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Columns (USA, Europe)",
+          "hash": "8f1de0caa864beed2a61f391795b0a10",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

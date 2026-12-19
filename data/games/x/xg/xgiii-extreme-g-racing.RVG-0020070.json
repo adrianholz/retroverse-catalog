@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020070",
+  "title": "XGIII - Extreme G Racing",
+  "releases": [
+    {
+      "id": "RVR-0020321",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "XGIII - Extreme G Racing (Europe) (En,Fr,De,Es)",
+          "serial": "DL-DOL-G3EP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "XGIII - Extreme G Racing (Japan)",
+          "serial": "DL-DOL-G3EJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "XGIII - Extreme G Racing (USA)",
+          "serial": "DL-DOL-G3EE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

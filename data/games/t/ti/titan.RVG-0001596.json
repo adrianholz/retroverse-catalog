@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001596",
+  "title": "Titan",
+  "year": 1990,
+  "developer": "Titus",
+  "releases": [
+    {
+      "id": "RVR-0001596",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Titan (Japan)",
+          "hash": "e58716c9ab387572cff50503d55ef473",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Titan (World) (Evercade)",
+          "hash": "4202f0f733ae9b6b1415667497f6e725",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

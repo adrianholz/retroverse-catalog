@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013177",
+  "title": "Charlotte's Web",
+  "releases": [
+    {
+      "id": "RVR-0013427",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Charlotte's Web (Europe) (En,Fr,De,Es,It)",
+          "serial": "ACJP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Charlotte's Web (USA) (En,Fr,De,Es,It)",
+          "serial": "ACJE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

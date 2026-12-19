@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011052",
+  "title": "The Incredible Hulk",
+  "year": 2003,
+  "developer": "Pocket Studios",
+  "releases": [
+    {
+      "id": "RVR-0011289",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Incredible Hulk, The (Europe) (En,Fr,De,Es,It)",
+          "hash": "3f988d8651e3eb45c4f3b6f41d4373b4",
+          "serial": "AHLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Incredible Hulk, The (USA)",
+          "hash": "3b953c03dcc4276324b9bf95624f1c6e",
+          "serial": "AHLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

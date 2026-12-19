@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005012",
+  "title": "Realm",
+  "year": 1996,
+  "developer": "Titus France",
+  "releases": [
+    {
+      "id": "RVR-0005046",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Realm (Europe)",
+          "hash": "50c7023c83fe19fe6570aedb189d30f9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Realm (USA)",
+          "hash": "7aae64aa4f169ef71d879152eac273b7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

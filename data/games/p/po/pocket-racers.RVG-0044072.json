@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0044072",
+  "title": "Pocket Racers",
+  "releases": [
+    {
+      "id": "RVR-0044736",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Pocket Racers (Europe)",
+          "serial": "ULES-00275",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Racers (USA)",
+          "serial": "ULUS-10163",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

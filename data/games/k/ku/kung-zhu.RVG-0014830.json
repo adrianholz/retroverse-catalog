@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014830",
+  "title": "Kung Zhu",
+  "releases": [
+    {
+      "id": "RVR-0015080",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Kung Zhu (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "B3KP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kung Zhu (USA)",
+          "serial": "B3KE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kung Zhu (United Kingdom)",
+          "serial": "B3KP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

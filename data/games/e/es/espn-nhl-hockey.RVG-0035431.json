@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0035431",
+  "title": "ESPN NHL Hockey",
+  "releases": [
+    {
+      "id": "RVR-0036095",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "ESPN NHL Hockey (Europe)",
+          "serial": "SLES-51948",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ESPN NHL Hockey (USA)",
+          "serial": "SLUS-20728",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

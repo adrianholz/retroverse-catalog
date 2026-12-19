@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031484",
+  "title": "Newman Haas Racing",
+  "releases": [
+    {
+      "id": "RVR-0032148",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Newman Haas Racing (Europe) (En,Fr,De,It)",
+          "serial": "SLES-00933",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Newman Haas Racing (USA)",
+          "serial": "SLUS-00602",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

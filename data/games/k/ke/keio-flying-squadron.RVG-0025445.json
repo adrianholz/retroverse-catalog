@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025445",
+  "title": "Keio Flying Squadron",
+  "releases": [
+    {
+      "id": "RVR-0026109",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Keio Flying Squadron (Europe)",
+          "serial": "T-60185-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Keio Flying Squadron (USA)",
+          "serial": "T-60185",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

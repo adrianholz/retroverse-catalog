@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018067",
+  "title": "Dragon Ball Fusions",
+  "releases": [
+    {
+      "id": "RVR-0018318",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Dragon Ball Fusions (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-BDLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Fusions (Japan)",
+          "serial": "CTR-P-BDLJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Fusions (USA)",
+          "serial": "CTR-P-BDLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

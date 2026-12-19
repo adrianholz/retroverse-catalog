@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0020003",
+  "title": "Tony Hawk's Pro Skater 3",
+  "releases": [
+    {
+      "id": "RVR-0020254",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Tony Hawk's Pro Skater 3 (Europe)",
+          "serial": "DL-DOL-GT3P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 3 (France)",
+          "serial": "DL-DOL-GT3F-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 3 (Germany)",
+          "serial": "DL-DOL-GT3D-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 3 (Japan)",
+          "serial": "DL-DOL-GT3J-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 3 (USA)",
+          "serial": "DL-DOL-GT3E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

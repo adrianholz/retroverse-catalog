@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013920",
+  "title": "Franklin's Great Adventures",
+  "releases": [
+    {
+      "id": "RVR-0014170",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Franklin's Great Adventures (Europe) (En,Fr,De,Es,It,Nl,Pt,Da)",
+          "serial": "AFKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Franklin's Great Adventures (USA) (En,Fr,Es)",
+          "serial": "AFLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

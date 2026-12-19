@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028704",
+  "title": "Clock Tower 2",
+  "releases": [
+    {
+      "id": "RVR-0029368",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Clock Tower 2 (Japan)",
+          "serial": "SLPS-00657, SLPS-91056",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Clock Tower 2 (Japan) (Demo 1)",
+          "serial": "SLPM-80062",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Clock Tower 2 (Japan) (Demo 2)",
+          "serial": "SLPM-80063",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

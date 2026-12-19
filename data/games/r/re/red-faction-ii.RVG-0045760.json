@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045760",
+  "title": "Red Faction II",
+  "releases": [
+    {
+      "id": "RVR-0046424",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Red Faction II (Asia)",
+          "serial": "TQ-005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Faction II (Europe) (En,Fr,De)",
+          "serial": "TQ-005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Faction II (USA)",
+          "serial": "TQ-005",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033522",
+  "title": "Tom Clancy's Rainbow Six",
+  "releases": [
+    {
+      "id": "RVR-0034186",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tom Clancy's Rainbow Six (Europe) (En,Fr,It)",
+          "serial": "SLES-01136",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Rainbow Six (Germany)",
+          "serial": "SLES-02372",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Rainbow Six (USA)",
+          "serial": "SLUS-00947, SLUS-00947GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

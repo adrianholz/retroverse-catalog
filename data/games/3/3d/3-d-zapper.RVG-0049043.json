@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049043",
+  "title": "3-D Zapper",
+  "year": 1982,
+  "developer": "Todd Marshall",
+  "releases": [
+    {
+      "id": "RVR-0049738",
+      "system": "atari2600",
+      "year": 1982,
+      "versions": [
+        {
+          "name": "3-D Zapper (USA) (Proto) (1982-12-15)",
+          "hash": "4f32b24869d8c1310fecf039c6424db6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "3-D Zapper (USA) (Proto) (Earlier)",
+          "hash": "50c7edc9f9dc0369abcdab3b4efeb5e9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

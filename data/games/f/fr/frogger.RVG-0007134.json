@@ -1,0 +1,48 @@
+{
+  "id": "RVG-0007134",
+  "title": "Frogger",
+  "year": 1997,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0007235",
+      "system": "gb",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Frogger (USA)",
+          "hash": "1ed313c4fd78b81a8ca3613e6234da7e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008874",
+      "system": "gbc",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Frogger (Europe) (En,Fr,De,Es,It,Nl) (GB Compatible)",
+          "hash": "d5ebdbeda4156b34e3c0f01d55a4221c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Frogger (USA) (GB Compatible)",
+          "hash": "d94e22b4c08ab3c7b1929f5490adcbf2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Frogger (USA) (Rev 1) (GB Compatible)",
+          "hash": "547c0d3fdb1c6ef7abc7dff06c457a35",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Frogger (USA) (Rev 2) (GB Compatible)",
+          "hash": "7f1830171eec29ac72ae976d4dfdfc65",
+          "serial": "AFRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

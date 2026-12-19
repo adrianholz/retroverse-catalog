@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010633",
+  "title": "Densetsu no Stafy 3",
+  "year": 2004,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0010862",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Densetsu no Stafy 3 (Japan)",
+          "hash": "a9a2f5d60ea44e08901abdfe69f2438a",
+          "serial": "B3DJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Densetsu no Stafy 3 (Japan) (Rev 1)",
+          "hash": "ee4fbcec249a68b796be491f56ffe03d",
+          "serial": "B3DJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Densetsu no Stafy 3 (Japan) (Rev 1) (Virtual Console)",
+          "hash": "4133d617f0a38053682fefb3ae752f6b",
+          "serial": "B3DJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

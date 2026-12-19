@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037530",
+  "title": "NHL 2003",
+  "releases": [
+    {
+      "id": "RVR-0038194",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "NHL 2003 (Europe) (En,Fr,De,Sv,Fi,Cs)",
+          "serial": "SLES-51151",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 2003 (Korea)",
+          "serial": "SLPM-67530",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 2003 (USA)",
+          "serial": "SLUS-20531",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010419",
+  "title": "Beyblade G-Revolution",
+  "year": 2004,
+  "developer": "Full Fat",
+  "releases": [
+    {
+      "id": "RVR-0010643",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Beyblade G-Revolution (Europe) (En,De,Es,It)",
+          "hash": "2448dbe0ddd454ad9b9217e2f3c64787",
+          "serial": "BB2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beyblade G-Revolution (USA)",
+          "hash": "78c34b8026991ab7b0a4990e1af5d9b5",
+          "serial": "BB2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

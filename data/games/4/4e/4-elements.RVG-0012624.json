@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012624",
+  "title": "4 Elements",
+  "releases": [
+    {
+      "id": "RVR-0012874",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "4 Elements (Europe)",
+          "serial": "B4EP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "4 Elements (Europe) (Fr,De)",
+          "serial": "B4EX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "4 Elements (Europe) (Fr,Nl)",
+          "serial": "B4EY",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

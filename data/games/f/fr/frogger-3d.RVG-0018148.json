@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018148",
+  "title": "Frogger 3D",
+  "releases": [
+    {
+      "id": "RVR-0018399",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Frogger 3D (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-AFRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Frogger 3D (Japan)",
+          "serial": "CTR-P-AFRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Frogger 3D (USA) (En,Fr,Es)",
+          "serial": "CTR-P-AFRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

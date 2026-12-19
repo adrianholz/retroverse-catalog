@@ -1,0 +1,51 @@
+{
+  "id": "RVG-0024100",
+  "title": "Primal Rage",
+  "year": 1995,
+  "developer": "Time Warner Interactive",
+  "releases": [
+    {
+      "id": "RVR-0024667",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Primal Rage (USA) (Demo 1) (Test Drive) (Sega Channel)",
+          "hash": "2aed6bc896ef959030381eb8b33e8d87",
+          "serial": "T-148096-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Primal Rage (USA) (Demo 2) (Sega Channel) (Rental)",
+          "hash": "e7498342ae38367922770e82b6b1d433",
+          "serial": "T-81186-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Primal Rage (USA) (Demo 3) (Sega Channel) (Showdown)",
+          "hash": "2bff00cc158effc468d183fbdda38b68",
+          "serial": "T-148086-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Primal Rage (USA, Europe)",
+          "hash": "abc71fb6a198d36af856783ee94fee36",
+          "serial": "T-48426-00",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025662",
+      "system": "sega32x",
+      "versions": [
+        {
+          "name": "Primal Rage (USA, Europe)",
+          "hash": "e1efc5804d3360e7b19f7542219bf964",
+          "serial": "MK-84705-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

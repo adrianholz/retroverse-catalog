@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011885",
+  "title": "SpongeBob SquarePants - Creature from the Krusty Krab",
+  "year": 2006,
+  "developer": "WayForward Technologies",
+  "releases": [
+    {
+      "id": "RVR-0012133",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "SpongeBob SquarePants - Creature from the Krusty Krab (Europe) (En,Fr,De,Es,It,Nl,Sv,Da)",
+          "hash": "7f22c443ec71a696d84ae46a9fe61980",
+          "serial": "BQ4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SpongeBob SquarePants - Creature from the Krusty Krab (USA)",
+          "hash": "45e6e3088c5c9006175aaf045e8795e8",
+          "serial": "BQ4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

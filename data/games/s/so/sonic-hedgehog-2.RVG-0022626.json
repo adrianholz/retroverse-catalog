@@ -1,0 +1,46 @@
+{
+  "id": "RVG-0022626",
+  "title": "Sonic The Hedgehog 2",
+  "year": 1992,
+  "developer": "Aspect",
+  "releases": [
+    {
+      "id": "RVR-0022894",
+      "system": "mastersystem",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Sonic The Hedgehog 2 (Europe, Brazil) (En)",
+          "hash": "bf3b7a41e7da9de23416473a33c6ac2b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic The Hedgehog 2 (Europe, Brazil) (En) (Rev 1)",
+          "hash": "0ac157b6b7e839953fc8eba7538fb74a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023689",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Sonic The Hedgehog 2 (USA) (Auto Demo)",
+          "hash": "ab191d48adc692adb19f429183361ea7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic The Hedgehog 2 (World)",
+          "hash": "9c64846563d8b9a24400471322e53fb5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic The Hedgehog 2 (World) (Virtual Console)",
+          "hash": "39332eb123aeb1b906c70948641fe889",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

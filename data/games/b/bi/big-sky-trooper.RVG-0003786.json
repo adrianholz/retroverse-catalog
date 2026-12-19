@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003786",
+  "title": "Big Sky Trooper",
+  "year": 1995,
+  "developer": "JVC",
+  "releases": [
+    {
+      "id": "RVR-0003803",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Big Sky Trooper (Europe)",
+          "hash": "b771f65306b12ef1acf830953b9424d6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Big Sky Trooper (USA)",
+          "hash": "da63bb63008dfe25c3e387c25d217d36",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019988",
+  "title": "Tiger Woods PGA Tour 2005",
+  "releases": [
+    {
+      "id": "RVR-0020239",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 2005 (Europe) (En,Fr,De) (Disc 1)",
+          "serial": "DL-DOL-G5TP-0-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 2005 (Europe) (En,Fr,De) (Disc 2)",
+          "serial": "DL-DOL-G5TP-1-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 2005 (USA) (Disc 1)",
+          "serial": "DL-DOL-G5TE-0-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 2005 (USA) (Disc 2)",
+          "serial": "DL-DOL-G5TE-1-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

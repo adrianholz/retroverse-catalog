@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0022515",
+  "title": "Legend of Illusion Starring Mickey Mouse",
+  "year": 1995,
+  "developer": "Aspect",
+  "releases": [
+    {
+      "id": "RVR-0022777",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Legend of Illusion Starring Mickey Mouse (Brazil) (En)",
+          "hash": "4a69a56a8efff7863feca11f1d6547e3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023533",
+      "system": "gamegear",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Legend of Illusion Starring Mickey Mouse (USA, Europe)",
+          "hash": "6d106d9c80b9d0cdc4f555be3c3677d3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

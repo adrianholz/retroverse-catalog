@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011438",
+  "title": "Mother 3",
+  "year": 2006,
+  "developer": "Brownie Brown",
+  "releases": [
+    {
+      "id": "RVR-0011677",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Mother 3 (Japan)",
+          "hash": "af8b0b175f7ec8914cb87b3161ba1aaa",
+          "serial": "A3UJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mother 3 (Japan) (Virtual Console)",
+          "hash": "125cdf912a55210d086d73bbd4b40f5b",
+          "serial": "A3UJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

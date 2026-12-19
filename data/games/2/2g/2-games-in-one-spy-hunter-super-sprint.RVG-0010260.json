@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010260",
+  "title": "2 Games in One! - Spy Hunter + Super Sprint",
+  "year": 2005,
+  "developer": "Black Lantern Studios",
+  "releases": [
+    {
+      "id": "RVR-0010482",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "2 Games in One! - Spy Hunter + Super Sprint (Europe) (En,Fr,De,Es,It)",
+          "hash": "2644a4b5adb2bfe2ca1263b9db9649fc",
+          "serial": "B6AP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "2 Games in One! - Spy Hunter + Super Sprint (USA)",
+          "hash": "2b58ab05006a99c7b075a72141c39346",
+          "serial": "B6AE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

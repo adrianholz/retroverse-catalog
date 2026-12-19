@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042424",
+  "title": "Trinity Universe",
+  "releases": [
+    {
+      "id": "RVR-0043088",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Trinity Universe (Europe)",
+          "serial": "BLES-00971",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Trinity Universe (Japan)",
+          "serial": "BLJM-60161, BLJM-60162",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Trinity Universe (Korea)",
+          "serial": "BLKS-20326",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Trinity Universe (USA)",
+          "serial": "BLUS-30535",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0021450",
+  "title": "Nickelodeon Fit",
+  "releases": [
+    {
+      "id": "RVR-0021701",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Nickelodeon Fit (Australia)",
+          "serial": "RVL-SNKP-UKV-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Fit (Europe) (En,Fr,Nl)",
+          "serial": "RVL-SNKX-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Fit (USA)",
+          "serial": "RVL-SN9E-USA-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Fit (USA) (En,Fr) (Rev 1)",
+          "serial": "RVL-SN9E-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

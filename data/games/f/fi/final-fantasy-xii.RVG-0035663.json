@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0035663",
+  "title": "Final Fantasy XII",
+  "releases": [
+    {
+      "id": "RVR-0036327",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Final Fantasy XII (Europe, Australia)",
+          "serial": "SLES---54354, SLES-54354",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy XII (France)",
+          "serial": "SLES---54355",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy XII (Germany)",
+          "serial": "SLES---54356",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy XII (Italy)",
+          "serial": "SLES---54357",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy XII (Japan, Korea)",
+          "serial": "PBPX-95525, SCKA-20073, SLPM-55022, SLPM-66320",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy XII (Spain)",
+          "serial": "SLES---54358",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy XII (USA)",
+          "serial": "SLUS-20963, SLUS-20963GH, SLUS-21475",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

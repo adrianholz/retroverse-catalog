@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007932",
+  "title": "Tiny Toon Adventures - Wacky Sports",
+  "year": 1994,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0008113",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Tiny Toon Adventures - Wacky Sports (Europe)",
+          "hash": "664c613eaaae388d828261fe8a7edbb6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiny Toon Adventures - Wacky Sports (USA)",
+          "hash": "038ba19b06f5d3b56e9bda495b609c54",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

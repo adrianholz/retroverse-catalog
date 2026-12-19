@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0045956",
+  "title": "Tetris Worlds",
+  "releases": [
+    {
+      "id": "RVR-0046620",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Tetris Worlds (Europe) (En,Fr,De)",
+          "serial": "TQ-010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris Worlds (Europe) (En,Fr,De,Es,It) (Online Enabled)",
+          "serial": "TQ-028",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris Worlds (Japan)",
+          "serial": "SU-006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris Worlds (USA)",
+          "serial": "TQ-010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris Worlds (USA) (Online Enabled)",
+          "serial": "TQ-028",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

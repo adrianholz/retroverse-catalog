@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038935",
+  "title": "Shining Force EXA",
+  "releases": [
+    {
+      "id": "RVR-0039599",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Shining Force EXA (Japan)",
+          "serial": "SLPM-66646, SLPM-74260",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shining Force EXA (USA)",
+          "serial": "SLUS-21567",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

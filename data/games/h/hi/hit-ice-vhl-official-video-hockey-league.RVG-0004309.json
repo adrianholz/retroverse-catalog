@@ -1,0 +1,56 @@
+{
+  "id": "RVG-0004309",
+  "title": "Hit the Ice - VHL - The Official Video Hockey League",
+  "year": 1992,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0004337",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Hit the Ice - VHL - The Official Video Hockey League (USA)",
+          "hash": "7b4088151df3fa7523010b385a757d49",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007352",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Hit the Ice - VHL - The Official Video Hockey League (USA, Europe)",
+          "hash": "66fc892b9682e8e2981fa83fa681ccad",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024303",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Hit the Ice - VHL - The Official Video Hockey League (USA)",
+          "hash": "3029a8f36f18414a42e6b4812747dec9",
+          "serial": "T-11096-00",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0048964",
+      "system": "pcengine",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Hit the Ice - VHL - The Official Video Hockey League (USA)",
+          "hash": "d2f94b64b528c320d5ee148fe77f05f5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "RVG-0000950",
+  "title": "Maniac Mansion",
+  "year": 1988,
+  "developer": "Realtime Associates",
+  "releases": [
+    {
+      "id": "RVR-0000950",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Maniac Mansion (Europe)",
+          "hash": "d8d07efcb88f396bee0b402b10c3b1c9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Maniac Mansion (France)",
+          "hash": "81bbfa181184cb494e7a81dcfa94fbd9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Maniac Mansion (Germany)",
+          "hash": "257f8c14d8c584f7ddd601bcb00920c7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Maniac Mansion (Italy)",
+          "hash": "54a68a5f5e3c86da42b7ca5f51e79b1d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Maniac Mansion (Japan)",
+          "hash": "979a6297c0a6a83dfadd327157715b9a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Maniac Mansion (Spain)",
+          "hash": "f163cf53f7850e43fb482471e5c52e1a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Maniac Mansion (Sweden)",
+          "hash": "22d07d6c386c9c25aca5dac2a0c0d94b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Maniac Mansion (USA)",
+          "hash": "3905799e081b80a61d4460b7b733c206",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Maniac Mansion (USA) (Limited Run Games)",
+          "hash": "9dced0737c1285ec64a607bce0917be1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

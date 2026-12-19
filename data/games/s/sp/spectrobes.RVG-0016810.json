@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0016810",
+  "title": "Spectrobes",
+  "releases": [
+    {
+      "id": "RVR-0017060",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Spectrobes (Europe) (En,Fr,De,Es,It)",
+          "serial": "ASUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spectrobes (Europe) (Video)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spectrobes (USA) (En,Fr,De,Es,It)",
+          "serial": "ASUE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spectrobes (USA) (Video)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

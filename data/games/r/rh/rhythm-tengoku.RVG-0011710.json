@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011710",
+  "title": "Rhythm Tengoku",
+  "year": 2006,
+  "developer": "J.P. Room",
+  "releases": [
+    {
+      "id": "RVR-0011953",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Rhythm Tengoku (Japan)",
+          "hash": "f81f60fdb2fd774c72a170a1805db52e",
+          "serial": "BRIJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rhythm Tengoku (Japan) (Rev 1)",
+          "hash": "5b2d4704ce570d89ae956025bd1036db",
+          "serial": "BRIJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

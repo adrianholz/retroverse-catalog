@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036040",
+  "title": "Growlanser V - Generations",
+  "releases": [
+    {
+      "id": "RVR-0036704",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Growlanser V - Generations (Japan)",
+          "serial": "SLPM-66418",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Growlanser V - Generations (Japan) (Shokai Genteiban)",
+          "serial": "SLPM-66249",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Growlanser V - Generations (Japan) (Taikenban)",
+          "serial": "SLPM-61148",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

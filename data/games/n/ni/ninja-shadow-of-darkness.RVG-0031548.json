@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0031548",
+  "title": "Ninja - Shadow of Darkness",
+  "releases": [
+    {
+      "id": "RVR-0032212",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Ninja - Shadow of Darkness (Europe)",
+          "serial": "SLES-01554",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja - Shadow of Darkness (Europe) (Es,It)",
+          "serial": "SLES-00756",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja - Shadow of Darkness (Germany)",
+          "serial": "SLES-00758",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja - Shadow of Darkness (USA)",
+          "serial": "SLUS-00435",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

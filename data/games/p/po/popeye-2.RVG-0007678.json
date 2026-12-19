@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0007678",
+  "title": "Popeye 2",
+  "year": 1993,
+  "developer": "Copya System",
+  "releases": [
+    {
+      "id": "RVR-0007835",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Popeye 2 (Europe)",
+          "hash": "0cc70045da0c0cae54892684af4c0202",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Popeye 2 (Japan)",
+          "hash": "5cbd186af88b167c2a972ddac81ae756",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Popeye 2 (Japan) (Rev 1)",
+          "hash": "d08bd44b4dd69e5eb7baf626cf5a7386",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Popeye 2 (USA)",
+          "hash": "30b579d82ae755bd37c1d4157a96129c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

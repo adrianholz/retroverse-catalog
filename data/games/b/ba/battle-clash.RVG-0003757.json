@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003757",
+  "title": "Battle Clash",
+  "year": 1992,
+  "developer": "Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0003773",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Battle Clash (Europe)",
+          "hash": "391c2d0e4e81ca2139bc86080a2c4d2d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battle Clash (USA)",
+          "hash": "d9b2a11d20a10fe4f82be4a92481d3d3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

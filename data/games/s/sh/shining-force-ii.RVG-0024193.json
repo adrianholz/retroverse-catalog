@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0024193",
+  "title": "Shining Force II",
+  "year": 1994,
+  "developer": "Sonic! Software Planning",
+  "releases": [
+    {
+      "id": "RVR-0024782",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Shining Force II (Europe)",
+          "hash": "7b17318e42b908e90ab20dd795825d73",
+          "serial": "MK-1315-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shining Force II (USA)",
+          "hash": "6473b1505334ef5620d13191c18251fe",
+          "serial": "MK-1315-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shining Force II (USA) (Sega Channel)",
+          "hash": "cd105a473a72870f6b9ce3255ab505db",
+          "serial": "MK-1315-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shining Force II (USA, Europe) (Switch Online)",
+          "hash": "3456cd758988ffb5760ed89ac206cfdb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

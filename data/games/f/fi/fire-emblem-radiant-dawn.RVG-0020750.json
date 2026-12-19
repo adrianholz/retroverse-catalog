@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020750",
+  "title": "Fire Emblem - Radiant Dawn",
+  "releases": [
+    {
+      "id": "RVR-0021001",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Fire Emblem - Radiant Dawn (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "RVL-RFEP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fire Emblem - Radiant Dawn (USA)",
+          "serial": "RVL-RFEE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fire Emblem - Radiant Dawn (USA) (Rev 1)",
+          "serial": "RVL-RFEE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0009026",
+  "title": "Mythri",
+  "year": 2000,
+  "releases": [
+    {
+      "id": "RVR-0009241",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Mythri (USA) (Proto 1) (2000-08-02)",
+          "hash": "60b253394d8d817afcb80b8c69be907d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mythri (USA) (Proto 2) (2001-03-31)",
+          "hash": "f8dd50a061e428e361fd79153a7beb5d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

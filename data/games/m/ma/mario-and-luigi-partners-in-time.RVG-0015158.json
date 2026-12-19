@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0015158",
+  "title": "Mario & Luigi - Partners in Time",
+  "year": 2006,
+  "developer": "AlphaDream",
+  "releases": [
+    {
+      "id": "RVR-0015408",
+      "system": "nds",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Mario & Luigi - Partners in Time (Europe) (En,Fr,De,Es,It)",
+          "serial": "ARMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario & Luigi - Partners in Time (Europe) (En,Fr,De,Es,It) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario & Luigi - Partners in Time (USA)",
+          "serial": "ARME",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario & Luigi - Partners in Time (USA) (Rev 1)",
+          "serial": "ARME",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario & Luigi - Partners in Time (USA) (Rev 1) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

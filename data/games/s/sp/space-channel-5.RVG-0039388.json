@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039388",
+  "title": "Space Channel 5",
+  "releases": [
+    {
+      "id": "RVR-0040052",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Space Channel 5 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-50611",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Channel 5 (Japan)",
+          "serial": "SLPM-65095",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

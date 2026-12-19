@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014618",
+  "title": "Just Sing",
+  "releases": [
+    {
+      "id": "RVR-0014868",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Just Sing (USA) (En,Fr) (NDSi Enhanced)",
+          "serial": "VJTE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Just Sing! (Europe) (En,Fr,De,Nl) (NDSi Enhanced)",
+          "serial": "VJTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Just Sing! (Europe) (En,Fr,De,Nl) (Rev 1) (NDSi Enhanced)",
+          "serial": "VJTP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

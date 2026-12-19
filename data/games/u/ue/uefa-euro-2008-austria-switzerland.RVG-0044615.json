@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044615",
+  "title": "UEFA Euro 2008 - Austria-Switzerland",
+  "releases": [
+    {
+      "id": "RVR-0045279",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "UEFA Euro 2008 - Austria-Switzerland (Europe) (En,Fr,De)",
+          "serial": "ULES-01025",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UEFA Euro 2008 - Austria-Switzerland (Europe) (Es,It)",
+          "serial": "ULES-01038",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UEFA Euro 2008 - Austria-Switzerland (USA) (En,Fr)",
+          "serial": "ULUS-10337",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

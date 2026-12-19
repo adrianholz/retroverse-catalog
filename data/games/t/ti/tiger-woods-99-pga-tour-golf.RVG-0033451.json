@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033451",
+  "title": "Tiger Woods 99 PGA Tour Golf",
+  "releases": [
+    {
+      "id": "RVR-0034115",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tiger Woods 99 PGA Tour Golf (Europe) (En,Fr,De,Es,Sv)",
+          "serial": "SLES-01674, SLES-016742",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods 99 PGA Tour Golf (Japan)",
+          "serial": "SLPS-02012",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods 99 PGA Tour Golf (USA)",
+          "serial": "SLUS-00785",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods 99 PGA Tour Golf (USA) (Rev 1)",
+          "serial": "SLUS-00785",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

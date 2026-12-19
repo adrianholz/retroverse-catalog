@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002316",
+  "title": "Fractured",
+  "releases": [
+    {
+      "id": "RVR-0002316",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Fractured (World) (Demo 1) (Byte-Off V) (Aftermarket) (Unl)",
+          "hash": "384ea4be6bd726d7a4e526d56d34bd15",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fractured (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "cdb637d565e60f4147167b1e1a4a038a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

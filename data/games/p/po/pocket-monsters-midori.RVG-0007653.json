@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007653",
+  "title": "Pocket Monsters - Midori",
+  "year": 1996,
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0007809",
+      "system": "gb",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Pocket Monsters - Midori (Japan) (Rev 1) (SGB Enhanced)",
+          "hash": "16ddd8897092936fbc0e286c6a6b23a2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Monsters - Midori (Japan) (SGB Enhanced)",
+          "hash": "e30ffbab1f239f09b226477d84db1368",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

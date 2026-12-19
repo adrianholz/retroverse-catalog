@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046207",
+  "title": "007 - Quantum of Solace",
+  "releases": [
+    {
+      "id": "RVR-0046871",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "007 - Quantum of Solace (Italy)",
+          "serial": "AV-2047",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Quantum of Solace (Spain)",
+          "serial": "AV-2047",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Quantum of Solace (USA, Europe) (En,Fr)",
+          "serial": "AV-2047",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033636",
+  "title": "Tunnel B1",
+  "releases": [
+    {
+      "id": "RVR-0034300",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tunnel B1 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-00322",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tunnel B1 (USA)",
+          "serial": "SLUS-00188",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

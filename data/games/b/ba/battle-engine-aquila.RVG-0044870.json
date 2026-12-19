@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044870",
+  "title": "Battle Engine Aquila",
+  "releases": [
+    {
+      "id": "RVR-0045534",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Battle Engine Aquila (Europe) (En,Fr,De,Es,It)",
+          "serial": "IG-016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battle Engine Aquila (Korea)",
+          "serial": "IG-016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battle Engine Aquila (USA)",
+          "serial": "IG-016",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

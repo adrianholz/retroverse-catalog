@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035625",
+  "title": "Ferrari F355 Challenge",
+  "releases": [
+    {
+      "id": "RVR-0036289",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Ferrari F355 Challenge (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SCES-50956",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ferrari F355 Challenge (Japan)",
+          "serial": "SLPM-65178",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ferrari F355 Challenge (USA)",
+          "serial": "SLUS-20558",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044285",
+  "title": "Shaun White Snowboarding",
+  "releases": [
+    {
+      "id": "RVR-0044949",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Shaun White Snowboarding (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-01185/E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shaun White Snowboarding (Japan)",
+          "serial": "ULJM-05412",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shaun White Snowboarding (USA)",
+          "serial": "ULUS-10399",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

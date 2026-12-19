@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000067",
+  "title": "Alpha Mission",
+  "year": 1987,
+  "developer": "SNK",
+  "releases": [
+    {
+      "id": "RVR-0000067",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Alpha Mission (Europe)",
+          "hash": "1dfa56ebc412f33f161d16207ceced06",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alpha Mission (USA)",
+          "hash": "6307b2766d33a38ae68c639019dc8890",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

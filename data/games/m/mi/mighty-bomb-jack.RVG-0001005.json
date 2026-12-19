@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0001005",
+  "title": "Mighty Bomb Jack",
+  "year": 1986,
+  "developer": "Tecmo",
+  "releases": [
+    {
+      "id": "RVR-0001005",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Mighty Bomb Jack (Europe)",
+          "hash": "337422e3f827763cd03b59caba401c36",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mighty Bomb Jack (Japan)",
+          "hash": "58a933d89d31e68b66448971d10c5522",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mighty Bomb Jack (Japan) (En) (Rev 1)",
+          "hash": "375cc99a310cb6fe77d984cd15e023fb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mighty Bomb Jack (Japan) (Rev 1) (Virtual Console)",
+          "hash": "ff5bc5b4376b9cca7098a53653bd2f86",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mighty Bomb Jack (USA)",
+          "hash": "afa6d274a86d33cfb519515061704af3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019930",
+  "title": "Speed Kings",
+  "releases": [
+    {
+      "id": "RVR-0020181",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Speed Kings (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GDCP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Speed Kings (USA)",
+          "serial": "DL-DOL-GDCE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

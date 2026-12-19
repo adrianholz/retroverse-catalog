@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0026460",
+  "title": "Resident Evil",
+  "releases": [
+    {
+      "id": "RVR-0027124",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Resident Evil (Europe)",
+          "serial": "MK8109250",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil (USA)",
+          "serial": "T-1221H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

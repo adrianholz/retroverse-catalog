@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0008514",
+  "title": "Catwoman",
+  "year": 1999,
+  "developer": "Kemco",
+  "releases": [
+    {
+      "id": "RVR-0008711",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Catwoman (Europe)",
+          "hash": "482a7fe10c3e3d10127bbb08447a15cb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Catwoman (Japan) (Proto)",
+          "hash": "86cc962b8a8d51b589d86b2b71bd7e23",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Catwoman (USA)",
+          "hash": "2692494cef091b908b02c9046bdd876c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

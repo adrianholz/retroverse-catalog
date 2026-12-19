@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0042609",
+  "title": "The 3rd Birthday",
+  "year": 2011,
+  "releases": [
+    {
+      "id": "RVR-0043273",
+      "system": "psp",
+      "year": 2011,
+      "versions": [
+        {
+          "name": "3rd Birthday, The (Europe)",
+          "serial": "ULES-01513",
+          "source": "libretro-database"
+        },
+        {
+          "name": "3rd Birthday, The (Japan)",
+          "serial": "ULJM-05798, ULJM-06008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "3rd Birthday, The (USA)",
+          "serial": "ULUS-10567",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

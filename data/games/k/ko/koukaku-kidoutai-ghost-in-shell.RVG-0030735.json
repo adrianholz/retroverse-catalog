@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030735",
+  "title": "Koukaku Kidoutai - Ghost in the Shell",
+  "releases": [
+    {
+      "id": "RVR-0031399",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Koukaku Kidoutai - Ghost in the Shell (Japan) (Demo 1)",
+          "serial": "PCPX-96068",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Koukaku Kidoutai - Ghost in the Shell (Japan) (Demo 2)",
+          "serial": "PAPX-90020",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Koukaku Kidoutai - Ghost in the Shell (Japan, Asia)",
+          "serial": "SCPS-10043, SCPS-45092",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

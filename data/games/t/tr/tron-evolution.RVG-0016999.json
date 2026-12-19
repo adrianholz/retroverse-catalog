@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016999",
+  "title": "TRON - Evolution",
+  "releases": [
+    {
+      "id": "RVR-0017249",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "TRON - Evolution (Europe) (En,Fr,De,Es,It,Nl) (NDSi Enhanced)",
+          "serial": "VTEV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TRON - Evolution (Europe) (En,Sv,No,Da) (NDSi Enhanced)",
+          "serial": "VTEX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TRON - Evolution (USA) (En,Fr,Es) (NDSi Enhanced)",
+          "serial": "VTEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

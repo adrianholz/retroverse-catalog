@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006336",
+  "title": "Conker's Bad Fur Day",
+  "year": 2001,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0006382",
+      "system": "n64",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Conker's Bad Fur Day (Europe)",
+          "hash": "05194d49c14e52055df72a54d40791e1",
+          "serial": "NFUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Conker's Bad Fur Day (USA)",
+          "hash": "00e2920665f2329b95797a7eaabc2390",
+          "serial": "NFUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

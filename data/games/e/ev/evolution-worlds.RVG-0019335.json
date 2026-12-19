@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019335",
+  "title": "Evolution Worlds",
+  "releases": [
+    {
+      "id": "RVR-0019586",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Evolution Worlds (Europe)",
+          "serial": "DL-DOL-GEWP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Evolution Worlds (USA)",
+          "serial": "DL-DOL-GEWE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

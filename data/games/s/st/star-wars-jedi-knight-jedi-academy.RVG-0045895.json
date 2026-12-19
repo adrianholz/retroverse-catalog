@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045895",
+  "title": "Star Wars - Jedi Knight - Jedi Academy",
+  "releases": [
+    {
+      "id": "RVR-0046559",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Star Wars - Jedi Knight - Jedi Academy (Europe) (En,Fr,De)",
+          "serial": "LA-011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Jedi Knight - Jedi Academy (Japan, Asia) (En,Fr,De)",
+          "serial": "LA-011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Jedi Knight - Jedi Academy (USA) (En,Fr,De)",
+          "serial": "LA-011",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

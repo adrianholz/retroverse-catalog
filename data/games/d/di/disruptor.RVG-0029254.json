@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0029254",
+  "title": "Disruptor",
+  "releases": [
+    {
+      "id": "RVR-0029918",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Disruptor (Europe)",
+          "serial": "SLES-00535",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disruptor (France)",
+          "serial": "SLES-00564",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disruptor (Germany)",
+          "serial": "SLES-00565",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disruptor (Japan)",
+          "serial": "SLPS-00804",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disruptor (USA)",
+          "serial": "SLUS-00224",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

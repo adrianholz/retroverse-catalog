@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0006968",
+  "title": "Boxxle",
+  "developer": "Atelier Double",
+  "releases": [
+    {
+      "id": "RVR-0007033",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Boxxle (USA)",
+          "hash": "312ea1fe2d4734f33ffa617dd4a7676b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Boxxle (USA, Europe) (Rev 1)",
+          "hash": "239fd20f424ee53d2f11018dbd942df4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

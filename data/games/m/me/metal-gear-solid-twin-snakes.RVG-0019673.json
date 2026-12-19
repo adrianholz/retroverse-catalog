@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0019673",
+  "title": "Metal Gear Solid - The Twin Snakes",
+  "releases": [
+    {
+      "id": "RVR-0019924",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Metal Gear Solid - The Twin Snakes (Europe) (En,Fr,De,Es,It) (Disc 1)",
+          "serial": "DL-DOL-GGSP-0-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Solid - The Twin Snakes (Europe) (En,Fr,De,Es,It) (Disc 2)",
+          "serial": "DL-DOL-GGSP-1-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Solid - The Twin Snakes (Japan) (En,Ja) (Disc 1)",
+          "serial": "DL-DOL-GGSJ-0-JPN, DL-DOL-GGSJ-0-JPN(A)",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Solid - The Twin Snakes (Japan) (En,Ja) (Disc 2)",
+          "serial": "DL-DOL-GGSJ-1-JPN, DL-DOL-GGSJ-1-JPN(A)",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Solid - The Twin Snakes (USA) (Disc 1)",
+          "serial": "DL-DOL-GGSE-0-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Solid - The Twin Snakes (USA) (Disc 2)",
+          "serial": "DL-DOL-GGSE-1-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

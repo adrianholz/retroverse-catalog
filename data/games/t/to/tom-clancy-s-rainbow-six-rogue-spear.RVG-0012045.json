@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0012045",
+  "title": "Tom Clancy's Rainbow Six - Rogue Spear",
+  "year": 2002,
+  "releases": [
+    {
+      "id": "RVR-0012295",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Tom Clancy's Rainbow Six - Rogue Spear (Europe) (En,Fr,De,Es,It)",
+          "hash": "e58339b1d1426d9b51ad0b8bad3e87c3",
+          "serial": "AR6P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Rainbow Six - Rogue Spear (USA) (En,Fr,De,Es,It)",
+          "hash": "509e3a1fe6284a75c84315a64bd33f43",
+          "serial": "AR6E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

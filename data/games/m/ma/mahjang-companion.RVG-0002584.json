@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0002584",
+  "title": "Mahjang Companion",
+  "releases": [
+    {
+      "id": "RVR-0002584",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Mahjang Companion (Japan) (Hacker) (SA-002 3011 PCB) (Unl)",
+          "hash": "98546b50e05a9bcaa1a4cf86b12be024",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mahjang Companion (Japan) (Hacker) (SA-016 PCB) (Unl)",
+          "hash": "929276584dcbf4a422dde8a320ac7b54",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mahjang Companion (Taiwan) (Ja) (Sachen) (Unl)",
+          "hash": "37c4dd63087609bb01329204851dcbbd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

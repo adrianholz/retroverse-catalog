@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039365",
+  "title": "Sonic Riders",
+  "releases": [
+    {
+      "id": "RVR-0040029",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Sonic Riders (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-53560",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Riders (Japan) (En,Ja,Fr,De,Es,It)",
+          "serial": "SLPM-66281",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Riders (Korea) (En,Ja,Fr,De,Es,It)",
+          "serial": "SLKA-25428",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Riders (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "SLUS-21331, SLUS-21331GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

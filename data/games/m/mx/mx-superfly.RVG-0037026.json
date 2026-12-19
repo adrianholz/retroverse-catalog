@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037026",
+  "title": "MX SuperFly",
+  "releases": [
+    {
+      "id": "RVR-0037690",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "MX SuperFly (Europe, Australia)",
+          "serial": "SLES-51038",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MX SuperFly (USA)",
+          "serial": "SLUS-20381",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

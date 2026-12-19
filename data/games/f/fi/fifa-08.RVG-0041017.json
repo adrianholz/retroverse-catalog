@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041017",
+  "title": "FIFA 08",
+  "releases": [
+    {
+      "id": "RVR-0041681",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "FIFA 08 (Asia)",
+          "serial": "BLAS-50027, BLKS-20038",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 08 (Europe)",
+          "serial": "BLES-00132",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 08 (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "serial": "BLES-00133",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 08 (Russia)",
+          "serial": "BLES-00140",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

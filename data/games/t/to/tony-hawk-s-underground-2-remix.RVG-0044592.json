@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0044592",
+  "title": "Tony Hawk's Underground 2 Remix",
+  "releases": [
+    {
+      "id": "RVR-0045256",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Tony Hawk's Underground 2 Remix (Europe)",
+          "serial": "ULES-00033",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Underground 2 Remix (France)",
+          "serial": "ULES-00034",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Underground 2 Remix (Germany)",
+          "serial": "ULES-00035/E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Underground 2 Remix (USA)",
+          "serial": "ULUS-10014",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

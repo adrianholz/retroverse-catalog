@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001208",
+  "title": "Princess Tomato in the Salad Kingdom",
+  "year": 1991,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0001208",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Princess Tomato in the Salad Kingdom (USA)",
+          "hash": "cfe4582eea2204633c0cb4f0f11d84b8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Princess Tomato in the Salad Kingdom (USA) (Virtual Console)",
+          "hash": "f59e4bf394a0697843c0f15af95754a1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

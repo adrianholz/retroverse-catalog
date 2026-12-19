@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045082",
+  "title": "Disney's Extreme Skate Adventure",
+  "releases": [
+    {
+      "id": "RVR-0045746",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Disney's Extreme Skate Adventure (Europe)",
+          "serial": "AV-039",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's Extreme Skate Adventure (Europe) (Fr,De)",
+          "serial": "AV-039",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's Extreme Skate Adventure (USA)",
+          "serial": "AV-039",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

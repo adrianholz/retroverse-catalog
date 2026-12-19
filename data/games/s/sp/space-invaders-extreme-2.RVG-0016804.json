@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016804",
+  "title": "Space Invaders Extreme 2",
+  "releases": [
+    {
+      "id": "RVR-0017054",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Space Invaders Extreme 2 (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "CV8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Invaders Extreme 2 (Japan)",
+          "serial": "CV8J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Invaders Extreme 2 (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "CV8E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

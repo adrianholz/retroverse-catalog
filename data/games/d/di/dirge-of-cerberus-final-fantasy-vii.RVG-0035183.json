@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035183",
+  "title": "Dirge of Cerberus - Final Fantasy VII",
+  "releases": [
+    {
+      "id": "RVR-0035847",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Dirge of Cerberus - Final Fantasy VII (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES---54185",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dirge of Cerberus - Final Fantasy VII (Japan, Asia)",
+          "serial": "SCAJ-20169, SLPM-66271",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dirge of Cerberus - Final Fantasy VII (USA)",
+          "serial": "SLUS-21419, SLUS-21419GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

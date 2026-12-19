@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040178",
+  "title": "Wild Arms 3",
+  "releases": [
+    {
+      "id": "RVR-0040842",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Wild Arms 3 (Europe)",
+          "serial": "SLES-51307",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wild Arms 3 (USA)",
+          "serial": "SCUS-97203",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

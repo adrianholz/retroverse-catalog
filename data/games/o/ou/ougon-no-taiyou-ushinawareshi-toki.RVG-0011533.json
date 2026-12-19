@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011533",
+  "title": "Ougon no Taiyou - Ushinawareshi Toki",
+  "year": 2002,
+  "developer": "Camelot Software Planning",
+  "releases": [
+    {
+      "id": "RVR-0011772",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Ougon no Taiyou - Ushinawareshi Toki (Japan)",
+          "hash": "9d84ad590d1dffa33b1b1e2e1d64fb4d",
+          "serial": "AGFJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ougon no Taiyou - Ushinawareshi Toki (Japan) (Virtual Console)",
+          "hash": "718285dfbe8b0f7278b024762b5899f7",
+          "serial": "AGFJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

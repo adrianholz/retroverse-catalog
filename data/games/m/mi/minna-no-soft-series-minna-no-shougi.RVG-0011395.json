@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011395",
+  "title": "Minna no Soft Series - Minna no Shougi",
+  "year": 2004,
+  "developer": "Arioka",
+  "releases": [
+    {
+      "id": "RVR-0011634",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Minna no Soft Series - Minna no Shougi (Japan)",
+          "hash": "612f5672ae601b796db01dce034a5548",
+          "serial": "BSGJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Minna no Soft Series - Minna no Shougi (Japan) (Rev 1)",
+          "hash": "1690c80a29f8096d50422e38517674dc",
+          "serial": "BSGJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020281",
+  "title": "Biohazard - The Umbrella Chronicles",
+  "releases": [
+    {
+      "id": "RVR-0020532",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Biohazard - The Umbrella Chronicles (Korea)",
+          "serial": "RVL-RBUK-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Biohazard - Umbrella Chronicles (Japan)",
+          "serial": "RVL-RBUJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Biohazard - Umbrella Chronicles (Japan) (Rev 1)",
+          "serial": "RVL-RBUJ-JPN-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

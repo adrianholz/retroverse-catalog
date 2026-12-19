@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0018929",
+  "title": "Tales of the Abyss",
+  "releases": [
+    {
+      "id": "RVR-0019180",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Tales of the Abyss (Europe)",
+          "serial": "CTR-P-AABP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of the Abyss (Japan)",
+          "serial": "CTR-P-AABJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of the Abyss (Japan) (Rev 1)",
+          "serial": "CTR-P-AABJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of the Abyss (USA)",
+          "serial": "CTR-P-AABE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

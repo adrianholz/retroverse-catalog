@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0011594",
+  "title": "Pocket Monsters - Ruby",
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0011835",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Pocket Monsters - Ruby (Japan)",
+          "hash": "27c9f37193977828f9808f3f76ff8c76",
+          "serial": "AXVJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Monsters - Ruby (Japan) (Pokemon Box)",
+          "hash": "61657d0452f6b4f1da6e3583ddd15021",
+          "serial": "AXVJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Monsters - Ruby (Japan) (Rev 1)",
+          "hash": "20449adab693bf966bf0f4a907102fb9",
+          "serial": "AXVJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

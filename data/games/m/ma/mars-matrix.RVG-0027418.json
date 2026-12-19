@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027418",
+  "title": "Mars Matrix",
+  "releases": [
+    {
+      "id": "RVR-0028082",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Mars Matrix (Japan)",
+          "serial": "T-1238M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mars Matrix (USA)",
+          "serial": "T-1221N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

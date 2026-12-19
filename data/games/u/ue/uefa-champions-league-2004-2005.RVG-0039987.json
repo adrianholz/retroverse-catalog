@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039987",
+  "title": "UEFA Champions League 2004-2005",
+  "releases": [
+    {
+      "id": "RVR-0040651",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "UEFA Champions League 2004-2005 (Europe)",
+          "serial": "SLES-52909",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UEFA Champions League 2004-2005 (Europe) (Es,It)",
+          "serial": "SLES-52911",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UEFA Champions League 2004-2005 (Europe) (Fr,De)",
+          "serial": "SLES-52910",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UEFA Champions League 2004-2005 (Netherlands) (En,Nl)",
+          "serial": "SLES-52912",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

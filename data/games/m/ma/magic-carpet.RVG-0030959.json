@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030959",
+  "title": "Magic Carpet",
+  "releases": [
+    {
+      "id": "RVR-0031623",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Magic Carpet (Europe) (En,Fr,De,Es,Sv)",
+          "serial": "SLES-00211",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magic Carpet (Japan)",
+          "serial": "SLPS-00587",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magic Carpet (USA) (En,Fr,De,Es,Sv)",
+          "serial": "SLUS-00029",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

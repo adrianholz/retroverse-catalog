@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006388",
+  "title": "FIFA 99",
+  "year": 1998,
+  "developer": "EA Canada",
+  "releases": [
+    {
+      "id": "RVR-0006434",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "FIFA 99 (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv)",
+          "hash": "6432c622c05ea9cd3217e280ac2ce37c",
+          "serial": "N9FP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 99 (USA) (En,Fr,De,Es,It,Nl,Pt,Sv)",
+          "hash": "148de3073727b9fd156f10afadd46864",
+          "serial": "N9FE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

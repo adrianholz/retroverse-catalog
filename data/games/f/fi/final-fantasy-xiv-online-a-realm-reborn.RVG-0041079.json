@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041079",
+  "title": "Final Fantasy XIV Online - A Realm Reborn",
+  "releases": [
+    {
+      "id": "RVR-0041743",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Final Fantasy XIV Online - A Realm Reborn (Europe) (En,Ja,Fr,De)",
+          "serial": "BLES-01129",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy XIV Online - A Realm Reborn (Japan)",
+          "serial": "BLJM-60306, BLJM-61095",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy XIV Online - A Realm Reborn (USA, Canada)",
+          "serial": "BLUS-30611, BLUS-31316",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

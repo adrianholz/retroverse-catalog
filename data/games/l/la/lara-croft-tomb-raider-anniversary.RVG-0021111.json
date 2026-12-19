@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021111",
+  "title": "Lara Croft Tomb Raider - Anniversary",
+  "releases": [
+    {
+      "id": "RVR-0021362",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Lara Croft Tomb Raider - Anniversary (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RLRP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lara Croft Tomb Raider - Anniversary (Japan)",
+          "serial": "RVL-RLRJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lara Croft Tomb Raider - Anniversary (USA) (En,Fr,Es)",
+          "serial": "RVL-RLRE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

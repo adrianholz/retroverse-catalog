@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0044559",
+  "title": "Tiger Woods PGA Tour 06",
+  "releases": [
+    {
+      "id": "RVR-0045223",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 06 (Asia)",
+          "serial": "ULAS-42020",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 06 (Europe)",
+          "serial": "ULES-00153",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 06 (Europe) (En,Fr,De)",
+          "serial": "ULES-00154",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 06 (Japan)",
+          "serial": "ULJM-05059",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 06 (Korea)",
+          "serial": "ULKS-46041",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 06 (USA)",
+          "serial": "ULUS-10028",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

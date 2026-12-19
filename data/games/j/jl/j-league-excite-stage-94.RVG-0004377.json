@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004377",
+  "title": "J.League Excite Stage '94",
+  "year": 1994,
+  "developer": "Epoch",
+  "releases": [
+    {
+      "id": "RVR-0004405",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "J.League Excite Stage '94 (Japan)",
+          "hash": "a9a8496cc8da79cd29ac63e949cf8f59",
+          "source": "libretro-database"
+        },
+        {
+          "name": "J.League Excite Stage '94 (Japan) (Rev 1)",
+          "hash": "cd34ab3048ef09529ad5120ad30095ba",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011296",
+  "title": "Mario Tennis Advance",
+  "year": 2005,
+  "developer": "Camelot Software Planning",
+  "releases": [
+    {
+      "id": "RVR-0011535",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Mario Tennis Advance (Japan)",
+          "hash": "a3658157b02a6f5618866af93c9b771d",
+          "serial": "BTMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Tennis Advance (Japan) (Virtual Console)",
+          "hash": "ca701c70d4e637f127421123a74615ed",
+          "serial": "BTMJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

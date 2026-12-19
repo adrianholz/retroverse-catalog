@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004475",
+  "title": "Keiba Eight Special",
+  "year": 1993,
+  "developer": "C-Lab",
+  "releases": [
+    {
+      "id": "RVR-0004504",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Keiba Eight Special (Japan)",
+          "hash": "b8dbaa4eff9542ece95d5bebbbca0da2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Keiba Eight Special (Japan) (Rev 1)",
+          "hash": "788e836661537802f78ee1fcc636b75a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

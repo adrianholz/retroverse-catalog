@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0018469",
+  "title": "Mario Golf - World Tour",
+  "releases": [
+    {
+      "id": "RVR-0018720",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Mario Golf - World Tour (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru)",
+          "serial": "CTR-P-AJ3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Golf - World Tour (Japan)",
+          "serial": "CTR-P-AJ3J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Golf - World Tour (Korea)",
+          "serial": "CTR-P-AJ3K",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Golf - World Tour (USA) (En,Fr,Es)",
+          "serial": "CTR-P-AJ3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

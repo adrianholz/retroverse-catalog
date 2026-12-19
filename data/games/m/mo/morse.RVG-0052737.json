@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0052737",
+  "title": "Morse",
+  "releases": [
+    {
+      "id": "RVR-0053628",
+      "system": "odyssey2",
+      "versions": [
+        {
+          "name": "Morse (Europe)",
+          "hash": "6fd09253957ec9018f2c80b7663bc8e4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Morse (France)",
+          "hash": "441f68a94b7b92fd5e7cccad07256e4c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

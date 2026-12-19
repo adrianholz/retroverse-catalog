@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001399",
+  "title": "Sky Shark",
+  "year": 1989,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0001399",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Sky Shark (USA)",
+          "hash": "e38ca930c8cd0495437aa0ee1af53108",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sky Shark (World) (Evercade)",
+          "hash": "30a280454f1a5d14623410f60d6186e7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

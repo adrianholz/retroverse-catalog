@@ -1,0 +1,49 @@
+{
+  "id": "RVG-0001244",
+  "title": "Rainbow Islands",
+  "year": 1991,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0001244",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Rainbow Islands (USA)",
+          "hash": "f8fadc0d497c7d3f72cec6a1f6b938a3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0009420",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Rainbow Islands (Europe) (En,Fr,De,Es,It)",
+          "hash": "3c3f9f06b791df796b55ac94f2188ff2",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0022850",
+      "system": "mastersystem",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Rainbow Islands (Brazil) (En)",
+          "hash": "e80ae00d8924f2bada5949bf75995d87",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rainbow Islands (Europe)",
+          "hash": "ffba9869948e2cef2bda6f805cc72087",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

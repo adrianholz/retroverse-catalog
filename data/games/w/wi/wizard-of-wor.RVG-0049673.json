@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0049673",
+  "title": "Wizard of Wor",
+  "developer": "Dave Nutting Associates",
+  "releases": [
+    {
+      "id": "RVR-0050381",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Wizard of Wor (USA)",
+          "hash": "7e8aa18bc9502eb57daaf5e7c1e94da7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050518",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Wizard of Wor (USA)",
+          "hash": "560b68b7f83077444a57ebe9f932905a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0034380",
+  "title": "Athens 2004",
+  "releases": [
+    {
+      "id": "RVR-0035044",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Athens 2004 (Europe) (Nl,Sv,No,Da,Fi,El)",
+          "serial": "SCES-52411/P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Athens 2004 (Europe, Australia) (En,Fr,De,Es,It,Pt)",
+          "serial": "SCES-52410",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Athens 2004 (Japan, Asia)",
+          "serial": "SCAJ-20089, SCPS-15074",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Athens 2004 (Korea)",
+          "serial": "SCKA-20031",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Athens 2004 (USA)",
+          "serial": "SCUS-97379",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

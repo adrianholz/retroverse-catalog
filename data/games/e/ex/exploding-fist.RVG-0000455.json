@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0000455",
+  "title": "Exploding Fist",
+  "releases": [
+    {
+      "id": "RVR-0000455",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Exploding Fist (USA)",
+          "hash": "29693ffe3af836af871164d38269be77",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Exploding Fist (USA) (Proto 1)",
+          "hash": "7e0a4b3d5e3e7fddf3347c6249c454f0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Exploding Fist (USA) (Proto 2)",
+          "hash": "815e0663c72c42426e8d96095dd22c71",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Exploding Fist (World) (Digital)",
+          "hash": "732666197f58da68a5e2e08227ac5917",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

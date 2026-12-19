@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0003465",
+  "title": "Link no Bouken - The Legend of Zelda 2",
+  "year": 1987,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0003473",
+      "system": "fds",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Link no Bouken - The Legend of Zelda 2 (Japan)",
+          "hash": "da8487686c3957b41ac907cbcb715ada",
+          "serial": "LNK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Link no Bouken - The Legend of Zelda 2 (Japan) (Rev 1)",
+          "hash": "4673e288b392efc26326d8fc00c18b26",
+          "serial": "LNK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Link no Bouken - The Legend of Zelda 2 (Japan) (Rev 1) (Collector's Edition)",
+          "hash": "ba67bb9631be2dc9591df42f623e382a",
+          "serial": "LNK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Link no Bouken - The Legend of Zelda 2 (Japan) (Rev 1) (Wii and Wii U Virtual Console)",
+          "hash": "91d1089d011431c6006f78573d7e6437",
+          "serial": "LNK",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

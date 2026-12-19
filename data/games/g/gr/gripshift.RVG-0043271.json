@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0043271",
+  "title": "GripShift",
+  "releases": [
+    {
+      "id": "RVR-0043935",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "GripShift (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00177",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GripShift (Japan)",
+          "serial": "ULJM-05089",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GripShift (Korea)",
+          "serial": "ULKS-46040",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GripShift (USA)",
+          "serial": "ULUS-10040",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

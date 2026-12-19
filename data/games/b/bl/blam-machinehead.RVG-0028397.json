@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028397",
+  "title": "Blam! Machinehead",
+  "releases": [
+    {
+      "id": "RVR-0029061",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Blam! Machinehead (Europe)",
+          "serial": "SLES-00349",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blam! Machinehead (France)",
+          "serial": "SLES-00350",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blam! Machinehead (Germany)",
+          "serial": "SLES-00351",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blam! Machinehead (Japan)",
+          "serial": "SLPS-00798",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

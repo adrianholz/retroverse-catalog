@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0001692",
+  "title": "Wario's Woods",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0001692",
+      "system": "nes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Wario's Woods (Europe)",
+          "hash": "04e683b752e2768d4ca2f66550da2fd2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wario's Woods (USA)",
+          "hash": "bec7fa447c1c8e13a87bd4a5685ce563",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wario's Woods (USA) (Sample)",
+          "hash": "b732ae1d875ebe577c92ea4d15cee219",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

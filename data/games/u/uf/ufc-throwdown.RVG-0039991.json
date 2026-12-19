@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039991",
+  "title": "UFC - Throwdown",
+  "releases": [
+    {
+      "id": "RVR-0040655",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "UFC - Throwdown (Europe)",
+          "serial": "SLES-50999",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UFC - Throwdown (USA)",
+          "serial": "SLUS-20252",
+          "source": "libretro-database"
+        },
+        {
+          "name": "UFC - Throwdown (USA) (Trade Demo)",
+          "serial": "SLUS-28009",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

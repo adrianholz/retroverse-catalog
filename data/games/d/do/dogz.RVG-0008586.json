@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008586",
+  "title": "Dogz",
+  "year": 1999,
+  "developer": "Mindscape",
+  "releases": [
+    {
+      "id": "RVR-0008785",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Dogz (Europe)",
+          "hash": "227444a8cc81dc579ba4fb76c9cb8b46",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dogz (USA)",
+          "hash": "4040e7a81ee393909429f0bfcbeb1e47",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

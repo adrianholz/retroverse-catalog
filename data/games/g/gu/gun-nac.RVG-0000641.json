@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000641",
+  "title": "Gun Nac",
+  "year": 1990,
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0000641",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Gun Nac (Japan)",
+          "hash": "a9de893d3383c1d911d3d17d73ad130d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gun Nac (USA)",
+          "hash": "2b5c0dae29650691e67a08ea58f554e2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

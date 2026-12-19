@@ -1,0 +1,46 @@
+{
+  "id": "RVG-0000791",
+  "title": "The Jungle Book",
+  "year": 1994,
+  "developer": "Eurocom",
+  "releases": [
+    {
+      "id": "RVR-0000791",
+      "system": "nes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Jungle Book, The (Europe)",
+          "hash": "e06129a966aa07fcdf9b6b03b50b9698",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jungle Book, The (USA)",
+          "hash": "36108cbd6c4bc09aa39f6eb9dc72150a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jungle Book, The (World) (Disney Classic Games)",
+          "hash": "b15dbe5fe43fe5f5567f3f8a648f44ee",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007428",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Jungle Book, The (USA, Europe)",
+          "hash": "e5876720bf10345fb2150db6d68c1cfb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jungle Book, The (World) (Disney Classic Games)",
+          "hash": "58a854ee2aacdf5190b603ffcd55fd84",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

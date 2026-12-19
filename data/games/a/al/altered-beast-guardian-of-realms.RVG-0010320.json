@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010320",
+  "title": "Altered Beast - Guardian of the Realms",
+  "year": 2002,
+  "developer": "3d6 Games",
+  "releases": [
+    {
+      "id": "RVR-0010543",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Altered Beast - Guardian of the Realms (Europe) (En,Fr,De,Es,It)",
+          "hash": "c7c56aaed390488e4112ef64b51bb2ad",
+          "serial": "AARP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Altered Beast - Guardian of the Realms (USA)",
+          "hash": "dc96748e298935c8e3d49e362cafa0b8",
+          "serial": "AARE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0000042",
+  "title": "Adventures of Lolo 2",
+  "year": 1990,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0000042",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Adventures of Lolo 2 (Europe)",
+          "hash": "3841351eaa62547c757e5fce1cd0e67f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Adventures of Lolo 2 (Europe) (Virtual Console)",
+          "hash": "24c8b7ee973419bb2ea86e82e435f49a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Adventures of Lolo 2 (USA)",
+          "hash": "6ea5a463d04ddc42e9483dcfef86b0cf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Adventures of Lolo 2 (USA) (Virtual Console)",
+          "hash": "7bebd175d1926a5cdd834d962ee93ecc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

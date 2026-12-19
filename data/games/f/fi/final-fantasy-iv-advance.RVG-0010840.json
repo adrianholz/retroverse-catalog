@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0010840",
+  "title": "Final Fantasy IV Advance",
+  "year": 2005,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0011073",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Final Fantasy IV Advance (Europe) (En,Fr,De,Es,It)",
+          "hash": "2ff590aa635590c2f8140c88cbb19025",
+          "serial": "BZ4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy IV Advance (Japan)",
+          "hash": "971a2979e6e04942e61271ddd563f480",
+          "serial": "BZ4J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy IV Advance (Japan) (Rev 1)",
+          "hash": "002dc5540ec997b98c1e8d29d3abfe24",
+          "serial": "BZ4J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy IV Advance (Japan) (Rev 1) (Virtual Console)",
+          "hash": "68616fe40d21d0a0d9d4b27659fc1faf",
+          "serial": "BZ4J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy IV Advance (USA)",
+          "hash": "c74dd5cc3ab6e5d4ac53b1677e1abd69",
+          "serial": "BZ4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

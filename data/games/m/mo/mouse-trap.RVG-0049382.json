@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0049382",
+  "title": "Mouse Trap",
+  "developer": "Exidy",
+  "releases": [
+    {
+      "id": "RVR-0050086",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Mouse Trap (Europe)",
+          "hash": "23d445ea19a18fb78d5035878d9fb649",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mouse Trap (USA)",
+          "hash": "5678ebaa09ca3b699516dba4671643ed",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053220",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Mouse Trap (USA, Europe)",
+          "hash": "c8f0d1ee5494dab146c82a4ebecaff4a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

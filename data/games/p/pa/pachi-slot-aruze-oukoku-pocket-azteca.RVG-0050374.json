@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0050374",
+  "title": "Pachi-Slot Aruze Oukoku Pocket - Azteca",
+  "year": 2000,
+  "developer": "Aruze Corp",
+  "releases": [
+    {
+      "id": "RVR-0051165",
+      "system": "ngpc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Pachi-Slot Aruze Oukoku Pocket - Azteca (Japan) (v03)",
+          "hash": "055def75bba47ee4b195c3337deaf3c6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pachi-Slot Aruze Oukoku Pocket - Azteca (Japan) (v04)",
+          "hash": "d51ff075012f76166a58dfe2f32eedd6",
+          "serial": "0074",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pachi-Slot Aruze Oukoku Pocket - Azteca (Japan) (v06)",
+          "hash": "0e80317aa0d68e769a4a20019a8eb4bd",
+          "serial": "0074",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

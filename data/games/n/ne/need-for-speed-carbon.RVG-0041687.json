@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041687",
+  "title": "Need for Speed - Carbon",
+  "releases": [
+    {
+      "id": "RVR-0042351",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Need for Speed - Carbon (Asia)",
+          "serial": "BLAS-50003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Carbon (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00020",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Carbon (Japan)",
+          "serial": "BLJM-60014, BLJM-60044, BLJM-61025",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Carbon (USA)",
+          "serial": "BLUS-30016",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

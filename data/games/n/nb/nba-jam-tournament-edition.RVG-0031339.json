@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031339",
+  "title": "NBA Jam - Tournament Edition",
+  "releases": [
+    {
+      "id": "RVR-0032003",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NBA Jam - Tournament Edition (Europe)",
+          "serial": "SLES-00068",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Jam - Tournament Edition (Japan)",
+          "serial": "SLPS-00199",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Jam - Tournament Edition (USA)",
+          "serial": "SLUS-00002",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

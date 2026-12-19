@@ -1,0 +1,49 @@
+{
+  "id": "RVG-0005215",
+  "title": "Sparkster",
+  "year": 1994,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0005254",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Sparkster (Europe)",
+          "hash": "03b64e37d5b5f8b92e8681940f2e0f75",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sparkster (Japan) (En)",
+          "hash": "c976764c97910e54ed96c3ae3c20758d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sparkster (USA)",
+          "hash": "e00ef4c1b9e17d5fa2d8367402d28a08",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024834",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Sparkster (Europe)",
+          "hash": "1d68100365d9c73bb6c162b9165b5147",
+          "serial": "T-95166-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sparkster (USA)",
+          "hash": "d3ddbc9a45653aa790bb922c7b68ce44",
+          "serial": "T-95166-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

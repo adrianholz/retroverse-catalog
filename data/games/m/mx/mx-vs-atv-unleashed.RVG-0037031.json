@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037031",
+  "title": "MX vs. ATV Unleashed",
+  "releases": [
+    {
+      "id": "RVR-0037695",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "MX vs. ATV Unleashed (Europe, Australia)",
+          "serial": "SLES-53106",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MX vs. ATV Unleashed (Korea)",
+          "serial": "SLKA-25282",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MX vs. ATV Unleashed (USA)",
+          "serial": "SLUS-21104",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

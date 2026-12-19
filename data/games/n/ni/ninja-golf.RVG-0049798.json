@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049798",
+  "title": "Ninja Golf",
+  "developer": "BlueSky Software",
+  "releases": [
+    {
+      "id": "RVR-0050571",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Ninja Golf (Europe)",
+          "hash": "ea0c859aa54fe5eaf4c1f327fab06221",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Golf (USA)",
+          "hash": "220121f771fc4b98cef97dc040e8d378",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

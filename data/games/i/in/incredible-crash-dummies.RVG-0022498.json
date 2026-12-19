@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022498",
+  "title": "The Incredible Crash Dummies",
+  "developer": "Teeny Weeny Games",
+  "releases": [
+    {
+      "id": "RVR-0022759",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Incredible Crash Dummies, The (Europe, Brazil) (En)",
+          "hash": "429738d19911881f443582a303ecd7f5",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023502",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Incredible Crash Dummies, The (World)",
+          "hash": "4d7fafe13d1aa4c9ea893bd4ec2f8332",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

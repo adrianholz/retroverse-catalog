@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003824",
+  "title": "Brain Lord",
+  "year": 1994,
+  "developer": "Produce",
+  "releases": [
+    {
+      "id": "RVR-0003841",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Brain Lord (Japan)",
+          "hash": "c0487bb7762d9bbf7a4cfd3865cc8ca8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brain Lord (USA)",
+          "hash": "bda740a4574c4c0bdb955d5c57ddb3df",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

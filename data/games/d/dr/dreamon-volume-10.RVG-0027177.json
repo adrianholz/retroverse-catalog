@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027177",
+  "title": "Dreamon Volume 10",
+  "releases": [
+    {
+      "id": "RVR-0027841",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Dreamon Volume 10 (Europe) (En,Fr,De,Es)",
+          "serial": "832-0028-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dreamon Volume 10 (France)",
+          "serial": "832-0031-09, 833-0026-09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dreamon Volume 10 (Germany) (En,Fr,De,Es)",
+          "serial": "832-0027-50",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

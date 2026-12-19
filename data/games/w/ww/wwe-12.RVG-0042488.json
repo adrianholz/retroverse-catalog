@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042488",
+  "title": "WWE '12",
+  "releases": [
+    {
+      "id": "RVR-0043152",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "WWE '12 (Asia) (En,Fr,Es)",
+          "serial": "BLAS-50410",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE '12 (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01439",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE '12 (Japan)",
+          "serial": "BLJM-60436",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE '12 (USA) (En,Fr,Es)",
+          "serial": "BLUS-30841",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

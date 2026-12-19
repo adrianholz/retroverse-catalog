@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005399",
+  "title": "Super James Pond",
+  "year": 1991,
+  "developer": "Vectordean",
+  "releases": [
+    {
+      "id": "RVR-0005438",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Super James Pond (Europe)",
+          "hash": "56d7d2c251a076af9e5117ecbb89bf93",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super James Pond (USA)",
+          "hash": "14df5ecb8cc0b7cb11e3a0968da3d2a0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

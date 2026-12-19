@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031250",
+  "title": "MonsterSeed",
+  "releases": [
+    {
+      "id": "RVR-0031914",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "MonsterSeed (Europe) (En,Fr,De)",
+          "serial": "SLES-01540",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MonsterSeed (Japan)",
+          "serial": "SLPS-01572",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MonsterSeed (USA)",
+          "serial": "SLUS-00743",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

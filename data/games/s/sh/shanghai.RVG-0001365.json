@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0001365",
+  "title": "Shanghai",
+  "year": 1987,
+  "releases": [
+    {
+      "id": "RVR-0001365",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Shanghai (Japan) (En)",
+          "hash": "3a7dcfe94ddda96287a535d46bcf0034",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shanghai (Japan) (En) (Sample)",
+          "hash": "1a86fb168a4c3379ebc7ffd79d00f960",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

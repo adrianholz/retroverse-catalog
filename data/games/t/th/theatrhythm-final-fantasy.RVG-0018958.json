@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018958",
+  "title": "Theatrhythm Final Fantasy",
+  "releases": [
+    {
+      "id": "RVR-0019209",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Theatrhythm Final Fantasy (Europe)",
+          "serial": "CTR-P-ATHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Theatrhythm Final Fantasy (Japan)",
+          "serial": "CTR-P-ATHJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Theatrhythm Final Fantasy (USA)",
+          "serial": "CTR-P-ATHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

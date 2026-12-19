@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036152",
+  "title": "Hard Rock Casino",
+  "releases": [
+    {
+      "id": "RVR-0036816",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Hard Rock Casino (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-54143",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hard Rock Casino (USA) (En,Fr,De,Es,It)",
+          "serial": "SLUS-21102",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

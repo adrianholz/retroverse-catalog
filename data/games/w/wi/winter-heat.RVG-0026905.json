@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026905",
+  "title": "Winter Heat",
+  "releases": [
+    {
+      "id": "RVR-0027569",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Winter Heat (Europe)",
+          "serial": "MK81129-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Winter Heat (Japan)",
+          "serial": "GS-9177",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Winter Heat (USA)",
+          "serial": "81129",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

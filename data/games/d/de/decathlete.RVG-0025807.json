@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0025807",
+  "title": "DecAthlete",
+  "releases": [
+    {
+      "id": "RVR-0026471",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "DecAthlete (Japan) (1M)",
+          "serial": "GS-9096",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DecAthlete (Japan) (Rev A) (10M)",
+          "serial": "GS-9096",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DecAthlete (Japan) (Rev B) (20M)",
+          "serial": "GS-9150",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DecAthlete (USA)",
+          "serial": "81115",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

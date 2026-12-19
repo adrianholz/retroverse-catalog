@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010731",
+  "title": "Dungeons & Dragons - Eye of the Beholder",
+  "year": 2002,
+  "developer": "Pronto Games",
+  "releases": [
+    {
+      "id": "RVR-0010962",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Dungeons & Dragons - Eye of the Beholder (Europe) (En,Fr,De,Es,It)",
+          "hash": "d2f0d0b2ccb4a138636746c46b091cd0",
+          "serial": "AD4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dungeons & Dragons - Eye of the Beholder (USA)",
+          "hash": "3aa4f5bd135064deba3394215d4c560d",
+          "serial": "AD4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

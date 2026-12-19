@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0045360",
+  "title": "The Lord of the Rings - The Two Towers",
+  "releases": [
+    {
+      "id": "RVR-0046024",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Lord of the Rings, The - The Two Towers (Asia)",
+          "serial": "EA-016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lord of the Rings, The - The Two Towers (Asia) (En,Zh)",
+          "serial": "EA-016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lord of the Rings, The - The Two Towers (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "EA-016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lord of the Rings, The - The Two Towers (USA)",
+          "serial": "EA-016",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

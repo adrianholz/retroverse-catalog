@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0005738",
+  "title": "Wayne Gretzky and the NHLPA All-Stars",
+  "year": 1995,
+  "developer": "Time Warner Interactive",
+  "releases": [
+    {
+      "id": "RVR-0005781",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Wayne Gretzky and the NHLPA All-Stars (USA)",
+          "hash": "fc5719e33666b5bd73e317e3adb75875",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025041",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Wayne Gretzky and the NHLPA All-Stars (USA, Europe)",
+          "hash": "7841791f8e0d6cb6d776f7fcb338377f",
+          "serial": "T-048416-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

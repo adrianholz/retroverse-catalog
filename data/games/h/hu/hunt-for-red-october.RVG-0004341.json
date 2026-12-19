@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004341",
+  "title": "The Hunt for Red October",
+  "year": 1993,
+  "developer": "Riedel Software Productions",
+  "releases": [
+    {
+      "id": "RVR-0004369",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Hunt for Red October, The (Europe)",
+          "hash": "abfc19c314061100ca0d706830c570d5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hunt for Red October, The (USA)",
+          "hash": "47d7b7ba3419b894002b0402685a0960",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

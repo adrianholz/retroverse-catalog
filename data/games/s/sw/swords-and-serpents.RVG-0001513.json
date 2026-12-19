@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0001513",
+  "title": "Swords and Serpents",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0001513",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Swords and Serpents (Europe)",
+          "hash": "1933d6359e57fb85aa9c653d29376bc3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Swords and Serpents (France)",
+          "hash": "13e2459ea4b721669cfaf94e6985ad8a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Swords and Serpents (USA)",
+          "hash": "6781b8334da2ee5477d2eb7d8c8e2e8f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

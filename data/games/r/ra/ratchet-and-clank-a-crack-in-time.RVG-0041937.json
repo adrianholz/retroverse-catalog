@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041937",
+  "title": "Ratchet & Clank - A Crack in Time",
+  "releases": [
+    {
+      "id": "RVR-0042601",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Ratchet & Clank - A Crack in Time (Europe) (En,Pt,Sv,No,Da,Fi)",
+          "serial": "BCES-00748",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratchet & Clank - A Crack in Time (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+          "serial": "BCES-00511",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratchet & Clank - A Crack in Time (UK)",
+          "serial": "BCES-00726/P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

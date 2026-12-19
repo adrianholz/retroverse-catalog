@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0007150",
+  "title": "Game & Watch Gallery",
+  "year": 1997,
+  "releases": [
+    {
+      "id": "RVR-0007251",
+      "system": "gb",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Game & Watch Gallery (Europe) (SGB Enhanced)",
+          "hash": "e5511e9a5f0c709ba25df570eb5be41c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Game & Watch Gallery (USA) (Rev 1) (SGB Enhanced)",
+          "hash": "7727f43d66a77fe0284bf1b8ffede7dd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Game & Watch Gallery (USA) (SGB Enhanced)",
+          "hash": "d5081250257e0dafcb8fe8720fcb9f28",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

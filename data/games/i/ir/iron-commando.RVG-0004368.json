@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0004368",
+  "title": "Iron Commando",
+  "developer": "Arcade Zone",
+  "releases": [
+    {
+      "id": "RVR-0004396",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Iron Commando (Europe) (Piko Interactive)",
+          "hash": "2803701e6d526f5695adcb2b93575124",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Iron Commando (Europe) (Proto)",
+          "hash": "8a64df7014c099c8847872d531d6dfcc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Iron Commando (World) (QUByte Classics) (PAL)",
+          "hash": "879b5f05a04d8d45874b4fdd1332b3ad",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Iron Commando (World) (Steam) (NTSC)",
+          "hash": "eb8c18ad7c7ea74af694066fd7b10386",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Iron Commando (World) (v1.1) (Steam) (NTSC)",
+          "hash": "22e90c68b9d317c4b2afb1c5de4fe67c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

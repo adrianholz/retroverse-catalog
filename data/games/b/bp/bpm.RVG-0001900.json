@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001900",
+  "title": "BPM",
+  "releases": [
+    {
+      "id": "RVR-0001900",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "BPM (World) (Aftermarket) (Unl)",
+          "hash": "ab1a930193c2080dd1867d5550ff0492",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BPM (World) (v1.1) (NESDev 2022) (Aftermarket) (Unl)",
+          "hash": "ed1818d57f58a7e595879acbd3bbeba1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

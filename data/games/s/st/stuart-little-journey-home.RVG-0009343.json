@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009343",
+  "title": "Stuart Little - The Journey Home",
+  "year": 2001,
+  "developer": "Tiertex",
+  "releases": [
+    {
+      "id": "RVR-0009563",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Stuart Little - The Journey Home (Europe) (Fr,De)",
+          "hash": "6b2118817985dbb1bb36a804a8240641",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stuart Little - The Journey Home (USA, Europe)",
+          "hash": "ac38dfd19646ca6e143024d699145c70",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

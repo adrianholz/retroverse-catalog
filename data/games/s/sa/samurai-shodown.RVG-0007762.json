@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0007762",
+  "title": "Samurai Shodown",
+  "developer": "Takara",
+  "releases": [
+    {
+      "id": "RVR-0007926",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Samurai Shodown (USA, Europe) (SGB Enhanced)",
+          "hash": "cb5fe1c733f610ad6151216b6887285a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023653",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Samurai Shodown (USA)",
+          "hash": "4898db4b63c7024842e748fb81c95a55",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

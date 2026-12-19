@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011761",
+  "title": "Samsara Naga 1x2",
+  "year": 2001,
+  "developer": "Groove Box Japan",
+  "releases": [
+    {
+      "id": "RVR-0012005",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Samsara Naga 1x2 (Japan)",
+          "hash": "bbe5c39533aaf3c912cf1b3ee9fee2ea",
+          "serial": "ASNJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Samsara Naga 1x2 (Japan) (Rev 1)",
+          "hash": "52590c39a7c6793010ecfb9e17bb68a9",
+          "serial": "ASNJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Samsara Naga 1x2 (Japan) (Rev 2)",
+          "hash": "0eb87d04c5be8ab25e8f2cf211650683",
+          "serial": "ASNJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

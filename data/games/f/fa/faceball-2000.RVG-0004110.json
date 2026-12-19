@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0004110",
+  "title": "Faceball 2000",
+  "year": 1991,
+  "developer": "Xanth Software",
+  "releases": [
+    {
+      "id": "RVR-0004133",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Faceball 2000 (USA)",
+          "hash": "f67294affb35c2cf8acab2e7cdd5caa3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007201",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Faceball 2000 (USA)",
+          "hash": "05ba7f165dab1ffd49b63b4f5c704c02",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023456",
+      "system": "gamegear",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Faceball 2000 (Japan) (En)",
+          "hash": "8dcfaa8a12425a56f5de7518b691158b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0005601",
+  "title": "Terranigma",
+  "year": 1996,
+  "developer": "Quintet",
+  "releases": [
+    {
+      "id": "RVR-0005641",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Terranigma (Europe)",
+          "hash": "d202156549f981f6dafc759575dd6e67",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Terranigma (France)",
+          "hash": "8995ffe9fa821aa54a7c17bff7647f66",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Terranigma (Germany)",
+          "hash": "2ff43498fbb957facf11c598dd8a6299",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Terranigma (Germany) (Rev 1)",
+          "hash": "4f3f3c5504a524a0716b965808709118",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Terranigma (Spain)",
+          "hash": "5223853d5edc9856f2bf8a9f04d01d3a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

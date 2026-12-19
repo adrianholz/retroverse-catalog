@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000658",
+  "title": "Hayauchi Super Igo",
+  "year": 1989,
+  "developer": "Home Data",
+  "releases": [
+    {
+      "id": "RVR-0000658",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Hayauchi Super Igo (Japan)",
+          "hash": "cc7f32123e02812a876918707c0a0ced",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hayauchi Super Igo (Japan) (Rev 1)",
+          "hash": "d83f5b04324e97d730f08d605e22a9b0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

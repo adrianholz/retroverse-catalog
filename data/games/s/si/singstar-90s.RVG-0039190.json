@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039190",
+  "title": "SingStar '90s",
+  "releases": [
+    {
+      "id": "RVR-0039854",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "SingStar '90s (Europe, Australia)",
+          "serial": "SCES-54599",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar '90s (Spain)",
+          "serial": "SCES-54909",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar '90s (USA)",
+          "serial": "SCUS-97626",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

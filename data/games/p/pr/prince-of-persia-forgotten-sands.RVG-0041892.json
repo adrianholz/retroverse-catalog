@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041892",
+  "title": "Prince of Persia - The Forgotten Sands",
+  "releases": [
+    {
+      "id": "RVR-0042556",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Prince of Persia - The Forgotten Sands (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BLES-00839",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia - The Forgotten Sands (Europe) (Pl,Ru)",
+          "serial": "BLES-00906/E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia - The Forgotten Sands (Korea)",
+          "serial": "BLKS-20193",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia - The Forgotten Sands (UK)",
+          "serial": "BLES-00840",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia - The Forgotten Sands (USA) (En,Fr,Es)",
+          "serial": "BLUS-30401",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0037203",
+  "title": "Medal of Honor - European Assault",
+  "releases": [
+    {
+      "id": "RVR-0037867",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Medal of Honor - European Assault (Europe) (En,Nl,Sv,Da)",
+          "serial": "SLES-53332",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - European Assault (Germany)",
+          "serial": "SLES-53334",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - European Assault (Italy)",
+          "serial": "SLES-53335",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - European Assault (Spain)",
+          "serial": "SLES-53336",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - European Assault (USA)",
+          "serial": "SLUS-21199, SLUS-21199GH, SLUS-21199P3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

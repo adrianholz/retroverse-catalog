@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005783",
+  "title": "World Heroes 2",
+  "year": 1994,
+  "developer": "Saurus",
+  "releases": [
+    {
+      "id": "RVR-0005827",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "World Heroes 2 (Japan)",
+          "hash": "9000952ad6bc8dda06ba38c9524ae13f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Heroes 2 (USA)",
+          "hash": "264be750139cfed8dbe6474842961d88",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048261",
+  "title": "Final Soldier",
+  "year": 1991,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0048934",
+      "system": "pcengine",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Final Soldier (Japan) (En)",
+          "hash": "fe5b3f899f0ee5994508f259bbb74cfe",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Soldier (World) (Wii U Virtual Console)",
+          "hash": "a09f962fc2940fc12c88322aa6bbed43",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

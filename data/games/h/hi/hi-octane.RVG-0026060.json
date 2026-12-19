@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0026060",
+  "title": "Hi-Octane",
+  "releases": [
+    {
+      "id": "RVR-0026724",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Hi-Octane (Europe) (En,Fr,De,Es)",
+          "serial": "T-5002H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hi-Octane (Japan)",
+          "serial": "T-10608G",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

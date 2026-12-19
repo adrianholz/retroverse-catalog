@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0001006",
+  "title": "Mighty Final Fight",
+  "year": 1993,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0001006",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Mighty Final Fight (Europe)",
+          "hash": "423854f5f4cfa9bdd429e1313eec9bdd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mighty Final Fight (Japan)",
+          "hash": "eff2d999a9a379f1ab52037188ac3404",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mighty Final Fight (USA)",
+          "hash": "be4670792b17c74eecf3a0e7f37ecfe2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mighty Final Fight (USA) (Capcom Classics Mini Mix)",
+          "hash": "76bc893b4068384be806221b69a5b9da",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

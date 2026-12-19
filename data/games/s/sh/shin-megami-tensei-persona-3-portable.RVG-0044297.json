@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0044297",
+  "title": "Shin Megami Tensei - Persona 3 Portable",
+  "year": 2010,
+  "releases": [
+    {
+      "id": "RVR-0044961",
+      "system": "psp",
+      "year": 2010,
+      "versions": [
+        {
+          "name": "Shin Megami Tensei - Persona 3 Portable (Europe)",
+          "serial": "ULES-01523",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shin Megami Tensei - Persona 3 Portable (USA)",
+          "serial": "ULUS-10512",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shin Megami Tensei - Persona 3 Portable (USA) (Trade Demo)",
+          "serial": "ULUS-80022",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

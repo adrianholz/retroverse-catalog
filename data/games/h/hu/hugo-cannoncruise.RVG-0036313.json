@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0036313",
+  "title": "Hugo - CannonCruise",
+  "releases": [
+    {
+      "id": "RVR-0036977",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Hugo - CannonCruise (Europe) (En,Es,Pt,Pl)",
+          "serial": "SLES-52767",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hugo - CannonCruise (Europe) (Fr,De,It,Nl)",
+          "serial": "SLES-52745",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hugo - CannonCruise (Russia)",
+          "serial": "SLES-52676",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hugo - CannonCruise (Scandinavia) (Sv,No,Da,Fi)",
+          "serial": "SLES-52746",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

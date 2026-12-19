@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0049174",
+  "title": "Dark Chambers",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0049872",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Dark Chambers (Europe)",
+          "hash": "c46c77b39d7bd14e22ea13c8ce028470",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Chambers (USA)",
+          "hash": "106855474c69d08c8ffa308d47337269",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050540",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Dark Chambers (Europe)",
+          "hash": "a2b8e2f159642c4b91de82e9a2928494",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Chambers (USA)",
+          "hash": "179b76ff729d4849b8f66a502398acae",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

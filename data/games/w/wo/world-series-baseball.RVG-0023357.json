@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023357",
+  "title": "World Series Baseball",
+  "year": 1993,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0023766",
+      "system": "gamegear",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "World Series Baseball (USA)",
+          "hash": "59359fc38865cff00c90d6eb148ddc2f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Series Baseball (USA) (Rev A)",
+          "hash": "05cac33029f0caac27774504c1aa8597",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

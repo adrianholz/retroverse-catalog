@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034196",
+  "title": "Activision Anthology",
+  "releases": [
+    {
+      "id": "RVR-0034860",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Activision Anthology (Europe, Australia)",
+          "serial": "SLES-51313",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Activision Anthology (USA)",
+          "serial": "SLUS-20588",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

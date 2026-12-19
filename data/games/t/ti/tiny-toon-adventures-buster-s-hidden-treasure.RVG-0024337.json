@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024337",
+  "title": "Tiny Toon Adventures - Buster's Hidden Treasure",
+  "year": 1993,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0024959",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Tiny Toon Adventures - Buster's Hidden Treasure (Europe)",
+          "hash": "f34b286c0abd5eaab6a2e98a1c4c5176",
+          "serial": "T-95036-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiny Toon Adventures - Buster's Hidden Treasure (USA)",
+          "hash": "4831cb1b067887a086467ec51653af48",
+          "serial": "T-95036-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

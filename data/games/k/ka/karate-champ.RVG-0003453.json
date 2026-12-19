@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0003453",
+  "title": "Karate Champ",
+  "year": 1988,
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0003461",
+      "system": "fds",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Karate Champ (Japan)",
+          "hash": "ea2e0c2dd52a2d44bed229810c3da05c",
+          "serial": "KAR",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

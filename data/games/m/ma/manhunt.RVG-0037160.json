@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037160",
+  "title": "Manhunt",
+  "releases": [
+    {
+      "id": "RVR-0037824",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Manhunt (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52023",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Manhunt (USA)",
+          "serial": "SLUS-20827",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

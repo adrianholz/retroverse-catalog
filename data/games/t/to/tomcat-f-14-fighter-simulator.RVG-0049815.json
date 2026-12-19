@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049815",
+  "title": "Tomcat - The F-14 Fighter Simulator",
+  "year": 1989,
+  "developer": "Imagineer",
+  "releases": [
+    {
+      "id": "RVR-0050594",
+      "system": "atari7800",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Tomcat - The F-14 Fighter Simulator (Europe)",
+          "hash": "682338364243b023ecc9d24f0abfc9a7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomcat - The F-14 Fighter Simulator (USA)",
+          "hash": "c3903ab01a51222a52197dbfe6538ecf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

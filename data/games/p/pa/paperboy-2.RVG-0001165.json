@@ -1,0 +1,65 @@
+{
+  "id": "RVG-0001165",
+  "title": "Paperboy 2",
+  "year": 1991,
+  "developer": "Tengen",
+  "releases": [
+    {
+      "id": "RVR-0001165",
+      "system": "nes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Paperboy 2 (Europe)",
+          "hash": "b9330eb8b3beb8676b82c6a0dd79b01b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Paperboy 2 (USA)",
+          "hash": "c0c74cc78e6cd34775a83cc21a0c75b5",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0004920",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Paperboy 2 (Europe)",
+          "hash": "0804a1cfa0ddca79f566bdccc987a036",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Paperboy 2 (USA)",
+          "hash": "55112a9e516a1d74eb4f446588616c85",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023606",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Paperboy 2 (USA)",
+          "hash": "16899b0262f77cbbdf3dae252ec7fe29",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024621",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Paperboy 2 (USA, Europe)",
+          "hash": "93a22de4e043056ead9f3bd4a7f659e0",
+          "serial": "T-48176-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

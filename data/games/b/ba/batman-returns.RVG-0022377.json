@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0022377",
+  "title": "Batman Returns",
+  "year": 1993,
+  "developer": "Aspect",
+  "releases": [
+    {
+      "id": "RVR-0022634",
+      "system": "mastersystem",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Batman Returns (Europe, Brazil) (En)",
+          "hash": "215876a62d3ca48d28e98cd8a2c70a15",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023381",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Batman Returns (World)",
+          "hash": "1e8cfd2f30e9ad733f602cf2de696ba9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

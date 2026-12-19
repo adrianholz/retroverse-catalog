@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0019748",
+  "title": "Need for Speed - Most Wanted",
+  "releases": [
+    {
+      "id": "RVR-0019999",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Need for Speed - Most Wanted (Europe)",
+          "serial": "DL-DOL-GOWP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Most Wanted (France)",
+          "serial": "DL-DOL-GOWF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Most Wanted (Germany)",
+          "serial": "DL-DOL-GOWD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Most Wanted (Japan)",
+          "serial": "DL-DOL-GOWJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Most Wanted (USA)",
+          "serial": "DL-DOL-GOWE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

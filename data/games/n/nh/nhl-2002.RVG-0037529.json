@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0037529",
+  "title": "NHL 2002",
+  "releases": [
+    {
+      "id": "RVR-0038193",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "NHL 2002 (Europe) (En,Sv,Fi)",
+          "serial": "SLES-50425",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 2002 (Europe) (Fr,Cs)",
+          "serial": "SLES-50426",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 2002 (Germany)",
+          "serial": "SLES-50427",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 2002 (Japan)",
+          "serial": "SLPS-20168",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 2002 (USA)",
+          "serial": "SLUS-20281",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

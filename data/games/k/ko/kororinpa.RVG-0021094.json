@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021094",
+  "title": "Kororinpa",
+  "releases": [
+    {
+      "id": "RVR-0021345",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Kororinpa (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RCPP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kororinpa (Japan)",
+          "serial": "RVL-RCPJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kororinpa (Japan) (Rev 1)",
+          "serial": "RVL-RCPJ-JPN-1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

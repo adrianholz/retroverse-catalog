@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021101",
+  "title": "LEGO Batman 2 - DC Super Heroes",
+  "releases": [
+    {
+      "id": "RVR-0021352",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "LEGO Batman 2 - DC Super Heroes (Europe, Australia) (En,Fr,De,Es,It,Nl,Da)",
+          "serial": "RVL-S7AP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Batman 2 - DC Super Heroes (Korea)",
+          "serial": "RVL-S7AK-KOR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Batman 2 - DC Super Heroes (USA) (En,Fr,Es,Pt)",
+          "serial": "RVL-S7AE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

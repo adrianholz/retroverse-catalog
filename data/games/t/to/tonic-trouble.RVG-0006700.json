@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006700",
+  "title": "Tonic Trouble",
+  "year": 1999,
+  "developer": "Ubi Soft Montreal",
+  "releases": [
+    {
+      "id": "RVR-0006747",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Tonic Trouble (Europe) (En,Fr,De,Es,It)",
+          "hash": "3d3573a855835a98de29d598c35590e0",
+          "serial": "NTTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tonic Trouble (USA) (Rev 1)",
+          "hash": "7d3e935156844de0002db875e1076a5c",
+          "serial": "NTTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

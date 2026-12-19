@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0049744",
+  "title": "Microgammon SB",
+  "year": 1983,
+  "releases": [
+    {
+      "id": "RVR-0050475",
+      "system": "atari5200",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Microgammon SB (USA) (Proto) (1983-07-16)",
+          "hash": "c35a2ccb69c6ddbe7136125000f6e6e3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Microgammon SB (USA) (Proto) (1983-08-15)",
+          "hash": "b8358ac18346de5c8a2f5864443f5963",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

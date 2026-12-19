@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038864",
+  "title": "Shadow of Memories",
+  "releases": [
+    {
+      "id": "RVR-0039528",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Shadow of Memories (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50112",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow of Memories (Japan)",
+          "serial": "SLPM-65013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow of Memories (Japan) (Tentou Houei-you Movie-ban)",
+          "serial": "SLPM-60135",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

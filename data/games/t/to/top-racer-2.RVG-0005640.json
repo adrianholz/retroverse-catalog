@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005640",
+  "title": "Top Racer 2",
+  "year": 1993,
+  "developer": "Gremlin Interactive",
+  "releases": [
+    {
+      "id": "RVR-0005682",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Top Racer 2 (Japan) (En)",
+          "hash": "0210c2628d721b5e212e21b679334258",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Racer 2 (Japan) (En)",
+          "hash": "bee668bda4ea89744c38582d8f204f36",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Racer 2 (World) (Piko Interactive)",
+          "hash": "c171c495f5e4499c13be0c7f154cccd6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

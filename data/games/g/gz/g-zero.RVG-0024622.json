@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0024622",
+  "title": "G-Zero",
+  "releases": [
+    {
+      "id": "RVR-0025270",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "G-Zero (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "9e7d0c098d93129edfe4d9d11d2e4a09",
+          "serial": "MK-0000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "G-Zero (World) (Demo 2) (15 Cars) (Aftermarket) (Unl)",
+          "hash": "78917a01adf3239c45b9ffdeab097019",
+          "serial": "MK-0000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "G-Zero (World) (Demo 2) (5 Cars) (Aftermarket) (Unl)",
+          "hash": "35f68210639e72be9407fc21ca6f1d90",
+          "serial": "MK-0000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

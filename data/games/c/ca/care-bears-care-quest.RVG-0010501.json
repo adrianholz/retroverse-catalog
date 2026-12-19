@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010501",
+  "title": "Care Bears - The Care Quest",
+  "year": 2005,
+  "developer": "SG Diffusion",
+  "releases": [
+    {
+      "id": "RVR-0010729",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Care Bears - The Care Quest (Europe) (En,Fr,De,Es,It,Nl,Pt,Da)",
+          "hash": "ed307f6ea37b57eae6e7d32b76fddf7d",
+          "serial": "BEAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Care Bears - The Care Quest (USA) (En,Fr,Es)",
+          "hash": "10d14cbd9d43d2c4d59da9a7ee64ba95",
+          "serial": "BEAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

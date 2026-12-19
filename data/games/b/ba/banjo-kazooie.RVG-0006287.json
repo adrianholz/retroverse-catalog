@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006287",
+  "title": "Banjo-Kazooie",
+  "year": 1998,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0006333",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Banjo-Kazooie (Europe) (En,Fr,De)",
+          "hash": "06a43bacf5c0687f596df9b018ca6d7f",
+          "serial": "NBKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Banjo-Kazooie (USA)",
+          "hash": "b29599651a13f681c9923d69354bf4a3",
+          "serial": "NBKE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Banjo-Kazooie (USA) (Rev 1)",
+          "hash": "b11f476d4bc8e039355241e871dc08cf",
+          "serial": "NBKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

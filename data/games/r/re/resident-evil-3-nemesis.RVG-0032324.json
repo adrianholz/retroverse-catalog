@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0032324",
+  "title": "Resident Evil 3 - Nemesis",
+  "releases": [
+    {
+      "id": "RVR-0032988",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Resident Evil 3 - Nemesis (Europe)",
+          "serial": "SLES-02529",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 3 - Nemesis (France)",
+          "serial": "SLES-02530",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 3 - Nemesis (Germany)",
+          "serial": "SLES-02531",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 3 - Nemesis (Ireland)",
+          "serial": "SLES-02698",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 3 - Nemesis (Italy)",
+          "serial": "SLES-02533",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 3 - Nemesis (Spain)",
+          "serial": "SLES-02532",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 3 - Nemesis (USA, Canada)",
+          "serial": "SLUS-00923D, SLUS-00923GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

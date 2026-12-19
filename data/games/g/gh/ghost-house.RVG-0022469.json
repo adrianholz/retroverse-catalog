@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022469",
+  "title": "Ghost House",
+  "year": 1986,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022729",
+      "system": "mastersystem",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Ghost House (Japan) (En)",
+          "hash": "89028bfb152a553adf25668649d39ca6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghost House (USA, Europe, Brazil) (En)",
+          "hash": "580adb73aecd35348862fb6ed43ae956",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

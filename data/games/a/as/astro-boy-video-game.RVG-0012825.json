@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0012825",
+  "title": "Astro Boy - The Video Game",
+  "releases": [
+    {
+      "id": "RVR-0013075",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Astro Boy - The Video Game (Europe) (En,Fr,De,Es,It)",
+          "serial": "BTWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Astro Boy - The Video Game (USA) (En,Fr,De,Es,It)",
+          "serial": "BTWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

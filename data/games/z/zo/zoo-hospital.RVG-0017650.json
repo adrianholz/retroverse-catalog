@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017650",
+  "title": "Zoo Hospital",
+  "releases": [
+    {
+      "id": "RVR-0017901",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Zoo Hospital (Europe) (En,Fr,De,Es,It)",
+          "serial": "YZHX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zoo Hospital (USA)",
+          "serial": "YZHE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zoo Hospital (United Kingdom)",
+          "serial": "YZHP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

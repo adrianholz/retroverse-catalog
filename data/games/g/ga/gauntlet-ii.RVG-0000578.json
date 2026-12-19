@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000578",
+  "title": "Gauntlet II",
+  "year": 1990,
+  "developer": "Eastridge Technology",
+  "releases": [
+    {
+      "id": "RVR-0000578",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Gauntlet II (Europe)",
+          "hash": "625f467d58362080019fd5bd38253577",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gauntlet II (USA)",
+          "hash": "48790eae07087e165ca057a01705a205",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028678",
+  "title": "Circadia",
+  "releases": [
+    {
+      "id": "RVR-0029342",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Circadia (Japan) (Demo 1)",
+          "serial": "PCPX-96138, PCPX-96140",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Circadia (Japan) (Demo 2)",
+          "serial": "PAPX-90073",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Circadia (Japan) (Disc 1)",
+          "serial": "SCPS-10077",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Circadia (Japan) (Disc 2)",
+          "serial": "SCPS-10078",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

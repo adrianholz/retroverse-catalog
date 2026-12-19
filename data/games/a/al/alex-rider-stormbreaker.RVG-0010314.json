@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010314",
+  "title": "Alex Rider - Stormbreaker",
+  "year": 2006,
+  "developer": "Razorback Developments",
+  "releases": [
+    {
+      "id": "RVR-0010537",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Alex Rider - Stormbreaker (Europe) (En,Fr,De,Es)",
+          "hash": "864d9a4e885f1f32a9072a606c739006",
+          "serial": "BAWX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alex Rider - Stormbreaker (USA)",
+          "hash": "4b5aee04f0f61c5ef9343524bd2ac1d4",
+          "serial": "BAWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

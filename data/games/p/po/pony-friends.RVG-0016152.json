@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0016152",
+  "title": "Pony Friends",
+  "releases": [
+    {
+      "id": "RVR-0016402",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Pony Friends (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "AUFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pony Friends (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)",
+          "serial": "AUFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pony Friends (USA) (En,Fr,De,Es,It,Nl)",
+          "serial": "AUFE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pony Friends (USA) (En,Fr,De,Es,It,Nl) (Rev 1)",
+          "serial": "AUFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

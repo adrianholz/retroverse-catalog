@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001367",
+  "title": "Shatterhand",
+  "year": 1991,
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0001367",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Shatterhand (Europe)",
+          "hash": "d0bdc8e019093bed9c4b928abab07d06",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shatterhand (USA)",
+          "hash": "7cccc9ad7b1097143435fcc6afcdf157",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

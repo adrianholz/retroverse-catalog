@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0021217",
+  "title": "Mario & Sonic at the Olympic Games",
+  "releases": [
+    {
+      "id": "RVR-0021468",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Mario & Sonic at the Olympic Games (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RWSP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario & Sonic at the Olympic Games (USA) (En,Fr,Es)",
+          "serial": "RVL-RWSE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

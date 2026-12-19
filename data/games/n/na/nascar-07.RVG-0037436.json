@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037436",
+  "title": "NASCAR 07",
+  "releases": [
+    {
+      "id": "RVR-0038100",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "NASCAR 07 (Europe)",
+          "serial": "SLES-54223",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NASCAR 07 (USA)",
+          "serial": "SLUS-21461",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

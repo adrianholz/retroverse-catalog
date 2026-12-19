@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043027",
+  "title": "Dragon Ball Z - Shin Budokai",
+  "releases": [
+    {
+      "id": "RVR-0043691",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Dragon Ball Z - Shin Budokai (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00309",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Z - Shin Budokai (Japan)",
+          "serial": "ULJS-00049",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Z - Shin Budokai (USA)",
+          "serial": "ULUS-10081",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

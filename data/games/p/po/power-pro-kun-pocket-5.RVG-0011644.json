@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011644",
+  "title": "Power Pro Kun Pocket 5",
+  "year": 2003,
+  "developer": "Diamond Head",
+  "releases": [
+    {
+      "id": "RVR-0011886",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Power Pro Kun Pocket 5 (Japan)",
+          "hash": "7cc95cffcb5835b1cde52c805be8461a",
+          "serial": "A5PJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Pro Kun Pocket 5 (Japan) (Rev 1)",
+          "hash": "9a5d5ac7a142a38c31de819f8e059cca",
+          "serial": "A5PJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

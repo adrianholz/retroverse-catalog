@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0049074",
+  "title": "Atlantis",
+  "year": 1981,
+  "developer": "Imagic",
+  "releases": [
+    {
+      "id": "RVR-0049769",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Atlantis (Europe)",
+          "hash": "3d2367b2b09c28f1659c082bb46a7334",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Atlantis (USA)",
+          "hash": "9ad36e699ef6f45d9eb6c4cf90475c9f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053301",
+      "system": "intellivision",
+      "year": 1981,
+      "versions": [
+        {
+          "name": "Atlantis (USA, Europe)",
+          "hash": "317ef1ee4d12df7ce7dd57dbc273b4b1",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053566",
+      "system": "odyssey2",
+      "versions": [
+        {
+          "name": "Atlantis (USA, Europe)",
+          "hash": "7d23df55dfaca55bc4c87677855f4a45",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018175",
+  "title": "Girls' Fashion Shoot",
+  "releases": [
+    {
+      "id": "RVR-0018426",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Girls' Fashion Shoot (Europe) (En,Fr)",
+          "serial": "CTR-P-ANLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Girls' Fashion Shoot (Germany) (En,De)",
+          "serial": "CTR-P-ANLD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Girls' Fashion Shoot (USA)",
+          "serial": "CTR-P-ANLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

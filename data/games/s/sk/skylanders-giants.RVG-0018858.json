@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018858",
+  "title": "Skylanders Giants",
+  "releases": [
+    {
+      "id": "RVR-0019109",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Skylanders Giants (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CTR-P-AG6P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skylanders Giants (Europe) (Sv,No,Da,Fi)",
+          "serial": "CTR-P-AG6X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skylanders Giants (USA) (En,Fr,Es)",
+          "serial": "CTR-P-AG6E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0001647",
+  "title": "Ufouria - The Saga",
+  "releases": [
+    {
+      "id": "RVR-0001647",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Ufouria - The Saga (Europe)",
+          "hash": "db90dd8c79c6709dd29c9892ba3afc5e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ufouria - The Saga (USA) (Proto 2)",
+          "hash": "431b6b4c3f58acd5b7a3a898c6494abe",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ufouria - The Saga (USA, Europe) (Wii U Virtual Console)",
+          "hash": "7a19f9eed124e038637b448a014e4116",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ufouria - The Saga (USA, Europe) (Wii Virtual Console)",
+          "hash": "830ff7138db0a2cd8e25935452209c34",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ufouria - The Saga (World) (Evercade)",
+          "hash": "d0be401f877c56c02119253f2c20b884",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

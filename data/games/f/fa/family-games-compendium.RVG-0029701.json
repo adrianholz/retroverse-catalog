@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029701",
+  "title": "Family Games Compendium",
+  "releases": [
+    {
+      "id": "RVR-0030365",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Family Games Compendium (Europe) (Disc 1)",
+          "serial": "SLES-03485",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Family Games Compendium (Europe) (Disc 2)",
+          "serial": "SLES-13485",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Family Games Compendium (Europe) (En,Fr,De,It) (Disc 3)",
+          "serial": "SLES-23485",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

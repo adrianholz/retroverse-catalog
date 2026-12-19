@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023528",
+  "title": "Beyond Zero Tolerance",
+  "developer": "Technopop",
+  "releases": [
+    {
+      "id": "RVR-0023969",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Beyond Zero Tolerance (USA) (Proto 1)",
+          "hash": "6e89c8eb5aae7e1adee3d1e8c3e4b0e3",
+          "serial": "T-119146-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beyond Zero Tolerance (USA) (Proto 2)",
+          "hash": "da94fdbe200c58dfe1a69553e7175bc5",
+          "serial": "T-119146-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

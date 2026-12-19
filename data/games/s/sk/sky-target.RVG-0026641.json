@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026641",
+  "title": "Sky Target",
+  "releases": [
+    {
+      "id": "RVR-0027305",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Sky Target (Europe)",
+          "serial": "MK81051-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sky Target (Japan)",
+          "serial": "GS-9103",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sky Target (USA)",
+          "serial": "81051",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

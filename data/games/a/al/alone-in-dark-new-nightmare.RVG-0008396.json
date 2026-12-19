@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008396",
+  "title": "Alone in the Dark - The New Nightmare",
+  "year": 2001,
+  "developer": "Pocket Studios",
+  "releases": [
+    {
+      "id": "RVR-0008588",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Alone in the Dark - The New Nightmare (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "30ec849758f703d7071e2ac28e048101",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alone in the Dark - The New Nightmare (USA) (En,Fr,Es)",
+          "hash": "d97055e4a2fd4624fc924c4834ace35e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

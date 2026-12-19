@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036316",
+  "title": "Hummer Badlands",
+  "releases": [
+    {
+      "id": "RVR-0036980",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Hummer Badlands (Europe, Australia)",
+          "serial": "SLES-54158",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hummer Badlands (USA)",
+          "serial": "SLUS-21357",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

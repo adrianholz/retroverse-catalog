@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0022286",
+  "title": "Pitfall II - The Lost Caverns",
+  "developer": "Activision",
+  "releases": [
+    {
+      "id": "RVR-0022539",
+      "system": "sg1000",
+      "versions": [
+        {
+          "name": "Pitfall II - The Lost Caverns (Japan)",
+          "hash": "c34260b61c6a45bbdd074df3f3e72c46",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pitfall II - The Lost Caverns (Japan) (Rev 1)",
+          "hash": "38ae610eb6266d4db8bc6d3dcb8fcd4a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053229",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Pitfall II - Lost Caverns (USA)",
+          "hash": "9dc247f82da83e03c8d0592825f03d52",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

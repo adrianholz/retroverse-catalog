@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023768",
+  "title": "Gargoyles",
+  "year": 1995,
+  "developer": "Buena Vista Interactive",
+  "releases": [
+    {
+      "id": "RVR-0024254",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Gargoyles (USA)",
+          "hash": "182b253e376b3ed4c51be1f87a95aa29",
+          "serial": "T-239056-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gargoyles (USA) (Gargoyles Remastered)",
+          "hash": "5eaf7d831a192d01580024b8a9d14e9f",
+          "serial": "T-239056-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

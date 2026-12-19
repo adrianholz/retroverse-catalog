@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0006975",
+  "title": "Bubsy II",
+  "year": 1994,
+  "developer": "Images Software",
+  "releases": [
+    {
+      "id": "RVR-0007043",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Bubsy II (Europe)",
+          "hash": "cd1fa506eea7590b0b24b6bdd153ffa9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubsy II (USA)",
+          "hash": "c80413993cb4a5b79c9cdd04235010dd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubsy II (World) (The Purrfect Collection)",
+          "hash": "3a26bd9e9e3bf4f52b4803934071f71d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

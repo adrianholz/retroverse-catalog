@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020644",
+  "title": "DreamWorks Kung Fu Panda 2",
+  "releases": [
+    {
+      "id": "RVR-0020895",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "DreamWorks Kung Fu Panda 2 (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-SKUP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Kung Fu Panda 2 (USA) (En,Fr) (SKUE)",
+          "serial": "RVL-SKUE-USA-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Kung Fu Panda 2 (USA) (En,Fr) (SKUZ)",
+          "serial": "RVL-SKUZ-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

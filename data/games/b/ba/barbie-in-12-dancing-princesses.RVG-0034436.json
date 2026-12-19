@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034436",
+  "title": "Barbie in The 12 Dancing Princesses",
+  "releases": [
+    {
+      "id": "RVR-0035100",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Barbie in The 12 Dancing Princesses (Europe)",
+          "serial": "SLES-54566",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie in The 12 Dancing Princesses (Europe) (Fr,De,Es,It)",
+          "serial": "SLES-54608",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie in The 12 Dancing Princesses (USA)",
+          "serial": "SLUS-21579",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

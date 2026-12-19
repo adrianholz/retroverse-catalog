@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016547",
+  "title": "Scribblenauts",
+  "releases": [
+    {
+      "id": "RVR-0016797",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Scribblenauts (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BSLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scribblenauts (Europe) (En,Sv,No,Da,Fi)",
+          "serial": "BSLX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scribblenauts (USA) (En,Fr,Es,Pt)",
+          "serial": "BSLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

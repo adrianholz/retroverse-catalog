@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032549",
+  "title": "Sentinel Returns",
+  "releases": [
+    {
+      "id": "RVR-0033213",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Sentinel Returns (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-01051",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sentinel Returns (USA)",
+          "serial": "SLUS-00604",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

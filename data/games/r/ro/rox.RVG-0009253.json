@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009253",
+  "title": "Rox",
+  "year": 2001,
+  "developer": "Altron",
+  "releases": [
+    {
+      "id": "RVR-0009471",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Rox (Japan) (En) (GB Compatible)",
+          "hash": "d5cde4a6f4877a71b06278a4802c7cce",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rox (USA, Europe) (GB Compatible)",
+          "hash": "c4cd1e337bb76ad0f7307f5cfa1ef6bc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

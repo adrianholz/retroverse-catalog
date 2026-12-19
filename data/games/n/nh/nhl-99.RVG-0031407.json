@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031407",
+  "title": "NHL 99",
+  "releases": [
+    {
+      "id": "RVR-0032071",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NHL 99 (Europe) (En,Fr,Sv,Fi)",
+          "serial": "SLES-01445",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 99 (Germany)",
+          "serial": "SLES-01458",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 99 (USA)",
+          "serial": "SLUS-00735",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

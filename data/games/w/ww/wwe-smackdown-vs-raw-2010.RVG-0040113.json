@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040113",
+  "title": "WWE SmackDown vs. Raw 2010",
+  "releases": [
+    {
+      "id": "RVR-0040777",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "WWE SmackDown vs. Raw 2010 (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-55545",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown vs. Raw 2010 (Korea)",
+          "serial": "SLKA-25463",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown vs. Raw 2010 (USA) (En,Fr,Es)",
+          "serial": "SLUS-21901",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

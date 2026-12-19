@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0033739",
+  "title": "Vagrant Story",
+  "releases": [
+    {
+      "id": "RVR-0034403",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Vagrant Story (Europe)",
+          "serial": "SLES-02754",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vagrant Story (France)",
+          "serial": "SLES-02755",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vagrant Story (Germany)",
+          "serial": "SLES-02756",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vagrant Story (Japan, Asia)",
+          "serial": "SCPS-45486, SLPM-87393, SLPS-02377, SLPS-91457",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vagrant Story (USA, Canada)",
+          "serial": "SLUS-01040, SLUS-01040GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

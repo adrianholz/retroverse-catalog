@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0004789",
+  "title": "Newman Haas IndyCar featuring Nigel Mansell",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0004819",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Newman Haas IndyCar featuring Nigel Mansell (Europe)",
+          "hash": "98fc1a327942f8d7203bc7fe6f29afac",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Newman Haas IndyCar featuring Nigel Mansell (USA)",
+          "hash": "4306e1dfa9d4ca381775b10322b6dc5f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

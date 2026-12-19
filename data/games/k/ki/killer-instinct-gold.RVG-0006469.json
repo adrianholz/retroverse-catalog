@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0006469",
+  "title": "Killer Instinct Gold",
+  "year": 1996,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0006515",
+      "system": "n64",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Killer Instinct Gold (Europe)",
+          "hash": "c93d92f10a1a97d2ba87386be7d178fd",
+          "serial": "NKIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killer Instinct Gold (USA)",
+          "hash": "8e33ad20c31feb61d7230fad28846c5c",
+          "serial": "NKIE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killer Instinct Gold (USA) (Rev 1)",
+          "hash": "4c9b419dc583c0df4ab908adf83bfc65",
+          "serial": "NKIE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killer Instinct Gold (USA) (Rev 2)",
+          "hash": "dd0a82fcc10397afb37f12bb7f94e67a",
+          "serial": "NKIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

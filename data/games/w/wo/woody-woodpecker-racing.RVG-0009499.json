@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009499",
+  "title": "Woody Woodpecker Racing",
+  "year": 2000,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0009721",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Woody Woodpecker Racing (Europe)",
+          "hash": "890cc599a9ec49d5adf1cd225ebd233c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Woody Woodpecker Racing (USA)",
+          "hash": "21d38c37d8e01a27f8635bb9f5f315cd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

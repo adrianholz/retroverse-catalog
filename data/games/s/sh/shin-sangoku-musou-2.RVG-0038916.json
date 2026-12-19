@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038916",
+  "title": "Shin Sangoku Musou 2",
+  "releases": [
+    {
+      "id": "RVR-0039580",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Shin Sangoku Musou 2 (Japan)",
+          "serial": "SLPM-65053, SLPM-65146, SLPM-66094, SLPM-66505",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shin Sangoku Musou 2 (Japan) (Series Collection Joukan)",
+          "serial": "SLPM-65171, SLPM-65263, SLPM-66303",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

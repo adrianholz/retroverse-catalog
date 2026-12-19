@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018911",
+  "title": "Super Monkey Ball 3D",
+  "releases": [
+    {
+      "id": "RVR-0019162",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Super Monkey Ball 3D (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-ASMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Monkey Ball 3D (Japan)",
+          "serial": "CTR-P-ASMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Monkey Ball 3D (USA) (En,Fr,Es)",
+          "serial": "CTR-P-ASME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

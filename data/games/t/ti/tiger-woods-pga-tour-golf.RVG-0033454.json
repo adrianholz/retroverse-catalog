@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033454",
+  "title": "Tiger Woods PGA Tour Golf",
+  "releases": [
+    {
+      "id": "RVR-0034118",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour Golf (Europe)",
+          "serial": "SLES-03148",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour Golf (USA)",
+          "serial": "SLUS-01273",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

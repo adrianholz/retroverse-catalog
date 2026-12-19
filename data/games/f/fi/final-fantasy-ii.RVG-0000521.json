@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0000521",
+  "title": "Final Fantasy II",
+  "year": 1988,
+  "developer": "Squaresoft",
+  "releases": [
+    {
+      "id": "RVR-0000521",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Final Fantasy II (Japan)",
+          "hash": "374ed97be8bfd628f6b359a720549ecd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy II (Japan) (3DS Virtual Console)",
+          "hash": "b65ddf898009b7517a74f6e91bb1bfca",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy II (Japan) (Wii and Wii U Virtual Console)",
+          "hash": "19d5061d17a62b81bd28000db977e12e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy II (USA) (Proto)",
+          "hash": "4d259632662a581f8f80ff3dc1c3498e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

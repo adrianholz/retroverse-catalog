@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0007042",
+  "title": "David Crane's The Rescue of Princess Blobette",
+  "year": 1989,
+  "developer": "Absolute Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0007125",
+      "system": "gb",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "David Crane's The Rescue of Princess Blobette (Europe)",
+          "hash": "76be24b2a33617dad679f40a29b0b0ff",
+          "source": "libretro-database"
+        },
+        {
+          "name": "David Crane's The Rescue of Princess Blobette (USA)",
+          "hash": "81f7dee7546e630de075a3397349efb8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "David Crane's The Rescue of Princess Blobette (World) (Limited Run Games)",
+          "hash": "2f77e4293fd0a2197aca5d62751c3e33",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

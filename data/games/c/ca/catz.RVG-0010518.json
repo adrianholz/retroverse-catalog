@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0010518",
+  "title": "Catz",
+  "developer": "MTO",
+  "releases": [
+    {
+      "id": "RVR-0010747",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Catz (Europe) (En,Fr,De,It)",
+          "hash": "bd3938f9273373f99967ff831f9c86d6",
+          "serial": "AN3X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Catz (USA, Europe)",
+          "hash": "1851c34d41025d541b6ad76b9146cc6b",
+          "serial": "AN3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

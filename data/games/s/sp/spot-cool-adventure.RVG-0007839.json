@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007839",
+  "title": "Spot - Cool Adventure",
+  "year": 1993,
+  "developer": "Virgin",
+  "releases": [
+    {
+      "id": "RVR-0008009",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Spot - Cool Adventure (Japan) (En)",
+          "hash": "5d1d8fef74ca8a35e1b09705ab3df3d8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spot - The Cool Adventure (USA)",
+          "hash": "58e1cd396548b0e57b0514d8bec066d9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

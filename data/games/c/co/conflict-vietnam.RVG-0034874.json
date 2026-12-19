@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034874",
+  "title": "Conflict - Vietnam",
+  "releases": [
+    {
+      "id": "RVR-0035538",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Conflict - Vietnam (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52630",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Conflict - Vietnam (USA)",
+          "serial": "SLUS-21045",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000975",
+  "title": "Mega Man 6",
+  "year": 1994,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0000975",
+      "system": "nes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Mega Man 6 (USA)",
+          "hash": "00f8cbeba7db567d1083053b30a93ada",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man 6 (World) (Mega Man Legacy Collection)",
+          "hash": "21d921aabd021a689a75bc446676a9a9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0008606",
+  "title": "Doug's Big Game",
+  "year": 2000,
+  "developer": "NewKidCo",
+  "releases": [
+    {
+      "id": "RVR-0008805",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Doug's Big Game (Europe)",
+          "hash": "8d4b4907e207a824a065b0012b22c62c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doug's Big Game (Germany)",
+          "hash": "535ac79c69b22ed21cc9af0d4c10bea8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doug's Big Game (USA)",
+          "hash": "19e0d71a2a6090e0f59607ca4da9b156",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

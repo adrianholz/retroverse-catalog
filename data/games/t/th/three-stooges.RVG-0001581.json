@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0001581",
+  "title": "The Three Stooges",
+  "year": 1989,
+  "developer": "Cinemaware",
+  "releases": [
+    {
+      "id": "RVR-0001581",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Three Stooges, The (USA)",
+          "hash": "c88a679db40a606f93edb697c9422cc2",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0012275",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Three Stooges, The (USA)",
+          "hash": "c0c2fec6b1ca631c49896290c7410d49",
+          "serial": "A3TE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0031284",
+  "title": "Motor Toon Grand Prix 2",
+  "releases": [
+    {
+      "id": "RVR-0031948",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Motor Toon Grand Prix 2 (Europe)",
+          "serial": "SCES-00245",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Motor Toon Grand Prix 2 (Europe) (EDC)",
+          "serial": "SCES-00245-T",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Motor Toon Grand Prix 2 (Japan) (Disc 1)",
+          "serial": "SCPS-10018",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Motor Toon Grand Prix 2 (Japan) (Disc 2) (Taisen Sen'you Disc)",
+          "serial": "SCPS-10019",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

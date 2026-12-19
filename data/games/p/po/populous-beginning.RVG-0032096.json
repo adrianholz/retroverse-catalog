@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032096",
+  "title": "Populous - The Beginning",
+  "releases": [
+    {
+      "id": "RVR-0032760",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Populous - The Beginning (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "serial": "SLES-01760",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Populous - The Beginning (Japan)",
+          "serial": "SLPS-02085",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Populous - The Beginning (USA)",
+          "serial": "SLUS-00277",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

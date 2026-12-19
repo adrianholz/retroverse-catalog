@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003219",
+  "title": "Ultimate League Soccer",
+  "releases": [
+    {
+      "id": "RVR-0003219",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Ultimate League Soccer (Europe) (Unl)",
+          "hash": "95965d7f74ff3b95baa5609446522b94",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate League Soccer (USA) (Unl)",
+          "hash": "9472983959633c0b2a0837f83bfd35f4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

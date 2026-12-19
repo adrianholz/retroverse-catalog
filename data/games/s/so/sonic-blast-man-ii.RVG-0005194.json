@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005194",
+  "title": "Sonic Blast Man II",
+  "year": 1994,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0005232",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Sonic Blast Man II (Japan)",
+          "hash": "93b751f61b53a645eda3fe44a4074486",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Blast Man II (USA)",
+          "hash": "c955c2388aff8d1b888aaff9567b8d04",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

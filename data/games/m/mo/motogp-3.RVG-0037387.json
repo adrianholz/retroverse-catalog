@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0037387",
+  "title": "MotoGP 3",
+  "releases": [
+    {
+      "id": "RVR-0038051",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "MotoGP 3 (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SCES-50982",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotoGP 3 (Japan)",
+          "serial": "SLPS-25204",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotoGP 3 (Japan) (Taikenban)",
+          "serial": "SLPM-60198",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotoGP 3 (USA)",
+          "serial": "SLUS-20625",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

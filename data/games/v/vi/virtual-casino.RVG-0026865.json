@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0026865",
+  "title": "Virtual Casino",
+  "releases": [
+    {
+      "id": "RVR-0027529",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Virtual Casino (Japan)",
+          "serial": "T-27301G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtual Casino (USA)",
+          "serial": "T-31102H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

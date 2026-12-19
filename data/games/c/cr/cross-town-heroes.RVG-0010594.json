@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010594",
+  "title": "Cross Town Heroes",
+  "year": 2002,
+  "developer": "ImaginEngine",
+  "releases": [
+    {
+      "id": "RVR-0010823",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Cross Town Heroes (Europe)",
+          "hash": "753971af89a797d2c0bad3198d56963c",
+          "serial": "ARQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cross Town Heroes (USA)",
+          "hash": "5d8477952ac38e7dfea3a56f7544809b",
+          "serial": "ARQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

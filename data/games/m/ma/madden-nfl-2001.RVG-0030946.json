@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0030946",
+  "title": "Madden NFL 2001",
+  "releases": [
+    {
+      "id": "RVR-0031610",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Madden NFL 2001 (Europe)",
+          "serial": "SLES-03067",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 2001 (USA)",
+          "serial": "SLUS-01241",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

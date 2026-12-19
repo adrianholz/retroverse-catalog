@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0010671",
+  "title": "Donald Duck Advance",
+  "year": 2001,
+  "releases": [
+    {
+      "id": "RVR-0010900",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Donald Duck Advance (Europe) (En,Fr,De,Es,It)",
+          "hash": "028807ea1e01c6645d38e228f6915a31",
+          "serial": "ADKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donald Duck Advance (Japan)",
+          "hash": "6300ac165dca85a863c5346b8a23ede1",
+          "serial": "AADJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donald Duck Advance (USA)",
+          "hash": "8384aa8735b5a036fdddb5da430cb25b",
+          "serial": "ADKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

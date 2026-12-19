@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024726",
+  "title": "Mega R-Type",
+  "releases": [
+    {
+      "id": "RVR-0025376",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Mega R-Type (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "1f59d00769a8d9d5f4ccf7f24b6b16de",
+          "serial": "19760107-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega R-Type (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "71d8288744431c22d2b86bef34848f9e",
+          "serial": "19760107-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

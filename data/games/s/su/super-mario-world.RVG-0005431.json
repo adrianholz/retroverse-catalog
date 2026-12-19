@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0005431",
+  "title": "Super Mario World",
+  "year": 1990,
+  "developer": "Nintendo EAD",
+  "releases": [
+    {
+      "id": "RVR-0005470",
+      "system": "snes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Super Mario World (Europe)",
+          "hash": "4f17a1a17a098d0a5312703b55ad134b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario World (Europe) (Rev 1)",
+          "hash": "7bb0487eacdb78d6635e89d797e5ab74",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario World (Japan) (En) (Arcade)",
+          "hash": "a5c6e868467ac0d5192373ff0372ee44",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario World (USA)",
+          "hash": "cdd3c8c37322978ca8669b34bc89c804",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario World (USA, Europe) (Virtual Console, Classic Mini, Switch Online)",
+          "hash": "c4d3cc5200f9b59dcc9444b69ff7d0ff",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

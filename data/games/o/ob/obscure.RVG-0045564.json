@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0045564",
+  "title": "Obscure",
+  "releases": [
+    {
+      "id": "RVR-0046228",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Obscure (Europe)",
+          "serial": "MI-009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Obscure (Europe) (De,Es)",
+          "serial": "MI-009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Obscure (Europe) (Fr,It)",
+          "serial": "MI-009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Obscure (USA)",
+          "serial": "MI-009",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

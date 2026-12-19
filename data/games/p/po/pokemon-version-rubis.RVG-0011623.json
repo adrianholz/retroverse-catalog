@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011623",
+  "title": "Pokemon - Version Rubis",
+  "year": 2003,
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0011865",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Pokemon - Version Rubis (France)",
+          "hash": "3c971ea747a4bbdbd305c6f85c1c99ff",
+          "serial": "AXVF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - Version Rubis (France) (Rev 1)",
+          "hash": "c014449536d7d32e5b6a3b91d10c0fe9",
+          "serial": "AXVF",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

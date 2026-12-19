@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021838",
+  "title": "Skate It",
+  "releases": [
+    {
+      "id": "RVR-0022089",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Skate It (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RVSP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skate It (Japan)",
+          "serial": "RVL-RVSJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skate It (USA) (En,Fr,Es)",
+          "serial": "RVL-RVSE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

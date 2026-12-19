@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041016",
+  "title": "F1 Race Stars",
+  "releases": [
+    {
+      "id": "RVR-0041680",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "F1 Race Stars (Europe) (En,Fr,De,Es,It,Pl)",
+          "serial": "BLES-01715",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 Race Stars (Japan)",
+          "serial": "BLJM-60505",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 Race Stars (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31027",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

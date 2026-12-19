@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049249",
+  "title": "Galaxian",
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0049950",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Galaxian (Europe)",
+          "hash": "18dc28bc22402f21e1c9b81344b3b8c5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Galaxian (USA)",
+          "hash": "211774f4c5739042618be8ff67351177",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

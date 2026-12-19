@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041685",
+  "title": "Naughty Bear",
+  "releases": [
+    {
+      "id": "RVR-0042349",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Naughty Bear (Europe) (En,Fr,De,Es,It) (v01.02)",
+          "serial": "BLES-00945",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Naughty Bear (Europe) (En,Fr,De,Es,It) (v01.03)",
+          "serial": "BLES-00945",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Naughty Bear (USA) (En,Fr,Es) (v01.01)",
+          "serial": "BLUS-30507",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Naughty Bear (USA) (En,Fr,Es) (v02.01)",
+          "serial": "BLUS-30507",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

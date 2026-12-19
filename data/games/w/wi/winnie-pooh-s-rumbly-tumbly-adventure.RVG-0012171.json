@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012171",
+  "title": "Winnie the Pooh's Rumbly Tumbly Adventure",
+  "year": 2005,
+  "developer": "Phoenix Studio",
+  "releases": [
+    {
+      "id": "RVR-0012421",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Winnie the Pooh's Rumbly Tumbly Adventure (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "ee9880f52c3626749b943c91921f12ab",
+          "serial": "BWHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Winnie the Pooh's Rumbly Tumbly Adventure (USA) (En,Fr,Es)",
+          "hash": "5747df74932735205d090aa2ad1cfece",
+          "serial": "BWHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

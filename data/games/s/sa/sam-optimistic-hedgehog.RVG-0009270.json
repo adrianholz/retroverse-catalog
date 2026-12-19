@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0009270",
+  "title": "Sam the Optimistic Hedgehog",
+  "year": 2023,
+  "releases": [
+    {
+      "id": "RVR-0009488",
+      "system": "gbc",
+      "year": 2023,
+      "versions": [
+        {
+          "name": "Sam the Optimistic Hedgehog (World) (GB Compatible)",
+          "hash": "9f7fbde333caa987d9069e6d993c4993",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sam the Optimistic Hedgehog (World) (GB Compatible)",
+          "hash": "b06e4ef225fbf01771dea02679f3775e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046052",
+  "title": "WWE WrestleMania 21",
+  "releases": [
+    {
+      "id": "RVR-0046716",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "WWE WrestleMania 21 (Europe)",
+          "serial": "TQ-249",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE WrestleMania 21 (USA)",
+          "serial": "TQ-036",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE WrestleMania 21 (USA) (Rev 1)",
+          "serial": "TQ-036",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

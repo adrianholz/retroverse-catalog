@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0043133",
+  "title": "FIFA World Cup Germany 2006",
+  "releases": [
+    {
+      "id": "RVR-0043797",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "FIFA World Cup Germany 2006 (Europe)",
+          "serial": "ULES-00340",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA World Cup Germany 2006 (France)",
+          "serial": "ULES-00341",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA World Cup Germany 2006 (Spain)",
+          "serial": "ULES-00344",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA World Cup Germany 2006 (USA)",
+          "serial": "ULUS-10082",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

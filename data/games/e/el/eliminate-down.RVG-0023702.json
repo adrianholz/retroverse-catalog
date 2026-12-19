@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023702",
+  "title": "Eliminate Down",
+  "year": 1993,
+  "developer": "Aprinet",
+  "releases": [
+    {
+      "id": "RVR-0024179",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Eliminate Down (Japan) (En)",
+          "hash": "06aa841b8773de52cd7ccc9d4f907468",
+          "serial": "T-73033-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eliminate Down (World) (Retro-Bit)",
+          "hash": "e43d1e7c15edc4513864521ef47a0fe0",
+          "serial": "T-73033",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

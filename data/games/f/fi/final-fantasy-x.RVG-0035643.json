@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0035643",
+  "title": "Final Fantasy X",
+  "releases": [
+    {
+      "id": "RVR-0036307",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Final Fantasy X (Europe, Australia)",
+          "serial": "SCES-50490",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy X (France)",
+          "serial": "SCES-50491",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy X (Germany)",
+          "serial": "SCES-50492",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy X (Italy)",
+          "serial": "SCES-50493",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy X (Japan)",
+          "serial": "SLPM-66124, SLPS-25050, SLPS-72501",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy X (Spain)",
+          "serial": "SCES-50494",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy X (USA, Canada)",
+          "serial": "SLUS-20312, SLUS-20312GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0032285",
+  "title": "ReBoot",
+  "releases": [
+    {
+      "id": "RVR-0032949",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "ReBoot (Europe)",
+          "serial": "SLES-00922",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ReBoot (France)",
+          "serial": "SLES-00923",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ReBoot (Germany)",
+          "serial": "SLES-00924",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ReBoot (Spain)",
+          "serial": "SLES-00925",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ReBoot (USA)",
+          "serial": "SLUS-00274",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0015676",
+  "title": "Need for Speed - Underground 2",
+  "year": 2005,
+  "developer": "Pocketeers",
+  "releases": [
+    {
+      "id": "RVR-0015926",
+      "system": "nds",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Need for Speed - Underground 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "AUGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Underground 2 (USA) (En,Fr,De,Es,It)",
+          "serial": "AUGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

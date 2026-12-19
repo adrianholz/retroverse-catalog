@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0026859",
+  "title": "Virtua Fighter Kids",
+  "releases": [
+    {
+      "id": "RVR-0027523",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Virtua Fighter Kids (Europe)",
+          "serial": "MK81049-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter Kids (Japan)",
+          "serial": "GS-9098",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter Kids (Japan) (Java Tea Original)",
+          "serial": "GS-9113",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter Kids (Korea)",
+          "serial": "GS-9609J, MK-81049-08",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter Kids (USA)",
+          "serial": "81049",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

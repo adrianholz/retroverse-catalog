@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000420",
+  "title": "Dragon Wars",
+  "year": 1991,
+  "developer": "Kemco",
+  "releases": [
+    {
+      "id": "RVR-0000420",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Dragon Wars (Japan)",
+          "hash": "8afb897a6115ff046dcf0204e6f717d5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Wars (USA) (Proto)",
+          "hash": "ef8e662f52f2ace6a79e29a2f2234734",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

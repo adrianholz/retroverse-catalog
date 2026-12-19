@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014613",
+  "title": "Junior Classic Games",
+  "releases": [
+    {
+      "id": "RVR-0014863",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Junior Classic Games (Europe) (En,Fr,De,Es,It)",
+          "serial": "CIJP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Junior Classic Games (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "CIJP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Junior Classic Games (USA) (En,Fr,De,Es,It)",
+          "serial": "CIJE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

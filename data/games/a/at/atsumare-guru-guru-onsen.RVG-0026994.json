@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026994",
+  "title": "Atsumare! Guru Guru Onsen",
+  "releases": [
+    {
+      "id": "RVR-0027658",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Atsumare! Guru Guru Onsen (Japan)",
+          "serial": "HDR-0015",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Atsumare! Guru Guru Onsen (Japan) (Taikenban 1)",
+          "serial": "610-7187",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Atsumare! Guru Guru Onsen (Japan) (Taikenban 2)",
+          "serial": "610-7351",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "RVG-0017425",
+  "title": "WALL-E",
+  "releases": [
+    {
+      "id": "RVR-0017676",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "WALL-E (Europe) (En,Sv,No,Da)",
+          "serial": "YWLX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WALL-E (Europe) (Es,Pt)",
+          "serial": "YWLZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WALL-E (Europe) (Fr,De,Nl)",
+          "serial": "YWLY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WALL-E (Europe) (It,El)",
+          "serial": "YWLW",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WALL-E (Japan)",
+          "serial": "YWLJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WALL-E (Korea)",
+          "serial": "YWLK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WALL-E (USA) (En,Fr)",
+          "serial": "YWLE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WALL-E (USA) (En,Fr,Es) (Rev 1)",
+          "serial": "YWLE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WALL-E (United Kingdom)",
+          "serial": "YWLP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

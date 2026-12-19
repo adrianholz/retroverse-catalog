@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017440",
+  "title": "Wappy Dog",
+  "releases": [
+    {
+      "id": "RVR-0017691",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Wappy Dog (Europe) (En,Fr,De,Es,It)",
+          "serial": "B47P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wappy Dog (USA) (En,Fr)",
+          "serial": "B47E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

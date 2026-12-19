@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038419",
+  "title": "Raiden III",
+  "releases": [
+    {
+      "id": "RVR-0039083",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Raiden III (Europe)",
+          "serial": "SLES-53829",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Raiden III (Japan)",
+          "serial": "SLPM-62690",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Raiden III (USA)",
+          "serial": "SLUS-21465",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032228",
+  "title": "RC de Go!",
+  "releases": [
+    {
+      "id": "RVR-0032892",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "RC de Go! (Europe)",
+          "serial": "SLES-03068",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RC de Go! (Japan)",
+          "serial": "SLPM-86546",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RC de Go! (USA)",
+          "serial": "SLUS-01285",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004135",
+  "title": "Final Fight 3",
+  "year": 1995,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0004159",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Final Fight 3 (Europe)",
+          "hash": "d3345c674dee52c654f6859acde2ed1f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight 3 (USA)",
+          "hash": "1288de058352d6f9c3ba146a61581555",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight 3 (USA) (Virtual Console)",
+          "hash": "263e6eba3f1f18b434a65e7282e58c9a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

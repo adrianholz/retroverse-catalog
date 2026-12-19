@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003413",
+  "title": "Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo - Kouhen",
+  "year": 1989,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0003417",
+      "system": "fds",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo - Kouhen (Japan) (DV 3, 4)",
+          "hash": "c7b229806ffe03aff5be49c7cd64d32b",
+          "serial": "TC4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo - Kouhen (Japan) (DV 4) (3DS Virtual Console)",
+          "hash": "3c9d7028e353d6275482e0b5ba821773",
+          "serial": "TC4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

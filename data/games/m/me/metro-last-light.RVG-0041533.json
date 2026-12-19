@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041533",
+  "title": "Metro - Last Light",
+  "releases": [
+    {
+      "id": "RVR-0042197",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Metro - Last Light (Europe) (En,Fr,De,Es,It,Nl,Pl,Ru,Cs)",
+          "serial": "BLES-01867",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metro - Last Light (Japan)",
+          "serial": "BLJS-10218",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metro - Last Light (USA) (En,Fr,De,Es,It,Nl,Pl,Ru,Cs)",
+          "serial": "BLUS-31184",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

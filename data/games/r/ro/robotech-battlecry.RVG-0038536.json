@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038536",
+  "title": "Robotech - Battlecry",
+  "releases": [
+    {
+      "id": "RVR-0039200",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Robotech - Battlecry (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51322",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robotech - Battlecry (Korea) (En,Ko)",
+          "serial": "SLKA-25044",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robotech - Battlecry (USA)",
+          "serial": "SLUS-20244",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

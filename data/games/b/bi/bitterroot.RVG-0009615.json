@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0009615",
+  "title": "Bitterroot",
+  "releases": [
+    {
+      "id": "RVR-0009837",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Bitterroot (World) (En) (GB Compatible) (Aftermarket) (Unl)",
+          "hash": "bd81ecd1dfbc99ff8592a0169fe5e7c3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bitterroot (World) (Es) (GB Compatible) (Aftermarket) (Unl)",
+          "hash": "d6f78d93f6c784ed58e43c1c6779f2e4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

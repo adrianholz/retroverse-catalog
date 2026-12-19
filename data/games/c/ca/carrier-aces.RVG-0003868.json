@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0003868",
+  "title": "Carrier Aces",
+  "year": 1995,
+  "developer": "GameTek",
+  "releases": [
+    {
+      "id": "RVR-0003887",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Carrier Aces (Europe)",
+          "hash": "b19a8f57162e59ff453c02551824f333",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Carrier Aces (Japan) (En)",
+          "hash": "c1e02b9006490b381739fcb97070b10a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Carrier Aces (USA)",
+          "hash": "98ea675ec5fa346b6d1b2d80f7edd429",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

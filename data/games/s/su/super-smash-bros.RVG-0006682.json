@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0006682",
+  "title": "Super Smash Bros.",
+  "year": 1999,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0006729",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Super Smash Bros. (Australia)",
+          "hash": "694dea68dbf1c3f06ff0476acf2169e6",
+          "serial": "NALU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Smash Bros. (Europe) (En,Fr,De)",
+          "hash": "5e54c6c563b09c107f86fb33e914ef81",
+          "serial": "NALP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Smash Bros. (USA)",
+          "hash": "f7c52568a31aadf26e14dc2b6416b2ed",
+          "serial": "NALE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Smash Bros. (USA) (LodgeNet)",
+          "hash": "bf751a6c92d113e3ebdcb2bea6a814d0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

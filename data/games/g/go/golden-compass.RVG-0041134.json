@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041134",
+  "title": "The Golden Compass",
+  "releases": [
+    {
+      "id": "RVR-0041798",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Golden Compass, The (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)",
+          "serial": "BLES-00180",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golden Compass, The (Korea)",
+          "serial": "BCKS-10028",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golden Compass, The (USA)",
+          "serial": "BLUS-30083",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

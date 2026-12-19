@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0049477",
+  "title": "Robin Hood",
+  "developer": "Xonox",
+  "releases": [
+    {
+      "id": "RVR-0050183",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Robin Hood (Europe)",
+          "hash": "db76f7a0819659d9e585f2cdde9175c7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robin Hood (USA)",
+          "hash": "72a46e0c21f825518b7261c267ab886e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053239",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Robin Hood (USA)",
+          "hash": "a3bb14317c4a3f1788d550859d4bbe9d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

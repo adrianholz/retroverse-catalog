@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021826",
+  "title": "The Simpsons Game",
+  "releases": [
+    {
+      "id": "RVR-0022077",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Simpsons Game, The (Europe) (Es,It)",
+          "serial": "RVL-RSNX-EUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons Game, The (UK)",
+          "serial": "RVL-RSNP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons Game, The (USA)",
+          "serial": "RVL-RSNE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0019959",
+  "title": "Super Mario Sunshine",
+  "releases": [
+    {
+      "id": "RVR-0020210",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Super Mario Sunshine (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GMSP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Sunshine (Japan)",
+          "serial": "DL-DOL-GMSJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Sunshine (Japan) (Rev 1)",
+          "serial": "DL-DOL-GMSJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Sunshine (Korea)",
+          "serial": "DL-DOL-GMSE-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Sunshine (USA, Canada)",
+          "serial": "DL-DOL-GMSE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

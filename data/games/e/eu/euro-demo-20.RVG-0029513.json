@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029513",
+  "title": "Euro Demo 20",
+  "releases": [
+    {
+      "id": "RVR-0030177",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Euro Demo 20 (Europe)",
+          "serial": "SCED-00372",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 20 (France)",
+          "serial": "SCED-00782",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004941",
+  "title": "Populous",
+  "year": 1990,
+  "developer": "Bullfrog Prodcutions",
+  "releases": [
+    {
+      "id": "RVR-0004974",
+      "system": "snes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Populous (Europe)",
+          "hash": "4c1f4e4775478cd53d34269e4f242855",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Populous (Japan)",
+          "hash": "63e862d28c24c6e4b261897172bd5e68",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Populous (USA)",
+          "hash": "6f9294b5f83d777def17a801bf02df01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

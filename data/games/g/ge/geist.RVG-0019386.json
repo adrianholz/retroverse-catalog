@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019386",
+  "title": "Geist",
+  "releases": [
+    {
+      "id": "RVR-0019637",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Geist (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GITP-EUR, DL-DOL-GITP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Geist (USA)",
+          "serial": "DL-DOL-GITE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

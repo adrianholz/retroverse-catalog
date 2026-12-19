@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017534",
+  "title": "World of Zoo",
+  "releases": [
+    {
+      "id": "RVR-0017785",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "World of Zoo (Europe) (En,Fr,De,Es,It,Nl,Sv,Da)",
+          "serial": "BZOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World of Zoo (USA) (En,Fr)",
+          "serial": "BZOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

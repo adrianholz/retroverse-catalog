@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034367",
+  "title": "Asterix & Obelix XXL 2",
+  "releases": [
+    {
+      "id": "RVR-0035031",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Asterix & Obelix XXL 2 (Europe) (En,Es,It,Nl)",
+          "serial": "SLES-53849",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asterix & Obelix XXL 2 (Europe) (En,Fr,De)",
+          "serial": "SLES-53060",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asterix & Obelix XXL 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53725",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019612",
+  "title": "Lemony Snicket's A Series of Unfortunate Events",
+  "releases": [
+    {
+      "id": "RVR-0019863",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Lemony Snicket's A Series of Unfortunate Events (Europe)",
+          "serial": "DL-DOL-GLCP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lemony Snicket's A Series of Unfortunate Events (USA)",
+          "serial": "DL-DOL-GLCE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

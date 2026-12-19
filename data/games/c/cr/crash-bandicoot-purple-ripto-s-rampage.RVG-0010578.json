@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010578",
+  "title": "Crash Bandicoot Purple - Ripto's Rampage",
+  "year": 2004,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0010807",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Crash Bandicoot Purple - Ripto's Rampage (USA)",
+          "hash": "a9c93a07964aa816a8e226ae0c735a41",
+          "serial": "BD4E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash Bandicoot Purple - Ripto's Rampage (USA) (Rev 1)",
+          "hash": "24ef180602e0658bbe38fabc5d09894c",
+          "serial": "BD4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

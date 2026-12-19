@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022250",
+  "title": "Champion Boxing",
+  "year": 1984,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022501",
+      "system": "sg1000",
+      "year": 1984,
+      "versions": [
+        {
+          "name": "Champion Boxing (Japan) (Rev 1)",
+          "hash": "7527098abb9df1db29ba9f495b06998a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Champion Boxing (Japan, New Zealand) (Ja)",
+          "hash": "3f54756fd73c3fbe33b56d7954d12f31",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

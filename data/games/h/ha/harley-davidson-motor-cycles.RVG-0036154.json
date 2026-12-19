@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036154",
+  "title": "Harley-Davidson Motor Cycles",
+  "releases": [
+    {
+      "id": "RVR-0036818",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Harley-Davidson Motor Cycles (Europe)",
+          "serial": "SLES-54606",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harley-Davidson Motor Cycles (Europe) (Fr,De,Es,It)",
+          "serial": "SLES-54631",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

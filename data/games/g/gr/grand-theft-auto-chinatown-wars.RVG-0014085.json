@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0014085",
+  "title": "Grand Theft Auto - Chinatown Wars",
+  "year": 2009,
+  "developer": "Rockstar Leeds",
+  "releases": [
+    {
+      "id": "RVR-0014335",
+      "system": "nds",
+      "year": 2009,
+      "versions": [
+        {
+          "name": "Grand Theft Auto - Chinatown Wars (Europe) (En,Fr,De,Es,It)",
+          "serial": "YGXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - Chinatown Wars (Japan)",
+          "serial": "YGXJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - Chinatown Wars (USA) (En,Fr,De,Es,It)",
+          "serial": "YGXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

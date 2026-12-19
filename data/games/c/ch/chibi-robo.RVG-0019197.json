@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019197",
+  "title": "Chibi-Robo!",
+  "releases": [
+    {
+      "id": "RVR-0019448",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Chibi-Robo! (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GGTP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chibi-Robo! (Japan) (Rev 1)",
+          "serial": "DL-DOL-GGTJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chibi-Robo! (USA)",
+          "serial": "DL-DOL-GGTE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

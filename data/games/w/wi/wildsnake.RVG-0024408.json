@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024408",
+  "title": "WildSnake",
+  "year": 1994,
+  "developer": "Leadfilm",
+  "releases": [
+    {
+      "id": "RVR-0025049",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "WildSnake (USA) (Proto 1)",
+          "hash": "5cebcd02ccc4742ed7ab16b04d8b35f4",
+          "serial": "T-124066-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WildSnake (USA) (Proto 2)",
+          "hash": "78761c483b557886dc7e6cef754ea765",
+          "serial": "T-124066-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

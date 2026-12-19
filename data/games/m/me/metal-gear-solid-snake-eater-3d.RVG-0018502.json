@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018502",
+  "title": "Metal Gear Solid - Snake Eater 3D",
+  "releases": [
+    {
+      "id": "RVR-0018753",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Metal Gear Solid - Snake Eater 3D (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-AMGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Solid - Snake Eater 3D (Japan)",
+          "serial": "CTR-P-AMGJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Solid - Snake Eater 3D (USA) (En,Fr,Es)",
+          "serial": "CTR-P-AMGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

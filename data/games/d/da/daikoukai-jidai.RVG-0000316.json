@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0000316",
+  "title": "Daikoukai Jidai",
+  "year": 1991,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0000316",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Daikoukai Jidai (Japan)",
+          "hash": "2c94ea818f8f256498f3a045882ed344",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024092",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Daikoukai Jidai (Japan)",
+          "hash": "113d3425757c0719660b885c4d66f5e3",
+          "serial": "T-76053-10",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004187",
+  "title": "Gakkou de Atta Kowai Hanashi",
+  "year": 1995,
+  "developer": "Pandora Box",
+  "releases": [
+    {
+      "id": "RVR-0004211",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Gakkou de Atta Kowai Hanashi (Japan)",
+          "hash": "1c9ba754fb7c18266d028bf3010e5412",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gakkou de Atta Kowai Hanashi (Japan) (Rev 1)",
+          "hash": "d5a4b5fa0b4db28bafab91913c4a6eb2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

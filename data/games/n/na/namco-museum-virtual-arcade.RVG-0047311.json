@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0047311",
+  "title": "Namco Museum - Virtual Arcade",
+  "releases": [
+    {
+      "id": "RVR-0047975",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Namco Museum - Virtual Arcade (Europe)",
+          "serial": "NM-2035",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum - Virtual Arcade (Japan)",
+          "serial": "NM-2061",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum - Virtual Arcade (USA) (En,Fr)",
+          "serial": "NM-2035",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum - Virtual Arcade (USA) (En,Fr) (Rev 1)",
+          "serial": "NM-2035",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

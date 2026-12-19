@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0000511",
+  "title": "Felix the Cat",
+  "releases": [
+    {
+      "id": "RVR-0000511",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Felix the Cat (Europe) (Hudson)",
+          "hash": "ac9de7db3ef91c525d86314c0dc84ada",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Felix the Cat (USA) (Hudson)",
+          "hash": "936b0157a2a547235f991aa44d77cf9e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Felix the Cat (World) (En)",
+          "hash": "8a5f6204fa27c6de985c2af811886ee6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Felix the Cat (World) (Ja)",
+          "hash": "7679c81f03499b0aec408c7edfb27d98",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

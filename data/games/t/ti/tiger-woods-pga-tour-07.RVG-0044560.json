@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0044560",
+  "title": "Tiger Woods PGA Tour 07",
+  "releases": [
+    {
+      "id": "RVR-0045224",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 07 (Europe)",
+          "serial": "ULES-00455",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 07 (France)",
+          "serial": "ULES-00456",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 07 (Japan)",
+          "serial": "ULJM-05192",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 07 (USA)",
+          "serial": "ULUS-10115",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

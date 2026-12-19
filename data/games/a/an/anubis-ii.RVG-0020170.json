@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020170",
+  "title": "Anubis II",
+  "releases": [
+    {
+      "id": "RVR-0020421",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Anubis II (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RNVX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Anubis II (UK)",
+          "serial": "RVL-RNVP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Anubis II (USA)",
+          "serial": "RVL-RNVE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

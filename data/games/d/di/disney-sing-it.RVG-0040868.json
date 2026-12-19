@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040868",
+  "title": "Disney Sing It",
+  "releases": [
+    {
+      "id": "RVR-0041532",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Disney Sing It (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BLES-00378",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Sing It (Russia) (En,Ru)",
+          "serial": "BLES-00379",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Sing It (Scandinavia) (En,Sv,No,Da)",
+          "serial": "BLES-00380",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Sing It (USA) (En,Fr,Es)",
+          "serial": "BLUS-30204",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

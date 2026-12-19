@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0038853",
+  "title": "Seven Samurai 20XX",
+  "releases": [
+    {
+      "id": "RVR-0039517",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Seven Samurai 20XX (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52348",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Seven Samurai 20XX (Japan)",
+          "serial": "SLPS-25313",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Seven Samurai 20XX (Korea)",
+          "serial": "SLKA-25154",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Seven Samurai 20XX (USA)",
+          "serial": "SLUS-20621",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

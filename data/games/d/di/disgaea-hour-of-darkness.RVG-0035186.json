@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035186",
+  "title": "Disgaea - Hour of Darkness",
+  "releases": [
+    {
+      "id": "RVR-0035850",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Disgaea - Hour of Darkness (Europe)",
+          "serial": "SLES-52458",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disgaea - Hour of Darkness (USA)",
+          "serial": "SLUS-20666, SLUS-20666GH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disgaea - Hour of Darkness (USA) (Trade Demo)",
+          "serial": "SLUS-28034",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

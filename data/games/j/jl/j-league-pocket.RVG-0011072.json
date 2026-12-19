@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011072",
+  "title": "J.League Pocket",
+  "year": 2001,
+  "developer": "Konami Computer Entertainment Osaka",
+  "releases": [
+    {
+      "id": "RVR-0011309",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "J.League Pocket (Japan)",
+          "hash": "a0ef6d6f6346d5fa888348012eb4f6c2",
+          "serial": "AJPJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "J.League Pocket (Japan) (Rev 1)",
+          "hash": "15e002514b589a1cfe18805ba504361f",
+          "serial": "AJPJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

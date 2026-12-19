@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025795",
+  "title": "Daytona USA - Championship Circuit Edition",
+  "releases": [
+    {
+      "id": "RVR-0026459",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Daytona USA - Championship Circuit Edition (Europe) (Rev A)",
+          "serial": "MK81213-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Daytona USA - Championship Circuit Edition (Korea)",
+          "serial": "GS-9614J, MK-81213-08",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Daytona USA - Championship Circuit Edition (USA)",
+          "serial": "81213",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

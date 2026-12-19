@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042285",
+  "title": "Star Wars - The Force Unleashed",
+  "releases": [
+    {
+      "id": "RVR-0042949",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Star Wars - The Force Unleashed (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00262",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Force Unleashed (Korea) (En,Fr,De,Es,It)",
+          "serial": "BLKS-20021",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Force Unleashed (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30144, BLUS-30144GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0007926",
+  "title": "Tetris 2",
+  "year": 1993,
+  "releases": [
+    {
+      "id": "RVR-0008104",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Tetris 2 (USA)",
+          "hash": "9ddc6f4f0dc369008cbd2ac4ec561e75",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris 2 (USA, Europe) (Rev 1) (SGB Enhanced)",
+          "hash": "29790c2fecde95caade0fd68bd97781a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris 2 (USA, Europe) (SGB Enhanced)",
+          "hash": "0a2e27e279ee4faac326b0cf620b269b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

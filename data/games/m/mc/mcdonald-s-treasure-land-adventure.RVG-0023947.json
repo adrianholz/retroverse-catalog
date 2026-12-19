@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0023947",
+  "title": "McDonald's Treasure Land Adventure",
+  "year": 1993,
+  "developer": "Treasure",
+  "releases": [
+    {
+      "id": "RVR-0024470",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "McDonald's Treasure Land Adventure (Europe)",
+          "hash": "114fa05e09fb388e5b9e42f77eef27c8",
+          "serial": "MK-01067-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "McDonald's Treasure Land Adventure (Japan)",
+          "hash": "a4c53fe9e340caa1380efb06e2244f02",
+          "serial": "G-004102-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "McDonald's Treasure Land Adventure (USA)",
+          "hash": "2346c99595a4f341e39e6ec75fe19908",
+          "serial": "MK-1067-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

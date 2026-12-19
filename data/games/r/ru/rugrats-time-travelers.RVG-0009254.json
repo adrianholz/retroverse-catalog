@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0009254",
+  "title": "Rugrats - Time Travelers",
+  "developer": "Software Creations",
+  "releases": [
+    {
+      "id": "RVR-0009472",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Rugrats - Time Travelers (USA, Europe) (GB Compatible)",
+          "hash": "069b01643e876ec91a5555450068f4ac",
+          "serial": "AVMU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rugrats - Time Travelers (World) (Retro Rewind Collection) (GB Compatible)",
+          "hash": "090af42f7c361bc0fef9774468358bfc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023677",
+  "title": "Dragon's Revenge",
+  "year": 1993,
+  "developer": "Tengen",
+  "releases": [
+    {
+      "id": "RVR-0024148",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Dragon's Revenge (Japan) (En)",
+          "hash": "ba91bc7a28e50fdd14f3c3fb87cdc4b5",
+          "serial": "T-48143-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon's Revenge (USA, Europe)",
+          "hash": "f2b7d96aae4b5fdc6a1eac5a045e66c4",
+          "serial": "T-048266-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

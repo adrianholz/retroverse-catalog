@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045874",
+  "title": "Sphinx and the Cursed Mummy",
+  "releases": [
+    {
+      "id": "RVR-0046538",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Sphinx and the Cursed Mummy (Europe) (En,Fr,De,Es,It)",
+          "serial": "TQ-035",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sphinx and the Cursed Mummy (Korea)",
+          "serial": "TQ-035",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sphinx and the Cursed Mummy (USA)",
+          "serial": "TQ-035",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012177",
+  "title": "Woody Woodpecker in Crazy Castle 5",
+  "year": 2003,
+  "developer": "Tantalus Media",
+  "releases": [
+    {
+      "id": "RVR-0012427",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Woody Woodpecker in Crazy Castle 5 (Europe) (En,Fr,De)",
+          "hash": "79a3a7d6a5546e381de2ab17db6adb13",
+          "serial": "AWWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Woody Woodpecker in Crazy Castle 5 (USA)",
+          "hash": "b9b3be20dacbdf7d06b7ee86e73b677a",
+          "serial": "AWWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

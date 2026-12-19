@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0001455",
+  "title": "StarTropics",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0001455",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "StarTropics (Europe)",
+          "hash": "154b53a8d58ed2e7a37d705000d2d7cf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "StarTropics (Europe) (Virtual Console)",
+          "hash": "4303bef7e0694850d868e73608244e43",
+          "source": "libretro-database"
+        },
+        {
+          "name": "StarTropics (USA)",
+          "hash": "b1eddbb71994db079aa1dc16c05e7de5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "StarTropics (USA) (Virtual Console)",
+          "hash": "83711ab4b5aa45619cbd9a589b0d3e7f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

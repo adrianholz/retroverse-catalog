@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037018",
+  "title": "MTX Mototrax",
+  "releases": [
+    {
+      "id": "RVR-0037682",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "MTX Mototrax (Europe)",
+          "serial": "SLES-52289",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MTX Mototrax (France)",
+          "serial": "SLES-52290",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MTX Mototrax (USA)",
+          "serial": "SLUS-20399",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

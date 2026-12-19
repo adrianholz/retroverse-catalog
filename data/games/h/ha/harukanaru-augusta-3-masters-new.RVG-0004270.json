@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004270",
+  "title": "Harukanaru Augusta 3 - Masters New",
+  "year": 1995,
+  "developer": "T&E Soft",
+  "releases": [
+    {
+      "id": "RVR-0004298",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Harukanaru Augusta 3 - Masters New (Japan)",
+          "hash": "b02dc604826edef6e4d8e54c7b04e060",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harukanaru Augusta 3 - Masters New (Japan) (Rev 1)",
+          "hash": "24c32dd521a0db0990801991de4b514b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

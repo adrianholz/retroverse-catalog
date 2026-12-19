@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033285",
+  "title": "Swing",
+  "releases": [
+    {
+      "id": "RVR-0033949",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Swing (Europe) (En,Fr,De)",
+          "serial": "SLES-02032",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Swing (Germany)",
+          "serial": "SLES-01626",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

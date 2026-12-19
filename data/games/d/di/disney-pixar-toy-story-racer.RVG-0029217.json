@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0029217",
+  "title": "Disney-Pixar Toy Story Racer",
+  "releases": [
+    {
+      "id": "RVR-0029881",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Disney-Pixar Toy Story Racer (Europe)",
+          "serial": "SLES-03396",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Toy Story Racer (Europe) (Es,It,Nl)",
+          "serial": "SLES-03398",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Toy Story Racer (Europe) (Fr,De)",
+          "serial": "SLES-03397",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Toy Story Racer (USA)",
+          "serial": "SLUS-01214",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0042916",
+  "title": "Cube",
+  "releases": [
+    {
+      "id": "RVR-0043580",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Cube (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00722",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cube (USA)",
+          "serial": "ULUS-10223",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

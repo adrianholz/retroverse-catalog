@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034513",
+  "title": "Bionicle Heroes",
+  "releases": [
+    {
+      "id": "RVR-0035177",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Bionicle Heroes (Europe) (En,Fr,De,Es,It,Da)",
+          "serial": "SLES---54150",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bionicle Heroes (Japan)",
+          "serial": "SLPM-66645",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bionicle Heroes (USA)",
+          "serial": "SLUS-21428",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

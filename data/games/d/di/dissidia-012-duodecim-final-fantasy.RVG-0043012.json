@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0043012",
+  "title": "Dissidia 012 - Duodecim Final Fantasy",
+  "year": 2011,
+  "releases": [
+    {
+      "id": "RVR-0043676",
+      "system": "psp",
+      "year": 2011,
+      "versions": [
+        {
+          "name": "Dissidia 012 - Duodecim Final Fantasy (Asia) (En,Zh,Ko)",
+          "serial": "UCAS-40329, UCKS-45166",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dissidia 012 - Duodecim Final Fantasy (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-01505",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dissidia 012 - Duodecim Final Fantasy (Japan)",
+          "serial": "ULJM-05814, ULJM-06121",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dissidia 012 - Duodecim Final Fantasy (USA) (En,Fr,De,Es,It)",
+          "serial": "ULUS-10566",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

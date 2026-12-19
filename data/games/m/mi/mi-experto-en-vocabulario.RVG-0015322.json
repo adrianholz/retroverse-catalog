@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015322",
+  "title": "Mi Experto en Vocabulario",
+  "releases": [
+    {
+      "id": "RVR-0015572",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Mi Experto en Vocabulario (Mexico)",
+          "serial": "YEPE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mi Experto en Vocabulario (Spain)",
+          "serial": "AZYS",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

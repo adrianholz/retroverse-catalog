@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005169",
+  "title": "SimEarth - The Living Planet",
+  "year": 1991,
+  "developer": "Maxis Software",
+  "releases": [
+    {
+      "id": "RVR-0005207",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "SimEarth - The Living Planet (Japan)",
+          "hash": "b0adf83de1e7a3c0435b3616b1d1632c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimEarth - The Living Planet (Japan) (Rev 1)",
+          "hash": "fefb1b3dda4fbacb617cc7b837a600bd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimEarth - The Living Planet (USA)",
+          "hash": "a0dfa48df792de3daec2bf771122e1c5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

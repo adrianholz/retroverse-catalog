@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0035042",
+  "title": "Dark Cloud",
+  "releases": [
+    {
+      "id": "RVR-0035706",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Dark Cloud (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-50295",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Cloud (Japan)",
+          "serial": "SCPS-15004, SCPS-19203",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Cloud (Japan) (Sample Movie Disc)",
+          "serial": "PAPX-90205",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Cloud (Japan) (Taikenban)",
+          "serial": "PAPX-90501, PCPX-96603",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dark Cloud (USA)",
+          "serial": "SCUS-97111",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

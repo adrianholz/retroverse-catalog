@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0011732",
+  "title": "Rockman EXE 4 - Tournament Blue Moon",
+  "year": 2004,
+  "developer": "Capcom Production Studio 2",
+  "releases": [
+    {
+      "id": "RVR-0011976",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Rockman EXE 4 - Tournament Blue Moon (Japan)",
+          "hash": "73ddea9abd509f650addd4998e86976f",
+          "serial": "B4BJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman EXE 4 - Tournament Blue Moon (Japan) (Rev 1)",
+          "hash": "df13967bf6d021a133d8f6b6e6d3ef3d",
+          "serial": "B4BJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman EXE 4 - Tournament Blue Moon (Japan) (Rev 1) (Virtual Console)",
+          "hash": "157cec6ff0d7360e856b8e09508ec2e5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

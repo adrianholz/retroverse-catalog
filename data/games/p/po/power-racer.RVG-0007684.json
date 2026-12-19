@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007684",
+  "title": "Power Racer",
+  "developer": "Graphic Research",
+  "releases": [
+    {
+      "id": "RVR-0007841",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Power Racer (Europe)",
+          "hash": "8e76d1ce4b251e3a31056feddda92e9b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Racer (USA)",
+          "hash": "6073cb28e651b48f0bf19e654aab8c7d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

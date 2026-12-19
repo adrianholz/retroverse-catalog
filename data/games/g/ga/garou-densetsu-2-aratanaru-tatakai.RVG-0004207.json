@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0004207",
+  "title": "Garou Densetsu 2 - Aratanaru Tatakai",
+  "year": 1993,
+  "developer": "SNK",
+  "releases": [
+    {
+      "id": "RVR-0004231",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Garou Densetsu 2 - Aratanaru Tatakai (Japan)",
+          "hash": "792da145e618a034de1a4caf4ee2e612",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Garou Densetsu 2 - Aratanaru Tatakai (Japan) (Rev 1)",
+          "hash": "490d3d56d05eabfb38c6ed3954efc272",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024256",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Garou Densetsu 2 - Aratanaru Tatakai (Japan)",
+          "hash": "700616115a3709ac4c9868eb2179d52a",
+          "serial": "T-146023-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

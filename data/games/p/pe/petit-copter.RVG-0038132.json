@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038132",
+  "title": "Petit Copter",
+  "releases": [
+    {
+      "id": "RVR-0038796",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Petit Copter (Japan)",
+          "serial": "SLPM-62298",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Petit Copter (Japan) (Controller Set)",
+          "serial": "SLPM-62315",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

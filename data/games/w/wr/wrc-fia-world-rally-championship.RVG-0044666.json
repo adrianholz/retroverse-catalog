@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044666",
+  "title": "WRC - FIA World Rally Championship",
+  "releases": [
+    {
+      "id": "RVR-0045330",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "WRC - FIA World Rally Championship (Europe) (En,Fr,De,Es,It)",
+          "serial": "UCES-00005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WRC - FIA World Rally Championship (Japan)",
+          "serial": "ULJM-05114",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WRC - FIA World Rally Championship (USA)",
+          "serial": "ULUS-10093",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0007870",
+  "title": "Super Hunchback",
+  "year": 1992,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0008043",
+      "system": "gb",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Super Hunchback (Europe)",
+          "hash": "7b622d314e82f49e57a14aca3435f814",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Hunchback (Japan)",
+          "hash": "2ac6a2561254ad50284f4c9650b30447",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Hunchback (USA)",
+          "hash": "f5e132763e20e45f407258d3c6ec0c61",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

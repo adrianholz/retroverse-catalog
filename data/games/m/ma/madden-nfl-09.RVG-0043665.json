@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0043665",
+  "title": "Madden NFL 09",
+  "year": 2008,
+  "releases": [
+    {
+      "id": "RVR-0044329",
+      "system": "psp",
+      "year": 2008,
+      "versions": [
+        {
+          "name": "Madden NFL 09 (Europe)",
+          "serial": "ULES-01093",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 09 (USA)",
+          "serial": "UCUS-10352, ULUS-10352",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

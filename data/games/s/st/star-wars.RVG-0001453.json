@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0001453",
+  "title": "Star Wars",
+  "year": 1991,
+  "developer": "Beam Software",
+  "releases": [
+    {
+      "id": "RVR-0001453",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Star Wars (Europe)",
+          "hash": "52f19ef5dd2b64fbb7838112a09b71f6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars (Japan) (Namco)",
+          "hash": "5d2338f611bbe3bbce9aea985e1db0aa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars (Japan) (Victor)",
+          "hash": "1f6789a237b78ad2b3676aae267fe493",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars (USA)",
+          "hash": "25496df74d7e25bb0daff1adcc40cadc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars (USA) (Limited Run Games)",
+          "hash": "cef0d5c32af743342a63aeb1ea15e723",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

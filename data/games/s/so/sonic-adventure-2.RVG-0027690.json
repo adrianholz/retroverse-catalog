@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027690",
+  "title": "Sonic Adventure 2",
+  "releases": [
+    {
+      "id": "RVR-0028354",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Sonic Adventure 2 (Europe) (En,Ja,Fr,De,Es)",
+          "serial": "952-0161-50, MK-51117-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Adventure 2 (Japan) (En,Ja,Fr,De,Es)",
+          "serial": "HDR-0165",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Adventure 2 (Japan) (En,Ja,Fr,De,Es) (Taikenban)",
+          "serial": "610-8057",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Adventure 2 (USA) (En,Ja,Fr,De,Es)",
+          "serial": "51117",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

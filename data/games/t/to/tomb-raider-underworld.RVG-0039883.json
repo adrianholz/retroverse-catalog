@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039883",
+  "title": "Tomb Raider - Underworld",
+  "releases": [
+    {
+      "id": "RVR-0040547",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tomb Raider - Underworld (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-55442",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider - Underworld (Japan)",
+          "serial": "SLPS-25927",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider - Underworld (USA) (En,Fr,Es)",
+          "serial": "SLUS-21858",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0022941",
+  "title": "Pac-Man Master Museum",
+  "releases": [
+    {
+      "id": "RVR-0023216",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Pac-Man Master Museum (World) (v2.20) (Aftermarket) (Unl)",
+          "hash": "7738cbd272033098cfbbeaceb0dd81a6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man Master Museum (World) (v3.00) (Aftermarket) (Unl)",
+          "hash": "de81aaeee993cf936c166392ac7058be",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man Master Museum (World) (v3.10) (Aftermarket) (Unl)",
+          "hash": "9d23bb6d39ad00a9d5a82710392cdc74",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

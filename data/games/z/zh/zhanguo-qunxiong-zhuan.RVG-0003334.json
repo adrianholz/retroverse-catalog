@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003334",
+  "title": "Zhanguo Qunxiong Zhuan",
+  "releases": [
+    {
+      "id": "RVR-0003334",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Zhanguo Qunxiong Zhuan (China) (970498) (Unl)",
+          "hash": "565fbdc7e17fd09da78824cfc4651d6a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zhanguo Qunxiong Zhuan (China) (Unl)",
+          "hash": "bc67ba4bd06493ddd6e73dd7ae78f44c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

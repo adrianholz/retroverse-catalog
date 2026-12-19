@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040176",
+  "title": "Wild Arms - The 4th Detonator",
+  "releases": [
+    {
+      "id": "RVR-0040840",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Wild Arms - The 4th Detonator (Japan)",
+          "serial": "SCPS-19313, SCPS-19322",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wild Arms - The 4th Detonator (Japan) (Shokai Seisanban)",
+          "serial": "SCPS-15091",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wild Arms - The 4th Detonator (Japan) (Tentou Senkou Taikenban)",
+          "serial": "PCPX-96654",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

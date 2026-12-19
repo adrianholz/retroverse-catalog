@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0027525",
+  "title": "PenPen TriIcelon",
+  "releases": [
+    {
+      "id": "RVR-0028189",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "PenPen TriIcelon (Japan)",
+          "serial": "T-17001M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PenPen TriIcelon (Japan) (Rev A)",
+          "serial": "T-17001M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PenPen TriIcelon (Japan) (Taikenban)",
+          "serial": "610-7102",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PenPen TriIcelon (Japan) (Tentou Taikenban)",
+          "serial": "610-7038",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PenPen TriIcelon (USA)",
+          "serial": "T-15105N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

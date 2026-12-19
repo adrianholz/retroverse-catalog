@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0037240",
+  "title": "Mercenaries",
+  "releases": [
+    {
+      "id": "RVR-0037904",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Mercenaries (Europe)",
+          "serial": "SLES-52588",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mercenaries (Europe) (Es,It)",
+          "serial": "SLES-53008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mercenaries (France)",
+          "serial": "SLES-52589",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mercenaries (Germany)",
+          "serial": "SLES-52590",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mercenaries (Japan)",
+          "serial": "SLPM-65942, SLPM-66465",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mercenaries (USA)",
+          "serial": "SLUS-20932, SLUS-20932GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

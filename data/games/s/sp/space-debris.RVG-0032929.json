@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0032929",
+  "title": "Space Debris",
+  "releases": [
+    {
+      "id": "RVR-0033593",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Space Debris (Europe)",
+          "serial": "SCES-02290",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Debris (France)",
+          "serial": "SCES-02430",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Debris (Germany)",
+          "serial": "SCES-02431",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Debris (Italy)",
+          "serial": "SCES-02432",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Debris (Spain)",
+          "serial": "SCES-02433",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

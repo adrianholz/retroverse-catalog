@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0005513",
+  "title": "Super Tennis",
+  "year": 1991,
+  "developer": "Tokyo Shoseki",
+  "releases": [
+    {
+      "id": "RVR-0005552",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Super Tennis (Europe)",
+          "hash": "122ac9afc134df090bfbde77d5377a13",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Tennis (Europe) (Rev 1)",
+          "hash": "c09b97c956bc42e3b942f9d8a3196686",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Tennis (USA)",
+          "hash": "17accf8a0b3d514561cadbdb03715a71",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Tennis (USA) (Arcade)",
+          "hash": "47f2a13e308c230140963c7cbacb2551",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

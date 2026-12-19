@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0024270",
+  "title": "Strider Hiryuu",
+  "year": 1990,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0024873",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Strider Hiryuu (Japan) (Rev A) (Mega Drive Mini, Genesis Mini)",
+          "hash": "5e47dc4ed6fbfba39dcc6572ea17b410",
+          "serial": "00004037-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Strider Hiryuu (Japan) (Rev A) (Virtual Console)",
+          "hash": "6607372220b6785dc31c54bbb218ace5",
+          "serial": "00004037-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Strider Hiryuu (Japan, Korea) (Ja)",
+          "hash": "46ab937c360932b8ad31a866fb9a2c7a",
+          "serial": "00004037-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

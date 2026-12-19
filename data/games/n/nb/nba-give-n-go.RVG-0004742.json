@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004742",
+  "title": "NBA Give 'n Go",
+  "year": 1995,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0004772",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "NBA Give 'n Go (Europe)",
+          "hash": "4bf5287384ff382eb2e83269270e2114",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Give 'n Go (USA)",
+          "hash": "5b6433c5c709d9f054f06f4e90485d06",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

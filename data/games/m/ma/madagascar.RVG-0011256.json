@@ -1,0 +1,57 @@
+{
+  "id": "RVG-0011256",
+  "title": "Madagascar",
+  "year": 2005,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0011493",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Madagascar (Europe)",
+          "hash": "11e59f830fec5702011173cac6c9c7d9",
+          "serial": "BGZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madagascar (Europe) (Fr,De,Pt)",
+          "hash": "b06f2e981aa7702e7a13602f8e5013d1",
+          "serial": "BGZX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madagascar (Italy)",
+          "hash": "8cacc135e731b3b3e268676a8d2fc2fc",
+          "serial": "BGZI",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madagascar (Japan)",
+          "hash": "1070a9c7392722b1224f6da39096598e",
+          "serial": "BGZJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madagascar (Netherlands)",
+          "hash": "12bfe2b37eb53eec924ca2a697fc9924",
+          "serial": "BGZH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madagascar (Spain)",
+          "hash": "aa99d027561a92eb5a5af4e48f6e560c",
+          "serial": "BGZS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madagascar (USA)",
+          "hash": "97af9c00a5718832b7e5e46f9e434820",
+          "serial": "BGZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

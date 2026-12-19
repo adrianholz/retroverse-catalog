@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037047",
+  "title": "Madden NFL 2004",
+  "releases": [
+    {
+      "id": "RVR-0037711",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Madden NFL 2004 (Europe)",
+          "serial": "SLES-51797",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 2004 (Korea)",
+          "serial": "SLKA-25095",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 2004 (USA)",
+          "serial": "SLUS-20752",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

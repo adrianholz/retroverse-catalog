@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031336",
+  "title": "NBA Fastbreak '98",
+  "releases": [
+    {
+      "id": "RVR-0032000",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NBA Fastbreak '98 (Europe)",
+          "serial": "SLES-01003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Fastbreak '98 (USA)",
+          "serial": "SLUS-00492",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

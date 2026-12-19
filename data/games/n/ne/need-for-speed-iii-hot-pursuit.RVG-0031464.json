@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031464",
+  "title": "Need for Speed III - Hot Pursuit",
+  "releases": [
+    {
+      "id": "RVR-0032128",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Need for Speed III - Hot Pursuit (Europe) (En,Fr,De,Es,It,Sv)",
+          "serial": "SLES-01154",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed III - Hot Pursuit (USA)",
+          "serial": "SLUS-00620, SLUS-00620CE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

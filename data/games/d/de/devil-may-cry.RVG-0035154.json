@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035154",
+  "title": "Devil May Cry",
+  "releases": [
+    {
+      "id": "RVR-0035818",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Devil May Cry (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50358",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Devil May Cry (Japan)",
+          "serial": "SLPM-65038, SLPM-66502, SLPM-74230",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Devil May Cry (Korea)",
+          "serial": "SLPM-67502",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Devil May Cry (USA)",
+          "serial": "SLUS-20216, SLUS-20216GH, SLUS-20216P3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

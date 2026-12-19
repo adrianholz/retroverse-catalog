@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045238",
+  "title": "The Great Escape",
+  "releases": [
+    {
+      "id": "RVR-0045902",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Great Escape, The (Asia)",
+          "serial": "SC-003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Great Escape, The (Europe) (En,Fr,De,Es,It)",
+          "serial": "SC-003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Great Escape, The (USA)",
+          "serial": "SC-003",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

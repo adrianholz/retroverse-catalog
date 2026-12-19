@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0041416",
+  "title": "LittleBigPlanet 3",
+  "releases": [
+    {
+      "id": "RVR-0042080",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "LittleBigPlanet 3 (Asia) (En,Zh,Ko)",
+          "serial": "BCAS-20322",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LittleBigPlanet 3 (Brazil) (En,Es,Pt)",
+          "serial": "BCUS-81138",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LittleBigPlanet 3 (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-01663/EXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LittleBigPlanet 3 (Japan)",
+          "serial": "BCJS-30095",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LittleBigPlanet 3 (UK)",
+          "serial": "BCES-02068",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LittleBigPlanet 3 (USA) (En,Fr)",
+          "serial": "BCUS-98362",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

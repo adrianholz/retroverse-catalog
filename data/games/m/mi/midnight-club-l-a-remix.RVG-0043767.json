@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0043767",
+  "title": "Midnight Club - L.A. Remix",
+  "releases": [
+    {
+      "id": "RVR-0044431",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Midnight Club - L.A. Remix (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-01144",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midnight Club - L.A. Remix (Japan)",
+          "serial": "ULJS-00180, ULJS-00267",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midnight Club - L.A. Remix (Japan) (Rockstar Classics)",
+          "serial": "ULJM-05904",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midnight Club - L.A. Remix (USA)",
+          "serial": "ULUS-10383",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

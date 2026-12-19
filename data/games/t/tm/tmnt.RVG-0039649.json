@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039649",
+  "title": "TMNT",
+  "releases": [
+    {
+      "id": "RVR-0040313",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "TMNT (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-54478",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TMNT (USA) (En,Fr,Es)",
+          "serial": "SLUS-21595",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0021264",
+  "title": "Metroid - Other M",
+  "releases": [
+    {
+      "id": "RVR-0021515",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Metroid - Other M (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-R3OP-EUR-E0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid - Other M (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "RVL-R3OP-EUR-E0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid - Other M (Japan) (En,Ja)",
+          "serial": "RVL-R3OJ-JPN-E0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid - Other M (USA) (En,Fr,Es)",
+          "serial": "RVL-R3OE-USA-E0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid - Other M (USA) (En,Fr,Es) (Rev 1)",
+          "serial": "RVL-R3OE-USA-E0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

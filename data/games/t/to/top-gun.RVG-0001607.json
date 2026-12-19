@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0001607",
+  "title": "Top Gun",
+  "year": 1987,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0001607",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Top Gun (Europe)",
+          "hash": "e8aaac8f5a98e8cbf9a9ec326ca5ab0d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Gun (Japan)",
+          "hash": "fb40285e00308735c391d11e750db823",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Gun (USA)",
+          "hash": "019214d25e5b2b340e2270bdeab5b520",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Gun (USA) (Rev 1)",
+          "hash": "52499a94210795df29a452a86766bb22",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

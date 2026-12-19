@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0049195",
+  "title": "Dragonfire",
+  "year": 1982,
+  "developer": "Imagic",
+  "releases": [
+    {
+      "id": "RVR-0049895",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Dragonfire (USA)",
+          "hash": "41810dd94bd0de1110bedc5092bef5b0",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053170",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Dragonfire (USA)",
+          "hash": "37c56fabd85c91f365bf2f1152f59081",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053336",
+      "system": "intellivision",
+      "year": 1982,
+      "versions": [
+        {
+          "name": "Dragonfire (USA, Europe)",
+          "hash": "e4dc456380ac48ea36c3b46cb8e2fb51",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

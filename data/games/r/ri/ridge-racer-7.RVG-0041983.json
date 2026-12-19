@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041983",
+  "title": "Ridge Racer 7",
+  "releases": [
+    {
+      "id": "RVR-0042647",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Ridge Racer 7 (Asia) (En,Ja)",
+          "serial": "BCAS-20001, BCAS-20039",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ridge Racer 7 (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "BCES-00009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ridge Racer 7 (Japan) (En,Ja)",
+          "serial": "BLJS-10001, BLJS-50010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ridge Racer 7 (Korea) (En,Ja)",
+          "serial": "BCKS-10039",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ridge Racer 7 (USA) (En,Ja)",
+          "serial": "BLUS-30001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

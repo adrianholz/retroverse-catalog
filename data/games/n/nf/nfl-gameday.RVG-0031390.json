@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031390",
+  "title": "NFL GameDay",
+  "releases": [
+    {
+      "id": "RVR-0032054",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NFL GameDay (Europe)",
+          "serial": "SCES-00219",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NFL GameDay (USA)",
+          "serial": "SCUS-94505",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

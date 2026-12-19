@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0035061",
+  "title": "DearS",
+  "releases": [
+    {
+      "id": "RVR-0035725",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "DearS (Japan)",
+          "serial": "SLPS-25372",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DearS (Japan) (Genteiban)",
+          "serial": "SLPS-25371",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

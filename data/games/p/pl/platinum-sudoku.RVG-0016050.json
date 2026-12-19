@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016050",
+  "title": "Platinum Sudoku",
+  "releases": [
+    {
+      "id": "RVR-0016300",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Platinum Sudoku (Europe) (En,Fr,De,Es,It)",
+          "serial": "AU6P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Platinum Sudoku (USA) (En,Fr,Es)",
+          "serial": "AU6E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

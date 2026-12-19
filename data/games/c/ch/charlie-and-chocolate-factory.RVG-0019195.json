@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019195",
+  "title": "Charlie and the Chocolate Factory",
+  "releases": [
+    {
+      "id": "RVR-0019446",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Charlie and the Chocolate Factory (Europe, Australia) (En,Fr,Es,Nl)",
+          "serial": "DL-DOL-G4CP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Charlie and the Chocolate Factory (USA)",
+          "serial": "DL-DOL-G4CE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

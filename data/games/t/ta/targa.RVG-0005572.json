@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0005572",
+  "title": "Targa",
+  "developer": "Rainbow Arts",
+  "releases": [
+    {
+      "id": "RVR-0005611",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Targa (Europe) (Proto)",
+          "hash": "b4318477eae2ba82f4a38257b1b73526",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Targa (World) (Proto) (Limited Run Games)",
+          "hash": "15741d854012e123be38e14be9b99f9c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

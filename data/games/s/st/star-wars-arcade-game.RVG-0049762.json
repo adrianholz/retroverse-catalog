@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0049762",
+  "title": "Star Wars - The Arcade Game",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050509",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Star Wars - The Arcade Game (USA)",
+          "hash": "00beaa8405c7fb90d86be5bb1b01ea66",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053261",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Star Wars - The Arcade Game (USA)",
+          "hash": "3addc2a93bcb803ac136801ab1b8695a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

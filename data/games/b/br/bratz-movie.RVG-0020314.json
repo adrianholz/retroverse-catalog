@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0020314",
+  "title": "Bratz - The Movie",
+  "releases": [
+    {
+      "id": "RVR-0020565",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Bratz - The Movie (Europe) (En,Fr)",
+          "serial": "RVL-RB9P-EUR, RVL-RB9P-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - The Movie (Europe) (Es,It)",
+          "serial": "RVL-RB9X-EUU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - The Movie (Germany)",
+          "serial": "RVL-RB9D-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - The Movie (Scandinavia) (Sv,Da)",
+          "serial": "RVL-RB9Y-SCN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - The Movie (USA)",
+          "serial": "RVL-RB9E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

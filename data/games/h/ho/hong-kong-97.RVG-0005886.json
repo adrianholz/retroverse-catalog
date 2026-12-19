@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0005886",
+  "title": "Hong Kong '97",
+  "developer": "HappySoft",
+  "releases": [
+    {
+      "id": "RVR-0005932",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Hong Kong '97 (Japan) (En,Ja,Zh-Hant) (CM) (Unl)",
+          "hash": "0c9d4bcf530dc77e07308b7fd201389c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hong Kong '97 (Japan) (En,Ja,Zh-Hant) (Unl)",
+          "hash": "8cb1cfe8f847fe073c3609415adc2a19",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

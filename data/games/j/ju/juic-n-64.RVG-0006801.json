@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0006801",
+  "title": "Juic'n 64",
+  "releases": [
+    {
+      "id": "RVR-0006848",
+      "system": "n64",
+      "versions": [
+        {
+          "name": "Juic'n 64 (World) (N64brew Game Jam 2020) (NTSC) (Aftermarket) (Unl)",
+          "hash": "2fd4db302515e520b13b5de7affa7a5a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Juic'n 64 (World) (N64brew Game Jam 2020) (PAL) (Aftermarket) (Unl)",
+          "hash": "9e0c14fca6628a37528c9a8abbc6dfd6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002292",
+  "title": "Firehawk",
+  "releases": [
+    {
+      "id": "RVR-0002292",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Firehawk (Europe) (Unl)",
+          "hash": "703a239eb41671d7eb8afff8028740a5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Firehawk (USA) (Unl)",
+          "hash": "e5824ea066127192c9ea43b63b7e3ea5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

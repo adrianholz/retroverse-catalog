@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002526",
+  "title": "LJ65 Action Puzzle Game",
+  "releases": [
+    {
+      "id": "RVR-0002526",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "LJ65 Action Puzzle Game (World) (Proto) (NTSC) (Aftermarket) (Unl)",
+          "hash": "be8534db629ee512247621f871e6164f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LJ65 Action Puzzle Game (World) (Proto) (PAL) (Aftermarket) (Unl)",
+          "hash": "a147b504a56d158da1ef4ba3d5fb09e1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

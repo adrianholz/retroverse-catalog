@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019038",
+  "title": "Yoshi's New Island",
+  "releases": [
+    {
+      "id": "RVR-0019289",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Yoshi's New Island (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru)",
+          "serial": "CTR-P-ATAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yoshi's New Island (Japan)",
+          "serial": "CTR-P-ATAJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yoshi's New Island (Taiwan) (Ja)",
+          "serial": "CTR-P-ATAZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yoshi's New Island (USA) (En,Fr,Es)",
+          "serial": "CTR-P-ATAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

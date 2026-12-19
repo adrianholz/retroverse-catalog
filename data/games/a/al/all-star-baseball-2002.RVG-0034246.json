@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034246",
+  "title": "All-Star Baseball 2002",
+  "releases": [
+    {
+      "id": "RVR-0034910",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "All-Star Baseball 2002 (Europe)",
+          "serial": "SLES-50218",
+          "source": "libretro-database"
+        },
+        {
+          "name": "All-Star Baseball 2002 (Japan)",
+          "serial": "SLPM-62069",
+          "source": "libretro-database"
+        },
+        {
+          "name": "All-Star Baseball 2002 (USA)",
+          "serial": "SLUS-20008",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

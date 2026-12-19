@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0052902",
+  "title": "Tennis Pro '92",
+  "developer": "B.I.T.S.",
+  "releases": [
+    {
+      "id": "RVR-0053793",
+      "system": "supervision",
+      "versions": [
+        {
+          "name": "Tennis Pro '92 (USA, Europe)",
+          "hash": "14ad77fac66f38f56598fafca4590597",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tennis Pro '92 (USA, Europe) (Alt)",
+          "hash": "0a4c64f3aba648eaa8e0a74f1db8336c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

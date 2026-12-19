@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013087",
+  "title": "Build-a-Lot",
+  "releases": [
+    {
+      "id": "RVR-0013337",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Build-a-Lot (Europe)",
+          "serial": "CL7P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Build-a-Lot (USA)",
+          "serial": "CL7E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

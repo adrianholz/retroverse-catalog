@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0015302",
+  "title": "Meteos",
+  "year": 2005,
+  "developer": "Q Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0015552",
+      "system": "nds",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Meteos (Europe) (En,Fr,De,Es,It)",
+          "serial": "AMTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Meteos (Japan)",
+          "serial": "AMTJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Meteos (USA)",
+          "serial": "AMTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

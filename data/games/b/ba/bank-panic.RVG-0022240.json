@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022240",
+  "title": "Bank Panic",
+  "developer": "Sanritsu Denki",
+  "releases": [
+    {
+      "id": "RVR-0022491",
+      "system": "sg1000",
+      "versions": [
+        {
+          "name": "Bank Panic (Japan)",
+          "hash": "47cd2d0bbcb879302f83f2f7058f49d4",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0022632",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Bank Panic (Europe, Brazil) (En)",
+          "hash": "7a5d3b9963e316cb7f73bbdc2a7311c6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

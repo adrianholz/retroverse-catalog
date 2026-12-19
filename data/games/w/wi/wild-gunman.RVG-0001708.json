@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001708",
+  "title": "Wild Gunman",
+  "releases": [
+    {
+      "id": "RVR-0001708",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Wild Gunman (Japan, USA) (En)",
+          "hash": "852b58f1f08aaea4d3bcd3d72cd63270",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wild Gunman (World) (Rev 1)",
+          "hash": "4635d8d82a86e8b99390a0586c96d536",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

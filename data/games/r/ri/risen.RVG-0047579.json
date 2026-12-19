@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047579",
+  "title": "Risen",
+  "releases": [
+    {
+      "id": "RVR-0048243",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Risen (Europe) (En,Fr,De,Es,It)",
+          "serial": "KM-2008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Risen (Russia)",
+          "serial": "KM-2008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Risen (USA) (En,Fr,De,Es,It)",
+          "serial": "KM-2008",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

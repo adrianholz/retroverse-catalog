@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0014183",
+  "title": "Harvest Moon DS",
+  "releases": [
+    {
+      "id": "RVR-0014433",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Harvest Moon DS (Europe) (En,Fr,De,Es,It)",
+          "serial": "ABCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harvest Moon DS (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "ABCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harvest Moon DS (USA)",
+          "serial": "ABCE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harvest Moon DS (USA) (Rev 1)",
+          "serial": "ABCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

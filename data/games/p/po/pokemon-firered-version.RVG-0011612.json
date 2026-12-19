@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011612",
+  "title": "Pokemon - FireRed Version",
+  "year": 2004,
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0011854",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Pokemon - FireRed Version (USA, Europe)",
+          "hash": "e26ee0d44e809351c8ce2d73c7400cdd",
+          "serial": "BPRE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - FireRed Version (USA, Europe) (Rev 1)",
+          "hash": "51901a6e40661b3914aa333c802e24e8",
+          "serial": "BPRE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - FireRed Version (USA, Europe) (Rev 10) (Switch)",
+          "hash": "2b61d8a2c5ec26452868083cc6689e5b",
+          "serial": "BPRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

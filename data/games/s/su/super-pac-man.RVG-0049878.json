@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0049878",
+  "title": "Super Pac-Man",
+  "releases": [
+    {
+      "id": "RVR-0050659",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Super Pac-Man (World) (v1.09) (NTSC) (Aftermarket) (Unl)",
+          "hash": "7ab539bb0e99e1e5a1c89230bde64610",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Pac-Man (World) (v1.09) (PAL) (Aftermarket) (Unl)",
+          "hash": "61aa4a074ad08c524fbee88d15e369ea",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Pac-Man (World) (v1.10) (NTSC) (Aftermarket) (Unl)",
+          "hash": "88b9de0eba37ba516590fa8b860155f0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Pac-Man (World) (v1.10) (PAL) (Aftermarket) (Unl)",
+          "hash": "28aa5db1ae42578e4dad83eb0b78c472",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

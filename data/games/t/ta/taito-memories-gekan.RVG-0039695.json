@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039695",
+  "title": "Taito Memories - Gekan",
+  "releases": [
+    {
+      "id": "RVR-0040359",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Taito Memories - Gekan (Japan)",
+          "serial": "SLPM-66092",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Taito Memories - Gekan (Japan) (Eternal Hits)",
+          "serial": "SLPM-66776",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Taito Memories - Gekan (Japan) (Taito Best)",
+          "serial": "SLPM-66521",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

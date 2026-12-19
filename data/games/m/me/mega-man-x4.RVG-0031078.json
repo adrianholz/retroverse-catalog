@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031078",
+  "title": "Mega Man X4",
+  "releases": [
+    {
+      "id": "RVR-0031742",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Mega Man X4 (Europe)",
+          "serial": "SLES-01176",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man X4 (USA)",
+          "serial": "SLUS-00561, SLUS-00561GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

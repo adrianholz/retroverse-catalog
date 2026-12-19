@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029878",
+  "title": "Future Cop - L.A.P.D.",
+  "releases": [
+    {
+      "id": "RVR-0030542",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Future Cop - L.A.P.D. (Europe) (En,Fr)",
+          "serial": "SLES-01449",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Future Cop - L.A.P.D. (Germany)",
+          "serial": "SLES-01482",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Future Cop - L.A.P.D. (USA)",
+          "serial": "SLUS-00739",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

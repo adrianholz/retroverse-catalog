@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028303",
+  "title": "Batman & Robin",
+  "releases": [
+    {
+      "id": "RVR-0028967",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Batman & Robin (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-00102",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman & Robin (Italy)",
+          "serial": "SLES-01220",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman & Robin (USA)",
+          "serial": "SLUS-00393",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

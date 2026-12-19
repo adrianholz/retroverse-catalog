@@ -1,0 +1,55 @@
+{
+  "id": "RVG-0004133",
+  "title": "Final Fight",
+  "year": 1990,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0004157",
+      "system": "snes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Final Fight (Europe)",
+          "hash": "ef781f6fe0d198fc227e51afb3c17584",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight (Europe) (Virtual Console)",
+          "hash": "ffcb6bbf0b29cd568aff65e86dc568d7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight (Japan)",
+          "hash": "4fe8e34ae98df02555371625b31ce4c6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight (Japan) (Capcom Town)",
+          "hash": "876aa645f0cae8527fd64c5199b7afee",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight (Japan) (Virtual Console)",
+          "hash": "664159de07a58f6fc04eb450522b79c3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight (USA)",
+          "hash": "f638224ce95e2101c2948edf7569ac73",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight (USA) (Capcom Town)",
+          "hash": "1b4d11e17daf1733ac7f9034d19a0b34",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight (USA) (Virtual Console)",
+          "hash": "4f78c19e839e476a59446cab1060d14f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

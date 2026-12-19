@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018724",
+  "title": "Project X Zone",
+  "releases": [
+    {
+      "id": "RVR-0018975",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Project X Zone (Europe)",
+          "serial": "CTR-P-AXXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Project X Zone (Japan)",
+          "serial": "CTR-P-AXXJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Project X Zone (USA)",
+          "serial": "CTR-P-AXXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

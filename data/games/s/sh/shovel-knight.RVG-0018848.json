@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018848",
+  "title": "Shovel Knight",
+  "releases": [
+    {
+      "id": "RVR-0019099",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Shovel Knight (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-AKSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shovel Knight (Japan)",
+          "serial": "CTR-P-AKSJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shovel Knight (USA)",
+          "serial": "CTR-P-AKSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

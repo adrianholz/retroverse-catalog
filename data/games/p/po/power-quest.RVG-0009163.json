@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009163",
+  "title": "Power Quest",
+  "year": 1998,
+  "developer": "Japan System Supply",
+  "releases": [
+    {
+      "id": "RVR-0009379",
+      "system": "gbc",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Power Quest (Europe) (En-US,En-GB,Fr,De,Es,It) (SGB Enhanced) (GB Compatible)",
+          "hash": "3286d6b332edfb46d8504bceba7e55d7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Quest (USA) (En-US,En-GB,Fr,De,Es,It) (SGB Enhanced) (GB Compatible)",
+          "hash": "ac1f4ad52996882c60ce83cac01e9ccf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

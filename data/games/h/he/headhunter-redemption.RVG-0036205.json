@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0036205",
+  "title": "Headhunter - Redemption",
+  "releases": [
+    {
+      "id": "RVR-0036869",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Headhunter - Redemption (Europe)",
+          "serial": "SLES-52511",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Headhunter - Redemption (Europe) (Fr,De,Es,It)",
+          "serial": "SLES-52512",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Headhunter - Redemption (UK)",
+          "serial": "SLES-51682",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Headhunter - Redemption (USA)",
+          "serial": "SLUS-20817",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

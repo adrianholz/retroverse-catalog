@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0009995",
+  "title": "RunieStory",
+  "releases": [
+    {
+      "id": "RVR-0010217",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "RunieStory (World) (Aftermarket) (Unl)",
+          "hash": "ba5624d81e12bd6131cde70f0d9bd18a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RunieStory (World) (Aftermarket) (Unl) (Alt)",
+          "hash": "c4ac0427318b26d5a616025edfae68ac",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RunieStory (World) (GB Showdown) (Aftermarket) (Unl)",
+          "hash": "830af5154de56ec668db1dd661d4c661",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RunieStory (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "d741a2a13d654e45a9b24be6e202a32c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

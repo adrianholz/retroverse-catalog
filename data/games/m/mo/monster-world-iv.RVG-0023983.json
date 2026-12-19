@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0023983",
+  "title": "Monster World IV",
+  "year": 1994,
+  "developer": "Westone",
+  "releases": [
+    {
+      "id": "RVR-0024511",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Monster World IV (Japan)",
+          "hash": "4bbdae4e4c1e0ae2de3c49dc34f61d5c",
+          "serial": "G-5519-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster World IV (USA, Europe) (En,Ja) (Virtual Console)",
+          "hash": "2640c0b879dd52db3e328c14c36095f0",
+          "serial": "G-9999-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster World IV (World) (En,Ja) (Mega Drive Mini, Genesis Mini)",
+          "hash": "cf4f52d57063cd381977bc02d757737f",
+          "serial": "G-9999-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

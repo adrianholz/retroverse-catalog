@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0030424",
+  "title": "Jeff Wayne's The War of the Worlds",
+  "releases": [
+    {
+      "id": "RVR-0031088",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Jeff Wayne's The War of the Worlds (Europe)",
+          "serial": "SLES-00230",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jeff Wayne's The War of the Worlds (Germany)",
+          "serial": "SLES-01984",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jeff Wayne's The War of the Worlds (Italy)",
+          "serial": "SLES-01985",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jeff Wayne's The War of the Worlds (Spain)",
+          "serial": "SLES-01986",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

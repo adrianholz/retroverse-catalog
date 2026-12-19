@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041007",
+  "title": "F.E.A.R. - First Encounter Assault Recon",
+  "releases": [
+    {
+      "id": "RVR-0041671",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "F.E.A.R. - First Encounter Assault Recon (Europe) (En,Fr,Es,It)",
+          "serial": "BLES-00035",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F.E.A.R. - First Encounter Assault Recon (Germany)",
+          "serial": "BLES-00036",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F.E.A.R. - First Encounter Assault Recon (USA)",
+          "serial": "BLUS-30003",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

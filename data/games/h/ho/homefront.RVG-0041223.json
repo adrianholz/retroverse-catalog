@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041223",
+  "title": "Homefront",
+  "releases": [
+    {
+      "id": "RVR-0041887",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Homefront (Europe, Australia) (En,Fr,De,Es,It,Nl,Pl,Ru)",
+          "serial": "BLES-00962",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Homefront (Japan)",
+          "serial": "BLJS-10119",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Homefront (USA) (En,Fr,Es)",
+          "serial": "BLUS-30530",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

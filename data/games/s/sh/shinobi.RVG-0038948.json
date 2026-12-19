@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0038948",
+  "title": "Shinobi",
+  "releases": [
+    {
+      "id": "RVR-0039612",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Shinobi (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-51428",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shinobi (Japan)",
+          "serial": "SLPM-65200, SLPM-74415",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shinobi (Japan) (Taikenban)",
+          "serial": "SLPM-60192",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shinobi (Korea)",
+          "serial": "SLKA-25021",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shinobi (USA)",
+          "serial": "SLUS-20459",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shinobi (USA) (Trade Demo)",
+          "serial": "SLUS-28016",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

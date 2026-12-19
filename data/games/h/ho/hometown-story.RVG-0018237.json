@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018237",
+  "title": "Hometown Story",
+  "releases": [
+    {
+      "id": "RVR-0018488",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Hometown Story (Europe) (En,Fr,De)",
+          "serial": "CTR-P-AHXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hometown Story (Japan)",
+          "serial": "CTR-P-AHXJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hometown Story (USA)",
+          "serial": "CTR-P-AHXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

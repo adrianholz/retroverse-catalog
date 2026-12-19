@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0001228",
+  "title": "QIX",
+  "year": 1991,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0001228",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "QIX (USA)",
+          "hash": "40089153660f092b5cbb6e204efce1b7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007865",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "QIX (World)",
+          "hash": "1c94dccdfaaa0c3e1d6bda5969704885",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050491",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "QIX (USA)",
+          "hash": "9b7d9d874a93332582f34d1420e0f574",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

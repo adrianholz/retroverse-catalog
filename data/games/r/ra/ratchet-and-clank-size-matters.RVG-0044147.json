@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044147",
+  "title": "Ratchet & Clank - Size Matters",
+  "releases": [
+    {
+      "id": "RVR-0044811",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Ratchet & Clank - Size Matters (Asia)",
+          "serial": "UCAS-40145",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratchet & Clank - Size Matters (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "UCES-00420",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratchet & Clank - Size Matters (USA) (En,Fr,De,Es,It)",
+          "serial": "UCUS-98633",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

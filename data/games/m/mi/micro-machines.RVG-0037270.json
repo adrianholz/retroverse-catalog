@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037270",
+  "title": "Micro Machines",
+  "releases": [
+    {
+      "id": "RVR-0037934",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Micro Machines (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50820",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Micro Machines (USA)",
+          "serial": "SLUS-20472",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

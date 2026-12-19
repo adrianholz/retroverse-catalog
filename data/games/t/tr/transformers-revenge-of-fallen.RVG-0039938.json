@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039938",
+  "title": "Transformers - Revenge of the Fallen",
+  "releases": [
+    {
+      "id": "RVR-0040602",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Transformers - Revenge of the Fallen (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-55520",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Transformers - Revenge of the Fallen (Korea)",
+          "serial": "SLKA-25459",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Transformers - Revenge of the Fallen (USA)",
+          "serial": "SLUS-21881",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

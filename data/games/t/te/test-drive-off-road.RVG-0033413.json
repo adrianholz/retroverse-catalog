@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033413",
+  "title": "Test Drive Off-Road",
+  "releases": [
+    {
+      "id": "RVR-0034077",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Test Drive Off-Road (Europe)",
+          "serial": "SLES-00194",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Test Drive Off-Road (USA)",
+          "serial": "SLUS-00396",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

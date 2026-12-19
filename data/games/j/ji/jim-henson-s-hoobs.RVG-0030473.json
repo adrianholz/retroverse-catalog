@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0030473",
+  "title": "Jim Henson's The Hoobs",
+  "releases": [
+    {
+      "id": "RVR-0031137",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Jim Henson's The Hoobs (Europe)",
+          "serial": "SCES-03755",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jim Henson's The Hoobs (France)",
+          "serial": "SCES-03756",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jim Henson's The Hoobs (Germany)",
+          "serial": "SCES-03757",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jim Henson's The Hoobs (Spain)",
+          "serial": "SCES-03758",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

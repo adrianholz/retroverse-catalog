@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006596",
+  "title": "Power Rangers - Lightspeed Rescue",
+  "year": 2000,
+  "developer": "Mass Media",
+  "releases": [
+    {
+      "id": "RVR-0006642",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Power Rangers - Lightspeed Rescue (Europe)",
+          "hash": "92bb1bc5e6466f1944943d34d25f2daf",
+          "serial": "NPUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Rangers - Lightspeed Rescue (USA)",
+          "hash": "91d74621ddef6d37fb845b3bc7059a38",
+          "serial": "NPUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

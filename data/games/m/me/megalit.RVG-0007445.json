@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007445",
+  "title": "Megalit",
+  "year": 1991,
+  "developer": "ASCII Corporation",
+  "releases": [
+    {
+      "id": "RVR-0007578",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Megalit (Japan)",
+          "hash": "24c5cec170f19493c6013b4ccaee1e35",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Megalit (USA, Europe)",
+          "hash": "45b5142059907dbd92aaf3f8d003721b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

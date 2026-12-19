@@ -1,0 +1,50 @@
+{
+  "id": "RVG-0015704",
+  "title": "New Super Mario Bros.",
+  "year": 2006,
+  "developer": "Nintendo EAD",
+  "releases": [
+    {
+      "id": "RVR-0015954",
+      "system": "nds",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "New Super Mario Bros. (Europe) (En,Fr,De,Es,It)",
+          "serial": "A2DP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New Super Mario Bros. (Europe) (En,Fr,De,Es,It) (Wii U Virtual Console)",
+          "serial": "WUP-N-DADP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New Super Mario Bros. (Japan)",
+          "serial": "A2DJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New Super Mario Bros. (Japan) (Wii U Virtual Console)",
+          "serial": "WUP-N-DADJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New Super Mario Bros. (Korea)",
+          "serial": "A2DK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New Super Mario Bros. (USA) (Wii U Virtual Console)",
+          "serial": "WUP-N-DADE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New Super Mario Bros. (USA, Australia)",
+          "serial": "A2DE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

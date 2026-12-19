@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019999",
+  "title": "Tom Clancy's Splinter Cell - Pandora Tomorrow",
+  "releases": [
+    {
+      "id": "RVR-0020250",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Tom Clancy's Splinter Cell - Pandora Tomorrow (Europe)",
+          "serial": "DL-DOL-GT7P-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell - Pandora Tomorrow (Europe) (Fr,De,Es,It)",
+          "serial": "DL-DOL-GT7X-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell - Pandora Tomorrow (USA) (Rev 1)",
+          "serial": "DL-DOL-GT7E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032122",
+  "title": "Premier Manager 98",
+  "releases": [
+    {
+      "id": "RVR-0032786",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Premier Manager 98 (Europe)",
+          "serial": "SLES-00738",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Premier Manager 98 (Italy)",
+          "serial": "SLES-01284",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

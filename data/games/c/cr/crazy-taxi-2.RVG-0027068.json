@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027068",
+  "title": "Crazy Taxi 2",
+  "releases": [
+    {
+      "id": "RVR-0027732",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Crazy Taxi 2 (Europe) (En,Ja,Fr,De,Es)",
+          "serial": "MK-51136-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crazy Taxi 2 (Japan) (En,Ja)",
+          "serial": "HDR-0159",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crazy Taxi 2 (Japan) (Taikenban)",
+          "serial": "673-02830",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crazy Taxi 2 (USA)",
+          "serial": "51136",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

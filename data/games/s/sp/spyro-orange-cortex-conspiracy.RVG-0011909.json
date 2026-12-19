@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011909",
+  "title": "Spyro Orange - The Cortex Conspiracy",
+  "year": 2004,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0012157",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Spyro Orange - The Cortex Conspiracy (USA)",
+          "hash": "6a496546576101291a97a93846f0d9dd",
+          "serial": "BSTE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spyro Orange - The Cortex Conspiracy (USA) (Rev 1)",
+          "hash": "0cb99d064f970b580a8f0c1b87bd643b",
+          "serial": "BSTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

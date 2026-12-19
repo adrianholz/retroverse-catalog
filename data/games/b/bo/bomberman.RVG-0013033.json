@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0013033",
+  "title": "Bomberman",
+  "year": 2005,
+  "developer": "Racjin",
+  "releases": [
+    {
+      "id": "RVR-0013283",
+      "system": "nds",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Bomberman (Europe) (En,Fr,De,Es,It)",
+          "serial": "ABMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman (Japan)",
+          "serial": "ABMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman (Japan) (Rev 1)",
+          "serial": "ABMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman (USA)",
+          "serial": "ABME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

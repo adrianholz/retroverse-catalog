@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042065",
+  "title": "Saints Row IV",
+  "releases": [
+    {
+      "id": "RVR-0042729",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Saints Row IV (Australia)",
+          "serial": "BLES-01954/ANZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saints Row IV (Europe, Korea) (En,Fr,De,Es,It)",
+          "serial": "BLES-01889, BLKS-20443",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saints Row IV (Japan)",
+          "serial": "BLJS-10246, BLJS-10314",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saints Row IV (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-31205",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0049648",
+  "title": "Venture",
+  "developer": "Exidy",
+  "releases": [
+    {
+      "id": "RVR-0050356",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Venture (Europe)",
+          "hash": "345758747b893e4c9bdde8877de47788",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Venture (USA)",
+          "hash": "3e899eba0ca8cd2972da1ae5479b4f0d",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053282",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Venture (USA, Europe)",
+          "hash": "ad22023a11a3bcb107610d2af5a6be77",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

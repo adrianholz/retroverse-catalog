@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0024352",
+  "title": "Toy Story",
+  "year": 1996,
+  "developer": "Disney Interactive",
+  "releases": [
+    {
+      "id": "RVR-0024978",
+      "system": "megadrive",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Toy Story (Europe)",
+          "hash": "5992b6171bcbb7d7210b8a67db22f1cd",
+          "serial": "T-239046-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toy Story (Europe) (Toy Story Retro Roundup!)",
+          "hash": "0411a0f3bbfee0f1c5299adbc7d1cbee",
+          "serial": "T-239046-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toy Story (USA)",
+          "hash": "23dc9770c2044a05c7351cf83a139d74",
+          "serial": "T-239046-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toy Story (USA) (Toy Story Retro Roundup!)",
+          "hash": "cacf71ddf935c2440e2ec7a4f5c70e62",
+          "serial": "T-239046-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

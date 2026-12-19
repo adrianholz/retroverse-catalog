@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0003880",
+  "title": "Chester Cheetah - Wild Wild Quest",
+  "year": 1994,
+  "developer": "Kaneko",
+  "releases": [
+    {
+      "id": "RVR-0003901",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Chester Cheetah - Wild Wild Quest (USA)",
+          "hash": "e6f8389a1b055406d69812d4e901178b",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024040",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Chester Cheetah - Wild Wild Quest (USA)",
+          "hash": "e4a419078b558efedb838dc581365bf1",
+          "serial": "T-33066-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

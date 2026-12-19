@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038493",
+  "title": "Resident Evil - Code - Veronica X",
+  "releases": [
+    {
+      "id": "RVR-0039157",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Resident Evil - Code - Veronica X (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-50306",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil - Code - Veronica X (USA)",
+          "serial": "SLUS-20184, SLUS-20184GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

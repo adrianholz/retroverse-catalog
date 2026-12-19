@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0024325",
+  "title": "Tetris",
+  "year": 1989,
+  "releases": [
+    {
+      "id": "RVR-0024942",
+      "system": "megadrive",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Tetris (Japan) (En) (Mega 6)",
+          "hash": "ab307f2a1d9f7b42a49f27445f711ba3",
+          "serial": "00004007-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris (Japan) (Mega Drive Mini, Genesis Mini)",
+          "hash": "f5f0cf3a6765c50915bbb0af2c02723c",
+          "serial": "XXXXXXXX-XX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris (USA) (Mega Drive Mini, Genesis Mini)",
+          "hash": "9ffa2c2e2f57ed445490306fc367bbe5",
+          "serial": "XXXXXXXX-XX",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

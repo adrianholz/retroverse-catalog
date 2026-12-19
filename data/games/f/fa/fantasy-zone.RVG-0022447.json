@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0022447",
+  "title": "Fantasy Zone",
+  "year": 1986,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022706",
+      "system": "mastersystem",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Fantasy Zone (Japan) (En)",
+          "hash": "3a1dfad2cea111d0dbfb4a545bf3f87e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantasy Zone (World) (Rev 1)",
+          "hash": "fed8690ee5fb895c09caa8e2b879ebd6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantasy Zone (World) (Sega 3D Classics) (FM Music)",
+          "hash": "97d026fb1363665e0612dc17288742f0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

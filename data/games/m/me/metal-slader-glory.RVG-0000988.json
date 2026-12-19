@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000988",
+  "title": "Metal Slader Glory",
+  "year": 1991,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0000988",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Metal Slader Glory (Japan)",
+          "hash": "76313f6df0fecc55ee19f761b391da94",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Slader Glory (Japan) (Virtual Console)",
+          "hash": "dbb9bff88324d80213d871de165f6e8a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0007264",
+  "title": "Hyper Dunk",
+  "year": 1994,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0007374",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Hyper Dunk (Europe)",
+          "hash": "9add23b6cf3a5b76305192da693dfd21",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024315",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Hyper Dunk (Europe)",
+          "hash": "8bc39c10ed8d26d53a0f24f5daca81c8",
+          "serial": "T-95126-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

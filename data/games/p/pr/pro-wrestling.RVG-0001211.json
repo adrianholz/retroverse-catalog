@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0001211",
+  "title": "Pro Wrestling",
+  "year": 1987,
+  "releases": [
+    {
+      "id": "RVR-0001211",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Pro Wrestling (Europe)",
+          "hash": "d292d34547c4eacb9ce9f42b8992ee1f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pro Wrestling (USA)",
+          "hash": "9d19a9edfd95f1c240ea4b8f728b59a0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pro Wrestling (USA) (Rev 1)",
+          "hash": "1696622370dc54399e55c85ef8605241",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

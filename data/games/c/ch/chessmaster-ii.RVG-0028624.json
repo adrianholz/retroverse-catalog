@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028624",
+  "title": "Chessmaster II",
+  "releases": [
+    {
+      "id": "RVR-0029288",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Chessmaster II (Europe)",
+          "serial": "SLES-02117",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chessmaster II (USA)",
+          "serial": "SLUS-00886",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

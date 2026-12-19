@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034260",
+  "title": "Amagami",
+  "releases": [
+    {
+      "id": "RVR-0034924",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Amagami (Japan)",
+          "serial": "SLPS-25918",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Amagami (Japan) (ebKore Plus)",
+          "serial": "SLPS-25987, SLPS-25989",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010367",
+  "title": "Back to Stone",
+  "year": 2006,
+  "developer": "Hidden Floor",
+  "releases": [
+    {
+      "id": "RVR-0010590",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Back to Stone (Europe) (En,Fr)",
+          "hash": "51617256ac8453f10b9ed40e22a1aaf6",
+          "serial": "BBCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Back to Stone (USA) (En,Fr)",
+          "hash": "adc583b26cef3920fb9ffd152aeb98dd",
+          "serial": "BBCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

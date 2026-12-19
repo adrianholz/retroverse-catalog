@@ -1,0 +1,60 @@
+{
+  "id": "RVG-0003660",
+  "title": "ActRaiser",
+  "year": 1990,
+  "developer": "Quintet",
+  "releases": [
+    {
+      "id": "RVR-0003671",
+      "system": "snes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "ActRaiser (Europe)",
+          "hash": "9b36075b53dec1a506b1f9334e670c63",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ActRaiser (France)",
+          "hash": "4d7084efdaac42131bf9c68fad358ebd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ActRaiser (Germany)",
+          "hash": "fd56459aba757c35b9892aede9d24304",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ActRaiser (Japan) (Virtual Console)",
+          "hash": "008c5c802e310a40cd9f914bf8363f1a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ActRaiser (USA)",
+          "hash": "635d5d7dd2aad4768412fbae4a32fd6e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ActRaiser (USA) (Arcade)",
+          "hash": "e455726b8c2e237bbcfa81e68fb59599",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Actraiser (Japan)",
+          "hash": "3cb1a7ae9fd34a56015f752fd138070e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Actraiser (Japan) (5-14)",
+          "hash": "16db3fd1ada3dca5b5f6b1b56c804657",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Actraiser (Japan) (9-12)",
+          "hash": "1151741068304ec8a1e9df033ccf8bd7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005019",
+  "title": "The Ren & Stimpy Show - Time Warp",
+  "year": 1994,
+  "developer": "Sculptured Software",
+  "releases": [
+    {
+      "id": "RVR-0005053",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Ren & Stimpy Show, The - Time Warp (Europe)",
+          "hash": "e7ee7307273b241f010f31a9fd9e8b90",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ren & Stimpy Show, The - Time Warp (USA)",
+          "hash": "ed49865ebe805577613453317572f5bf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

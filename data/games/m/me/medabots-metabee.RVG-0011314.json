@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0011314",
+  "title": "Medabots - Metabee",
+  "year": 2002,
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0011553",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Medabots - Metabee (Europe)",
+          "hash": "94ce0a59f8a6a0ec40b51ef13cfe0aa0",
+          "serial": "A8BP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medabots - Metabee (Europe) (Virtual Console)",
+          "hash": "5036b4887c2a72fa5632dd4d19621cd3",
+          "serial": "A8BP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medabots - Metabee (Spain)",
+          "hash": "89a8ea77fc2169dd5aa0209e4c485b7c",
+          "serial": "A8BS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medabots - Metabee (USA)",
+          "hash": "b186a9ba291a156c45640cb3c6b8a710",
+          "serial": "A8BE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medabots - Metabee (USA) (Virtual Console)",
+          "hash": "b107d6671edc1721663b451836df0753",
+          "serial": "A8BE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

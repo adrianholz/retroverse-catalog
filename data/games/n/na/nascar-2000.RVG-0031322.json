@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031322",
+  "title": "NASCAR 2000",
+  "releases": [
+    {
+      "id": "RVR-0031986",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NASCAR 2000 (Europe)",
+          "serial": "SLES-02191",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NASCAR 2000 (USA)",
+          "serial": "SLUS-00962",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

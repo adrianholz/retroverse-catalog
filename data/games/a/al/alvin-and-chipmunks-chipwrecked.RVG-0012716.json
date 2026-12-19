@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012716",
+  "title": "Alvin and the Chipmunks - Chipwrecked",
+  "releases": [
+    {
+      "id": "RVR-0012966",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Alvin and the Chipmunks - Chipwrecked (Europe)",
+          "serial": "B7ZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alvin and the Chipmunks - Chipwrecked (Europe) (Fr,De,Es,It)",
+          "serial": "B7ZX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alvin and the Chipmunks - Chipwrecked (USA) (En,Fr)",
+          "serial": "B7ZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

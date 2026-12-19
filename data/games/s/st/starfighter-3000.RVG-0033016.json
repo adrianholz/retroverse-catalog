@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033016",
+  "title": "StarFighter 3000",
+  "releases": [
+    {
+      "id": "RVR-0033680",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "StarFighter 3000 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-00293",
+          "source": "libretro-database"
+        },
+        {
+          "name": "StarFighter 3000 (Japan)",
+          "serial": "SLPS-00487",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

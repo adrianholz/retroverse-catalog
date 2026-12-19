@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048474",
+  "title": "Wallaby!!",
+  "year": 1990,
+  "developer": "Tenky",
+  "releases": [
+    {
+      "id": "RVR-0049166",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Wallaby!! (Japan)",
+          "hash": "597331c0b7cf491d042a055ed1e2ab9e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wallaby!! (Japan) (Wii U Virtual Console)",
+          "hash": "37701ac2f3ec40d21a75c2aa879a5f57",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

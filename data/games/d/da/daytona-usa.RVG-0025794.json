@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0025794",
+  "title": "Daytona USA",
+  "releases": [
+    {
+      "id": "RVR-0026458",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Daytona USA (Europe)",
+          "serial": "MK81200-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Daytona USA (Europe) (2S)",
+          "serial": "MK81200-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Daytona USA (Japan)",
+          "serial": "GS-9013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Daytona USA (USA)",
+          "serial": "81200, 81606",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

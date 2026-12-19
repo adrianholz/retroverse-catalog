@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011748",
+  "title": "SD Gundam Force",
+  "year": 2004,
+  "developer": "Tom Create",
+  "releases": [
+    {
+      "id": "RVR-0011992",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "SD Gundam Force (Japan) (En)",
+          "hash": "39de567a848af58c088c621c89007c4e",
+          "serial": "BG4J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SD Gundam Force (USA)",
+          "hash": "9530a3e226b2fdfbfb8fd72242793635",
+          "serial": "BGEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

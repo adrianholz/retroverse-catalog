@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003941",
+  "title": "Daffy Duck - The Marvin Missions",
+  "year": 1993,
+  "developer": "Sunsoft",
+  "releases": [
+    {
+      "id": "RVR-0003964",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Daffy Duck - The Marvin Missions (Europe)",
+          "hash": "9e69c8ea3d82c7120099f5252ccc72ca",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Daffy Duck - The Marvin Missions (USA)",
+          "hash": "b4939c92787efefd6b48aede08973d84",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

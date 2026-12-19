@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0047578",
+  "title": "Rise of the Tomb Raider",
+  "releases": [
+    {
+      "id": "RVR-0048242",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Rise of the Tomb Raider (Brazil) (En,Nl,Pt,Pl)",
+          "serial": "SQ-2083",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rise of the Tomb Raider (Europe) (En,De,It,Nl)",
+          "serial": "SQ-2083",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rise of the Tomb Raider (Europe) (En,Es,Nl,Ru)",
+          "serial": "SQ-2083",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rise of the Tomb Raider (USA, Europe) (En,Fr,Es,Nl)",
+          "serial": "SQ-2083",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

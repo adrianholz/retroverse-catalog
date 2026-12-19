@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011721",
+  "title": "Robot Wars - Advanced Destruction",
+  "year": 2001,
+  "developer": "Crawfish Interactive",
+  "releases": [
+    {
+      "id": "RVR-0011964",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Robot Wars - Advanced Destruction (Europe) (En,Fr,De,Es,It)",
+          "hash": "e506cc1b94ab876b7cae86d4ad42a600",
+          "serial": "ARWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robot Wars - Advanced Destruction (USA)",
+          "hash": "677a6cc065d29722f5ce39cfecf863ec",
+          "serial": "ARUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031902",
+  "title": "Pitball",
+  "releases": [
+    {
+      "id": "RVR-0032566",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Pitball (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-00201",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pitball (Japan)",
+          "serial": "SLPS-00607",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pitball (USA)",
+          "serial": "SLUS-00146",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

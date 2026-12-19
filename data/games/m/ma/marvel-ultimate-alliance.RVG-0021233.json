@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021233",
+  "title": "Marvel - Ultimate Alliance",
+  "releases": [
+    {
+      "id": "RVR-0021484",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Marvel - Ultimate Alliance (Europe) (En,It)",
+          "serial": "RVL-RMUP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel - Ultimate Alliance (Japan)",
+          "serial": "RVL-RMUJ-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel - Ultimate Alliance (USA)",
+          "serial": "RVL-RMUE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

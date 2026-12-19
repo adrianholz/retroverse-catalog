@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0018685",
+  "title": "Pokemon Ultra Sun",
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0018936",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Pokemon Ultra Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)",
+          "serial": "CTR-P-A2AA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Ultra Sun (Taiwan) (En,Ja,Fr,De,Es,It,Zh-Hant,Zh-Hans,Ko)",
+          "serial": "CTR-P-A2AA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Ultra Sun (USA) (En,Ja,Fr,De,Es,It,Zh,Ko)",
+          "serial": "CTR-P-A2AA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042593",
+  "title": "Zone of the Enders HD Collection",
+  "releases": [
+    {
+      "id": "RVR-0043257",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Zone of the Enders HD Collection (Australia) (En,Fr,De,Es,It)",
+          "serial": "BLES-01554/ANZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zone of the Enders HD Collection (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01756",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zone of the Enders HD Collection (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-30937",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

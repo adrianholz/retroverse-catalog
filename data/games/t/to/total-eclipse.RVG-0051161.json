@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0051161",
+  "title": "Total Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0051963",
+      "system": "3do",
+      "versions": [
+        {
+          "name": "Total Eclipse (Europe) (61203-C)",
+          "serial": "61203-C",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Total Eclipse (Europe) (DFJN5015ZAZ)",
+          "serial": "DFJN5015ZAZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Total Eclipse (Japan)",
+          "serial": "FZ-JJ9DS1-CD, FZ-SJ1852",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Total Eclipse (Korea)",
+          "serial": "GDT-GA-071",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

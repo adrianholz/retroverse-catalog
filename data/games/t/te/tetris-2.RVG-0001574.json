@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0001574",
+  "title": "Tetris 2",
+  "year": 1993,
+  "releases": [
+    {
+      "id": "RVR-0001574",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Tetris 2 (Europe)",
+          "hash": "c37ef39ead3552a99463ebd34180d510",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris 2 (USA)",
+          "hash": "3b697df25030ec1375d26c6d3985eee3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

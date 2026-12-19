@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004873",
+  "title": "Pachinko Fan - Shouri Sengen",
+  "year": 1994,
+  "developer": "Pow",
+  "releases": [
+    {
+      "id": "RVR-0004904",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Pachinko Fan - Shouri Sengen (Japan)",
+          "hash": "cfe449f8d7df1300d64c180c4bc51e58",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pachinko Fan - Shouri Sengen (Japan) (Rev 1)",
+          "hash": "0e93969bfb0054612d1c91b296e8eb1f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

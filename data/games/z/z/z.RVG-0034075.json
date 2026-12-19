@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0034075",
+  "title": "Z",
+  "releases": [
+    {
+      "id": "RVR-0034739",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Z (Europe)",
+          "serial": "SCES-00600",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Z (France)",
+          "serial": "SCES-00601",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Z (Germany)",
+          "serial": "SCES-00602",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Z (Italy)",
+          "serial": "SCES-00603",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Z (Spain)",
+          "serial": "SCES-00604",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

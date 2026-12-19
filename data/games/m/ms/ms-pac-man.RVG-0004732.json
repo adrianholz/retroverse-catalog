@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004732",
+  "title": "Ms. Pac-Man",
+  "year": 1996,
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0004762",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Ms. Pac-Man (Europe)",
+          "hash": "a9f9eb32292e38598c3e2068a304a482",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ms. Pac-Man (USA)",
+          "hash": "f62625b0f5b12482d31f2fc5e7097410",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

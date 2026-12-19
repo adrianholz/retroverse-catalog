@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0000191",
+  "title": "Bomberman",
+  "year": 1989,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0000191",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Bomberman (Japan) (En)",
+          "hash": "3ae07fd3a5ffa14223e9c4dd3d28a1a3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman (Japan) (En) (Super Bomberman Collection)",
+          "hash": "e56e41e7a91c3bce93c8d87ce4007022",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman (USA)",
+          "hash": "0f9c8d3d3099c70368411f6df9ef49c1",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0048861",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Bomberman (Japan) (En)",
+          "hash": "4bece0e426eec02f894399219f1951cf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman (USA)",
+          "hash": "22945308eb41396f39c00444be9f251f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman (USA) (Bomberman Collection)",
+          "hash": "ee98dbf64d0e9e1d30b781dc84e6c485",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

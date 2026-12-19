@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028169",
+  "title": "Armored Core - Project Phantasma",
+  "releases": [
+    {
+      "id": "RVR-0028833",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Armored Core - Project Phantasma (Japan)",
+          "serial": "SLPS-01130",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core - Project Phantasma (Japan) (PlayStation the Best)",
+          "serial": "SLPS-91110, SLPS-91424",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core - Project Phantasma (Japan) (Rev 1)",
+          "serial": "SLPS-01130",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core - Project Phantasma (USA)",
+          "serial": "SLUS-00670",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

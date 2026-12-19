@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0009508",
+  "title": "Xtreme Sports",
+  "year": 2000,
+  "developer": "Wayforward",
+  "releases": [
+    {
+      "id": "RVR-0009730",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Xtreme Sports (USA)",
+          "hash": "af1d1e17a5c568df796f4004be872649",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xtreme Sports (World) (Limited Run Games)",
+          "hash": "e384f3789ef10051159217048c62fb16",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xtreme Sports (World) (Switch)",
+          "hash": "734f49ccbe8c131bf38e584a00ce7391",
+          "serial": "BXGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0030049",
+  "title": "Guardian's Crusade",
+  "releases": [
+    {
+      "id": "RVR-0030713",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Guardian's Crusade (Europe)",
+          "serial": "SLES-01793",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guardian's Crusade (France)",
+          "serial": "SLES-01799",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guardian's Crusade (Germany)",
+          "serial": "SLES-01800",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guardian's Crusade (Italy)",
+          "serial": "SLES-01801",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guardian's Crusade (USA)",
+          "serial": "SLUS-00811",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

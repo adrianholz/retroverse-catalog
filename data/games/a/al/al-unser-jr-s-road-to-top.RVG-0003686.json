@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003686",
+  "title": "Al Unser Jr.'s Road to the Top",
+  "year": 1994,
+  "developer": "Radical Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0003699",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Al Unser Jr.'s Road to the Top (Europe)",
+          "hash": "f086b3c1c0b2dde6963d254f4cdf7ef2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Al Unser Jr.'s Road to the Top (USA)",
+          "hash": "48b9b7110373b958128b41daeebf45fb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

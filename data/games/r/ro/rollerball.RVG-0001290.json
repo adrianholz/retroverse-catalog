@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001290",
+  "title": "Rollerball",
+  "year": 1988,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0001290",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Rollerball (Australia)",
+          "hash": "1e822acdca64b3bdbf39f3bdbb20265b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rollerball (Japan)",
+          "hash": "1fd0b4a5e837264fcdfe3bb80840e79e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rollerball (USA)",
+          "hash": "395dde2ac8d9b411a78b011ca5fa69a6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

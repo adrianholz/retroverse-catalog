@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0012341",
+  "title": "GB-A TV Tuner PAL",
+  "releases": [
+    {
+      "id": "RVR-0012591",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "GB-A TV Tuner PAL (China) (v1.3) (Unl)",
+          "hash": "a48cfab18f650815c7152f55d9727946",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GB-A TV Tuner PAL (China) (v2.0) (Unl)",
+          "hash": "f06ab1aa70bde5cddd63b0ae6ba02712",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

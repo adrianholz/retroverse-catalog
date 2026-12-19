@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040946",
+  "title": "Dungeon Siege III",
+  "releases": [
+    {
+      "id": "RVR-0041610",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dungeon Siege III (Europe, Korea) (En,Fr,De,Es,It)",
+          "serial": "BLES-01161, BLKS-20284",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dungeon Siege III (Japan)",
+          "serial": "BLJM-60370",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dungeon Siege III (USA) (En,Fr,Es)",
+          "serial": "BLUS-30510",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

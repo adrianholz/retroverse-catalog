@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039523",
+  "title": "Suikoden V",
+  "releases": [
+    {
+      "id": "RVR-0040187",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Suikoden V (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-54087",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Suikoden V (USA)",
+          "serial": "SLUS-21291",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041145",
+  "title": "Grand Theft Auto - San Andreas",
+  "releases": [
+    {
+      "id": "RVR-0041809",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Grand Theft Auto - San Andreas (Europe) (En,Fr,De,Es,It,Ru)",
+          "serial": "BLES-02219",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - San Andreas (Japan)",
+          "serial": "BLJM-61327",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - San Andreas (USA, Canada) (En,Fr,De,Es,It,Ru)",
+          "serial": "BLUS-31584",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

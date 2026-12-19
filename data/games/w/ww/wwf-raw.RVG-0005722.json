@@ -1,0 +1,49 @@
+{
+  "id": "RVG-0005722",
+  "title": "WWF Raw",
+  "year": 1994,
+  "developer": "Sculptured Software",
+  "releases": [
+    {
+      "id": "RVR-0005765",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "WWF Raw (Europe)",
+          "hash": "c9621e6293ab2de3fe03439ba09969a2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF Raw (USA)",
+          "hash": "6852754ebd4115e1db335b6492586c8b",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025027",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "WWF RAW (World)",
+          "hash": "3b32cc6423b20288c83b680abd068a1d",
+          "serial": "T-081316-00",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025677",
+      "system": "sega32x",
+      "versions": [
+        {
+          "name": "WWF Raw (World)",
+          "hash": "b3788f861803d21cfa0e559695835f44",
+          "serial": "T-8103B-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

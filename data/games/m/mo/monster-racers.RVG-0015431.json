@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015431",
+  "title": "Monster Racers",
+  "releases": [
+    {
+      "id": "RVR-0015681",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Monster Racers (Japan)",
+          "serial": "CXMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Racers (USA) (En,Fr,Es)",
+          "serial": "CXME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

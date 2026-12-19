@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039409",
+  "title": "Spectral vs. Generation",
+  "releases": [
+    {
+      "id": "RVR-0040073",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Spectral vs. Generation (Europe)",
+          "serial": "SLES-54687",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spectral vs. Generation (Japan)",
+          "serial": "SLPM-62727",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

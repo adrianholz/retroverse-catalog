@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042289",
+  "title": "Start the Party!",
+  "releases": [
+    {
+      "id": "RVR-0042953",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Start the Party! (Asia) (En,Zh)",
+          "serial": "BCAS-20135, BCKS-10140",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Start the Party! (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-00969",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Start the Party! (UK)",
+          "serial": "BCES-00747",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Start the Party! (USA) (En,Fr,Es,Pt)",
+          "serial": "BCUS-98220",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

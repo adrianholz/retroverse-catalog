@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0009181",
+  "title": "Pro Pool",
+  "developer": "Blade Interactive Studios",
+  "releases": [
+    {
+      "id": "RVR-0009397",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Pro Pool (Europe) (En,Fr,De)",
+          "hash": "87b211fe7e0b8080961ddd26245ca1a5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pro Pool (USA) (En,Fr,De)",
+          "hash": "be116ebc3666cd9de17ec00cc9f74d02",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

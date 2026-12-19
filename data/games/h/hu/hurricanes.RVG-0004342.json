@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004342",
+  "title": "Hurricanes",
+  "year": 1994,
+  "developer": "Probe Software",
+  "releases": [
+    {
+      "id": "RVR-0004370",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Hurricanes (Europe)",
+          "hash": "08a9aeaa3004f5d2bcbe9d2595433471",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hurricanes (USA)",
+          "hash": "3838ba14b7c686c9f4da9a0da6f48c11",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

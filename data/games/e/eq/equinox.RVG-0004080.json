@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004080",
+  "title": "Equinox",
+  "year": 1993,
+  "developer": "Software Creations",
+  "releases": [
+    {
+      "id": "RVR-0004103",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Equinox (Europe)",
+          "hash": "cab818ef062547dd0c6fa679435809cc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Equinox (USA)",
+          "hash": "2aef2ef396e58d2253614eee2a801b51",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

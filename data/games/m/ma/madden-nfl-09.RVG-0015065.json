@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015065",
+  "title": "Madden NFL 09",
+  "releases": [
+    {
+      "id": "RVR-0015315",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Madden NFL 09 (Europe)",
+          "serial": "CMDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 09 (USA)",
+          "serial": "CMDE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 09 (USA) (Rev 1)",
+          "serial": "CMDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

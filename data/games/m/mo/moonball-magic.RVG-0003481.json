@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0003481",
+  "title": "Moonball Magic",
+  "year": 1988,
+  "developer": "System Sacom",
+  "releases": [
+    {
+      "id": "RVR-0003489",
+      "system": "fds",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Moonball Magic (Japan) (Disk Writer)",
+          "hash": "bced9dddfebb4fba421f671eeff61aab",
+          "serial": "MBM",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

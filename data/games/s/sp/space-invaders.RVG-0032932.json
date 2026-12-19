@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032932",
+  "title": "Space Invaders",
+  "releases": [
+    {
+      "id": "RVR-0033596",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Space Invaders (Europe)",
+          "serial": "SLES-02144",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Invaders (Japan)",
+          "serial": "SLPS-00940",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Invaders (USA)",
+          "serial": "SLUS-00928",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

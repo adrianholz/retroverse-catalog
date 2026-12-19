@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0008584",
+  "title": "Diva Starz",
+  "year": 2001,
+  "developer": "Dice",
+  "releases": [
+    {
+      "id": "RVR-0008783",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Diva Starz (Europe)",
+          "hash": "3ed4d88927e2ea0d4f75826f1b60d4a1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Diva Starz (France)",
+          "hash": "6bd1dea9af1ed4356c23043cb8af91ae",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Diva Starz (Germany)",
+          "hash": "f012b129cebd445c8b63f4ddc475bb26",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

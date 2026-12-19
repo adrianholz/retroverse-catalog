@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044422",
+  "title": "Star Wars - Battlefront II",
+  "releases": [
+    {
+      "id": "RVR-0045086",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Star Wars - Battlefront II (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "ULES-00183",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Battlefront II (Japan)",
+          "serial": "ULJM-05060",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Battlefront II (USA)",
+          "serial": "ULUS-10053, ULUS-10053GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

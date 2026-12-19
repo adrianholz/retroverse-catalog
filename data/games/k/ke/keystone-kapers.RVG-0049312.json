@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0049312",
+  "title": "Keystone Kapers",
+  "developer": "Activision",
+  "releases": [
+    {
+      "id": "RVR-0050013",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Keystone Kapers (USA)",
+          "hash": "be929419902e21bd7830a7a7d746195d",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050468",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Keystone Kapers (USA)",
+          "hash": "f25a084754ea4d37c2fb1dc8ca6dc51b",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053203",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Keystone Kapers (USA)",
+          "hash": "7fc266ca1e05305c7d0244f663495f7d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

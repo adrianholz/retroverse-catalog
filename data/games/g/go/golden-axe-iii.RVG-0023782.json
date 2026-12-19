@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0023782",
+  "title": "Golden Axe III",
+  "year": 1993,
+  "releases": [
+    {
+      "id": "RVR-0024274",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Golden Axe III (Europe) (Virtual Console)",
+          "hash": "932a2ffb998e59d6bf9292566dfc2a63",
+          "serial": "00004093-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golden Axe III (Japan) (En)",
+          "hash": "7d9f963c9c2e22b542516edd03ada6f6",
+          "serial": "00004093-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

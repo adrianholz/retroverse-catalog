@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0006376",
+  "title": "Excitebike 64",
+  "year": 2000,
+  "developer": "Left Field Productions",
+  "releases": [
+    {
+      "id": "RVR-0006422",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Excitebike 64 (Europe)",
+          "hash": "8fa253fd69b73df9a831ef2f731491f2",
+          "serial": "NMXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Excitebike 64 (Japan)",
+          "hash": "bf15a61aff71c93bf5e05243f57bca1d",
+          "serial": "NMXJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Excitebike 64 (USA)",
+          "hash": "7200d1c1cf489fafff767729f215e6e6",
+          "serial": "NMXE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Excitebike 64 (USA) (LodgeNet)",
+          "hash": "bc34b1aabd1109593abf9cf017573201",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Excitebike 64 (USA) (Rev 1)",
+          "hash": "21954e4e404d9e87dbdb87dd309f3e94",
+          "serial": "NMXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

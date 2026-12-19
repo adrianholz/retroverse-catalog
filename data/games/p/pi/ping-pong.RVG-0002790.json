@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002790",
+  "title": "Ping Pong",
+  "releases": [
+    {
+      "id": "RVR-0002790",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Ping Pong (Hong Kong) (En) (Aftermarket) (Unl)",
+          "hash": "5b89810dd660e0532b27abc9b8a2a3bb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ping Pong (Hong Kong) (En) (v1.1) (Aftermarket) (Unl)",
+          "hash": "14ef3a7065ae1783004e1ec12e9ba4a0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

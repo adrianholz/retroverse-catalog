@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0043872",
+  "title": "Namco Museum",
+  "year": 2005,
+  "releases": [
+    {
+      "id": "RVR-0044536",
+      "system": "psp",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Namco Museum (Japan, Asia)",
+          "serial": "UCAS-40166, ULJS-00012, ULJS-19006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum (Korea)",
+          "serial": "UCKS-45005",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

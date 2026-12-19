@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010716",
+  "title": "Drill Dozer",
+  "year": 2006,
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0010947",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Drill Dozer (Europe) (En,Fr,De,Es,It) (Virtual Console)",
+          "hash": "2286cf9c0253344a19ccc19a36ea293f",
+          "serial": "V49P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Drill Dozer (USA)",
+          "hash": "14dab12e795098988d46b96885170538",
+          "serial": "V49E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

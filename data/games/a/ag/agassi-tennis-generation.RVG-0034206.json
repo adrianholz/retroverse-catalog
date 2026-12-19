@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034206",
+  "title": "Agassi Tennis Generation",
+  "releases": [
+    {
+      "id": "RVR-0034870",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Agassi Tennis Generation (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52125",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Agassi Tennis Generation (USA)",
+          "serial": "SLUS-20446",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

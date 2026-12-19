@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0036089",
+  "title": "Gungrave O.D.",
+  "releases": [
+    {
+      "id": "RVR-0036753",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Gungrave O.D. (Asia)",
+          "serial": "SCAJ-20082",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gungrave O.D. (Japan)",
+          "serial": "SLPM-65492",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gungrave O.D. (Japan) (Taikenban)",
+          "serial": "SLPM-60218",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gungrave O.D. (Korea)",
+          "serial": "SCKA-20026",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

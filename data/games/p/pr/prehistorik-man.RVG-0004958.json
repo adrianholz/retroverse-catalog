@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004958",
+  "title": "Prehistorik Man",
+  "year": 1996,
+  "developer": "Titus France",
+  "releases": [
+    {
+      "id": "RVR-0004991",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Prehistorik Man (Europe) (En,Fr,De)",
+          "hash": "90c3bfef7e6d3c54b23521250d514c69",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prehistorik Man (USA) (En,Fr,Es)",
+          "hash": "fbe14d670f28fa5c67c00dc551204838",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

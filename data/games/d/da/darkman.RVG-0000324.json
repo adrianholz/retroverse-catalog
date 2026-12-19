@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0000324",
+  "title": "Darkman",
+  "year": 1991,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0000324",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Darkman (Europe)",
+          "hash": "23214400222f2fc946b8aca148268a32",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Darkman (USA)",
+          "hash": "1af3892e97a8253784778e0d3a190d83",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007123",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Darkman (USA, Europe)",
+          "hash": "849c5fe4002dd4240020e9ec84c8dc29",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0012055",
+  "title": "Tony Hawk's Downhill Jam",
+  "year": 2006,
+  "releases": [
+    {
+      "id": "RVR-0012305",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Tony Hawk's Downhill Jam (Europe) (En,Fr,De,Es,It)",
+          "hash": "a6c6879b9dcf9a67991f4cf81462498c",
+          "serial": "BXSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Downhill Jam (USA)",
+          "hash": "4088fad3d25305c46072b8865e095eef",
+          "serial": "BXSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0031433",
+  "title": "Namco Museum Vol. 1",
+  "releases": [
+    {
+      "id": "RVR-0032097",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Namco Museum Vol. 1 (Europe)",
+          "serial": "SCES-00243",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum Vol. 1 (Japan)",
+          "serial": "SLPS-00107, SLPS-91158",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum Vol. 1 (USA)",
+          "serial": "SLUS-00215",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum Vol. 1 (USA) (Rev 1)",
+          "serial": "SLUS-00215",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0044540",
+  "title": "Tekken 6",
+  "releases": [
+    {
+      "id": "RVR-0045204",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Tekken 6 (Asia) (En,Ja,Fr,De,Es,It,Ko,Ru)",
+          "serial": "ULAS-42214",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken 6 (Europe) (En,Ja,Fr,De,Es,It,Ko,Ru)",
+          "serial": "ULES-01376",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken 6 (Japan) (En,Ja,Fr,De,Es,It,Ko,Ru)",
+          "serial": "ULJS-19054",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken 6 (Korea) (En,Ja,Fr,De,Es,It,Ko,Ru)",
+          "serial": "ULKS-46235",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken 6 (USA) (En,Ja,Fr,De,Es,It,Ko,Ru)",
+          "serial": "ULUS-10466",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

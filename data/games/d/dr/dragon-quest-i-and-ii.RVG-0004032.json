@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0004032",
+  "title": "Dragon Quest I & II",
+  "year": 1999,
+  "developer": "Enix",
+  "releases": [
+    {
+      "id": "RVR-0004055",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Dragon Quest I & II (Japan)",
+          "hash": "1def71b5557cc6bb7402281d888cae80",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008815",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Dragon Quest I & II (Japan) (SGB Enhanced) (GB Compatible)",
+          "hash": "5045139eb57b9d6cdfa1366f473a1e4c",
+          "serial": "AEDJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

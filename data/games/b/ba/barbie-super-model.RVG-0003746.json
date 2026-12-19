@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0003746",
+  "title": "Barbie - Super Model",
+  "year": 1993,
+  "developer": "Tahoe",
+  "releases": [
+    {
+      "id": "RVR-0003761",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Barbie - Super Model (USA)",
+          "hash": "fdecc2c3cb3c351dad5d54da7999d3c0",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023936",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Barbie Super Model (USA)",
+          "hash": "57705b055973733e8b9c25373a80f28c",
+          "serial": "T-112026-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029431",
+  "title": "Epidemic",
+  "releases": [
+    {
+      "id": "RVR-0030095",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Epidemic (Europe)",
+          "serial": "SCES-00393",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Epidemic (USA)",
+          "serial": "SCUS-94152",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

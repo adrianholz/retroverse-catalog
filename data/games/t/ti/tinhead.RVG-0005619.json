@@ -1,0 +1,50 @@
+{
+  "id": "RVG-0005619",
+  "title": "Tinhead",
+  "year": 1994,
+  "developer": "MicroProse",
+  "releases": [
+    {
+      "id": "RVR-0005660",
+      "system": "snes",
+      "year": 2019,
+      "versions": [
+        {
+          "name": "Tinhead (Europe) (Proto)",
+          "hash": "15bf8dd13e3d155739f8103b8934cc80",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tinhead (World) (Piko Interactive)",
+          "hash": "44d4b21f9bb5f77e31eaa489e02a157c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024955",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Tinhead (USA)",
+          "hash": "18763de130d8fa52a8dabbcafa8e7185",
+          "serial": "T-124036-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tinhead (USA) (Rev 1)",
+          "hash": "d34ef4204796611afaf39ca1a4600d5a",
+          "serial": "T-119236-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tinhead (World) (QUByte Classics)",
+          "hash": "4b1a2a333a73299e83bbccd679f8560e",
+          "serial": "T-124036-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010241",
+  "title": "2 Games in 1 - Scooby-Doo! - Mystery Mayhem + Scooby-Doo and the Cyber Chase",
+  "year": 2005,
+  "developer": "Artificial Mind & Movement / Software Creations",
+  "releases": [
+    {
+      "id": "RVR-0010463",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "2 Games in 1 - Scooby-Doo! - Mystery Mayhem + Scooby-Doo and the Cyber Chase (Europe) (En,Fr,De+En)",
+          "hash": "5294d185a38489831f0acb78aba1030b",
+          "serial": "BCVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "2 Games in 1 - Scooby-Doo! - Mystery Mayhem + Scooby-Doo and the Cyber Chase (USA) (En,Fr,De+En)",
+          "hash": "7bd5ae371d67113ad2c01109607b418b",
+          "serial": "BCVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

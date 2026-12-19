@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032912",
+  "title": "Soul Edge",
+  "releases": [
+    {
+      "id": "RVR-0033576",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Soul Edge (Japan)",
+          "serial": "SLPS-00555",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soul Edge (Japan) (Gentei Box)",
+          "serial": "SLPS-00545",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soul Edge (Japan) (Rev 1)",
+          "serial": "SLPS-91168, SLPS-91454",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

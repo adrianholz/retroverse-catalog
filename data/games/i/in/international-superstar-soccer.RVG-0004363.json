@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004363",
+  "title": "International Superstar Soccer",
+  "year": 1995,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0004391",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "International Superstar Soccer (Europe)",
+          "hash": "5d1059e670e9a2a564a5d2520b0d50d8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "International Superstar Soccer (USA)",
+          "hash": "c49738f77917e22207568aa69acb20a4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

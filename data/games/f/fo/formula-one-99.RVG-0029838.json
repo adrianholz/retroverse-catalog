@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0029838",
+  "title": "Formula One 99",
+  "releases": [
+    {
+      "id": "RVR-0030502",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Formula One 99 (Europe) (En,Es,Fi)",
+          "serial": "SCES-02222",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula One 99 (Europe) (En,Fr,De,It)",
+          "serial": "SCES-01979",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula One 99 (Japan)",
+          "serial": "SCPS-10101",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula One 99 (USA, Canada) (En,Fr,Es)",
+          "serial": "SLUS-00870, SLUS-00870C",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

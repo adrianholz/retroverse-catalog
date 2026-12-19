@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0005974",
+  "title": "BS Dragon Quest I",
+  "developer": "Chunsoft",
+  "releases": [
+    {
+      "id": "RVR-0006020",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "BS Dragon Quest I (Japan) (Rev 1) (SoundLink)",
+          "hash": "3387c4ae734f15ac8bcd6b54b0219844",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BS Dragon Quest I (Japan) (Rev 2) (SoundLink)",
+          "hash": "cd9169ae35246def5ac06a7b7014df5a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BS Dragon Quest I (Japan) (SoundLink)",
+          "hash": "90d346898acf5fc9e610ea8a159a2e69",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

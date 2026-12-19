@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041472",
+  "title": "Mafia II",
+  "releases": [
+    {
+      "id": "RVR-0042136",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Mafia II (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00521",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mafia II (Europe) (Pl,Ru,Cs)",
+          "serial": "BLES-00940",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mafia II (Japan)",
+          "serial": "BLJM-60270",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mafia II (UK)",
+          "serial": "BLES-00955",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mafia II (USA, Asia)",
+          "serial": "BLAS-50223, BLUS-30281",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

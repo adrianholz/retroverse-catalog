@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005587",
+  "title": "Teenage Mutant Ninja Turtles - Turtles in Time",
+  "year": 1992,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0005627",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Teenage Mutant Ninja Turtles - Turtles in Time (Japan)",
+          "hash": "d5863df08bbb62fdc5fae32a07ed580b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles - Turtles in Time (Japan) (The Cowabunga Collection)",
+          "hash": "492c168e243685c6a7ba67096ac25eb2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019795",
+  "title": "P.N. 03",
+  "releases": [
+    {
+      "id": "RVR-0020046",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "P.N. 03 (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GPNP-EUR, DL-DOL-GPNP-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "P.N. 03 (Japan)",
+          "serial": "DL-DOL-GPNJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "P.N. 03 (Japan) (Demo Eizou)",
+          "serial": "DL-DOL-DPNJ-DIS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "P.N. 03 (USA)",
+          "serial": "DL-DOL-GPNE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

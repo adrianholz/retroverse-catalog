@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0022018",
+  "title": "Tomb Raider - Underworld",
+  "releases": [
+    {
+      "id": "RVR-0022269",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Tomb Raider - Underworld (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RH8P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider - Underworld (Japan)",
+          "serial": "RVL-RH8J-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider - Underworld (USA) (En,Fr,Es)",
+          "serial": "RVL-RH8E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

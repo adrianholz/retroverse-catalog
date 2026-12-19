@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0038464",
+  "title": "Real World Golf",
+  "releases": [
+    {
+      "id": "RVR-0039128",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Real World Golf (Europe) (Fr,De,Es,It)",
+          "serial": "SLES-53370",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Real World Golf (Europe) (v1.01)",
+          "serial": "SLES-53371",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Real World Golf (Europe) (v2.01)",
+          "serial": "SLES-53371",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Real World Golf (USA)",
+          "serial": "SLUS-21332, SLUS-21332F",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

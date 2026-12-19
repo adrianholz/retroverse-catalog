@@ -1,0 +1,62 @@
+{
+  "id": "RVG-0006478",
+  "title": "The Legend of Zelda - Majora's Mask",
+  "year": 2000,
+  "developer": "Nintendo EAD",
+  "releases": [
+    {
+      "id": "RVR-0006524",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Legend of Zelda, The - Majora's Mask (Europe) (En,Fr,De,Es)",
+          "hash": "13fab67e603b002ceaf0eea84130e973",
+          "serial": "NZSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Majora's Mask (Europe) (En,Fr,De,Es) (Rev 1)",
+          "hash": "beccfded43a2f159d03555027462a950",
+          "serial": "NZSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Majora's Mask (Europe) (En,Fr,De,Es) (Rev 1) (Debug)",
+          "hash": "02f963fa8f95e3a7f0b6c13d81999ba9",
+          "serial": "NZSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Majora's Mask (Europe) (En,Fr,De,Es) (Rev 1) (Wii Virtual Console)",
+          "hash": "609b47b79da21f3df9b31d06c95c09a1",
+          "serial": "NZSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Majora's Mask (Europe) (Zelda Collection)",
+          "hash": "dbe9af0db46256e42b5c67902b696549",
+          "serial": "NZSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Majora's Mask (USA)",
+          "hash": "2a0a8acb61538235bc1094d297fb6556",
+          "serial": "NZSE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Majora's Mask (USA) (LodgeNet)",
+          "hash": "f6738180b95d46f6355855d1da8dbb0b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Majora's Mask (USA) (Zelda Collection)",
+          "hash": "ac0751dbc23ab2ec0c3144203aca0003",
+          "serial": "NZSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

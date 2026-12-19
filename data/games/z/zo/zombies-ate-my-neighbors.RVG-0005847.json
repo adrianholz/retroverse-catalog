@@ -1,0 +1,49 @@
+{
+  "id": "RVG-0005847",
+  "title": "Zombies Ate My Neighbors",
+  "year": 1993,
+  "developer": "LucasArts",
+  "releases": [
+    {
+      "id": "RVR-0005893",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Zombies Ate My Neighbors (USA)",
+          "hash": "23c2af7897d9384c4791189b68c142eb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zombies Ate My Neighbors (USA) (Limited Run Games)",
+          "hash": "ec19ba1e62b1ce9cf589d31996bbfbe0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zombies Ate My Neighbors (USA) (Virtual Console)",
+          "hash": "5b1909dcfbdeb26fc33fb555bfc4d183",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025104",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Zombies Ate My Neighbors (USA)",
+          "hash": "de13c6ca3789b58f19df059f2d1a8425",
+          "serial": "T-95086-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zombies Ate My Neighbors (USA) (Limited Run Games)",
+          "hash": "42d4c6bb067580665154c81222c23fcb",
+          "serial": "T-95086-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

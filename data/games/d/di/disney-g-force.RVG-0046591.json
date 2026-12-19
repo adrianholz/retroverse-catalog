@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046591",
+  "title": "Disney G-Force",
+  "releases": [
+    {
+      "id": "RVR-0047255",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Disney G-Force (Europe) (De,It)",
+          "serial": "BV-2024",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney G-Force (Russia)",
+          "serial": "BV-2024",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney G-Force (USA, Europe) (En,Fr,Es)",
+          "serial": "BV-2024",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

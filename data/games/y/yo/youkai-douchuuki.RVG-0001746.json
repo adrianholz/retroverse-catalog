@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001746",
+  "title": "Youkai Douchuuki",
+  "year": 1988,
+  "developer": "Now Production",
+  "releases": [
+    {
+      "id": "RVR-0001746",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Youkai Douchuuki (Japan)",
+          "hash": "3b8405f971329a37d70fa1fd82da9034",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Youkai Douchuuki (Japan) (Namcot Collection)",
+          "hash": "7ecfb7cc82cd3c64a33982f7b1518899",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Youkai Douchuuki (Japan) (Virtual Console)",
+          "hash": "fd7fe2ed2ec796dc706e4b000924018f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

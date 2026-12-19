@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041622",
+  "title": "NBA 2K12",
+  "releases": [
+    {
+      "id": "RVR-0042286",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "NBA 2K12 (Europe, Australia) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLES-01418",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K12 (Japan) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLJS-10136",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K12 (USA, Asia) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLAS-50388, BLUS-30830",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

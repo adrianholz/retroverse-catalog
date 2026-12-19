@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020926",
+  "title": "Hotel for Dogs",
+  "releases": [
+    {
+      "id": "RVR-0021177",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Hotel for Dogs (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-ROEP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hotel for Dogs (USA)",
+          "serial": "RVL-ROEE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

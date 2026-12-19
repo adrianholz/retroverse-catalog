@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0036774",
+  "title": "Kingdom Hearts",
+  "releases": [
+    {
+      "id": "RVR-0037438",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Kingdom Hearts (Europe, Australia)",
+          "serial": "SCES-50967",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Hearts (France)",
+          "serial": "SCES-50968",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Hearts (Germany)",
+          "serial": "SCES-50969",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Hearts (Italy)",
+          "serial": "SCES-50970",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Hearts (Japan)",
+          "serial": "SLPM-66122, SLPS-25105",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Hearts (Japan) (Taikenban)",
+          "serial": "SLPM-61025",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Hearts (Spain)",
+          "serial": "SCES-50971",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Hearts (USA)",
+          "serial": "SLUS-20370, SLUS-20370GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

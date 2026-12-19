@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0026843",
+  "title": "Virtua Cop",
+  "releases": [
+    {
+      "id": "RVR-0027507",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Virtua Cop (Europe)",
+          "serial": "MK81015-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Cop (Europe) (7S)",
+          "serial": "MK81015-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Cop (Japan) (3M)",
+          "serial": "GS-9060",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Cop (USA) (7S)",
+          "serial": "81015",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Cop (USA) (8S, 12S)",
+          "serial": "81026, 81606",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

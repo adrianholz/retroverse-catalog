@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016151",
+  "title": "Polarium",
+  "releases": [
+    {
+      "id": "RVR-0016401",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Polarium (Europe) (En,Fr,De,Es,It)",
+          "serial": "ASNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Polarium (USA, Australia)",
+          "serial": "ASNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

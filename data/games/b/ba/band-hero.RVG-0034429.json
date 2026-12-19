@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034429",
+  "title": "Band Hero",
+  "releases": [
+    {
+      "id": "RVR-0035093",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Band Hero (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-55578",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Band Hero (USA) (En,Fr)",
+          "serial": "SLUS-21898",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

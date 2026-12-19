@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037428",
+  "title": "Myst III - Exile",
+  "releases": [
+    {
+      "id": "RVR-0038092",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Myst III - Exile (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-50726",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myst III - Exile (Japan)",
+          "serial": "SLPS-25231",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myst III - Exile (USA) (En,Fr,Es)",
+          "serial": "SLUS-20434",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

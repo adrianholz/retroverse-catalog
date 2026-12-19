@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0016871",
+  "title": "Star Fox Command",
+  "releases": [
+    {
+      "id": "RVR-0017121",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Star Fox Command (Europe) (En,Fr,De,Es,It)",
+          "serial": "ASFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Fox Command (Europe) (En,Fr,De,Es,It) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Fox Command (Japan)",
+          "serial": "ASFJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Fox Command (Japan) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Fox Command (USA) (Video)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Fox Command (USA) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAME",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Fox Command (USA, Australia)",
+          "serial": "ASFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015582",
+  "title": "Mystery Case Files - MillionHeir",
+  "releases": [
+    {
+      "id": "RVR-0015832",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Mystery Case Files - MillionHeir (Europe) (En,Fr,De,Es,It)",
+          "serial": "YFCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mystery Case Files - MillionHeir (USA) (En,Fr,Es)",
+          "serial": "YFCE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mystery Case Files - MillionHeir (USA, Australia) (En,Fr,Es) (Rev 1)",
+          "serial": "YFCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017371",
+  "title": "Uno 52",
+  "releases": [
+    {
+      "id": "RVR-0017622",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Uno 52 (Europe) (En,Fr,De,Es,It)",
+          "serial": "AU5P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Uno 52 (USA)",
+          "serial": "AU5E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

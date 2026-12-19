@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0025099",
+  "title": "Ecco Jr. and the Great Ocean Treasure Hunt!",
+  "releases": [
+    {
+      "id": "RVR-0025763",
+      "system": "pico",
+      "versions": [
+        {
+          "name": "Ecco Jr. and the Great Ocean Treasure Hunt! (USA)",
+          "hash": "e6cb49d4333edd2715779c89b04ccc95",
+          "serial": "MK-49022-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ecco Jr. and the Great Ocean Treasure Hunt! (United Kingdom)",
+          "hash": "f8ecd78e7ecfaa8d355cd8dbdd0595a7",
+          "serial": "MK-49022-05",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

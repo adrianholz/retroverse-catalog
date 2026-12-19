@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041319",
+  "title": "Just Dance 3",
+  "releases": [
+    {
+      "id": "RVR-0041983",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Just Dance 3 (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01522",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Just Dance 3 (Europe) (En,Fr,De,Es,It) (Special Edition)",
+          "serial": "BLES-01506",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Just Dance 3 (USA) (En,Fr,Es)",
+          "serial": "BLUS-30899",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Just Dance 3 (USA) (En,Fr,Es) (Best Buy Edition)",
+          "serial": "BLUS-30914",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Just Dance 3 (USA) (En,Fr,Es) (Target Edition)",
+          "serial": "BLUS-30915",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

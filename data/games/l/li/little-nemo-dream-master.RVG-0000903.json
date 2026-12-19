@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0000903",
+  "title": "Little Nemo - The Dream Master",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0000903",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Little Nemo - The Dream Master (Europe)",
+          "hash": "caea65d1f251ff394e8670b60b6c7827",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Little Nemo - The Dream Master (USA)",
+          "hash": "9f4bcf0e3e2f67d0e1bd21f22452df34",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

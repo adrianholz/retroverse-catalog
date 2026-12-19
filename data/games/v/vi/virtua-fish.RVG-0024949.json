@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024949",
+  "title": "Virtua Fish",
+  "releases": [
+    {
+      "id": "RVR-0025601",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Virtua Fish (World) (Aftermarket) (Unl)",
+          "hash": "6a2031bc86847169cd44fcd963a0a10d",
+          "serial": "83604841-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fish (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "4976fa7c0557fa06cd316910a66b5423",
+          "serial": "83604841-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

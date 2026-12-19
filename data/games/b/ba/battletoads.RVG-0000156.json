@@ -1,0 +1,85 @@
+{
+  "id": "RVG-0000156",
+  "title": "Battletoads",
+  "year": 1991,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0000156",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Battletoads (Europe)",
+          "hash": "dbf8909b943ab0f7ed0f210ce85fafaf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battletoads (Japan)",
+          "hash": "318d9c03fb183f6f8cd2fc89fdd0dbb2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battletoads (Japan) (Columbus Circle)",
+          "hash": "ad59f0cb2d5039f776ba1a7df287192f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battletoads (USA)",
+          "hash": "eefac97ac3b85048f3685e1623210efb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battletoads (USA) (Sample)",
+          "hash": "511a0b2f8df6f50eca662072bd938353",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battletoads (USA) (iam8bit)",
+          "hash": "2566a9bac76b729df703623f7b255ac0",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0006990",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Battletoads (Japan)",
+          "hash": "3d57e0391c8191c105a4f015a0c103e9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battletoads (USA, Europe)",
+          "hash": "6d24c94d3acd89b4b703f7bd2a504833",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0010637",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Battletoads (USA) (Proto)",
+          "hash": "7357dacd671dd3af8bd4a528d0f85493",
+          "serial": "RARE",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023957",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Battletoads (World)",
+          "hash": "f1e299d6eb40e3ecec6460d96e1e4dc9",
+          "serial": "G-4074-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

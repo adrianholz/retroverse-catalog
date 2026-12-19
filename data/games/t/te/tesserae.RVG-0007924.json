@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0007924",
+  "title": "Tesserae",
+  "year": 1993,
+  "developer": "Eurocom",
+  "releases": [
+    {
+      "id": "RVR-0008102",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Tesserae (Europe) (En,Fr,De,Es,It)",
+          "hash": "08b5ea1083e8e62b5bf7a75823fe5b33",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tesserae (USA)",
+          "hash": "95517367dd10f6476bcb39a2329ef55a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023738",
+      "system": "gamegear",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Tesserae (USA)",
+          "hash": "5d047046906c8380d060d001bc1d8aa1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

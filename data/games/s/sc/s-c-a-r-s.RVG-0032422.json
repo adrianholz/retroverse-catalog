@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032422",
+  "title": "S.C.A.R.S.",
+  "releases": [
+    {
+      "id": "RVR-0033086",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "S.C.A.R.S. (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-01286",
+          "source": "libretro-database"
+        },
+        {
+          "name": "S.C.A.R.S. (USA)",
+          "serial": "SLUS-00692",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

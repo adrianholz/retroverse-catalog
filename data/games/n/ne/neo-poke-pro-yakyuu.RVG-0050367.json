@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0050367",
+  "title": "Neo Poke Pro Yakyuu",
+  "year": 1999,
+  "developer": "SNK",
+  "releases": [
+    {
+      "id": "RVR-0051158",
+      "system": "ngpc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Neo Poke Pro Yakyuu (Japan) (v1F)",
+          "hash": "ff5b122066dcc0f29ac4bcbcb3ab020a",
+          "serial": "0026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Neo Poke Pro Yakyuu (Japan) (v32)",
+          "hash": "c5f81f7d06bec3d921ce55e53060a98f",
+          "serial": "0026",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

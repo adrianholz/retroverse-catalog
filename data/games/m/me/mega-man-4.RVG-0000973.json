@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0000973",
+  "title": "Mega Man 4",
+  "year": 1992,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0000973",
+      "system": "nes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Mega Man 4 (Europe)",
+          "hash": "f2df55a4621da5aeb7c089a2662497e4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man 4 (Europe) (Virtual Console)",
+          "hash": "ba61a3406e43e51b748d23a073ed0512",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man 4 (USA)",
+          "hash": "db45eb9413964295adb8d1da961807cc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man 4 (USA) (Rev 1)",
+          "hash": "ab9ad69f29f812cb520dd49b39805491",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man 4 (USA) (Virtual Console)",
+          "hash": "92f52ebb2edf81a3659ea4b8ea0b1191",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man 4 (World) (Mega Man Legacy Collection)",
+          "hash": "81320c2cc7019ccbeb645a893b2cf3ec",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

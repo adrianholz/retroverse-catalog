@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0049507",
+  "title": "Sir Lancelot",
+  "developer": "Xonox",
+  "releases": [
+    {
+      "id": "RVR-0050213",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Sir Lancelot (Europe)",
+          "hash": "dd0cbe5351551a538414fb9e37fc56e8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sir Lancelot (USA)",
+          "hash": "4c8970f6c294a0a54c9c45e5e8445f93",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053248",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Sir Lancelot (USA)",
+          "hash": "ae936b4f13874715d5fbebee379febfb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

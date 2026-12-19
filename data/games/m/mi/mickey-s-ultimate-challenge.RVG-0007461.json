@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0007461",
+  "title": "Mickey's Ultimate Challenge",
+  "developer": "Designer Software",
+  "releases": [
+    {
+      "id": "RVR-0007594",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Mickey's Ultimate Challenge (USA, Europe)",
+          "hash": "f7d266bc81c150796ae373bddd0a9a84",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023563",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Mickey's Ultimate Challenge (USA)",
+          "hash": "66e41e9f596eeec8127d12426f928791",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0011691",
+  "title": "Rayman - 10th Anniversary",
+  "year": 2006,
+  "releases": [
+    {
+      "id": "RVR-0011933",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Rayman - 10th Anniversary (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)",
+          "hash": "59cbd3c4aec998b58fe947682ce16fe5",
+          "serial": "BX5P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman - 10th Anniversary (USA) (En,Fr,De,Es,It)",
+          "hash": "5087e6801cf5269976968026127a3288",
+          "serial": "BX5E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

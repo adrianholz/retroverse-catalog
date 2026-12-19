@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038554",
+  "title": "Rocky",
+  "releases": [
+    {
+      "id": "RVR-0039218",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Rocky (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51208",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rocky (Japan)",
+          "serial": "SLPM-65463",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rocky (USA)",
+          "serial": "SLUS-20559",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

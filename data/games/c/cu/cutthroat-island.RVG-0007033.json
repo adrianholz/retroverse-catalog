@@ -1,0 +1,46 @@
+{
+  "id": "RVG-0007033",
+  "title": "CutThroat Island",
+  "developer": "Software Creations",
+  "releases": [
+    {
+      "id": "RVR-0007113",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "CutThroat Island (Japan) (En) (Proto)",
+          "hash": "2997dd5d6d1a50ac5a72a2bb42931de6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "CutThroat Island (USA, Europe)",
+          "hash": "c5858497d4e8fcfbb7221e327a0e79b5",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023421",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "CutThroat Island (USA)",
+          "hash": "ab8c20389abe4ee0026d63b9294bfcc0",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024081",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "CutThroat Island (USA, Europe)",
+          "hash": "f1e6ec5e3bf9c04670d10fbc89fb549c",
+          "serial": "T-81516-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

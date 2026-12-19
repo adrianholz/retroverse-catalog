@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012149",
+  "title": "Wario Land 4",
+  "year": 2001,
+  "developer": "Nintendo R&D1",
+  "releases": [
+    {
+      "id": "RVR-0012399",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Wario Land 4 (USA, Europe)",
+          "hash": "5fe47355a33e3fabec2a1607af88a404",
+          "serial": "AWAE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wario Land 4 (USA, Europe) (Virtual Console)",
+          "hash": "9d7dba1bb70888a163318cb7015cde66",
+          "serial": "AWAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

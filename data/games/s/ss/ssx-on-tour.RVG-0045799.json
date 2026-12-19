@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0045799",
+  "title": "SSX on Tour",
+  "releases": [
+    {
+      "id": "RVR-0046463",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "SSX on Tour (Asia)",
+          "serial": "EA-130",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX on Tour (Europe)",
+          "serial": "EA-130",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX on Tour (Europe) (En,Fr,De,Es,Nl,Sv,No,Fi)",
+          "serial": "EA-130",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX on Tour (USA)",
+          "serial": "EA-130",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

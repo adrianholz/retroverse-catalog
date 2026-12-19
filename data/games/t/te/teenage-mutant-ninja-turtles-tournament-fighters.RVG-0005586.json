@@ -1,0 +1,61 @@
+{
+  "id": "RVG-0005586",
+  "title": "Teenage Mutant Ninja Turtles - Tournament Fighters",
+  "year": 1993,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0005626",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Teenage Mutant Ninja Turtles - Tournament Fighters (Australia)",
+          "hash": "2534450c6cc3bf67b964a28c0502e932",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles - Tournament Fighters (USA)",
+          "hash": "878e95bca6b94b3fa0e72fef1867434c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles - Tournament Fighters (USA) (The Cowabunga Collection)",
+          "hash": "a5af3b538c7ef7f0dadae918c09228e7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024937",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Teenage Mutant Ninja Turtles - Tournament Fighters (Japan)",
+          "hash": "1a72e14977672c6fb1cdbc5a50d8c4a2",
+          "serial": "T-95053-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles - Tournament Fighters (Japan) (Cowabunga Collection, The)",
+          "hash": "6eac1ced2225f9d496141d885c30cd08",
+          "serial": "T-95053-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles - Tournament Fighters (USA)",
+          "hash": "4cabf79a9e4783ff4e5c1294bcb6129c",
+          "serial": "T-95066-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles - Tournament Fighters (USA) (Cowabunga Collection, The)",
+          "hash": "64feee462a59cf4af17304bc5a2f99be",
+          "serial": "T-95066-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

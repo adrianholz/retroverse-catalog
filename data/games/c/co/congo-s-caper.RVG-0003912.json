@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003912",
+  "title": "Congo's Caper",
+  "year": 1993,
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0003934",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Congo's Caper (Europe)",
+          "hash": "5d89e5c48b9f96341bcbe06e910185e0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Congo's Caper (USA)",
+          "hash": "9aea023fde7fb213c95480d6212265d6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

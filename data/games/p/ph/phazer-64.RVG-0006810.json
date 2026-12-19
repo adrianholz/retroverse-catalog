@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0006810",
+  "title": "Phazer 64",
+  "releases": [
+    {
+      "id": "RVR-0006857",
+      "system": "n64",
+      "versions": [
+        {
+          "name": "Phazer 64 (World) (Aftermarket) (Unl)",
+          "hash": "5eb081bc8de3c15b8afa8ce75ae61c9f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phazer 64 (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "50f5fe7ff1c16527789075af26768d5e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

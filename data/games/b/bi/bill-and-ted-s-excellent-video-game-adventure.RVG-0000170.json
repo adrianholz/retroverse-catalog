@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000170",
+  "title": "Bill & Ted's Excellent Video Game Adventure",
+  "year": 1991,
+  "developer": "LJN",
+  "releases": [
+    {
+      "id": "RVR-0000170",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Bill & Ted's Excellent Video Game Adventure (USA)",
+          "hash": "170b97f5f1b86416efa71c0978a94b9d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bill & Ted's Excellent Video Game Adventure (World) (Retro Collection)",
+          "hash": "a9e85673ce28cbe279811e709fb4187c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0002844",
+  "title": "Puzzle",
+  "releases": [
+    {
+      "id": "RVR-0002844",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Puzzle (Spain) (En) (Unl)",
+          "hash": "9691c1f78c613ec031c0623c6f4cecc3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puzzle (Taiwan) (En) (Idea-Tek) (Unl)",
+          "hash": "a2265d2b30774f91b476b4715db801d3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puzzle (Taiwan) (En) (TXC) (Unl)",
+          "hash": "e8e6ce1edc8eb1e2e686594178b90595",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puzzle (USA) (Unl)",
+          "hash": "f88525ceaaae889a5e5e394b43490728",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puzzle (USA) (v1.1) (Unl)",
+          "hash": "6eb9456b9fca760b88b1f37ba9b3eb16",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

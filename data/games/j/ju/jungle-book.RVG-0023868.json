@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0023868",
+  "title": "The Jungle Book",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0024376",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Jungle Book, The (Europe)",
+          "hash": "03a83c6c7392549b47b006c6e9c38fe0",
+          "serial": "T-70176-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jungle Book, The (USA)",
+          "hash": "2e1c1f784c9463152cd1a772f87677af",
+          "serial": "T-70176-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jungle Book, The (USA) (Blockbuster Flash ROM)",
+          "hash": "1e44ca4090d4ecb95d47cb6cdb2e8dba",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jungle Book, The (World) (Disney Classic Games)",
+          "hash": "53f890e43080af23af86f91e1eea755b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

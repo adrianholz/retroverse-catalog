@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041586",
+  "title": "Move Fitness",
+  "releases": [
+    {
+      "id": "RVR-0042250",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Move Fitness (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-01337",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Move Fitness (UK)",
+          "serial": "BCES-01509",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0030877",
+  "title": "The Lost World - Jurassic Park",
+  "releases": [
+    {
+      "id": "RVR-0031541",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Lost World, The - Jurassic Park (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "serial": "SLES-00903",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lost World, The - Jurassic Park (Europe) (En,Fr,De,Es,It,Nl,Sv) (EDC)",
+          "serial": "SLES-00903",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lost World, The - Jurassic Park (Japan)",
+          "serial": "SLPS-01099",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lost World, The - Jurassic Park (USA)",
+          "serial": "SLUS-00515",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0021872",
+  "title": "Soulcalibur Legends",
+  "releases": [
+    {
+      "id": "RVR-0022123",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Soulcalibur Legends (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RSLP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur Legends (Japan)",
+          "serial": "RVL-RSLJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur Legends (Korea)",
+          "serial": "RVL-RSLK-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur Legends (USA)",
+          "serial": "RVL-RSLE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

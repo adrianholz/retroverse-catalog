@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0052692",
+  "title": "Clay Pigeon",
+  "releases": [
+    {
+      "id": "RVR-0053582",
+      "system": "odyssey2",
+      "versions": [
+        {
+          "name": "Clay Pigeon (Brazil) (En)",
+          "hash": "77ea6c8c52837b0699ca50d26a181043",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Clay Pigeon (Europe) (Proto)",
+          "hash": "c107b06694d18c4d702d0404cf65c93b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Clay Pigeon (Europe) (Proto) (Alt)",
+          "hash": "1f36ab40c467a2c6c9ee965e581c0c1d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019860",
+  "title": "Robots",
+  "releases": [
+    {
+      "id": "RVR-0020111",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Robots (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GZQP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robots (Japan)",
+          "serial": "DL-DOL-GZQJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robots (USA)",
+          "serial": "DL-DOL-GZQE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

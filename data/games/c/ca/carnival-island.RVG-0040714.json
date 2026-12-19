@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040714",
+  "title": "Carnival Island",
+  "releases": [
+    {
+      "id": "RVR-0041378",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Carnival Island (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-01369",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Carnival Island (UK)",
+          "serial": "BCES-01370",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Carnival Island (USA) (En,Fr,Es)",
+          "serial": "BCUS-98271",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

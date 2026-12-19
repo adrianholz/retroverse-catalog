@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0022971",
+  "title": "Ring Dash SMS",
+  "releases": [
+    {
+      "id": "RVR-0023246",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Ring Dash SMS (World) (Aftermarket) (Unl)",
+          "hash": "90b0199a4103d25e70ab9d48adc5de19",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ring Dash SMS (World) (v1.01) (Aftermarket) (Unl)",
+          "hash": "f8975f6d0fb7c3077e2fe9f646caf4f3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ring Dash SMS (World) (v1.02) (Aftermarket) (Unl)",
+          "hash": "7206f1e903f6b0749cccd779d63464c0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

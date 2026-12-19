@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049202",
+  "title": "E.T. - The Extra-Terrestrial",
+  "year": 1983,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0049902",
+      "system": "atari2600",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "E.T. - The Extra-Terrestrial (Europe)",
+          "hash": "a511f7ee13e4b35512f9217a677b4028",
+          "source": "libretro-database"
+        },
+        {
+          "name": "E.T. - The Extra-Terrestrial (USA)",
+          "hash": "615a3bf251a38eb6638cdc7ffbde5480",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

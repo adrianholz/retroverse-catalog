@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020963",
+  "title": "Iron Man",
+  "releases": [
+    {
+      "id": "RVR-0021214",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Iron Man (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RIRP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Iron Man (USA) (En,Fr,Es)",
+          "serial": "RVL-RIRE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Iron Man (USA) (En,Fr,Es) (Rev 1)",
+          "serial": "RVL-RIRE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037577",
+  "title": "Naruto Shippuden - Ultimate Ninja 4",
+  "releases": [
+    {
+      "id": "RVR-0038241",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Naruto Shippuden - Ultimate Ninja 4 (Europe) (De,Es,It)",
+          "serial": "SLES-55482",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Naruto Shippuden - Ultimate Ninja 4 (Europe) (En,Fr)",
+          "serial": "SLES-55481",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Naruto Shippuden - Ultimate Ninja 4 (USA) (En,Fr)",
+          "serial": "SLUS-21862",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

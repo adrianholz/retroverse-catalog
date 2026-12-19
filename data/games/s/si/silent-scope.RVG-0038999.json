@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038999",
+  "title": "Silent Scope",
+  "releases": [
+    {
+      "id": "RVR-0039663",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Silent Scope (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50037",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Scope (Japan)",
+          "serial": "SLPM-62026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Scope (USA)",
+          "serial": "SLUS-20078",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

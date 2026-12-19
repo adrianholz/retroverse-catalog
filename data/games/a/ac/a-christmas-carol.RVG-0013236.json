@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013236",
+  "title": "A Christmas Carol",
+  "releases": [
+    {
+      "id": "RVR-0013486",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Christmas Carol, A (Europe) (En,Fr,Es,Nl)",
+          "serial": "BXMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Christmas Carol, A (Europe) (Fr,De,It)",
+          "serial": "BXMX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Christmas Carol, A (USA) (En,Fr,Es)",
+          "serial": "BXME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009104",
+  "title": "Pocket Bowling",
+  "year": 1998,
+  "developer": "Athena",
+  "releases": [
+    {
+      "id": "RVR-0009319",
+      "system": "gbc",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Pocket Bowling (Japan) (En) (GB Compatible)",
+          "hash": "7b29bf304be1f747c83cf516239b9c61",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Bowling (USA) (GB Compatible)",
+          "hash": "8d9c413f30885be0bb0fe08a1817c842",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010527",
+  "title": "Chicken Shoot",
+  "year": 2005,
+  "developer": "FrontLine Studios",
+  "releases": [
+    {
+      "id": "RVR-0010756",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Chicken Shoot (Europe) (En,Fr,De,Es,It)",
+          "hash": "ca8bc391def42c66b2e6c7a179b945e9",
+          "serial": "B6FP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chicken Shoot (USA)",
+          "hash": "36a92215bc1fd68f9db49c1be06fe088",
+          "serial": "B6FE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

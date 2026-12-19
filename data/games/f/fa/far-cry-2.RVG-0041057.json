@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041057",
+  "title": "Far Cry 2",
+  "releases": [
+    {
+      "id": "RVR-0041721",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Far Cry 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00324",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Far Cry 2 (Europe) (Pl,Ru)",
+          "serial": "BLES-00325",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Far Cry 2 (Japan)",
+          "serial": "BLJM-60108",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Far Cry 2 (USA, Asia) (En,Fr,De,Es,It)",
+          "serial": "BLAS-50076, BLUS-30178",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

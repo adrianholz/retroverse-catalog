@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0014270",
+  "title": "Honeycomb Beat",
+  "releases": [
+    {
+      "id": "RVR-0014520",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Honeycomb Beat (Europe) (En,Fr,De,Es,It)",
+          "serial": "AH6P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Honeycomb Beat (USA)",
+          "serial": "AH6E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

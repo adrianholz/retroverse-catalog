@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035933",
+  "title": "Gladius",
+  "releases": [
+    {
+      "id": "RVR-0036597",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Gladius (Europe) (En,Es,It)",
+          "serial": "SLES-51064",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gladius (France)",
+          "serial": "SLES-51065",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gladius (Germany)",
+          "serial": "SLES-51066",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gladius (USA)",
+          "serial": "SLUS-20490",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0012302",
+  "title": "Cat-Venture",
+  "releases": [
+    {
+      "id": "RVR-0012552",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Cat-Venture (World) (Demo 1) (GBA Jam 2024) (Aftermarket) (Unl)",
+          "hash": "92eacc3f576688e87403cc1b1d582a3c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cat-Venture (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "d5559318143f276f13b13f86bb1fc60e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

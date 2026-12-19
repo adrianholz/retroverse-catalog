@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0017900",
+  "title": "Biohazard - Revelations",
+  "releases": [
+    {
+      "id": "RVR-0018151",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Biohazard - Revelations (Japan)",
+          "serial": "CTR-P-ABRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Biohazard - Revelations (Japan) (Rev 1)",
+          "serial": "CTR-P-ABRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Biohazard - Revelations (Korea)",
+          "serial": "CTR-P-ABRK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Biohazard - Revelations (Taiwan)",
+          "serial": "CTR-P-ABRW",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

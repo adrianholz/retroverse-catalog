@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007683",
+  "title": "Power Pro GB",
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0007840",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Power Pro GB (Japan) (Rev 1) (SGB Enhanced)",
+          "hash": "7bd22f707c9264fa6c94c0248576167d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Pro GB (Japan) (SGB Enhanced)",
+          "hash": "f213c0040e067cfae27c3fe90143b7c3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040964",
+  "title": "Earth Defense Force - Insect Armageddon",
+  "releases": [
+    {
+      "id": "RVR-0041628",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Earth Defense Force - Insect Armageddon (Europe)",
+          "serial": "BLES-01214",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Earth Defense Force - Insect Armageddon (Japan)",
+          "serial": "BLJS-10113, BLJS-50022",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Earth Defense Force - Insect Armageddon (USA)",
+          "serial": "BLUS-30688",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

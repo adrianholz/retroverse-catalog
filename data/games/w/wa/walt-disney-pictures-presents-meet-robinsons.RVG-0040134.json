@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040134",
+  "title": "Walt Disney Pictures Presents Meet the Robinsons",
+  "releases": [
+    {
+      "id": "RVR-0040798",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Walt Disney Pictures Presents Meet the Robinsons (Europe) (En,De,Es)",
+          "serial": "SLES-54510",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Walt Disney Pictures Presents Meet the Robinsons (Europe) (Fr,It,Nl)",
+          "serial": "SLES-54679",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Walt Disney Pictures Presents Meet the Robinsons (USA)",
+          "serial": "SLUS-21453",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

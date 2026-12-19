@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032125",
+  "title": "Primal Rage",
+  "releases": [
+    {
+      "id": "RVR-0032789",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Primal Rage (Europe) (En,Fr,De,Es,It,Pt)",
+          "serial": "SLES-00140",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Primal Rage (Japan)",
+          "serial": "SLPS-00543",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Primal Rage (USA)",
+          "serial": "SLUS-00126",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0032927",
+  "title": "Soviet Strike",
+  "releases": [
+    {
+      "id": "RVR-0033591",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Soviet Strike (Europe)",
+          "serial": "SLES-00507",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soviet Strike (Europe) (EDC)",
+          "serial": "SLES-00507-",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soviet Strike (France)",
+          "serial": "SLES-00508",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soviet Strike (Germany)",
+          "serial": "SLES-00509",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soviet Strike (Japan)",
+          "serial": "SLPS-00735",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soviet Strike (USA)",
+          "serial": "SLUS-00061",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soviet Strike (USA) (Rev 1)",
+          "serial": "SLUS-00061",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029526",
+  "title": "Euro Demo 33",
+  "releases": [
+    {
+      "id": "RVR-0030190",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Euro Demo 33 (Europe)",
+          "serial": "SCED-00829",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 33 (France)",
+          "serial": "SCED-01853",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

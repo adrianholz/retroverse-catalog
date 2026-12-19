@@ -1,0 +1,51 @@
+{
+  "id": "RVG-0011371",
+  "title": "Metroid Fusion",
+  "year": 2002,
+  "developer": "Nintendo R&D1",
+  "releases": [
+    {
+      "id": "RVR-0011610",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Metroid Fusion (Europe) (En,Fr,De,Es,It)",
+          "hash": "eb462f708c715309d08fd7968825ae9e",
+          "serial": "AMTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid Fusion (Europe) (En,Fr,De,Es,It) (Virtual Console)",
+          "hash": "a80377600d682074b81b97c9f616dcd5",
+          "serial": "AMTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid Fusion (Japan)",
+          "hash": "e535a6ec2eb86d183453037289527a63",
+          "serial": "AMTJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid Fusion (Japan) (Virtual Console)",
+          "hash": "719a2e779f51cbc92a5a81b1de6a99d4",
+          "serial": "AMTJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid Fusion (USA)",
+          "hash": "af5040fc0f579800151ee2a683e2e5b5",
+          "serial": "AMTE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid Fusion (USA) (Virtual Console)",
+          "hash": "5d07cc8a45eae858bea6dfc97f63e813",
+          "serial": "AMTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

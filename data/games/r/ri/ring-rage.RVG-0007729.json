@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007729",
+  "title": "Ring Rage",
+  "year": 1993,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0007891",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Ring Rage (Japan) (En)",
+          "hash": "813fc943982d8a24085097d395994ccf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ring Rage (USA)",
+          "hash": "6c4d2f2a4aa7029759441d2c16d8c931",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

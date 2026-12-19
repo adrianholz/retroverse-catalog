@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031897",
+  "title": "Pinobee",
+  "releases": [
+    {
+      "id": "RVR-0032561",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Pinobee (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-04014-GER",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pinobee (USA)",
+          "serial": "SLUS-01494",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

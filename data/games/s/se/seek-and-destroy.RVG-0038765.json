@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038765",
+  "title": "Seek and Destroy",
+  "releases": [
+    {
+      "id": "RVR-0039429",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Seek and Destroy (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51603, SLES-516032",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Seek and Destroy (USA)",
+          "serial": "SLUS-20606",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

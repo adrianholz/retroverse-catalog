@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027278",
+  "title": "GigaWing 2",
+  "releases": [
+    {
+      "id": "RVR-0027942",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "GigaWing 2 (Japan)",
+          "serial": "T-1239M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GigaWing 2 (Japan) (Tentou Taikenban)",
+          "serial": "610-7992",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GigaWing 2 (USA)",
+          "serial": "T-1222N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

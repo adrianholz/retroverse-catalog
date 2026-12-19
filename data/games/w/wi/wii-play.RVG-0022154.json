@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0022154",
+  "title": "Wii Play",
+  "releases": [
+    {
+      "id": "RVR-0022405",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Wii Play (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "RVL-RHAP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wii Play (Europe, Australia) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "RVL-RHAP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wii Play (USA)",
+          "serial": "RVL-RHAE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wii Play (USA, Canada) (Rev 1)",
+          "serial": "RVL-RHAE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

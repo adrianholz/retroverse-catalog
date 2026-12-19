@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0045870",
+  "title": "Soulcalibur II",
+  "releases": [
+    {
+      "id": "RVR-0046534",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Soulcalibur II (Asia)",
+          "serial": "NM-003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur II (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "NM-003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur II (Japan)",
+          "serial": "NM-003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur II (USA)",
+          "serial": "NM-003",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

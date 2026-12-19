@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022315",
+  "title": "Circus Charlie",
+  "year": 1984,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0022568",
+      "system": "sg1000",
+      "year": 1984,
+      "versions": [
+        {
+          "name": "Circus Charlie (Korea) (Unl)",
+          "hash": "05940e2d44f81e163dab4a5a6f29645e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Circus Charlie (Taiwan) (Unl)",
+          "hash": "46b1f9c6693ed7d1d0c5a6d72872398a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

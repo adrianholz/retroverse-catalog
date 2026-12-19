@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0017441",
+  "title": "Warhammer 40,000 - Squad Command",
+  "releases": [
+    {
+      "id": "RVR-0017692",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Warhammer 40,000 - Squad Command (Europe) (En,De)",
+          "serial": "AW4X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warhammer 40,000 - Squad Command (Europe) (En,Fr)",
+          "serial": "AW4Y",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warhammer 40,000 - Squad Command (Europe) (Es,It)",
+          "serial": "AW4Z",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warhammer 40,000 - Squad Command (USA) (En,Fr)",
+          "serial": "AW4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

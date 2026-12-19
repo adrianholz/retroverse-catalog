@@ -1,0 +1,53 @@
+{
+  "id": "RVG-0000197",
+  "title": "Bram Stoker's Dracula",
+  "year": 1993,
+  "developer": "Psygnosis",
+  "releases": [
+    {
+      "id": "RVR-0000197",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Bram Stoker's Dracula (Europe)",
+          "hash": "9d73a7e6fcf64dd103f27895409d0f3a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bram Stoker's Dracula (USA)",
+          "hash": "d8c7ed973232990fa1b7542e6876bd3c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0003843",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Bram Stoker's Dracula (Europe)",
+          "hash": "ff05759eb3273f4c9df6abbfbd813254",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bram Stoker's Dracula (USA)",
+          "hash": "9b7f6adc98d6b1a28c2560025af484af",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007037",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Bram Stoker's Dracula (USA, Europe)",
+          "hash": "d8e5252704cf0681a7f737d599526591",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

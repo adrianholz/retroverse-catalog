@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023555",
+  "title": "Bubble and Squeak",
+  "year": 1994,
+  "developer": "Fox Williams",
+  "releases": [
+    {
+      "id": "RVR-0023999",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Bubble and Squeak (Europe)",
+          "hash": "e82e2cb58886f0d62f6fb71ea786fef6",
+          "serial": "T-015096-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bubble and Squeak (USA)",
+          "hash": "316c4eec04d89235978d17d06da33bba",
+          "serial": "T-015096-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

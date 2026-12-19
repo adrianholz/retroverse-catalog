@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000737",
+  "title": "ImageFight",
+  "year": 1990,
+  "developer": "Lenar",
+  "releases": [
+    {
+      "id": "RVR-0000737",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "ImageFight (Japan) (En)",
+          "hash": "31e6c0d6fdff5e2a567be5eb0262e70c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ImageFight (USA)",
+          "hash": "2e809b87455c6ed8239d289ca8cce2d4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

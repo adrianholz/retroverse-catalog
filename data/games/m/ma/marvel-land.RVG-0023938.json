@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023938",
+  "title": "Marvel Land",
+  "year": 1991,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0024461",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Marvel Land (Japan)",
+          "hash": "0e49ee0eae1094e710c4bd58bee8a6a0",
+          "serial": "T-14093-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel Land (USA)",
+          "hash": "ac2b187f80174678c8e9941d75f55b52",
+          "serial": "T-14046-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

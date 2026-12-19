@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021303",
+  "title": "Monster 4x4 - World Circuit",
+  "releases": [
+    {
+      "id": "RVR-0021554",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Monster 4x4 - World Circuit (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RM4P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster 4x4 - World Circuit (Japan)",
+          "serial": "RVL-RM4J-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster 4x4 - World Circuit (USA) (En,Fr,Es)",
+          "serial": "RVL-RM4E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

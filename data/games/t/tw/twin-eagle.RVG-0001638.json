@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001638",
+  "title": "Twin Eagle",
+  "year": 1990,
+  "developer": "Sachen",
+  "releases": [
+    {
+      "id": "RVR-0001638",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Twin Eagle (Japan) (En)",
+          "hash": "a4117f93c7fcf00416d534cd5c9fc364",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Twin Eagle (USA)",
+          "hash": "3bb2e2224c4b8209634e59c1752faef3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

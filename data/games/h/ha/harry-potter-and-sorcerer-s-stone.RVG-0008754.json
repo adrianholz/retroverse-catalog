@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0008754",
+  "title": "Harry Potter and the Sorcerer's Stone",
+  "year": 2001,
+  "developer": "Griptonite Games",
+  "releases": [
+    {
+      "id": "RVR-0008959",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Harry Potter and the Sorcerer's Stone (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "hash": "ba85a2ae8aa5829c440eef2d5549506c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0011228",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Harry Potter and the Sorcerer's Stone (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)",
+          "hash": "4eaac54bc741daae77975b004376174f",
+          "serial": "AHRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

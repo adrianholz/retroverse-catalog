@@ -1,0 +1,43 @@
+{
+  "id": "RVG-0003833",
+  "title": "Breath of Fire - Ryuu no Senshi",
+  "year": 1993,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0003851",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Breath of Fire - Ryuu no Senshi (Japan)",
+          "hash": "8396dbb5c335b76e3578ec95e1e8e3b4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Breath of Fire - Ryuu no Senshi (Japan) (Rev 1)",
+          "hash": "a8421d749da1510df9a37fed5909e129",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Breath of Fire - Ryuu no Senshi (Japan) (Rev 1) (Switch Online)",
+          "hash": "b69adcac286be09ba10e7fca4693b87d",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0010697",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Breath of Fire - Ryuu no Senshi (Japan)",
+          "hash": "15de8e3ed041332e0529c0b884d42d42",
+          "serial": "ABFJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

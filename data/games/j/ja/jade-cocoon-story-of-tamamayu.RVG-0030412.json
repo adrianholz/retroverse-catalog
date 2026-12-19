@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030412",
+  "title": "Jade Cocoon - Story of the Tamamayu",
+  "releases": [
+    {
+      "id": "RVR-0031076",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Jade Cocoon - Story of the Tamamayu (Europe)",
+          "serial": "SLES-02201",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jade Cocoon - Story of the Tamamayu (France)",
+          "serial": "SLES-02202",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jade Cocoon - Story of the Tamamayu (USA)",
+          "serial": "SLUS-00854",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

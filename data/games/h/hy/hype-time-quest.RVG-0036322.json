@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036322",
+  "title": "Hype - The Time Quest",
+  "releases": [
+    {
+      "id": "RVR-0036986",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Hype - The Time Quest (Europe) (En,Es,It,Nl)",
+          "serial": "SLES-50266",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hype - The Time Quest (France)",
+          "serial": "SLES-50264",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hype - The Time Quest (Germany)",
+          "serial": "SLES-50265",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

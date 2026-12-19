@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0008537",
+  "title": "Croc 2",
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0008736",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Croc 2 (USA, Europe)",
+          "hash": "03a8bcab4b2975fa2d850d18c728ea9c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Croc 2 (World) (ModRetro Chromatic)",
+          "hash": "33cbf2f831c4f8e3682312677fa60db4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

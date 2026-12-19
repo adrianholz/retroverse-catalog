@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0005434",
+  "title": "Super Metroid",
+  "year": 1994,
+  "developer": "Nintendo R&D1 / Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0005473",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Super Metroid (Europe) (En,Fr,De)",
+          "hash": "3d64f89499a403d17d530388854a7da5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Metroid (Japan) (En,Ja) (Virtual Console, Switch Online)",
+          "hash": "a70df9a82b0d5f3bde11090dc27e1504",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Metroid (Japan, USA) (En,Ja)",
+          "hash": "21f3e98df4780ee1c667b84e57d88675",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Metroid (USA, Europe) (En,Ja) (Virtual Console, Classic Mini, Switch Online)",
+          "hash": "6db92bfd8f039c847f584a437322db4a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

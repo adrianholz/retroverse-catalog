@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0036960",
+  "title": "The Lord of the Rings - The Two Towers",
+  "releases": [
+    {
+      "id": "RVR-0037624",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Lord of the Rings, The - The Two Towers (Asia) (En,Zh)",
+          "serial": "SLPM-65212",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lord of the Rings, The - The Two Towers (Europe, Australia) (En,Nl,Sv)",
+          "serial": "SLES-51252",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lord of the Rings, The - The Two Towers (Korea) (En,Ko)",
+          "serial": "SLPM-67546",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lord of the Rings, The - The Two Towers (USA)",
+          "serial": "SLUS-20578, SLUS-20578GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

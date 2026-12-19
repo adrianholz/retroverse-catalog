@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0012275",
+  "title": "Action Replay GBX",
+  "releases": [
+    {
+      "id": "RVR-0012525",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Action Replay GBX (Europe) (En,Fr,De,It) (Unl)",
+          "hash": "6667961aeaa0ea3e8211aa83cd1bcd11",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Action Replay GBX (Europe) (En,Fr,De,It) (Unl) (Alt)",
+          "hash": "1efa00a76962e01d5a0aebeb7b0ef8cb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Action Replay GBX (Europe) (En,Fr,De,It) (v3.1) (Unl)",
+          "hash": "55440b63727ca5d2ba26e5fe240d97ad",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Action Replay GBX (Europe) (Unl)",
+          "hash": "136d8ce4db69b232133585f3bac449be",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Action Replay GBX (France) (Unl)",
+          "hash": "1dbd789e9efc3aaacc48512872677f97",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Action Replay GBX (Germany) (Unl)",
+          "hash": "51f4450bcc65b30347805144b968c229",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Action Replay GBX (Italy) (Unl)",
+          "hash": "ee7a39890e4c30bb46d5067abc4ade9e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

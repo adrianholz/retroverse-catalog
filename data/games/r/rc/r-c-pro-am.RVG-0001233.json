@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0001233",
+  "title": "R.C. Pro-Am",
+  "year": 1988,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0001233",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "R.C. Pro-Am (Europe)",
+          "hash": "228314807d6bcf1201e53a06e13c8a0e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R.C. Pro-Am (Europe) (Rev 1)",
+          "hash": "ec62c8fc614810e03864e90414fc419b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R.C. Pro-Am (USA)",
+          "hash": "2178cc3772b01c9f3db5b2de328bb992",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R.C. Pro-Am (USA) (Evercade)",
+          "hash": "be6ce036eae59cc6830251e997e03ae1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R.C. Pro-Am (USA) (Rev 1)",
+          "hash": "6e628438de2d8d4c2f3166461cd441ab",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

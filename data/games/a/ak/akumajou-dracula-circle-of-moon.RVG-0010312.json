@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010312",
+  "title": "Akumajou Dracula - Circle of the Moon",
+  "year": 2001,
+  "developer": "Konami Computer Entertainment Kobe",
+  "releases": [
+    {
+      "id": "RVR-0010534",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Akumajou Dracula - Circle of the Moon (Japan)",
+          "hash": "8ddb166cf79606f116f6bdf3e4bdbbe2",
+          "serial": "AAMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Akumajou Dracula - Circle of the Moon (Japan) (Castlevania Advance Collection)",
+          "hash": "a7f1cc981555e953032a5444f2b2e0e6",
+          "serial": "AAMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Akumajou Dracula - Circle of the Moon (Japan) (Virtual Console)",
+          "hash": "4fe96ba189bc46167a95753e2f137b03",
+          "serial": "AAMJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

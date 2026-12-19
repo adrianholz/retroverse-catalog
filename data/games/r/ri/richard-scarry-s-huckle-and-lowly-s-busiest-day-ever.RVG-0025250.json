@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0025250",
+  "title": "Richard Scarry's Huckle and Lowly's Busiest Day Ever",
+  "releases": [
+    {
+      "id": "RVR-0025914",
+      "system": "pico",
+      "versions": [
+        {
+          "name": "Richard Scarry's Huckle and Lowly's Busiest Day Ever (USA)",
+          "hash": "e1ca483d74cb58edf1882f690b6ad711",
+          "serial": "HPC-49028-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Richard Scarry's Huckle and Lowly's Busiest Day Ever (United Kingdom)",
+          "hash": "2c339c7b3924eae258bb99510b9adbe5",
+          "serial": "MK-49028-05",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020824",
+  "title": "Go Vacation",
+  "releases": [
+    {
+      "id": "RVR-0021075",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Go Vacation (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-SGVP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Go Vacation (Japan)",
+          "serial": "RVL-SGVJ-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Go Vacation (USA) (En,Fr,Es)",
+          "serial": "RVL-SGVE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

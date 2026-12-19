@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031245",
+  "title": "Monster Rancher",
+  "releases": [
+    {
+      "id": "RVR-0031909",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Monster Rancher (Europe)",
+          "serial": "SCES-02872",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Rancher (USA)",
+          "serial": "SLUS-00568",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Rancher (USA) (Trade Demo)",
+          "serial": "SLUS-80568",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

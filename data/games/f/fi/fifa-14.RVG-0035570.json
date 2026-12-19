@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035570",
+  "title": "FIFA 14",
+  "releases": [
+    {
+      "id": "RVR-0036234",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "FIFA 14 (Europe) (En,Es,Pt,Pl)",
+          "serial": "SLES-55672",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 14 (Europe) (En,Fr,De,It,Nl)",
+          "serial": "SLES-55671",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 14 (Latin America) (En,Fr,Es)",
+          "serial": "SLUS-27093, SLUS-27093SA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

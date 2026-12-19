@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010398",
+  "title": "Barbie in the 12 Dancing Princesses",
+  "year": 2006,
+  "developer": "WayForward Technologies",
+  "releases": [
+    {
+      "id": "RVR-0010621",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Barbie in the 12 Dancing Princesses (Europe) (En,Fr,De,Es,It)",
+          "hash": "11bfeb390128b3fa4af1e92399a9bd3f",
+          "serial": "BB3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie in the 12 Dancing Princesses (USA)",
+          "hash": "6a06b7c152538ce846fbdf523902a000",
+          "serial": "BB3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

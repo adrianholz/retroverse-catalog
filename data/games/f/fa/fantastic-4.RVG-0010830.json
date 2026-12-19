@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010830",
+  "title": "Fantastic 4",
+  "year": 2005,
+  "developer": "Torus Games",
+  "releases": [
+    {
+      "id": "RVR-0011063",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Fantastic 4 (Europe)",
+          "hash": "9cf2886c15142660da7f70954b182f1f",
+          "serial": "BF4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantastic 4 (Europe) (Fr,De,Es,Nl)",
+          "hash": "d5c9b6657e5d9fed85e5d25b79acb3de",
+          "serial": "BF4X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantastic 4 (USA)",
+          "hash": "04105c845973df1d717b2487227f0fb0",
+          "serial": "BF4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

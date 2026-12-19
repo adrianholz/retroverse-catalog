@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045867",
+  "title": "Sonic Heroes",
+  "releases": [
+    {
+      "id": "RVR-0046531",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Sonic Heroes (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "SE-043",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Heroes (Japan)",
+          "serial": "SE-043",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Heroes (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "SE-043",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

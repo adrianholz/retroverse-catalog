@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000348",
+  "title": "Destiny of an Emperor",
+  "year": 1990,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0000348",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Destiny of an Emperor (USA)",
+          "hash": "516136715d9e29e889f3c9d7c7d12a42",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Destiny of an Emperor (USA) (Capcom Town)",
+          "hash": "748e8d963339d7a9a0ee47909e918bf8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001184",
+  "title": "Pin Bot",
+  "year": 1990,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0001184",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Pin Bot (Europe)",
+          "hash": "3aee10e4706ef3515a97b4dfddd619f0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pin Bot (USA)",
+          "hash": "6e5ad2ccba578b7060713512e36fc221",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

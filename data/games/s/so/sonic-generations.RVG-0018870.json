@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0018870",
+  "title": "Sonic Generations",
+  "releases": [
+    {
+      "id": "RVR-0019121",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Sonic Generations (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-ASNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Generations (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "CTR-P-ASNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Generations (USA) (En,Fr,Es)",
+          "serial": "CTR-P-ASNE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Generations (USA) (En,Fr,Es) (Rev 1)",
+          "serial": "CTR-P-ASNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

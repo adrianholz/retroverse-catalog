@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0004694",
+  "title": "Micro Machines 2 - Turbo Tournament",
+  "year": 1994,
+  "developer": "Codemasters",
+  "releases": [
+    {
+      "id": "RVR-0004723",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Micro Machines 2 - Turbo Tournament (Europe)",
+          "hash": "fff6243187f907e58dc16f6dbbad5d3a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024499",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Micro Machines 2 - Turbo Tournament (Europe)",
+          "hash": "a145194b26c433c8a7159a00bafaba06",
+          "serial": "T-120096-50",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0016135",
+  "title": "Pokemon Mystery Dungeon - Explorers of Sky",
+  "releases": [
+    {
+      "id": "RVR-0016385",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Pokemon Mystery Dungeon - Explorers of Sky (Europe) (En,Fr,De,Es,It)",
+          "serial": "C2SP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Mystery Dungeon - Explorers of Sky (Europe) (En,Fr,De,Es,It) (Wii U Virtual Console)",
+          "serial": "WUP-N-DA4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Mystery Dungeon - Explorers of Sky (USA)",
+          "serial": "C2SE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Mystery Dungeon - Explorers of Sky (USA) (Wii U Virtual Console)",
+          "serial": "WUP-N-DA4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

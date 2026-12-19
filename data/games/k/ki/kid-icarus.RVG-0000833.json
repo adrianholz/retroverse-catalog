@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0000833",
+  "title": "Kid Icarus",
+  "releases": [
+    {
+      "id": "RVR-0000833",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Kid Icarus (USA, Europe)",
+          "hash": "8c45f4401cdae82b6079f9740007c8c5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kid Icarus (USA, Europe) (Rev 1)",
+          "hash": "8a27c5ab8108efcf3ee21f99daeadd52",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kid Icarus (USA, Europe) (Rev 1) (Virtual Console)",
+          "hash": "c79be75a09ffa95cbf4020ed3900d44d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

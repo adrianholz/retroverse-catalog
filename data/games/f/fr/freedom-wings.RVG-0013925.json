@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013925",
+  "title": "Freedom Wings",
+  "releases": [
+    {
+      "id": "RVR-0014175",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Freedom Wings (Europe)",
+          "serial": "AGWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Freedom Wings (USA)",
+          "serial": "AGWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020249",
+  "title": "Ben 10 - Protector of Earth",
+  "releases": [
+    {
+      "id": "RVR-0020500",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Ben 10 - Protector of Earth (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RBNX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ben 10 - Protector of Earth (UK)",
+          "serial": "RVL-RBNP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ben 10 - Protector of Earth (USA)",
+          "serial": "RVL-RBNE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034189",
+  "title": "Ace Combat 5 - The Unsung War",
+  "releases": [
+    {
+      "id": "RVR-0034853",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Ace Combat 5 - The Unsung War (Japan)",
+          "serial": "SLPS-25418, SLPS-73218",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ace Combat 5 - The Unsung War (Korea) (En,Ja)",
+          "serial": "SCKA-20042",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ace Combat 5 - The Unsung War (USA) (En,Ja)",
+          "serial": "SLUS-20851, SLUS-20851GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

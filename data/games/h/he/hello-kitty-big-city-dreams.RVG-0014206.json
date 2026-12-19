@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0014206",
+  "title": "Hello Kitty - Big City Dreams",
+  "releases": [
+    {
+      "id": "RVR-0014456",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Hello Kitty - Big City Dreams (Europe) (En,Fr,De,Es,It,Nl,Pt)",
+          "serial": "YUKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hello Kitty - Big City Dreams (Europe) (En,Fr,De,Es,It,Nl,Pt) (Rev 1)",
+          "serial": "YUKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hello Kitty - Big City Dreams (Europe) (En,Sv,No,Da)",
+          "serial": "YUKX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hello Kitty - Big City Dreams (Europe) (En,Sv,No,Da) (Rev 1)",
+          "serial": "YUKX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hello Kitty - Big City Dreams (USA) (En,Fr,Es)",
+          "serial": "YUKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

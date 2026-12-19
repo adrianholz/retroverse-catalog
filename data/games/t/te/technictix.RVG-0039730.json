@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039730",
+  "title": "Technictix",
+  "releases": [
+    {
+      "id": "RVR-0040394",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Technictix (Japan)",
+          "serial": "SLPS-20055",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Technictix (Japan) (Taikenban)",
+          "serial": "SLPM-60134",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

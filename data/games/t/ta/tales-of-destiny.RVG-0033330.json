@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0033330",
+  "title": "Tales of Destiny",
+  "releases": [
+    {
+      "id": "RVR-0033994",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tales of Destiny (Japan)",
+          "serial": "SLPS-01100",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of Destiny (Japan) (Preview Edition by Namco)",
+          "serial": "SLPM-80133",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of Destiny (Japan) (Preview Edition by Namco) (Famitsuu Version)",
+          "serial": "SLPM-80179",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of Destiny (Japan) (Rev 1)",
+          "serial": "SLPS-91111",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of Destiny (USA)",
+          "serial": "SLUS-00626",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

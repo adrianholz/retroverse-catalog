@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013143",
+  "title": "Cartoon Network Racing",
+  "releases": [
+    {
+      "id": "RVR-0013393",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Cartoon Network Racing (Europe) (En,Fr,De,Es,It,Sv,No,Da)",
+          "serial": "AKUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cartoon Network Racing (USA) (En,Fr,Es)",
+          "serial": "AKUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

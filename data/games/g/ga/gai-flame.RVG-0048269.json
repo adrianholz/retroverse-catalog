@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048269",
+  "title": "Gai Flame",
+  "year": 1990,
+  "developer": "Masaya Games",
+  "releases": [
+    {
+      "id": "RVR-0048942",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Gai Flame (Japan)",
+          "hash": "1f82d7ccd607138a06bdcb17055e35e1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gai Flame (Japan) (Wii U Virtual Console)",
+          "hash": "fe73ce607affc5cb695a9464cf380c30",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

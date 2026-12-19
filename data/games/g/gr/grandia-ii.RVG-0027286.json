@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027286",
+  "title": "Grandia II",
+  "releases": [
+    {
+      "id": "RVR-0027950",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Grandia II (Europe)",
+          "serial": "952-0133-50, T-17715D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grandia II (Japan)",
+          "serial": "T-4502M, T-4503M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grandia II (Japan) (Tentou-you Demo)",
+          "serial": "610-7878",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grandia II (USA)",
+          "serial": "T-17716N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

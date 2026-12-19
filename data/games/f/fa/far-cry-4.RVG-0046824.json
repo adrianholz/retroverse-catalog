@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046824",
+  "title": "Far Cry 4",
+  "releases": [
+    {
+      "id": "RVR-0047488",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Far Cry 4 (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi,Pl,Cs)",
+          "serial": "US-2250",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Far Cry 4 (Russia) (En,Ru)",
+          "serial": "US-2250",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Far Cry 4 (USA) (En,Fr,Es,Pt)",
+          "serial": "US-2250",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040758",
+  "title": "Cross Edge",
+  "releases": [
+    {
+      "id": "RVR-0041422",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Cross Edge (Europe)",
+          "serial": "BLES-00650",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cross Edge (Japan, Asia)",
+          "serial": "BCAS-20056, BLJM-60086",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cross Edge (Korea)",
+          "serial": "BLKS-20112",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cross Edge (USA)",
+          "serial": "BLUS-30348",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

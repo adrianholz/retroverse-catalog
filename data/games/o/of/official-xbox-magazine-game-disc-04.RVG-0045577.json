@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045577",
+  "title": "Official Xbox Magazine Game Disc 04",
+  "releases": [
+    {
+      "id": "RVR-0046241",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Official Xbox Magazine Game Disc 04 (Australia)",
+          "serial": "IM-004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official Xbox Magazine Game Disc 04 (Europe) (En,Fr,It)",
+          "serial": "IM-004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official Xbox Magazine Game Disc 04 (USA)",
+          "serial": "IM-003",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

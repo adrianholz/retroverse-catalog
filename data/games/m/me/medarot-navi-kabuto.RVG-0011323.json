@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011323",
+  "title": "Medarot Navi - Kabuto",
+  "year": 2001,
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0011562",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Medarot Navi - Kabuto (Japan)",
+          "hash": "bbcd12ea6a44f220b40a196edfd2580b",
+          "serial": "ANAJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medarot Navi - Kabuto (Japan) (Virtual Console)",
+          "hash": "06d6a0c54470197ffc3d0bde2dda591e",
+          "serial": "ANAJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

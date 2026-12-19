@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015237",
+  "title": "Mazes of Fate DS",
+  "releases": [
+    {
+      "id": "RVR-0015487",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Mazes of Fate DS (Europe) (En,Fr,De,Es,It)",
+          "serial": "YMFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mazes of Fate DS (USA)",
+          "serial": "YMFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

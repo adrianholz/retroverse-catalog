@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005352",
+  "title": "Super Famista 4",
+  "year": 1995,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0005391",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Super Famista 4 (Japan)",
+          "hash": "0f60e8f44b47fd2993c1f40279471c12",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Famista 4 (Japan) (Rev 1)",
+          "hash": "be9549b8e4091a9c3edbc0a8bdca72ea",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

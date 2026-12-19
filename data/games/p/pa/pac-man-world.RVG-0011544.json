@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011544",
+  "title": "Pac-Man World",
+  "year": 2004,
+  "developer": "Full Fat",
+  "releases": [
+    {
+      "id": "RVR-0011783",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Pac-Man World (Europe) (En,Fr,De,Es,It)",
+          "hash": "83511ed734d5bf842b9062ebc574a434",
+          "serial": "BPAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man World (USA)",
+          "hash": "3eda36856917a9ab80b9bb7a930be834",
+          "serial": "BPAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

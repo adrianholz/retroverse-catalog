@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0042879",
+  "title": "Cloudy with a Chance of Meatballs",
+  "year": 2009,
+  "releases": [
+    {
+      "id": "RVR-0043543",
+      "system": "psp",
+      "year": 2009,
+      "versions": [
+        {
+          "name": "Cloudy with a Chance of Meatballs (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-01318",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cloudy with a Chance of Meatballs (Europe, Australia)",
+          "serial": "ULES-01319",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cloudy with a Chance of Meatballs (USA) (En,Fr,De,Es,It)",
+          "serial": "ULUS-10444",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

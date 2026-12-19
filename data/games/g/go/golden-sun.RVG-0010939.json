@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0010939",
+  "title": "Golden Sun",
+  "year": 2001,
+  "developer": "Camelot Software Planning",
+  "releases": [
+    {
+      "id": "RVR-0011173",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Golden Sun (France)",
+          "hash": "6540572ab503358a399861c909ee2012",
+          "serial": "AGSF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golden Sun (Germany)",
+          "hash": "da69e10feb7472cdfa7ed76f8183b6bd",
+          "serial": "AGSD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golden Sun (Italy)",
+          "hash": "3210f30e13b7bf65d4e5ab42235ad663",
+          "serial": "AGSI",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golden Sun (Spain)",
+          "hash": "53d97150443e4449dc1959da641d1a8e",
+          "serial": "AGSS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golden Sun (USA, Europe)",
+          "hash": "1cdd7f33c9a27061201e1d1ce029a700",
+          "serial": "AGSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

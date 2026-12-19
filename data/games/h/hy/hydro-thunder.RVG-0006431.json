@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0006431",
+  "title": "Hydro Thunder",
+  "year": 2000,
+  "developer": "Eurocom Entertainment Software",
+  "releases": [
+    {
+      "id": "RVR-0006477",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Hydro Thunder (Europe)",
+          "hash": "434bb8de49011573ac38e893224c5623",
+          "serial": "NHTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hydro Thunder (France)",
+          "hash": "4b4c85d9dd2d460adafabae8db48b4fa",
+          "serial": "NHTF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hydro Thunder (USA)",
+          "hash": "54f43e6b68782e98caabea5e7976b2be",
+          "serial": "NHTE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hydro Thunder (USA) (LodgeNet)",
+          "hash": "3fd29c7f2bc7af39b249d1f13b3e4247",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

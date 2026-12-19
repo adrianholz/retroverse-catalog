@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037292",
+  "title": "Minority Report - Everybody Runs",
+  "releases": [
+    {
+      "id": "RVR-0037956",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Minority Report - Everybody Runs (Europe)",
+          "serial": "SLES-51230",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Minority Report - Everybody Runs (Germany)",
+          "serial": "SLES-51318",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Minority Report - Everybody Runs (USA)",
+          "serial": "SLUS-20331",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

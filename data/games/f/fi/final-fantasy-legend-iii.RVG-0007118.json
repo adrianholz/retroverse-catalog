@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007118",
+  "title": "Final Fantasy Legend III",
+  "year": 1993,
+  "developer": "Square",
+  "releases": [
+    {
+      "id": "RVR-0007215",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Final Fantasy Legend III (USA)",
+          "hash": "db156bc96b528996ce1bf771195171af",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy Legend III (World) (Collection of SaGa)",
+          "hash": "f6095c118f8bb0ffd353be0a00a30449",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

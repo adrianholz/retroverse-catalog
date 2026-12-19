@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0025020",
+  "title": "Wolfenstein 3D",
+  "releases": [
+    {
+      "id": "RVR-0025684",
+      "system": "sega32x",
+      "versions": [
+        {
+          "name": "Wolfenstein 3D (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "7ad6263cde1964750bc780abf4c1f32a",
+          "serial": "MK-0000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wolfenstein 3D (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "8ded3ef8dc40a7c5d6510388fb329229",
+          "serial": "20130104-0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wolfenstein 3D (World) (Demo 3) (Aftermarket) (Unl)",
+          "hash": "1603f5967963e039db296017e3e0c01d",
+          "serial": "20130104-0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0006358",
+  "title": "Donkey Kong 64",
+  "year": 1999,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0006404",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Donkey Kong 64 (Europe) (En,Fr,De,Es)",
+          "hash": "118e9ce360b97a6f8dab2c9f30660bf5",
+          "serial": "NDOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong 64 (Japan)",
+          "hash": "5b677f4bf93d6578252fcad2c8ceb637",
+          "serial": "NDOJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong 64 (USA)",
+          "hash": "9ec41abf2519fc386cadd0731f6e868c",
+          "serial": "NDOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong 64 (USA) (LodgeNet)",
+          "hash": "aac2d7fca4080078ec8a3a067285e142",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

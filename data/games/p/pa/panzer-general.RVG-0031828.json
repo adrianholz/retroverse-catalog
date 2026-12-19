@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031828",
+  "title": "Panzer General",
+  "releases": [
+    {
+      "id": "RVR-0032492",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Panzer General (Europe)",
+          "serial": "SLES-00041",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Panzer General (Japan)",
+          "serial": "SLPS-00552",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Panzer General (USA)",
+          "serial": "SLUS-00132",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

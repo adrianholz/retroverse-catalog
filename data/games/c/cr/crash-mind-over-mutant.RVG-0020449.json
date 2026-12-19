@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020449",
+  "title": "Crash - Mind over Mutant",
+  "releases": [
+    {
+      "id": "RVR-0020700",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Crash - Mind over Mutant (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RC8P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash - Mind over Mutant (Scandinavia) (En,Sv,No,Da,Fi)",
+          "serial": "RVL-RC8X-EUU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash - Mind over Mutant (USA) (En,Fr)",
+          "serial": "RVL-RC8E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

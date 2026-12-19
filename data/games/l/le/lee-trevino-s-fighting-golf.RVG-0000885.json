@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000885",
+  "title": "Lee Trevino's Fighting Golf",
+  "year": 1988,
+  "developer": "SNK",
+  "releases": [
+    {
+      "id": "RVR-0000885",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Lee Trevino's Fighting Golf (Europe)",
+          "hash": "9129bbf87db0078b5ed37cb20f6a5332",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lee Trevino's Fighting Golf (USA)",
+          "hash": "c3e5d566b7f02a790d03965165b1a53c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

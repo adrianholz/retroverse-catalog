@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005113",
+  "title": "The Shadow",
+  "year": 1994,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0005149",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Shadow, The (USA) (Proto 1)",
+          "hash": "bb103f88b7e4c432acc337cba93f2077",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow, The (USA) (Proto 2)",
+          "hash": "cc0b93e2e08ddf3bd34a6504ce283041",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005301",
+  "title": "Super Bomberman 3",
+  "year": 1995,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0005340",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Super Bomberman 3 (Europe)",
+          "hash": "681343f71b5fce4f7e960f3091e56026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Bomberman 3 (Japan)",
+          "hash": "cfeb2bfd16859a82fafff30be2884736",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

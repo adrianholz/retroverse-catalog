@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038630",
+  "title": "SNK vs. Capcom - SVC Chaos",
+  "releases": [
+    {
+      "id": "RVR-0039294",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "SNK vs. Capcom - SVC Chaos (Europe)",
+          "serial": "SLES-53065",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SNK vs. Capcom - SVC Chaos (Japan)",
+          "serial": "SLPS-25316, SLPS-25484",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SNK vs. Capcom - SVC Chaos (Korea)",
+          "serial": "SLKA-25125",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

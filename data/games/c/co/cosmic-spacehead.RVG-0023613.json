@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023613",
+  "title": "Cosmic Spacehead",
+  "year": 1993,
+  "developer": "Codemasters",
+  "releases": [
+    {
+      "id": "RVR-0024070",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Cosmic Spacehead (Europe) (En,Fr,De,Es) (Rev 1)",
+          "hash": "25a0a451f0170aef337cb1e655559044",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cosmic Spacehead (USA, Europe) (En,Fr,De,Es)",
+          "hash": "c35216ef28caf9615fdb8073cbe06225",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

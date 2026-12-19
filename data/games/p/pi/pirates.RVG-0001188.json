@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0001188",
+  "title": "Pirates!",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0001188",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Pirates! (Europe)",
+          "hash": "c80b5ef31224cd2756ca5551cbdb8ac7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pirates! (Germany)",
+          "hash": "1415319a681d9fcb254cdf5e8f4158c7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pirates! (USA)",
+          "hash": "f730d2bf5c3e6b56b4630440757e7334",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039506",
+  "title": "Stuart Little 3 - Big Photo Adventure",
+  "releases": [
+    {
+      "id": "RVR-0040170",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Stuart Little 3 - Big Photo Adventure (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Fi,Pl)",
+          "serial": "SCES-53422",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stuart Little 3 - Big Photo Adventure (Korea)",
+          "serial": "SCKA-20067",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stuart Little 3 - Big Photo Adventure (USA)",
+          "serial": "SLUS-21341",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

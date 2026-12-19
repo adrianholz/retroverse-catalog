@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0013058",
+  "title": "Bratz - 4 Real",
+  "releases": [
+    {
+      "id": "RVR-0013308",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Bratz - 4 Real (Europe) (En,Fr)",
+          "serial": "YB9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - 4 Real (Europe) (Es,It)",
+          "serial": "YB9X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - 4 Real (Europe) (Sv,Da)",
+          "serial": "YB9Y",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - 4 Real (Germany)",
+          "serial": "YB9D",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bratz - 4 Real (USA)",
+          "serial": "YB9E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007514",
+  "title": "Mysterium",
+  "year": 1993,
+  "developer": "Maxis Software",
+  "releases": [
+    {
+      "id": "RVR-0007651",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Mysterium (Japan)",
+          "hash": "f0551f45075ca99a762c292f13e42422",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mysterium (USA)",
+          "hash": "12e9e43481d38003a4f1e2c2ce596aee",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

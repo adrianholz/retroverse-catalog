@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0008896",
+  "title": "The Little Mermaid II - Pinball Frenzy",
+  "year": 2000,
+  "developer": "Left Field Productions",
+  "releases": [
+    {
+      "id": "RVR-0009107",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Little Mermaid II, The - Pinball Frenzy (Europe) (En,Fr,De,Es,It)",
+          "hash": "f19153c5bc422a2b1b13a4b9ff5d7bd9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Little Mermaid II, The - Pinball Frenzy (Japan) (Proto)",
+          "hash": "1d719dffbdeff72d4b8f8744ddcbf9d5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Little Mermaid II, The - Pinball Frenzy (USA) (En,Fr,De,Es,It) (Rumble Version)",
+          "hash": "7f8c472f3c7bd1eec56a3bad10a2e94c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0023193",
+  "title": "Junction",
+  "year": 1991,
+  "developer": "Micronet",
+  "releases": [
+    {
+      "id": "RVR-0023517",
+      "system": "gamegear",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Junction (Japan) (En)",
+          "hash": "7dd2ef762d2284a0e551447a9ee11458",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Junction (USA)",
+          "hash": "7b089a66acc807a71adc58c9bd679ecc",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024375",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Junction (Japan, USA) (En)",
+          "hash": "6d8a871ce4b1e88aecd4d0d50a137e99",
+          "serial": "T-22023-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

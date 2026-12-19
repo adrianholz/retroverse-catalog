@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0001734",
+  "title": "Xevious - The Avenger",
+  "year": 1988,
+  "releases": [
+    {
+      "id": "RVR-0001734",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Xevious - The Avenger (USA)",
+          "hash": "7a528fa727623ba7704fdbb519f3419f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xevious - The Avenger (World) (Evercade)",
+          "hash": "6208409961384bd566777a1fb9a0e5c3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

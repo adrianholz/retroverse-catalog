@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025409",
+  "title": "Ecco - The Tides of Time",
+  "releases": [
+    {
+      "id": "RVR-0026073",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Ecco - The Tides of Time (Europe) (En,Fr,De,Es)",
+          "serial": "4441-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ecco - The Tides of Time (USA)",
+          "serial": "4441",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

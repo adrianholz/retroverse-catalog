@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0050372",
+  "title": "Pac-Man",
+  "year": 1999,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0051163",
+      "system": "ngpc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Pac-Man (World) (En,Ja)",
+          "hash": "ac5ad76d5e6614ae576c2c837f0fab1d",
+          "serial": "0055",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

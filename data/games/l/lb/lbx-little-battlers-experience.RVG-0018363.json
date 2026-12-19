@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018363",
+  "title": "LBX - Little Battlers eXperience",
+  "releases": [
+    {
+      "id": "RVR-0018614",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "LBX - Little Battlers eXperience (Europe) (En,Es,It)",
+          "serial": "CTR-P-ADNZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LBX - Little Battlers eXperience (Europe) (En,Fr,De)",
+          "serial": "CTR-P-ADNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LBX - Little Battlers eXperience (USA) (En,Fr,Es)",
+          "serial": "CTR-P-ADNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

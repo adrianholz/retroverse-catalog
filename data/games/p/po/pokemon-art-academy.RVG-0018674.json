@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0018674",
+  "title": "Pokemon Art Academy",
+  "releases": [
+    {
+      "id": "RVR-0018925",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Pokemon Art Academy (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-BPCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Art Academy (Japan)",
+          "serial": "CTR-P-BPCJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Art Academy (Korea)",
+          "serial": "CTR-P-BPCK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Art Academy (USA) (En,Fr,Es) (Rev 2)",
+          "serial": "CTR-P-BPCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

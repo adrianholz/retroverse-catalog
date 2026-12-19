@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018029",
+  "title": "Disney Epic Mickey - Power of Illusion",
+  "releases": [
+    {
+      "id": "RVR-0018280",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Disney Epic Mickey - Power of Illusion (Europe) (En,Fr,De,Es,It,Nl,Pt)",
+          "serial": "CTR-P-AECP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Epic Mickey - Power of Illusion (Europe) (En,Sv,No,Da)",
+          "serial": "CTR-P-AECX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Epic Mickey - Power of Illusion (USA) (En,Fr,Es,Pt)",
+          "serial": "CTR-P-AECE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

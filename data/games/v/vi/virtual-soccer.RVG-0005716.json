@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005716",
+  "title": "Virtual Soccer",
+  "year": 1994,
+  "developer": "Probe Software",
+  "releases": [
+    {
+      "id": "RVR-0005759",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Virtual Soccer (Europe)",
+          "hash": "a6f7d56d7855fd10a843fe72fe210f7a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtual Soccer (USA) (Proto)",
+          "hash": "93ff7a8eced813e16da0c8c8b633d3f8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

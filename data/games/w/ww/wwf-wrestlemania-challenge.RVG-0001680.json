@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0001680",
+  "title": "WWF WrestleMania - Challenge",
+  "releases": [
+    {
+      "id": "RVR-0001680",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "WWF WrestleMania - Challenge (Europe)",
+          "hash": "98627140ee88e12df1a1dbb47d306133",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF WrestleMania - Challenge (Japan)",
+          "hash": "dd1a182d917708b0e3dc6f58125c64dc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF WrestleMania - Challenge (USA)",
+          "hash": "afdcc5263d084e8c40d35f4dea7e9647",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

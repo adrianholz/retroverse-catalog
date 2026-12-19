@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0029827",
+  "title": "Formula 1 97",
+  "releases": [
+    {
+      "id": "RVR-0030491",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Formula 1 97 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-00859",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula 1 97 (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "SLES-00859",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula 1 97 (Japan) (En,Ja,Fr,De,Es,It)",
+          "serial": "SIPS-60023",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula 1 97 (Japan, Asia) (En,Ja,Fr,De,Es,It) (Rev 1)",
+          "serial": "PCPX-96090, SCPS-45132, SIPS-60023",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

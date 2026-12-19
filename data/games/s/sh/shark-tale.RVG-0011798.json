@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0011798",
+  "title": "Shark Tale",
+  "year": 2005,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0012044",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Shark Tale (Europe) (Fr,De,Es)",
+          "hash": "552871de5cb6bbffb69a567c05a7a665",
+          "serial": "BSUX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shark Tale (Italy)",
+          "hash": "88de1a21af5663ef1f85f5445e559562",
+          "serial": "BSUI",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shark Tale (Japan)",
+          "hash": "b7315dd0a12a56b0147b3fb8169d33f0",
+          "serial": "B9TJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shark Tale (USA, Europe)",
+          "hash": "56301febe066a6c4402a8af346b0426c",
+          "serial": "BSUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

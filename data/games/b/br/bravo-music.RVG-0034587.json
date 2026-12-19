@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034587",
+  "title": "Bravo Music",
+  "releases": [
+    {
+      "id": "RVR-0035251",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Bravo Music (Japan)",
+          "serial": "SCPS-11013, SCPS-19105",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bravo Music (Japan) (Taikenban)",
+          "serial": "PAPX-90216",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

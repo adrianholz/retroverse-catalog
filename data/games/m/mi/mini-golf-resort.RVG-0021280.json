@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021280",
+  "title": "Mini Golf Resort",
+  "releases": [
+    {
+      "id": "RVR-0021531",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Mini Golf Resort (Europe) (En,Fr,De,Nl)",
+          "serial": "RVL-SGOP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mini Golf Resort (Germany)",
+          "serial": "RVL-SGOD-NOE-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mini Golf Resort (USA)",
+          "serial": "RVL-SGOE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

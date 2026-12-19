@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023663",
+  "title": "Dominus",
+  "year": 1993,
+  "developer": "ASCII",
+  "releases": [
+    {
+      "id": "RVR-0024129",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Dominus (USA) (Proto)",
+          "hash": "0cb74de6e8f79014a23f121894a974ef",
+          "serial": "00000000-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dominus (USA) (Proto) (Alt)",
+          "hash": "ea3030f3f793537c1d46ab1ddb4724b2",
+          "serial": "00000000-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

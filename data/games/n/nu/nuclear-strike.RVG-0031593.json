@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0031593",
+  "title": "Nuclear Strike",
+  "releases": [
+    {
+      "id": "RVR-0032257",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Nuclear Strike (Europe)",
+          "serial": "SLES-00919",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nuclear Strike (France)",
+          "serial": "SLES-00920",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nuclear Strike (Germany)",
+          "serial": "SLES-00921",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nuclear Strike (USA)",
+          "serial": "SLUS-00518, SLUS-00518GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040109",
+  "title": "WWE Crush Hour",
+  "releases": [
+    {
+      "id": "RVR-0040773",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "WWE Crush Hour (Europe)",
+          "serial": "SLES-51600",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE Crush Hour (USA)",
+          "serial": "SLUS-20385",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

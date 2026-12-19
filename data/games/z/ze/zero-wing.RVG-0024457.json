@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0024457",
+  "title": "Zero Wing",
+  "year": 1991,
+  "developer": "Toaplan",
+  "releases": [
+    {
+      "id": "RVR-0025100",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Zero Wing (Europe)",
+          "hash": "5f4f2fb8c7b8c50efbc6eed57ce3dae3",
+          "serial": "MK-1138-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zero Wing (Japan)",
+          "hash": "9647d8ec9183f3ec9f944d5ea49a99a9",
+          "serial": "T-40023-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zero Wing (World) (Retro-Bit)",
+          "hash": "1e88ddbafd310eda65c506d0175f34d6",
+          "serial": "T-40023-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

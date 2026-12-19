@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048415",
+  "title": "Silent Debuggers",
+  "year": 1991,
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0049103",
+      "system": "pcengine",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Silent Debuggers (Japan)",
+          "hash": "37bf7db43aebb4fbbb886f8ca4062e0d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Debuggers (USA)",
+          "hash": "46719950684f5148c20730c6fd7df4a0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

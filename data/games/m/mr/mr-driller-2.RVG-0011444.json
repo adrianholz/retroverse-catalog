@@ -1,0 +1,51 @@
+{
+  "id": "RVG-0011444",
+  "title": "Mr. Driller 2",
+  "year": 2001,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0011683",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Mr. Driller 2 (Europe)",
+          "hash": "65a9d554b74e8fbf06f3807e9d103bb8",
+          "serial": "AD2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Driller 2 (Europe) (Virtual Console)",
+          "hash": "db56858947876ac2d0b61f8acced190c",
+          "serial": "AD2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Driller 2 (Japan)",
+          "hash": "7612ee1da917451f53e634c09a7fe838",
+          "serial": "AD2J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Driller 2 (Japan) (Virtual Console)",
+          "hash": "ba2dc8d20da3971c342003c3c9468b17",
+          "serial": "AD2J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Driller 2 (USA)",
+          "hash": "d7118be078b9a61284a99d3f1f7e972f",
+          "serial": "BR2E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Driller 2 (USA) (Virtual Console)",
+          "hash": "7527b877dbfd93ab0466520ea58d6407",
+          "serial": "BR2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024037",
+  "title": "Olympic Summer Games",
+  "year": 1996,
+  "developer": "U.S. Gold",
+  "releases": [
+    {
+      "id": "RVR-0024589",
+      "system": "megadrive",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Olympic Summer Games (Europe)",
+          "hash": "11dd8bbd7b9b806923dfb09d2702dfd8",
+          "serial": "T-100116-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Olympic Summer Games (USA)",
+          "hash": "2581e62fdd918aa3f79f785508be6bf1",
+          "serial": "T-100116-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

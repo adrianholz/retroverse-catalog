@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0048645",
+  "title": "Fighting Street",
+  "releases": [
+    {
+      "id": "RVR-0049338",
+      "system": "pcenginecd",
+      "versions": [
+        {
+          "name": "Fighting Street (Japan) (Rev 4)",
+          "serial": "HCD8002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighting Street (Japan) (Rev 5)",
+          "serial": "HCD8002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighting Street (USA)",
+          "serial": "TGXCD1001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

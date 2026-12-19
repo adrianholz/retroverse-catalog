@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041199",
+  "title": "Heavenly Sword",
+  "releases": [
+    {
+      "id": "RVR-0041863",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Heavenly Sword (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "BCES---00078/EUR, BCES-00078",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heavenly Sword (Japan)",
+          "serial": "BCJS-30016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heavenly Sword (Korea)",
+          "serial": "BCKS-10010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heavenly Sword (USA) (En,Fr,De,Es,It)",
+          "serial": "BCUS-98132",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

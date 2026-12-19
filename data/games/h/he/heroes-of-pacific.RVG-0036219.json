@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036219",
+  "title": "Heroes of the Pacific",
+  "releases": [
+    {
+      "id": "RVR-0036883",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Heroes of the Pacific (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53441",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heroes of the Pacific (USA)",
+          "serial": "SLUS-20943",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

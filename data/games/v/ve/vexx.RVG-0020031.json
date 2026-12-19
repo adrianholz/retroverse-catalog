@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020031",
+  "title": "Vexx",
+  "releases": [
+    {
+      "id": "RVR-0020282",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Vexx (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GJXP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vexx (USA)",
+          "serial": "DL-DOL-GJXE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

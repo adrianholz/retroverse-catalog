@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0031276",
+  "title": "Moto Racer",
+  "releases": [
+    {
+      "id": "RVR-0031940",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Moto Racer (Europe) (En,Fr,De,Es,It,Sv)",
+          "serial": "SLES-00469",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Moto Racer (Europe) (En,Fr,De,Es,It,Sv) (EDC)",
+          "serial": "SLES-00469",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Moto Racer (Japan)",
+          "serial": "SLPS-01163",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Moto Racer (USA)",
+          "serial": "SLUS-00498",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

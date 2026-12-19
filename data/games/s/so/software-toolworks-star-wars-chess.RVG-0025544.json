@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025544",
+  "title": "The Software Toolworks' Star Wars Chess",
+  "releases": [
+    {
+      "id": "RVR-0026208",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Software Toolworks' Star Wars Chess, The (Europe)",
+          "serial": "T-158025-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Software Toolworks' Star Wars Chess, The (USA)",
+          "serial": "T-87035",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

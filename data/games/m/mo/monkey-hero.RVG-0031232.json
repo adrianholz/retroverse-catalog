@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031232",
+  "title": "Monkey Hero",
+  "releases": [
+    {
+      "id": "RVR-0031896",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Monkey Hero (Europe) (En,Fr,De,It)",
+          "serial": "SLES-00979, SLES-01965, SLES-01966",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monkey Hero (USA)",
+          "serial": "SLUS-00765",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monkey Hero (USA) (Trade Demo)",
+          "serial": "SLUS-80765",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

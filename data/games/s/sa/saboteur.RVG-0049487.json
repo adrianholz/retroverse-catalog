@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049487",
+  "title": "Saboteur",
+  "year": 1983,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050193",
+      "system": "atari2600",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Saboteur (USA) (Proto) (1983-09-02)",
+          "hash": "1ec57bbd27bdbd08b60c391c4895c1cf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saboteur (USA) (Proto) (1983-12-20)",
+          "hash": "a4ecb54f877cd94515527b11e698608c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006528",
+  "title": "Mortal Kombat Mythologies - Sub-Zero",
+  "year": 1997,
+  "developer": "Avalanche Software",
+  "releases": [
+    {
+      "id": "RVR-0006574",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Mortal Kombat Mythologies - Sub-Zero (Europe)",
+          "hash": "38a82a56ae61a4d354c6a26e64d25e1c",
+          "serial": "NMYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat Mythologies - Sub-Zero (USA)",
+          "hash": "deec4faec416f4e02d934c2e42c0caad",
+          "serial": "NMYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

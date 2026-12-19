@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019078",
+  "title": "007 - Agent Under Fire",
+  "releases": [
+    {
+      "id": "RVR-0019329",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "007 - Agent Under Fire (Europe)",
+          "serial": "DL-DOL-GW7P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Agent Under Fire (USA)",
+          "serial": "DL-DOL-GW7E-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Agent Under Fire (USA) (Rev 1)",
+          "serial": "DL-DOL-GW7E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

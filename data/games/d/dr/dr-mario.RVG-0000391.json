@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0000391",
+  "title": "Dr. Mario",
+  "releases": [
+    {
+      "id": "RVR-0000391",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Dr. Mario (Europe)",
+          "hash": "0f9fb5b5721d5fd69a9df856e23464ab",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dr. Mario (Japan, USA) (En)",
+          "hash": "5b401f4ca7e1b12af3f29d8fc758dd2f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dr. Mario (Japan, USA) (En) (Rev 1)",
+          "hash": "9d961a26f2104e461667c6a1cc57ab21",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011545",
+  "title": "Pac-Man World 2",
+  "year": 2005,
+  "developer": "Full Fat",
+  "releases": [
+    {
+      "id": "RVR-0011784",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Pac-Man World 2 (Europe) (En,Fr,De,Es,It)",
+          "hash": "3755c0a785a829114c543393ecf0cb4e",
+          "serial": "B2CP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man World 2 (USA)",
+          "hash": "86e6497272f39b19af6750d699569531",
+          "serial": "B2CE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

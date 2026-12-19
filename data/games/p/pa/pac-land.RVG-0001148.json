@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0001148",
+  "title": "Pac-Land",
+  "developer": "Grandslam Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0001148",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Pac-Land (Japan)",
+          "hash": "b130cc246048ab187bd6112826094ede",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Land (World) (Namcot Collection, Namco Museum Archives Vol 2)",
+          "hash": "063511a533e1e627cbbae7addf85f7ad",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

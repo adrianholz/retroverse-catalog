@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0003960",
+  "title": "Daze Before Christmas",
+  "year": 1994,
+  "developer": "Funcom",
+  "releases": [
+    {
+      "id": "RVR-0003983",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Daze Before Christmas (Europe)",
+          "hash": "e1e3ce8a9d1b9ccaf059101add37314f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Daze Before Christmas (World) (Evercade)",
+          "hash": "4580acb8038d177ea4ac616234ed351a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024111",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Daze Before Christmas (Australia)",
+          "hash": "334d109c48ed477ad00eaaf7e38c6813",
+          "serial": "T-015156-50",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

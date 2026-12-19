@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021515",
+  "title": "Opoona",
+  "releases": [
+    {
+      "id": "RVR-0021766",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Opoona (Europe) (En,Fr,De)",
+          "serial": "RVL-RPOP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Opoona (Japan)",
+          "serial": "RVL-RPOJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Opoona (USA)",
+          "serial": "RVL-RPOE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

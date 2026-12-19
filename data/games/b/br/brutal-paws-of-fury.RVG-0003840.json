@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003840",
+  "title": "Brutal - Paws of Fury",
+  "year": 1994,
+  "developer": "Kemco",
+  "releases": [
+    {
+      "id": "RVR-0003858",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Brutal - Paws of Fury (Europe) (En,Fr,De)",
+          "hash": "d29e885781069b6e403ca1f22b30d619",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brutal - Paws of Fury (USA)",
+          "hash": "100401f2bbf5c725feb69bd3c19ea476",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

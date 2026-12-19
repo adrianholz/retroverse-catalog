@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038637",
+  "title": "SSX",
+  "releases": [
+    {
+      "id": "RVR-0039301",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "SSX (Europe) (En,Fr,De)",
+          "serial": "SLES-50030",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX (USA)",
+          "serial": "SLUS-20095",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

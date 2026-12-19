@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0012111",
+  "title": "Ultimate Spider-Man",
+  "year": 2005,
+  "releases": [
+    {
+      "id": "RVR-0012361",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Ultimate Spider-Man (Europe)",
+          "hash": "4959e99cbec8fec7e2144a14eae386d0",
+          "serial": "BULP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Spider-Man (Europe) (Fr,De,Es,It)",
+          "hash": "0527c2edb2832e8d59baaa4c4fb7b1e7",
+          "serial": "BULX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Spider-Man (USA)",
+          "hash": "11beb7fd8ce6c8a3d4987274835e0843",
+          "serial": "BULE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

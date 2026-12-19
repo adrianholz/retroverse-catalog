@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0012340",
+  "title": "Funkin GBA",
+  "releases": [
+    {
+      "id": "RVR-0012590",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Funkin GBA (World) (Proto 1) (Aftermarket) (Unl)",
+          "hash": "b9385a785f271791d7a66bf0f9aa64bd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Funkin GBA (World) (Proto 2) (Aftermarket) (Unl)",
+          "hash": "2eea980e20982dcf6655fc510e8d9281",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

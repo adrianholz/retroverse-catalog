@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010742",
+  "title": "ESPN X-Games Skateboarding",
+  "year": 2001,
+  "developer": "Konami Honolulu Studio",
+  "releases": [
+    {
+      "id": "RVR-0010973",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "ESPN X-Games Skateboarding (Europe) (En,Fr,De,Es,It)",
+          "hash": "6b9533f53075390cbb31078ba5d13346",
+          "serial": "AXSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ESPN X-Games Skateboarding (Japan) (En)",
+          "hash": "e53b022ae20adabc1c5edbabd3879d17",
+          "serial": "AXSJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ESPN X-Games Skateboarding (USA)",
+          "hash": "96dd9b5b227a30c25db3265a2c755d6a",
+          "serial": "AXSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

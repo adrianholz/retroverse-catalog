@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002799",
+  "title": "PixFight",
+  "releases": [
+    {
+      "id": "RVR-0002799",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "PixFight (World) (Proto 1) (Aftermarket) (Unl)",
+          "hash": "e2ba4e5891852c8ef061bdca806d8742",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PixFight (World) (Proto 2) (Aftermarket) (Unl)",
+          "hash": "041ae814c0052e12a61ceecae3a33c1a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025684",
+  "title": "BlackFire",
+  "releases": [
+    {
+      "id": "RVR-0026348",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "BlackFire (Europe)",
+          "serial": "T-7011H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BlackFire (Japan)",
+          "serial": "T-7003G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BlackFire (USA) (3S)",
+          "serial": "81003",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

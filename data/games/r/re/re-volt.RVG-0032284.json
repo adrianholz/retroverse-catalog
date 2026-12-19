@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032284",
+  "title": "Re-Volt",
+  "releases": [
+    {
+      "id": "RVR-0032948",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Re-Volt (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-01973, SLES-019732",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Re-Volt (Japan)",
+          "serial": "SLPM-86332",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Re-Volt (USA)",
+          "serial": "SLUS-00851",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

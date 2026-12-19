@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039401",
+  "title": "Spartan - Total Warrior",
+  "releases": [
+    {
+      "id": "RVR-0040065",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Spartan - Total Warrior (Europe) (En,Pl,Cs)",
+          "serial": "SLES-53396",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spartan - Total Warrior (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-53393",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spartan - Total Warrior (USA)",
+          "serial": "SLUS-21212",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

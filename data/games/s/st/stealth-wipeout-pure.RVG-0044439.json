@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0044439",
+  "title": "Stealth + Wipeout Pure",
+  "releases": [
+    {
+      "id": "RVR-0045103",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Stealth + Wipeout Pure (Australia)",
+          "serial": "ULES-00232",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stealth + Wipeout Pure (Europe) (En,Es,It)",
+          "serial": "ULES-00229, UMDS-10059",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stealth + Wipeout Pure (Germany) (En,De)",
+          "serial": "ULES-00230",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stealth + Wipeout Pure (USA) (En,Fr,Es)",
+          "serial": "ULUS-10058",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

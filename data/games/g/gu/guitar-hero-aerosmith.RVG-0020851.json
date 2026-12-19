@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020851",
+  "title": "Guitar Hero - Aerosmith",
+  "releases": [
+    {
+      "id": "RVR-0021102",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Guitar Hero - Aerosmith (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RGVP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero - Aerosmith (Japan)",
+          "serial": "RVL-RGVJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero - Aerosmith (USA) (En,Fr)",
+          "serial": "RVL-RGVE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

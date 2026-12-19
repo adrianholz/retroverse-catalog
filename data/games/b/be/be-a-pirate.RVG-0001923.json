@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001923",
+  "title": "Be a Pirate",
+  "releases": [
+    {
+      "id": "RVR-0001923",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Be a Pirate (World) (Proto 1) (Aftermarket) (Unl)",
+          "hash": "853dc4f7b9fa8b99cfef7c44f0c626c5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Be a Pirate (World) (Proto 2) (Aftermarket) (Unl)",
+          "hash": "0d84f466683ab3b19b5c14b8d2c97f14",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

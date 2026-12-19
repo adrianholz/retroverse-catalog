@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0006636",
+  "title": "Rush 2 - Extreme Racing USA",
+  "year": 1998,
+  "releases": [
+    {
+      "id": "RVR-0006682",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Rush 2 - Extreme Racing USA (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "681df5a32e857e77194106b35304d6b5",
+          "serial": "NR2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rush 2 - Extreme Racing USA (USA)",
+          "hash": "6a925ab624ee3b343231d799733ba898",
+          "serial": "NR2E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rush 2 - Extreme Racing USA (USA) (LodgeNet)",
+          "hash": "50600a350427bf3e34f33c3b8a4c4470",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

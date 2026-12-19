@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018030",
+  "title": "Disney Frozen - Olaf's Quest",
+  "releases": [
+    {
+      "id": "RVR-0018281",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Disney Frozen - Olaf's Quest (Europe) (En,Fr,De,It,Nl)",
+          "serial": "CTR-P-AEHZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Frozen - Olaf's Quest (USA)",
+          "serial": "CTR-P-AEHE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Frozen - Olaf's Quest (United Kingdom)",
+          "serial": "CTR-P-AEHP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

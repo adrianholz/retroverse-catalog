@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024055",
+  "title": "Paddle Fighter",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0024616",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Paddle Fighter (Japan) (Game no Kanzume Otokuyou)",
+          "hash": "72b727d573e99a3916943075a4bca780",
+          "serial": "00054503-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Paddle Fighter (Japan) (Sega Game Toshokan)",
+          "hash": "0353bceb7f49b4fe9663e51ec9b8f9ae",
+          "serial": "00054503-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

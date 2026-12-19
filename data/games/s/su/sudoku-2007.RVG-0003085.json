@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003085",
+  "title": "Sudoku 2007",
+  "releases": [
+    {
+      "id": "RVR-0003085",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Sudoku 2007 (USA) (RetroZone) (Aftermarket) (Unl)",
+          "hash": "62c2bfa61d68c6674ce80becacc46d3d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sudoku 2007 (USA, Europe) (Aftermarket) (Unl)",
+          "hash": "dbbf7812fa65b81a3b290b5520e96b57",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0009211",
+  "title": "Rayman",
+  "year": 2000,
+  "developer": "Ubisoft",
+  "releases": [
+    {
+      "id": "RVR-0009428",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Rayman (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "ea9f362f629124c9423a8d9ba933eced",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman (USA) (En,Fr,De,Es,It,Nl)",
+          "hash": "b941941050fc32406eca4733926a3779",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman (World) (En,Fr,De,Es,It,Nl) (ModRetro Chromatic)",
+          "hash": "a91f17b7628a131914b19c5f6fedb16c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

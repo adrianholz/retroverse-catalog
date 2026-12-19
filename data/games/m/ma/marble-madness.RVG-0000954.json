@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000954",
+  "title": "Marble Madness",
+  "year": 1989,
+  "developer": "Milton Bradley",
+  "releases": [
+    {
+      "id": "RVR-0000954",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Marble Madness (Europe)",
+          "hash": "5d50d8f9cf3d6d311a2ac7f010d83be0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marble Madness (USA)",
+          "hash": "81706abdae6d1d11b0c8986fc4383ec0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

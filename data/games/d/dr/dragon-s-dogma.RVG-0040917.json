@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040917",
+  "title": "Dragon's Dogma",
+  "releases": [
+    {
+      "id": "RVR-0041581",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dragon's Dogma (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01356",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon's Dogma (Japan) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLJM-55053, BLJM-60379",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon's Dogma (USA, Asia) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLAS-50433, BLUS-30720",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

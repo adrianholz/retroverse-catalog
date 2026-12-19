@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005695",
+  "title": "Umi no Nushi Tsuri",
+  "year": 1996,
+  "developer": "Pack In Video",
+  "releases": [
+    {
+      "id": "RVR-0005737",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Umi no Nushi Tsuri (Japan)",
+          "hash": "89026369015dafbf8cce6a1d9453274b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Umi no Nushi Tsuri (Japan) (Rev 1)",
+          "hash": "7936e3b3a6b3fd79f66304082b2155cf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

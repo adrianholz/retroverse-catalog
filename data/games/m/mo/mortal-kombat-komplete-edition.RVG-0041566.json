@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041566",
+  "title": "Mortal Kombat - Komplete Edition",
+  "releases": [
+    {
+      "id": "RVR-0042230",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Mortal Kombat - Komplete Edition (Europe) (En,Fr,De,Es,It,Pt)",
+          "serial": "BLES-01508",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat - Komplete Edition (USA) (En,Fr,De,Es,It,Pt)",
+          "serial": "BLUS-30902, BLUS-30902GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0024970",
+  "title": "Yazzie",
+  "year": 2020,
+  "developer": "RetroSouls",
+  "releases": [
+    {
+      "id": "RVR-0025622",
+      "system": "megadrive",
+      "year": 2020,
+      "versions": [
+        {
+          "name": "Yazzie (World) (Evercade) (Aftermarket) (Unl)",
+          "hash": "944a0a044140e0fb5d90b7549c67be0e",
+          "serial": "RS333445-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yazzie (World) (Itch.io) (Aftermarket) (Unl)",
+          "hash": "ae5c6b88c02b3e0c28fa1ee57b1ad88b",
+          "serial": "RS333445-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yazzie (World) (Itch.io) (dmaSafe) (Aftermarket) (Unl)",
+          "hash": "458a9cc756a87180805f0d4788097747",
+          "serial": "RS333445-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yazzie (World) (v1.1) (Evercade) (Aftermarket) (Unl)",
+          "hash": "21d317c06e10ad52f50955bf7b672e70",
+          "serial": "RS333445-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

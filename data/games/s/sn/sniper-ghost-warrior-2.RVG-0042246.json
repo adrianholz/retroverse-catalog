@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042246",
+  "title": "Sniper - Ghost Warrior 2",
+  "releases": [
+    {
+      "id": "RVR-0042910",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Sniper - Ghost Warrior 2 (Europe) (En,Fr,De,Es,It,Pl,Ru)",
+          "serial": "BLES-015272",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sniper - Ghost Warrior 2 (Japan)",
+          "serial": "BLJM-60539",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sniper - Ghost Warrior 2 (USA) (En,Fr,Es)",
+          "serial": "BLUS-30919",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0025909",
+  "title": "Fighting Vipers",
+  "releases": [
+    {
+      "id": "RVR-0026573",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Fighting Vipers (Europe)",
+          "serial": "MK81041-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighting Vipers (Japan) (Rev A)",
+          "serial": "GS-9101",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighting Vipers (Japan) (Rev C)",
+          "serial": "GS-9101",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighting Vipers (Korea)",
+          "serial": "GS-9610J, MK-81041-08",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighting Vipers (USA) (5S, 6S)",
+          "serial": "81041",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

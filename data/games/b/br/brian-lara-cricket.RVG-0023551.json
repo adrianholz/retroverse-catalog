@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023551",
+  "title": "Brian Lara Cricket",
+  "year": 1995,
+  "developer": "Audiogenic Software",
+  "releases": [
+    {
+      "id": "RVR-0023995",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Brian Lara Cricket (Australia)",
+          "hash": "c55721a38b05b969b87f35a9608df887",
+          "serial": "T-120106-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brian Lara Cricket (Europe)",
+          "hash": "0d5ebd2b9eef80efdd811df85de96f21",
+          "serial": "T-120106-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

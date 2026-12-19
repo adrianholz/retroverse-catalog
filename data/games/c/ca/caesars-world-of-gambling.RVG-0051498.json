@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0051498",
+  "title": "Caesars World of Gambling",
+  "releases": [
+    {
+      "id": "RVR-0052300",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Caesars World of Gambling (Japan)",
+          "serial": "PCIM-00005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Caesars World of Gambling (USA) (Rev 1)",
+          "serial": "310690027-2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Caesars World of Gambling (USA, Europe)",
+          "serial": "310-690-027-2, 310-690-163-2, 310690027-2, 690-027-2, 690-0272, 812-0016, 813-0003, 814-0033, 815-0003",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

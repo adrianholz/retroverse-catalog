@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0050175",
+  "title": "Zoop",
+  "year": 1996,
+  "developer": "Electric Spectacle Productions",
+  "releases": [
+    {
+      "id": "RVR-0050965",
+      "system": "jaguar",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Zoop (USA, Europe)",
+          "hash": "014e52819fc3d8ecbd0a1e71b80feb42",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zoop (USA, Europe)",
+          "hash": "b3821b3eba08ae049b6d994b8f0791ad",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

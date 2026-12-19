@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013732",
+  "title": "Eiken DS",
+  "releases": [
+    {
+      "id": "RVR-0013982",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Eiken DS (Japan)",
+          "serial": "AEUJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eiken DS (Japan) (Rev 1)",
+          "serial": "AEUJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eiken DS (Japan) (Rev 2)",
+          "serial": "AEUJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

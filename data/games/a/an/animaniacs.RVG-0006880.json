@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0006880",
+  "title": "Animaniacs",
+  "year": 1995,
+  "developer": "Factor 5",
+  "releases": [
+    {
+      "id": "RVR-0006935",
+      "system": "gb",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Animaniacs (Europe) (SGB Enhanced)",
+          "hash": "ae3f9a9c9a1ce63578ba68b3511c359c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Animaniacs (USA) (SGB Enhanced)",
+          "hash": "84ff06249f96442626cdd75a5fa440ce",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

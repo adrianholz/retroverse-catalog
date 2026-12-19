@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010399",
+  "title": "Barnyard",
+  "year": 2006,
+  "developer": "Halfbrick Studios",
+  "releases": [
+    {
+      "id": "RVR-0010622",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Barnyard (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "02cae6ad10eb30da0f76cbd8ca994952",
+          "serial": "BBYX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barnyard (USA)",
+          "hash": "56c434600bf895c83a485ab8cbe49500",
+          "serial": "BBYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

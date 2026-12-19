@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027204",
+  "title": "Dynamite Deka 2",
+  "releases": [
+    {
+      "id": "RVR-0027868",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Dynamite Deka 2 (Japan)",
+          "serial": "HDR-0020",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dynamite Deka 2 (Japan) (Taikenban) (610-7146)",
+          "serial": "610-7146",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dynamite Deka 2 (Japan) (Taikenban) (610-7150)",
+          "serial": "610-7150",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

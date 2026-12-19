@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0052666",
+  "title": "Star Ship",
+  "year": 1982,
+  "developer": "GCE",
+  "releases": [
+    {
+      "id": "RVR-0053555",
+      "system": "vectrex",
+      "year": 1982,
+      "versions": [
+        {
+          "name": "Star Ship (Europe) (1982)",
+          "hash": "47cefe6f77dbafb4475a64fe89da02c0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Ship (Europe) (1983)",
+          "hash": "788122ac0bf67071016fa492a27e8421",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

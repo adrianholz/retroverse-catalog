@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024039",
+  "title": "The Ooze",
+  "year": 1995,
+  "developer": "Sega Technical Institute",
+  "releases": [
+    {
+      "id": "RVR-0024591",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Ooze, The (Europe)",
+          "hash": "cfeed2515b26497e3f172f19f396e755",
+          "serial": "MK-1572-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ooze, The (Japan, USA) (En)",
+          "hash": "9a56d0dabe7b7359436923e2b33996ef",
+          "serial": "MK-1572-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

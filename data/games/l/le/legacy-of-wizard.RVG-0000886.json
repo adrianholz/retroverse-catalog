@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000886",
+  "title": "Legacy of the Wizard",
+  "year": 1994,
+  "developer": "Nihon Falcom",
+  "releases": [
+    {
+      "id": "RVR-0000886",
+      "system": "nes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Legacy of the Wizard (USA)",
+          "hash": "7f5b89eaf076618cff6bb3132bff6d11",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legacy of the Wizard (USA, Europe) (Namco Museum Archives Vol 2)",
+          "hash": "c5df806ef1786d9490dbbc56f208931f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

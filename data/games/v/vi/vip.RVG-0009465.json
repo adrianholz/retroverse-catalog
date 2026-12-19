@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009465",
+  "title": "VIP",
+  "year": 2001,
+  "developer": "Planet Interactive",
+  "releases": [
+    {
+      "id": "RVR-0009686",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "VIP (Europe) (En,Fr,De,Es,It)",
+          "hash": "0e11915bab69cc3b5aaa3473784f03ee",
+          "source": "libretro-database"
+        },
+        {
+          "name": "VIP (USA) (En,Fr,Es)",
+          "hash": "435d9fa03b3f891648f9c56d39299807",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

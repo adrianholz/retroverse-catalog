@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005616",
+  "title": "Timeslip",
+  "year": 1993,
+  "developer": "Sales Curve Interactive",
+  "releases": [
+    {
+      "id": "RVR-0005657",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Timeslip (Europe)",
+          "hash": "b24bcd646a121c3f031640de5ad393cb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Timeslip (USA)",
+          "hash": "7bba0629bb668edac3692caffca4a638",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

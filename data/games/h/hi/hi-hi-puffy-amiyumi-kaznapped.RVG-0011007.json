@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011007",
+  "title": "Hi Hi Puffy AmiYumi - Kaznapped!",
+  "year": 2005,
+  "developer": "Altron",
+  "releases": [
+    {
+      "id": "RVR-0011243",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Hi Hi Puffy AmiYumi - Kaznapped! (Europe) (En,De)",
+          "hash": "fa70bac809f1801f26472a023330e1dc",
+          "serial": "BHHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hi Hi Puffy AmiYumi - Kaznapped! (USA)",
+          "hash": "80648fa0cb4fbf49a68c810fc64edaaa",
+          "serial": "BHHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

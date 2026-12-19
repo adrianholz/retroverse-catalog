@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008973",
+  "title": "Men in Black 2 - The Series",
+  "year": 2000,
+  "developer": "David A. Palmer Productions",
+  "releases": [
+    {
+      "id": "RVR-0009188",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Men in Black 2 - The Series (Europe) (En,Fr,De)",
+          "hash": "d99a820e6fabc76264ee1a08b41ef794",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Men in Black 2 - The Series (USA) (En,Fr,De)",
+          "hash": "9cf75b247ec97b8838181ad75d5f983a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

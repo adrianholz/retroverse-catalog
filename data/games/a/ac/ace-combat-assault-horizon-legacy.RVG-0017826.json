@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0017826",
+  "title": "Ace Combat - Assault Horizon Legacy",
+  "releases": [
+    {
+      "id": "RVR-0018077",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Ace Combat - Assault Horizon Legacy (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-AC3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ace Combat - Assault Horizon Legacy (USA) (En,Fr,Es)",
+          "serial": "CTR-P-AC3E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ace Combat - Assault Horizon Legacy+ (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-BCRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ace Combat - Assault Horizon Legacy+ (USA) (En,Fr,Es)",
+          "serial": "CTR-P-BCRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

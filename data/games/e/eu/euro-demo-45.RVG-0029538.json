@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029538",
+  "title": "Euro Demo 45",
+  "releases": [
+    {
+      "id": "RVR-0030202",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Euro Demo 45 (Europe)",
+          "serial": "SCED-01819",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 45 (France)",
+          "serial": "SCED-02649",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

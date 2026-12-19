@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019337",
+  "title": "F1 2002",
+  "releases": [
+    {
+      "id": "RVR-0019588",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "F1 2002 (Europe) (En,Fr,De,It)",
+          "serial": "DL-DOL-GF2P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2002 (USA) (En,Fr,De,It)",
+          "serial": "DL-DOL-GF2E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

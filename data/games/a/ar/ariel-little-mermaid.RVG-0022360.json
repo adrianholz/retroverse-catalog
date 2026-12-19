@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0022360",
+  "title": "Ariel - The Little Mermaid",
+  "year": 1993,
+  "developer": "BlueSky Software",
+  "releases": [
+    {
+      "id": "RVR-0022616",
+      "system": "mastersystem",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Ariel - The Little Mermaid (Brazil) (En)",
+          "hash": "9efdf5a7123f5a52967199381e93759d",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023370",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Ariel - The Little Mermaid (USA, Europe, Brazil) (En)",
+          "hash": "e786fb76fb3808a7b4906aa3ba9ff1a7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

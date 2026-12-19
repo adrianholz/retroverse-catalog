@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011886",
+  "title": "SpongeBob SquarePants - Lights, Camera, Pants!",
+  "year": 2005,
+  "developer": "WayForward Technologies",
+  "releases": [
+    {
+      "id": "RVR-0012134",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "SpongeBob SquarePants - Lights, Camera, Pants! (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "hash": "24a24025a5e3b15512d4b5858b07c662",
+          "serial": "BQQX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SpongeBob SquarePants - Lights, Camera, Pants! (USA)",
+          "hash": "9a5a6c940bbf141d8c2838cf7c818080",
+          "serial": "BQQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

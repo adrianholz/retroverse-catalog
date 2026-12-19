@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0019383",
+  "title": "Game Boy Player Start-Up Disc",
+  "releases": [
+    {
+      "id": "RVR-0019634",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Game Boy Player Start-Up Disc (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)",
+          "serial": "DL-DOL-UGPP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Game Boy Player Start-Up Disc (Europe) (En,Fr,De,Es,It,Nl) (Rev 2)",
+          "serial": "DL-DOL-UGPP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Game Boy Player Start-Up Disc (Japan) (Rev 1)",
+          "serial": "DL-DOL-UGPJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Game Boy Player Start-Up Disc (Japan) (Rev 2)",
+          "serial": "DL-DOL-UGPJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Game Boy Player Start-Up Disc (Japan) (Rev 3)",
+          "serial": "DL-DOL-UGPJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Game Boy Player Start-Up Disc (USA) (Rev 2)",
+          "serial": "DL-DOL-UGPE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Game Boy Player Start-Up Disc (USA) (Rev 3)",
+          "serial": "DL-DOL-UGPE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

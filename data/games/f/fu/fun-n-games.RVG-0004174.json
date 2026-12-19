@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0004174",
+  "title": "Fun 'n Games",
+  "year": 1993,
+  "developer": "Leland Interactive Media",
+  "releases": [
+    {
+      "id": "RVR-0004198",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Fun 'n Games (Europe)",
+          "hash": "aa3d03c80c3664eb9db73f9ca6d7c3cf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fun 'n Games (USA)",
+          "hash": "1708f6dad3795c560b989972e725bc0e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024242",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Fun 'n Games (Europe)",
+          "hash": "2ac550b740f6eaa186f8281bcce15db2",
+          "serial": "T-93126-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fun 'n' Games (USA)",
+          "hash": "61137a2922642fd9c7e4b3ae96a4e3d3",
+          "serial": "T-97056-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

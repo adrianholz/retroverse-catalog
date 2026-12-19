@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0006294",
+  "title": "BattleTanx - Global Assault",
+  "year": 1999,
+  "developer": "The 3DO Company",
+  "releases": [
+    {
+      "id": "RVR-0006340",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "BattleTanx - Global Assault (Europe) (En,Fr,De)",
+          "hash": "d6e667fe10afe8f7116888efde98ae0e",
+          "serial": "NBQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BattleTanx - Global Assault (USA)",
+          "hash": "654557c316f901a2ca6f7f4b43343147",
+          "serial": "NBQE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BattleTanx - Global Assault (USA) (Limited Run Games)",
+          "hash": "2b9dd0e93504e3e84b2be4f998ca6c8b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

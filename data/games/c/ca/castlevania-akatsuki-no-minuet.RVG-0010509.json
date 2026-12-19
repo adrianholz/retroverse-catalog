@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010509",
+  "title": "Castlevania - Akatsuki no Minuet",
+  "year": 2003,
+  "developer": "Konami Computer Entertainment Tokyo",
+  "releases": [
+    {
+      "id": "RVR-0010738",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Castlevania - Akatsuki no Minuet (Japan)",
+          "hash": "146ae198a3d42a66733b9e0ef3ec11eb",
+          "serial": "A2CJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania - Akatsuki no Minuet (Japan) (Castlevania Advance Collection)",
+          "hash": "784b6d3c7eeb2c98078f5b7d7d637f75",
+          "serial": "A2CJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania - Akatsuki no Minuet (Japan) (Virtual Console)",
+          "hash": "a7f1f118df6437e4dc1d2906dbb2109b",
+          "serial": "A2CJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

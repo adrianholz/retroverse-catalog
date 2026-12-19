@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039221",
+  "title": "SingStar Latino",
+  "releases": [
+    {
+      "id": "RVR-0039885",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "SingStar Latino (Portugal)",
+          "serial": "SCES-54769",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar Latino (Spain)",
+          "serial": "SCES-54768",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar Latino (USA)",
+          "serial": "SCUS-94346, SCUS-97660",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

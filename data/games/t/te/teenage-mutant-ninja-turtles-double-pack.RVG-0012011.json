@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0012011",
+  "title": "Teenage Mutant Ninja Turtles Double Pack",
+  "releases": [
+    {
+      "id": "RVR-0012260",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Teenage Mutant Ninja Turtles Double Pack (Europe) (En,Fr,De,Es,It)",
+          "hash": "c0dc262c0199f86e97eb6b1f4540eccc",
+          "serial": "BT8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles Double Pack (USA) (En,Fr,De,Es,It)",
+          "hash": "f80cad97ed415aba1ec81d983fb4ae56",
+          "serial": "BT8E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

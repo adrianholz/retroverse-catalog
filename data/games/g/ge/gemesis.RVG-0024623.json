@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024623",
+  "title": "Gemesis",
+  "releases": [
+    {
+      "id": "RVR-0025271",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Gemesis (World) (Aftermarket) (Unl)",
+          "hash": "a70682e3abec6b7265de63f2db433461",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gemesis (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "9dc2e6e1eb1e02383ec42cca99b99c5c",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

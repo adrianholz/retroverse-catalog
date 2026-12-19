@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002705",
+  "title": "Nebs 'n Debs",
+  "releases": [
+    {
+      "id": "RVR-0002705",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Nebs 'n Debs (World) (Demo 1) (NESDev 2016) (Aftermarket) (Unl)",
+          "hash": "00580c21f4e8818d85747c38d2606fcb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nebs 'n Debs (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "4f556d6d3c5ec241f5ccb1541abefa72",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

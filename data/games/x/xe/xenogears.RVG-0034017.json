@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0034017",
+  "title": "Xenogears",
+  "releases": [
+    {
+      "id": "RVR-0034681",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Xenogears (Japan, Asia) (Disc 1)",
+          "serial": "SCPS-45170, SLPS-01160, SLPS-02775, SLPS-91436",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xenogears (Japan, Asia) (Disc 2)",
+          "serial": "SCPS-45171, SLPS-01161, SLPS-02776",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xenogears (USA) (Disc 1)",
+          "serial": "SLUS-00664, SLUS-00664GH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xenogears (USA) (Disc 2)",
+          "serial": "SLUS-00669, SLUS-00669GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

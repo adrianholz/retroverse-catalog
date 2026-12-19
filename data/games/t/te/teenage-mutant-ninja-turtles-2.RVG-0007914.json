@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007914",
+  "title": "Teenage Mutant Ninja Turtles 2",
+  "year": 1991,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0008091",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Teenage Mutant Ninja Turtles 2 (Japan) (En)",
+          "hash": "bc40e81c4db84dd46f7b52c8bccf49b8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles 2 (Japan) (En) (Cowabunga Collection, The)",
+          "hash": "04ccc6858164bc24c4eb0e6469164dc0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

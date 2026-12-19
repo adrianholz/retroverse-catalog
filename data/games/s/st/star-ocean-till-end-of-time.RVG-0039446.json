@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0039446",
+  "title": "Star Ocean - Till the End of Time",
+  "releases": [
+    {
+      "id": "RVR-0040110",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Star Ocean - Till the End of Time (Europe) (Disc 1)",
+          "serial": "SLES-82028",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Ocean - Till the End of Time (Europe) (Disc 2)",
+          "serial": "SLES-82029",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Ocean - Till the End of Time (Japan) (v2.03)",
+          "serial": "SLPM-65209",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Ocean - Till the End of Time (Japan, Asia) (v1.10)",
+          "serial": "SCPS-55019, SLPM-65209",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Ocean - Till the End of Time (USA, Canada) (Disc 1)",
+          "serial": "SLUS-20488, SLUS-20488GH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Ocean - Till the End of Time (USA, Canada) (Disc 2)",
+          "serial": "SLUS-20891, SLUS-20891GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

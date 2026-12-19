@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0007848",
+  "title": "Star Wars",
+  "year": 1991,
+  "developer": "NMS Software",
+  "releases": [
+    {
+      "id": "RVR-0008018",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Star Wars (Europe)",
+          "hash": "8a874449c207af6e4726337ca899e35a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars (USA)",
+          "hash": "63098fde8f2dcb977c9a8f0389e0d033",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars (USA, Europe) (Rev 1)",
+          "hash": "cb1dce08c78c509a876c494d6333f45c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars (World) (Limited Run Games)",
+          "hash": "c1b3f705a5e0786b223e9c2ece073fe5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

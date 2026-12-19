@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0044179",
+  "title": "Rocky Balboa",
+  "releases": [
+    {
+      "id": "RVR-0044843",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Rocky Balboa (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00670",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rocky Balboa (USA)",
+          "serial": "ULUS-10233",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

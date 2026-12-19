@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0048943",
+  "title": "Valis II",
+  "releases": [
+    {
+      "id": "RVR-0049636",
+      "system": "pcenginecd",
+      "versions": [
+        {
+          "name": "Valis II (Japan)",
+          "serial": "TJCD9001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valis II (USA)",
+          "serial": "TGXCD1006",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

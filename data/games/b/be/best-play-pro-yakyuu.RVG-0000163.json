@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000163",
+  "title": "Best Play Pro Yakyuu",
+  "year": 1988,
+  "developer": "ASCII Corporation",
+  "releases": [
+    {
+      "id": "RVR-0000163",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Best Play Pro Yakyuu (Japan)",
+          "hash": "aba481539816b3ad051718eac8661376",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Best Play Pro Yakyuu (Japan) (Rev 1)",
+          "hash": "4a9eb312a44de4ac080d9cfb28e98a94",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

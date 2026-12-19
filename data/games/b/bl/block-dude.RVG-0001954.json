@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0001954",
+  "title": "Block Dude",
+  "releases": [
+    {
+      "id": "RVR-0001954",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Block Dude (World) (Aftermarket) (Unl)",
+          "hash": "10a6c3c34f2a799615718cfc85397ea8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Block Dude (World) (v1.01) (NESDev 2018) (Aftermarket) (Unl)",
+          "hash": "66a56d18f8435d1e4c885cfbc6d988c2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Block Dude (World) (v1.02) (Aftermarket) (Unl)",
+          "hash": "45405f5f115c99225e9028f9deaff841",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

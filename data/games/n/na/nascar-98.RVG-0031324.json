@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0031324",
+  "title": "NASCAR 98",
+  "releases": [
+    {
+      "id": "RVR-0031988",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NASCAR 98 (Europe)",
+          "serial": "SLES-00905",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NASCAR 98 (France)",
+          "serial": "SLES-00765",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NASCAR 98 (Germany)",
+          "serial": "SLES-00880",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NASCAR 98 (Japan)",
+          "serial": "SLPS-01295",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NASCAR 98 (USA)",
+          "serial": "SLUS-00521",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

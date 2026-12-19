@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006520",
+  "title": "Mischief Makers",
+  "year": 1997,
+  "developer": "Treasure",
+  "releases": [
+    {
+      "id": "RVR-0006566",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Mischief Makers (Europe)",
+          "hash": "eb3b078a74d4dc827e1e79791004dfbb",
+          "serial": "NTMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mischief Makers (USA)",
+          "hash": "495a9bffd6620be43225db7133373fc5",
+          "serial": "NTME",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mischief Makers (USA) (Rev 1)",
+          "hash": "2ee917366f64a06472d7622a2a05990e",
+          "serial": "NTME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

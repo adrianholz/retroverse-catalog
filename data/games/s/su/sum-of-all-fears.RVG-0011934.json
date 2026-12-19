@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011934",
+  "title": "The Sum of All Fears",
+  "year": 2002,
+  "developer": "Red Storm Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0012182",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Sum of All Fears, The (Europe) (En,Fr,De,Es,It)",
+          "hash": "55eed735151b69ef84e673ef8dc42aab",
+          "serial": "AA6P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sum of All Fears, The (USA) (En,Fr,De,Es,It)",
+          "hash": "e2970509f5671dd267f1c5c5902710e3",
+          "serial": "AA6E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

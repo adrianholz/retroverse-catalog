@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0049573",
+  "title": "Star Wars - The Empire Strikes Back",
+  "year": 1982,
+  "developer": "Parker Brothers",
+  "releases": [
+    {
+      "id": "RVR-0050280",
+      "system": "atari2600",
+      "year": 1982,
+      "versions": [
+        {
+          "name": "Star Wars - The Empire Strikes Back (Europe)",
+          "hash": "be060a704803446c02e6f039ab12eb91",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Empire Strikes Back (USA)",
+          "hash": "3c8e57a246742fa5d59e517134c0b4e6",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053426",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Star Wars - The Empire Strikes Back (USA, Europe)",
+          "hash": "13478528a31d1092ba1b19a8e9626ff3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

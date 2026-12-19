@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031691",
+  "title": "One",
+  "releases": [
+    {
+      "id": "RVR-0032355",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "One (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-00944",
+          "source": "libretro-database"
+        },
+        {
+          "name": "One (Japan)",
+          "serial": "SLPS-01812",
+          "source": "libretro-database"
+        },
+        {
+          "name": "One (USA)",
+          "serial": "SLUS-00469",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "RVG-0007193",
+  "title": "Golf",
+  "year": 1990,
+  "developer": "Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0007295",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Golf (World)",
+          "hash": "6175a5ef55a1998944267e75d8ebf79d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

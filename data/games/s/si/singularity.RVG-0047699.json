@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047699",
+  "title": "Singularity",
+  "releases": [
+    {
+      "id": "RVR-0048363",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Singularity (Germany)",
+          "serial": "AV-2031",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Singularity (Japan)",
+          "serial": "AV-2198",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Singularity (USA, Europe) (En,Fr,Es,It)",
+          "serial": "AV-2031",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

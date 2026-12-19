@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0011968",
+  "title": "Super Robot Taisen - Original Generation 2",
+  "year": 2005,
+  "releases": [
+    {
+      "id": "RVR-0012217",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Super Robot Taisen - Original Generation 2 (Japan)",
+          "hash": "b817219c91faedd9fe53f7c226ff0364",
+          "serial": "B2RJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Robot Taisen - Original Generation 2 (USA)",
+          "hash": "f3d168d87d3e2ae25dbec012471cd9b5",
+          "serial": "B2RE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

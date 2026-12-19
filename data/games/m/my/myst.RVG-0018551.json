@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0018551",
+  "title": "Myst",
+  "releases": [
+    {
+      "id": "RVR-0018802",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Myst (Europe) (En,Fr,De)",
+          "serial": "CTR-P-AM7P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myst (USA) (En,Fr)",
+          "serial": "CTR-P-AM7E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

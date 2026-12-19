@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048188",
+  "title": "Benkei Gaiden",
+  "year": 1989,
+  "developer": "Sunsoft",
+  "releases": [
+    {
+      "id": "RVR-0048853",
+      "system": "pcengine",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Benkei Gaiden (Japan)",
+          "hash": "fe54ee82279992cef3aeb14aa3f795d9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Benkei Gaiden (Japan) (Wii Virtual Console)",
+          "hash": "41e5131613fd41b9cab87191cee474a5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

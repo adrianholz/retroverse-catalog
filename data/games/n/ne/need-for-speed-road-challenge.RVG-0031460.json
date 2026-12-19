@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031460",
+  "title": "Need for Speed - Road Challenge",
+  "releases": [
+    {
+      "id": "RVR-0032124",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Need for Speed - Road Challenge (Europe) (En,Es,It)",
+          "serial": "SLES-01790",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Road Challenge (Europe) (En,Sv)",
+          "serial": "SLES-01788",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Road Challenge (Europe) (Fr,De)",
+          "serial": "SLES-01789",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

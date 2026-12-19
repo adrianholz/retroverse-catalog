@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025720",
+  "title": "Casper",
+  "releases": [
+    {
+      "id": "RVR-0026384",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Casper (Europe) (En,Fr,De)",
+          "serial": "T-12512H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Casper (Japan)",
+          "serial": "T-12503G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Casper (USA)",
+          "serial": "T-12512H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

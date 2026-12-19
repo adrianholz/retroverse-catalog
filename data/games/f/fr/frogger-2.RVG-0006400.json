@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0006400",
+  "title": "Frogger 2",
+  "year": 1999,
+  "developer": "Blitz Games",
+  "releases": [
+    {
+      "id": "RVR-0006446",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Frogger 2 (USA) (Proto 1)",
+          "hash": "fa6ce44ecf86dec0afa321d82cd3ed6e",
+          "serial": "NGVE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Frogger 2 (USA) (Proto 2)",
+          "hash": "5083f84302612bf595a454cf552530ed",
+          "serial": "NGVE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Frogger 2 (USA) (Proto 3)",
+          "hash": "e0dc294f86c9ea56f0a4818f7596343e",
+          "serial": "NGVE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Frogger 2 (USA) (Proto 4)",
+          "hash": "859db3e61fce36d4b5ffa3b54e7a27a8",
+          "serial": "NGVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

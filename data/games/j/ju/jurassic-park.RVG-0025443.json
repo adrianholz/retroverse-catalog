@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0025443",
+  "title": "Jurassic Park",
+  "releases": [
+    {
+      "id": "RVR-0026107",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Jurassic Park (Europe) (Rerelease)",
+          "serial": "4411",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park (France)",
+          "serial": "4411-09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park (Germany)",
+          "serial": "4411-18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park (Japan)",
+          "serial": "G-6038",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park (Spain)",
+          "serial": "4411-06",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park (USA)",
+          "serial": "4411",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

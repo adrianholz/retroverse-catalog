@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005288",
+  "title": "Super Battleship",
+  "year": 1993,
+  "developer": "Mindscape",
+  "releases": [
+    {
+      "id": "RVR-0005327",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Super Battleship (Europe)",
+          "hash": "368c0f0144374f8b693f01024f14a684",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Battleship (USA)",
+          "hash": "e54701014e2a92ac21166525082b06e1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

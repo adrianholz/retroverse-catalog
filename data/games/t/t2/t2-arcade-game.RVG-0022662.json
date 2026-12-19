@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0022662",
+  "title": "T2 - The Arcade Game",
+  "year": 1993,
+  "developer": "Probe Software",
+  "releases": [
+    {
+      "id": "RVR-0022930",
+      "system": "mastersystem",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "T2 - The Arcade Game (Europe)",
+          "hash": "f1983c31f965aa8de77df64483883550",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023720",
+      "system": "gamegear",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "T2 - The Arcade Game (Japan) (En)",
+          "hash": "95c43a0846089717fca37c4d26373973",
+          "source": "libretro-database"
+        },
+        {
+          "name": "T2 - The Arcade Game (USA, Europe)",
+          "hash": "d459d14baddfa9f8a69e91f79be71b9b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

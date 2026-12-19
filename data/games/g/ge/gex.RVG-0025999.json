@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025999",
+  "title": "Gex",
+  "releases": [
+    {
+      "id": "RVR-0026663",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Gex (Europe)",
+          "serial": "T-15904H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gex (Japan)",
+          "serial": "T-15904G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gex (USA)",
+          "serial": "T-15904H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

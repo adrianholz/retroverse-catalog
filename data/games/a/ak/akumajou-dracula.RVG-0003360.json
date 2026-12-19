@@ -1,0 +1,61 @@
+{
+  "id": "RVG-0003360",
+  "title": "Akumajou Dracula",
+  "year": 1986,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0003361",
+      "system": "fds",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Akumajou Dracula (Japan)",
+          "hash": "62ce2cf11cca70f6db84f5e6d7ada1c4",
+          "serial": "AKM",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Akumajou Dracula (Japan) (Rev 1)",
+          "hash": "fe739e10ec1f70888a4cac28d8562fae",
+          "serial": "AKM",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Akumajou Dracula (Japan) (Rev 2) (Disk Writer)",
+          "hash": "33def5907d3561f6649a5e0ccf9a1d09",
+          "serial": "AKM",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Akumajou Dracula (Japan) (Rev 2) (Wii and Wii U Virtual Console)",
+          "hash": "958f03c1c054a528f22869ca84e03a32",
+          "serial": "AKM",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0003697",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Akumajou Dracula (Japan)",
+          "hash": "3470065e780b127323da7bf950306f9e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Akumajou Dracula (Japan) (Castlevania Anniversary Collection)",
+          "hash": "b25b01b52aba8ca3127620e5a3fdf1ec",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Akumajou Dracula (Japan) (Virtual Console)",
+          "hash": "c2f1138ef57bc7b63f4f062ecd72f3a5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

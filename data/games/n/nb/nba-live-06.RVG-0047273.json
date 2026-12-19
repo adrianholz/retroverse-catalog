@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0047273",
+  "title": "NBA Live 06",
+  "releases": [
+    {
+      "id": "RVR-0047937",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "NBA Live 06 (Asia) (En,Zh)",
+          "serial": "EA-2008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 06 (Europe) (En,Fr)",
+          "serial": "EA-2008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 06 (Japan)",
+          "serial": "EA-2008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 06 (USA)",
+          "serial": "EA-2008",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

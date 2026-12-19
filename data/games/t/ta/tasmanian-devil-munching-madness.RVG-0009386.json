@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009386",
+  "title": "Tasmanian Devil - Munching Madness",
+  "year": 1999,
+  "developer": "M4 Limited",
+  "releases": [
+    {
+      "id": "RVR-0009606",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Tasmanian Devil - Munching Madness (Europe) (En,Fr,De,Es,It) (GB Compatible)",
+          "hash": "6902207e70e62fb38a07f49fcee77929",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tasmanian Devil - Munching Madness (USA) (En,Fr,De,Es,It) (GB Compatible)",
+          "hash": "7b671745f13bcc3abaa2d9351fc22f8f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

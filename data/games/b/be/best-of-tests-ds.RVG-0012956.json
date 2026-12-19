@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0012956",
+  "title": "Best of Tests DS",
+  "releases": [
+    {
+      "id": "RVR-0013206",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Best of Tests DS (Europe) (En,Fr,De,Es,It,Pt)",
+          "serial": "YT2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Best of Tests DS (USA) (En,Fr,Es)",
+          "serial": "YT2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

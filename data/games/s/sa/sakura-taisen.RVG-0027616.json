@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0027616",
+  "title": "Sakura Taisen",
+  "releases": [
+    {
+      "id": "RVR-0028280",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Sakura Taisen (Japan) (Disc 1)",
+          "serial": "HDR-0089",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sakura Taisen (Japan) (Disc 1) (Rev A)",
+          "serial": "HDR-0192, HDR-0201",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sakura Taisen (Japan) (Disc 2)",
+          "serial": "HDR-0072, HDR-0089",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sakura Taisen (Japan) (Disc 2) (Rev A)",
+          "serial": "HDR-0192, HDR-0201",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sakura Taisen (Japan) (Omake)",
+          "serial": "HDR-0072, HDR-0089",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

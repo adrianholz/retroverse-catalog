@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041955",
+  "title": "Rayman Origins",
+  "releases": [
+    {
+      "id": "RVR-0042619",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Rayman Origins (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BLES-01386",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman Origins (Europe) (Pl,Ru)",
+          "serial": "BLES-01510/E2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman Origins (Europe, Australia)",
+          "serial": "BLES-01387",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman Origins (Japan) (En,Ja)",
+          "serial": "BLJM-60431",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman Origins (USA) (En,Fr,Es)",
+          "serial": "BLUS-30836",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

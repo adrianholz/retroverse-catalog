@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0006848",
+  "title": "10-Pin Bowling",
+  "year": 1999,
+  "developer": "Morning Star Multimedia",
+  "releases": [
+    {
+      "id": "RVR-0006895",
+      "system": "gb",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "10-Pin Bowling (USA) (Proto)",
+          "hash": "7616285ddcb0a1834770cacd20c2b2fe",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008563",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "10-Pin Bowling (Europe)",
+          "hash": "85c0c028e6177cda40401f14d16699f4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "10-Pin Bowling (USA) (Rumble Version)",
+          "hash": "6b055c6d12e477fbfd7bed1b495d56f7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

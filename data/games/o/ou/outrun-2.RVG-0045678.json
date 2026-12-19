@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045678",
+  "title": "OutRun 2",
+  "releases": [
+    {
+      "id": "RVR-0046342",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "OutRun 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SE-054",
+          "source": "libretro-database"
+        },
+        {
+          "name": "OutRun 2 (Japan)",
+          "serial": "SE-054",
+          "source": "libretro-database"
+        },
+        {
+          "name": "OutRun 2 (USA)",
+          "serial": "SE-054",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017947",
+  "title": "Cave Story 3D",
+  "releases": [
+    {
+      "id": "RVR-0018198",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Cave Story 3D (Europe)",
+          "serial": "CTR-P-ACVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cave Story 3D (Japan)",
+          "serial": "CTR-P-ACVJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cave Story 3D (USA)",
+          "serial": "CTR-P-ACVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0007902",
+  "title": "Tamagotchi",
+  "releases": [
+    {
+      "id": "RVR-0008078",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Tamagotchi (France) (SGB Enhanced)",
+          "hash": "79ede10e81d8697137f6fff7bb322a30",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tamagotchi (USA, Europe) (SGB Enhanced)",
+          "hash": "c7920eb4b478c4d7513f2f43b7dbb9cf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0002300",
+  "title": "Flappy Bird",
+  "releases": [
+    {
+      "id": "RVR-0002300",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Flappy Bird (Europe) (jwarby) (PAL) (Aftermarket) (Unl)",
+          "hash": "1a7d62cf5ee78707517e95dea2a69dbe",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flappy Bird (World) (Easier) (Nioreh) (Aftermarket) (Unl)",
+          "hash": "c028002a0d2c2b7705388b3b5e391636",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flappy Bird (World) (Nioreh) (Aftermarket) (Unl)",
+          "hash": "bc940d9c3251691b0ffd45fa966352b6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

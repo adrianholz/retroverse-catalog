@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0043235",
+  "title": "Gitaroo Man Lives!",
+  "year": 2006,
+  "releases": [
+    {
+      "id": "RVR-0043899",
+      "system": "psp",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Gitaroo Man Lives! (Europe) (En,Fr,De)",
+          "serial": "ULES-00383",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gitaroo Man Lives! (Japan)",
+          "serial": "ULJM-05130",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gitaroo Man Lives! (Korea)",
+          "serial": "ULKS-46071",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gitaroo Man Lives! (USA)",
+          "serial": "ULUS-10207",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

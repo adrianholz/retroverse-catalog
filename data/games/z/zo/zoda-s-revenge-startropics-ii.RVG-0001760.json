@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0001760",
+  "title": "Zoda's Revenge - StarTropics II",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0001760",
+      "system": "nes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Zoda's Revenge - StarTropics II (USA)",
+          "hash": "54a19f2911aa51dd1b084107d0878bd0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zoda's Revenge - StarTropics II (USA, Europe) (Virtual Console)",
+          "hash": "aac1336a278e5bf40146f5a057366b30",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

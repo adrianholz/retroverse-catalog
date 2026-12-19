@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0018664",
+  "title": "Pilotwings Resort",
+  "releases": [
+    {
+      "id": "RVR-0018915",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Pilotwings Resort (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-AWAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pilotwings Resort (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "CTR-P-AWAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pilotwings Resort (Japan)",
+          "serial": "CTR-P-AWAJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pilotwings Resort (Japan) (Rev 1)",
+          "serial": "CTR-P-AWAJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pilotwings Resort (USA) (En,Fr,Es)",
+          "serial": "CTR-P-AWAE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pilotwings Resort (USA) (En,Fr,Es) (Rev 1)",
+          "serial": "CTR-P-AWAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

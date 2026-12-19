@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0038028",
+  "title": "Otostaz",
+  "releases": [
+    {
+      "id": "RVR-0038692",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Otostaz (Asia) (En,Zh)",
+          "serial": "SCPS-55023",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Otostaz (Japan) (En,Ja)",
+          "serial": "SCPS-11024",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Otostaz (Japan) (Taikenban 1)",
+          "serial": "SCPS-11020",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Otostaz (Japan) (Taikenban 2)",
+          "serial": "PAPX-90226",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Otostaz (Japan) (Taikenban 3)",
+          "serial": "PAPX-90228",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Otostaz (Japan) (Tentou-you Taikenban)",
+          "serial": "PCPX-96325",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Otostaz (Korea)",
+          "serial": "SCPS-56004",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

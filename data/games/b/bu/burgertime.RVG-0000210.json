@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0000210",
+  "title": "BurgerTime",
+  "year": 1987,
+  "developer": "Sakata",
+  "releases": [
+    {
+      "id": "RVR-0000210",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "BurgerTime (Japan) (En)",
+          "hash": "ffd28d2476566b2efbd182f107d9d8e8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BurgerTime (USA)",
+          "hash": "d2c42603a8ec74f51265c085ae26b9bb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BurgerTime (World) (Evercade)",
+          "hash": "f3b78af8c37951e361382181c8c72563",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

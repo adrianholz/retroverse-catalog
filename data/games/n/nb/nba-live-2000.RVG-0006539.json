@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006539",
+  "title": "NBA Live 2000",
+  "year": 1999,
+  "developer": "NuFX",
+  "releases": [
+    {
+      "id": "RVR-0006585",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "NBA Live 2000 (Europe) (En,Fr,De,Es)",
+          "hash": "7fec099d1a989d5222d3f9e1a7770404",
+          "serial": "NNLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 2000 (USA) (En,Fr,De,Es)",
+          "hash": "fc47f85cc501c8c5bd9d0ca4db48258f",
+          "serial": "NNLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

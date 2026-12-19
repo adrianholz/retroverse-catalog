@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001713",
+  "title": "Winter Games",
+  "year": 1987,
+  "developer": "Action Graphics",
+  "releases": [
+    {
+      "id": "RVR-0001713",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Winter Games (USA)",
+          "hash": "2bfeb14969603ba4413ed270c09ab4cf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Winter Games (USA) (Rev 1)",
+          "hash": "c3dc6fa0d09bf69a2f08b3a8d54c5bd5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

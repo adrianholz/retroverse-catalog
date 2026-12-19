@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0008534",
+  "title": "Crazy Climber",
+  "year": 2000,
+  "releases": [
+    {
+      "id": "RVR-0008733",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Crazy Climber (USA) (Proto 1) (2000-09-22)",
+          "hash": "8a0bf3dec344271e01979cee50299897",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crazy Climber (USA) (Proto 2) (2000-11-21)",
+          "hash": "67a4f5b76b83d37c888cb4de3293ca6d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

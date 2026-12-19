@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017494",
+  "title": "Winx Club - Quest for the Codex",
+  "releases": [
+    {
+      "id": "RVR-0017745",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Winx Club - Quest for the Codex (Europe) (En,Fr,De,Es,It)",
+          "serial": "AWXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Winx Club - Quest for the Codex (USA)",
+          "serial": "AWXE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Winx Club - Quest for the Codex (USA) (Video)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

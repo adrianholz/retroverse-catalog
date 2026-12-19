@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0024383",
+  "title": "Vampire Killer",
+  "year": 1994,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0025013",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Vampire Killer (Japan) (En)",
+          "hash": "3453bcc79345872034845cc5a7a1b15f",
+          "serial": "T-95043-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vampire Killer (Japan) (En) (Castlevania Anniversary Collection)",
+          "hash": "9c7f0f040fec42d7048f6b1842deffb4",
+          "serial": "T-95043-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vampire Killer (Japan) (En) (Mega Drive Mini, Genesis Mini)",
+          "hash": "3fe739c40a79222801fcad6c753e6f11",
+          "serial": "T-95043-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

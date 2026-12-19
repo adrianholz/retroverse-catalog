@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027629",
+  "title": "Samba de Amigo",
+  "releases": [
+    {
+      "id": "RVR-0028293",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Samba de Amigo (Europe)",
+          "serial": "MK-51092-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Samba de Amigo (Japan)",
+          "serial": "HDR-0063",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Samba de Amigo (USA)",
+          "serial": "51092",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

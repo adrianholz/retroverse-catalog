@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0049402",
+  "title": "Omega Race",
+  "year": 1983,
+  "developer": "Bally Midway",
+  "releases": [
+    {
+      "id": "RVR-0050106",
+      "system": "atari2600",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Omega Race (USA)",
+          "hash": "9947f1ebabb56fd075a96c6d37351efa",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053225",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Omega Race (USA, Europe)",
+          "hash": "28ed941c2746d50e62dd3acd29c7675e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013085",
+  "title": "Build-A-Bear Workshop - Welcome to Hugsville",
+  "releases": [
+    {
+      "id": "RVR-0013335",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Build-A-Bear Workshop - Welcome to Hugsville (Europe) (En,Fr,Es,Da)",
+          "serial": "BIBP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Build-A-Bear Workshop - Welcome to Hugsville (USA) (En,Fr,Es)",
+          "serial": "BIBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

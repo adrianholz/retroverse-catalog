@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0016351",
+  "title": "Ratatouille",
+  "releases": [
+    {
+      "id": "RVR-0016601",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Ratatouille (Europe) (En,Sv,No,Da)",
+          "serial": "ALWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratatouille (Europe) (Es,Pt)",
+          "serial": "ALWZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratatouille (Europe) (Fr,Nl)",
+          "serial": "ALWX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratatouille (Europe) (It,El)",
+          "serial": "ALWY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratatouille (Germany)",
+          "serial": "ALWD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratatouille (USA)",
+          "serial": "ALWE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ratatouille (United Kingdom)",
+          "serial": "ALWU",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

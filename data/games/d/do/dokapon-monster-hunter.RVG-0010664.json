@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0010664",
+  "title": "Dokapon - Monster Hunter",
+  "developer": "Asmik",
+  "releases": [
+    {
+      "id": "RVR-0010893",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Dokapon - Monster Hunter (USA)",
+          "hash": "936a8172335ffc3391d182e909942d76",
+          "serial": "ADQE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dokapon - Monster Hunter! (Europe) (En,Fr,De)",
+          "hash": "18317fa6e27ea0ea7509f1319bc0865c",
+          "serial": "ADQP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

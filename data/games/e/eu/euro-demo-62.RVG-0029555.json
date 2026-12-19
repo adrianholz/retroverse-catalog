@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029555",
+  "title": "Euro Demo 62",
+  "releases": [
+    {
+      "id": "RVR-0030219",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Euro Demo 62 (Europe) (EDC)",
+          "serial": "SCED-02636",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 62 (Europe, Australia)",
+          "serial": "SCED-02636",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

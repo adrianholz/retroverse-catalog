@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029481",
+  "title": "Euro Demo 07",
+  "releases": [
+    {
+      "id": "RVR-0030145",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Euro Demo 07 (Europe)",
+          "serial": "SCES-00185",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 07 (France)",
+          "serial": "SCED-00668",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

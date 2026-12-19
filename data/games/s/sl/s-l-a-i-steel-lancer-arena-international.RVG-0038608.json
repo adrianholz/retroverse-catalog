@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038608",
+  "title": "S.L.A.I. - Steel Lancer Arena International",
+  "releases": [
+    {
+      "id": "RVR-0039272",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "S.L.A.I. - Steel Lancer Arena International (Europe) (En,Fr,De)",
+          "serial": "SLES-52940",
+          "source": "libretro-database"
+        },
+        {
+          "name": "S.L.A.I. - Steel Lancer Arena International (Japan)",
+          "serial": "SLPM-65791",
+          "source": "libretro-database"
+        },
+        {
+          "name": "S.L.A.I. - Steel Lancer Arena International (USA)",
+          "serial": "SLUS-20969",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0050345",
+  "title": "Fantastic Night Dreams - Cotton",
+  "year": 2000,
+  "developer": "Success",
+  "releases": [
+    {
+      "id": "RVR-0051136",
+      "system": "ngpc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Fantastic Night Dreams - Cotton (Europe)",
+          "hash": "5a2a155706a201a1c0227c7fe671256f",
+          "serial": "0105",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fantastic Night Dreams - Cotton (Japan)",
+          "hash": "f6c0c5d77eae342fcdd6cffabf783226",
+          "serial": "0080",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

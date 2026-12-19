@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0021928",
+  "title": "Super Mario Collection",
+  "releases": [
+    {
+      "id": "RVR-0022179",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Super Mario Collection (Japan, Asia)",
+          "serial": "RVL-SVMJ-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Collection (Korea)",
+          "serial": "RVL-SVMK-KOR-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

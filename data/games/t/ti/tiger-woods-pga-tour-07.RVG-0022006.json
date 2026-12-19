@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0022006",
+  "title": "Tiger Woods PGA Tour 07",
+  "releases": [
+    {
+      "id": "RVR-0022257",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 07 (Europe)",
+          "serial": "RVL-RT7P-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 07 (France)",
+          "serial": "RVL-RT7F-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 07 (USA)",
+          "serial": "RVL-RT7E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

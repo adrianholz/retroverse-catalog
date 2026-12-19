@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041706",
+  "title": "Ninja Gaiden 3",
+  "releases": [
+    {
+      "id": "RVR-0042370",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Ninja Gaiden 3 (Europe) (En,Ja,Fr,De,Es,It,Zh)",
+          "serial": "BLES-01524",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Gaiden 3 (Japan, Asia) (En,Ja,Fr,De,Es,It,Zh)",
+          "serial": "BLAS-50462, BLJM-60447, BLKS-20360",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Gaiden 3 (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLUS-30916",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

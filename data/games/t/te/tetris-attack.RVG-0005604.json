@@ -1,0 +1,41 @@
+{
+  "id": "RVG-0005604",
+  "title": "Tetris Attack",
+  "year": 1996,
+  "developer": "Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0005644",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Tetris Attack (Europe) (En,Ja)",
+          "hash": "90854fcf608034c654745ae24411ef7a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris Attack (USA) (En,Ja)",
+          "hash": "44bb94606356f1c0965e12bbc50866b3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008105",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Tetris Attack (USA, Europe) (Rev 1) (SGB Enhanced)",
+          "hash": "8517ac370fc46971d8a8c106bde4d4c4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris Attack (USA, Europe) (SGB Enhanced)",
+          "hash": "7fbda0c87af7701bb5e75c2a77bb0143",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

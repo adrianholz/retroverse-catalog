@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007256",
+  "title": "Hoshi no Kirby",
+  "year": 1992,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0007364",
+      "system": "gb",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Hoshi no Kirby (Japan)",
+          "hash": "b7963a68f95d644f8adedb269d29666c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hoshi no Kirby (Japan) (Rev 1)",
+          "hash": "995ce81fe91162cff295badd94e366f3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

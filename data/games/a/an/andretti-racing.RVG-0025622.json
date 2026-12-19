@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0025622",
+  "title": "Andretti Racing",
+  "releases": [
+    {
+      "id": "RVR-0026286",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Andretti Racing (Europe)",
+          "serial": "T-5020H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Andretti Racing (France)",
+          "serial": "T-5020H-09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Andretti Racing (Germany)",
+          "serial": "T-5020H-18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Andretti Racing (USA)",
+          "serial": "T-5020H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

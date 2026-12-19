@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039411",
+  "title": "Speed Kings",
+  "releases": [
+    {
+      "id": "RVR-0040075",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Speed Kings (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50848",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Speed Kings (USA)",
+          "serial": "SLUS-20584",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

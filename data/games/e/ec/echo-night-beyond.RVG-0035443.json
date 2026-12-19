@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0035443",
+  "title": "Echo Night - Beyond",
+  "releases": [
+    {
+      "id": "RVR-0036107",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Echo Night - Beyond (Europe)",
+          "serial": "SLES-53414",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Echo Night - Beyond (USA)",
+          "serial": "SLUS-20928",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0009266",
+  "title": "Sabrina - The Animated Series - Zapped!",
+  "year": 2000,
+  "developer": "Wayforward",
+  "releases": [
+    {
+      "id": "RVR-0009484",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Sabrina - The Animated Series - Zapped! (Europe) (En,Fr,De)",
+          "hash": "cb689dc8d4e95fe9d190f6f5ad1d0ed4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sabrina - The Animated Series - Zapped! (USA, Europe)",
+          "hash": "ec39462e39e3cbcabe03667fabf12d5a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sabrina - The Animated Series - Zapped! (World) (ModRetro Chromatic)",
+          "hash": "4c04b4fba57829c2eee5f4f37801c648",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

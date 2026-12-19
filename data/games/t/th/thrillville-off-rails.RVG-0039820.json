@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039820",
+  "title": "Thrillville - Off the Rails",
+  "releases": [
+    {
+      "id": "RVR-0040484",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Thrillville - Off the Rails (Europe)",
+          "serial": "SLES-54806",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thrillville - Off the Rails (Korea)",
+          "serial": "SLKA-25343",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thrillville - Off the Rails (USA)",
+          "serial": "SLUS-21611",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

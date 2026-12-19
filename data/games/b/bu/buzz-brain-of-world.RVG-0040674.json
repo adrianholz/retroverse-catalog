@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040674",
+  "title": "Buzz! Brain of the World",
+  "releases": [
+    {
+      "id": "RVR-0041338",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Buzz! Brain of the World (Europe) (En,De,Pt)",
+          "serial": "BCES-00459/POR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! Brain of the World (Europe) (En,Fr,Nl)",
+          "serial": "BCES-00364/NL",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! Brain of the World (Scandinavia) (En,Sv,No,Da,Fi)",
+          "serial": "BCES-00366",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

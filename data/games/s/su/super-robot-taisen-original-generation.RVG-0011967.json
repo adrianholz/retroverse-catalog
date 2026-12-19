@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0011967",
+  "title": "Super Robot Taisen - Original Generation",
+  "year": 2002,
+  "releases": [
+    {
+      "id": "RVR-0012216",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Super Robot Taisen - Original Generation (Europe)",
+          "hash": "4e641232755d9c8cf08c7d678bf7c570",
+          "serial": "AOGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Robot Taisen - Original Generation (Japan)",
+          "hash": "be2ed0ae2d2da48bfe6f9e49ee2daf7b",
+          "serial": "AOGJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Robot Taisen - Original Generation (USA)",
+          "hash": "7146102bb4d37865198dbe6881d2af9a",
+          "serial": "AOGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

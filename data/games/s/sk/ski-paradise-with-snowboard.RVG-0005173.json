@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005173",
+  "title": "Ski Paradise with Snowboard",
+  "year": 1994,
+  "developer": "Mindscape",
+  "releases": [
+    {
+      "id": "RVR-0005211",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Ski Paradise with Snowboard (Japan)",
+          "hash": "10774a72ebad46bf9b2b531a210691d3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ski Paradise with Snowboard (Japan)",
+          "hash": "b3b2c7d1126fea0e35a29c25fe0930c8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

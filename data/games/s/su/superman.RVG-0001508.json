@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001508",
+  "title": "Superman",
+  "year": 1987,
+  "developer": "Seika Corporation",
+  "releases": [
+    {
+      "id": "RVR-0001508",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Superman (Japan)",
+          "hash": "bf4a73c9608e6f7a8329662b610a5982",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Superman (USA) (Kemco)",
+          "hash": "83bbdab4bb18df392e67ceebabd157c7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Superman (USA) (Proto) (Sunsoft)",
+          "hash": "0ada65f3e3993bed1224cdeb552e6bb1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

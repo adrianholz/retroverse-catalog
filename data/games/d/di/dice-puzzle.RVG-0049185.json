@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049185",
+  "title": "Dice Puzzle",
+  "developer": "Panda",
+  "releases": [
+    {
+      "id": "RVR-0049883",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Dice Puzzle (Europe)",
+          "hash": "e02156294393818ff872d4314fc2f38e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dice Puzzle (USA)",
+          "hash": "9222b25a0875022b412e8da37e7f6887",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

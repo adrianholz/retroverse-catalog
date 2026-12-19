@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0033740",
+  "title": "Valkyrie Profile",
+  "releases": [
+    {
+      "id": "RVR-0034404",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Valkyrie Profile (Japan) (Disc 1)",
+          "serial": "SLPM-86379",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valkyrie Profile (Japan) (Disc 1) (Deluxe Pack)",
+          "serial": "SLPM-86371",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valkyrie Profile (Japan) (Disc 1) (Rev 1)",
+          "serial": "SLPM-86379, SLPM-87354, SLPM-87372",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valkyrie Profile (Japan) (Disc 2)",
+          "serial": "SLPM-86380",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valkyrie Profile (Japan) (Disc 2) (Deluxe Pack)",
+          "serial": "SLPM-86372",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valkyrie Profile (Japan) (Disc 2) (Rev 1)",
+          "serial": "SLPM-86380, SLPM-87355, SLPM-87373",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valkyrie Profile (USA) (Disc 1)",
+          "serial": "SLUS-01156",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valkyrie Profile (USA) (Disc 2)",
+          "serial": "SLUS-01179",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

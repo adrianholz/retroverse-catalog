@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045815",
+  "title": "Sega GT 2002",
+  "releases": [
+    {
+      "id": "RVR-0046479",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Sega GT 2002 (Europe, Australia) (En,Ja,Fr,De,Es,It)",
+          "serial": "IG-044",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega GT 2002 (Japan) (En,Ja)",
+          "serial": "SE-003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega GT 2002 (USA) (En,Ja)",
+          "serial": "SE-003",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

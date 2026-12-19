@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021638",
+  "title": "Puzzler Collection",
+  "releases": [
+    {
+      "id": "RVR-0021889",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Puzzler Collection (Europe) (Fr,De,Es,It,Nl)",
+          "serial": "RVL-RPCX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puzzler Collection (UK)",
+          "serial": "RVL-RPCP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puzzler Collection (USA)",
+          "serial": "RVL-RPCE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

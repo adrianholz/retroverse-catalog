@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005662",
+  "title": "Tsukikomori",
+  "year": 1996,
+  "developer": "Pandora Box",
+  "releases": [
+    {
+      "id": "RVR-0005704",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Tsukikomori (Japan)",
+          "hash": "78580a40a2bb0abaf7e5358059199bee",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tsukikomori (Japan) (Rev 1) (NP)",
+          "hash": "a6b1afe394b84e6775fbd31e6021667e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

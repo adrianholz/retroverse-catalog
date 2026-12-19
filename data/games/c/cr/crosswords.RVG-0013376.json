@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013376",
+  "title": "CrossworDS",
+  "releases": [
+    {
+      "id": "RVR-0013626",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "CrossworDS (Europe) (En,Fr,De,Es,It)",
+          "serial": "YWXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "CrossworDS (USA, Australia)",
+          "serial": "YCUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

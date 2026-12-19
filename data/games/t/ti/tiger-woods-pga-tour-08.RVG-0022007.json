@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0022007",
+  "title": "Tiger Woods PGA Tour 08",
+  "releases": [
+    {
+      "id": "RVR-0022258",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 08 (Europe) (En,Fr)",
+          "serial": "RVL-RT8P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 08 (Japan)",
+          "serial": "RVL-RT8J-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 08 (Korea)",
+          "serial": "RVL-RT8K-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 08 (USA) (En,Fr)",
+          "serial": "RVL-RT8E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

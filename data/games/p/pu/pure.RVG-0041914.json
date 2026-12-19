@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041914",
+  "title": "Pure",
+  "releases": [
+    {
+      "id": "RVR-0042578",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Pure (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BLES-00327",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pure (USA) (En,Fr,Es)",
+          "serial": "BLUS-30182",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

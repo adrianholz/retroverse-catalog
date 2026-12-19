@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040227",
+  "title": "World Championship Poker",
+  "releases": [
+    {
+      "id": "RVR-0040891",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "World Championship Poker (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53130",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Championship Poker (USA, Canada)",
+          "serial": "SLUS-21028, SLUS-21028GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

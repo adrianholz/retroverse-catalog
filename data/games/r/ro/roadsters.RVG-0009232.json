@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009232",
+  "title": "Roadsters",
+  "year": 2000,
+  "developer": "Titus",
+  "releases": [
+    {
+      "id": "RVR-0009450",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Roadsters (Europe) (En,Fr,De,Es,It,Nl) (GB Compatible)",
+          "hash": "ec6d8099aa51acc791e3846558c81ebb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Roadsters (USA) (En,Fr,De,Es,It,Nl) (GB Compatible)",
+          "hash": "79b84a54581ca90b245619522c09e523",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

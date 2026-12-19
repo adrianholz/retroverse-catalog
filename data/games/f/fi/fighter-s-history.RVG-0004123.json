@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004123",
+  "title": "Fighter's History",
+  "year": 1994,
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0004146",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Fighter's History (Japan)",
+          "hash": "cc9bab1cdbd27348cb591c3b88bafcc6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighter's History (USA) (Rev 1)",
+          "hash": "4181e243ae146d471dc5c292dce772ac",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighter's History (World) (Evercade)",
+          "hash": "8e9f9516f9ce23690de763e58611c9fc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

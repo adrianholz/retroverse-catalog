@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011750",
+  "title": "SEGA Arcade Gallery",
+  "year": 2003,
+  "developer": "Bits Studios",
+  "releases": [
+    {
+      "id": "RVR-0011994",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "SEGA Arcade Gallery (Europe) (En,Fr,De,Es,It)",
+          "hash": "4f7cbadb74dd6426f91429398eca5374",
+          "serial": "AYPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SEGA Arcade Gallery (USA)",
+          "hash": "0bb34790a91d40f7afc437c528102496",
+          "serial": "AYPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

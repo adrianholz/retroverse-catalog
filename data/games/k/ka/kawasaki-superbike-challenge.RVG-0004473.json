@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0004473",
+  "title": "Kawasaki Superbike Challenge",
+  "year": 1995,
+  "developer": "Lankhor",
+  "releases": [
+    {
+      "id": "RVR-0004502",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Kawasaki Superbike Challenge (Europe)",
+          "hash": "969119daba49be0bee6884600e185a36",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kawasaki Superbike Challenge (USA)",
+          "hash": "6fac830686f1d884b52e1273e0d1bb85",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024387",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Kawasaki Superbike Challenge (USA, Europe)",
+          "hash": "159dd6bef1cf7df913fd4ac98138d9e7",
+          "serial": "T-48356-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0043954",
+  "title": "Open Season",
+  "year": 2006,
+  "releases": [
+    {
+      "id": "RVR-0044618",
+      "system": "psp",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Open Season (Europe) (En,Fr,De,Es,It,Sv,No,Da,Fi)",
+          "serial": "ULES-00508/E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Open Season (Europe) (En,Fr,Es,Nl)",
+          "serial": "ULES-00507",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Open Season (USA) (En,Fr,Es,Nl)",
+          "serial": "ULUS-10152",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

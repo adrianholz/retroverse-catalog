@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011884",
+  "title": "SpongeBob SquarePants - Battle for Bikini Bottom",
+  "year": 2003,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0012132",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "SpongeBob SquarePants - Battle for Bikini Bottom (Europe) (En,Fr,De)",
+          "hash": "e84de432672187d3d0b8f4d4d654013b",
+          "serial": "BSQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SpongeBob SquarePants - Battle for Bikini Bottom (USA)",
+          "hash": "3992a0d8089401553ce3478bd9863aac",
+          "serial": "BSQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

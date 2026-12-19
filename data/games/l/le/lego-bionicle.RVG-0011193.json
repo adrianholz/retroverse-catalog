@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011193",
+  "title": "LEGO Bionicle",
+  "year": 2001,
+  "developer": "Saffire",
+  "releases": [
+    {
+      "id": "RVR-0011430",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "LEGO Bionicle (Europe) (En,Fr,De,Es,It,Nl,Sv,Da)",
+          "hash": "6decd38b78a1aab5b895c85a1d380bcf",
+          "serial": "ALBP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Bionicle (USA) (En,Fr)",
+          "hash": "0e86c0c284f2ce03ed28359a765a66ce",
+          "serial": "ALBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

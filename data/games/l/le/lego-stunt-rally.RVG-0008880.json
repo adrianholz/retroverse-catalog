@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008880",
+  "title": "LEGO Stunt Rally",
+  "year": 2000,
+  "developer": "Graphic State Limited",
+  "releases": [
+    {
+      "id": "RVR-0009089",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "LEGO Stunt Rally (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)",
+          "hash": "3d75b453859c2c6f1c84b68ca987adda",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Stunt Rally (USA)",
+          "hash": "c468c6d714a2d86e2f68bdcdbb40b658",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

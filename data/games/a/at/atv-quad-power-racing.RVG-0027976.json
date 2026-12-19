@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027976",
+  "title": "ATV - Quad Power Racing",
+  "releases": [
+    {
+      "id": "RVR-0028640",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "ATV - Quad Power Racing (Europe) (En,Fr,De)",
+          "serial": "SLES-02822",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ATV - Quad Power Racing (Japan)",
+          "serial": "SLPM-86636",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ATV - Quad Power Racing (USA)",
+          "serial": "SLUS-01137",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

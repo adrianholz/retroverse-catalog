@@ -1,0 +1,19 @@
+{
+  "id": "RVG-0007155",
+  "title": "Game Boy Gallery",
+  "year": 1997,
+  "releases": [
+    {
+      "id": "RVR-0007256",
+      "system": "gb",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Game Boy Gallery (Japan) (SGB Enhanced)",
+          "hash": "c25b8eba16bb9a24dcf6339febc05dbe",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

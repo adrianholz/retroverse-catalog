@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0006959",
+  "title": "Bomberman GB",
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0007023",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Bomberman GB (Japan) (SGB Enhanced)",
+          "hash": "2cad6ee6df3402aeb8f8ab7921517779",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman GB (USA, Europe) (SGB Enhanced)",
+          "hash": "7e4c9c3620bea7b633394beb67e9680b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

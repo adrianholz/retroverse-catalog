@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0052427",
+  "title": "Turbo",
+  "developer": "Sega",
+  "releases": [
+    {
+      "id": "RVR-0053279",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Turbo (USA, Europe)",
+          "hash": "6f146d9bd3f64bbc006a761f59e2a1cf",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053448",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Turbo (USA, Europe)",
+          "hash": "38a04c6d7bb006435cd2c3b28755396c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

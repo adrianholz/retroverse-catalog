@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0022620",
+  "title": "Slap Shot",
+  "year": 1990,
+  "developer": "Sims",
+  "releases": [
+    {
+      "id": "RVR-0022887",
+      "system": "mastersystem",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Slap Shot (Europe)",
+          "hash": "88a19d1f5d7ba2ba1f68fd83602c6eb7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Slap Shot (Europe) (Sample)",
+          "hash": "7f6359544ca157491960e4a0136a0f42",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Slap Shot (USA, Europe, Brazil) (En)",
+          "hash": "2027d095ee5c1f2c01255888e0b436ed",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

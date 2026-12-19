@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020941",
+  "title": "Ice Age 2 - The Meltdown",
+  "releases": [
+    {
+      "id": "RVR-0021192",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Ice Age 2 - The Meltdown (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-R2AX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ice Age 2 - The Meltdown (UK)",
+          "serial": "RVL-R2AP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ice Age 2 - The Meltdown (USA)",
+          "serial": "RVL-R2AE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

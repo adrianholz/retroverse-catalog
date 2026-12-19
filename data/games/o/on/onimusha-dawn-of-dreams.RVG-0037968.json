@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0037968",
+  "title": "Onimusha - Dawn of Dreams",
+  "releases": [
+    {
+      "id": "RVR-0038632",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Onimusha - Dawn of Dreams (Europe) (En,Fr,De,Es,It) (Disc 1)",
+          "serial": "SLES-82038",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Onimusha - Dawn of Dreams (Europe) (En,Fr,De,Es,It) (Disc 2)",
+          "serial": "SLES-82039",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Onimusha - Dawn of Dreams (USA) (Disc 1)",
+          "serial": "SLUS-21180",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Onimusha - Dawn of Dreams (USA) (Disc 2)",
+          "serial": "SLUS-21362",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

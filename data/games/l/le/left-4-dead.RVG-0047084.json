@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047084",
+  "title": "Left 4 Dead",
+  "releases": [
+    {
+      "id": "RVR-0047748",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Left 4 Dead (Germany) (Fr,De,Es,Ru)",
+          "serial": "EA-2096",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Left 4 Dead (Japan)",
+          "serial": "EA-2096",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Left 4 Dead (World) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru)",
+          "serial": "EA-2096",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

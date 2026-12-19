@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0024262",
+  "title": "Street Fighter II' - Special Champion Edition",
+  "year": 1993,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0024864",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Street Fighter II' - Special Champion Edition (Europe)",
+          "hash": "a04172760031920dd7c37c1080457fa0",
+          "serial": "MK-1090-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter II' - Special Champion Edition (Europe) (Virtual Console)",
+          "hash": "727d88b508e960db9433e81e97603ce1",
+          "serial": "MK-1090-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter II' - Special Champion Edition (USA)",
+          "hash": "94c07e0d90ecb7a7745d5eec376b1d61",
+          "serial": "T-12016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter II' - Special Champion Edition (USA) (Virtual Console)",
+          "hash": "e3b495bfb3cce24a35baa0431d19c0bb",
+          "serial": "T-12016",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

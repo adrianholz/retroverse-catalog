@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0021441",
+  "title": "Nickelodeon Barnyard",
+  "releases": [
+    {
+      "id": "RVR-0021692",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Nickelodeon Barnyard (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RBYP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Barnyard (USA)",
+          "serial": "RVL-RBYE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

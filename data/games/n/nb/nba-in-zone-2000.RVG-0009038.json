@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009038",
+  "title": "NBA in the Zone 2000",
+  "year": 2000,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0009253",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "NBA in the Zone 2000 (Europe)",
+          "hash": "e3c757e5f4261e962cacc8a999ec0f87",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA in the Zone 2000 (USA)",
+          "hash": "8b3958e2d61921c787c9a40f4d3f13c0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

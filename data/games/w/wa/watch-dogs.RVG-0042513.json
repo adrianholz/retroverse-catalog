@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0042513",
+  "title": "Watch Dogs",
+  "releases": [
+    {
+      "id": "RVR-0043177",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Watch Dogs (Japan, Asia) (En,Ja,Zh,Ko)",
+          "serial": "BLAS-50718, BLJM-61054",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Watch_Dogs (Europe) (Pl,Ru,Cs,Hu)",
+          "serial": "BLES-01934/RUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Watch_Dogs (Europe, Asia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "BLAS-50658, BLES-01854",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Watch_Dogs (UK)",
+          "serial": "BLES-01933",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Watch_Dogs (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31176",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

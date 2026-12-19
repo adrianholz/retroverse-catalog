@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015608",
+  "title": "Namco Museum DS",
+  "releases": [
+    {
+      "id": "RVR-0015858",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Namco Museum DS (Europe) (En,Fr,De,Es,It)",
+          "serial": "YNMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum DS (Japan)",
+          "serial": "YNMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum DS (USA)",
+          "serial": "YNME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

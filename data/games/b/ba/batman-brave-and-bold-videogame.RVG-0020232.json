@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020232",
+  "title": "Batman - The Brave and the Bold - The Videogame",
+  "releases": [
+    {
+      "id": "RVR-0020483",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Batman - The Brave and the Bold - The Videogame (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-S3BP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman - The Brave and the Bold - The Videogame (USA) (En,Fr,Es)",
+          "serial": "RVL-S3BE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

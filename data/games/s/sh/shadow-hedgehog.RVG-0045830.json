@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045830",
+  "title": "Shadow the Hedgehog",
+  "releases": [
+    {
+      "id": "RVR-0046494",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Shadow the Hedgehog (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "SE-134",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow the Hedgehog (Japan) (En,Ja,Fr,De,Es,It)",
+          "serial": "SE-134",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow the Hedgehog (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "SE-134",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

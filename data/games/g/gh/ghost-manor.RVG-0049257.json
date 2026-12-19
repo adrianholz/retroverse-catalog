@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049257",
+  "title": "Ghost Manor",
+  "developer": "Xonox",
+  "releases": [
+    {
+      "id": "RVR-0049958",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Ghost Manor (Europe)",
+          "hash": "3b10106836565e5db28c7823c0898fbb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghost Manor (USA)",
+          "hash": "2bee7f226d506c217163bad4ab1768c0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

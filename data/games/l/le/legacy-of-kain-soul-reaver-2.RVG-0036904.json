@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036904",
+  "title": "Legacy of Kain - Soul Reaver 2",
+  "releases": [
+    {
+      "id": "RVR-0037568",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Legacy of Kain - Soul Reaver 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50196",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legacy of Kain - Soul Reaver 2 (USA) (v1.01)",
+          "serial": "SLUS-20165",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legacy of Kain - Soul Reaver 2 (USA) (v2.00)",
+          "serial": "SLUS-20165",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

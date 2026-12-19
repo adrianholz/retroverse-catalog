@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0044580",
+  "title": "Tokobot",
+  "year": 2005,
+  "releases": [
+    {
+      "id": "RVR-0045244",
+      "system": "psp",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Tokobot (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00312",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tokobot (Korea)",
+          "serial": "ULKS-46100",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tokobot (USA)",
+          "serial": "ULUS-10061",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

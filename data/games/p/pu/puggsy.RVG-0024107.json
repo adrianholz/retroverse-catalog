@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024107",
+  "title": "Puggsy",
+  "year": 1993,
+  "developer": "Traveller's Tales",
+  "releases": [
+    {
+      "id": "RVR-0024678",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Puggsy (Europe)",
+          "hash": "01db4442a585c0cdb7737f53723167c4",
+          "serial": "T-113016-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puggsy (USA)",
+          "hash": "2a7290076430f4c735feaf8a46d9bfe6",
+          "serial": "T-113016",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041502",
+  "title": "Mass Effect",
+  "releases": [
+    {
+      "id": "RVR-0042166",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Mass Effect (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01774",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mass Effect (USA, Asia) (En,Fr,Es)",
+          "serial": "BLAS-50548, BLUS-31139P3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002879",
+  "title": "Raven's Gate",
+  "releases": [
+    {
+      "id": "RVR-0002879",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Raven's Gate (World) (Aftermarket) (Unl)",
+          "hash": "42701a6eff166c3c11c0125344c83382",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Raven's Gate (World) (NESDev 2022) (Aftermarket) (Unl)",
+          "hash": "63827c9c80a45cf39d9cb90652c9eeb9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

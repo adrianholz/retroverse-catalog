@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003127",
+  "title": "Super Sports Challenge - Quattro Sports",
+  "releases": [
+    {
+      "id": "RVR-0003127",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Super Sports Challenge - Quattro Sports (Europe) (V2) (Unl)",
+          "hash": "e280090f6e955593b258fd6f0b8ed861",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Sports Challenge - Quattro Sports (Europe) (V3) (NR8QV1 PCB) (Unl)",
+          "hash": "9044d20a152c070ed6fc1aaa610254ef",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Sports Challenge - Quattro Sports (Europe) (V3) (NR8QV2 PCB) (Unl)",
+          "hash": "1fbba3dcc3f4fe5e24aed00a124c0432",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0005089",
+  "title": "Samurai Shodown",
+  "year": 1994,
+  "developer": "SNK",
+  "releases": [
+    {
+      "id": "RVR-0005125",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Samurai Shodown (Europe)",
+          "hash": "a09ebc96aac1680fd36029b768002d92",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Samurai Shodown (USA)",
+          "hash": "f64e2b3eb9ee5b92f267bd420b294efc",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024747",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Samurai Shodown (Europe)",
+          "hash": "907559061c6a1eafb3763cf6f223f8bf",
+          "serial": "MK-1184-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Samurai Shodown (USA)",
+          "hash": "d50b365a99d5efae6164ef084e808ff2",
+          "serial": "T-103066-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

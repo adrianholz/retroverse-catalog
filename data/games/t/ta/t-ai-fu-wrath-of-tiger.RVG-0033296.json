@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033296",
+  "title": "T'ai Fu - Wrath of the Tiger",
+  "releases": [
+    {
+      "id": "RVR-0033960",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "T'ai Fu - Wrath of the Tiger (Europe)",
+          "serial": "SLES-01460",
+          "source": "libretro-database"
+        },
+        {
+          "name": "T'ai Fu - Wrath of the Tiger (France)",
+          "serial": "SLES-01472",
+          "source": "libretro-database"
+        },
+        {
+          "name": "T'ai Fu - Wrath of the Tiger (Italy)",
+          "serial": "SLES-01474",
+          "source": "libretro-database"
+        },
+        {
+          "name": "T'ai Fu - Wrath of the Tiger (USA)",
+          "serial": "SLUS-00787",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

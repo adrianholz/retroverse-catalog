@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0007463",
+  "title": "Micro Machines 2 - Turbo Tournament",
+  "developer": "Supersonic Software",
+  "releases": [
+    {
+      "id": "RVR-0007596",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Micro Machines 2 - Turbo Tournament (Europe)",
+          "hash": "750d2af7347fb539698655ae946a880a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023565",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Micro Machines 2 - Turbo Tournament (Europe)",
+          "hash": "4ed897e5e2bd76cbe92cbbbd76ac8817",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

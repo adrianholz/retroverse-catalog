@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002492",
+  "title": "Karate Kick",
+  "releases": [
+    {
+      "id": "RVR-0002492",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Karate Kick (World) (NESDev 2016) (Aftermarket) (Unl)",
+          "hash": "deab971f7a545578d01d184d14abf301",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Karate Kick (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "bf53191427d4d0e201f4af78b65e460b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0043143",
+  "title": "Fate-Extra",
+  "year": 2011,
+  "releases": [
+    {
+      "id": "RVR-0043807",
+      "system": "psp",
+      "year": 2011,
+      "versions": [
+        {
+          "name": "Fate-Extra (Europe)",
+          "serial": "ULES-01561",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fate-Extra (Japan)",
+          "serial": "ULJS-00253, ULJS-00254, ULJS-19063",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fate-Extra (USA)",
+          "serial": "ULUS-10576",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

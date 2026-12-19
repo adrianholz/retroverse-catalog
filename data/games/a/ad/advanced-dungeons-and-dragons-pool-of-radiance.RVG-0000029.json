@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0000029",
+  "title": "Advanced Dungeons & Dragons - Pool of Radiance",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0000029",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Advanced Dungeons & Dragons - Pool of Radiance (Japan)",
+          "hash": "3ca38a30f1ec411073fc369c9ee41e2e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Advanced Dungeons & Dragons - Pool of Radiance (USA)",
+          "hash": "859542620628afcc2b7103b7a27bd72f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

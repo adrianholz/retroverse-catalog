@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0021534",
+  "title": "PES 2012 - Pro Evolution Soccer",
+  "releases": [
+    {
+      "id": "RVR-0021785",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "PES 2012 - Pro Evolution Soccer (Europe) (En,Sv,Da,Ru,Tr)",
+          "serial": "RVL-S2PP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2012 - Pro Evolution Soccer (Europe) (Es,It,Pt)",
+          "serial": "RVL-S2PY-EUY-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2012 - Pro Evolution Soccer (Europe) (Fr,De,El)",
+          "serial": "RVL-S2PX-EUZ-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2012 - Pro Evolution Soccer (USA) (En,Fr,Es,Pt)",
+          "serial": "RVL-S2PE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034220",
+  "title": "AirBlade",
+  "releases": [
+    {
+      "id": "RVR-0034884",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "AirBlade (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SCES-50246",
+          "source": "libretro-database"
+        },
+        {
+          "name": "AirBlade (USA)",
+          "serial": "SLUS-20346",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

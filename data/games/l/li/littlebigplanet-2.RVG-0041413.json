@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041413",
+  "title": "LittleBigPlanet 2",
+  "releases": [
+    {
+      "id": "RVR-0042077",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "LittleBigPlanet 2 (Asia) (En,Zh,Ko)",
+          "serial": "BCAS-20113",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LittleBigPlanet 2 (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-00850",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LittleBigPlanet 2 (Japan)",
+          "serial": "BCJS-30058, BCJS-70024",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LittleBigPlanet 2 (UK)",
+          "serial": "BCES-01086/P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LittleBigPlanet 2 (USA) (En,Fr,Es,Pt)",
+          "serial": "BCUS-98245",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

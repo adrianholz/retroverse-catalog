@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0001660",
+  "title": "Uncharted Waters",
+  "year": 1991,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0001660",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Uncharted Waters (USA)",
+          "hash": "7fd0ba36661e551886d4a106a6d559da",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0005740",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Uncharted Waters (USA)",
+          "hash": "39e2cae94022e26cae42cc1856430f20",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025003",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Uncharted Waters (USA)",
+          "hash": "ea5d0387e848f2e0203b8d7da8c57038",
+          "serial": "T-76026-10",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

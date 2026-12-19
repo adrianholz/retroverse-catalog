@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038303",
+  "title": "Pro Evolution Soccer 4",
+  "releases": [
+    {
+      "id": "RVR-0038967",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Pro Evolution Soccer 4 (Europe) (En,Fr,De,Es) (v1.02)",
+          "serial": "SLES-52760",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pro Evolution Soccer 4 (Europe) (En,Fr,De,Es) (v2.00)",
+          "serial": "SLES-52760-P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pro Evolution Soccer 4 (Italy)",
+          "serial": "SLES-52800",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

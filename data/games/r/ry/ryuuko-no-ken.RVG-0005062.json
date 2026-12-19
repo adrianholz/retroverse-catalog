@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0005062",
+  "title": "Ryuuko no Ken",
+  "year": 1993,
+  "developer": "SNK",
+  "releases": [
+    {
+      "id": "RVR-0005098",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Ryuuko no Ken (Japan)",
+          "hash": "5a87f18403de943e597f0280a26d4ffe",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ryuuko no Ken (Japan) (Rev 1)",
+          "hash": "226a75439bff8aeac5ac9540f1408e66",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024741",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Ryuuko no Ken (Japan)",
+          "hash": "05dc6075c0fa4dc5779b575b594d2947",
+          "serial": "G-004113-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

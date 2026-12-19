@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0044056",
+  "title": "PlayEnglish",
+  "releases": [
+    {
+      "id": "RVR-0044720",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "PlayEnglish (Portugal)",
+          "serial": "ULES-01509",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PlayEnglish (Spain)",
+          "serial": "ULES-01440",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

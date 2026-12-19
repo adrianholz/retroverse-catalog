@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019588",
+  "title": "Kirby Air Ride",
+  "releases": [
+    {
+      "id": "RVR-0019839",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Kirby Air Ride (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GKYP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby Air Ride (Korea)",
+          "serial": "DL-DOL-GKYE-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby Air Ride (USA)",
+          "serial": "DL-DOL-GKYE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

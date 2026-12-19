@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040867",
+  "title": "Disney Pirates of the Caribbean - At World's End",
+  "releases": [
+    {
+      "id": "RVR-0041531",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Disney Pirates of the Caribbean - At World's End (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BLES-00066",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Pirates of the Caribbean - At World's End (Japan)",
+          "serial": "BLJM-60034",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Pirates of the Caribbean - At World's End (USA)",
+          "serial": "BLUS-30029",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

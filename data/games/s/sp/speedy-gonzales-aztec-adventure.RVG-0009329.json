@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0009329",
+  "title": "Speedy Gonzales - Aztec Adventure",
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0009549",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Speedy Gonzales - Aztec Adventure (Japan) (Proto) (GB Compatible)",
+          "hash": "dd52cfda22b54bb69a4274b85930934c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Speedy Gonzales - Aztec Adventure (USA, Europe) (GB Compatible)",
+          "hash": "49b834ac7cd50da9b424e17c112c577a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

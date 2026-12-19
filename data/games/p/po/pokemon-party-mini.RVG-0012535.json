@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0012535",
+  "title": "Pokemon Party Mini",
+  "releases": [
+    {
+      "id": "RVR-0012785",
+      "system": "pokemini",
+      "versions": [
+        {
+          "name": "Pokemon Party Mini (Europe)",
+          "hash": "2e27709cca64d3eadac14e1bbd663997",
+          "serial": "MPTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Party Mini (Japan)",
+          "hash": "4266d987e4203c3da2a2da1b3c2e2d39",
+          "serial": "MPTJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Party Mini (USA)",
+          "hash": "e0a064e6d758f958752a49c0ce798388",
+          "serial": "MPTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

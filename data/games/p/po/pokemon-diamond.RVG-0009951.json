@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0009951",
+  "title": "Pokemon Diamond",
+  "developer": "Smilesoft",
+  "releases": [
+    {
+      "id": "RVR-0010173",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Pokemon Diamond (Taiwan) (En) (Unl)",
+          "hash": "417b0d90e313a7e2ff10b73925158f46",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Diamond (Taiwan) (Zh) (Unl)",
+          "hash": "a8ee3ff6fbce24d27334cf532a000206",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004348",
+  "title": "Igo Club",
+  "year": 1996,
+  "developer": "HectorSoft",
+  "releases": [
+    {
+      "id": "RVR-0004376",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Igo Club (Japan)",
+          "hash": "2fa9cbc875138eebec96880e7964742b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Igo Club (Japan) (Rev 2)",
+          "hash": "7fcdaa1f04c85fa2b93c5100536914b7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

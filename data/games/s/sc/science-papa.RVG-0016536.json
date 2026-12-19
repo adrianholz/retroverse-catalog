@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016536",
+  "title": "Science Papa",
+  "releases": [
+    {
+      "id": "RVR-0016786",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Science Papa (Europe) (En,Fr,De,Es,It)",
+          "serial": "BSNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Science Papa (USA) (En,Fr)",
+          "serial": "BSNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

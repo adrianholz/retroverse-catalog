@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027171",
+  "title": "Dreamkey Version 1.5",
+  "releases": [
+    {
+      "id": "RVR-0027835",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Dreamkey Version 1.5 (Europe)",
+          "serial": "832-0022-05",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dreamkey Version 1.5 (France)",
+          "serial": "832-0022-09, 833-0018-09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dreamkey Version 1.5 (Spain)",
+          "serial": "832-0022-06",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

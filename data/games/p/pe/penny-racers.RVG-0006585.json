@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006585",
+  "title": "Penny Racers",
+  "year": 1999,
+  "developer": "Locomotive Corporation",
+  "releases": [
+    {
+      "id": "RVR-0006631",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Penny Racers (Europe)",
+          "hash": "20da62ece553ede84d02283174becc8f",
+          "serial": "NCRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Penny Racers (USA)",
+          "hash": "518b14054a667a3b9e0b72d3bf784e41",
+          "serial": "NCRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

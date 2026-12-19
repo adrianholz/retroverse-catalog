@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0008656",
+  "title": "F1 Racing Championship",
+  "developer": "Video System",
+  "releases": [
+    {
+      "id": "RVR-0008859",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "F1 Racing Championship (Europe) (En,Fr,De,Es,It)",
+          "hash": "c38509b681a7f16ad7831ba1f2fa6e31",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 Racing Championship (USA) (En,Fr,De,Es,It) (Proto)",
+          "hash": "54df933576a8b8ca991b3ac9b6a1ad61",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0052505",
+  "title": "Motocross",
+  "developer": "Mattel Electronics",
+  "releases": [
+    {
+      "id": "RVR-0053380",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Motocross (USA, Europe)",
+          "hash": "1ab93dab53b52ea6aa7d964682dfcf03",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Motocross (USA, Europe) (Alt)",
+          "hash": "6d8b8ee227f8a876df852a2cc5cd9c07",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

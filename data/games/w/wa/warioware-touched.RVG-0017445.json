@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0017445",
+  "title": "WarioWare - Touched!",
+  "year": 2005,
+  "developer": "Nintendo SPD / Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0017696",
+      "system": "nds",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "WarioWare - Touched! (Europe) (En,Fr,De,Es,It)",
+          "serial": "AZWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WarioWare - Touched! (Europe) (En,Fr,De,Es,It) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WarioWare - Touched! (USA)",
+          "serial": "AZWE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WarioWare - Touched! (USA) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

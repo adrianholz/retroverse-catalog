@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0028120",
+  "title": "Ape Escape",
+  "releases": [
+    {
+      "id": "RVR-0028784",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Ape Escape (Europe)",
+          "serial": "SCES-01564",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ape Escape (France)",
+          "serial": "SCES-02028",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ape Escape (Germany)",
+          "serial": "SCES-02029-P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ape Escape (Italy)",
+          "serial": "SCES-02030",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ape Escape (USA)",
+          "serial": "SCUS-94423",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

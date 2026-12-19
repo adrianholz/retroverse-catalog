@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021395",
+  "title": "Namco Museum Remix",
+  "releases": [
+    {
+      "id": "RVR-0021646",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Namco Museum Remix (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RN2P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum Remix (Korea)",
+          "serial": "RVL-RNWK-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum Remix (USA)",
+          "serial": "RVL-RN2E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

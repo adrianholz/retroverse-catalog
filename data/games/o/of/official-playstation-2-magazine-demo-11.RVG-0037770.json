@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037770",
+  "title": "Official PlayStation 2 Magazine Demo 11",
+  "releases": [
+    {
+      "id": "RVR-0038434",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Official PlayStation 2 Magazine Demo 11 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCED-50146",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official PlayStation 2 Magazine Demo 11 (France) (En,Fr,De,Es,It)",
+          "serial": "SCED-50463",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official PlayStation 2 Magazine Demo 11 (Germany) (En,De)",
+          "serial": "SCED-50460",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034401",
+  "title": "Babe",
+  "releases": [
+    {
+      "id": "RVR-0035065",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Babe (Australia)",
+          "serial": "SLES-54434/ANZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Babe (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-54380",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Babe (Europe) (En,Pt,Sv,No,Da,Fi,Pl)",
+          "serial": "SLES-54425",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

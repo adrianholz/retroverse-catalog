@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033014",
+  "title": "Star Wars - Masters of Teras Kasi",
+  "releases": [
+    {
+      "id": "RVR-0033678",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Star Wars - Masters of Teras Kasi (Europe)",
+          "serial": "SLES-01111",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Masters of Teras Kasi (Japan)",
+          "serial": "SLPS-01464",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Masters of Teras Kasi (USA)",
+          "serial": "SLUS-00562",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

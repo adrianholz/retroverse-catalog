@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015688",
+  "title": "Neves",
+  "releases": [
+    {
+      "id": "RVR-0015938",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Neves (Europe) (En,Fr,De,Es,It)",
+          "serial": "YLPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Neves (USA) (En,Ja)",
+          "serial": "YLPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

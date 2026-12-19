@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0006814",
+  "title": "Pyoro 64",
+  "releases": [
+    {
+      "id": "RVR-0006861",
+      "system": "n64",
+      "versions": [
+        {
+          "name": "Pyoro 64 (Unknown) (MPAL) (Aftermarket) (Unl)",
+          "hash": "b98d8a94fe2f02384cb923fbb2f9d57e",
+          "serial": "BPYB",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pyoro 64 (Unknown) (NTSC) (Aftermarket) (Unl)",
+          "hash": "2ac0f88bea02d67896ffeae9e8ec72e7",
+          "serial": "BPYE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pyoro 64 (Unknown) (PAL) (Aftermarket) (Unl)",
+          "hash": "250ad6be7e97306364bfd8f420204d8a",
+          "serial": "BPYI",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

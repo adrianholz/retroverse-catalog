@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031878",
+  "title": "Pet in TV",
+  "releases": [
+    {
+      "id": "RVR-0032542",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Pet in TV (Europe)",
+          "serial": "SCES-00981",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pet in TV (France)",
+          "serial": "SCES-01357",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pet in TV (Germany)",
+          "serial": "SCES-01358",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

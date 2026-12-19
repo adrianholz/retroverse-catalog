@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034936",
+  "title": "Crouching Tiger, Hidden Dragon",
+  "releases": [
+    {
+      "id": "RVR-0035600",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Crouching Tiger, Hidden Dragon (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51916",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crouching Tiger, Hidden Dragon (Korea)",
+          "serial": "SLKA-25107",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crouching Tiger, Hidden Dragon (USA)",
+          "serial": "SLUS-20523",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

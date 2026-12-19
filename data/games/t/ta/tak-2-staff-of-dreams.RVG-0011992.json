@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011992",
+  "title": "Tak 2 - The Staff of Dreams",
+  "year": 2004,
+  "developer": "Helixe",
+  "releases": [
+    {
+      "id": "RVR-0012241",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Tak 2 - The Staff of Dreams (Europe) (En,Fr,De,Es,It)",
+          "hash": "c7174179fdb9d5dca2a150351adc3a58",
+          "serial": "BT9X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tak 2 - The Staff of Dreams (USA)",
+          "hash": "05b2267bdf77e3d36d0b96c22d3af844",
+          "serial": "BT9E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042296",
+  "title": "Stormrise",
+  "releases": [
+    {
+      "id": "RVR-0042960",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Stormrise (Europe) (En,Fr,Es,It)",
+          "serial": "BLES-00513",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stormrise (Germany) (En,De)",
+          "serial": "BLES-00515",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stormrise (Russia)",
+          "serial": "BLES-00514",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stormrise (USA) (En,Fr,Es,It)",
+          "serial": "BLUS-30328",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

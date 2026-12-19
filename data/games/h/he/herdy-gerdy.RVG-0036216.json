@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0036216",
+  "title": "Herdy Gerdy",
+  "releases": [
+    {
+      "id": "RVR-0036880",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Herdy Gerdy (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50751",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Herdy Gerdy (Japan)",
+          "serial": "SLPS-25194",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Herdy Gerdy (Korea)",
+          "serial": "SLKA-25003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Herdy Gerdy (USA)",
+          "serial": "SLUS-20231",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

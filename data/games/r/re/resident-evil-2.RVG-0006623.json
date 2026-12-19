@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006623",
+  "title": "Resident Evil 2",
+  "year": 1999,
+  "developer": "Angel Studios",
+  "releases": [
+    {
+      "id": "RVR-0006669",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Resident Evil 2 (Europe) (En,Fr)",
+          "hash": "b04f298721223a22e1150cebc712ee6a",
+          "serial": "NREP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 2 (USA)",
+          "hash": "dd21150cbc21c05420304599ec57411c",
+          "serial": "NREE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 2 (USA) (Rev 1)",
+          "hash": "1add2c0217662b307cdfd876b35fbf7a",
+          "serial": "NREE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

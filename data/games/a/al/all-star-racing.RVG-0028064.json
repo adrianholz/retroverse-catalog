@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028064",
+  "title": "All Star Racing",
+  "releases": [
+    {
+      "id": "RVR-0028728",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "All Star Racing (Europe)",
+          "serial": "SLES-03740",
+          "source": "libretro-database"
+        },
+        {
+          "name": "All Star Racing (USA)",
+          "serial": "SLUS-01460",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

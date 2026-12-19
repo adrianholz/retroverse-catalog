@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033921",
+  "title": "Wipeout",
+  "releases": [
+    {
+      "id": "RVR-0034585",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Wipeout (Europe)",
+          "serial": "SCES-00010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wipeout (Europe) (Rev 1)",
+          "serial": "SCES-00010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wipeout (Japan)",
+          "serial": "SIPS-60003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wipeout (USA)",
+          "serial": "SCUS-94301",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

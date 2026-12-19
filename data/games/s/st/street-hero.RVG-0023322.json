@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023322",
+  "title": "Street Hero",
+  "year": 1993,
+  "developer": "Daou Infosys",
+  "releases": [
+    {
+      "id": "RVR-0023703",
+      "system": "gamegear",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Street Hero (USA) (Proto 1)",
+          "hash": "56d261c2c0515d9621a73541e3d6aeae",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Hero (USA) (Proto 2)",
+          "hash": "4290e4e83d37b142e39b2b0ad1366a8c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

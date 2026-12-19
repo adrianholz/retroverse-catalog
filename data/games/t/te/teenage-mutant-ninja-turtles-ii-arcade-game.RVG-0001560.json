@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0001560",
+  "title": "Teenage Mutant Ninja Turtles II - The Arcade Game",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0001560",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Teenage Mutant Ninja Turtles II - The Arcade Game (Australia)",
+          "hash": "34c895fcaf171ae58654e8244045da4f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles II - The Arcade Game (USA)",
+          "hash": "d39b6d82cd08ccb83f26a66499277ddc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles II - The Arcade Game (USA) (Sample) (1990-08-02)",
+          "hash": "b29c44916625b031f67d0412ada63252",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles II - The Arcade Game (USA) (Sample) (1990-08-20)",
+          "hash": "a9826db568ba75dbf1bbbd525577664e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles II - The Arcade Game (USA) (The Cowabunga Collection)",
+          "hash": "2caafa61e928e29146d701676753cab8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

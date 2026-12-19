@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002664",
+  "title": "Momoc",
+  "releases": [
+    {
+      "id": "RVR-0002664",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Momoc (World) (Proto 1) (Byte-Off 2019) (Aftermarket) (Unl)",
+          "hash": "4c01929fe219c408d868cdd640691017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Momoc (World) (Proto 2) (Aftermarket) (Unl)",
+          "hash": "e0d5149e9f6167288f3e508b34cea1fe",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034432",
+  "title": "Barbarian",
+  "releases": [
+    {
+      "id": "RVR-0035096",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Barbarian (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50972",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbarian (Korea)",
+          "serial": "SLKA-15001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbarian (USA)",
+          "serial": "SLUS-20136",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

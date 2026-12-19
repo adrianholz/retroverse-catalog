@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0052016",
+  "title": "The Renaissance Gallery",
+  "releases": [
+    {
+      "id": "RVR-0052818",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Renaissance Gallery, The (Europe)",
+          "serial": "699-044-2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Renaissance Gallery, The (USA)",
+          "serial": "310690044-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

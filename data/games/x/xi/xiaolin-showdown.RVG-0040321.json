@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040321",
+  "title": "Xiaolin Showdown",
+  "releases": [
+    {
+      "id": "RVR-0040985",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Xiaolin Showdown (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-54486",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xiaolin Showdown (USA)",
+          "serial": "SLUS-21405",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

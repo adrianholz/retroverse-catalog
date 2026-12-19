@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0004445",
+  "title": "The Jungle Book",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0004473",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Jungle Book, The (Europe)",
+          "hash": "ea22fd957281c0888c97d34a27cf3fa9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jungle Book, The (Japan) (En)",
+          "hash": "1bf5ebe464359ef40747cf1fe98001c2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jungle Book, The (USA)",
+          "hash": "cf539bef183bcb97c192562bb1cb29ec",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jungle Book, The (World) (Disney Classic Games)",
+          "hash": "342847114beba981a83746a8c1aedb29",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

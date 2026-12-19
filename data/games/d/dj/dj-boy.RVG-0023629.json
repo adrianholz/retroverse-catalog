@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0023629",
+  "title": "DJ Boy",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0024088",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "DJ Boy (Europe)",
+          "hash": "99334237bb08083ee70120f54f6973ef",
+          "serial": "MK-1139-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DJ Boy (Japan) (En)",
+          "hash": "ad9540bec43c7584508c14ffdd1ce690",
+          "serial": "G-4032-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DJ Boy (USA)",
+          "hash": "6aef0333e2b1a495c867577ccf037493",
+          "serial": "T-33016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

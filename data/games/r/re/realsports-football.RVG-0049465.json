@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0049465",
+  "title": "RealSports Football",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050171",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "RealSports Football (USA, Europe) (En,Fr,De,Es,It)",
+          "hash": "7ad257833190bc60277c1ca475057051",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050495",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "RealSports Football (USA)",
+          "hash": "022c47b525b058796841134bb5c75a18",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012066",
+  "title": "Top Spin 2",
+  "year": 2006,
+  "developer": "Magic Pockets",
+  "releases": [
+    {
+      "id": "RVR-0012316",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Top Spin 2 (Europe) (En,Fr,De,Es,It)",
+          "hash": "db472400ad072dfb2be28c08468a7984",
+          "serial": "B27P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Spin 2 (USA) (En,Fr,De,Es,It)",
+          "hash": "94c6ec2dad53ef7d7ec44b7e438833b8",
+          "serial": "B27E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

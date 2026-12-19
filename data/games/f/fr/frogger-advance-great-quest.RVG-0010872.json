@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0010872",
+  "title": "Frogger Advance - The Great Quest",
+  "year": 2002,
+  "releases": [
+    {
+      "id": "RVR-0011106",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Frogger Advance - The Great Quest (Europe) (En,Fr,De,Es,It)",
+          "hash": "d8de1bc487149bdfd96f03031a8b0ebb",
+          "serial": "AFQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Frogger Advance - The Great Quest (USA)",
+          "hash": "8451b02ab3fcb7cda5c2da3170bb6002",
+          "serial": "AFQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016426",
+  "title": "Roary the Racing Car",
+  "releases": [
+    {
+      "id": "RVR-0016676",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Roary the Racing Car (Europe) (En,Fr)",
+          "serial": "C7RX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Roary the Racing Car (United Kingdom)",
+          "serial": "C7RP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Roary the Racing Car (United Kingdom) (Rev 1)",
+          "serial": "C7RP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

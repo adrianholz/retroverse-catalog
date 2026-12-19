@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0001112",
+  "title": "Ninja Ryuuken Den",
+  "year": 1988,
+  "developer": "Tecmo",
+  "releases": [
+    {
+      "id": "RVR-0001112",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Ninja Ryuuken Den (Japan)",
+          "hash": "b0430c155e39e89cbba8f3d143027387",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Ryuuken Den (Japan) (FamicomBox)",
+          "hash": "32d0fa1e344d70f343f0c7707a25637f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Ryuuken Den (Japan) (Wii U Virtual Console)",
+          "hash": "c6f72204922ce7361b7553d8c5ff3fd5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Ryuuken Den (Japan) (Wii Virtual Console)",
+          "hash": "d4d5167672012e505b9d3c7fb72ae6c7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0049039",
+      "system": "pcengine",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Ninja Ryuuken Den (Japan) (En,Ja,Zh)",
+          "hash": "80498e6a60d2cd9aa925f45cbefbff83",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

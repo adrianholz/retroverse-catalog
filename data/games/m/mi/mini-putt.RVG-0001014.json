@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001014",
+  "title": "Mini-Putt",
+  "year": 1991,
+  "developer": "Artech Studios",
+  "releases": [
+    {
+      "id": "RVR-0001014",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Mini-Putt (Japan)",
+          "hash": "32ac2be032a7e7b342687f8ed9d49046",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mini-Putt (USA) (Proto)",
+          "hash": "7d0afb7d71bad288425c573854c7f024",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

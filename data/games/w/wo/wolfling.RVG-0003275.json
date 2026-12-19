@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003275",
+  "title": "Wolfling",
+  "releases": [
+    {
+      "id": "RVR-0003275",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Wolfling (World) (v1.1) (NESDev 2017) (Aftermarket) (Unl)",
+          "hash": "bd3878a5d10b46a3644149f904a129f5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wolfling (World) (v1.2) (Aftermarket) (Unl)",
+          "hash": "43caa2e74f209070e378ec438ddd2999",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wolfling (World) (v1.4) (Aftermarket) (Unl)",
+          "hash": "ae1b9f4f5794a639c5345caac835f934",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

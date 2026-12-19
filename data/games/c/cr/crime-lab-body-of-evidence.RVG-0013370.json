@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013370",
+  "title": "Crime Lab - Body of Evidence",
+  "releases": [
+    {
+      "id": "RVR-0013620",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Crime Lab - Body of Evidence (Europe) (En,Es,It,Nl) (NDSi Enhanced)",
+          "serial": "VAOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crime Lab - Body of Evidence (USA) (En,Fr,Es) (NDSi Enhanced)",
+          "serial": "VAOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crime Lab - Body of Evidence (United Kingdom) (NDSi Enhanced)",
+          "serial": "VAOV",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

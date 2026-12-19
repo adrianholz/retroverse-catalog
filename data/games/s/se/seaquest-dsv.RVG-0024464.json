@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024464",
+  "title": "seaQuest DSV",
+  "year": 1995,
+  "developer": "Black Pearl Software",
+  "releases": [
+    {
+      "id": "RVR-0025111",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "seaQuest DSV (Europe)",
+          "hash": "826dc4fb0765497e63139c346125a48f",
+          "serial": "T-100076-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "seaQuest DSV (USA)",
+          "hash": "fcb2705a0d98e06b3aa46b72484ced43",
+          "serial": "T-100076-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

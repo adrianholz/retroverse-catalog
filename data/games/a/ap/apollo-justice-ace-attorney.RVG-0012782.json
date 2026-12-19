@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0012782",
+  "title": "Apollo Justice - Ace Attorney",
+  "releases": [
+    {
+      "id": "RVR-0013032",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Apollo Justice - Ace Attorney (Europe)",
+          "serial": "AGCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Apollo Justice - Ace Attorney (Europe) (Es,It)",
+          "serial": "AGCY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Apollo Justice - Ace Attorney (Europe) (Fr,De)",
+          "serial": "AGCX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Apollo Justice - Ace Attorney (USA)",
+          "serial": "AGCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

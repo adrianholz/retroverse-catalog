@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041153",
+  "title": "Grid 2",
+  "releases": [
+    {
+      "id": "RVR-0041817",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Grid 2 (Europe)",
+          "serial": "BLES-01855",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grid 2 (Europe) (Fr,De,Es,It,Pl)",
+          "serial": "BLES-01737",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grid 2 (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31055",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

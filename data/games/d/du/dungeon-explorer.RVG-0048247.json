@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048247",
+  "title": "Dungeon Explorer",
+  "year": 1989,
+  "developer": "Atlus",
+  "releases": [
+    {
+      "id": "RVR-0048918",
+      "system": "pcengine",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Dungeon Explorer (Japan)",
+          "hash": "414a24f02a45bb04360d80d49c0d9a8b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dungeon Explorer (USA)",
+          "hash": "a07c43bea439c8c904bc4908737af5c5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

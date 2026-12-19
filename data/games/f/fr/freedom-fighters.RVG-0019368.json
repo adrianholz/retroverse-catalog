@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019368",
+  "title": "Freedom Fighters",
+  "releases": [
+    {
+      "id": "RVR-0019619",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Freedom Fighters (Europe)",
+          "serial": "DL-DOL-GFDP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Freedom Fighters (France)",
+          "serial": "DL-DOL-GFDF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Freedom Fighters (Germany)",
+          "serial": "DL-DOL-GFDD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Freedom Fighters (USA)",
+          "serial": "DL-DOL-GFDE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

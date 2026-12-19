@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018641",
+  "title": "Paper Mario - Sticker Star",
+  "releases": [
+    {
+      "id": "RVR-0018892",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Paper Mario - Sticker Star (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-AG5P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Paper Mario - Sticker Star (Korea)",
+          "serial": "CTR-P-AG5K",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Paper Mario - Sticker Star (USA) (En,Fr,Es)",
+          "serial": "CTR-P-AG5E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

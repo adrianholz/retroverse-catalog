@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0051292",
+  "title": "Bryan Adams - Waking Up the Neighbours",
+  "releases": [
+    {
+      "id": "RVR-0052094",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Bryan Adams - Waking Up the Neighbours (Europe)",
+          "serial": "810-2002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bryan Adams - Waking Up the Neighbours (Europe) (Rev 1)",
+          "serial": "089-514-4, 810-2002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bryan Adams - Waking Up the Neighbours (USA)",
+          "serial": "310690288-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

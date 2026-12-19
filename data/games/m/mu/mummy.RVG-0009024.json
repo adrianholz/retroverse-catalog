@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009024",
+  "title": "The Mummy",
+  "year": 2000,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0009239",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Mummy, The (Europe) (En,Fr,De)",
+          "hash": "68271240c1b372f49b01adf583c91f83",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mummy, The (USA)",
+          "hash": "407e0edf45b42f88f96774c9f549cf18",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

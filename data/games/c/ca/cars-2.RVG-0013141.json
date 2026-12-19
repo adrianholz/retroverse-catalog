@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0013141",
+  "title": "Cars 2",
+  "releases": [
+    {
+      "id": "RVR-0013391",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Cars 2 (Europe) (En,Es) (NDSi Enhanced)",
+          "serial": "VCAV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cars 2 (Europe) (En,Sv,Fi) (NDSi Enhanced)",
+          "serial": "VCAW",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cars 2 (Europe) (Fr,De,It) (NDSi Enhanced)",
+          "serial": "VCAY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cars 2 (Europe) (Fr,Nl) (NDSi Enhanced)",
+          "serial": "VCAX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cars 2 (Europe) (Sv,No,Da) (NDSi Enhanced)",
+          "serial": "VCAZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cars 2 (Japan) (NDSi Enhanced)",
+          "serial": "VCAJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cars 2 (USA) (En,Fr,Es) (NDSi Enhanced)",
+          "serial": "VCAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

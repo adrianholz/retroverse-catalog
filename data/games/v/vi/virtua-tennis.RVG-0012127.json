@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012127",
+  "title": "Virtua Tennis",
+  "year": 2002,
+  "developer": "Altron",
+  "releases": [
+    {
+      "id": "RVR-0012377",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Virtua Tennis (Europe) (En,Fr,De,Es,It)",
+          "hash": "820a03dcd47b4d8aec4b09b6d0f95d56",
+          "serial": "AVTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Tennis (USA)",
+          "hash": "bfb5a63fde75becb342f5d0e9a8e0da2",
+          "serial": "AVTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

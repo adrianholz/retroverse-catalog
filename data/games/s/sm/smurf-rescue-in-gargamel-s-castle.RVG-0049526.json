@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0049526",
+  "title": "Smurf - Rescue in Gargamel's Castle",
+  "year": 1982,
+  "developer": "Coleco Industries",
+  "releases": [
+    {
+      "id": "RVR-0050232",
+      "system": "atari2600",
+      "year": 1982,
+      "versions": [
+        {
+          "name": "Smurf - Rescue in Gargamel's Castle (USA)",
+          "hash": "3d1e83afdb4265fa2fb84819c9cfd39c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053253",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Smurf - Rescue in Gargamel's Castle (USA, Europe)",
+          "hash": "c29e282c81ce9b40f39f493f51725d3c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046638",
+  "title": "Dragon Age II",
+  "releases": [
+    {
+      "id": "RVR-0047302",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Dragon Age II (Europe, Australia) (En,Fr,De,Es,It,Pl,Ru)",
+          "serial": "EA-2315",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Age II (Japan)",
+          "serial": "SD-2052",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Age II (USA) (En,Fr,De,Es,It,Pl,Ru)",
+          "serial": "EA-2315",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

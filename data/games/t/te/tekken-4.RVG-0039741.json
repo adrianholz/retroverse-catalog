@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0039741",
+  "title": "Tekken 4",
+  "releases": [
+    {
+      "id": "RVR-0040405",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tekken 4 (Europe) (En,Fr,De,Es,It) (v1.00)",
+          "serial": "SCES-50878",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken 4 (Europe, Australia) (En,Fr,De,Es,It) (v2.00)",
+          "serial": "SCES-50878-ANZ-P, SCES-50878-P, SCES-50878/GER-P, SCES-50878/Ger-T, SCES-50878/P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken 4 (Japan, Asia)",
+          "serial": "SCPS-55017, SLPS-25100, SLPS-73209, SLPS-73414",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken 4 (Korea)",
+          "serial": "SCKA-20045, SCPS-56006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken 4 (USA)",
+          "serial": "SLUS-20328, SLUS-20328GH, SLUS-20328P3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken 4 (USA) (Trade Demo)",
+          "serial": "SLUS-28012",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

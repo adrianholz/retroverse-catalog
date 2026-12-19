@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028483",
+  "title": "Breath of Fire IV",
+  "releases": [
+    {
+      "id": "RVR-0029147",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Breath of Fire IV (Europe)",
+          "serial": "SLES-03552",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Breath of Fire IV (USA)",
+          "serial": "SLUS-01324",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

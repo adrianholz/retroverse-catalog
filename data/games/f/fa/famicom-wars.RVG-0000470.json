@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000470",
+  "title": "Famicom Wars",
+  "year": 1988,
+  "developer": "Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0000470",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Famicom Wars (Japan)",
+          "hash": "922f4f86c8719d1ceb9b7773600348ac",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Famicom Wars (Japan) (Virtual Console)",
+          "hash": "35e5b82125cb1af4ea5418cc2df97947",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049809",
+  "title": "Scrapyard Dog",
+  "developer": "BlueSky Software",
+  "releases": [
+    {
+      "id": "RVR-0050585",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Scrapyard Dog (Europe)",
+          "hash": "53db322c201323fe2ca8f074c0a2bf86",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scrapyard Dog (USA)",
+          "hash": "980c35ae9625773a450aa7ef51751c04",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027271",
+  "title": "Get Bass",
+  "releases": [
+    {
+      "id": "RVR-0027935",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Get Bass (Japan)",
+          "serial": "610-7114, HDR-0012, HDR-0023",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Get Bass (Japan) (Taikenban)",
+          "serial": "610-7119",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

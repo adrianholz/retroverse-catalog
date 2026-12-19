@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039927",
+  "title": "Tourist Trophy - The Real Riding Simulator",
+  "releases": [
+    {
+      "id": "RVR-0040591",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tourist Trophy - The Real Riding Simulator (Asia)",
+          "serial": "SCAJ-20170",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tourist Trophy - The Real Riding Simulator (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SCES-53372",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tourist Trophy - The Real Riding Simulator (Japan)",
+          "serial": "SCPS-15105, SCPS-19324",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tourist Trophy - The Real Riding Simulator (Japan) (Taikenban)",
+          "serial": "PCPX-96660",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

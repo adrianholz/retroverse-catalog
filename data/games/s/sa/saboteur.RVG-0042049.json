@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042049",
+  "title": "The Saboteur",
+  "releases": [
+    {
+      "id": "RVR-0042713",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Saboteur, The (Europe) (En,Fr,De,It,Pl,Ru)",
+          "serial": "BLES-00743",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saboteur, The (France)",
+          "serial": "BLES-00744",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saboteur, The (Germany)",
+          "serial": "BLES-00745",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saboteur, The (USA) (En,Fr)",
+          "serial": "BLUS-30407",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

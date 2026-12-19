@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007081",
+  "title": "Dracula Densetsu",
+  "year": 1989,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0007168",
+      "system": "gb",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Dracula Densetsu (Japan)",
+          "hash": "94135fb63d77d48d2396c60ca8823b69",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dracula Densetsu (Japan) (Castlevania Anniversary Collection)",
+          "hash": "d8e5f3f058b75b65ba86ae4e43e2986b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

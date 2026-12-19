@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033823",
+  "title": "WWF In Your House",
+  "releases": [
+    {
+      "id": "RVR-0034487",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "WWF In Your House (Europe)",
+          "serial": "SLES-00286",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF In Your House (Japan)",
+          "serial": "SLPS-00695",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF In Your House (USA)",
+          "serial": "SLUS-00246",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF In Your House (USA) (Rev 1)",
+          "serial": "SLUS-00246",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

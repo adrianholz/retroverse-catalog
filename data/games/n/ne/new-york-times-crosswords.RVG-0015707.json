@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015707",
+  "title": "The New York Times Crosswords",
+  "releases": [
+    {
+      "id": "RVR-0015957",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "New York Times Crosswords, The (Europe)",
+          "serial": "AYYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New York Times Crosswords, The (USA)",
+          "serial": "AYYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

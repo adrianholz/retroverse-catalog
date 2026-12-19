@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006317",
+  "title": "Carmageddon 64",
+  "year": 1999,
+  "developer": "Software Creations",
+  "releases": [
+    {
+      "id": "RVR-0006363",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Carmageddon 64 (Europe) (En,Fr,De,Es)",
+          "hash": "ca21467bde6b355e7a15b8f1ada7b24d",
+          "serial": "NCDX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Carmageddon 64 (Europe) (En,Fr,Es,It)",
+          "hash": "59eb5646fa079bcbd7a340d7a10196dd",
+          "serial": "NCDY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Carmageddon 64 (USA)",
+          "hash": "31bb57c1fad0d47dc2353c1950b11886",
+          "serial": "NCDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

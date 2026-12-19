@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007520",
+  "title": "NBA Jam - Tournament Edition",
+  "year": 1995,
+  "developer": "Torus Games",
+  "releases": [
+    {
+      "id": "RVR-0007657",
+      "system": "gb",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "NBA Jam - Tournament Edition (Japan) (En)",
+          "hash": "4668b13913dfb14e43c263a7015eb9ab",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Jam - Tournament Edition (USA, Europe)",
+          "hash": "802cfbc386bb79b0889d7dd2b6abdc13",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

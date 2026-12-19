@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023992",
+  "title": "Musha Aleste",
+  "year": 1990,
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0024522",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Musha Aleste (Japan)",
+          "hash": "8e147874de78d95634a807f917b270c5",
+          "serial": "T-35013-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Musha Aleste (Japan) (Switch Online)",
+          "hash": "587bf2b6522191bb880fd1b1ab48033f",
+          "serial": "T-35013-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

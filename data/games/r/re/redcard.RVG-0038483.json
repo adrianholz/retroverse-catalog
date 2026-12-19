@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038483",
+  "title": "RedCard",
+  "releases": [
+    {
+      "id": "RVR-0039147",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "RedCard (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50711",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RedCard (Japan)",
+          "serial": "SLPM-65134",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

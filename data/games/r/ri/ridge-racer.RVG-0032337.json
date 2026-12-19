@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032337",
+  "title": "Ridge Racer",
+  "releases": [
+    {
+      "id": "RVR-0033001",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Ridge Racer (Europe)",
+          "serial": "SCES-00001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ridge Racer (Japan)",
+          "serial": "PAPX-90001, SLPS-00001, SLPS-91001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ridge Racer (USA)",
+          "serial": "SCUS-94300, SLUS-00540",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

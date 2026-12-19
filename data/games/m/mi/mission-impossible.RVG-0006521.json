@@ -1,0 +1,56 @@
+{
+  "id": "RVG-0006521",
+  "title": "Mission - Impossible",
+  "year": 1998,
+  "releases": [
+    {
+      "id": "RVR-0006567",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Mission - Impossible (Europe)",
+          "hash": "599b5d40b51f53c2c9a909e0139702fc",
+          "serial": "NMIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mission - Impossible (France)",
+          "hash": "fd0c0e8c523437f9b6b630e369fdfc69",
+          "serial": "NMIF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mission - Impossible (Germany)",
+          "hash": "4111482c92ee806484aaa2c210893a52",
+          "serial": "NMID",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mission - Impossible (Italy)",
+          "hash": "66c7eb8148e0714b5a71f5717dff8642",
+          "serial": "NMII",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mission - Impossible (Spain)",
+          "hash": "d1ba3b1899576a4b67908abb6544d75a",
+          "serial": "NMIS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mission - Impossible (Spain) (Rev 1)",
+          "hash": "16a3143dc0e5fe6639f49db7a51d24d4",
+          "serial": "NMIS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mission - Impossible (USA)",
+          "hash": "eebdfbd7cb57202d70cfffcaaf55e93e",
+          "serial": "NMIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

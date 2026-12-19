@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0009330",
+  "title": "Spider-Man",
+  "year": 2000,
+  "developer": "Vicarious Vision",
+  "releases": [
+    {
+      "id": "RVR-0009550",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Spider-Man (France)",
+          "hash": "402df05fc7cee731e564b48366bc779d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (Japan)",
+          "hash": "b74e388091f84c552ea4e2c1be3fba95",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (USA, Europe)",
+          "hash": "9fde547bcb70b108895e259da4c4e100",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

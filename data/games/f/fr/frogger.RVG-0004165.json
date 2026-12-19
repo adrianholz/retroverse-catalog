@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0004165",
+  "title": "Frogger",
+  "year": 1998,
+  "developer": "Morning Star Multimedia",
+  "releases": [
+    {
+      "id": "RVR-0004189",
+      "system": "snes",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Frogger (USA)",
+          "hash": "b51604def7401af4b71cbaa501b2f00e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024240",
+      "system": "megadrive",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Frogger (USA)",
+          "hash": "a5ef16bf634e12cb959da662858bae94",
+          "serial": "T-50901-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Frogger (USA) (Rev 1)",
+          "hash": "d3c5e6f66394fb4fb5bbdf52c6ccbd4e",
+          "serial": "T-50901-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0037467",
+  "title": "NBA Live 09",
+  "releases": [
+    {
+      "id": "RVR-0038131",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "NBA Live 09 (Europe) (En,De)",
+          "serial": "SLES-55335",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 09 (Europe, Australia) (En,It)",
+          "serial": "SLES-55334",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 09 (France)",
+          "serial": "SLES-55336",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 09 (Japan)",
+          "serial": "SLPM-55097",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 09 (Spain)",
+          "serial": "SLES-55337",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 09 (USA) (En,Fr)",
+          "serial": "SLUS-21777",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

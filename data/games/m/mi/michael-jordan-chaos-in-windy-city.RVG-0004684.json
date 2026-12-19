@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004684",
+  "title": "Michael Jordan - Chaos in the Windy City",
+  "year": 1994,
+  "developer": "Electronic Arts",
+  "releases": [
+    {
+      "id": "RVR-0004713",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Michael Jordan - Chaos in the Windy City (Europe)",
+          "hash": "1a1bd0a7652a2b7b025e9e5132831a81",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Michael Jordan - Chaos in the Windy City (USA)",
+          "hash": "d484b197aeef6981e49772adc6866990",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

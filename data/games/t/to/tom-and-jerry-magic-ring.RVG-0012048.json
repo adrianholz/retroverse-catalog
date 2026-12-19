@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012048",
+  "title": "Tom and Jerry - The Magic Ring",
+  "year": 2002,
+  "developer": "Cave Barn Studios",
+  "releases": [
+    {
+      "id": "RVR-0012298",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Tom and Jerry - The Magic Ring (Europe) (En,Fr,De,Es,It)",
+          "hash": "12f06df6ff6d6895dc87665fc4c79144",
+          "serial": "ATJP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom and Jerry - The Magic Ring (USA) (En,Fr,De,Es,It)",
+          "hash": "c3c7e4250ebfe4ce6020cabd42f08afe",
+          "serial": "ATJE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

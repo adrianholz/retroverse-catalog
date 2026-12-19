@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011791",
+  "title": "Shaman King - Master of Spirits 2",
+  "year": 2005,
+  "developer": "Konami Computer Entertainment Japan",
+  "releases": [
+    {
+      "id": "RVR-0012037",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Shaman King - Master of Spirits 2 (Europe) (En,Fr,De)",
+          "hash": "971e4440cb014dc10c4c834efaef5114",
+          "serial": "B2MP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shaman King - Master of Spirits 2 (USA)",
+          "hash": "5af6a63f85fa386c7889695308dc32a4",
+          "serial": "B2ME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

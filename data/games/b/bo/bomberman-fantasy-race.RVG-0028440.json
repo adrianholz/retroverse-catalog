@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028440",
+  "title": "Bomberman Fantasy Race",
+  "releases": [
+    {
+      "id": "RVR-0029104",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Bomberman Fantasy Race (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-01712",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman Fantasy Race (Japan)",
+          "serial": "SLPM-87102, SLPS-01525, SLPS-91138",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman Fantasy Race (USA)",
+          "serial": "SLUS-00823",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

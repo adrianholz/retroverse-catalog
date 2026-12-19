@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0005047",
+  "title": "Roger Clemens' MVP Baseball",
+  "year": 1992,
+  "developer": "Sculptured Software",
+  "releases": [
+    {
+      "id": "RVR-0005082",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Roger Clemens' MVP Baseball (USA)",
+          "hash": "0f348825d83e497afed02503b53bcdac",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Roger Clemens' MVP Baseball (USA) (Rev 1)",
+          "hash": "c89f745185f14028597f359d54077626",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007907",
+      "system": "gb",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Roger Clemens' MVP Baseball (USA)",
+          "hash": "89dae4a6f82d2e603af41a4499a3360b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Roger Clemens' MVP Baseball (USA) (Rev 1)",
+          "hash": "b13d36a2d0244cfa90ca73d1b9794f0a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

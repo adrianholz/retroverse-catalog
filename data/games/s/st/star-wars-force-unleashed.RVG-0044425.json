@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044425",
+  "title": "Star Wars - The Force Unleashed",
+  "releases": [
+    {
+      "id": "RVR-0045089",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Star Wars - The Force Unleashed (Europe) (En,Es,It)",
+          "serial": "ULES-00981",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Force Unleashed (Europe) (Fr,De)",
+          "serial": "ULES-00982",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - The Force Unleashed (USA) (En,Fr)",
+          "serial": "ULUS-10345, ULUS-10345GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036940",
+  "title": "Little Anchor",
+  "releases": [
+    {
+      "id": "RVR-0037604",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Little Anchor (Japan)",
+          "serial": "SLPS-25929",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Little Anchor (Japan) (Genteiban)",
+          "serial": "SLPS-25928",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

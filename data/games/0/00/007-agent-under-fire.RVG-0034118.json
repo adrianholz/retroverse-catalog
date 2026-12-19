@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0034118",
+  "title": "007 - Agent Under Fire",
+  "releases": [
+    {
+      "id": "RVR-0034782",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "007 - Agent Under Fire (Asia)",
+          "serial": "SLPM-65102",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Agent Under Fire (Europe) (En,Fr,De,Es,Nl,Sv)",
+          "serial": "SLES-50539",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Agent Under Fire (Korea)",
+          "serial": "SLPM-67505",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Agent Under Fire (USA)",
+          "serial": "SLUS-20265, SLUS-20265GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

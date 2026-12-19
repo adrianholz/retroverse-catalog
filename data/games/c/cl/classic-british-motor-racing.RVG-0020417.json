@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020417",
+  "title": "Classic British Motor Racing",
+  "releases": [
+    {
+      "id": "RVR-0020668",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Classic British Motor Racing (Europe)",
+          "serial": "RVL-RBQP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Classic British Motor Racing (USA)",
+          "serial": "RVL-RBQE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

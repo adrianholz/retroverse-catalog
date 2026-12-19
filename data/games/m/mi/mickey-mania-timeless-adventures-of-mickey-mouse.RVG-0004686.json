@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004686",
+  "title": "Mickey Mania - The Timeless Adventures of Mickey Mouse",
+  "year": 1994,
+  "developer": "Travellers Tales",
+  "releases": [
+    {
+      "id": "RVR-0004715",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Mickey Mania - The Timeless Adventures of Mickey Mouse (Japan)",
+          "hash": "ac416a3a1d727895c404aeebd9633f32",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mickey Mania - The Timeless Adventures of Mickey Mouse (USA)",
+          "hash": "e3f9cc6d8321fa661a30cabe5dce141a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

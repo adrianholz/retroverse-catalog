@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033024",
+  "title": "Starwinder - The Ultimate Space Race",
+  "releases": [
+    {
+      "id": "RVR-0033688",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Starwinder - The Ultimate Space Race (Europe)",
+          "serial": "SLES-00090",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Starwinder - The Ultimate Space Race (Japan)",
+          "serial": "SLPS-00988",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Starwinder - The Ultimate Space Race (USA)",
+          "serial": "SLUS-00094",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

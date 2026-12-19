@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007510",
+  "title": "Mr. Do!",
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0007645",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Mr. Do! (Europe)",
+          "hash": "d8fafe7e8bf3d169d03b48ea23262fd5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Do! (USA)",
+          "hash": "65e455737df458e59cc7b0892b95e6cd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

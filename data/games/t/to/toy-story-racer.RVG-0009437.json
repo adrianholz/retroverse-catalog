@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0009437",
+  "title": "Toy Story Racer",
+  "year": 2001,
+  "developer": "Tiertex",
+  "releases": [
+    {
+      "id": "RVR-0009658",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Toy Story Racer (Europe) (En,Fr,De)",
+          "hash": "3e3c0ff63a8f5de3c13a60b82cea89d9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toy Story Racer (USA, Europe)",
+          "hash": "01a67ed2dc935044ba69eda42bddebf3",
+          "serial": "BT5E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toy Story Racer (USA, Europe) (Toy Story Retro Roundup!)",
+          "hash": "1be117e7628224b06aa4f597dfc9a7c2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

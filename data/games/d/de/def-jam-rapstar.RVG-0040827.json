@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040827",
+  "title": "Def Jam - Rapstar",
+  "releases": [
+    {
+      "id": "RVR-0041491",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Def Jam - Rapstar (Europe) (En,Fr,De,Es,It,Pt)",
+          "serial": "BLES-00983",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Def Jam - Rapstar (UK)",
+          "serial": "BLES-01071",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Def Jam - Rapstar (USA) (En,Fr,De,Es,It,Pt)",
+          "serial": "BLUS-30551",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

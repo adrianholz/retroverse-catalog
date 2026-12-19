@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0014297",
+  "title": "Hotel Giant DS",
+  "releases": [
+    {
+      "id": "RVR-0014547",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Hotel Giant DS (Europe) (En,Fr,De,Es,It)",
+          "serial": "CGHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hotel Giant DS (USA) (En,Fr,Es)",
+          "serial": "CGHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

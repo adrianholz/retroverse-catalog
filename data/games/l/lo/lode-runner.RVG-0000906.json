@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0000906",
+  "title": "Lode Runner",
+  "year": 1984,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0000906",
+      "system": "nes",
+      "year": 1984,
+      "versions": [
+        {
+          "name": "Lode Runner (Japan)",
+          "hash": "f5b9a95dd243adf1477b1ea96d3a33d0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lode Runner (Japan) (Virtual Console)",
+          "hash": "467f0d400ac98ab7b1200468adf76680",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lode Runner (USA)",
+          "hash": "befd5d05eb33f984994230546c2bcfa3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lode Runner (USA, Europe) (Virtual Console)",
+          "hash": "d53089d309a2732be074a978f9ef2979",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

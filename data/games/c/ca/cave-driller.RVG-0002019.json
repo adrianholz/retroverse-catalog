@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0002019",
+  "title": "Cave Driller",
+  "releases": [
+    {
+      "id": "RVR-0002019",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Cave Driller (World) (v2.0) (Aftermarket) (Unl)",
+          "hash": "a040ebb68277e54e9d8c9b90bb66dd5b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cave Driller (World) (v2.2) (Aftermarket) (Unl)",
+          "hash": "58b2aa2e4382267b34e229615df72b4a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cave Driller (World) (v3.0) (Aftermarket) (Unl)",
+          "hash": "c04351a836dc6fb599a46981754888bc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

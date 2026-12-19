@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0013762",
+  "title": "Elite Beat Agents",
+  "year": 2006,
+  "developer": "iNiS",
+  "releases": [
+    {
+      "id": "RVR-0014012",
+      "system": "nds",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Elite Beat Agents (Europe)",
+          "serial": "AOSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Elite Beat Agents (France)",
+          "serial": "AOSF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Elite Beat Agents (Germany)",
+          "serial": "AOSD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Elite Beat Agents (Italy)",
+          "serial": "AOSI",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Elite Beat Agents (Spain)",
+          "serial": "AOSS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Elite Beat Agents (USA)",
+          "serial": "AOSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

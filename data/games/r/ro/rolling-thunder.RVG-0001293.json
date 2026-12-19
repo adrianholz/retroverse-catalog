@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0001293",
+  "title": "Rolling Thunder",
+  "developer": "Tengen",
+  "releases": [
+    {
+      "id": "RVR-0001293",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Rolling Thunder (Japan)",
+          "hash": "ced3afbb1bf7fa240dd285be3150ecb8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rolling Thunder (World) (Namcot Collection, Namco Museum Archives Vol 2)",
+          "hash": "712d69da2bdc39ef885e9dcc2a7e9711",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

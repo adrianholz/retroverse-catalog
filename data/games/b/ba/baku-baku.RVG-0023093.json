@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023093",
+  "title": "Baku Baku",
+  "year": 1996,
+  "developer": "Minato Giken",
+  "releases": [
+    {
+      "id": "RVR-0023377",
+      "system": "gamegear",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Baku Baku (Europe)",
+          "hash": "f5f83e9e94cb99645c42cc4d41c0fb17",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baku Baku (USA)",
+          "hash": "3ff5a4888076e7a5905bc565563c3692",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

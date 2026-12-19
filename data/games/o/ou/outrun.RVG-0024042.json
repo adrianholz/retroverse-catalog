@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0024042",
+  "title": "OutRun",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0024597",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "OutRun (Japan) (En)",
+          "hash": "66eb83db18506107e3fc8dfeaf7bb031",
+          "serial": "00004052-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "OutRun (Japan) (En) (Mega Drive Mini 2, Genesis Mini 2)",
+          "hash": "96a7967c62e0dfca953886576ad7ecc3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "OutRun (USA) (Sega Smash Pack)",
+          "hash": "fc30dc59f474a8722bf94d0e227b06e4",
+          "serial": "00004052-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "OutRun (USA, Europe)",
+          "hash": "2c93e520772d4cdc1cf4ad54d2fcb406",
+          "serial": "00004052-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "OutRun (USA, Europe) (Mega Drive Mini 2, Genesis Mini 2)",
+          "hash": "334fc14e5b84a63d572d89978ae41948",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

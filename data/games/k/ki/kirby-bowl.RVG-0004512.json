@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004512",
+  "title": "Kirby Bowl",
+  "year": 1994,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0004541",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Kirby Bowl (Japan)",
+          "hash": "b14696cdc0569a05647f2a3f2756ac07",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kirby Bowl (Japan) (Virtual Console, Switch Online)",
+          "hash": "2219c6ae18e4a3ccb419336fc692f61e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "RVG-0000245",
+  "title": "Championship Pool",
+  "year": 1993,
+  "developer": "Bitmasters",
+  "releases": [
+    {
+      "id": "RVR-0000245",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Championship Pool (USA)",
+          "hash": "72f6fe5d2cde57f0b3705e9d35a6f217",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0003892",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Championship Pool (Europe)",
+          "hash": "c59cedf0710684781b1570506023e44f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Championship Pool (USA)",
+          "hash": "40600edca42ce6b319a619e9f70daf8e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007076",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Championship Pool (USA)",
+          "hash": "01214c42aa62b421e7cef6b3e4511a5f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024030",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Championship Pool (USA)",
+          "hash": "d1b3c5d7f2c35ed7fb522453c6dd5bb0",
+          "serial": "T-87076-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

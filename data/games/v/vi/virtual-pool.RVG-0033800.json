@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033800",
+  "title": "Virtual Pool",
+  "releases": [
+    {
+      "id": "RVR-0034464",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Virtual Pool (Europe)",
+          "serial": "SLES-00234",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtual Pool (USA)",
+          "serial": "SLUS-00034",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

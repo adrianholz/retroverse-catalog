@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0029360",
+  "title": "ECW Hardcore Revolution",
+  "releases": [
+    {
+      "id": "RVR-0030024",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "ECW Hardcore Revolution (Europe)",
+          "serial": "SLES-02535",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ECW Hardcore Revolution (Europe) (Rev 1)",
+          "serial": "SLES-02535",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ECW Hardcore Revolution (Germany)",
+          "serial": "SLES-02536",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ECW Hardcore Revolution (Germany) (Rev 1)",
+          "serial": "SLES-02536",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ECW Hardcore Revolution (USA)",
+          "serial": "SLUS-01045",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ECW Hardcore Revolution (USA) (Trade Demo)",
+          "serial": "SLUS-81045",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

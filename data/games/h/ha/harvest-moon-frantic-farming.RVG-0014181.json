@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014181",
+  "title": "Harvest Moon - Frantic Farming",
+  "releases": [
+    {
+      "id": "RVR-0014431",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Harvest Moon - Frantic Farming (Europe)",
+          "serial": "C5QP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harvest Moon - Frantic Farming (Europe) (En,De)",
+          "serial": "C5QX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harvest Moon - Frantic Farming (USA)",
+          "serial": "C5QE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0004547",
+  "title": "Lagoon",
+  "year": 1991,
+  "developer": "Zoom",
+  "releases": [
+    {
+      "id": "RVR-0004576",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Lagoon (Europe)",
+          "hash": "3aeb9114483f6646a10c1afaa0532aac",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lagoon (Germany)",
+          "hash": "f644ad755daf27ba4b92cb93d8b1451a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lagoon (Japan)",
+          "hash": "af64f915ac6e960412f73dd052720ada",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lagoon (USA)",
+          "hash": "9130d5c3259b6ea162762a93a93ad1e4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012180",
+  "title": "World Championship Poker",
+  "year": 2004,
+  "developer": "Sensory Sweep",
+  "releases": [
+    {
+      "id": "RVR-0012430",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "World Championship Poker (Europe) (En,Fr,De,Es,It)",
+          "hash": "c6394e32b564c770fe1971fdf2b1e8f2",
+          "serial": "BP9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Championship Poker (USA)",
+          "hash": "0d8f24fa168197a151eeb95fd29aef65",
+          "serial": "BP9E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

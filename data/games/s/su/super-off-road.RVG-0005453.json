@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005453",
+  "title": "Super Off Road",
+  "year": 1991,
+  "developer": "Tradewest",
+  "releases": [
+    {
+      "id": "RVR-0005492",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Super Off Road (Europe)",
+          "hash": "8fd2d0b42286b001e3ea5e779426cccf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Off Road (Japan) (En)",
+          "hash": "eda0d8e860d9fd89744aa927c3f52adf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Off Road (USA)",
+          "hash": "0c1cc5369a31c988858a087598bab9c3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

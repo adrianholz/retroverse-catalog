@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011915",
+  "title": "Star Wars - Jedi Power Battles",
+  "year": 2001,
+  "developer": "HotGen",
+  "releases": [
+    {
+      "id": "RVR-0012163",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Star Wars - Jedi Power Battles (Europe) (En,Fr,De,Es)",
+          "hash": "4dbf397ffdad3cf7e2b23cdadec02539",
+          "serial": "ASWX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Jedi Power Battles (USA)",
+          "hash": "2d2a6725da37285d65c34205d08754d7",
+          "serial": "ASWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

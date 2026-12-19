@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0005184",
+  "title": "The Smurfs",
+  "year": 1994,
+  "developer": "Bit Managers",
+  "releases": [
+    {
+      "id": "RVR-0005222",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Smurfs, The (Europe) (En,Fr,De,Es,It)",
+          "hash": "425d5643e470836b3ef0919811655813",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0022888",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Smurfs, The (Europe, Brazil) (En,Fr,De,Es)",
+          "hash": "fe2aa0402eb30cec17b3bf4504f8219b",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023676",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Smurfs, The (Europe) (En,Fr,De,Es)",
+          "hash": "c8337c47ed211075b9acf4867d8c0e18",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

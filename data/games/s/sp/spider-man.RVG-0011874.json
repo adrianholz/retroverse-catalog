@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011874",
+  "title": "Spider-Man",
+  "year": 2002,
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0012122",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Spider-Man (France)",
+          "hash": "46e6cc0beebb0df7077540866ab98bf3",
+          "serial": "AKXF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (Germany)",
+          "hash": "7452f7a8e88435a3c4010262a78037e6",
+          "serial": "AKXD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (USA, Europe)",
+          "hash": "6ea428eabf05d2c51ed21b5608c5db21",
+          "serial": "AKXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

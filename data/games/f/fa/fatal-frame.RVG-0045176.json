@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0045176",
+  "title": "Fatal Frame",
+  "releases": [
+    {
+      "id": "RVR-0045840",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Fatal Frame (Mexico)",
+          "serial": "TC-004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fatal Frame (USA)",
+          "serial": "TC-004",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

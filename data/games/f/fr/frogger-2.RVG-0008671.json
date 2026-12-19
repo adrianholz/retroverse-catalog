@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0008671",
+  "title": "Frogger 2",
+  "developer": "Game Titan",
+  "releases": [
+    {
+      "id": "RVR-0008875",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Frogger 2 (USA)",
+          "hash": "06b0d6b88e54337f3f5c7bbea373f237",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Frogger 2 (USA) (Rev 1)",
+          "hash": "6db4b6a1cceebc9ab2629c83a5c838ae",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

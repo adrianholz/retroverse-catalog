@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002692",
+  "title": "NES Virus Cleaner",
+  "releases": [
+    {
+      "id": "RVR-0002692",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "NES Virus Cleaner (World) (Airwalk Studios) (Aftermarket) (Unl)",
+          "hash": "610b0113c4e1f76b23894ced6c649350",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NES Virus Cleaner (World) (Second Dimension) (Aftermarket) (Unl)",
+          "hash": "8090c0696e29b91acd1c2664f4b92e3a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

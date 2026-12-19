@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049051",
+  "title": "Adventure",
+  "developer": "Sears",
+  "releases": [
+    {
+      "id": "RVR-0049746",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Adventure (Europe)",
+          "hash": "4b27f5397c442d25f0c418ccdacf1926",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Adventure (USA)",
+          "hash": "157bddb7192754a45372be196797f284",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

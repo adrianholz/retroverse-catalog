@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025985",
+  "title": "Game-Ware",
+  "releases": [
+    {
+      "id": "RVR-0026649",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Game-Ware (Japan)",
+          "serial": "T-17002G-T",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Game-Ware (Japan) (Soukan Junbigou Hibaihin)",
+          "serial": "ST-17002G",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

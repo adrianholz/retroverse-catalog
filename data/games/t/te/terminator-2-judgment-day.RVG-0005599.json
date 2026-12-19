@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0005599",
+  "title": "Terminator 2 - Judgment Day",
+  "year": 1993,
+  "developer": "Bits Studios",
+  "releases": [
+    {
+      "id": "RVR-0005639",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Terminator 2 - Judgment Day (Europe)",
+          "hash": "4a82f6a55b17d9bb730aeda043711c58",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Terminator 2 - Judgment Day (USA)",
+          "hash": "64e0fdfc5dd759018924791faa77c2f9",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008101",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Terminator 2 - Judgment Day (USA, Europe)",
+          "hash": "133ae23114bf442fef6acccd1b8e187a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

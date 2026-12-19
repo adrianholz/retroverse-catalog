@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010429",
+  "title": "Bionicle Heroes",
+  "year": 2006,
+  "developer": "Amaze Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0010653",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Bionicle Heroes (Europe) (En,Fr,De,Es,It,Da)",
+          "hash": "729bf3ff498b73f09885ba38735a2858",
+          "serial": "BIHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bionicle Heroes (USA) (En,Fr,De,Es,It,Da)",
+          "hash": "87d4626c1736b29a0e1f81cb6f3306a6",
+          "serial": "BIHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

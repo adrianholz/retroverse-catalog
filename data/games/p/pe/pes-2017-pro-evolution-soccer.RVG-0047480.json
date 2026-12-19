@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0047480",
+  "title": "PES 2017 - Pro Evolution Soccer",
+  "releases": [
+    {
+      "id": "RVR-0048144",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "PES 2017 - Pro Evolution Soccer (Brazil) (En,Pt)",
+          "serial": "J0-2001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2017 - Pro Evolution Soccer (Europe) (En,Fr,De,It,Nl,Ru,Tr)",
+          "serial": "J0-2001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2017 - Pro Evolution Soccer (Europe) (Es,Pt,El)",
+          "serial": "J0-2001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2017 - Pro Evolution Soccer (USA) (En,Es)",
+          "serial": "J0-2001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

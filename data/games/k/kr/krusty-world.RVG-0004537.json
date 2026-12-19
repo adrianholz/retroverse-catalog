@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0004537",
+  "title": "Krusty World",
+  "year": 1993,
+  "developer": "Audiogenic Software",
+  "releases": [
+    {
+      "id": "RVR-0004566",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Krusty World (Japan) (En)",
+          "hash": "596e4516a6d810f88c43dfbebc5dc577",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007495",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Krusty World (Japan) (En)",
+          "hash": "91e47c8966a0da555e211be583987a1f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

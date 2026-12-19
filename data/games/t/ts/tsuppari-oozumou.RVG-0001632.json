@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001632",
+  "title": "Tsuppari Oozumou",
+  "year": 1987,
+  "developer": "Tecmo",
+  "releases": [
+    {
+      "id": "RVR-0001632",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Tsuppari Oozumou (Japan)",
+          "hash": "b307624fe0df7afea7598c5caa700261",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tsuppari Oozumou (Japan) (Virtual Console)",
+          "hash": "a3629cf6538d0733ff2a5a2717057717",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

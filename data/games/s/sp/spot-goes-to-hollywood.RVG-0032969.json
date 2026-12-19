@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032969",
+  "title": "Spot Goes to Hollywood",
+  "releases": [
+    {
+      "id": "RVR-0033633",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Spot Goes to Hollywood (Europe)",
+          "serial": "SLES-00330",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spot Goes to Hollywood (Japan)",
+          "serial": "SLPS-00394",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spot Goes to Hollywood (USA)",
+          "serial": "SLUS-00014",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

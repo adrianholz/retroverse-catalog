@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0011856",
+  "title": "Smuggler's Run",
+  "year": 2002,
+  "releases": [
+    {
+      "id": "RVR-0012104",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Smuggler's Run (Europe) (En,Fr,De,Es,It)",
+          "hash": "3fda0c02e17c83b4b71487b13780816c",
+          "serial": "ASGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Smuggler's Run (USA)",
+          "hash": "e639ef65c3638c0b5927a4d3fc947e3d",
+          "serial": "ASGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

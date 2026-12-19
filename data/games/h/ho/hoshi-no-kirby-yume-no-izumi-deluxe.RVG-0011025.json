@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011025",
+  "title": "Hoshi no Kirby - Yume no Izumi Deluxe",
+  "year": 2002,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0011261",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Hoshi no Kirby - Yume no Izumi Deluxe (Japan)",
+          "hash": "b3f6ea2a0876d9b706ef7f79a0479a32",
+          "serial": "A7KJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hoshi no Kirby - Yume no Izumi Deluxe (Japan) (Virtual Console)",
+          "hash": "ea3f88e07ff1c9d6bbbad20e0c7efa8e",
+          "serial": "A7KJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

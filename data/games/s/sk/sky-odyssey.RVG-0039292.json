@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039292",
+  "title": "Sky Odyssey",
+  "releases": [
+    {
+      "id": "RVR-0039956",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Sky Odyssey (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-50105",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sky Odyssey (USA)",
+          "serial": "SLUS-20134",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sky Odyssey, The (Japan)",
+          "serial": "SCPS-15003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sky Odyssey, The (Japan) (Taikenban)",
+          "serial": "PCPX-96314",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

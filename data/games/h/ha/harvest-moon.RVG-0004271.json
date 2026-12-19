@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004271",
+  "title": "Harvest Moon",
+  "year": 1997,
+  "developer": "Pack In Video",
+  "releases": [
+    {
+      "id": "RVR-0004299",
+      "system": "snes",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Harvest Moon (Europe)",
+          "hash": "fe666c1cd242989617473590f3d743a4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harvest Moon (Germany)",
+          "hash": "21c252c096a5ae3d667057f46c85d7c2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harvest Moon (USA)",
+          "hash": "c9bf36a816b6d54aed79d43a6c45111a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

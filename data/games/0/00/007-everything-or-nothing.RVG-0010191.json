@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010191",
+  "title": "007 - Everything or Nothing",
+  "year": 2004,
+  "developer": "Griptonite Games",
+  "releases": [
+    {
+      "id": "RVR-0010413",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "007 - Everything or Nothing (Japan)",
+          "hash": "55354d9e3bc9c1fa682b5110e5ed1544",
+          "serial": "BJBJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "007 - Everything or Nothing (USA, Europe) (En,Fr,De)",
+          "hash": "b63b2244edc2385ae1eab9c8ee448c6f",
+          "serial": "BJBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

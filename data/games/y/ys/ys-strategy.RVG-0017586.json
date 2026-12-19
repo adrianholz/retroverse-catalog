@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017586",
+  "title": "Ys Strategy",
+  "releases": [
+    {
+      "id": "RVR-0017837",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Ys Strategy (Europe)",
+          "serial": "AYSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ys Strategy (Japan)",
+          "serial": "AYSJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

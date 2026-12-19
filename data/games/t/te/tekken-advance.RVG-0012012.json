@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0012012",
+  "title": "Tekken Advance",
+  "year": 2001,
+  "developer": "Eighting",
+  "releases": [
+    {
+      "id": "RVR-0012261",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Tekken Advance (Europe)",
+          "hash": "6d9c1a92c3b43e833676e7a2fbc0c5fe",
+          "serial": "ATKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken Advance (Japan)",
+          "hash": "a5968bc058ea60a1e389bcd9306d9c7d",
+          "serial": "ATKJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken Advance (USA)",
+          "hash": "5d8788e5f864d576846c5fbf0a4c827a",
+          "serial": "ATKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

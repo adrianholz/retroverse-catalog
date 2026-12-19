@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0032432",
+  "title": "SaGa Frontier 2",
+  "releases": [
+    {
+      "id": "RVR-0033096",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "SaGa Frontier 2 (Europe)",
+          "serial": "SLES-02112",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SaGa Frontier 2 (France)",
+          "serial": "SLES-02113",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SaGa Frontier 2 (Germany)",
+          "serial": "SLES-02118",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SaGa Frontier 2 (USA)",
+          "serial": "SLUS-00933",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "RVG-0006592",
+  "title": "Pokemon Stadium 2",
+  "year": 2000,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0006638",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Pokemon Stadium 2 (Europe)",
+          "hash": "b1271db50d6ef8f6b53cc640c3743e4f",
+          "serial": "NP3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Stadium 2 (France)",
+          "hash": "4748d96916ae2bcc5fc1630515ee2561",
+          "serial": "NP3F",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Stadium 2 (Germany)",
+          "hash": "484f3e696c94980acf3d7068f9acc98f",
+          "serial": "NP3D",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Stadium 2 (Italy)",
+          "hash": "5a04d7f1ab9c6b080176567aa7168d3a",
+          "serial": "NP3I",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Stadium 2 (Japan)",
+          "hash": "2449bb712a64e3363a6cbd56f5adeda5",
+          "serial": "CP2J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Stadium 2 (Spain)",
+          "hash": "b26aafd452c9816e1b7aa0954e75825f",
+          "serial": "NP3S",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Stadium 2 (USA)",
+          "hash": "1561c75d11cedf356a8ddb1a4a5f9d5d",
+          "serial": "NP3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

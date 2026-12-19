@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029516",
+  "title": "Euro Demo 23",
+  "releases": [
+    {
+      "id": "RVR-0030180",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Euro Demo 23 (Europe, Australia)",
+          "serial": "SCED-00819",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 23 (France)",
+          "serial": "SCED-01116",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

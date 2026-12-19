@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027714",
+  "title": "Street Fighter Alpha 3",
+  "releases": [
+    {
+      "id": "RVR-0028378",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Street Fighter Alpha 3 (Europe)",
+          "serial": "T-7005D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Fighter Alpha 3 (USA)",
+          "serial": "T-1203N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012168",
+  "title": "Wing Commander - Prophecy",
+  "year": 2003,
+  "developer": "Raylight Studios",
+  "releases": [
+    {
+      "id": "RVR-0012418",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Wing Commander - Prophecy (Europe) (En,Fr,De,Es,It)",
+          "hash": "9a3589d2dd7fe1641201098ebd4bba28",
+          "serial": "AW9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wing Commander - Prophecy (USA)",
+          "hash": "054d89a31ca79c50638ee14e8d3185a7",
+          "serial": "AW9E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

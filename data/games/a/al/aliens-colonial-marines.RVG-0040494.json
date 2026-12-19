@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040494",
+  "title": "Aliens - Colonial Marines",
+  "releases": [
+    {
+      "id": "RVR-0041158",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Aliens - Colonial Marines (Europe) (En,Fr,De,Es,It,Pl)",
+          "serial": "BLES-01455",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aliens - Colonial Marines (Russia)",
+          "serial": "BLES-01770/RUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aliens - Colonial Marines (USA, Asia) (En,Fr,De,Es,It,Pl)",
+          "serial": "BLAS-50573, BLUS-30862",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

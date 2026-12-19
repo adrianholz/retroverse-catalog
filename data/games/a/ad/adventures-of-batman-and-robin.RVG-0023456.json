@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023456",
+  "title": "The Adventures of Batman & Robin",
+  "year": 1995,
+  "developer": "Clockworks Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0023871",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Adventures of Batman & Robin, The (Europe)",
+          "hash": "b8f8b29cd48645d09340e4a4cd4b51e0",
+          "serial": "MK-1535-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Adventures of Batman & Robin, The (USA)",
+          "hash": "5b1bcb3793262d2d0282b49e0c2ee053",
+          "serial": "MK-1535-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

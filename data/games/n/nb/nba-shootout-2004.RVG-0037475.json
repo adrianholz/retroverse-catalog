@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037475",
+  "title": "NBA ShootOut 2004",
+  "releases": [
+    {
+      "id": "RVR-0038139",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "NBA ShootOut 2004 (USA)",
+          "serial": "SCUS-97318",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA ShootOut 2004 (USA) (Demo 1)",
+          "serial": "SCUS-97325",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA ShootOut 2004 (USA) (Demo 2)",
+          "serial": "SCUS-97382",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

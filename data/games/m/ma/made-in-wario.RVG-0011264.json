@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011264",
+  "title": "Made in Wario",
+  "developer": "Nintendo R&D1",
+  "releases": [
+    {
+      "id": "RVR-0011502",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Made in Wario (Japan)",
+          "hash": "a7589564716d173192e290e9c97e040a",
+          "serial": "AZWJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Made in Wario (Japan) (Virtual Console)",
+          "hash": "03795f6f703d32d889d97548b2ed70aa",
+          "serial": "AZWJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

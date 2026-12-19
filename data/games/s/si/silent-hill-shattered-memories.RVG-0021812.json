@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021812",
+  "title": "Silent Hill - Shattered Memories",
+  "releases": [
+    {
+      "id": "RVR-0022063",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Silent Hill - Shattered Memories (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-SHLP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill - Shattered Memories (Japan)",
+          "serial": "RVL-R5WJ-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill - Shattered Memories (USA) (En,Fr,Es)",
+          "serial": "RVL-R5WE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

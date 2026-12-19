@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000416",
+  "title": "Dragon Warrior",
+  "year": 1989,
+  "developer": "Enix",
+  "releases": [
+    {
+      "id": "RVR-0000416",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Dragon Warrior (USA)",
+          "hash": "e8382f82570bc616b0bcc02c843c1b79",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Warrior (USA) (Rev 1)",
+          "hash": "e0413c76f69f5aca4a1f5336b86851b6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

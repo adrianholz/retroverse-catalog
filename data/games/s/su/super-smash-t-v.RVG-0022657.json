@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022657",
+  "title": "Super Smash T.V.",
+  "developer": "Probe Software",
+  "releases": [
+    {
+      "id": "RVR-0022925",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Super Smash T.V. (Europe)",
+          "hash": "fd65b6794d6778c7948cd9b8b02a12f5",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023714",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Super Smash T.V. (World)",
+          "hash": "d378d5784b82154bdc7b36976a7c7737",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

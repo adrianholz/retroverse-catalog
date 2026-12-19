@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036283",
+  "title": "Home Alone",
+  "releases": [
+    {
+      "id": "RVR-0036947",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Home Alone (Australia)",
+          "serial": "SLES-54472/ANZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Home Alone (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)",
+          "serial": "SLES-54469",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Home Alone (Europe) (Pt,Pl)",
+          "serial": "SLES-54532",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

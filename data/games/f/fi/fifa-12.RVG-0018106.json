@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0018106",
+  "title": "FIFA 12",
+  "releases": [
+    {
+      "id": "RVR-0018357",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "FIFA 12 (Europe) (De,Es,It)",
+          "serial": "CTR-P-AF2D",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 12 (Europe) (De,Es,It) (Rev 1)",
+          "serial": "CTR-P-AF2D",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 12 (Europe) (En,Fr,Nl)",
+          "serial": "CTR-P-AF2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 12 (Europe) (En,Fr,Nl) (Rev 1)",
+          "serial": "CTR-P-AF2P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

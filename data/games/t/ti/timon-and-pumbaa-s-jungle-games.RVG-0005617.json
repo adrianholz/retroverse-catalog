@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005617",
+  "title": "Timon & Pumbaa's Jungle Games",
+  "year": 1997,
+  "developer": "Tiertex Design Studios",
+  "releases": [
+    {
+      "id": "RVR-0005658",
+      "system": "snes",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Timon & Pumbaa's Jungle Games (Europe)",
+          "hash": "9b35ccaf117b408d36ff204d4c4955fa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Timon & Pumbaa's Jungle Games (USA)",
+          "hash": "60a86ba313de38d47e17af55a864a626",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

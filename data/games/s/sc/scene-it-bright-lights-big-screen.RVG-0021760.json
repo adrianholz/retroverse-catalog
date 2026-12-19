@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021760",
+  "title": "Scene It Bright Lights! Big Screen!",
+  "releases": [
+    {
+      "id": "RVR-0022011",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Scene It Bright Lights! Big Screen! (Canada)",
+          "serial": "RVL-SSCX-CAN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scene It Bright Lights! Big Screen! (Europe)",
+          "serial": "RVL-SSCP-UKV-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scene It Bright Lights! Big Screen! (USA)",
+          "serial": "RVL-SSCE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

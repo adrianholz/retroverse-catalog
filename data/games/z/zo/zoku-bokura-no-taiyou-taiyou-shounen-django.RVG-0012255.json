@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012255",
+  "title": "Zoku Bokura no Taiyou - Taiyou Shounen Django",
+  "year": 2004,
+  "developer": "Konami Computer Entertainment Japan",
+  "releases": [
+    {
+      "id": "RVR-0012505",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Zoku Bokura no Taiyou - Taiyou Shounen Django (Japan)",
+          "hash": "f4e3dead5af182598623cf89f9a428f4",
+          "serial": "U32J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zoku Bokura no Taiyou - Taiyou Shounen Django (Japan) (Rev 1)",
+          "hash": "6449dc62cdf67c4d4d293febd38dcfda",
+          "serial": "U32J",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012270",
+  "title": "xXx",
+  "year": 2002,
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0012520",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "xXx (France)",
+          "hash": "2395cca1007ecd7d016860703812c2bc",
+          "serial": "AX3F",
+          "source": "libretro-database"
+        },
+        {
+          "name": "xXx (USA, Europe)",
+          "hash": "59118d9b87b1809a1cb50b1d42035c7a",
+          "serial": "AX3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

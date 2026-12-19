@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028287",
+  "title": "Barbie - Super Sports",
+  "releases": [
+    {
+      "id": "RVR-0028951",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Barbie - Super Sports (Europe)",
+          "serial": "SCES-02487",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie - Super Sports (Italy)",
+          "serial": "SCES-02490",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie - Super Sports (Spain)",
+          "serial": "SCES-02491",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie - Super Sports (USA)",
+          "serial": "SLUS-00946",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

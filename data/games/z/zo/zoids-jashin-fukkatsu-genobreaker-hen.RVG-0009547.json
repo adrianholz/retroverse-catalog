@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009547",
+  "title": "Zoids - Jashin Fukkatsu! Genobreaker Hen",
+  "year": 2000,
+  "developer": "Will",
+  "releases": [
+    {
+      "id": "RVR-0009769",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Zoids - Jashin Fukkatsu! Genobreaker Hen (Japan) (Rev 1) (SGB Enhanced) (GB Compatible)",
+          "hash": "acd26c013ffa1c3a7905be69dd79c67c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zoids - Jashin Fukkatsu! Genobreaker Hen (Japan) (SGB Enhanced) (GB Compatible)",
+          "hash": "e2f33aaf29750f1142b2b6017b454bd4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

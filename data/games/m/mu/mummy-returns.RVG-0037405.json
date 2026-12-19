@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037405",
+  "title": "The Mummy Returns",
+  "releases": [
+    {
+      "id": "RVR-0038069",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Mummy Returns, The (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50510",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mummy Returns, The (USA)",
+          "serial": "SLUS-20253",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

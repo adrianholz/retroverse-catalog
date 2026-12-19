@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0015991",
+  "title": "Phantasy Star 0",
+  "developer": "Sega",
+  "releases": [
+    {
+      "id": "RVR-0016241",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Phantasy Star 0 (Europe)",
+          "serial": "C24P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star 0 (Japan)",
+          "serial": "C24J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star 0 (USA)",
+          "serial": "C24E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

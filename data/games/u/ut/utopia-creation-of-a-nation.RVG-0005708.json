@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005708",
+  "title": "Utopia - The Creation of a Nation",
+  "year": 1993,
+  "developer": "Gremlin Interactive",
+  "releases": [
+    {
+      "id": "RVR-0005751",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Utopia - The Creation of a Nation (Europe)",
+          "hash": "69b3902862e87ced1efe9c10f1a7fe08",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Utopia - The Creation of a Nation (USA)",
+          "hash": "b8b521a743405aea9e9c2ca9a5c77f9f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Utopia - The Creation of a Nation (World) (Evercade)",
+          "hash": "e5cd2e26acdde90816769e3ffe6128a2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

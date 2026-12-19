@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019998",
+  "title": "Tom Clancy's Splinter Cell - Double Agent",
+  "releases": [
+    {
+      "id": "RVR-0020249",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Tom Clancy's Splinter Cell - Double Agent (Europe) (En,Fr,De,Es,It) (Disc 1)",
+          "serial": "DL-DOL-GWYX-0-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell - Double Agent (Europe) (En,Fr,De,Es,It) (Disc 2)",
+          "serial": "DL-DOL-GWYX-1-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell - Double Agent (USA) (En,Fr,Es) (Disc 1)",
+          "serial": "DL-DOL-GWYE-0-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell - Double Agent (USA) (En,Fr,Es) (Disc 2)",
+          "serial": "DL-DOL-GWYE-1-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

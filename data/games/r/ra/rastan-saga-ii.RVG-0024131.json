@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0024131",
+  "title": "Rastan Saga II",
+  "year": 1990,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0024706",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Rastan Saga II (Japan) (En)",
+          "hash": "40337096cb6d3d00a559471b7ddc56e5",
+          "serial": "T-11043-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rastan Saga II (USA)",
+          "hash": "c96b3cdf4525f7fba802d2804fed6a33",
+          "serial": "T-11026-00",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0049086",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Rastan Saga II (Japan) (En)",
+          "hash": "e998693ab9d694eebe66e5942fd5137e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

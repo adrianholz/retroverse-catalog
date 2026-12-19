@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038280",
+  "title": "Prince of Persia - The Sands of Time",
+  "releases": [
+    {
+      "id": "RVR-0038944",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Prince of Persia - The Sands of Time (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-51918",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia - The Sands of Time (Korea) (En,Ko)",
+          "serial": "SLKA-25120",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prince of Persia - The Sands of Time (USA) (En,Fr,Es)",
+          "serial": "SLUS-20743, SLUS-20743GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004330",
+  "title": "Hoshi no Kirby 3",
+  "year": 1998,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0004358",
+      "system": "snes",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Hoshi no Kirby 3 (Japan)",
+          "hash": "b2f2d004ea640c3db66df958fce122b2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hoshi no Kirby 3 (Japan) (Hoshi no Kirby - 20 Shuunen Special Collection)",
+          "hash": "2c222a2335e8fca2df0b570508466b34",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

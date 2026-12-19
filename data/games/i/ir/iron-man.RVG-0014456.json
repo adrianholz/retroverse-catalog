@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0014456",
+  "title": "Iron Man",
+  "releases": [
+    {
+      "id": "RVR-0014706",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Iron Man (Europe) (En,Fr,De,Es,It)",
+          "serial": "YIMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Iron Man (USA) (En,Fr,Es)",
+          "serial": "YIME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

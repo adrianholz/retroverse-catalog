@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0042582",
+  "title": "Yakuza 3",
+  "releases": [
+    {
+      "id": "RVR-0043246",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Yakuza 3 (Europe)",
+          "serial": "BLES-00834",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yakuza 3 (USA)",
+          "serial": "BLUS-30494",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

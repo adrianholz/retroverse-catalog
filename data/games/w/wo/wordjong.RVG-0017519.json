@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017519",
+  "title": "WordJong",
+  "releases": [
+    {
+      "id": "RVR-0017770",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "WordJong (Europe)",
+          "serial": "YWJP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WordJong (USA)",
+          "serial": "YWJE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

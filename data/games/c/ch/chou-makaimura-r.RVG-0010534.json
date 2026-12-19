@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010534",
+  "title": "Chou Makaimura R",
+  "year": 2002,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0010763",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Chou Makaimura R (Japan)",
+          "hash": "abf8a36e5cb2ef2c989ac44b5ebe68ea",
+          "serial": "ACJJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chou Makaimura R (Japan) (Virtual Console)",
+          "hash": "b56902772665713f80ac9fcf28975913",
+          "serial": "ACJJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0051037",
+  "title": "MegaRace",
+  "releases": [
+    {
+      "id": "RVR-0051839",
+      "system": "3do",
+      "versions": [
+        {
+          "name": "MegaRace (Europe) (En,Fr,De,Es,It)",
+          "serial": "/CS090047",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MegaRace (Japan)",
+          "serial": "FZ-SJ2751",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MegaRace (USA, Europe) (En,Fr,De,Es,It)",
+          "serial": "PR-7594",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MegaRace (USA, Korea) (En,Fr,De,Es,It)",
+          "serial": "GDT-GA171",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0023473",
+  "title": "Alien Soldier",
+  "year": 1995,
+  "developer": "Treasure",
+  "releases": [
+    {
+      "id": "RVR-0023894",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Alien Soldier (Europe)",
+          "hash": "32aeea27591d0cb88dc571baa738804e",
+          "serial": "MK-01186-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien Soldier (Japan)",
+          "hash": "fd04c4616bb559e646937effdd343a09",
+          "serial": "G-004130-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien Soldier (USA) (Virtual Console)",
+          "hash": "54d06fe70c75bf6828a503bb8ce806b0",
+          "serial": "MK-01186-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien Soldier (USA, Europe) (Switch Online)",
+          "hash": "64e55a0d84d37a1c4b40cefa6033868b",
+          "serial": "MK-01186-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

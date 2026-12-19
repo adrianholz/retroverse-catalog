@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0050332",
+  "title": "Cool Cool Jam",
+  "year": 2000,
+  "developer": "SNK",
+  "releases": [
+    {
+      "id": "RVR-0051123",
+      "system": "ngpc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Cool Cool Jam (Japan)",
+          "hash": "a4567e247b16d07e9c9085c5b35bd8c9",
+          "serial": "0100",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cool Cool Jam (USA) (Proto)",
+          "hash": "ca88e3d6291c5cdf7b518d43df5d0d98",
+          "serial": "1234",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

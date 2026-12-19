@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039250",
+  "title": "SingStar R&B",
+  "releases": [
+    {
+      "id": "RVR-0039914",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "SingStar R&B (Europe, Australia)",
+          "serial": "SCES-54760",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar R&B (Germany)",
+          "serial": "SCES-54762",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar R&B (Poland)",
+          "serial": "SCES-54765",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar R&B (Spain)",
+          "serial": "SCES-54761",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

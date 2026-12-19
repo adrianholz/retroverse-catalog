@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0038142",
+  "title": "Phantom Brave",
+  "releases": [
+    {
+      "id": "RVR-0038806",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Phantom Brave (Europe)",
+          "serial": "SLES-52951",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantom Brave (Japan)",
+          "serial": "SLPS-20345",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantom Brave (Japan) (Genteiban)",
+          "serial": "SLPS-20344",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantom Brave (USA)",
+          "serial": "SLUS-20955",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

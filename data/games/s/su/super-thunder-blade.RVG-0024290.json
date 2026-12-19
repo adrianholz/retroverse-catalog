@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024290",
+  "title": "Super Thunder Blade",
+  "year": 1988,
+  "releases": [
+    {
+      "id": "RVR-0024897",
+      "system": "megadrive",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Super Thunder Blade (Japan) (En) (Launch Cart)",
+          "hash": "15268ba530efea609e201df49e9514e2",
+          "serial": "00004003-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Thunder Blade (World)",
+          "hash": "04da37f2a95340243bff72c82d4c7b73",
+          "serial": "00004003-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

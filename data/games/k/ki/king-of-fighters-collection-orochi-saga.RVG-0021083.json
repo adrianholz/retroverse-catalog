@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021083",
+  "title": "The King of Fighters Collection - The Orochi Saga",
+  "releases": [
+    {
+      "id": "RVR-0021334",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "King of Fighters Collection, The - The Orochi Saga (Europe)",
+          "serial": "RVL-RKFP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Fighters Collection, The - The Orochi Saga (Korea)",
+          "serial": "RVL-RKFK-KOR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Fighters Collection, The - The Orochi Saga (USA)",
+          "serial": "RVL-RKFE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

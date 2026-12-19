@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008613",
+  "title": "Dragon Ball Z - Legendary Super Warriors",
+  "year": 2002,
+  "developer": "Banpresto",
+  "releases": [
+    {
+      "id": "RVR-0008812",
+      "system": "gbc",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Dragon Ball Z - Legendary Super Warriors (Europe)",
+          "hash": "c663691b1eca7eeeb501c4d00b4b186f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Z - Legendary Super Warriors (USA)",
+          "hash": "ac46bc779e1e844674de1d4c13d06f96",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

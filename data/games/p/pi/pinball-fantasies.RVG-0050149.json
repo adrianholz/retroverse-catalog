@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0050149",
+  "title": "Pinball Fantasies",
+  "year": 1995,
+  "developer": "Spidersoft",
+  "releases": [
+    {
+      "id": "RVR-0050939",
+      "system": "jaguar",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Pinball Fantasies (World)",
+          "hash": "94583ce1270f05f13b32a9ff0e8909db",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pinball Fantasies (World)",
+          "hash": "c9febc453fddcb5e277d2a7daba9fbe8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

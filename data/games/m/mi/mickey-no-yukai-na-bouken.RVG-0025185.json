@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0025185",
+  "title": "Mickey no Yukai na Bouken",
+  "releases": [
+    {
+      "id": "RVR-0025849",
+      "system": "pico",
+      "versions": [
+        {
+          "name": "Mickey no Yukai na Bouken (Japan)",
+          "hash": "1688eb99440c9d01fb3e1e96e4929b9f",
+          "serial": "HPC-6001-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mickey no Yukai na Bouken (Japan) (Rev A)",
+          "hash": "f370cb60d5886901583de20409d9da74",
+          "serial": "HPC-6001-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

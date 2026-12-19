@@ -1,0 +1,41 @@
+{
+  "id": "RVG-0005213",
+  "title": "Spanky's Quest",
+  "year": 1992,
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0005252",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Spanky's Quest (Europe)",
+          "hash": "c9c1dc8561c8caeaef0e049d39e4d098",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spanky's Quest (USA)",
+          "hash": "f1eedeb77a77d59476f33847f3275fc9",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007993",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Spanky's Quest (Europe)",
+          "hash": "9b66b6cfa9bdb791709b3a30722c7dff",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spanky's Quest (USA)",
+          "hash": "3c268409bf6869a8707839a7dd1ee1c7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

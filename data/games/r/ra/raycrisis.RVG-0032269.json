@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032269",
+  "title": "RayCrisis",
+  "releases": [
+    {
+      "id": "RVR-0032933",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "RayCrisis (Europe)",
+          "serial": "SLES-02882",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RayCrisis (Japan)",
+          "serial": "SLPM-86450",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

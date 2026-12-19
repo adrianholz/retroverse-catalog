@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034898",
+  "title": "Crash 'n' Burn",
+  "releases": [
+    {
+      "id": "RVR-0035562",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Crash 'n' Burn (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52339",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash 'n' Burn (USA)",
+          "serial": "SLUS-21013",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

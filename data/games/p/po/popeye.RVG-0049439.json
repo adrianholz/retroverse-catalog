@@ -1,0 +1,56 @@
+{
+  "id": "RVG-0049439",
+  "title": "Popeye",
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0050144",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Popeye (Europe)",
+          "hash": "e9cb18770a41a16de63b124c1e8bd493",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Popeye (USA)",
+          "hash": "c7f13ef38f61ee2367ada94fdcc6d206",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050489",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Popeye (USA)",
+          "hash": "dd4ae6add63452aafe7d4fa752cd78ca",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053232",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Popeye (USA)",
+          "hash": "a7773e1265e0089bc8f148527256a20e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053400",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Popeye (USA, Europe)",
+          "hash": "9e8aa1ab70b221e320191ae4b71f9ee2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

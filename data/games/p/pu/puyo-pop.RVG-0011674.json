@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011674",
+  "title": "Puyo Pop",
+  "year": 2002,
+  "developer": "Sonic Team",
+  "releases": [
+    {
+      "id": "RVR-0011916",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Puyo Pop (Europe) (En,Ja)",
+          "hash": "2ea8794792b610dc216324f056000f29",
+          "serial": "APYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puyo Pop (USA) (En,Ja)",
+          "hash": "3ee8e61dfe10bbfc15f51fd52eef8e14",
+          "serial": "APYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

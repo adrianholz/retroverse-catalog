@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0010286",
+  "title": "ATV - Quad Power Racing",
+  "developer": "Tantalus Interactive",
+  "releases": [
+    {
+      "id": "RVR-0010508",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "ATV - Quad Power Racing (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "hash": "06ae9bc5a49c1f5edac5f5dbdd30882d",
+          "serial": "AQRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ATV - Quad Power Racing (USA, Europe)",
+          "hash": "b295f02a07f00f80669352767242268f",
+          "serial": "AQRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

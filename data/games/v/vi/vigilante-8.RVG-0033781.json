@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0033781",
+  "title": "Vigilante 8",
+  "releases": [
+    {
+      "id": "RVR-0034445",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Vigilante 8 (Europe)",
+          "serial": "SLES-01212",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vigilante 8 (France)",
+          "serial": "SLES-01213",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vigilante 8 (Germany)",
+          "serial": "SLES-01214",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vigilante 8 (Italy)",
+          "serial": "SLES-01215",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vigilante 8 (Japan)",
+          "serial": "SLPS-01703, SLPS-91182",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vigilante 8 (USA)",
+          "serial": "SLUS-00510",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vigilante 8 (USA) (Rev 1)",
+          "serial": "SLUS-00510",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

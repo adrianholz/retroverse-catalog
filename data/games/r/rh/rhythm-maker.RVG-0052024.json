@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0052024",
+  "title": "Rhythm Maker",
+  "releases": [
+    {
+      "id": "RVR-0052826",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Rhythm Maker (Japan) (En,Ja)",
+          "serial": "PCIM-00043",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rhythm Maker (USA)",
+          "serial": "310690172-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

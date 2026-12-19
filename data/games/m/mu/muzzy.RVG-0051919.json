@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0051919",
+  "title": "Muzzy",
+  "releases": [
+    {
+      "id": "RVR-0052721",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Muzzy (Europe)",
+          "serial": "810-0084, 812-0136",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Muzzy (USA)",
+          "serial": "310690142-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

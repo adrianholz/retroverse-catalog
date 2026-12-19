@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0037528",
+  "title": "NHL 2001",
+  "releases": [
+    {
+      "id": "RVR-0038192",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "NHL 2001 (Europe) (En,Sv,Fi)",
+          "serial": "SLES-50027",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 2001 (Europe) (Fr,Cs)",
+          "serial": "SLES-50029",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 2001 (Germany)",
+          "serial": "SLES-50028",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL 2001 (USA)",
+          "serial": "SLUS-20100",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

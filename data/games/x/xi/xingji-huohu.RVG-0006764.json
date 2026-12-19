@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006764",
+  "title": "Xingji Huohu",
+  "releases": [
+    {
+      "id": "RVR-0006811",
+      "system": "n64",
+      "versions": [
+        {
+          "name": "Xingji Huohu (China) (v4)",
+          "hash": "b00e422f9a8c46ca6270122b29520616",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xingji Huohu (China) (v4) (Manual)",
+          "hash": "3dcd5e15aa35a73c68db4f56e2670fa2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xingji Huohu (China) (v5)",
+          "hash": "b2242070800bf82e78ce33dc92a1db84",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

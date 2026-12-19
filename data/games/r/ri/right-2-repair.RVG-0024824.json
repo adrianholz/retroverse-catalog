@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024824",
+  "title": "Right 2 Repair",
+  "releases": [
+    {
+      "id": "RVR-0025474",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Right 2 Repair (World) (Aftermarket) (Unl)",
+          "hash": "0c85af11b5dab5b8f92c9c3c2aa49d0d",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Right 2 Repair (World) (Global Game Jam 2020) (Aftermarket) (Unl)",
+          "hash": "1d2d0f27e877e6bdae5de5554188b094",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

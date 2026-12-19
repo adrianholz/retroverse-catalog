@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031409",
+  "title": "NHL Breakaway 98",
+  "releases": [
+    {
+      "id": "RVR-0032073",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NHL Breakaway 98 (Europe)",
+          "serial": "SLES-00624",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL Breakaway 98 (USA)",
+          "serial": "SLUS-00391",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042434",
+  "title": "Two Worlds II",
+  "releases": [
+    {
+      "id": "RVR-0043098",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Two Worlds II (Europe) (En,Fr,De,Es,It,Pl,Ru)",
+          "serial": "BLES-00845",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Two Worlds II (Japan)",
+          "serial": "BLJM-60268",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Two Worlds II (USA) (En,Fr,Es)",
+          "serial": "BLUS-30550",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

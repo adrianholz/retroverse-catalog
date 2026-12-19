@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020813",
+  "title": "Ghost Squad",
+  "releases": [
+    {
+      "id": "RVR-0021064",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Ghost Squad (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RGSP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghost Squad (Japan)",
+          "serial": "RVL-RGSJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghost Squad (USA)",
+          "serial": "RVL-RGSE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

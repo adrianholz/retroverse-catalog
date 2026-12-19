@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035965",
+  "title": "GoldenEye - Rogue Agent",
+  "releases": [
+    {
+      "id": "RVR-0036629",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "GoldenEye - Rogue Agent (Europe) (En,It,Nl,Sv)",
+          "serial": "SLES-52974",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GoldenEye - Rogue Agent (Germany)",
+          "serial": "SLES-52976/GER",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GoldenEye - Rogue Agent (USA)",
+          "serial": "SLUS-21064",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

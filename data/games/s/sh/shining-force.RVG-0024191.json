@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0024191",
+  "title": "Shining Force",
+  "year": 1993,
+  "developer": "Climax Entertainment / Sonic! Software Planning",
+  "releases": [
+    {
+      "id": "RVR-0024780",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Shining Force (Europe)",
+          "hash": "7e0258c690ae3f196bd71babc54bd0e9",
+          "serial": "MK-1312-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shining Force (USA)",
+          "hash": "5111aa25931e6789ce4972bc6bafaa04",
+          "serial": "MK-1312-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shining Force (USA) (Mega Drive Mini, Genesis Mini)",
+          "hash": "d5a3f42342db34f29d180d264da5cb66",
+          "serial": "MK-1312-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

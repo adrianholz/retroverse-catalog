@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0029172",
+  "title": "Disney's Tarzan",
+  "releases": [
+    {
+      "id": "RVR-0029836",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Disney's Tarzan (Europe)",
+          "serial": "SCES-01431",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's Tarzan (Japan)",
+          "serial": "SLPM-86383",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's Tarzan (Netherlands)",
+          "serial": "SCES-02185",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's Tarzan (Netherlands) (EDC)",
+          "serial": "SCES-02185",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's Tarzan (USA)",
+          "serial": "SCUS-94456",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's Tarzan (USA) (Rerelease)",
+          "serial": "SLUS-01537, SLUS-01537CE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

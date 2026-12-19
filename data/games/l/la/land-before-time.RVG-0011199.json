@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011199",
+  "title": "The Land Before Time",
+  "year": 2002,
+  "developer": "Full Fat",
+  "releases": [
+    {
+      "id": "RVR-0011436",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Land Before Time, The (Europe) (En,Fr,De,Es,It)",
+          "hash": "f6d3840d1e185cb4829e8e9a9818d00d",
+          "serial": "ALAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Land Before Time, The (USA) (En,Es)",
+          "hash": "318fd3dec910d491bace987795397bb5",
+          "serial": "ALAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

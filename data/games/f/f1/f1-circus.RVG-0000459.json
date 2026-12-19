@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0000459",
+  "title": "F1 Circus",
+  "year": 1990,
+  "developer": "Nichibutsu",
+  "releases": [
+    {
+      "id": "RVR-0000459",
+      "system": "nes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "F1 Circus (Japan)",
+          "hash": "adc2250bbfbcb3e03dded231217a1d26",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0048926",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "F1 Circus (Japan)",
+          "hash": "abe73a499d4006e3906e97c7d31fb4cc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

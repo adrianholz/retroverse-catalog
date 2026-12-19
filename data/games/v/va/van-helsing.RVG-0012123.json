@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012123",
+  "title": "Van Helsing",
+  "year": 2004,
+  "developer": "Saffire",
+  "releases": [
+    {
+      "id": "RVR-0012373",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Van Helsing (Europe) (En,Fr,De,Es,It)",
+          "hash": "528d272ae33823d8596f6471ddc411fb",
+          "serial": "BANP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Van Helsing (USA)",
+          "hash": "1cf89b423893a12ee0bbc1c4e2868509",
+          "serial": "BANE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

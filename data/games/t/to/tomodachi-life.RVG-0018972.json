@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0018972",
+  "title": "Tomodachi Life",
+  "releases": [
+    {
+      "id": "RVR-0019223",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Tomodachi Life (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-EC6P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomodachi Life (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "CTR-P-EC6P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomodachi Life (Europe) (En,Fr,De,Es,It,Nl) (Rev 2)",
+          "serial": "CTR-P-EC6P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomodachi Life (USA)",
+          "serial": "CTR-P-EC6E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomodachi Life (USA) (Rev 1)",
+          "serial": "CTR-P-EC6E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

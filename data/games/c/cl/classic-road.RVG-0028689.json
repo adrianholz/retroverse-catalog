@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028689",
+  "title": "Classic Road",
+  "releases": [
+    {
+      "id": "RVR-0029353",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Classic Road (Japan)",
+          "serial": "SLPS-00160, SLPS-91012",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Classic Road (Japan) (Otanoshimi Data Disc)",
+          "serial": "SLPM-80019",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042224",
+  "title": "Singularity",
+  "releases": [
+    {
+      "id": "RVR-0042888",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Singularity (Europe) (En,Fr,Es,It)",
+          "serial": "BLES-00560",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Singularity (Germany)",
+          "serial": "BLES-00561",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Singularity (Japan)",
+          "serial": "BLJM-60220",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Singularity (USA, Korea) (En,Fr)",
+          "serial": "BLKS-20172, BLUS-30296",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

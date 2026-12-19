@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007802",
+  "title": "Skate or Die - Bad 'N Rad",
+  "year": 1990,
+  "developer": "Palcom",
+  "releases": [
+    {
+      "id": "RVR-0007967",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Skate or Die - Bad 'N Rad (Europe)",
+          "hash": "fd6bd52147792817cbddf37c454e8563",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skate or Die - Bad 'N Rad (USA)",
+          "hash": "ed7318b615b0a827f3edcff0c817caea",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

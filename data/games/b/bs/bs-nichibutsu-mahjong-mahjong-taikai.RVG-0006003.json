@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0006003",
+  "title": "BS Nichibutsu Mahjong - Mahjong Taikai",
+  "year": 1997,
+  "developer": "St.GIGA",
+  "releases": [
+    {
+      "id": "RVR-0006049",
+      "system": "snes",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "BS Nichibutsu Mahjong - Mahjong Taikai (Japan) (10-17)",
+          "hash": "620109f5e31f5793e0f55b683ea07c10",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BS Nichibutsu Mahjong - Mahjong Taikai (Japan) (10-27)",
+          "hash": "592ed9f25f3f06b6a39e9d29ac97e200",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BS Nichibutsu Mahjong - Mahjong Taikai (Japan) (4-19)",
+          "hash": "c56f4984b3cf33e953ecc985a7b5a2a2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

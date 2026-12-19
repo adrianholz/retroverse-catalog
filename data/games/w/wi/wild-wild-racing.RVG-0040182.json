@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040182",
+  "title": "Wild Wild Racing",
+  "releases": [
+    {
+      "id": "RVR-0040846",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Wild Wild Racing (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wild Wild Racing (Japan)",
+          "serial": "SLPS-20021",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wild Wild Racing (USA)",
+          "serial": "SLUS-20108",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011958",
+  "title": "Super Mario Advance 3 - Yoshi's Island + Mario Brothers",
+  "year": 2002,
+  "developer": "Nintendo R&D2",
+  "releases": [
+    {
+      "id": "RVR-0012207",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Super Mario Advance 3 - Yoshi's Island + Mario Brothers (Japan)",
+          "hash": "9f0877f89cb43331c36f7edbe8c9ba46",
+          "serial": "A3AJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Advance 3 - Yoshi's Island + Mario Brothers (Japan) (Virtual Console)",
+          "hash": "041face918f3fffb1548b336b09d9d47",
+          "serial": "A3AJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

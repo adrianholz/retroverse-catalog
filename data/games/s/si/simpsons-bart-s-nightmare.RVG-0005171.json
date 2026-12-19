@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0005171",
+  "title": "The Simpsons - Bart's Nightmare",
+  "year": 1992,
+  "developer": "Sculptured Software",
+  "releases": [
+    {
+      "id": "RVR-0005209",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Simpsons, The - Bart's Nightmare (Europe)",
+          "hash": "fb992889669c10f98854b1c816b65e9d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Simpsons, The - Bart's Nightmare (USA)",
+          "hash": "5f8c3fd37130d9b80f1d98d1b7034161",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024795",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Simpsons, The - Bart's Nightmare (USA, Europe)",
+          "hash": "f720f63e5eb7e29efa8e652a1652f223",
+          "serial": "T-081216-02",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

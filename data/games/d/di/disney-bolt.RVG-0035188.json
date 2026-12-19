@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035188",
+  "title": "Disney Bolt",
+  "releases": [
+    {
+      "id": "RVR-0035852",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Disney Bolt (Europe) (En,Es,It)",
+          "serial": "SLES-55429",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Bolt (Europe) (Fr,De,Nl)",
+          "serial": "SLES-55430",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Bolt (Russia)",
+          "serial": "SLES-55431",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Bolt (Scandinavia) (En,Sv,No,Da)",
+          "serial": "SLES-55428",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

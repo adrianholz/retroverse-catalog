@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023732",
+  "title": "Fatal Fury",
+  "year": 1993,
+  "developer": "SNK",
+  "releases": [
+    {
+      "id": "RVR-0024213",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Fatal Fury (Europe, Korea) (En)",
+          "hash": "e0d332e04a19012c50194ebff346c51e",
+          "serial": "MK-1083-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fatal Fury (USA)",
+          "hash": "57f13963c9cfdade16cf8207f8889ee5",
+          "serial": "T-103016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

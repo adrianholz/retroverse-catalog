@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040925",
+  "title": "DreamWorks Kung Fu Panda",
+  "releases": [
+    {
+      "id": "RVR-0041589",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "DreamWorks Kung Fu Panda (Europe) (En,Fr,De,Es,Nl,Sv)",
+          "serial": "BLES-00243",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Kung Fu Panda (Italy) (En,It)",
+          "serial": "BLES-00244",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Kung Fu Panda (Japan)",
+          "serial": "BLJS-10024",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Kung Fu Panda (USA) (En,Fr)",
+          "serial": "BLUS-30136",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

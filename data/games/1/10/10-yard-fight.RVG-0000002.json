@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0000002",
+  "title": "10-Yard Fight",
+  "developer": "Irem",
+  "releases": [
+    {
+      "id": "RVR-0000002",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "10-Yard Fight (Japan) (En)",
+          "hash": "7f7a89ef806464338b1722c120648e7d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "10-Yard Fight (Japan) (En) (Rev 1)",
+          "hash": "29bd9f8ef03c4d0ee75571b86aa60f36",
+          "source": "libretro-database"
+        },
+        {
+          "name": "10-Yard Fight (USA) (Retro-Bit Generations)",
+          "hash": "4a919ab0cd9f2e83d3685401318bb478",
+          "source": "libretro-database"
+        },
+        {
+          "name": "10-Yard Fight (USA, Europe)",
+          "hash": "bd2c15391b0641d43a35e83f5fce073a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037834",
+  "title": "Official PlayStation 2 Magazine Demo 69",
+  "releases": [
+    {
+      "id": "RVR-0038498",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Official PlayStation 2 Magazine Demo 69 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCED-53978",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official PlayStation 2 Magazine Demo 69 (France) (En,Fr,De,Es,It)",
+          "serial": "SCED-54001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official PlayStation 2 Magazine Demo 69 (Germany)",
+          "serial": "SCED-53217",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

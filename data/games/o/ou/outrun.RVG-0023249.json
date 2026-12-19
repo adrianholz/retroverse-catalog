@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0023249",
+  "title": "OutRun",
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0023596",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "OutRun (Europe, Brazil) (En)",
+          "hash": "31ba1de018853ead9b43b522df540c0c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "OutRun (Japan, Korea) (En)",
+          "hash": "6d6fba255ce324e80915f65f5d27cb14",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

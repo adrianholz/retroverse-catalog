@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000219",
+  "title": "Capcom's Gold Medal Challenge '92",
+  "year": 1992,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0000219",
+      "system": "nes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Capcom's Gold Medal Challenge '92 (Europe)",
+          "hash": "5f9b9772345b605abc3863594bd3d383",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Capcom's Gold Medal Challenge '92 (USA)",
+          "hash": "368114ac21f3f867b42145198a4a0ba2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

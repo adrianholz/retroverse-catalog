@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041503",
+  "title": "Mass Effect 2",
+  "releases": [
+    {
+      "id": "RVR-0042167",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Mass Effect 2 (Europe, Australia) (En,Fr,De,Es,It,Ru)",
+          "serial": "BLES-01133",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mass Effect 2 (Japan) (En,Ja)",
+          "serial": "BLJM-60332",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mass Effect 2 (USA, Asia) (En,Fr,De,Es,It,Ru)",
+          "serial": "BLAS-50549, BLUS-30650, BLUS-30650P3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

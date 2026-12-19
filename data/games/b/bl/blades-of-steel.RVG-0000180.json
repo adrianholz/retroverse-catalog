@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0000180",
+  "title": "Blades of Steel",
+  "year": 1988,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0000180",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Blades of Steel (Europe)",
+          "hash": "da0b83acad263cb5e913033ef33ef4d4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blades of Steel (Europe) (Virtual Console)",
+          "hash": "8a9f99b375e49dfc71aa794697d80b7f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blades of Steel (USA)",
+          "hash": "037dc690f70fc8f59504f38eb3b02a1a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blades of Steel (USA) (Virtual Console)",
+          "hash": "a0f8e262e85a91146f140bb6e1c9978b",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007008",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Blades of Steel (Europe)",
+          "hash": "6e8166c3783d1807d0a8c3b649e583c1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blades of Steel (USA)",
+          "hash": "302caa3ceddccc5fba36787b44d25da7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

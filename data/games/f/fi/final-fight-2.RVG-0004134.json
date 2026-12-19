@@ -1,0 +1,50 @@
+{
+  "id": "RVG-0004134",
+  "title": "Final Fight 2",
+  "year": 1993,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0004158",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Final Fight 2 (Europe)",
+          "hash": "e81e2c9108ad0d23e8cc8cff277b48f6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight 2 (Europe) (Virtual Console)",
+          "hash": "5ddb2dfe4628864a363b929f58987201",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight 2 (Japan)",
+          "hash": "c48173fb44998ae5f6e74575d0b09182",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight 2 (Japan) (Capcom Town)",
+          "hash": "b95dd921cbaf176ff68b3518ed711583",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight 2 (USA)",
+          "hash": "262616f80a6c194527d41e2c72b61aca",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight 2 (USA) (Capcom Town)",
+          "hash": "3146367967c9f6f8b3b63c239877ed33",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight 2 (USA) (Virtual Console)",
+          "hash": "cda5fc0935f31b7dd0323958efd5da57",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

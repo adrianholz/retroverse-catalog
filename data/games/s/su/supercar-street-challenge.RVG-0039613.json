@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0039613",
+  "title": "Supercar Street Challenge",
+  "releases": [
+    {
+      "id": "RVR-0040277",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Supercar Street Challenge (Europe)",
+          "serial": "SLES-50419",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Supercar Street Challenge (France)",
+          "serial": "SLES-50420",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Supercar Street Challenge (Germany)",
+          "serial": "SLES-50421",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Supercar Street Challenge (Japan)",
+          "serial": "SLPM-62239",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Supercar Street Challenge (USA)",
+          "serial": "SLUS-20012",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0024151",
+  "title": "RoboCop Versus The Terminator",
+  "year": 1993,
+  "releases": [
+    {
+      "id": "RVR-0024727",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "RoboCop Versus The Terminator (Europe)",
+          "hash": "9d54461f3b0ad92c24dabae0c877cfce",
+          "serial": "T-70216-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RoboCop Versus The Terminator (Japan, Korea) (En)",
+          "hash": "06f90c41aa7cdae56635fdd11da6c0c7",
+          "serial": "T-70043-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RoboCop Versus The Terminator (USA)",
+          "hash": "cfc3568cc985f7b73dd5afa69c9f28a4",
+          "serial": "T-70166",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

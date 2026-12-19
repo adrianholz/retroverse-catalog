@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0052376",
+  "title": "Lady Bug",
+  "developer": "Universal",
+  "releases": [
+    {
+      "id": "RVR-0053204",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Lady Bug (USA, Europe)",
+          "hash": "013cc5515769b0a099dd38506983f1ab",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053361",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Lady Bug (USA, Europe)",
+          "hash": "b512d919bf3db6f1e6b9a80835e032ec",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

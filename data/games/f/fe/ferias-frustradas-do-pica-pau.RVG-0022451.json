@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0022451",
+  "title": "Ferias Frustradas do Pica Pau",
+  "year": 1996,
+  "developer": "Tec Toy",
+  "releases": [
+    {
+      "id": "RVR-0022710",
+      "system": "mastersystem",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Ferias Frustradas do Pica Pau (Brazil)",
+          "hash": "3706d53f47e3e0294a778bc9b732f414",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024218",
+      "system": "megadrive",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Ferias Frustradas do Pica Pau (Brazil)",
+          "hash": "34c0d6f73c5d0efddcee1bea1ed3463f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

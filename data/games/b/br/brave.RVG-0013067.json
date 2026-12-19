@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013067",
+  "title": "Brave",
+  "releases": [
+    {
+      "id": "RVR-0013317",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Brave (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "TBRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brave (Europe) (En,Sv,No,Da)",
+          "serial": "TBRY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brave (USA) (En,Fr,Es)",
+          "serial": "TBRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

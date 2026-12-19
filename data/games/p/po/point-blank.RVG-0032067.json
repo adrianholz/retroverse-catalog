@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032067",
+  "title": "Point Blank",
+  "releases": [
+    {
+      "id": "RVR-0032731",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Point Blank (Europe) (En,Fr,De)",
+          "serial": "SCES-00886",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Point Blank (Europe) (En,Fr,De) (Rev 1)",
+          "serial": "SCES-00886",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Point Blank (USA)",
+          "serial": "SLUS-00481",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

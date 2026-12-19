@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020972",
+  "title": "Ivy the Kiwi",
+  "releases": [
+    {
+      "id": "RVR-0021223",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Ivy the Kiwi (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RIVP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ivy the Kiwi (Japan)",
+          "serial": "RVL-RIVJ-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ivy the Kiwi (USA) (En,Fr,Es)",
+          "serial": "RVL-RIVE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

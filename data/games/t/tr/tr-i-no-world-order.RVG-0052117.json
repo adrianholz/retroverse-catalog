@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0052117",
+  "title": "TR-I - No World Order",
+  "releases": [
+    {
+      "id": "RVR-0052919",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "TR-I - No World Order (Europe)",
+          "serial": "810-0159",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TR-I - No World Order (Japan)",
+          "serial": "PCIM-00041",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TR-I - No World Order (USA)",
+          "serial": "310-690-267-2, 310690267-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

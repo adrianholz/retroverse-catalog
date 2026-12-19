@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041462",
+  "title": "Madden NFL 09",
+  "releases": [
+    {
+      "id": "RVR-0042126",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Madden NFL 09 (Europe)",
+          "serial": "BLES-00285",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 09 (Japan)",
+          "serial": "BLJM-60088",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 09 (USA)",
+          "serial": "BLUS-30146",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 09 (USA) (Collector's Edition)",
+          "serial": "BLUS-30150",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

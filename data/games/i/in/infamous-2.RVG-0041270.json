@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0041270",
+  "title": "Infamous 2",
+  "releases": [
+    {
+      "id": "RVR-0041934",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Infamous 2 (Asia) (En,Zh,Ko)",
+          "serial": "BCAS-20181, BCKS-10166",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Infamous 2 (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Pl,Ru)",
+          "serial": "BCES-01143",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Infamous 2 (Japan)",
+          "serial": "BCJS-30075, BCJS-70023",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Infamous 2 (Turkey)",
+          "serial": "BCES-01229",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Infamous 2 (UK)",
+          "serial": "BCES-01144",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Infamous 2 (USA) (En,Fr,Es,Pt) (v01.00)",
+          "serial": "BCUS-98125",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Infamous 2 (USA, Canada) (En,Fr,Es,Pt) (v02.00)",
+          "serial": "BCUS-98125",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0046150",
+  "title": "Xbox Demo Disk Version 2.0",
+  "releases": [
+    {
+      "id": "RVR-0046814",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Xbox Demo Disk Version 2.0 (USA)",
+          "serial": "XK-006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xbox Demo Disk Version 2.0 (USA) (GameStop)",
+          "serial": "XK-006",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

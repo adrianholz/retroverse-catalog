@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0045686",
+  "title": "Outlaw Volleyball",
+  "releases": [
+    {
+      "id": "RVR-0046350",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Outlaw Volleyball (Europe) (En,Fr,De)",
+          "serial": "SS-007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Outlaw Volleyball (Japan)",
+          "serial": "SS-003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Outlaw Volleyball (Korea)",
+          "serial": "SS-003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Outlaw Volleyball (USA)",
+          "serial": "SS-003",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

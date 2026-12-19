@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011207",
+  "title": "The Legend of Zelda - A Link to the Past & Four Swords",
+  "year": 2002,
+  "developer": "Nintendo R&D2 / Flagship",
+  "releases": [
+    {
+      "id": "RVR-0011444",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Legend of Zelda, The - A Link to the Past & Four Swords (Europe) (En,Fr,De,Es,It)",
+          "hash": "9edf4f6e19d901d470aa1117cb0372b3",
+          "serial": "AZLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - A Link to the Past & Four Swords (USA)",
+          "hash": "3287ca66e5cc285a9fe3a922051e84c6",
+          "serial": "AZLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

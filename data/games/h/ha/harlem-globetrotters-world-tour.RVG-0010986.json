@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0010986",
+  "title": "Harlem Globetrotters - World Tour",
+  "year": 2006,
+  "releases": [
+    {
+      "id": "RVR-0011220",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Harlem Globetrotters - World Tour (Europe) (En,Fr,De,Es,It)",
+          "hash": "d015092963d9e05afe3a552c34a81cf2",
+          "serial": "BHNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harlem Globetrotters - World Tour (USA)",
+          "hash": "6d61c02022243c2f815e071f4a209f08",
+          "serial": "BHNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

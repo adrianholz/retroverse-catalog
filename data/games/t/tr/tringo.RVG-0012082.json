@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0012082",
+  "title": "Tringo",
+  "year": 2006,
+  "releases": [
+    {
+      "id": "RVR-0012332",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Tringo (Europe) (En,Fr,De,Es,It)",
+          "hash": "702adceec8c8ab1ee27917e75448bbf6",
+          "serial": "BTJP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tringo (USA)",
+          "hash": "e352bcea86303c8cd501beca590d2087",
+          "serial": "BTJE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

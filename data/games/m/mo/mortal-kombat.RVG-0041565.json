@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041565",
+  "title": "Mortal Kombat",
+  "releases": [
+    {
+      "id": "RVR-0042229",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Mortal Kombat (Europe) (En,Fr,De,Es,It,Pt)",
+          "serial": "BLES-01132",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat (USA) (En,Fr,De,Es,It,Pt)",
+          "serial": "BLUS-30522",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0000061",
+  "title": "Aladdin",
+  "developer": "NMS Software",
+  "releases": [
+    {
+      "id": "RVR-0000061",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Aladdin (Europe)",
+          "hash": "0a4152a81309d82a58d8782e41e5d103",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aladdin (USA) (Proto)",
+          "hash": "8a8fac7648617c8acd84b742b8366fe3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0006916",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Aladdin (Europe) (SGB Enhanced)",
+          "hash": "781f768d5211aba1e4cf383d4585c1bd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aladdin (USA) (SGB Enhanced)",
+          "hash": "ed5525a71dda6eaf4bbf8d5601b6b3b9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041652",
+  "title": "NFL Tour",
+  "releases": [
+    {
+      "id": "RVR-0042316",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "NFL Tour (Europe)",
+          "serial": "BLES-00218",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NFL Tour (USA)",
+          "serial": "BLUS-30100",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

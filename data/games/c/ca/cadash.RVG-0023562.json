@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0023562",
+  "title": "Cadash",
+  "year": 1991,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0024008",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Cadash (USA, Korea) (En)",
+          "hash": "c9b85d5f6880e7734112887675115220",
+          "serial": "T-11086-00",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0048873",
+      "system": "pcengine",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Cadash (Japan)",
+          "hash": "d42cf9bda2b8691a63c3f8337daa9b1d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cadash (USA)",
+          "hash": "617a4254c05e88145110718951039e61",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

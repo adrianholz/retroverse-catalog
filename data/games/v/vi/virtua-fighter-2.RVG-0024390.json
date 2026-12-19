@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024390",
+  "title": "Virtua Fighter 2",
+  "releases": [
+    {
+      "id": "RVR-0025021",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Virtua Fighter 2 (Korea) (En)",
+          "hash": "ad3fb9946f0bf18c73413d0e4d57ddbf",
+          "serial": "MK-1845-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter 2 (USA, Europe)",
+          "hash": "61b922208e0518a2e127939d374a43cb",
+          "serial": "MK-1845-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

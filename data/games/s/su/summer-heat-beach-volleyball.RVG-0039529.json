@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039529",
+  "title": "Summer Heat Beach Volleyball",
+  "releases": [
+    {
+      "id": "RVR-0040193",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Summer Heat Beach Volleyball (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51778",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Summer Heat Beach Volleyball (Korea)",
+          "serial": "SLKA-25210",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Summer Heat Beach Volleyball (USA)",
+          "serial": "SLUS-20634",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

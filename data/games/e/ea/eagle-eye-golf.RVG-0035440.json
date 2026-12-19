@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0035440",
+  "title": "Eagle Eye Golf",
+  "releases": [
+    {
+      "id": "RVR-0036104",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Eagle Eye Golf (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53484",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eagle Eye Golf (USA)",
+          "serial": "SLUS-21486",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

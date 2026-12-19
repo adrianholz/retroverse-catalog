@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003667",
+  "title": "The Adventures of Batman & Robin",
+  "year": 1994,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0003679",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Adventures of Batman & Robin, The (Europe)",
+          "hash": "49775f5e46be05c1e245b26a70b6f756",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Adventures of Batman & Robin, The (USA)",
+          "hash": "517a88892164b47c2821c0708ad08b58",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

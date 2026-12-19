@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010230",
+  "title": "2 Games in 1 - Monsters, Inc. + Finding Nemo",
+  "year": 2005,
+  "developer": "Natsume / Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0010452",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "2 Games in 1 - Monsters, Inc. + Finding Nemo (Europe)",
+          "hash": "43dca05b7766662a4fe5a46e81f3592d",
+          "serial": "BDZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "2 Games in 1 - Monsters, Inc. + Finding Nemo (USA)",
+          "hash": "a1d5334b1b3dd31431eb232716ec8519",
+          "serial": "BDZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

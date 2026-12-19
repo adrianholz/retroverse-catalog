@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036811",
+  "title": "Klonoa 2 - Lunatea's Veil",
+  "releases": [
+    {
+      "id": "RVR-0037475",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Klonoa 2 - Lunatea's Veil (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-50354",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Klonoa 2 - Lunatea's Veil (USA)",
+          "serial": "SLUS-20151",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Klonoa 2 - Lunatea's Veil (USA) (Trade Demo)",
+          "serial": "SLUS-28004",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

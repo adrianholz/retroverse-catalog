@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0026977",
+  "title": "AeroWings",
+  "releases": [
+    {
+      "id": "RVR-0027641",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "AeroWings (Europe) (En,Fr,De)",
+          "serial": "T-40202D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "AeroWings (USA)",
+          "serial": "T-40201N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

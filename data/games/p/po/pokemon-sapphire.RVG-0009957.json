@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0009957",
+  "title": "Pokemon Sapphire",
+  "releases": [
+    {
+      "id": "RVR-0010179",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Pokemon Sapphire (Taiwan) (En) (Unl)",
+          "hash": "2bef878c35f3553772634f1b1f212005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Sapphire (Taiwan) (Zh) (Unl)",
+          "hash": "64f353e4310f83a5fbf2e211a63ec27e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

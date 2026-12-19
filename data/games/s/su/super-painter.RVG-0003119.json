@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0003119",
+  "title": "Super Painter",
+  "year": 2015,
+  "releases": [
+    {
+      "id": "RVR-0003119",
+      "system": "nes",
+      "year": 2015,
+      "versions": [
+        {
+          "name": "Super Painter (World) (2015) (Aftermarket) (Unl)",
+          "hash": "b0e3185475d1ac10b1ebd82d2da93d06",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Painter (World) (2019) (Aftermarket) (Unl)",
+          "hash": "6a06bcc2c2df5034d8a8a4f653f8999e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

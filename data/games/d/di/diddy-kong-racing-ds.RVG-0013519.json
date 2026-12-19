@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013519",
+  "title": "Diddy Kong Racing DS",
+  "releases": [
+    {
+      "id": "RVR-0013769",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Diddy Kong Racing DS (Europe) (En,Fr,De,Es,It)",
+          "serial": "AWDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Diddy Kong Racing DS (USA)",
+          "serial": "AWDE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Diddy Kong Racing DS (USA) (Video)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

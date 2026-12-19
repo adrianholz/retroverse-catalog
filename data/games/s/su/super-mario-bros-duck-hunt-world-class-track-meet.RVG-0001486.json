@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001486",
+  "title": "Super Mario Bros. + Duck Hunt + World Class Track Meet",
+  "year": 1990,
+  "developer": "Nintendo R&D4 / Nintendo R&D1 / Intelligent Systems / Human Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0001486",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Super Mario Bros. + Duck Hunt + World Class Track Meet (USA)",
+          "hash": "16aed4ec9dc1826e925b7fbe797fbe1b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. + Duck Hunt + World Class Track Meet (USA) (Rev 1)",
+          "hash": "5f11fc50bfc5d164188cae495f59eb65",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. + Duck Hunt + World Class Track Meet (USA) (Sample)",
+          "hash": "b0baec1f64b6e37c12da63cd9337c56c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

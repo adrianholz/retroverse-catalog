@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000864",
+  "title": "Kyonshiizu 2",
+  "year": 1987,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0000864",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Kyonshiizu 2 (Japan)",
+          "hash": "b7843f2d0a4df4f52db8f5d16c10b925",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kyonshiizu 2 (Japan) (Sample)",
+          "hash": "6a432bc40e48593b18f4e2ff87e6c4d6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

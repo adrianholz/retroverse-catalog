@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0037310",
+  "title": "Mission - Impossible - Operation Surma",
+  "releases": [
+    {
+      "id": "RVR-0037974",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Mission - Impossible - Operation Surma (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mission - Impossible - Operation Surma (Japan)",
+          "serial": "SLPM-65529",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mission - Impossible - Operation Surma (Korea)",
+          "serial": "SLKA-25028",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mission - Impossible - Operation Surma (USA)",
+          "serial": "SLUS-20400",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

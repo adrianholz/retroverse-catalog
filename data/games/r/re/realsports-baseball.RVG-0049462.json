@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0049462",
+  "title": "RealSports Baseball",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050168",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "RealSports Baseball (USA) (NTSC)",
+          "hash": "5524718a19107a04ec3265c93136a7b5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RealSports Baseball (USA, Europe) (En,Fr,De,Es,It)",
+          "hash": "eb634650c3912132092b7aee540bbce3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050493",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "RealSports Baseball (USA)",
+          "hash": "2bb928d7516e451c6b0159ac413407de",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050582",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "RealSports Baseball (USA)",
+          "hash": "383ed9bd1efb9b6cb3388a777678c928",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

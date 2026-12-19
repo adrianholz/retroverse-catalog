@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029178",
+  "title": "Disney's Treasure Planet",
+  "releases": [
+    {
+      "id": "RVR-0029842",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Disney's Treasure Planet (Europe)",
+          "serial": "SCES-03937",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney's Treasure Planet (USA)",
+          "serial": "SCUS-94647",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

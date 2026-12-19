@@ -1,0 +1,43 @@
+{
+  "id": "RVG-0004398",
+  "title": "Jelly Boy",
+  "year": 1995,
+  "developer": "Probe Software",
+  "releases": [
+    {
+      "id": "RVR-0004426",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Jelly Boy (Europe)",
+          "hash": "c6ce4362e71935aa9b9af2820bb5630a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007410",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Jelly Boy (Europe)",
+          "hash": "0acefb175380637bf0d49ad96da23d52",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024350",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Jelly Boy (Europe) (Proto)",
+          "hash": "82d43fe67f4beae110ec3e9b90ea1957",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

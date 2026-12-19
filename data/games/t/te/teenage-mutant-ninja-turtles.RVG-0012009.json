@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0012009",
+  "title": "Teenage Mutant Ninja Turtles",
+  "year": 2003,
+  "releases": [
+    {
+      "id": "RVR-0012258",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Teenage Mutant Ninja Turtles (Europe) (En,Fr,De,Es,It)",
+          "hash": "dc4ea1eb92d51b8c18b58611ad652ccc",
+          "serial": "BNTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles (USA)",
+          "hash": "660b52e20c76807f03bb97bf49e15aa1",
+          "serial": "BNTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

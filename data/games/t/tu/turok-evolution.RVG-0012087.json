@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012087",
+  "title": "Turok - Evolution",
+  "year": 2002,
+  "developer": "RFX Interactive",
+  "releases": [
+    {
+      "id": "RVR-0012337",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Turok - Evolution (Europe) (En,Fr,De,Es,It)",
+          "hash": "74eb3f183512c83c72473a6a03662e03",
+          "serial": "AT4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turok - Evolution (USA)",
+          "hash": "04524b68642568798af10a69fc199aad",
+          "serial": "AT4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

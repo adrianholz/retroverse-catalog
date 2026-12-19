@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017146",
+  "title": "Timmy Time",
+  "releases": [
+    {
+      "id": "RVR-0017396",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Timmy Time (Europe) (En,Fr,De,Nl)",
+          "serial": "B24X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Timmy Time (United Kingdom)",
+          "serial": "B24P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

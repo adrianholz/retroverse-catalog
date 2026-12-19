@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0006190",
+  "title": "Square Magazine",
+  "year": 1995,
+  "releases": [
+    {
+      "id": "RVR-0006236",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Square Magazine (Japan) (SoundLink Magazine) (Standalone Fix)",
+          "hash": "240beed1dc7e3b3c428464218cd846cb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Square Magazine (Japan) (SoundLink Magazine) (Standalone Fix)",
+          "hash": "e5bbc1338f388d258d51bd216d56b1e4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

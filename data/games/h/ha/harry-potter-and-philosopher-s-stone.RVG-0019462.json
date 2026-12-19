@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019462",
+  "title": "Harry Potter and the Philosopher's Stone",
+  "releases": [
+    {
+      "id": "RVR-0019713",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Harry Potter and the Philosopher's Stone (Europe) (En,Nl) (Rev 1)",
+          "serial": "DL-DOL-GHLP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter and the Philosopher's Stone (Europe) (En,Sv) (Rev 1)",
+          "serial": "DL-DOL-GHLX-EUU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter and the Philosopher's Stone (Europe) (Es,It) (Rev 1)",
+          "serial": "DL-DOL-GHLZ-EUT",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter and the Philosopher's Stone (Europe) (Fr,De) (Rev 1)",
+          "serial": "DL-DOL-GHLY-EUB, DL-DOL-GHLY-NOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

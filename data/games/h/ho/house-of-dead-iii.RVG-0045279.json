@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045279",
+  "title": "The House of the Dead III",
+  "releases": [
+    {
+      "id": "RVR-0045943",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "House of the Dead III, The (Europe) (En,Fr,De,Es,It)",
+          "serial": "SE-008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "House of the Dead III, The (Japan)",
+          "serial": "SE-008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "House of the Dead III, The (USA)",
+          "serial": "SE-008",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

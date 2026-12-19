@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020015",
+  "title": "True Crime - Streets of LA",
+  "releases": [
+    {
+      "id": "RVR-0020266",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "True Crime - Streets of LA (Europe) (En,Fr,De)",
+          "serial": "DL-DOL-GTLX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "True Crime - Streets of LA (UK)",
+          "serial": "DL-DOL-GTLP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "True Crime - Streets of LA (USA)",
+          "serial": "DL-DOL-GTLE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

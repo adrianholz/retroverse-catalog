@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0000732",
+  "title": "Ikari Warriors",
+  "year": 1987,
+  "developer": "Micronics",
+  "releases": [
+    {
+      "id": "RVR-0000732",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Ikari Warriors (Europe)",
+          "hash": "efef201d1d0719426d38e1f3e1d6b2df",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ikari Warriors (USA)",
+          "hash": "731b764f201e31c5b250c67acf835fb3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ikari Warriors (USA) (Rev 1)",
+          "hash": "ba3c7743be48ae513fa836c1eba526f9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

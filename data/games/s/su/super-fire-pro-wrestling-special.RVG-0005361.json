@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005361",
+  "title": "Super Fire Pro Wrestling Special",
+  "year": 1994,
+  "developer": "Human Club",
+  "releases": [
+    {
+      "id": "RVR-0005400",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Super Fire Pro Wrestling Special (Japan)",
+          "hash": "df71b6ca861ebf02ac73a6e335718f79",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Fire Pro Wrestling Special (Japan) (Rev 1)",
+          "hash": "f5f1e0691d62e308b86bc7bbf500bed9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

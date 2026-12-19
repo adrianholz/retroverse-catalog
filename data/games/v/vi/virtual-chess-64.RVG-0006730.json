@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0006730",
+  "title": "Virtual Chess 64",
+  "year": 1998,
+  "developer": "Titus Interactive",
+  "releases": [
+    {
+      "id": "RVR-0006777",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Virtual Chess 64 (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "e790be1a5b883beba44bc0d2666c65f5",
+          "serial": "NVCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtual Chess 64 (USA) (En,Fr,Es)",
+          "hash": "f8a35270279b277586d7210fd15134ff",
+          "serial": "NVCE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtual Chess 64 (USA) (En,Fr,Es) (LodgeNet)",
+          "hash": "c14d21a693135284a708feb3f80f487e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

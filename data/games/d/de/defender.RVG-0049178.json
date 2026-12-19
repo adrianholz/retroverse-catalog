@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049178",
+  "title": "Defender",
+  "developer": "Williams Electronics",
+  "releases": [
+    {
+      "id": "RVR-0049876",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Defender (Europe)",
+          "hash": "e4bff1d5df70163c0428a1ead309c22d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Defender (USA)",
+          "hash": "0f643c34e40e3f1daafd9c524d3ffe64",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

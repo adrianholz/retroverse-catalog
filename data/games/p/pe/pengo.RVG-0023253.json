@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0023253",
+  "title": "Pengo",
+  "year": 1990,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0023607",
+      "system": "gamegear",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Pengo (Europe)",
+          "hash": "f431bc2798fa03d51a9c45d107c66bcf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pengo (Japan) (En)",
+          "hash": "95cea3a33a3f5915942904b4817b2010",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050119",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Pengo (USA)",
+          "hash": "04014d563b094e79ac8974366f616308",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050486",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Pengo (USA)",
+          "hash": "a301a449fc20ad345b04932d3ca3ef54",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020777",
+  "title": "FreeLoader for Nintendo Wii",
+  "releases": [
+    {
+      "id": "RVR-0021028",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "FreeLoader for Nintendo Wii (Europe) (Rev 1)",
+          "serial": "DS000102",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FreeLoader for Nintendo Wii (USA) (Rev 1)",
+          "serial": "DS000101",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

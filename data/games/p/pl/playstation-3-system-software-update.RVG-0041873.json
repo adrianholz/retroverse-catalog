@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041873",
+  "title": "PlayStation 3 System Software Update",
+  "releases": [
+    {
+      "id": "RVR-0042537",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "PlayStation 3 System Software Update (Version 2.0) (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko,Pl,Ru,Tr)",
+          "serial": "SCJC-80003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PlayStation 3 System Software Update (Version 2.0) (USA) (En,Fr)",
+          "serial": "BCUS-98169",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

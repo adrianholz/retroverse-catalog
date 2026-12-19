@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0004221",
+  "title": "Ghoul Patrol",
+  "year": 1994,
+  "developer": "JVC",
+  "releases": [
+    {
+      "id": "RVR-0004247",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Ghoul Patrol (Europe)",
+          "hash": "f1a8bd8dc3f5013d3afae9721277fd94",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghoul Patrol (Europe) (Sample)",
+          "hash": "56c3cf3425d28933052cc5aec53597ef",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghoul Patrol (Japan)",
+          "hash": "51ff5c42eab1017872e451bf9369f08a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghoul Patrol (USA)",
+          "hash": "657fa94cff4464cbc58c476ea642299a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghoul Patrol (USA) (Limited Run Games)",
+          "hash": "251edf984f43a66c4942b2eb49fd7630",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

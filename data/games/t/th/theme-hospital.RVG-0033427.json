@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033427",
+  "title": "Theme Hospital",
+  "releases": [
+    {
+      "id": "RVR-0034091",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Theme Hospital (Europe) (En,Fr,De,Es,It,Sv)",
+          "serial": "SLES-00627",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Theme Hospital (Japan)",
+          "serial": "SLPS-01405",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Theme Hospital (USA)",
+          "serial": "SLUS-00275",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

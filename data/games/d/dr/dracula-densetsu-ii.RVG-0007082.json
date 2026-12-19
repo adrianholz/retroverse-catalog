@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007082",
+  "title": "Dracula Densetsu II",
+  "year": 1991,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0007169",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Dracula Densetsu II (Japan)",
+          "hash": "2be2472951eb4e25ab0c70fdee298130",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dracula Densetsu II (Japan) (Castlevania Anniversary Collection)",
+          "hash": "41b56cdbf28fc78f4e3d6f66907214ff",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

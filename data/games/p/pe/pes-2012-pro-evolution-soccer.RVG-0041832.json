@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041832",
+  "title": "PES 2012 - Pro Evolution Soccer",
+  "releases": [
+    {
+      "id": "RVR-0042496",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "PES 2012 - Pro Evolution Soccer (Europe)",
+          "serial": "BLES-01406",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2012 - Pro Evolution Soccer (Europe) (En,Nl,Sv,Ru,Ar,Tr)",
+          "serial": "BLES-01407",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2012 - Pro Evolution Soccer (Europe) (Fr,De,Es,It,Pt,El)",
+          "serial": "BLES-01408",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2012 - Pro Evolution Soccer (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-30805",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

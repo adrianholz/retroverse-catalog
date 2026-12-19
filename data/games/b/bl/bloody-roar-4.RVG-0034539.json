@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0034539",
+  "title": "Bloody Roar 4",
+  "releases": [
+    {
+      "id": "RVR-0035203",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Bloody Roar 4 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51877",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bloody Roar 4 (Japan)",
+          "serial": "SLPM-65499",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bloody Roar 4 (Korea)",
+          "serial": "SLKA-25130",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bloody Roar 4 (USA)",
+          "serial": "SLUS-20795",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0024015",
+  "title": "NHL '94",
+  "developer": "High Score Productions",
+  "releases": [
+    {
+      "id": "RVR-0024554",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "NHL '94 (USA, Europe)",
+          "hash": "8356b3f0d091b9cc441e2ff8721ad063",
+          "serial": "T-50656-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NHL '94 (USA, Europe) (NHL 06)",
+          "hash": "a1dd079f6b1ae80e90dc08839de4d3d4",
+          "serial": "T-50656-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

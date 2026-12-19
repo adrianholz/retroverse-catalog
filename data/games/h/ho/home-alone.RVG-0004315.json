@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0004315",
+  "title": "Home Alone",
+  "year": 1991,
+  "developer": "Imagineering",
+  "releases": [
+    {
+      "id": "RVR-0004343",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Home Alone (Europe)",
+          "hash": "f5d988f2ff91699d82d6899ec7fb4c0f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Home Alone (Japan)",
+          "hash": "e7edb2cb7c247a79d5e99b2f1d8e048b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Home Alone (USA)",
+          "hash": "87447e71a602b02797054a4d80349c20",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007356",
+      "system": "gb",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Home Alone (Japan)",
+          "hash": "d4792ed1687d50cf4c77afcab05a24bc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Home Alone (USA, Europe)",
+          "hash": "6993211741eea010f51b1c20b05d4c43",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

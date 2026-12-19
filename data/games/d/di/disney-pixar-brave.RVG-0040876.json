@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0040876",
+  "title": "Disney-Pixar Brave",
+  "releases": [
+    {
+      "id": "RVR-0041540",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Disney-Pixar Brave (Australia) (En,Fr,Es)",
+          "serial": "BLES-01633",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Brave (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BLES-01542",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Brave (Europe) (En,Sv,No,Da)",
+          "serial": "BLES-01630",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Brave (Europe) (Pl,Ru)",
+          "serial": "BLES-01632",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Brave (USA, Asia) (En,Fr,Es)",
+          "serial": "BCAS-20242, BLUS-30907",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019362",
+  "title": "Final Fantasy Crystal Chronicles",
+  "releases": [
+    {
+      "id": "RVR-0019613",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Final Fantasy Crystal Chronicles (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GCCP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy Crystal Chronicles (Japan)",
+          "serial": "DL-DOL-GCCJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy Crystal Chronicles (USA)",
+          "serial": "DL-DOL-GCCE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

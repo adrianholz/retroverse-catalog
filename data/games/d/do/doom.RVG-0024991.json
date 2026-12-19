@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0024991",
+  "title": "Doom",
+  "year": 1994,
+  "developer": "id Software",
+  "releases": [
+    {
+      "id": "RVR-0025643",
+      "system": "sega32x",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Doom (Europe)",
+          "hash": "1abe8b9b1855b1b101cb7f1d86395c22",
+          "serial": "MK-84506-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doom (Japan, USA) (En)",
+          "hash": "79339867d9d4f58b169753d9a29ea1a5",
+          "serial": "MK-84506-00",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050923",
+      "system": "jaguar",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Doom (World)",
+          "hash": "1e3b7dfe15e4911bb7331f352eed3c33",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doom (World)",
+          "hash": "3a5878ea3f391174becc37b037318804",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

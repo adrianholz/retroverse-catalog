@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008434",
+  "title": "Bakusou Senki Metal Walker GB - Koutetsu no Yuujou",
+  "year": 1999,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0008627",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Bakusou Senki Metal Walker GB - Koutetsu no Yuujou (Japan) (GB Compatible)",
+          "hash": "ceb1a6c3ce3d2921c0fb65f420f811fa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bakusou Senki Metal Walker GB - Koutetsu no Yuujou (Japan) (Rev 1) (Proto) (GB Compatible)",
+          "hash": "68bffbbabc15da177c071eea0e055713",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

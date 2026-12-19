@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0021249",
+  "title": "Medal of Honor - Heroes 2",
+  "releases": [
+    {
+      "id": "RVR-0021500",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Medal of Honor - Heroes 2 (Australia)",
+          "serial": "RVL-RM2U-AUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Heroes 2 (Europe)",
+          "serial": "RVL-RM2P-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Heroes 2 (Europe) (Fr,De,Es,It)",
+          "serial": "RVL-RM2X-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Heroes 2 (Japan)",
+          "serial": "RVL-RM2J-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Heroes 2 (USA)",
+          "serial": "RVL-RM2E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

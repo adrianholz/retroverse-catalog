@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048425",
+  "title": "Space Harrier",
+  "year": 1988,
+  "developer": "AM R&D Dept. #2",
+  "releases": [
+    {
+      "id": "RVR-0049113",
+      "system": "pcengine",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Space Harrier (Japan) (En)",
+          "hash": "2c476453f2156c7afe10b5ed1fa60955",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Harrier (USA)",
+          "hash": "b87aba8faae39f238a8b2176daec96f4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

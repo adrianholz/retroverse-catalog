@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0050423",
+  "title": "Double Dragon",
+  "releases": [
+    {
+      "id": "RVR-0051214",
+      "system": "neogeocd",
+      "versions": [
+        {
+          "name": "Double Dragon (Export) (En,Ja)",
+          "serial": "NGCD-082E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Double Dragon (Japan) (En,Ja) (Rev 1)",
+          "serial": "NGCD-082",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

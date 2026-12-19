@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0017777",
+  "title": "Nintendo DSi Browser",
+  "releases": [
+    {
+      "id": "RVR-0018028",
+      "system": "dsi",
+      "versions": [
+        {
+          "name": "Nintendo DSi Browser (Australia) (Rev 2)",
+          "serial": "HNGU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nintendo DSi Browser (Australia) (Rev 3)",
+          "serial": "HNGU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nintendo DSi Browser (Europe) (En,Fr,De,Es,It) (Rev 3)",
+          "serial": "HNGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nintendo DSi Browser (Europe) (Rev 2)",
+          "serial": "HNGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nintendo DSi Browser (Japan)",
+          "serial": "HNGJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nintendo DSi Browser (Japan) (Rev 1)",
+          "serial": "HNGJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nintendo DSi Browser (Japan) (Rev 3)",
+          "serial": "HNGJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nintendo DSi Browser (USA) (Rev 2)",
+          "serial": "HNGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

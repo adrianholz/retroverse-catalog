@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040047",
+  "title": "Utility Disc Version 1.01",
+  "releases": [
+    {
+      "id": "RVR-0040711",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Utility Disc Version 1.01 (Japan)",
+          "serial": "PBPX-95202",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Utility Disc Version 1.01 (Japan) (Alt)",
+          "serial": "PBPX-95202, PBPX-95203",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

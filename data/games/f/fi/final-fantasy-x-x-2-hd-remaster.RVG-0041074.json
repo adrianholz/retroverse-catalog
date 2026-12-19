@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041074",
+  "title": "Final Fantasy X + X-2 - HD Remaster",
+  "releases": [
+    {
+      "id": "RVR-0041738",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Final Fantasy X + X-2 - HD Remaster (Asia) (Zh,Ko)",
+          "serial": "BCAS-20289, BCKS-10254",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy X + X-2 - HD Remaster (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01880",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy X + X-2 - HD Remaster (Japan)",
+          "serial": "BLJM-61093",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy X + X-2 - HD Remaster (USA, Canada) (En,Fr,De,Es,It)",
+          "serial": "BLUS-31211",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

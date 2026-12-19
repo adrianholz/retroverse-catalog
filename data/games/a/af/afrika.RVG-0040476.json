@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040476",
+  "title": "Afrika",
+  "releases": [
+    {
+      "id": "RVR-0041140",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Afrika (Japan)",
+          "serial": "BCJS-30021, BCJS-70008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Afrika (USA)",
+          "serial": "BLUS-30399",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

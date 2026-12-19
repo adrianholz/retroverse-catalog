@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0049631",
+  "title": "Title Match Pro Wrestling",
+  "developer": "Absolute Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0050338",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Title Match Pro Wrestling (Europe)",
+          "hash": "153f40e335e5cb90f5ce02e54934ab62",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Title Match Pro Wrestling (USA)",
+          "hash": "12123b534bdee79ed7563b9ad74f1cbd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Title Match Pro Wrestling (USA) (Activision Anthology - Remix Edition)",
+          "hash": "3b9480bb6fb1e358c9c0a64e86945aee",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050593",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Title Match Pro Wrestling (Europe)",
+          "hash": "3bb9c8d9adc912dd7f8471c97445cd8d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Title Match Pro Wrestling (USA)",
+          "hash": "1af475ff6429a160752b592f0f92b287",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

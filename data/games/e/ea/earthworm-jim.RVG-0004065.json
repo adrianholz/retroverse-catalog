@@ -1,0 +1,106 @@
+{
+  "id": "RVG-0004065",
+  "title": "Earthworm Jim",
+  "year": 1994,
+  "developer": "Shiny Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0004088",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Earthworm Jim (Europe)",
+          "hash": "92a672f453d6b2de0a201fe612c73302",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Earthworm Jim (Japan)",
+          "hash": "34a3d2a256c774a5f412cef5ab4e6370",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Earthworm Jim (USA)",
+          "hash": "25fdebdec0e83132d8f24e9ac5bfc45f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007185",
+      "system": "gb",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Earthworm Jim (Europe)",
+          "hash": "8a6963239d50b262e3579359f0a24f78",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Earthworm Jim (USA)",
+          "hash": "0d24eeff28040ff2a8f63de5bc8cbea2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Earthworm Jim (World) (ModRetro Chromatic)",
+          "hash": "448850f0517d3eaf71e3ccb257b9cf4f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0010981",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Earthworm Jim (USA, Europe)",
+          "hash": "54a50dbaea5a9154cc820f3fc13a34bb",
+          "serial": "AEJE",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023443",
+      "system": "gamegear",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Earthworm Jim (Europe)",
+          "hash": "e35a0b3d9a4a3bb6b2e72fab5a8c1712",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Earthworm Jim (USA)",
+          "hash": "c25af3925fd6973af62bdd6d0c5f61ca",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024169",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Earthworm Jim (Europe)",
+          "hash": "680dbd3a82b9636e35023a8220370d31",
+          "serial": "T-70386-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Earthworm Jim (USA)",
+          "hash": "074dcf012f3fd11a4c7e624474944d81",
+          "serial": "T-132036-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Earthworm Jim (World) (Evercade)",
+          "hash": "81478b525a0a58c4691b75f9c5154bbd",
+          "serial": "T-132036-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

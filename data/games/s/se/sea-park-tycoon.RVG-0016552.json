@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016552",
+  "title": "Sea Park Tycoon",
+  "releases": [
+    {
+      "id": "RVR-0016802",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Sea Park Tycoon (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)",
+          "serial": "C6TP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sea Park Tycoon (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1)",
+          "serial": "C6TP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sea Park Tycoon (USA)",
+          "serial": "C6TE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

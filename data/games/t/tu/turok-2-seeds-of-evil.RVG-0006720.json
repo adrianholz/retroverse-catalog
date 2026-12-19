@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0006720",
+  "title": "Turok 2 - Seeds of Evil",
+  "year": 1998,
+  "developer": "Iguana Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0006767",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Turok 2 - Seeds of Evil (Europe)",
+          "hash": "e5a39521fa954eb97b96ac2154a5fd7a",
+          "serial": "NT2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turok 2 - Seeds of Evil (Europe) (En,Fr,Es,It)",
+          "hash": "144b10a484a22367fd2679529dbd2fed",
+          "serial": "NT2X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turok 2 - Seeds of Evil (Germany)",
+          "hash": "b932116c967795076b5c112841ab4427",
+          "serial": "NT2D",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turok 2 - Seeds of Evil (USA)",
+          "hash": "fad4da8e17ce12f68cdf29180cdd4a90",
+          "serial": "NT2E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turok 2 - Seeds of Evil (USA) (Rev 1)",
+          "hash": "166221365db70d446c4206083d422dd1",
+          "serial": "NT2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

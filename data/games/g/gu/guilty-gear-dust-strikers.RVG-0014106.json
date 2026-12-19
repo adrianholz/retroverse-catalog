@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014106",
+  "title": "Guilty Gear - Dust Strikers",
+  "releases": [
+    {
+      "id": "RVR-0014356",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Guilty Gear - Dust Strikers (Europe) (En,Fr,De,Es,It)",
+          "serial": "AG2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear - Dust Strikers (Japan)",
+          "serial": "AGZJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear - Dust Strikers (USA)",
+          "serial": "AG2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0012892",
+  "title": "Band Hero",
+  "releases": [
+    {
+      "id": "RVR-0013142",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Band Hero (Europe) (En,Fr,De,Es,It)",
+          "serial": "BGHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Band Hero (USA) (En,Fr)",
+          "serial": "BGHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

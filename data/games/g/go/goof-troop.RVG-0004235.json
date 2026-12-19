@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0004235",
+  "title": "Goof Troop",
+  "year": 1993,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0004262",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Goof Troop (Europe)",
+          "hash": "66688d31555ecfeab50d810bbdc85d0b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Goof Troop (France)",
+          "hash": "29e2ee08c6b7c1a89a720d7291f76e58",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Goof Troop (Germany)",
+          "hash": "3000077578be5fd29b3903f00e83fb8e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Goof Troop (USA)",
+          "hash": "bb6a1198e291c8ae58e9581a4296ed4d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

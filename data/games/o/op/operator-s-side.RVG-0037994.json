@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037994",
+  "title": "Operator's Side",
+  "releases": [
+    {
+      "id": "RVR-0038658",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Operator's Side (Japan)",
+          "serial": "SCPS-15039",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Operator's Side (Japan) (Doukonban)",
+          "serial": "SCPS-15038, SCPS-19213",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

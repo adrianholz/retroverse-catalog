@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0021887",
+  "title": "Spider-Man 3",
+  "releases": [
+    {
+      "id": "RVR-0022138",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Spider-Man 3 (Europe) (Fr,De,Es,It)",
+          "serial": "RVL-RS3X-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 3 (Europe) (Rev 1)",
+          "serial": "RVL-RS3P-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 3 (Japan)",
+          "serial": "RVL-RS3J-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 3 (USA)",
+          "serial": "RVL-RS3E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

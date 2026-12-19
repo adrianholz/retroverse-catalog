@@ -1,0 +1,48 @@
+{
+  "id": "RVG-0007098",
+  "title": "Elevator Action",
+  "year": 1985,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0007189",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Elevator Action (Japan) (En)",
+          "hash": "dee2448aa2314e7b3c12849a053ea079",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Elevator Action (USA, Europe)",
+          "hash": "7876945a990ea94ac6b1fe5cf01bc00f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0022515",
+      "system": "sg1000",
+      "year": 1985,
+      "versions": [
+        {
+          "name": "Elevator Action (Japan)",
+          "hash": "23c751fe6bb8bd4f8c0cd9b0d39adecd",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0049906",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Elevator Action (USA) (Proto)",
+          "hash": "71f8bacfbdca019113f3f0801849057e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

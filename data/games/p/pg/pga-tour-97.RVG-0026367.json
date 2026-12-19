@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026367",
+  "title": "PGA Tour 97",
+  "releases": [
+    {
+      "id": "RVR-0027031",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "PGA Tour 97 (Europe)",
+          "serial": "T-5011H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PGA Tour 97 (Japan)",
+          "serial": "T-10619G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PGA Tour 97 (USA)",
+          "serial": "T-5011H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

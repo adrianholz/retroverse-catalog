@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0005944",
+  "title": "Super Mario Bros. Maker",
+  "releases": [
+    {
+      "id": "RVR-0005990",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Super Mario Bros. Maker (World) (Proto 1) (NES Conversion) (Aftermarket) (Unl)",
+          "hash": "72b2fb0f9aae04bd49c0608841d038f1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario Bros. Maker (World) (Proto 2) (NES Conversion) (Aftermarket) (Unl)",
+          "hash": "7f2c3c11d7cb24e5e2653f91a92d7571",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

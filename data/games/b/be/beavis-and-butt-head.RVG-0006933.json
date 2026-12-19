@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0006933",
+  "title": "Beavis and Butt-head",
+  "year": 1994,
+  "developer": "Viacom New Media",
+  "releases": [
+    {
+      "id": "RVR-0006993",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Beavis and Butt-head (USA, Europe)",
+          "hash": "8f160aa0b2f69a019911fd57ac8c5b31",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023964",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Beavis and Butt-Head (Europe)",
+          "hash": "428f3fd85102f22fc014bc98d32d7851",
+          "serial": "T-139016-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beavis and Butt-Head (USA)",
+          "hash": "8e4d7397374cb03528f4c886120dc3e9",
+          "serial": "T-139016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

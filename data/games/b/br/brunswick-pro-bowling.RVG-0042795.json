@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0042795",
+  "title": "Brunswick Pro Bowling",
+  "releases": [
+    {
+      "id": "RVR-0043459",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Brunswick Pro Bowling (Europe)",
+          "serial": "ULES-00848",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brunswick Pro Bowling (USA)",
+          "serial": "ULUS-10283",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

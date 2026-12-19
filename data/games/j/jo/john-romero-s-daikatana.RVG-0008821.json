@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008821",
+  "title": "John Romero's Daikatana",
+  "year": 2000,
+  "developer": "Will",
+  "releases": [
+    {
+      "id": "RVR-0009028",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "John Romero's Daikatana (Europe) (En,Fr,It)",
+          "hash": "d1934b308085c92b2ee492faa0d159c2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "John Romero's Daikatana (Europe) (Fr,De,Es)",
+          "hash": "037034765c049438b82b30bc1a551165",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003355",
+  "title": "project SHVTERA",
+  "releases": [
+    {
+      "id": "RVR-0003355",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "project SHVTERA (World) (v1.0.2) (NESDev 2023) (Aftermarket) (Unl)",
+          "hash": "8bf849581d05030487b4bed4aa49635f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "project SHVTERA (World) (v1.1.0) (Aftermarket) (Unl)",
+          "hash": "8109db07ccd3a95f66f3fdf593598b7a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

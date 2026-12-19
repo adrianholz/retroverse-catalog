@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0051840",
+  "title": "Laser Lords",
+  "releases": [
+    {
+      "id": "RVR-0052642",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Laser Lords (Europe)",
+          "serial": "690-074-2, 810-0009, 814-0022",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Laser Lords (France)",
+          "serial": "812-0077",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Laser Lords (Germany)",
+          "serial": "813-0085",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Laser Lords (Netherlands)",
+          "serial": "814-0048",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Laser Lords (USA)",
+          "serial": "310-690-074-2, 310690074-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

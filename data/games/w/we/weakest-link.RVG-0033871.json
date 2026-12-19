@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033871",
+  "title": "The Weakest Link",
+  "releases": [
+    {
+      "id": "RVR-0034535",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Weakest Link, The (Europe)",
+          "serial": "SLES-03551",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Weakest Link, The (USA)",
+          "serial": "SLUS-01413",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Weakest Link, The (USA) (Rev 1)",
+          "serial": "SLUS-01413",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

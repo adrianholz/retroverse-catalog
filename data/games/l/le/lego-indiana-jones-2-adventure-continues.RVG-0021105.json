@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0021105",
+  "title": "LEGO Indiana Jones 2 - The Adventure Continues",
+  "releases": [
+    {
+      "id": "RVR-0021356",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "LEGO Indiana Jones 2 - The Adventure Continues (Europe) (En,Fr,De,Es,It,Da)",
+          "serial": "RVL-RL4P-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Indiana Jones 2 - The Adventure Continues (Europe) (En,Fr,De,Es,It,Da) (Rev 1)",
+          "serial": "RVL-RL4P-EUR-B0, RVL-RL4P-EUR-B2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Indiana Jones 2 - The Adventure Continues (USA) (En,Fr,Es)",
+          "serial": "RVL-RL4E-USA-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Indiana Jones 2 - The Adventure Continues (USA) (En,Fr,Es) (Rev 1)",
+          "serial": "RVL-RL4E-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0045444",
+  "title": "Midtown Madness 3",
+  "releases": [
+    {
+      "id": "RVR-0046108",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Midtown Madness 3 (Asia)",
+          "serial": "MS-042",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midtown Madness 3 (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "MS-042",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midtown Madness 3 (Japan)",
+          "serial": "MS-042",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Midtown Madness 3 (USA)",
+          "serial": "MS-042",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

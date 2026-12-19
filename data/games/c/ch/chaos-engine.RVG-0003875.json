@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0003875",
+  "title": "The Chaos Engine",
+  "year": 1994,
+  "developer": "The Bitmap Brothers",
+  "releases": [
+    {
+      "id": "RVR-0003895",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Chaos Engine, The (Europe)",
+          "hash": "2450fe375d298f14d6b433c8b8c2a17e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chaos Engine, The (World) (Evercade)",
+          "hash": "eac6c943728f5409af8f27e00f203bf4",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024033",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Chaos Engine, The (Europe)",
+          "hash": "af3fa0013696f82c0fa572f00e9e8e1d",
+          "serial": "T-104066-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

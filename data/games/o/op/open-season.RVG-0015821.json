@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015821",
+  "title": "Open Season",
+  "releases": [
+    {
+      "id": "RVR-0016071",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Open Season (Europe) (En,Fr,De,Es,It,Sv,No,Da,Fi)",
+          "serial": "AQAX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Open Season (Europe) (En,Fr,Es,Nl)",
+          "serial": "AQAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Open Season (USA) (En,Fr,Es,Nl)",
+          "serial": "AQAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

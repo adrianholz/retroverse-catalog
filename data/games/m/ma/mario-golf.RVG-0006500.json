@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0006500",
+  "title": "Mario Golf",
+  "year": 1999,
+  "developer": "Camelot Software Planning",
+  "releases": [
+    {
+      "id": "RVR-0006546",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Mario Golf (Europe)",
+          "hash": "55634ff90ee997790781f79a5b0097ee",
+          "serial": "NMFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Golf (USA)",
+          "hash": "903e6929666531d72d05d1e4c522e305",
+          "serial": "NMFE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Golf (USA) (LodgeNet)",
+          "hash": "335c3f0ca75a77b222ca50e7af308563",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

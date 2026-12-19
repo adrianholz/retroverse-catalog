@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013982",
+  "title": "Galactic Taz Ball",
+  "releases": [
+    {
+      "id": "RVR-0014232",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Galactic Taz Ball (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CTAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Galactic Taz Ball (USA) (En,Fr,Es,Pt)",
+          "serial": "CTAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

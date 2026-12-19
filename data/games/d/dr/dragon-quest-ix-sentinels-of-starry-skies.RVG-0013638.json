@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0013638",
+  "title": "Dragon Quest IX - Sentinels of the Starry Skies",
+  "year": 2010,
+  "developer": "Level-5",
+  "releases": [
+    {
+      "id": "RVR-0013888",
+      "system": "nds",
+      "year": 2010,
+      "versions": [
+        {
+          "name": "Dragon Quest IX - Sentinels of the Starry Skies (Europe) (En,Fr,De,Es,It)",
+          "serial": "YDQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Quest IX - Sentinels of the Starry Skies (USA) (En,Fr,Es)",
+          "serial": "YDQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0004970",
+  "title": "Pro Mahjong Kiwame III",
+  "year": 1995,
+  "developer": "Athena",
+  "releases": [
+    {
+      "id": "RVR-0005003",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Pro Mahjong Kiwame III (Japan)",
+          "hash": "78a47f65eff84233210fb7e035991680",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pro Mahjong Kiwame III (Japan) (10-22)",
+          "hash": "10f1ad7115a00900003cc8f32d3b2be2",
+          "serial": "AZ3J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pro Mahjong Kiwame III (Japan) (10-4)",
+          "hash": "2e72dc078378979f3b140f026bff4c2a",
+          "serial": "AZ3J",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

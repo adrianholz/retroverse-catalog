@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008459",
+  "title": "Beauty and the Beast - A Board Game Adventure",
+  "year": 1999,
+  "developer": "Left Field Productions",
+  "releases": [
+    {
+      "id": "RVR-0008653",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Beauty and the Beast - A Board Game Adventure (Europe) (En,Fr,De,Es,It) (SGB Enhanced) (GB Compatible)",
+          "hash": "6d51dcd9012c1140f73d7fd753698abf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beauty and the Beast - A Board Game Adventure (USA, Australia) (SGB Enhanced) (GB Compatible)",
+          "hash": "fa826469ab786988785b6ef36e902010",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

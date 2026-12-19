@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041105",
+  "title": "Game of Thrones",
+  "releases": [
+    {
+      "id": "RVR-0041769",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Game of Thrones (Europe) (En,De,Pl,Ru)",
+          "serial": "BLES-01580",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Game of Thrones (Europe) (En,Fr,Es,It)",
+          "serial": "BLES-01579",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Game of Thrones (USA) (En,Fr)",
+          "serial": "BLUS-30939",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

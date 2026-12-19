@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0023679",
+  "title": "Duke Nukem 3D",
+  "developer": "Tec Toy",
+  "releases": [
+    {
+      "id": "RVR-0024150",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Duke Nukem 3D (Brazil) (En)",
+          "hash": "5093ad6641abb0c3757d24da094a51e6",
+          "serial": "T-274026-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Duke Nukem 3D (USA) (Piko Interactive)",
+          "hash": "f275ad208fb1e9d0b21d1391fdfe4268",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019924",
+  "title": "Soulcalibur II",
+  "releases": [
+    {
+      "id": "RVR-0020175",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Soulcalibur II (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GRSP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur II (Japan) (Rev 1)",
+          "serial": "DL-DOL-GRSJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur II (USA)",
+          "serial": "DL-DOL-GRSE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

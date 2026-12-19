@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011731",
+  "title": "Rockman EXE - Battle Chip GP",
+  "developer": "Inti Creates",
+  "releases": [
+    {
+      "id": "RVR-0011975",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Rockman EXE - Battle Chip GP (Japan)",
+          "hash": "e7970a74b423e6b4e842ec640eba3630",
+          "serial": "A89J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman EXE - Battle Chip GP (Japan) (Virtual Console)",
+          "hash": "2152c7ff7aea128267279e1a3c5db3ee",
+          "serial": "A89J",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

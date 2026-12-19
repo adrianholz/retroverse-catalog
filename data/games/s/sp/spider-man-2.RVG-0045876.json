@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045876",
+  "title": "Spider-Man 2",
+  "releases": [
+    {
+      "id": "RVR-0046540",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Spider-Man 2 (Europe) (Fr,De,Es)",
+          "serial": "AV-043",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 2 (Italy)",
+          "serial": "AV-043",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man 2 (World)",
+          "serial": "AV-043",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

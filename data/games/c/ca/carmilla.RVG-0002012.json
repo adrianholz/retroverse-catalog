@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002012",
+  "title": "Carmilla",
+  "releases": [
+    {
+      "id": "RVR-0002012",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Carmilla (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "82da51353e167ede70a8e4ed400c3b81",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Carmilla (World) (Demo 2) (Byte-Off 2024) (Aftermarket) (Unl)",
+          "hash": "ee0d496afcb3aa9d18a59a9378bebd97",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

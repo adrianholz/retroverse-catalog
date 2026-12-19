@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037460",
+  "title": "NBA Ballers",
+  "releases": [
+    {
+      "id": "RVR-0038124",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "NBA Ballers (Europe)",
+          "serial": "SLES-52628",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Ballers (USA)",
+          "serial": "SLUS-20541",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

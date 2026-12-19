@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0024826",
+  "title": "Rocket Panda",
+  "releases": [
+    {
+      "id": "RVR-0025476",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Rocket Panda (USA, Europe) (Aftermarket) (Unl)",
+          "hash": "77ce46e255fe33f6e330c90dc83cc4e6",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rocket Panda (USA, Europe) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "d9e8f112d82de2374b03a4ae6478fd94",
+          "serial": "20200630-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rocket Panda (USA, Europe) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "72654849bd69e88accc57347ab6343b2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

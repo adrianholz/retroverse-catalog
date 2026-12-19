@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015993",
+  "title": "Phineas and Ferb",
+  "releases": [
+    {
+      "id": "RVR-0016243",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Phineas and Ferb (Europe) (En,Fr,De,Es,It)",
+          "serial": "CNHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phineas and Ferb (USA)",
+          "serial": "CFPE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phineas and Ferb (USA) (En,Fr) (Rev 1)",
+          "serial": "CFPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

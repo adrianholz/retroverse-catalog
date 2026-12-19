@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037361",
+  "title": "Monster Jam",
+  "releases": [
+    {
+      "id": "RVR-0038025",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Monster Jam (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-55134",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Jam (USA)",
+          "serial": "SLUS-21635",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

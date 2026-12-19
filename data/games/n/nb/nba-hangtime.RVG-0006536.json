@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006536",
+  "title": "NBA Hangtime",
+  "year": 1997,
+  "developer": "Funcom",
+  "releases": [
+    {
+      "id": "RVR-0006582",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "NBA Hangtime (Europe)",
+          "hash": "62365463743857cfc823978e0e590d84",
+          "serial": "NXGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Hangtime (USA)",
+          "hash": "dc15fcbeae0f1fef7bee141d77bb25a0",
+          "serial": "NXGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

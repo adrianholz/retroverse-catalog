@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0025015",
+  "title": "Virtua Racing Deluxe",
+  "year": 1994,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0025676",
+      "system": "sega32x",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Virtua Racing Deluxe (Europe)",
+          "hash": "c30a6430b1a7e819bd2dde63a41d4d57",
+          "serial": "MK-84601-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Racing Deluxe (Japan) (En)",
+          "hash": "08cae0a96d9ee07001c6e1c247d407c6",
+          "serial": "GX5001-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Racing Deluxe (USA)",
+          "hash": "72b1ad0f949f68da7d0a6339ecd51a3f",
+          "serial": "MK-84601-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

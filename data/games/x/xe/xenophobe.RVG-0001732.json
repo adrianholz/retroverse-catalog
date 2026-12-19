@@ -1,0 +1,48 @@
+{
+  "id": "RVG-0001732",
+  "title": "Xenophobe",
+  "year": 1989,
+  "developer": "Bally Midway",
+  "releases": [
+    {
+      "id": "RVR-0001732",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Xenophobe (USA)",
+          "hash": "f108823f07c67a4e890318e4dba6f9e3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050389",
+      "system": "atari2600",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Xenophobe (USA)",
+          "hash": "eaf744185d5e8def899950ba7c6e7bb5",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050599",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Xenophobe (Europe)",
+          "hash": "70937c3184f0be33d06f7f4382ca54de",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xenophobe (USA)",
+          "hash": "05fb699db9eef564e2fe45c568746dbc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

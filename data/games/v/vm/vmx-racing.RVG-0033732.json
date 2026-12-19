@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033732",
+  "title": "VMX Racing",
+  "releases": [
+    {
+      "id": "RVR-0034396",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "VMX Racing (Europe)",
+          "serial": "SLES-00552",
+          "source": "libretro-database"
+        },
+        {
+          "name": "VMX Racing (USA)",
+          "serial": "SLUS-00123",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

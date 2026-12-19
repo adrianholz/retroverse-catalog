@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028736",
+  "title": "Command & Conquer - Red Alert",
+  "releases": [
+    {
+      "id": "RVR-0029400",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Command & Conquer - Red Alert (Europe) (Disc 1) (Allies)",
+          "serial": "SLES-00949",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Command & Conquer - Red Alert (Europe) (Disc 2) (Soviet)",
+          "serial": "SLES-10949",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Command & Conquer - Red Alert (USA) (Disc 1) (Allies)",
+          "serial": "SLUS-00431",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Command & Conquer - Red Alert (USA) (Disc 2) (Soviet)",
+          "serial": "SLUS-00485",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

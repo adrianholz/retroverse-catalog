@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0031872",
+  "title": "Perfect Weapon",
+  "releases": [
+    {
+      "id": "RVR-0032536",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Perfect Weapon (Europe)",
+          "serial": "SLES-00581",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Perfect Weapon (France)",
+          "serial": "SLES-00685",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Perfect Weapon (Germany)",
+          "serial": "SLES-00686",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Perfect Weapon (Italy)",
+          "serial": "SLES-00687",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Perfect Weapon (USA)",
+          "serial": "SLUS-00341",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005021",
+  "title": "Rendering Ranger R2",
+  "year": 1995,
+  "developer": "Rainbow Arts",
+  "releases": [
+    {
+      "id": "RVR-0005055",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Rendering Ranger R2 (Japan) (En)",
+          "hash": "057f03c63b9cdb4b1e7dd340982f2640",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rendering Ranger R2 (USA) (Limited Run Games)",
+          "hash": "b18ddf486498b321fd901797dfbe76ea",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rendering Ranger R2 (World) (Limited Run Games)",
+          "hash": "7e846ba3d7e6944c9f90e2e8ec0f7590",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005046",
+  "title": "Rocky Rodent",
+  "year": 1993,
+  "developer": "Irem",
+  "releases": [
+    {
+      "id": "RVR-0005081",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Rocky Rodent (Europe) (Proto)",
+          "hash": "4fc3ac94832298676754687e07450558",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rocky Rodent (USA)",
+          "hash": "bb457a174348e3e0d6a05026c1c57f22",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0004058",
+  "title": "ESPN National Hockey Night",
+  "year": 1994,
+  "developer": "Park Place Productions",
+  "releases": [
+    {
+      "id": "RVR-0004081",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "ESPN National Hockey Night (USA)",
+          "hash": "76d7ade004f309504b2229118c7cf93c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024164",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "ESPN National Hockey Night (USA)",
+          "hash": "8eb6b1620d1da2e4270dcfc5d27db739",
+          "serial": "T-93176-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

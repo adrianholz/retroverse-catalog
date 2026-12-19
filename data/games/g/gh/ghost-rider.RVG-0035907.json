@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0035907",
+  "title": "Ghost Rider",
+  "releases": [
+    {
+      "id": "RVR-0036571",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Ghost Rider (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-54317",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghost Rider (USA)",
+          "serial": "SLUS-21306",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

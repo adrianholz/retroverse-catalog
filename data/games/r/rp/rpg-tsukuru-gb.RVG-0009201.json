@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009201",
+  "title": "RPG Tsukuru GB",
+  "year": 2000,
+  "developer": "Kuusou Kagaku",
+  "releases": [
+    {
+      "id": "RVR-0009417",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "RPG Tsukuru GB (Japan)",
+          "hash": "ac3dfc02635524fbb01dcacd2db3d066",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RPG Tsukuru GB (Japan) (Rev 1) (Possible Proto) (NP)",
+          "hash": "008f5a6eb8cbbe7a76ea9403ad063d67",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

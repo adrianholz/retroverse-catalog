@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014607",
+  "title": "Junior Brain Trainer",
+  "releases": [
+    {
+      "id": "RVR-0014857",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Junior Brain Trainer (Europe) (En,Fr,De,Es,It)",
+          "serial": "CJWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Junior Brain Trainer (Europe) (Fr,Nl,Sv,No,Da,Fi)",
+          "serial": "B2EX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Junior Brain Trainer (USA) (En,Fr,De,Es,It)",
+          "serial": "CJWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

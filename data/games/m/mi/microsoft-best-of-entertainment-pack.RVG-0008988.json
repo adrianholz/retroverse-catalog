@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008988",
+  "title": "Microsoft - The Best of Entertainment Pack",
+  "year": 2001,
+  "developer": "Saffire",
+  "releases": [
+    {
+      "id": "RVR-0009203",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Microsoft - The Best of Entertainment Pack (Europe)",
+          "hash": "c576f119cb3ad8ad7b5f18e6755232f3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Microsoft - The Best of Entertainment Pack (USA)",
+          "hash": "81433716e1a23aefe5de0fc03ef55519",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

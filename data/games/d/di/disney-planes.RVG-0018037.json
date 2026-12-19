@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0018037",
+  "title": "Disney Planes",
+  "releases": [
+    {
+      "id": "RVR-0018288",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Disney Planes (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CTR-P-APNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Planes (Europe) (En,Sv,No,Da,Fi)",
+          "serial": "CTR-P-APNZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Planes (Europe) (Fr,Nl)",
+          "serial": "CTR-P-APNY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Planes (Russia) (En,Ru)",
+          "serial": "CTR-P-APNR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Planes (USA) (En,Fr,Es)",
+          "serial": "CTR-P-APNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

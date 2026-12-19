@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026248",
+  "title": "Marvel Super Heroes",
+  "releases": [
+    {
+      "id": "RVR-0026912",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Marvel Super Heroes (Europe)",
+          "serial": "T-7032H-05, T-7032H-50, T-7032H-51",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel Super Heroes (Japan)",
+          "serial": "T-1215G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel Super Heroes (USA)",
+          "serial": "T-1214H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

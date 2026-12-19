@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024149",
+  "title": "RoadBlasters",
+  "year": 1991,
+  "developer": "Sterling Silver Software",
+  "releases": [
+    {
+      "id": "RVR-0024725",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "RoadBlasters (Japan) (En)",
+          "hash": "9da9f6396e9f2eb34eff3a6dbe573ba4",
+          "serial": "T-48066-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RoadBlasters (USA)",
+          "hash": "4e3a0867656de0c1a6ede6fb0b962aef",
+          "serial": "T-48066-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

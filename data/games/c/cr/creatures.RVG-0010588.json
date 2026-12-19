@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010588",
+  "title": "Creatures",
+  "year": 2002,
+  "developer": "Elo Interactive",
+  "releases": [
+    {
+      "id": "RVR-0010817",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Creatures (Europe) (En,Es,It)",
+          "hash": "400ead5c0c15be96de3ebacda5eedda7",
+          "serial": "ACTY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Creatures (Europe) (En,Fr,De)",
+          "hash": "63afe31b245c10c69e794e2a1d41366b",
+          "serial": "ACTX",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

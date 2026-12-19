@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011341",
+  "title": "Mega Man Zero 2",
+  "year": 2003,
+  "developer": "Inti Creates",
+  "releases": [
+    {
+      "id": "RVR-0011580",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Mega Man Zero 2 (USA)",
+          "hash": "182363b0698322e1864ced6e9eed7ead",
+          "serial": "A62E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man Zero 2 (USA) (Virtual Console)",
+          "hash": "c0d76fd7a2b656fdec1802d62309c4a7",
+          "serial": "A62E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

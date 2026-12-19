@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0016094",
+  "title": "Pokemon - Platinum Version",
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0016344",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Pokemon - Platinum Version (Europe)",
+          "serial": "CPUE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - Platinum Version (USA)",
+          "serial": "CPUE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - Platinum Version (USA) (Rev 1)",
+          "serial": "CPUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

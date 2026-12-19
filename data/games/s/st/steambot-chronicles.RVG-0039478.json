@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039478",
+  "title": "Steambot Chronicles",
+  "releases": [
+    {
+      "id": "RVR-0040142",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Steambot Chronicles (Europe)",
+          "serial": "SLES-54138",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Steambot Chronicles (France)",
+          "serial": "SLES-54335",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Steambot Chronicles (USA)",
+          "serial": "SLUS-21344",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Steambot Chronicles (USA) (Trade Demo)",
+          "serial": "SLUS-28061",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

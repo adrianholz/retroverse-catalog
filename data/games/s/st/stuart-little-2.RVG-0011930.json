@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011930",
+  "title": "Stuart Little 2",
+  "year": 2002,
+  "developer": "Creations",
+  "releases": [
+    {
+      "id": "RVR-0012178",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Stuart Little 2 (Europe) (Rev 1)",
+          "hash": "b5862d95089400c28594a1f5fd09aaa9",
+          "serial": "ASLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stuart Little 2 (France)",
+          "hash": "0269f1346cfa7942f43039e12ac5f26c",
+          "serial": "ASLF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stuart Little 2 (USA, Europe)",
+          "hash": "2170ce3d59a6f69d6d5b002088beed7c",
+          "serial": "ASLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

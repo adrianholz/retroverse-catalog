@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005043",
+  "title": "Rockman X3",
+  "year": 1996,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0005078",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Rockman X3 (Japan)",
+          "hash": "b1023717d7beae8ca83a390198fbcbff",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman X3 (World) (Ja) (Mega Man X Legacy Collection)",
+          "hash": "3108e8cba0b2726988ba42dd1855f89d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

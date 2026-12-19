@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0049873",
+  "title": "Space Duel",
+  "releases": [
+    {
+      "id": "RVR-0050654",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Space Duel (World) (v1.09) (NTSC) (Aftermarket) (Unl)",
+          "hash": "771cb4609347657f63e6f0eb26036e35",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Duel (World) (v1.09) (PAL) (Aftermarket) (Unl)",
+          "hash": "a84c1b2300fbfbf21b1c02387f613dad",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

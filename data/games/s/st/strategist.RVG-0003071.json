@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003071",
+  "title": "Strategist",
+  "releases": [
+    {
+      "id": "RVR-0003071",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Strategist (Asia) (En) (Unl)",
+          "hash": "90476f15a7c34bb6c4387826a3f46cb1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Strategist (Taiwan) (En) (Unl)",
+          "hash": "5d8e2a4e1cec25c0d33a137bd89783e0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

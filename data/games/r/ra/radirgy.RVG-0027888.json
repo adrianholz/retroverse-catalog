@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027888",
+  "title": "Radirgy",
+  "releases": [
+    {
+      "id": "RVR-0028552",
+      "system": "naomi",
+      "versions": [
+        {
+          "name": "Radirgy (Japan)",
+          "serial": "GDL-0032",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Radirgy (Japan) (Rev A)",
+          "serial": "GDL-0032A",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027706",
+  "title": "Spider-Man",
+  "releases": [
+    {
+      "id": "RVR-0028370",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Spider-Man (Europe)",
+          "serial": "T-13011D-60",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (USA)",
+          "serial": "T-13008N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

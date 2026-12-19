@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010653",
+  "title": "Disney Sports - Football",
+  "year": 2003,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0010882",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Disney Sports - Football (Soccer) (Europe) (En,Fr,De,Es,It)",
+          "hash": "190634951b15d743ab39fb56d105c15b",
+          "serial": "A6DP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Sports - Football (USA)",
+          "hash": "86f872eafa573d4535e5f536ab7f5d2b",
+          "serial": "A3DE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

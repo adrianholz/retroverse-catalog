@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020746",
+  "title": "Final Fantasy Crystal Chronicles - Echoes of Time",
+  "releases": [
+    {
+      "id": "RVR-0020997",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Final Fantasy Crystal Chronicles - Echoes of Time (Europe) (En,Fr,De,Es)",
+          "serial": "RVL-RFFP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy Crystal Chronicles - Echoes of Time (Japan)",
+          "serial": "RVL-RFFJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy Crystal Chronicles - Echoes of Time (USA) (En,Fr,Es)",
+          "serial": "RVL-RFFE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

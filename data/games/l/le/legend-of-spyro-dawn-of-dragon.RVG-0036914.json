@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0036914",
+  "title": "The Legend of Spyro - Dawn of the Dragon",
+  "releases": [
+    {
+      "id": "RVR-0037578",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Legend of Spyro, The - Dawn of the Dragon (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-55163, SLES-551632",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Spyro, The - Dawn of the Dragon (Russia) (En,Ru)",
+          "serial": "SLES-55265",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Spyro, The - Dawn of the Dragon (Scandinavia) (En,Sv,No,Da,Fi)",
+          "serial": "SLES-55227",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Spyro, The - Dawn of the Dragon (USA) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLUS-21820",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

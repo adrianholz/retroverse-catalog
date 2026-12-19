@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011751",
+  "title": "SEGA Rally Championship",
+  "year": 2002,
+  "developer": "Dice",
+  "releases": [
+    {
+      "id": "RVR-0011995",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "SEGA Rally Championship (Europe)",
+          "hash": "8c40604a9a39f081408cbe3991ac0626",
+          "serial": "AYLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SEGA Rally Championship (Japan) (En)",
+          "hash": "bf1d31e4558e574c751e9886daa5c23d",
+          "serial": "AYLJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SEGA Rally Championship (USA)",
+          "hash": "f4326bde4b5e9f53f5fc58ce24d7b137",
+          "serial": "AYLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

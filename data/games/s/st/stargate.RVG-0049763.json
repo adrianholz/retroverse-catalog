@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0049763",
+  "title": "Stargate",
+  "year": 1983,
+  "releases": [
+    {
+      "id": "RVR-0050510",
+      "system": "atari5200",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Stargate (USA) (Proto 1) (1983-11-21)",
+          "hash": "3a23509c2bc553681152ae0b00b5d163",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stargate (USA) (Proto 2) (1984-01-13)",
+          "hash": "f79a7b86dbbb809edc0dc6f5a11823b4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stargate (USA) (Proto 3) (1984-01-05)",
+          "hash": "595703dc459cd51fed6e2a191c462969",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

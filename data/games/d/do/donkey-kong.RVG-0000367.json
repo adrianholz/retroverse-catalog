@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0000367",
+  "title": "Donkey Kong",
+  "releases": [
+    {
+      "id": "RVR-0000367",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Donkey Kong (Japan) (En)",
+          "hash": "e90309ed34ab4c1433e3fcfdea8323b1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong (USA) (Rev 1) (e-Reader)",
+          "hash": "48edd50b302ab3f1dbaa5e2aa98e5850",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong (World) (Rev 1)",
+          "hash": "6d4a94c344463e562344249e18e9b99f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong (World) (Rev 1) (Animal Crossing)",
+          "hash": "0dd95c3047bb0336823c39fefb7639c3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

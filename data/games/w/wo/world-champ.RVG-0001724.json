@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001724",
+  "title": "World Champ",
+  "year": 1991,
+  "developer": "Pixel",
+  "releases": [
+    {
+      "id": "RVR-0001724",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "World Champ (Europe)",
+          "hash": "93b3c1482b546287a87a4262e45d3dc2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Champ (USA)",
+          "hash": "e8f365909bd0c5cc47898561cc5f9a93",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

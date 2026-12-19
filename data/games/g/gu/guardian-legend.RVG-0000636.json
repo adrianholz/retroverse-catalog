@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000636",
+  "title": "The Guardian Legend",
+  "year": 1989,
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0000636",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Guardian Legend, The (Europe)",
+          "hash": "1678096a679478538d1838fcc37cc057",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guardian Legend, The (USA)",
+          "hash": "3fa50469878212f7feb8fa784404deac",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

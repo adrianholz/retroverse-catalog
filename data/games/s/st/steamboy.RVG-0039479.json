@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039479",
+  "title": "Steamboy",
+  "releases": [
+    {
+      "id": "RVR-0040143",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Steamboy (Japan)",
+          "serial": "SLPS-25502",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Steamboy (Japan) (Taikenban)",
+          "serial": "SLPM-60265",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

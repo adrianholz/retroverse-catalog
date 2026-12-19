@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022691",
+  "title": "Wonder Boy III - The Dragon's Trap",
+  "year": 1989,
+  "developer": "Westone",
+  "releases": [
+    {
+      "id": "RVR-0022961",
+      "system": "mastersystem",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Wonder Boy III - The Dragon's Trap (USA, Europe)",
+          "hash": "e7f86c049e4bd8b26844ff62bd067d57",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wonder Boy III - The Dragon's Trap (World) (Digital)",
+          "hash": "e56024a7c0d216469b960092d080ee24",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

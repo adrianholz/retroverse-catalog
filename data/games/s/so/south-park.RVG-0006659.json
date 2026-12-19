@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0006659",
+  "title": "South Park",
+  "year": 1998,
+  "developer": "Iguana Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0006705",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "South Park (Brazil)",
+          "hash": "d313af5f8af4d19f732a1a2c4d4d66bb",
+          "serial": "NDTB",
+          "source": "libretro-database"
+        },
+        {
+          "name": "South Park (Europe) (En,Fr,Es)",
+          "hash": "40cc2085a5c12456bef830b047068326",
+          "serial": "NDTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "South Park (Germany)",
+          "hash": "2c94a246e701d667ba807dab6c9771e2",
+          "serial": "NDTD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "South Park (USA)",
+          "hash": "1730119b0455ef89c4e495dec8e950a5",
+          "serial": "NDTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

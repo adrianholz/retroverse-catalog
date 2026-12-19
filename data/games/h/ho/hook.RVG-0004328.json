@@ -1,0 +1,57 @@
+{
+  "id": "RVG-0004328",
+  "title": "Hook",
+  "year": 1992,
+  "developer": "Ukiyotei",
+  "releases": [
+    {
+      "id": "RVR-0004356",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Hook (Europe)",
+          "hash": "7693f2ac4ba870378bbd26935f24afe2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hook (Japan)",
+          "hash": "979397f68cda4b78defb6ae1319724d9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hook (USA)",
+          "hash": "1a0a3a079db7a848ee019161cbdb1788",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007363",
+      "system": "gb",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Hook (Europe)",
+          "hash": "b3e011cde1fa6b5bebcac15ac970c4a9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hook (Japan)",
+          "hash": "42926474038e4d82e2b7a5e60fbd46c6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hook (USA)",
+          "hash": "c4e2de3be0bb5608ab903a885afc065d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hook (USA) (Sample)",
+          "hash": "ac818b043dce5ac97e5c36fb924964a6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

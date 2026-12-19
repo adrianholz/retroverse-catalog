@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024128",
+  "title": "Rampart",
+  "year": 1991,
+  "developer": "Tengen",
+  "releases": [
+    {
+      "id": "RVR-0024703",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Rampart (Japan, Korea) (Ja)",
+          "hash": "5da90e74fafadf44d628848661e5d68d",
+          "serial": "T-48000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rampart (USA)",
+          "hash": "d55d86586e11cfe139df6212d42dd2b6",
+          "serial": "T-48106-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

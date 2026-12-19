@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017265",
+  "title": "TouchMaster",
+  "releases": [
+    {
+      "id": "RVR-0017516",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "TouchMaster (Europe) (En,Fr,De,Es,It)",
+          "serial": "AO8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TouchMaster (USA)",
+          "serial": "AO8E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TouchMaster (USA) (Rev 1)",
+          "serial": "AO8E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

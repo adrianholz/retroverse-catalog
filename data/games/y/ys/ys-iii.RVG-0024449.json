@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0024449",
+  "title": "Ys III",
+  "year": 1991,
+  "developer": "Nihon Falcom",
+  "releases": [
+    {
+      "id": "RVR-0025092",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Ys III (USA)",
+          "hash": "fc016fc52d0d6baacda12df3a89d5b06",
+          "serial": "T-49146-00",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0049660",
+      "system": "pcenginecd",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Ys III (Japan)",
+          "serial": "HCD0015",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

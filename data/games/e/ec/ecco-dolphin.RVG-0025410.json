@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025410",
+  "title": "Ecco the Dolphin",
+  "releases": [
+    {
+      "id": "RVR-0026074",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Ecco the Dolphin (Australia)",
+          "serial": "4408",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ecco the Dolphin (Europe) (Rerelease)",
+          "serial": "4408",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ecco the Dolphin (USA)",
+          "serial": "4408",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

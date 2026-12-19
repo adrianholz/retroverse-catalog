@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011882",
+  "title": "Spirit - Stallion of the Cimarron - Search for Homeland",
+  "year": 2002,
+  "developer": "Hyperspace Cowgirls",
+  "releases": [
+    {
+      "id": "RVR-0012130",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Spirit - Stallion of the Cimarron - Search for Homeland (Europe)",
+          "hash": "b77bac65ffe2931764adbaec3a8cd995",
+          "serial": "AC6P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spirit - Stallion of the Cimarron - Search for Homeland (USA)",
+          "hash": "9b5b46ff73e5746f753747b79d2afd66",
+          "serial": "AC6E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

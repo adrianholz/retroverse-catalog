@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041005",
+  "title": "EyePet",
+  "releases": [
+    {
+      "id": "RVR-0041669",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "EyePet (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru) (v01.00)",
+          "serial": "BCES-00483, BCET-00012",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EyePet (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru) (v02.00)",
+          "serial": "BCES-00483",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EyePet (Korea) (En,Zh,Ko)",
+          "serial": "BCKS-10097",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EyePet (USA) (En,Fr,Es,Pt)",
+          "serial": "BCUS-98214",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

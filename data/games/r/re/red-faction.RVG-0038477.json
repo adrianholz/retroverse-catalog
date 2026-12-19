@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0038477",
+  "title": "Red Faction",
+  "releases": [
+    {
+      "id": "RVR-0039141",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Red Faction (Europe)",
+          "serial": "SLES-50277-P, SLES-50277/English",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Faction (France)",
+          "serial": "SLES-50278",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Faction (Germany)",
+          "serial": "SLES-50279-P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Faction (USA) (Trade Demo)",
+          "serial": "SLUS-28002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Faction (USA) (v1.01)",
+          "serial": "SLUS-20073",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Faction (USA) (v2.00)",
+          "serial": "SLUS-20073GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

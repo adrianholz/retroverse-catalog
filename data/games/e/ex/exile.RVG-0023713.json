@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0023713",
+  "title": "Exile",
+  "year": 1991,
+  "developer": "Renovation Products",
+  "releases": [
+    {
+      "id": "RVR-0024190",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Exile (USA)",
+          "hash": "5fe9ab5d615e3351302f47180de27f5e",
+          "serial": "T-49186-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Exile (USA) (Sega Channel)",
+          "hash": "d1ed5ace0e30fb854875cf11ad439662",
+          "serial": "T-49186-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Exile (World) (Evercade)",
+          "hash": "7958f26ee6fc87ff997b2e806488bd46",
+          "serial": "T-49186-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

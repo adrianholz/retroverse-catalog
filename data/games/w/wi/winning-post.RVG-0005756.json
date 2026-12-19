@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005756",
+  "title": "Winning Post",
+  "year": 1993,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0005800",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Winning Post (Japan)",
+          "hash": "e60d13827b094f7399f24902d46b1d90",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Winning Post (Japan) (Rev 1)",
+          "hash": "a3865d95ae478b4a6077a58431f9c7d0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0029689",
+  "title": "Fade to Black",
+  "releases": [
+    {
+      "id": "RVR-0030353",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Fade to Black (Europe) (En,Fr,De,Es,It) (En,De)",
+          "serial": "SLES-00209",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fade to Black (Europe) (En,Fr,De,Es,It) (En,Fr)",
+          "serial": "SLES-00339",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fade to Black (Japan) (En,Ja)",
+          "serial": "SLPS-00812",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fade to Black (USA) (En,Fr,De,Es,It)",
+          "serial": "SLUS-00236",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

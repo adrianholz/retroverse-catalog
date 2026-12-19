@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0007673",
+  "title": "Pokemon - Yellow Version - Special Pikachu Edition",
+  "year": 1999,
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0007829",
+      "system": "gb",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Pokemon - Yellow Version - Special Pikachu Edition (USA, Europe) (CGB+SGB Enhanced)",
+          "hash": "d9290db87b1f0a23b89f99ee4469e34b",
+          "serial": "APSU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - Yellow Version - Special Pikachu Edition (USA, Europe) (Debug) (CGB+SGB Enhanced)",
+          "hash": "fc1594b2cf7a1a90d56159f361de1154",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

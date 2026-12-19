@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0029836",
+  "title": "Formula One 2000",
+  "releases": [
+    {
+      "id": "RVR-0030500",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Formula One 2000 (Europe) (En,Fi)",
+          "serial": "SCES-02777",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula One 2000 (Europe) (Es,It)",
+          "serial": "SCES-02779",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula One 2000 (Europe) (Fr,De)",
+          "serial": "SCES-02778",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula One 2000 (USA)",
+          "serial": "SLUS-01134",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005778",
+  "title": "World Class Rugby",
+  "year": 1993,
+  "developer": "Denton Designs",
+  "releases": [
+    {
+      "id": "RVR-0005822",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "World Class Rugby (Europe)",
+          "hash": "7c06413e99c43b0eeb10201c8f10b80c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Class Rugby (Japan) (En)",
+          "hash": "16c7ed944a13cd0c4767a4b46103889d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

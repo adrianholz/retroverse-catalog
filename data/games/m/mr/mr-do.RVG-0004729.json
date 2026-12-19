@@ -1,0 +1,41 @@
+{
+  "id": "RVG-0004729",
+  "title": "Mr. Do!",
+  "year": 1995,
+  "developer": "Universal",
+  "releases": [
+    {
+      "id": "RVR-0004759",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Mr. Do! (Europe)",
+          "hash": "8f78bae5a538946277c960f71fed904b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Do! (Japan) (En)",
+          "hash": "3a70e3aebecda72be7d0eaf7cefa4c78",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Do! (USA)",
+          "hash": "d56a5b300959ab7109e7d854c916fa49",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053221",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Mr. Do! (USA, Europe)",
+          "hash": "de0b1b1ec005bb1765e1ceffdfa3e92e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

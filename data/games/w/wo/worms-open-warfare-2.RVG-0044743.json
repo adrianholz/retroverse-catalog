@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044743",
+  "title": "Worms - Open Warfare 2",
+  "releases": [
+    {
+      "id": "RVR-0045407",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Worms - Open Warfare 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00819",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms - Open Warfare 2 (Korea)",
+          "serial": "ULKS-46151",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms - Open Warfare 2 (USA)",
+          "serial": "ULUS-10260",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

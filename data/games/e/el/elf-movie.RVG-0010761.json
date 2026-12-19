@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010761",
+  "title": "Elf - The Movie",
+  "year": 2004,
+  "developer": "Human Soft",
+  "releases": [
+    {
+      "id": "RVR-0010993",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Elf - The Movie (Europe) (En,Fr,De,Es,It)",
+          "hash": "beb83cb1e4ecae51a34ec3e99da384b4",
+          "serial": "BELP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Elf - The Movie (USA) (En,Fr,De,Es,It)",
+          "hash": "1fe0aa775a55230c0cf8236f4376dbe9",
+          "serial": "BELE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

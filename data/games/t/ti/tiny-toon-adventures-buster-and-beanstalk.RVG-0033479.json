@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033479",
+  "title": "Tiny Toon Adventures - Buster and the Beanstalk",
+  "releases": [
+    {
+      "id": "RVR-0034143",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tiny Toon Adventures - Buster and the Beanstalk (Europe) (En,Es,Pt)",
+          "serial": "SCES-01997",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiny Toon Adventures - Buster and the Beanstalk (Europe) (Fr,De,It)",
+          "serial": "SCES-01996",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiny Toon Adventures - Buster and the Beanstalk (Scandinavia) (No,Da)",
+          "serial": "SCES-01998",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

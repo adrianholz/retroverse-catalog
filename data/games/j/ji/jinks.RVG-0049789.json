@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049789",
+  "title": "Jinks",
+  "developer": "Diamond Software",
+  "releases": [
+    {
+      "id": "RVR-0050558",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Jinks (Europe)",
+          "hash": "dfb86f4d06f05ad00cf418f0a59a24f7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jinks (USA)",
+          "hash": "045fd12050b7f2b842d5970f2414e912",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

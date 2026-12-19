@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000786",
+  "title": "Joust",
+  "year": 1988,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0000786",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Joust (Japan) (En)",
+          "hash": "10dcedd46806998abd5c8cff62c1d7b4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Joust (USA)",
+          "hash": "54fcf9168a09107cbaaaa6185abf9651",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

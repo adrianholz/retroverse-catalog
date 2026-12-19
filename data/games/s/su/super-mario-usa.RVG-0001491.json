@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001491",
+  "title": "Super Mario USA",
+  "releases": [
+    {
+      "id": "RVR-0001491",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Super Mario USA (Japan) (En)",
+          "hash": "b1046a4efbb22aae7aa82dda552d8efe",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario USA (Japan) (En) (Virtual Console)",
+          "hash": "ed7d88c3368789b673e5530e31c2d198",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

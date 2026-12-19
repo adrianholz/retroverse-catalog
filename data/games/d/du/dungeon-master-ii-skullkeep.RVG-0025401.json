@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025401",
+  "title": "Dungeon Master II - Skullkeep",
+  "releases": [
+    {
+      "id": "RVR-0026065",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Dungeon Master II - Skullkeep (Europe)",
+          "serial": "T-60085-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dungeon Master II - Skullkeep (Japan)",
+          "serial": "T-60144",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dungeon Master II - Skullkeep (USA) (Rev 3)",
+          "serial": "T-60085",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

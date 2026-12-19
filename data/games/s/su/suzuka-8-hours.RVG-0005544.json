@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005544",
+  "title": "Suzuka 8 Hours",
+  "year": 1993,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0005583",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Suzuka 8 Hours (Japan) (En)",
+          "hash": "81cee1957fa875efbedaff130848ba9e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Suzuka 8 Hours (USA)",
+          "hash": "9f749083058a08a63cc026542dc3a904",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035714",
+  "title": "Formula One 05",
+  "releases": [
+    {
+      "id": "RVR-0036378",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Formula One 05 (Europe) (Demo 1)",
+          "serial": "SCED-53448",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula One 05 (Europe) (En,Fr,De,Es,It) (Demo 2)",
+          "serial": "SCED-53447/TR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula One 05 (Europe, Australia) (En,Fr,De,Es,It,Pt,Fi)",
+          "serial": "SCES-53033",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula One 05 (Japan)",
+          "serial": "SCPS-15098",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040783",
+  "title": "Dance on Broadway",
+  "releases": [
+    {
+      "id": "RVR-0041447",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dance on Broadway (Asia)",
+          "serial": "BLAS-50321",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dance on Broadway (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01233",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dance on Broadway (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30734",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

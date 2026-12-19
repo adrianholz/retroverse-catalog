@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0004731",
+  "title": "Mr. Tuff",
+  "developer": "Sales Curve Interactive",
+  "releases": [
+    {
+      "id": "RVR-0004761",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Mr. Tuff (Europe) (En,Fr,De) (Proto 1)",
+          "hash": "8f9e046ef10eb6cfd04cc4a04375e454",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Tuff (Europe) (En,Fr,De) (Proto 2)",
+          "hash": "01180ec2e6f2157fa49127e1371ab687",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Tuff (Europe) (En,Fr,De,Es,It) (Proto 3)",
+          "hash": "5f83cdc179b9d0220dc2867b8e7fdaa7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Tuff (World) (En,Fr,De,Es,It) (The Retro Room)",
+          "hash": "4fbffb470258bab128a184d3f1fb0037",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

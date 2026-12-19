@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0000233",
+  "title": "Castle Quest",
+  "year": 1990,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0000233",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Castle Quest (Japan)",
+          "hash": "e4b8b9035bf87605d6168ef26b67f9c8",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007066",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Castle Quest (Europe)",
+          "hash": "03ce24437224ff296a71f402663a0ee9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

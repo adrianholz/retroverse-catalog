@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007359",
+  "title": "Knight Quest",
+  "developer": "Lenar",
+  "releases": [
+    {
+      "id": "RVR-0007481",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Knight Quest (Japan)",
+          "hash": "f05959d91b9cb0ccfd8493351db3eccc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Knight Quest (USA)",
+          "hash": "3418b37cc4ab9bbd8b416ba27be2f8f7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

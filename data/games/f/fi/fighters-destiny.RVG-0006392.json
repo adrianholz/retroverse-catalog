@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0006392",
+  "title": "Fighters Destiny",
+  "year": 1998,
+  "developer": "Opus",
+  "releases": [
+    {
+      "id": "RVR-0006438",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Fighters Destiny (Europe)",
+          "hash": "ef5cb24ce3fe4e0f850901205437b574",
+          "serial": "NKAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighters Destiny (France)",
+          "hash": "02689be7b904b76ee083489579e6df89",
+          "serial": "NKAF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighters Destiny (Germany)",
+          "hash": "1cf379aca2397222af9f3dc5d8e3c444",
+          "serial": "NKAD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighters Destiny (USA)",
+          "hash": "d61d97a7658c419a25a9bac96b0a3df8",
+          "serial": "NKAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

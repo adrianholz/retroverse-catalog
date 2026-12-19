@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0004352",
+  "title": "Illusion of Time",
+  "year": 1995,
+  "developer": "Quintet",
+  "releases": [
+    {
+      "id": "RVR-0004380",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Illusion of Time (Europe)",
+          "hash": "a9d5368f701016d00003118a9616f1ce",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Illusion of Time (France)",
+          "hash": "45ef39d209af53eb7abccd763445f202",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Illusion of Time (Germany)",
+          "hash": "68e1492bddea04d457d77705c77c74e1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Illusion of Time (Germany) (Rev 1)",
+          "hash": "da83e132213271fe3107bf4dbac7b939",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Illusion of Time (Spain)",
+          "hash": "faf4d7c79daf445d2ca286d8b2f81cab",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

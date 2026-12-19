@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0049078",
+  "title": "BMX Air Master",
+  "year": 1989,
+  "developer": "Sculptured Software",
+  "releases": [
+    {
+      "id": "RVR-0049773",
+      "system": "atari2600",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "BMX Air Master (Australia)",
+          "hash": "7c757bb151269b2a626c907a22f5dae7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BMX Air Master (Europe)",
+          "hash": "4f89b897444e7c3b36aed469b8836839",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BMX Air Master (USA)",
+          "hash": "968efc79d500dce52a906870a97358ab",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

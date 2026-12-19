@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006266",
+  "title": "Aidyn Chronicles - The First Mage",
+  "year": 2001,
+  "developer": "H2O Interactive",
+  "releases": [
+    {
+      "id": "RVR-0006312",
+      "system": "n64",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Aidyn Chronicles - The First Mage (Europe)",
+          "hash": "54d0a39123c15f74aabb1ecc24d4d6a0",
+          "serial": "NAYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aidyn Chronicles - The First Mage (USA)",
+          "hash": "af149336b3ddb899598e7be8740d7dc6",
+          "serial": "NAYE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aidyn Chronicles - The First Mage (USA) (Rev 1)",
+          "hash": "e8cddf0c52b72453d52da385322dfe15",
+          "serial": "NAYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

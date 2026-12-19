@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011200",
+  "title": "The Land Before Time - Into the Mysterious Beyond",
+  "year": 2006,
+  "developer": "Sirius Games",
+  "releases": [
+    {
+      "id": "RVR-0011437",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Land Before Time, The - Into the Mysterious Beyond (Europe) (En,Fr,De,Es,It,Nl,Pt,Da)",
+          "hash": "0cadd0fd31e704d01503d303b5da8341",
+          "serial": "BLOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Land Before Time, The - Into the Mysterious Beyond (USA) (En,Fr,Es)",
+          "hash": "cc966f781b2c7d2b61c5111063aa3e47",
+          "serial": "BLOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

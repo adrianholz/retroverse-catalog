@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017661",
+  "title": "Zubo",
+  "releases": [
+    {
+      "id": "RVR-0017912",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Zubo (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "serial": "YWZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zubo (USA) (En,Fr,Es)",
+          "serial": "YWZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

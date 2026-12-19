@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0008502",
+  "title": "Buzz Lightyear of Star Command",
+  "developer": "Travellers Tales",
+  "releases": [
+    {
+      "id": "RVR-0008697",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Buzz Lightyear of Star Command (USA, Europe)",
+          "hash": "560e27a4d80b88280d8ad7358467c301",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz Lightyear of Star Command (USA, Europe) (Toy Story Retro Roundup!)",
+          "hash": "e29197d4d0b7b0725b9c5f344c1d5c54",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

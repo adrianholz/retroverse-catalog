@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020061",
+  "title": "Worms Blast",
+  "releases": [
+    {
+      "id": "RVR-0020312",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Worms Blast (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GWBP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms Blast (USA) (En,Fr,Es)",
+          "serial": "DL-DOL-GWBE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

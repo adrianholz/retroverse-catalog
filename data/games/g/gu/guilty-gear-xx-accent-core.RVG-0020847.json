@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020847",
+  "title": "Guilty Gear XX Accent Core",
+  "releases": [
+    {
+      "id": "RVR-0021098",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Guilty Gear XX Accent Core (Japan)",
+          "serial": "RVL-RG2J-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear XX Accent Core (UK)",
+          "serial": "RVL-RG2P-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear XX Accent Core (USA)",
+          "serial": "RVL-RG2E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

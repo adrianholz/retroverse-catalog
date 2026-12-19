@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001239",
+  "title": "Rad Racer",
+  "year": 1987,
+  "developer": "Square",
+  "releases": [
+    {
+      "id": "RVR-0001239",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Rad Racer (Europe)",
+          "hash": "84052a9dd98fe0990e3e99105efecc36",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rad Racer (USA)",
+          "hash": "fa0688fd15c7851878997b0c61b109e9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

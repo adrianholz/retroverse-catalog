@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020731",
+  "title": "Family Ski",
+  "releases": [
+    {
+      "id": "RVR-0020982",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Family Ski (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RSQP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Family Ski (Japan)",
+          "serial": "RVL-RSQJ-JPN",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0005505",
+  "title": "Super Star Wars - Return of the Jedi",
+  "year": 1994,
+  "developer": "Sculptured Software",
+  "releases": [
+    {
+      "id": "RVR-0005544",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Super Star Wars - Return of the Jedi (Europe)",
+          "hash": "7039070b977469e4b441980a20b98911",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Star Wars - Return of the Jedi (Europe) (Rev 1)",
+          "hash": "33ae54bd306d290f259d2778f520859f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Star Wars - Return of the Jedi (USA)",
+          "hash": "06aa5b85ed1d3bc61d94ece1f96a050e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Star Wars - Return of the Jedi (USA) (Rev 1)",
+          "hash": "dc147fcbf64265d2940f359cfde7e74f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

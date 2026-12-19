@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033491",
+  "title": "Tobal No. 1",
+  "releases": [
+    {
+      "id": "RVR-0034155",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tobal No. 1 (Europe)",
+          "serial": "SCES-00497, SLES-00497",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tobal No. 1 (Japan)",
+          "serial": "SLPM-80044, SLPM-87405, SLPS-00400",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tobal No. 1 (USA)",
+          "serial": "SCUS-94208",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001988",
+  "title": "Broken",
+  "releases": [
+    {
+      "id": "RVR-0001988",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Broken (World) (Demo 1) (Byte-Off V) (Aftermarket) (Unl)",
+          "hash": "cfe814c0d5e5a798b913a52d09e42f5f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Broken (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "9269f7238a68bcf5c29ea5579ccd3b1c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

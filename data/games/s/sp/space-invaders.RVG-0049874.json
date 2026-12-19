@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0049874",
+  "title": "Space Invaders",
+  "releases": [
+    {
+      "id": "RVR-0050655",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Space Invaders (World) (v2.01) (NTSC) (Aftermarket) (Unl)",
+          "hash": "6adf79558a3d7f5beca1bb8d34337417",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Invaders (World) (v2.01) (PAL) (Aftermarket) (Unl)",
+          "hash": "57c5026c60e939c285c44e6fa1bfbc81",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Invaders (World) (v2.02) (Aftermarket) (Unl)",
+          "hash": "783d09ad9542b0bb28aa4cc6ffcf8aa6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

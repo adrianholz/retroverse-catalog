@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040048",
+  "title": "V-Rally 3",
+  "releases": [
+    {
+      "id": "RVR-0040712",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "V-Rally 3 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50725",
+          "source": "libretro-database"
+        },
+        {
+          "name": "V-Rally 3 (Japan) (En,Ja,Fr,De,Es,It) (v2.00)",
+          "serial": "SLPM-65539",
+          "source": "libretro-database"
+        },
+        {
+          "name": "V-Rally 3 (Japan, Asia) (En,Ja,Fr,De,Es,It) (v1.02)",
+          "serial": "SCAJ-20008, SLPM-65191",
+          "source": "libretro-database"
+        },
+        {
+          "name": "V-Rally 3 (USA)",
+          "serial": "SLUS-20496",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0003644",
+  "title": "3 Ninjas Kick Back",
+  "year": 1994,
+  "developer": "Malibu Games",
+  "releases": [
+    {
+      "id": "RVR-0003655",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "3 Ninjas Kick Back (USA)",
+          "hash": "c638c1175840c6640d897951daa73637",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023858",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "3 Ninjas Kick Back (USA)",
+          "hash": "df666774c0b73e112739b68c8841658b",
+          "serial": "T-113076-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

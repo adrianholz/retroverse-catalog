@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047895",
+  "title": "Unreal Tournament III",
+  "releases": [
+    {
+      "id": "RVR-0048559",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Unreal Tournament III (Germany)",
+          "serial": "MW-2011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Unreal Tournament III (Japan)",
+          "serial": "MW-2035",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Unreal Tournament III (World) (En,Fr,De,Es,It)",
+          "serial": "MW-2011",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

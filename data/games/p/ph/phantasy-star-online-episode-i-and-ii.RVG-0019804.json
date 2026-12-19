@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0019804",
+  "title": "Phantasy Star Online Episode I & II",
+  "releases": [
+    {
+      "id": "RVR-0020055",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Phantasy Star Online Episode I & II (Europe) (En,Ja,Fr,De,Es)",
+          "serial": "DL-DOL-GPOP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star Online Episode I & II (Japan) (En,Ja,Fr,De,Es) (Rev 2)",
+          "serial": "DL-DOL-GPOJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star Online Episode I & II (Japan) (En,Ja,Fr,De,Es) (Rev 3)",
+          "serial": "DL-DOL-GPOJ-JPN-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star Online Episode I & II (USA) (En,Ja,Fr,De,Es)",
+          "serial": "DL-DOL-GPOE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phantasy Star Online Episode I & II (USA) (En,Ja,Fr,De,Es) (Rev 1)",
+          "serial": "DL-DOL-GPOE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

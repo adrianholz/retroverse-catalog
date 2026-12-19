@@ -1,0 +1,51 @@
+{
+  "id": "RVG-0010844",
+  "title": "Final Fight One",
+  "year": 2001,
+  "developer": "Suntek",
+  "releases": [
+    {
+      "id": "RVR-0011077",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Final Fight One (Europe)",
+          "hash": "d8453317272826159fefcf254f25ada4",
+          "serial": "AFFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight One (Europe) (Virtual Console)",
+          "hash": "303e99bc49c209e554f395b674d49689",
+          "serial": "AFFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight One (Japan)",
+          "hash": "9a3db7e1fe781945df44eb6be8713567",
+          "serial": "AFFJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight One (Japan) (Virtual Console)",
+          "hash": "4ee227a39ec91cb6d67a0828f999bd5e",
+          "serial": "AFFJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight One (USA)",
+          "hash": "c6af74aeeabfd6d7ee2875e355f49af2",
+          "serial": "AFFE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fight One (USA) (Virtual Console)",
+          "hash": "cc6b4d0d6c91c28b762784a171a3c5d8",
+          "serial": "AFFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

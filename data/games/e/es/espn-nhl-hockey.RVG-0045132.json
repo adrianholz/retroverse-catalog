@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0045132",
+  "title": "ESPN NHL Hockey",
+  "releases": [
+    {
+      "id": "RVR-0045796",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "ESPN NHL Hockey (Europe)",
+          "serial": "SE-045",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ESPN NHL Hockey (USA)",
+          "serial": "SE-038",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

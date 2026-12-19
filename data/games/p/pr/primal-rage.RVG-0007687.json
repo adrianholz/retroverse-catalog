@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0007687",
+  "title": "Primal Rage",
+  "developer": "Probe Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0007844",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Primal Rage (USA, Europe)",
+          "hash": "c1cff8487b25700a509ce89cc3c7bcac",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023625",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Primal Rage (USA, Europe)",
+          "hash": "1ce6a2d5b50098cbcc9f166f2cc44fba",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

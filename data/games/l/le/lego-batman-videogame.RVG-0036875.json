@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036875",
+  "title": "LEGO Batman - The Videogame",
+  "releases": [
+    {
+      "id": "RVR-0037539",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "LEGO Batman - The Videogame (Europe, Australia) (En,Fr,De,Es,It,Da)",
+          "serial": "SLES-55135",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Batman - The Videogame (Japan)",
+          "serial": "SLPS-25908",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Batman - The Videogame (USA)",
+          "serial": "SCUS-10380, SLUS-21785, SLUS-21785GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

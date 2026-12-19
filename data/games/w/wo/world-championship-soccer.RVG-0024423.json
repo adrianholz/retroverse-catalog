@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0024423",
+  "title": "World Championship Soccer",
+  "releases": [
+    {
+      "id": "RVR-0025065",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "World Championship Soccer (Japan, USA) (En)",
+          "hash": "45833513720e70b5fcf23a4e5934fe5e",
+          "serial": "00004009-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Championship Soccer (Japan, USA) (En) (Rev A)",
+          "hash": "34d356930dcb13fe02a3ec42b3d8d70e",
+          "serial": "00004009-02",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Championship Soccer (Japan, USA) (En) (Rev B)",
+          "hash": "a1647bee0108acba9e2f99daab336c18",
+          "serial": "00004009-03",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

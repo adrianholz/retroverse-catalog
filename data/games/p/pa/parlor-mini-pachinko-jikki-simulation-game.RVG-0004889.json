@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004889",
+  "title": "Parlor! Mini - Pachinko Jikki Simulation Game",
+  "year": 1996,
+  "developer": "Telenet",
+  "releases": [
+    {
+      "id": "RVR-0004921",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Parlor! Mini - Pachinko Jikki Simulation Game (Japan)",
+          "hash": "3f228ee1f2bf7ab18b3726a6c5e5c3d6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Parlor! Mini - Pachinko Jikki Simulation Game (Japan) (Rev 1)",
+          "hash": "65ac01f88d06a19c99ffeae1ad8c39ea",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

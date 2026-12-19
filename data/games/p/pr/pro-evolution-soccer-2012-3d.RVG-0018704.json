@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0018704",
+  "title": "Pro Evolution Soccer 2012 3D",
+  "releases": [
+    {
+      "id": "RVR-0018955",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Pro Evolution Soccer 2012 3D (Europe) (En,Nl,Sv,Ru,Tr)",
+          "serial": "CTR-P-AE2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pro Evolution Soccer 2012 3D (Europe) (Es,It,Pt,El)",
+          "serial": "CTR-P-AE2I",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pro Evolution Soccer 2012 3D (Europe) (Fr,De)",
+          "serial": "CTR-P-AE2D",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pro Evolution Soccer 2012 3D (USA) (En,Fr,Es,Pt)",
+          "serial": "CTR-P-AE2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

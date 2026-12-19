@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023646",
+  "title": "Davis Cup II",
+  "year": 1994,
+  "developer": "Loriciels",
+  "releases": [
+    {
+      "id": "RVR-0024108",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Davis Cup II (Europe) (Proto 1)",
+          "hash": "d50db4bc4dfa14e7ec0fa8cf2bb718e9",
+          "serial": "T-49143-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Davis Cup II (USA) (Proto 2)",
+          "hash": "c2789976bfa41f1e617589db9043e3a2",
+          "serial": "T-11111-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

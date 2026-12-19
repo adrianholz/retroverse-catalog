@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015489",
+  "title": "My Baby - Girl",
+  "releases": [
+    {
+      "id": "RVR-0015739",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "My Baby - Girl (Europe) (En,Fr,De,Es,It,Nl,Pt)",
+          "serial": "CGBX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "My Baby - Girl (USA) (En,Fr,Es)",
+          "serial": "CGBE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "My Baby - Girl (USA) (En,Fr,Es) (Majesco)",
+          "serial": "BDJE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

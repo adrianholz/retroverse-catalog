@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040647",
+  "title": "Blitz - The League II",
+  "releases": [
+    {
+      "id": "RVR-0041311",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Blitz - The League II (Europe)",
+          "serial": "BLES-00397",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blitz - The League II (USA) (v01.00)",
+          "serial": "BLUS-30203",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blitz - The League II (USA) (v01.01)",
+          "serial": "BLUS-30203",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

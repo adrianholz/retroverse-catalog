@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036883",
+  "title": "LMA Manager 2005",
+  "releases": [
+    {
+      "id": "RVR-0037547",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "LMA Manager 2005 (Europe)",
+          "serial": "SLES-52693",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LMA Manager 2005 (Europe) (SLES-53149)",
+          "serial": "SLES-53149",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

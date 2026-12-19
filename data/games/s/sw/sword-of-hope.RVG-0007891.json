@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0007891",
+  "title": "The Sword of Hope",
+  "year": 1991,
+  "developer": "Seika Corporation",
+  "releases": [
+    {
+      "id": "RVR-0008065",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Sword of Hope, The (Europe) (Proto)",
+          "hash": "5a1bf3838705acb4d829572adedd708b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sword of Hope, The (Germany)",
+          "hash": "92b87220f7f18afd29be272df70563b0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sword of Hope, The (Spain)",
+          "hash": "42048ce08886f2adcc4f004e002bed50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sword of Hope, The (Sweden)",
+          "hash": "b8de7e1ef842f68d1d33538e621a9248",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sword of Hope, The (USA)",
+          "hash": "7138d95583fc38ee7b3cf18de5e09e89",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

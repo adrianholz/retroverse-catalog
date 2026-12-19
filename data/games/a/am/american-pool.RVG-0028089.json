@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028089",
+  "title": "American Pool",
+  "releases": [
+    {
+      "id": "RVR-0028753",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "American Pool (Europe)",
+          "serial": "SLES-04037",
+          "source": "libretro-database"
+        },
+        {
+          "name": "American Pool (USA)",
+          "serial": "SLUS-01488",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

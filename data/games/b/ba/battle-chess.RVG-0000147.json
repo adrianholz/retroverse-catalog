@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000147",
+  "title": "Battle Chess",
+  "year": 1990,
+  "developer": "Beam Software",
+  "releases": [
+    {
+      "id": "RVR-0000147",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Battle Chess (USA)",
+          "hash": "8a67c9a6da2a20e6808a7c82a4839474",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battle Chess (World) (Evercade)",
+          "hash": "ae771396b16f5a0a7c35286b6074253b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

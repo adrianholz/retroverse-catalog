@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011850",
+  "title": "Sitting Ducks",
+  "year": 2004,
+  "developer": "Light & Shadow Production",
+  "releases": [
+    {
+      "id": "RVR-0012098",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Sitting Ducks (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "478debc8b8ac10f23a67196180da8050",
+          "serial": "BSDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sitting Ducks (USA) (En,Fr,De,Es,It,Nl)",
+          "hash": "747b6e33299deed3e9fe71c4352f5966",
+          "serial": "BSDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

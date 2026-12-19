@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0049751",
+  "title": "Pitfall!",
+  "year": 1982,
+  "developer": "Activision",
+  "releases": [
+    {
+      "id": "RVR-0050487",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Pitfall! (USA)",
+          "hash": "ecbd6dd2ab105dd43f98476966bbf26c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053230",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Pitfall! (USA)",
+          "hash": "40187a21b1243686c68fa2aa11efba41",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053398",
+      "system": "intellivision",
+      "year": 1982,
+      "versions": [
+        {
+          "name": "Pitfall! (USA, Europe)",
+          "hash": "16e989656458afd35d3c2e1aaa950697",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

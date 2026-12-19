@@ -1,0 +1,75 @@
+{
+  "id": "RVG-0005841",
+  "title": "Zero the Kamikaze Squirrel",
+  "year": 1994,
+  "developer": "Iguana Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0005887",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Zero the Kamikaze Squirrel (Europe)",
+          "hash": "d50e311a55d041a2e921272389ef2416",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zero the Kamikaze Squirrel (Europe) (Rev 1)",
+          "hash": "8e3c8f4883c9a523a9a2750ffbdec319",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zero the Kamikaze Squirrel (Japan) (Switch)",
+          "hash": "d49c0dc6ba3a88effa6d655e26714743",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zero the Kamikaze Squirrel (USA)",
+          "hash": "7981be58e5eec603c585a0f1a3190840",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zero the Kamikaze Squirrel (USA) (Limited Run Games)",
+          "hash": "44780e97245b367df564e824915717b5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zero the Kamikaze Squirrel (USA) (Switch)",
+          "hash": "bacac4358b987da425d8b858140b87fc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zero the Kamikaze Squirrel (World) (Evercade)",
+          "hash": "c79f43bc541133ec0c5b421a9685201a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025101",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Zero the Kamikaze Squirrel (Europe)",
+          "hash": "cc4451d56d92c4a7a1c1462ac07c1296",
+          "serial": "T-15176-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zero the Kamikaze Squirrel (USA)",
+          "hash": "4e18827f7dd6ca39970a2ef0e0fa21d0",
+          "serial": "T-15176-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zero the Kamikaze Squirrel (USA) (Limited Run Games)",
+          "hash": "521660f7049af87b380a808d5a4e8c5a",
+          "serial": "GM-T-15176--00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

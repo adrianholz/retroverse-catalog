@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019661",
+  "title": "Medal of Honor - European Assault",
+  "releases": [
+    {
+      "id": "RVR-0019912",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Medal of Honor - European Assault (Europe)",
+          "serial": "DL-DOL-GONP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - European Assault (Germany)",
+          "serial": "DL-DOL-GOND-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - European Assault (USA)",
+          "serial": "DL-DOL-GONE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

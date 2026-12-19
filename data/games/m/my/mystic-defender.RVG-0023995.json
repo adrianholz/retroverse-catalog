@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0023995",
+  "title": "Mystic Defender",
+  "releases": [
+    {
+      "id": "RVR-0024525",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Mystic Defender (USA, Europe) (En,Ja)",
+          "hash": "2a3742ce7a8e5d86bdc52b9d47a82788",
+          "serial": "00001011-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mystic Defender (USA, Europe) (En,Ja) (Rev A)",
+          "hash": "780baa7dd2f030f0b1c64897b5d4cc10",
+          "serial": "00001011-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

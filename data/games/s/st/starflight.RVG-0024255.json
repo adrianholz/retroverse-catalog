@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0024255",
+  "title": "Starflight",
+  "developer": "BlueSky Software",
+  "releases": [
+    {
+      "id": "RVR-0024856",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Starflight (USA, Europe)",
+          "hash": "b95b8da835e866c90e6c6520def207b2",
+          "serial": "T-50216-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Starflight (USA, Europe) (Rev A)",
+          "hash": "f7fb96468113cbfc41ed68e31689ac83",
+          "serial": "T-50216-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023461",
+  "title": "Air Diver",
+  "year": 1990,
+  "developer": "Copya System",
+  "releases": [
+    {
+      "id": "RVR-0023881",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Air Diver (Japan) (En)",
+          "hash": "924e3ee7dc14644200c817acecc2d899",
+          "serial": "T-20023-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Air Diver (USA)",
+          "hash": "ac08a4c65e1d8d3b307ebd5331a1c285",
+          "serial": "T-35026-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

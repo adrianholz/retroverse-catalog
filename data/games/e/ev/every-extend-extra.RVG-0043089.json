@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0043089",
+  "title": "Every Extend Extra",
+  "year": 2006,
+  "releases": [
+    {
+      "id": "RVR-0043753",
+      "system": "psp",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Every Extend Extra (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00468",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Every Extend Extra (Japan)",
+          "serial": "ULJS-00054",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Every Extend Extra (Korea)",
+          "serial": "ULKS-46063",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Every Extend Extra (USA)",
+          "serial": "ULUS-10147",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0038050",
+  "title": "PES 2013 - Pro Evolution Soccer",
+  "releases": [
+    {
+      "id": "RVR-0038714",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "PES 2013 - Pro Evolution Soccer (Europe) (En,Nl,Sv,Ru,Tr)",
+          "serial": "SLES-55666",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2013 - Pro Evolution Soccer (Europe) (Es,Pt)",
+          "serial": "SLES-55669",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2013 - Pro Evolution Soccer (Europe) (Fr,De)",
+          "serial": "SLES-55667",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2013 - Pro Evolution Soccer (Europe) (It,El)",
+          "serial": "SLES-55668",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2013 - Pro Evolution Soccer (USA) (En,Fr,Es,Pt)",
+          "serial": "SLUS-21955",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

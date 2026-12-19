@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019868",
+  "title": "SRS - Street Racing Syndicate",
+  "releases": [
+    {
+      "id": "RVR-0020119",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "SRS - Street Racing Syndicate (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GCSP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SRS - Street Racing Syndicate (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "DL-DOL-GCSP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SRS - Street Racing Syndicate (USA)",
+          "serial": "DL-DOL-GCSE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

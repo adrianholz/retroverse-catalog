@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0022572",
+  "title": "Power Strike II",
+  "year": 1993,
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0022838",
+      "system": "mastersystem",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Power Strike II (Europe, Brazil) (En)",
+          "hash": "bd7898393b716aff69132934bf7dccb8",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023623",
+      "system": "gamegear",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Power Strike II (Japan, Europe) (En)",
+          "hash": "d5836ec389ec2c81bd54728b96b87152",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0030038",
+  "title": "The Grinch",
+  "releases": [
+    {
+      "id": "RVR-0030702",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Grinch, The (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-02974",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grinch, The (USA) (En,Fr,Es)",
+          "serial": "SLUS-01197",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0049161",
+  "title": "Crack'ed",
+  "year": 1988,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0049859",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Crack'ed (USA) (Proto)",
+          "hash": "fe67087f9c22655ce519616fc6c6ef4d",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050538",
+      "system": "atari7800",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Crack'ed (Europe)",
+          "hash": "7cbe78fa06f47ba6516a67a4b003c9ee",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crack'ed (USA)",
+          "hash": "db691469128d9a4217ec7e315930b646",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

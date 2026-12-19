@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027939",
+  "title": "2Xtreme",
+  "releases": [
+    {
+      "id": "RVR-0028603",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "2Xtreme (Europe)",
+          "serial": "SCES-00400",
+          "source": "libretro-database"
+        },
+        {
+          "name": "2Xtreme (USA)",
+          "serial": "SCUS-94508",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

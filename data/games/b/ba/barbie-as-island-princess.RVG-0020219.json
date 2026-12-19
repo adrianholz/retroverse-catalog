@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020219",
+  "title": "Barbie as the Island Princess",
+  "releases": [
+    {
+      "id": "RVR-0020470",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Barbie as the Island Princess (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RBVP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie as the Island Princess (USA)",
+          "serial": "RVL-RBVE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie as the Island Princess (USA) (Rev 1)",
+          "serial": "RVL-RBVE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

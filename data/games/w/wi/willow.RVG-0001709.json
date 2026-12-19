@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001709",
+  "title": "Willow",
+  "year": 1989,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0001709",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Willow (Europe)",
+          "hash": "032f20705554bb6202017b4ded7d8639",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Willow (Japan)",
+          "hash": "70cc689c0f16e91f41e0e6266b14ad9d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Willow (USA)",
+          "hash": "831d2e895fd5424ffa0db8ad2a009293",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

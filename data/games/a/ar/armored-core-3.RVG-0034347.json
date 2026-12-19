@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0034347",
+  "title": "Armored Core 3",
+  "releases": [
+    {
+      "id": "RVR-0035011",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Armored Core 3 (Europe)",
+          "serial": "SLES-51399",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core 3 (Japan)",
+          "serial": "SLPS-25112, SLPS-25732, SLPS-73417",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core 3 (Korea)",
+          "serial": "SLPM-67524",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core 3 (USA)",
+          "serial": "SLUS-20435",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

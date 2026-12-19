@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0043358",
+  "title": "Hg Hydrium",
+  "releases": [
+    {
+      "id": "RVR-0044022",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Hg Hydrium (Japan)",
+          "serial": "UCJS-10011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hg Hydrium (Korea)",
+          "serial": "UCKS-45007",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

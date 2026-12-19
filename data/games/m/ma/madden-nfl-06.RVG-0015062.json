@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015062",
+  "title": "Madden NFL 06",
+  "releases": [
+    {
+      "id": "RVR-0015312",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Madden NFL 06 (Europe)",
+          "serial": "AM6P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 06 (USA)",
+          "serial": "AM6E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

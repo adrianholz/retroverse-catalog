@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034705",
+  "title": "Captain Scarlet",
+  "releases": [
+    {
+      "id": "RVR-0035369",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Captain Scarlet (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-54471",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Captain Scarlet (Scandinavia) (En,Sv,No,Da,Fi)",
+          "serial": "SLES-54612",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

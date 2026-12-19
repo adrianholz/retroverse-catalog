@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0022556",
+  "title": "The Ottifants",
+  "year": 1993,
+  "developer": "Graftgold",
+  "releases": [
+    {
+      "id": "RVR-0022822",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Ottifants, The (Europe, Brazil) (En,Fr,De,Es,It)",
+          "hash": "f64ea159120c018e05fb95ac8533e9eb",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023595",
+      "system": "gamegear",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Ottifants, The (Europe) (En,Fr,De,Es,It)",
+          "hash": "985cca80d9837bdeb6c5f593b541d025",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024594",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Ottifants, The (Europe) (En,Fr,De,Es,It)",
+          "hash": "651d4307d7feae3e7342ee2f3d824ef8",
+          "serial": "MK1531-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

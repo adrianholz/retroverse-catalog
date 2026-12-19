@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041624",
+  "title": "NBA 2K13",
+  "releases": [
+    {
+      "id": "RVR-0042288",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "NBA 2K13 (Europe, Australia) (En,Ja,Fr,De,Es,It,Zh)",
+          "serial": "BLES-01713",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K13 (Japan) (En,Ja,Fr,De,Es,It,Zh)",
+          "serial": "BLJS-10196",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K13 (USA, Asia) (En,Ja,Fr,De,Es,It,Zh)",
+          "serial": "BLAS-50525, BLUS-31028",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

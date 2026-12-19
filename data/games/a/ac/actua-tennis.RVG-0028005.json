@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028005",
+  "title": "Actua Tennis",
+  "releases": [
+    {
+      "id": "RVR-0028669",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Actua Tennis (Europe)",
+          "serial": "SLES-00265",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Actua Tennis (Europe) (Fr,De)",
+          "serial": "SLES-01396",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

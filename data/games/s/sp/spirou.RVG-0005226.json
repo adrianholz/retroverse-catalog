@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0005226",
+  "title": "Spirou",
+  "year": 1995,
+  "developer": "Infogrames",
+  "releases": [
+    {
+      "id": "RVR-0005265",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Spirou (Europe) (En,Fr,De,Es)",
+          "hash": "af9a48fc80b600539cc0f60ea6cdd1c5",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024842",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Spirou (Europe) (En,Fr,De,Es)",
+          "hash": "3f16601ded16840139d81068066bf504",
+          "serial": "T-151026-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

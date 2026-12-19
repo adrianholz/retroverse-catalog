@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049095",
+  "title": "Big Bird's Egg Catch",
+  "developer": "Children's Computer Workshop",
+  "releases": [
+    {
+      "id": "RVR-0049790",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Big Bird's Egg Catch (Europe)",
+          "hash": "f283cc294ece520c2badf9da20cfc025",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Big Bird's Egg Catch (Japan, USA) (En)",
+          "hash": "1802cc46b879b229272501998c5de04f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

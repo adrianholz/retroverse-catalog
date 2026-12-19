@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018612",
+  "title": "One Piece - Unlimited World Red",
+  "releases": [
+    {
+      "id": "RVR-0018863",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "One Piece - Unlimited World Red (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-BUWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "One Piece - Unlimited World Red (Japan)",
+          "serial": "CTR-P-BUWJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "One Piece - Unlimited World Red (USA)",
+          "serial": "CTR-P-BUWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

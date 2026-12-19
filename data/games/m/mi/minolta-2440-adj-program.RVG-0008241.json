@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0008241",
+  "title": "Minolta 2440 Adj. Program",
+  "releases": [
+    {
+      "id": "RVR-0008431",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Minolta 2440 Adj. Program (USA) (Unl)",
+          "hash": "62cc2571732bb10a5bc6dbdd7876b5dc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Minolta 2440 Adj. Program (USA) (Unl) (Alt)",
+          "hash": "0d189c53d017a4a68b836a82cb1d9780",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

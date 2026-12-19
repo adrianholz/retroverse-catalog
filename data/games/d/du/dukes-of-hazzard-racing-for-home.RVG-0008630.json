@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008630",
+  "title": "The Dukes of Hazzard - Racing for Home",
+  "year": 2000,
+  "developer": "Spellbound",
+  "releases": [
+    {
+      "id": "RVR-0008833",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Dukes of Hazzard, The - Racing for Home (Europe) (En,Fr,De)",
+          "hash": "dc131a70357d28bc43649c4ad6cd4397",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dukes of Hazzard, The - Racing for Home (USA)",
+          "hash": "193f103b57f5861b55524644badb4ecd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

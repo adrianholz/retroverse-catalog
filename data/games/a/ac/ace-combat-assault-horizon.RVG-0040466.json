@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0040466",
+  "title": "Ace Combat - Assault Horizon",
+  "releases": [
+    {
+      "id": "RVR-0041130",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Ace Combat - Assault Horizon (Asia, Korea) (En,Ja)",
+          "serial": "BLAS-50375, BLKS-20308",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ace Combat - Assault Horizon (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01392",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ace Combat - Assault Horizon (Europe) (En,Ru)",
+          "serial": "BLES-01393",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ace Combat - Assault Horizon (Japan) (En,Ja)",
+          "serial": "BLJS-10127, BLJS-50028",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ace Combat - Assault Horizon (USA) (En,Fr,Es)",
+          "serial": "BLUS-30613",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

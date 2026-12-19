@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0009460",
+  "title": "Ultimate Surfing",
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0009681",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Ultimate Surfing (Europe)",
+          "hash": "ba7297329e355c7c52a3ae457f0e6069",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Surfing (USA)",
+          "hash": "59e3ae1c56f9f22a7da70168757f640a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

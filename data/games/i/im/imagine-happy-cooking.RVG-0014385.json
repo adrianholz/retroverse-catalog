@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014385",
+  "title": "Imagine - Happy Cooking",
+  "releases": [
+    {
+      "id": "RVR-0014635",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Imagine - Happy Cooking (Europe) (En,Fr,De,Es,It)",
+          "serial": "A4CP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Imagine - Happy Cooking (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "A4CX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Imagine - Happy Cooking (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)",
+          "serial": "A4CX",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

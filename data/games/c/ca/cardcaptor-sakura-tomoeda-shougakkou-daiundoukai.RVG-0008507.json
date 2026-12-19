@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008507",
+  "title": "Cardcaptor Sakura - Tomoeda Shougakkou Daiundoukai",
+  "year": 2000,
+  "developer": "MTO Co",
+  "releases": [
+    {
+      "id": "RVR-0008703",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Cardcaptor Sakura - Tomoeda Shougakkou Daiundoukai (Japan)",
+          "hash": "3a998a2ec99c89696c9b23bbbd87f116",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cardcaptor Sakura - Tomoeda Shougakkou Daiundoukai (Japan) (Rev 1) (Proto)",
+          "hash": "bf02f5bfc27ef44ceb2878359c7a9e0e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

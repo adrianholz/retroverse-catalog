@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018761",
+  "title": "Resident Evil - The Mercenaries 3D",
+  "releases": [
+    {
+      "id": "RVR-0019012",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Resident Evil - The Mercenaries 3D (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-ABMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil - The Mercenaries 3D (USA) (En,Fr)",
+          "serial": "CTR-P-ABME",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil - The Mercenaries 3D (USA) (En,Fr) (Rev 1)",
+          "serial": "CTR-P-ABME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

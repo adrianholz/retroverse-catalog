@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0012539",
+  "title": "Pokemon Party Mini - Ricochet Dribble",
+  "releases": [
+    {
+      "id": "RVR-0012789",
+      "system": "pokemini",
+      "versions": [
+        {
+          "name": "Pokemon Party Mini - Ricochet Dribble (Japan) (GameCube)",
+          "hash": "a19d177ca3edab37d464e1a3da09b8cf",
+          "serial": "MPTJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Party Mini - Ricochet Dribble (USA) (GameCube)",
+          "hash": "21e538081f163dc394a48f17fe5fe39b",
+          "serial": "MPTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

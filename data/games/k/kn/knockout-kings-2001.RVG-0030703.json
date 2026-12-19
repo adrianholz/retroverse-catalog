@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030703",
+  "title": "Knockout Kings 2001",
+  "releases": [
+    {
+      "id": "RVR-0031367",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Knockout Kings 2001 (Europe)",
+          "serial": "SLES-03121",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Knockout Kings 2001 (France)",
+          "serial": "SLES-03122",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Knockout Kings 2001 (USA)",
+          "serial": "SLUS-01269",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

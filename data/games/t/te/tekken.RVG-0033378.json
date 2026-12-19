@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033378",
+  "title": "Tekken",
+  "releases": [
+    {
+      "id": "RVR-0034042",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tekken (Europe)",
+          "serial": "SCES-00005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken (Japan)",
+          "serial": "SLPS-00040",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken (Japan) (Rev 1)",
+          "serial": "SLPS-00040, SLPS-91020",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken (USA)",
+          "serial": "SLUS-00006",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

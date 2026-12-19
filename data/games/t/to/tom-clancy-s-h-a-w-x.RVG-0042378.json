@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042378",
+  "title": "Tom Clancy's H.A.W.X",
+  "releases": [
+    {
+      "id": "RVR-0043042",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Tom Clancy's H.A.W.X (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00330",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's H.A.W.X (Japan)",
+          "serial": "BLJM-60144, BLJM-60225",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's H.A.W.X (Poland)",
+          "serial": "BLES-00486",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's H.A.W.X (USA, Asia) (En,Fr,De,Es,It)",
+          "serial": "BLAS-50101, BLUS-30186",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

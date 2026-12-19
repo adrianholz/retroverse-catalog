@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039729",
+  "title": "Technic Beat",
+  "releases": [
+    {
+      "id": "RVR-0040393",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Technic Beat (Japan)",
+          "serial": "SLPS-25159",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Technic Beat (USA)",
+          "serial": "SLUS-21019",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

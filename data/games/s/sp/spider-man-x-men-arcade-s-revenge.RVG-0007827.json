@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007827",
+  "title": "Spider-Man - X-Men - Arcade's Revenge",
+  "developer": "Unexpected Development",
+  "releases": [
+    {
+      "id": "RVR-0007997",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Spider-Man - X-Men - Arcade's Revenge (USA, Europe)",
+          "hash": "634532de88aa7c35bd9231ee5356ae8a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man - X-Men - Arcade's Revenge (World) (Marvel MaXimum Collection)",
+          "hash": "8a79409b2c768ffa3563a501d6db26fa",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

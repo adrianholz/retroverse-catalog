@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0005470",
+  "title": "Super Punch-Out!!",
+  "year": 1994,
+  "developer": "Nintendo R&D3",
+  "releases": [
+    {
+      "id": "RVR-0005509",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Super Punch-Out!! (Europe)",
+          "hash": "49d619c689c21a6e41e2b98c31f5838a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Punch-Out!! (Japan) (NP)",
+          "hash": "bbb741d5844bd1c29531f42967369d9a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Punch-Out!! (USA)",
+          "hash": "97fe7d7d2a1017f8480e60a365a373f0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Punch-Out!! (World) (GameCube)",
+          "hash": "3cd324a626613febebef2268d0266722",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

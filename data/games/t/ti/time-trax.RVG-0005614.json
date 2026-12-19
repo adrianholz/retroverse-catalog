@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0005614",
+  "title": "Time Trax",
+  "year": 1994,
+  "developer": "Malibu Games",
+  "releases": [
+    {
+      "id": "RVR-0005655",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Time Trax (Europe)",
+          "hash": "35054bf29fa226e4de211fc7957f1725",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Trax (USA)",
+          "hash": "ada1adbf0155ea67fd25a9c88645180a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024954",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Time Trax (USA) (Proto)",
+          "hash": "d45f98bea74f605640fd8e9e9eb578ce",
+          "serial": "0000000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006371",
+  "title": "ECW Hardcore Revolution",
+  "year": 2000,
+  "developer": "Acclaim Studios Salt Lake City",
+  "releases": [
+    {
+      "id": "RVR-0006417",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "ECW Hardcore Revolution (Europe)",
+          "hash": "1830ede2557e8685e6f76d05cc65076a",
+          "serial": "NWIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ECW Hardcore Revolution (Germany)",
+          "hash": "5d1e41aa28169e71b4919fa08f1acd9b",
+          "serial": "NWID",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ECW Hardcore Revolution (USA)",
+          "hash": "8eebb16b7a4d39ae8bc8cccbc41f0a01",
+          "serial": "NWIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

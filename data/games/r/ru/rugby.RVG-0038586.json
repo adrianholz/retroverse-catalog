@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038586",
+  "title": "Rugby",
+  "releases": [
+    {
+      "id": "RVR-0039250",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Rugby (Europe, Australia)",
+          "serial": "SLES-50220",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rugby (France)",
+          "serial": "SLES-50275",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rugby (USA)",
+          "serial": "SLUS-20262",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

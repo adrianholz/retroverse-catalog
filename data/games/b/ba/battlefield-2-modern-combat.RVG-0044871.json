@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0044871",
+  "title": "Battlefield 2 - Modern Combat",
+  "releases": [
+    {
+      "id": "RVR-0045535",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Battlefield 2 - Modern Combat (Asia)",
+          "serial": "EA-098",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battlefield 2 - Modern Combat (Europe) (En,Es,Nl,Sv)",
+          "serial": "EA-098",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battlefield 2 - Modern Combat (Europe) (Fr,De,It)",
+          "serial": "EA-098",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battlefield 2 - Modern Combat (USA)",
+          "serial": "EA-098",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

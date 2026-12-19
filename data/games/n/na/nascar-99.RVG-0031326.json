@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0031326",
+  "title": "NASCAR 99",
+  "releases": [
+    {
+      "id": "RVR-0031990",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NASCAR 99 (Europe)",
+          "serial": "SLES-01447",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NASCAR 99 (France)",
+          "serial": "SLES-01452",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NASCAR 99 (Germany)",
+          "serial": "SLES-01453",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NASCAR 99 (USA)",
+          "serial": "SLUS-00740",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

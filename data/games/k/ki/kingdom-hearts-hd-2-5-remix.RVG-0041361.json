@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041361",
+  "title": "Kingdom Hearts - HD 2.5 Remix",
+  "releases": [
+    {
+      "id": "RVR-0042025",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Kingdom Hearts - HD 2.5 Remix (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "BLES-02070",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Hearts - HD 2.5 Remix (Japan)",
+          "serial": "BLJM-61220, BLJM-61224",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Hearts - HD 2.5 Remix (USA) (En,Fr,Es)",
+          "serial": "BLUS-31460",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

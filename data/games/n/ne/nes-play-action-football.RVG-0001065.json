@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0001065",
+  "title": "NES Play Action Football",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0001065",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "NES Play Action Football (USA)",
+          "hash": "aac1444ce6ecdcb7ad83aca9f5cbd7a3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NES Play Action Football (USA) (Virtual Console)",
+          "hash": "cd362a57505fcb67bfc6ecdfe4cdf454",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

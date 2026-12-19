@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001463",
+  "title": "Strider",
+  "year": 1989,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0001463",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Strider (USA)",
+          "hash": "12fce6abd0531a9f9a4c2bfbcca124fb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Strider (USA) (Capcom Classics Mini Mix)",
+          "hash": "60c2b37c1dfa00599e809636c4e6d566",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

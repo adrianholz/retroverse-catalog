@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0005221",
+  "title": "SpellCraft - Aspects of Valor",
+  "developer": "ASCII Corporation",
+  "releases": [
+    {
+      "id": "RVR-0005260",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "SpellCraft - Aspects of Valor (USA) (Proto 1)",
+          "hash": "88fbe1d0108b212e4a5e05659f68ee2e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SpellCraft - Aspects of Valor (USA) (Proto 2)",
+          "hash": "1c415cf78751cc7f0b2bb14f39852c28",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

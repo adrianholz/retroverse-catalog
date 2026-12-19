@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042117",
+  "title": "Shaun White Skateboarding",
+  "releases": [
+    {
+      "id": "RVR-0042781",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Shaun White Skateboarding (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Pl)",
+          "serial": "BLES-01003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shaun White Skateboarding (Japan)",
+          "serial": "BLJM-60289",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shaun White Skateboarding (UK)",
+          "serial": "BLES-01004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shaun White Skateboarding (USA) (En,Fr,Es)",
+          "serial": "BLUS-30303",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038234",
+  "title": "Pop'n Music 10",
+  "releases": [
+    {
+      "id": "RVR-0038898",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Pop'n Music 10 (Japan) (Controller Set)",
+          "serial": "SLPM-65769",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pop'n Music 10 (Japan) (v1.01)",
+          "serial": "SLPM-65770",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pop'n Music 10 (Japan) (v2.00)",
+          "serial": "SLPM-66210",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

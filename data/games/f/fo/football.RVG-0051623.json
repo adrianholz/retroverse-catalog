@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0051623",
+  "title": "Football",
+  "releases": [
+    {
+      "id": "RVR-0052425",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Football (Europe)",
+          "serial": "819-1003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Football (France)",
+          "serial": "819-1009",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

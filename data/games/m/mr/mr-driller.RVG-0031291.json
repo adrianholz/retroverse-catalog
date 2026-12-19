@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0031291",
+  "title": "Mr. Driller",
+  "releases": [
+    {
+      "id": "RVR-0031955",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Mr. Driller (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-02771",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Driller (Japan)",
+          "serial": "SLPS-02600",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Driller (Korea)",
+          "serial": "SCPS-46002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Driller (USA)",
+          "serial": "SLUS-01111",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

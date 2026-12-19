@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0004702",
+  "title": "Mike Tyson's Punch-Out!!",
+  "year": 2024,
+  "releases": [
+    {
+      "id": "RVR-0004731",
+      "system": "snes",
+      "year": 2024,
+      "versions": [
+        {
+          "name": "Mike Tyson's Punch-Out!! (World) (REV-B) (NES Conversion)",
+          "hash": "571cea8b86208c214e5e8153e090650a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mike Tyson's Punch-Out!! (World) (REV-B) (NES Conversion)",
+          "hash": "a1b291a352ce1d065475aaab883ce3d6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mike Tyson's Punch-Out!! (World) (REV-C) (NES Conversion)",
+          "hash": "4ce1e9febed55644101e546e98c5fa3a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

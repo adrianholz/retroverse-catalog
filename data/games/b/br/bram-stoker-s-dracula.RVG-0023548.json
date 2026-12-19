@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023548",
+  "title": "Bram Stoker's Dracula",
+  "year": 1993,
+  "developer": "Sony",
+  "releases": [
+    {
+      "id": "RVR-0023991",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Bram Stoker's Dracula (Europe)",
+          "hash": "7615423545410607fea545e8463d3169",
+          "serial": "T-93016-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bram Stoker's Dracula (USA)",
+          "hash": "8b10e54ddf8efac9a4753b4da089b39e",
+          "serial": "T-93016-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

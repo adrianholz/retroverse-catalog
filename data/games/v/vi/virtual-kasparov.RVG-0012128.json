@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012128",
+  "title": "Virtual Kasparov",
+  "year": 2002,
+  "developer": "Titus Interactive Studio",
+  "releases": [
+    {
+      "id": "RVR-0012378",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Virtual Kasparov (Europe) (En,Fr,De,Es,It)",
+          "hash": "d4aa56b92749b7f395ca85a75616199f",
+          "serial": "AVKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtual Kasparov (USA) (En,Fr,De,Es,It)",
+          "hash": "68d45d576023082a099526d5b384dd1c",
+          "serial": "AVKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

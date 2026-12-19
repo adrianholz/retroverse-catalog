@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038998",
+  "title": "Silent Line - Armored Core",
+  "releases": [
+    {
+      "id": "RVR-0039662",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Silent Line - Armored Core (Europe)",
+          "serial": "SLES-52203",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Line - Armored Core (USA)",
+          "serial": "SLUS-20644",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

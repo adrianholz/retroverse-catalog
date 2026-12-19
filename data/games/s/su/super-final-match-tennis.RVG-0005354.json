@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0005354",
+  "title": "Super Final Match Tennis",
+  "year": 1994,
+  "developer": "Human Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0005393",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Super Final Match Tennis (Japan)",
+          "hash": "84fd0b42b13c90de42993edc69871c34",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Final Match Tennis (Japan) (3-30)",
+          "hash": "e4e6fe63d017f6b725808c71dc916952",
+          "serial": "STEM",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Final Match Tennis (Japan) (4-24)",
+          "hash": "91f8c5a07c058fc60f5a1bf68ea47656",
+          "serial": "STEM",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

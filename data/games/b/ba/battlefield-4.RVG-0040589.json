@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040589",
+  "title": "Battlefield 4",
+  "releases": [
+    {
+      "id": "RVR-0041253",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Battlefield 4 (Asia)",
+          "serial": "BLAS-50588",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battlefield 4 (Europe) (En,Fr,De,Es,It,Pl,Ru)",
+          "serial": "BLES-01832",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battlefield 4 (Japan) (En,Ja)",
+          "serial": "BLJM-61039",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battlefield 4 (USA, Canada) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31162, BLUS-31162LEF",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

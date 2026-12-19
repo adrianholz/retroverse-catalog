@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038984",
+  "title": "Sidewinder Max",
+  "releases": [
+    {
+      "id": "RVR-0039648",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Sidewinder Max (Japan)",
+          "serial": "SLPS-25018, SLPS-73407",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sidewinder Max (Japan) (Taikenban)",
+          "serial": "SLPM-60128",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

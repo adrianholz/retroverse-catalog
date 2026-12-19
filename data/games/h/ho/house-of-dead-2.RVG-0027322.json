@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0027322",
+  "title": "The House of the Dead 2",
+  "releases": [
+    {
+      "id": "RVR-0027986",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "House of the Dead 2, The (Europe)",
+          "serial": "MK-51002-50, MK-55045-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "House of the Dead 2, The (Japan)",
+          "serial": "HDR-0007, HDR-0011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "House of the Dead 2, The (Japan) (Rev A)",
+          "serial": "HDR-0007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "House of the Dead 2, The (Japan) (Rev B)",
+          "serial": "HDR-0011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "House of the Dead 2, The (Japan, Europe) (Taikenban)",
+          "serial": "610-7118",
+          "source": "libretro-database"
+        },
+        {
+          "name": "House of the Dead 2, The (USA)",
+          "serial": "51002",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

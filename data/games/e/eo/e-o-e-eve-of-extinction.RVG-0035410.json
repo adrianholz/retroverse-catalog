@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035410",
+  "title": "E.O.E - Eve of Extinction",
+  "releases": [
+    {
+      "id": "RVR-0036074",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "E.O.E - Eve of Extinction (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-50758",
+          "source": "libretro-database"
+        },
+        {
+          "name": "E.O.E - Eve of Extinction (Korea)",
+          "serial": "SLPM-67521",
+          "source": "libretro-database"
+        },
+        {
+          "name": "E.O.E - Eve of Extinction (USA)",
+          "serial": "SLUS-20270",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

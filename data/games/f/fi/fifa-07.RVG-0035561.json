@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0035561",
+  "title": "FIFA 07",
+  "releases": [
+    {
+      "id": "RVR-0036225",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "FIFA 07 (Asia) (En,Es)",
+          "serial": "SLAJ-25088",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 07 (Europe) (En,Nl,Sv,No,Da)",
+          "serial": "SLES-54244",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 07 (Europe) (En,Pl,Ru,Cs,Hu)",
+          "serial": "SLES-54246",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 07 (Europe) (Es,Pt)",
+          "serial": "SLES-54243",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 07 (Europe) (Fr,De,It)",
+          "serial": "SLES-54241",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 07 (Europe, Australia)",
+          "serial": "SLES-54240",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 07 (Korea)",
+          "serial": "SLKA-25396",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

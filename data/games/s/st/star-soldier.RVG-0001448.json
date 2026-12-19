@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001448",
+  "title": "Star Soldier",
+  "year": 1986,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0001448",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Star Soldier (Japan)",
+          "hash": "20962b69905fda108245df6c1825f2d2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Soldier (Japan) (Sample)",
+          "hash": "cd5e5106ac08153811fada3490c6f0ff",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Soldier (USA)",
+          "hash": "9e2ce130e8c4eab1d34df021751be407",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

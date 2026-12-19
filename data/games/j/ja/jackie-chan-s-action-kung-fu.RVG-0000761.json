@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000761",
+  "title": "Jackie Chan's Action Kung Fu",
+  "year": 1990,
+  "developer": "Now Production",
+  "releases": [
+    {
+      "id": "RVR-0000761",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Jackie Chan's Action Kung Fu (Europe)",
+          "hash": "802457d23975a97d9da23a15dbee283a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jackie Chan's Action Kung Fu (USA)",
+          "hash": "4228196e1d200db26ac7bce4f55cdd5b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

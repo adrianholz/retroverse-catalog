@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025515",
+  "title": "Road Avenger",
+  "releases": [
+    {
+      "id": "RVR-0026179",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Road Avenger (Europe)",
+          "serial": "4603",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Road Avenger (USA)",
+          "serial": "T-6207",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010656",
+  "title": "Disney Sports - Snowboarding",
+  "year": 2003,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0010885",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Disney Sports - Snowboarding (Europe) (En,Fr,De,Es,It)",
+          "hash": "5a20e35f872bcd5c4698b1af8bff7bd7",
+          "serial": "A5DP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Sports - Snowboarding (Japan)",
+          "hash": "e473c37f4e450ceb42cf7d48556b55e7",
+          "serial": "A5DJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Sports - Snowboarding (USA)",
+          "hash": "1529f4677cba3e47f4be897f02b71044",
+          "serial": "A5DE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

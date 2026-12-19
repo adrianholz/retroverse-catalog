@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039789",
+  "title": "Terminator 3 - The Redemption",
+  "releases": [
+    {
+      "id": "RVR-0040453",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Terminator 3 - The Redemption (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-52283",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Terminator 3 - The Redemption (Japan)",
+          "serial": "SLPM-65837",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Terminator 3 - The Redemption (USA)",
+          "serial": "SLUS-20852",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

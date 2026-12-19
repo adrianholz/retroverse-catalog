@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001047",
+  "title": "Mother",
+  "year": 1989,
+  "developer": "Ape Studios",
+  "releases": [
+    {
+      "id": "RVR-0001047",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Mother (Japan)",
+          "hash": "7566deb93e107df478e47125bfd78ee3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mother (Japan) (Virtual Console)",
+          "hash": "f9c4dc3adea353aa85615ecf06af16d5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

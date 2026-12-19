@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045915",
+  "title": "Stubbs the Zombie in Rebel Without a Pulse",
+  "releases": [
+    {
+      "id": "RVR-0046579",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Stubbs the Zombie in Rebel Without a Pulse (Europe)",
+          "serial": "AY-002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stubbs the Zombie in Rebel Without a Pulse (France)",
+          "serial": "AY-002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stubbs the Zombie in Rebel Without a Pulse (USA)",
+          "serial": "AY-002",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

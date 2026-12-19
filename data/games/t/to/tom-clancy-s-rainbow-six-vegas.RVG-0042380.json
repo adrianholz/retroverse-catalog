@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042380",
+  "title": "Tom Clancy's Rainbow Six - Vegas",
+  "releases": [
+    {
+      "id": "RVR-0043044",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Tom Clancy's Rainbow Six - Vegas (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00054",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Rainbow Six - Vegas (Japan)",
+          "serial": "BLJM-60024",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Rainbow Six - Vegas (Korea)",
+          "serial": "BLKS-20013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Rainbow Six - Vegas (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30018, BLUS-30018GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

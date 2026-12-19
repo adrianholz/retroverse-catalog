@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004344",
+  "title": "Hyper V-Ball",
+  "year": 1993,
+  "developer": "Ubi Soft",
+  "releases": [
+    {
+      "id": "RVR-0004372",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Hyper V-Ball (Europe)",
+          "hash": "84ee7f26265f179a72d4c9c5642facb5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hyper V-Ball (USA)",
+          "hash": "5ef625d117e1359d055b2c82630cf52c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

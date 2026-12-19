@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0029779",
+  "title": "Final Fantasy VII International",
+  "releases": [
+    {
+      "id": "RVR-0030443",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Final Fantasy VII International (Japan) (Disc 1)",
+          "serial": "SLPM-84020, SLPM-87380, SLPS-01057, SLPS-91440",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy VII International (Japan) (Disc 2)",
+          "serial": "SLPM-84021, SLPM-87381, SLPS-01058, SLPS-91441",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy VII International (Japan) (Disc 3)",
+          "serial": "SLPM-84022, SLPM-87382, SLPS-01059, SLPS-91442",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy VII International (Japan) (Disc 4) (Perfect Guide)",
+          "serial": "SLPM-84023, SLPM-87383, SLPS-01060, SLPS-91443",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

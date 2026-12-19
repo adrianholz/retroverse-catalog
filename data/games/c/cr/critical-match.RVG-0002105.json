@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002105",
+  "title": "Critical Match",
+  "releases": [
+    {
+      "id": "RVR-0002105",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Critical Match (World) (Aftermarket) (Unl)",
+          "hash": "dc0648058a39fb309467ab463295a553",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Critical Match (World) (NESDev 2018) (Aftermarket) (Unl)",
+          "hash": "6cdff437335f8c324178c3be022dcbd6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

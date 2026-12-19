@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0051696",
+  "title": "Inca",
+  "releases": [
+    {
+      "id": "RVR-0052498",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Inca (Europe) (En,Fr,De,Nl)",
+          "serial": "810-0126",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Inca (Europe) (En,Fr,De,Nl) (Rev 1)",
+          "serial": "810-0126",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Inca (Europe) (Fr,Es,It,Pt)",
+          "serial": "810-0148",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Inca (USA)",
+          "serial": "310-690-285-2, 310690285-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

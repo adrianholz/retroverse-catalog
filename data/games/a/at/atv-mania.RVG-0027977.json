@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0027977",
+  "title": "ATV Mania",
+  "releases": [
+    {
+      "id": "RVR-0028641",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "ATV Mania (Europe) (En,Fr,De,It)",
+          "serial": "SLES-04099",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ATV Mania (USA)",
+          "serial": "SLUS-01545",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

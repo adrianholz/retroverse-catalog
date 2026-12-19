@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014616",
+  "title": "Junior Mystery Stories",
+  "releases": [
+    {
+      "id": "RVR-0014866",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Junior Mystery Stories (Europe) (En)",
+          "serial": "BJRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Junior Mystery Stories (Europe) (En,Fr,De,Es,It)",
+          "serial": "BJRX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Junior Mystery Stories (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "BJRX",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

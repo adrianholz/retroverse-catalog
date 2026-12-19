@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0003414",
+  "title": "Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo - Zenpen",
+  "year": 1989,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0003418",
+      "system": "fds",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo - Zenpen (Japan)",
+          "hash": "d92bcb20c38a46a283f8950723b1f54e",
+          "serial": "TC3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo - Zenpen (Japan) (3DS Virtual Console)",
+          "hash": "de2e6226dc59bcd861aea0003e5600c5",
+          "serial": "TC3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo - Zenpen (Japan) (Wii Virtual Console)",
+          "hash": "019983dee58589d6f3e04a927534868f",
+          "serial": "TC3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

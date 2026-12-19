@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028590",
+  "title": "Castlevania Chronicles",
+  "releases": [
+    {
+      "id": "RVR-0029254",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Castlevania Chronicles (Europe)",
+          "serial": "SLES-03532",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castlevania Chronicles (USA)",
+          "serial": "SLUS-01384",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0030389",
+  "title": "The Italian Job",
+  "releases": [
+    {
+      "id": "RVR-0031053",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Italian Job, The (Europe)",
+          "serial": "SLES-03489",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Italian Job, The (Europe) (Fr,De,Es)",
+          "serial": "SLES-03626",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Italian Job, The (Italy)",
+          "serial": "SLES-03648",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Italian Job, The (USA)",
+          "serial": "SLUS-01457",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

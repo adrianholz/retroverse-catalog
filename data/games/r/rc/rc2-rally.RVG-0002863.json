@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002863",
+  "title": "RC2 Rally",
+  "releases": [
+    {
+      "id": "RVR-0002863",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "RC2 Rally (World) (v1.00) (Aftermarket) (Unl)",
+          "hash": "40233ef526866485f16923ed998c1b4c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RC2 Rally (World) (v1.01) (Aftermarket) (Unl)",
+          "hash": "06c9e0d3fb2065329a2fcea1a35addd7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

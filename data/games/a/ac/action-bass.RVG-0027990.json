@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027990",
+  "title": "Action Bass",
+  "releases": [
+    {
+      "id": "RVR-0028654",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Action Bass (Europe)",
+          "serial": "SLES-03105",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Action Bass (Japan)",
+          "serial": "SLPM-86927",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Action Bass (USA)",
+          "serial": "SLUS-01248",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

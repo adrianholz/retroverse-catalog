@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0027855",
+  "title": "Zombie Revenge",
+  "releases": [
+    {
+      "id": "RVR-0028519",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Zombie Revenge (Europe) (En,Fr,De,Es)",
+          "serial": "952-0033-50, MK-51038-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zombie Revenge (Japan)",
+          "serial": "HDR-0026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zombie Revenge (Japan) (Rev A)",
+          "serial": "HDR-0026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zombie Revenge (Japan) (Taikenban)",
+          "serial": "610-7353",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zombie Revenge (USA)",
+          "serial": "51038",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

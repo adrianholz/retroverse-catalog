@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008446",
+  "title": "Barbie - Pet Rescue",
+  "year": 2001,
+  "developer": "HotGen Studios",
+  "releases": [
+    {
+      "id": "RVR-0008639",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Barbie - Pet Rescue (Europe) (En,Fr,De,Es,It)",
+          "hash": "dccb2adec6b97ac35614414a427abdbb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie - Pet Rescue (USA)",
+          "hash": "bbfd881158bae49739dce7e60c6aeab2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

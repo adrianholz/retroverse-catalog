@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0051102",
+  "title": "Real Pinball",
+  "releases": [
+    {
+      "id": "RVR-0051904",
+      "system": "3do",
+      "versions": [
+        {
+          "name": "Real Pinball (Canada)",
+          "serial": "FZ-SC0801",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Real Pinball (Europe)",
+          "serial": "FZ-SE0801",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Real Pinball (USA)",
+          "serial": "FZ-SM0801",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

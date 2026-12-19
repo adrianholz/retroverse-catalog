@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016340",
+  "title": "Radiant Historia",
+  "releases": [
+    {
+      "id": "RVR-0016590",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Radiant Historia (Japan)",
+          "serial": "BRJJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Radiant Historia (USA)",
+          "serial": "BRJE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020565",
+  "title": "Disney Sing It - High School Musical 3 - Senior Year",
+  "releases": [
+    {
+      "id": "RVR-0020816",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Disney Sing It - High School Musical 3 - Senior Year (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-REYP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Sing It - High School Musical 3 - Senior Year (Scandinavia) (En,Sv,No,Da)",
+          "serial": "RVL-REYX-SCN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Sing It - High School Musical 3 - Senior Year (USA) (En,Fr,Es)",
+          "serial": "RVL-REYE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

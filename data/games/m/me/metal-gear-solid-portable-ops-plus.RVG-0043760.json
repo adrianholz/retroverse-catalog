@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0043760",
+  "title": "Metal Gear Solid - Portable Ops Plus",
+  "releases": [
+    {
+      "id": "RVR-0044424",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Metal Gear Solid - Portable Ops Plus (Asia)",
+          "serial": "ULAS-42123",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Solid - Portable Ops Plus (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-01003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Solid - Portable Ops Plus (Japan)",
+          "serial": "ULJM-05261, ULJM-05285",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Solid - Portable Ops Plus (USA)",
+          "serial": "ULUS-10290",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0051045",
+  "title": "Myst",
+  "releases": [
+    {
+      "id": "RVR-0051847",
+      "system": "3do",
+      "versions": [
+        {
+          "name": "Myst (Germany)",
+          "serial": "FZ-SG0204",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myst (Japan)",
+          "serial": "FZ-SJ0204",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myst (Japan) (Rev A)",
+          "serial": "FZ-SJ0204",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Myst (USA)",
+          "serial": "FZ-SM0204",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0004484",
+  "title": "Kevin Keegan's Player Manager",
+  "year": 1993,
+  "developer": "Anco",
+  "releases": [
+    {
+      "id": "RVR-0004513",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Kevin Keegan's Player Manager (Europe)",
+          "hash": "1c0d34fbc486fc9b9248b2bcfa02e962",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kevin Keegan's Player Manager (Europe) (Auto Demo)",
+          "hash": "ae0d2ffb5e7ddacdcd2693b090cf7e86",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kevin Keegan's Player Manager (Europe) (Demo 1)",
+          "hash": "8ec6295e97fcefe45b6e045e1281c692",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kevin Keegan's Player Manager (Europe) (Demo 2)",
+          "hash": "523e3aca4d5fe79a0e5e9c342c732b64",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

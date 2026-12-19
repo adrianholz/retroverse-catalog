@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034140",
+  "title": "25 to Life",
+  "releases": [
+    {
+      "id": "RVR-0034804",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "25 to Life (Europe)",
+          "serial": "SLES-53199",
+          "source": "libretro-database"
+        },
+        {
+          "name": "25 to Life (USA)",
+          "serial": "SLUS-21016",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

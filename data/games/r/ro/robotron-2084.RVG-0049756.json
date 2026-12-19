@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0049756",
+  "title": "Robotron 2084",
+  "developer": "Williams",
+  "releases": [
+    {
+      "id": "RVR-0050500",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Robotron 2084 (USA)",
+          "hash": "5dba5b478b7da9fd2c617e41fb5ccd31",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050584",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Robotron - 2084 (USA)",
+          "hash": "66ecaafe1b82ae68ffc96267aaf7a4d7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

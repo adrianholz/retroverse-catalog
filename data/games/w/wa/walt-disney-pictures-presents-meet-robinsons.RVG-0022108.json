@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0022108",
+  "title": "Walt Disney Pictures Presents Meet the Robinsons",
+  "releases": [
+    {
+      "id": "RVR-0022359",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Walt Disney Pictures Presents Meet the Robinsons (Europe) (En,De,Es)",
+          "serial": "RVL-RRSP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Walt Disney Pictures Presents Meet the Robinsons (Europe) (Fr,It)",
+          "serial": "RVL-RRSX-EUU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Walt Disney Pictures Presents Meet the Robinsons (USA)",
+          "serial": "RVL-RRSE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

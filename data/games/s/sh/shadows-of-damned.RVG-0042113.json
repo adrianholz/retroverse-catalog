@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042113",
+  "title": "Shadows of the Damned",
+  "releases": [
+    {
+      "id": "RVR-0042777",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Shadows of the Damned (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01276",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadows of the Damned (Japan) (En,Ja)",
+          "serial": "BLJM-60358, BLJM-60508",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadows of the Damned (USA, Asia) (En,Fr,De,Es,It)",
+          "serial": "BLAS-50346, BLUS-30653",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

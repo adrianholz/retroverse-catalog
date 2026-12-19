@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028185",
+  "title": "Army Men 3D",
+  "releases": [
+    {
+      "id": "RVR-0028849",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Army Men 3D (Europe) (En,Fr,De)",
+          "serial": "SLES-02378",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Army Men 3D (USA)",
+          "serial": "SLUS-00491, SLUS-00491CE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

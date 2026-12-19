@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0001264",
+  "title": "Robin Hood - Prince of Thieves",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0001264",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Robin Hood - Prince of Thieves (Europe)",
+          "hash": "d5929e197d51c28c81e3af76412453c6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robin Hood - Prince of Thieves (Germany)",
+          "hash": "6f1c1a5a92268747be143a3b1cd656ce",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robin Hood - Prince of Thieves (Spain)",
+          "hash": "e129736dc7f1ec1c3f6f5d42c88503ee",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robin Hood - Prince of Thieves (USA)",
+          "hash": "4a6f495b8138edfe6d91c5fab01981f2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robin Hood - Prince of Thieves (USA) (Rev 1)",
+          "hash": "7b77b9aaa40d02388609f5cc718a5528",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

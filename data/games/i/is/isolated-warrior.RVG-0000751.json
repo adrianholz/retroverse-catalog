@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000751",
+  "title": "Isolated Warrior",
+  "year": 1991,
+  "developer": "Kid",
+  "releases": [
+    {
+      "id": "RVR-0000751",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Isolated Warrior (Europe)",
+          "hash": "e57fe33cf50b62b6fe6678582c5d9e23",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Isolated Warrior (USA)",
+          "hash": "b69780b6878c050a243b8a5e9bad83b5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

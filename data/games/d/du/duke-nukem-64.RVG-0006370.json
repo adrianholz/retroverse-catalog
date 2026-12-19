@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006370",
+  "title": "Duke Nukem 64",
+  "year": 1997,
+  "developer": "Eurocom Entertainment Software",
+  "releases": [
+    {
+      "id": "RVR-0006416",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Duke Nukem 64 (Europe)",
+          "hash": "8657cba95c409b74c1f5632cbc36643f",
+          "serial": "NDNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Duke Nukem 64 (France)",
+          "hash": "e2e79c7167bdb26e176d220904739c91",
+          "serial": "NDNF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Duke Nukem 64 (USA)",
+          "hash": "c7f1a43764a26da2e43f2a36a5f76e4c",
+          "serial": "NDNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "RVG-0001551",
+  "title": "Tecmo Super Bowl",
+  "year": 1991,
+  "developer": "Tecmo",
+  "releases": [
+    {
+      "id": "RVR-0001551",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Tecmo Super Bowl (Japan)",
+          "hash": "6737ac285c67f62fb6b88598fe4a71eb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tecmo Super Bowl (USA)",
+          "hash": "f7d01adf9c430ef3db055466ecc18f58",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0005619",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Tecmo Super Bowl (Japan) (En)",
+          "hash": "c6610e7578f8d5930c4aa1358d4c2a0d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tecmo Super Bowl (USA)",
+          "hash": "a1d58582e88a5f2ccf4394a4dadebf3c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024925",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Tecmo Super Bowl (Japan) (En)",
+          "hash": "c35e1769408e09f200769300ca8da941",
+          "serial": "T-36023-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tecmo Super Bowl (USA)",
+          "hash": "bd662438c1fd5f9192772392e141cb65",
+          "serial": "T-36016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

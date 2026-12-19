@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041144",
+  "title": "Grand Theft Auto - Episodes from Liberty City",
+  "releases": [
+    {
+      "id": "RVR-0041808",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Grand Theft Auto - Episodes from Liberty City (Asia) (En,Fr,De,Es,It)",
+          "serial": "BLAS-50197",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - Episodes from Liberty City (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "BLES-00887",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - Episodes from Liberty City (Japan)",
+          "serial": "BLJM-60235, BLJM-60459",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - Episodes from Liberty City (USA, Canada) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30524, BLUS-30524GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

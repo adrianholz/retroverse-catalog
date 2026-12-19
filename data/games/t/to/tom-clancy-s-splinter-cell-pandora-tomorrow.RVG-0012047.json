@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0012047",
+  "title": "Tom Clancy's Splinter Cell - Pandora Tomorrow",
+  "year": 2004,
+  "releases": [
+    {
+      "id": "RVR-0012297",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Tom Clancy's Splinter Cell - Pandora Tomorrow (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "5dd27560673dd339f43584f8301a7364",
+          "serial": "BSLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell - Pandora Tomorrow (USA) (En,Fr,Es)",
+          "hash": "f7b81f0a57db7206a0f2486491f8a99d",
+          "serial": "BSLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002811",
+  "title": "Poke Block",
+  "releases": [
+    {
+      "id": "RVR-0002811",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Poke Block (Taiwan) (Unl)",
+          "hash": "6d2c540f53dc6f507c3fdcc27800cb97",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Poke Block (USA) (Proto) (Unl)",
+          "hash": "377d7b998756939523efd67176810c17",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0022407",
+  "title": "Columns",
+  "year": 1990,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022666",
+      "system": "mastersystem",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Columns (USA, Europe, Brazil) (En)",
+          "hash": "d443d521036d527d35926809f230106c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023415",
+      "system": "gamegear",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Columns (Japan) (En)",
+          "hash": "680682aaa9b7eae0642e4b9c4ef80f59",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Columns (Japan) (En) (Rev A)",
+          "hash": "36b33d28235b4c9439ab0f62ab1c97c4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Columns (USA, Europe, Brazil) (En)",
+          "hash": "90bd4681e3e4b07445eaf35e83b223db",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

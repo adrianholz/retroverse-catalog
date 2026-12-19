@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0043241",
+  "title": "Go! Sudoku",
+  "year": 2006,
+  "releases": [
+    {
+      "id": "RVR-0043905",
+      "system": "psp",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Go! Sudoku (Europe) (En,Fr,De,Es,It)",
+          "serial": "UCES-00152",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Go! Sudoku (USA) (En,Fr,De,Es,It)",
+          "serial": "ULUS-10095",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

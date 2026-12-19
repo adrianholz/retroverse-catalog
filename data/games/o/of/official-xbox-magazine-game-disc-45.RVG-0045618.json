@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045618",
+  "title": "Official Xbox Magazine Game Disc 45",
+  "releases": [
+    {
+      "id": "RVR-0046282",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Official Xbox Magazine Game Disc 45 (Europe) (Fr,Es,It,Pt)",
+          "serial": "IM-045",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official Xbox Magazine Game Disc 45 (UK, Australia) (En,De)",
+          "serial": "IM-045",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Official Xbox Magazine Game Disc 45 (USA)",
+          "serial": "IM-074",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

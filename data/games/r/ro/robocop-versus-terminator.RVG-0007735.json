@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007735",
+  "title": "RoboCop Versus The Terminator",
+  "developer": "Unexpected Development",
+  "releases": [
+    {
+      "id": "RVR-0007897",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "RoboCop Versus The Terminator (Europe)",
+          "hash": "c515cc92427ea1148c1d6274f803b07a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RoboCop Versus The Terminator (USA)",
+          "hash": "0e82b5210966e9eb53d5b7ef906a0f40",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030023",
+  "title": "Grand Theft Auto - Mission Pack #1 - London 1969",
+  "releases": [
+    {
+      "id": "RVR-0030687",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Grand Theft Auto - Mission Pack #1 - London 1969 (Europe) (En,De,It)",
+          "serial": "SLES-01714",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - Mission Pack #1 - London 1969 (Europe) (En,Fr,De,It) (Rev 1)",
+          "serial": "SLES-01714",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto - Mission Pack #1 - London 1969 (USA)",
+          "serial": "SLUS-00846, SLUS-00846CE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

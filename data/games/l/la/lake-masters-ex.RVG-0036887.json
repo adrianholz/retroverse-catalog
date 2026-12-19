@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036887",
+  "title": "Lake Masters EX",
+  "releases": [
+    {
+      "id": "RVR-0037551",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Lake Masters EX (Europe) (En,Fr,De)",
+          "serial": "SLES-50351",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lake Masters EX (Japan)",
+          "serial": "SLPS-20043",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lake Masters EX (Japan) (Taikenban)",
+          "serial": "SLPM-60129",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

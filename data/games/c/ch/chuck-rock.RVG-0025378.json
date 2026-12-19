@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025378",
+  "title": "Chuck Rock",
+  "releases": [
+    {
+      "id": "RVR-0026042",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Chuck Rock (Europe)",
+          "serial": "T-93045-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chuck Rock (USA)",
+          "serial": "T-06204",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

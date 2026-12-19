@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025565",
+  "title": "Time Gal",
+  "releases": [
+    {
+      "id": "RVR-0026229",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Time Gal (Europe)",
+          "serial": "4417",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Gal (Japan)",
+          "serial": "T-32114",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Gal (USA)",
+          "serial": "T-6214",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

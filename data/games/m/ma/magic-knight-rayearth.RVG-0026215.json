@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026215",
+  "title": "Magic Knight Rayearth",
+  "releases": [
+    {
+      "id": "RVR-0026879",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Magic Knight Rayearth (Japan) (4M)",
+          "serial": "GS-9058",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magic Knight Rayearth (Japan) (Genteiban) (2M, 3M)",
+          "serial": "GS-9018",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magic Knight Rayearth (USA)",
+          "serial": "T-12706H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

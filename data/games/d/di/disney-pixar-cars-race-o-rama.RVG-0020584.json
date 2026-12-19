@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020584",
+  "title": "Disney-Pixar Cars - Race-O-Rama",
+  "releases": [
+    {
+      "id": "RVR-0020835",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Disney-Pixar Cars - Race-O-Rama (Europe) (Fr,De)",
+          "serial": "RVL-R6OX-EUU-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars - Race-O-Rama (Europe, Australia) (En,Fr,Es,It)",
+          "serial": "RVL-R6OP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars - Race-O-Rama (USA) (En,Fr)",
+          "serial": "RVL-R6OE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

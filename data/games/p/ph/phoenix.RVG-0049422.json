@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049422",
+  "title": "Phoenix",
+  "developer": "Amstar Electronics",
+  "releases": [
+    {
+      "id": "RVR-0050127",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Phoenix (Europe)",
+          "hash": "fd8b4ee0d57605b35e236e814f706ff1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phoenix (USA)",
+          "hash": "7e52a95074a66640fcfde124fffd491a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

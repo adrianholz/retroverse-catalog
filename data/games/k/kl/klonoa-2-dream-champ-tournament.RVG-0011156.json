@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011156",
+  "title": "Klonoa 2 - Dream Champ Tournament",
+  "year": 2005,
+  "developer": "Now Production",
+  "releases": [
+    {
+      "id": "RVR-0011393",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Klonoa 2 - Dream Champ Tournament (USA)",
+          "hash": "cb1603c3cc3ed8a37f87b3971b0270d5",
+          "serial": "AN6E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Klonoa 2 - Dream Champ Tournament (USA) (Virtual Console)",
+          "hash": "638f157064b6f57cc30d212068857b82",
+          "serial": "AN6E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

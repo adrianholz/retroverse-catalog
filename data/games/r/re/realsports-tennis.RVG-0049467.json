@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0049467",
+  "title": "RealSports Tennis",
+  "year": 1983,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050173",
+      "system": "atari2600",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "RealSports Tennis (Europe)",
+          "hash": "13aa1f9ac4249947e4af61319d9a08f2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RealSports Tennis (USA, Europe) (En,Fr,De,Es,It)",
+          "hash": "dac5c0fe74531f077c105b396874a9f1",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050497",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "RealSports Tennis (USA)",
+          "hash": "7e683e571cbe7c77f76a1648f906b932",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003716",
+  "title": "Arcade's Greatest Hits - The Atari Collection 1",
+  "year": 1997,
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0003730",
+      "system": "snes",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Arcade's Greatest Hits - The Atari Collection 1 (Europe)",
+          "hash": "778db880d42aa2ba19adb71f69e7067e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Arcade's Greatest Hits - The Atari Collection 1 (USA)",
+          "hash": "fbf6512dcb3905a0e1847b397f0f5886",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008419",
+  "title": "Austin Powers - Oh, Behave!",
+  "year": 2000,
+  "developer": "Tarantula Studios",
+  "releases": [
+    {
+      "id": "RVR-0008612",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Austin Powers - Oh, Behave! (Europe) (En,Fr,De,Es,It)",
+          "hash": "1cdc49e8f8340c2ce27fd3f5cdd3d618",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Austin Powers - Oh, Behave! (USA)",
+          "hash": "2aba33e89caca45c9091b25a276dd4c6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035180",
+  "title": "Dino Stalker",
+  "releases": [
+    {
+      "id": "RVR-0035844",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Dino Stalker (Europe)",
+          "serial": "SLES-50930",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dino Stalker (France)",
+          "serial": "SLES-51095",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dino Stalker (Germany)",
+          "serial": "SLES-51096",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dino Stalker (USA)",
+          "serial": "SLUS-20485",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

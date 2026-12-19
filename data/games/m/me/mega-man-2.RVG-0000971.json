@@ -1,0 +1,50 @@
+{
+  "id": "RVG-0000971",
+  "title": "Mega Man 2",
+  "year": 1989,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0000971",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Mega Man 2 (Europe)",
+          "hash": "d76e9a94aebba887a6fcd1da3375f48d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man 2 (Europe) (Virtual Console)",
+          "hash": "e53ce135b59b55f7a9a5dd102f59b3fa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man 2 (USA)",
+          "hash": "0527a0ee512f69e08b8db6dc97964632",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man 2 (USA) (Capcom Town)",
+          "hash": "9f00bc285822002a711984f5f048d69e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man 2 (USA) (Virtual Console)",
+          "hash": "0c78dfe8e90fb8f3eed022ff01126ad3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man 2 (USA) (iam8bit)",
+          "hash": "36c7080956cbb4424f08698cc91f1ab4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man 2 (World) (Mega Man Legacy Collection)",
+          "hash": "37f2c36ce7592f1e16b3434b3985c497",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

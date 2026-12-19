@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040693",
+  "title": "Cabela's Dangerous Hunts 2011",
+  "releases": [
+    {
+      "id": "RVR-0041357",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Cabela's Dangerous Hunts 2011 (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01112",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cabela's Dangerous Hunts 2011 (USA) (FW3.42)",
+          "serial": "BLUS-30563",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cabela's Dangerous Hunts 2011 (USA) (FW3.50)",
+          "serial": "BLUS-30563",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

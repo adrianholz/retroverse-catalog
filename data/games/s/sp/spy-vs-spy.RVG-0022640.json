@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022640",
+  "title": "Spy vs Spy",
+  "year": 1985,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022908",
+      "system": "mastersystem",
+      "year": 1985,
+      "versions": [
+        {
+          "name": "Spy vs Spy (Japan) (En)",
+          "hash": "2a6ee78e2617886fe540dcb8a1500e90",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spy vs Spy (USA, Europe, Brazil) (En)",
+          "hash": "c6adc5db40d0db75c9c167e4bb2ed918",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

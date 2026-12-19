@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015166",
+  "title": "Mario & Sonic at the Olympic Winter Games",
+  "releases": [
+    {
+      "id": "RVR-0015416",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Mario & Sonic at the Olympic Winter Games (Europe) (En,Fr,De,Es,It)",
+          "serial": "COLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario & Sonic at the Olympic Winter Games (USA) (En,Fr,Es)",
+          "serial": "COLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006369",
+  "title": "Duke Nukem - Zero Hour",
+  "year": 1999,
+  "developer": "Eurocom Entertainment Software",
+  "releases": [
+    {
+      "id": "RVR-0006415",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Duke Nukem - Zero Hour (Europe)",
+          "hash": "86e98aaca0d90bf744da090539ba4ad8",
+          "serial": "NDZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Duke Nukem - Zero Hour (France)",
+          "hash": "e2b73feb0843874ea831a2e0076fcb72",
+          "serial": "NDZF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Duke Nukem - Zero Hour (USA)",
+          "hash": "026789d47db5fe202a76f89797b33ac7",
+          "serial": "NDZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

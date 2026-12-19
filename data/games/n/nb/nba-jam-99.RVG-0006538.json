@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006538",
+  "title": "NBA Jam 99",
+  "year": 1998,
+  "developer": "Iguana West",
+  "releases": [
+    {
+      "id": "RVR-0006584",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "NBA Jam 99 (Europe)",
+          "hash": "be72be370bc0a76d403ff2b9ed2a9173",
+          "serial": "NB9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Jam 99 (USA)",
+          "hash": "adbe5ca10f659af2be712038e8522704",
+          "serial": "NB9E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

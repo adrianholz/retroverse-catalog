@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000659",
+  "title": "Heavy Barrel",
+  "year": 1990,
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0000659",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Heavy Barrel (Japan) (En)",
+          "hash": "2f310da1fbeee828a93f0cd0cce01fec",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heavy Barrel (USA)",
+          "hash": "0ae012c45606e0dcd6af51ec4dad20b5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

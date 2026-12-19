@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016311",
+  "title": "Puzzler Collection",
+  "releases": [
+    {
+      "id": "RVR-0016561",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Puzzler Collection (Europe)",
+          "serial": "CPCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puzzler Collection (Europe) (Fr,De,Es,It,Nl)",
+          "serial": "CPCX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puzzler Collection (USA)",
+          "serial": "CPCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

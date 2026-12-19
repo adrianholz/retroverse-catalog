@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017212",
+  "title": "Tomb Raider - Underworld",
+  "releases": [
+    {
+      "id": "RVR-0017462",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Tomb Raider - Underworld (Europe) (En,Es,It)",
+          "serial": "YX8X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider - Underworld (Europe) (En,Fr,De,Nl)",
+          "serial": "YX8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider - Underworld (USA) (En,Fr,Es)",
+          "serial": "YX8E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

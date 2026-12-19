@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0024065",
+  "title": "Pele!",
+  "developer": "Radical Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0024628",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Pele! (USA, Europe)",
+          "hash": "0b71940ba552e76ff16ac6e9cf619f0d",
+          "serial": "T-119046-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pele! (USA, Europe) (Sample)",
+          "hash": "80b30c06742f931cafaf92d965aa6328",
+          "serial": "ACLD???-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

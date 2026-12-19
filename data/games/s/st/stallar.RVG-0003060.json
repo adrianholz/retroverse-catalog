@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003060",
+  "title": "Stallar",
+  "releases": [
+    {
+      "id": "RVR-0003060",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Stallar (World) (Demo 1) (Ludum Dare 50) (Aftermarket) (Unl)",
+          "hash": "eb317986c97b94473530c19bfadcf4ee",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stallar (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "c0f1685ab4cf4f9a1891ecc00f4f1fd5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

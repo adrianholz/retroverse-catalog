@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0006338",
+  "title": "Cruis'n USA",
+  "year": 1996,
+  "developer": "Leland Interactive Media",
+  "releases": [
+    {
+      "id": "RVR-0006384",
+      "system": "n64",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Cruis'n USA (Europe)",
+          "hash": "69cd5ba6bc9310b9e37ccb1bc6bd16ad",
+          "serial": "NCUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cruis'n USA (USA)",
+          "hash": "00a3e885f8d899646228a21d946b2102",
+          "serial": "NCUE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cruis'n USA (USA) (Rev 1)",
+          "hash": "45fc88e2ba6711f25f0de988e719df29",
+          "serial": "NCUE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cruis'n USA (USA) (Rev 2)",
+          "hash": "2838a9018ad2bcb8b7f6161c746a1b71",
+          "serial": "NCUE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cruis'n USA (USA) (Wii Virtual Console)",
+          "hash": "41ca21bd737e16ba81168982b74276f1",
+          "serial": "NCUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040800",
+  "title": "Darksiders II",
+  "releases": [
+    {
+      "id": "RVR-0041464",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Darksiders II (Asia) (En,Fr)",
+          "serial": "BLAS-50490",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Darksiders II (Europe) (En,Fr,De,Es,It,Nl,Pl,Ru)",
+          "serial": "BLES-01597",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Darksiders II (Japan) (En,Ja)",
+          "serial": "BLJS-10199",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Darksiders II (USA) (En,Fr)",
+          "serial": "BLUS-30829",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041355",
+  "title": "Killzone 2",
+  "releases": [
+    {
+      "id": "RVR-0042019",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Killzone 2 (Asia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko,Pl,Ru)",
+          "serial": "BCAS-20066, BCKS-10151",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killzone 2 (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCES-00081",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killzone 2 (Japan) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko,Pl,Ru)",
+          "serial": "BCJS-30032, BCJS-70016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killzone 2 (USA) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "BCUS-98116",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

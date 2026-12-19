@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0050146",
+  "title": "Kasumi Ninja",
+  "year": 1994,
+  "developer": "Hand Made Software",
+  "releases": [
+    {
+      "id": "RVR-0050936",
+      "system": "jaguar",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Kasumi Ninja (World)",
+          "hash": "079b8059f4fc99a0e7a4c929c13f0f00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kasumi Ninja (World)",
+          "hash": "7ad345dbfa5a7cd66b579b2dffa6ddd0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

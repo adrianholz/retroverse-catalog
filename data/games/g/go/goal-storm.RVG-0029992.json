@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029992",
+  "title": "Goal Storm",
+  "releases": [
+    {
+      "id": "RVR-0030656",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Goal Storm (Europe)",
+          "serial": "SLES-00069",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Goal Storm (USA)",
+          "serial": "SLUS-00055",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

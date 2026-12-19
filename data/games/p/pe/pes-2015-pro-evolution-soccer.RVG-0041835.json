@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041835",
+  "title": "PES 2015 - Pro Evolution Soccer",
+  "releases": [
+    {
+      "id": "RVR-0042499",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "PES 2015 - Pro Evolution Soccer (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,Ru,El,Tr)",
+          "serial": "BLES-02088/E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2015 - Pro Evolution Soccer (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31480",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

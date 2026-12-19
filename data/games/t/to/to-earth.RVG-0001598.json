@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0001598",
+  "title": "To the Earth",
+  "year": 1989,
+  "releases": [
+    {
+      "id": "RVR-0001598",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "To the Earth (Europe)",
+          "hash": "11c1b98bfe1ee53501eefad912bebdc8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "To the Earth (USA)",
+          "hash": "6e2a277a37c123d4279d2a9741847da4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

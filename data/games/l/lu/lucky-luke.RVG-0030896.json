@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030896",
+  "title": "Lucky Luke",
+  "releases": [
+    {
+      "id": "RVR-0031560",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Lucky Luke (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-00943",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lucky Luke (Japan)",
+          "serial": "SLPS-01674",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lucky Luke (USA)",
+          "serial": "SLUS-00719",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

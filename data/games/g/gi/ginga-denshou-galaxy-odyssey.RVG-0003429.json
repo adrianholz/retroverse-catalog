@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003429",
+  "title": "Ginga Denshou - Galaxy Odyssey",
+  "year": 1986,
+  "developer": "Imagineer",
+  "releases": [
+    {
+      "id": "RVR-0003435",
+      "system": "fds",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Ginga Denshou - Galaxy Odyssey (Japan)",
+          "hash": "9b93834739bfdf9b536c461892588085",
+          "serial": "GIN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ginga Denshou - Galaxy Odyssey (Japan) (Rev 1) (Possible Proto)",
+          "hash": "2d5856800ce56d4990dda73d47401e38",
+          "serial": "GIN",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

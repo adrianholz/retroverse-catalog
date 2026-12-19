@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0007654",
+  "title": "Pocket Monsters - Pikachu",
+  "year": 1998,
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0007810",
+      "system": "gb",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Pocket Monsters - Pikachu (Japan) (Rev 1) (SGB Enhanced)",
+          "hash": "96c1f411671b6e1761cf31884dde0dbb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Monsters - Pikachu (Japan) (Rev 2) (SGB Enhanced)",
+          "hash": "5d9c071cf6eb5f3a697bbcd9311b4d04",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Monsters - Pikachu (Japan) (Rev 3) (SGB Enhanced)",
+          "hash": "90ae2ea218f8e21afa678c6a4e7b6013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Monsters - Pikachu (Japan) (SGB Enhanced)",
+          "hash": "aa13e886a47fd473da63b7d5ddf2828d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

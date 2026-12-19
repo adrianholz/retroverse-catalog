@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031079",
+  "title": "Mega Man X5",
+  "releases": [
+    {
+      "id": "RVR-0031743",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Mega Man X5 (Europe)",
+          "serial": "SLES-03557",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man X5 (USA)",
+          "serial": "SLUS-01334",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

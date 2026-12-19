@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004711",
+  "title": "Mohawk & Headphone Jack",
+  "year": 1996,
+  "developer": "Black Pearl Software",
+  "releases": [
+    {
+      "id": "RVR-0004741",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Mohawk & Headphone Jack (Europe)",
+          "hash": "290174186ce28989e71334e1263cdeec",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mohawk & Headphone Jack (USA)",
+          "hash": "c8f9800d07e9f8aa4fe983d23a948a74",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

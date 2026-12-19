@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000110",
+  "title": "Bad Street Brawler",
+  "year": 1989,
+  "developer": "Beam Software",
+  "releases": [
+    {
+      "id": "RVR-0000110",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Bad Street Brawler (USA)",
+          "hash": "0c00d53cae957081e1c203ece3549ce9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bad Street Brawler (World) (Evercade)",
+          "hash": "658220b6a9f74aee139ef2aa3359ce03",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

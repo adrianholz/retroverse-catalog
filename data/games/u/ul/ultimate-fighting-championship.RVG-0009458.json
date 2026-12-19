@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009458",
+  "title": "Ultimate Fighting Championship",
+  "year": 2000,
+  "developer": "Fluid Studios",
+  "releases": [
+    {
+      "id": "RVR-0009679",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Ultimate Fighting Championship (Europe)",
+          "hash": "65bd155f47eade36f7bd446cf58b9bdb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Fighting Championship (USA)",
+          "hash": "8268ae026f73e834f52ee8291bb125b8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

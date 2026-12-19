@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047671",
+  "title": "Shaun White Skateboarding",
+  "releases": [
+    {
+      "id": "RVR-0048335",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Shaun White Skateboarding (Japan)",
+          "serial": "US-2095",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shaun White Skateboarding (UK)",
+          "serial": "US-2095",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shaun White Skateboarding (USA, Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Pl)",
+          "serial": "US-2095",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

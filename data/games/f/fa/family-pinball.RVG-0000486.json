@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000486",
+  "title": "Family Pinball",
+  "year": 1989,
+  "developer": "Kindle Imagine Develop",
+  "releases": [
+    {
+      "id": "RVR-0000486",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Family Pinball (Japan)",
+          "hash": "9e4976a3357492471a303e9c35bf6a73",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Family Pinball (Japan) (Namcot Collection)",
+          "hash": "587b3fdd5e91ea831444edceda781b28",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

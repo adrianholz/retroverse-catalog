@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044161",
+  "title": "Resistance - Retribution",
+  "releases": [
+    {
+      "id": "RVR-0044825",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Resistance - Retribution (Europe) (En,Fr,De,Es,It)",
+          "serial": "UCES-01184",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resistance - Retribution (Korea) (En,Ja,Fr,Es)",
+          "serial": "UCKS-45113",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resistance - Retribution (USA) (En,Fr,Es)",
+          "serial": "UCUS-98668",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

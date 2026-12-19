@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0014810",
+  "title": "Korg DS-10 Synthesizer",
+  "releases": [
+    {
+      "id": "RVR-0015060",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Korg DS-10 Synthesizer (Europe) (En,Fr,De,Es,It)",
+          "serial": "YJ9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Korg DS-10 Synthesizer (Japan) (En)",
+          "serial": "YJ9J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Korg DS-10 Synthesizer (USA)",
+          "serial": "YJ9E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Korg DS-10+ Synthesizer (Japan) (En,Ja) (NDSi Enhanced)",
+          "serial": "VKGJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Korg DS-10+ Synthesizer (USA) (NDSi Enhanced)",
+          "serial": "VKGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

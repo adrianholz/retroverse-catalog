@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0000972",
+  "title": "Mega Man 3",
+  "year": 1990,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0000972",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Mega Man 3 (Europe)",
+          "hash": "1915ab3bcb63a95317e4b796dda885f7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man 3 (Europe) (Rev 1)",
+          "hash": "c9587dc91a3f9a3b9bc409bae0639d19",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man 3 (Europe) (Rev 1) (Virtual Console)",
+          "hash": "6e973e5485eb5c96bcf311cb7fba5cb4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man 3 (USA)",
+          "hash": "4a53b6f58067d62c9a43404fe835dd5c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man 3 (USA) (Virtual Console)",
+          "hash": "c50008f1ac86fae8d083232cdd3001a5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man 3 (World) (Mega Man Legacy Collection)",
+          "hash": "5266687de215e790b2008284402f3917",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

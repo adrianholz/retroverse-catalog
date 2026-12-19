@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0000937",
+  "title": "Mahjong",
+  "year": 1983,
+  "releases": [
+    {
+      "id": "RVR-0000937",
+      "system": "nes",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Mahjong (Japan)",
+          "hash": "7297f8ff0ca0796a13c1548ab5fcafa2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mahjong (Japan) (Rev 1)",
+          "hash": "251a9334f4c0d5b44f4cd8be92d059c7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mahjong (Japan) (Rev 2)",
+          "hash": "38abeee1b7148a5ff13f8f2ef6ab22e9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mahjong (Japan) (Rev 2) (Animal Crossing)",
+          "hash": "0033972cb952bbbc4f04217decdaf3a7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

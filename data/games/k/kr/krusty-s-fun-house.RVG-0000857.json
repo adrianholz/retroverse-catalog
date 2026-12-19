@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0000857",
+  "title": "Krusty's Fun House",
+  "year": 1992,
+  "developer": "Audiogenic Software",
+  "releases": [
+    {
+      "id": "RVR-0000857",
+      "system": "nes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Krusty's Fun House (Europe)",
+          "hash": "8a8b5d9125f4606d9f742105a437957e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Krusty's Fun House (USA)",
+          "hash": "d5bd700fd278481bd61192bdbd0b667f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007496",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Krusty's Fun House (USA, Europe)",
+          "hash": "38b05e5167a24089cb18cc95e3911019",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023528",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Krusty's Fun House (USA, Europe)",
+          "hash": "46be87d97e42dceef816dd7a6ad4d018",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

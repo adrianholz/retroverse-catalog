@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032321",
+  "title": "Resident Evil - Survivor",
+  "releases": [
+    {
+      "id": "RVR-0032985",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Resident Evil - Survivor (Europe)",
+          "serial": "SLES-02732",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil - Survivor (France)",
+          "serial": "SLES-02744",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil - Survivor (USA)",
+          "serial": "SLUS-01087",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

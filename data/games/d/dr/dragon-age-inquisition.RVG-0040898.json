@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040898",
+  "title": "Dragon Age - Inquisition",
+  "releases": [
+    {
+      "id": "RVR-0041562",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dragon Age - Inquisition (Brazil) (En,Pt)",
+          "serial": "BLUS-31515",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Age - Inquisition (Europe) (En,Fr,De,Es,It,Pl,Ru)",
+          "serial": "BLES-01657",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Age - Inquisition (Japan)",
+          "serial": "BLJM-61204, BLJM-61212",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Age - Inquisition (USA) (En,Fr,Es)",
+          "serial": "BLUS-30997",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

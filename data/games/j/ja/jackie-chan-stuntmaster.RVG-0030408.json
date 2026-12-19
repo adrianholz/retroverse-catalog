@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030408",
+  "title": "Jackie Chan Stuntmaster",
+  "releases": [
+    {
+      "id": "RVR-0031072",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Jackie Chan Stuntmaster (Europe)",
+          "serial": "SCES-01444",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jackie Chan Stuntmaster (Europe) (Recalled)",
+          "serial": "SCES-01444",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jackie Chan Stuntmaster (USA)",
+          "serial": "SLUS-00684",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

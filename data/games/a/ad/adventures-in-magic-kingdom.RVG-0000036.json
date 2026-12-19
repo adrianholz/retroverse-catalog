@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000036",
+  "title": "Adventures in the Magic Kingdom",
+  "year": 1990,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0000036",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Adventures in the Magic Kingdom (Europe)",
+          "hash": "54291a0dfbde21d3ed69b81171fb1e7d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Adventures in the Magic Kingdom (USA)",
+          "hash": "c1eda7b38bd8fb314285ddcc766a2458",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

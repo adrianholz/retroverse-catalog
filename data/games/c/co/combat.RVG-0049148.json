@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049148",
+  "title": "Combat",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0049844",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Combat (Europe)",
+          "hash": "e8aa36e3d49e9bfa654c25dcc19c74e6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Combat (USA, Europe) (Atari Anthology)",
+          "hash": "0d213ac07d3be0d51d3084769bebac17",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

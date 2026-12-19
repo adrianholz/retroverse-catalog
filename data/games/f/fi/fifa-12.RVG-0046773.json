@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0046773",
+  "title": "FIFA 12",
+  "releases": [
+    {
+      "id": "RVR-0047437",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "FIFA 12 (Europe) (De,It,Hu)",
+          "serial": "EA-2407",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 12 (Europe) (En,Es,Sv,No,Da)",
+          "serial": "EA-2407",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 12 (Europe, Asia) (En,Fr,Nl)",
+          "serial": "EA-2407",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA 12 (Russia) (Pl,Ru,Cs)",
+          "serial": "EA-2407",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

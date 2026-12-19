@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0049223",
+  "title": "Fathom",
+  "year": 1983,
+  "developer": "Imagic",
+  "releases": [
+    {
+      "id": "RVR-0049924",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Fathom (USA)",
+          "hash": "0b55399cf640a2a00ba72dd155a0c140",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053177",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Fathom (USA)",
+          "hash": "43d37801db445b5411488ac399bbc20c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053342",
+      "system": "intellivision",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Fathom (USA, Europe)",
+          "hash": "c13b1e3b0d33908c0fc073f2032d9be9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049134",
+  "title": "The Challenge of.... NEXAR",
+  "developer": "Sirius",
+  "releases": [
+    {
+      "id": "RVR-0049830",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Challenge of.... NEXAR, The (Europe)",
+          "hash": "1da2da7974d2ca73a823523f82f517b3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Challenge of.... NEXAR, The (USA)",
+          "hash": "5d799bfa9e1e7b6224877162accada0d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

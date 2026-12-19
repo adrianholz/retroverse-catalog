@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001243",
+  "title": "Raid on Bungeling Bay",
+  "year": 1985,
+  "developer": "Brøderbund Software",
+  "releases": [
+    {
+      "id": "RVR-0001243",
+      "system": "nes",
+      "year": 1985,
+      "versions": [
+        {
+          "name": "Raid on Bungeling Bay (Japan)",
+          "hash": "d53f2561124194f5162f00acf4dab8fd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Raid on Bungeling Bay (Japan) (En) (Rev 1)",
+          "hash": "7725a1c09e67b387b0bd7d9ecefe6cfd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Raid on Bungeling Bay (USA)",
+          "hash": "b0f0b0cc14958d30e89d06af182e7cd5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017331",
+  "title": "Trioncube",
+  "releases": [
+    {
+      "id": "RVR-0017582",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Trioncube (Europe) (En,Fr,De,Es,It)",
+          "serial": "A3OP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Trioncube (USA)",
+          "serial": "A3OE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

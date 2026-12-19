@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045105",
+  "title": "DreamWorks Madagascar",
+  "releases": [
+    {
+      "id": "RVR-0045769",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "DreamWorks Madagascar (Europe) (Fr,De,Es,Nl)",
+          "serial": "AV-059",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Madagascar (Italy)",
+          "serial": "AV-059",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Madagascar (USA, Europe)",
+          "serial": "AV-059",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0009571",
+  "title": "4 in 1 + 8 in 1",
+  "developer": "Sachen",
+  "releases": [
+    {
+      "id": "RVR-0009793",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "4 in 1 + 8 in 1 (World) (4B-001, 4B-009, 8B-001, Sachen) (Unl)",
+          "hash": "ba2f38d5c6b03aa44d892b56395a683b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "4 in 1 + 8 in 1 (World) (4B-002, 4B-004, 8B-002, Sachen) (Unl)",
+          "hash": "37f4ad4a7baed1ed6eb62787734c00ae",
+          "source": "libretro-database"
+        },
+        {
+          "name": "4 in 1 + 8 in 1 (World) (4B-005, 4B-006, 8B-003, Sachen) (Unl)",
+          "hash": "cb2f61ea9d959f7270eec59a5eb51aff",
+          "source": "libretro-database"
+        },
+        {
+          "name": "4 in 1 + 8 in 1 (World) (4B-007, 4B-008, 8B-004, Sachen) (Unl)",
+          "hash": "af8e059196fcdd29cc0fc417d3abf9ff",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

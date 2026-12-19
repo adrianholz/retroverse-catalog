@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028519",
+  "title": "Bushido Blade",
+  "releases": [
+    {
+      "id": "RVR-0029183",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Bushido Blade (Europe)",
+          "serial": "SCES-00899",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bushido Blade (Japan)",
+          "serial": "SLPM-86020, SLPM-87403",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bushido Blade (USA)",
+          "serial": "SCUS-94180",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

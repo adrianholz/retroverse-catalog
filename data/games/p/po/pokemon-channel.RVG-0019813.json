@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019813",
+  "title": "Pokemon Channel",
+  "releases": [
+    {
+      "id": "RVR-0020064",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Pokemon Channel (Australia)",
+          "serial": "DL-DOL-GPAU-AUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Channel (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GPAP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Channel (USA)",
+          "serial": "DL-DOL-GPAE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

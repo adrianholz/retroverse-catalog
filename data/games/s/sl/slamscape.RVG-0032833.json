@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032833",
+  "title": "Slamscape",
+  "releases": [
+    {
+      "id": "RVR-0033497",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Slamscape (Europe)",
+          "serial": "SLES-00427",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Slamscape (USA)",
+          "serial": "SLUS-00080",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

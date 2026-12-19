@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044201",
+  "title": "SOCOM - U.S. Navy SEALs - Fireteam Bravo",
+  "releases": [
+    {
+      "id": "RVR-0044865",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "SOCOM - U.S. Navy SEALs - Fireteam Bravo (Europe) (En,Fr,De,Es,It)",
+          "serial": "UCES-00038",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SOCOM - U.S. Navy SEALs - Fireteam Bravo (Korea)",
+          "serial": "UCKS-45021, UCKS-45061",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SOCOM - U.S. Navy SEALs - Fireteam Bravo (USA)",
+          "serial": "UCUS-98615",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

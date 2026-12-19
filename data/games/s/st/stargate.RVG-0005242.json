@@ -1,0 +1,60 @@
+{
+  "id": "RVG-0005242",
+  "title": "Stargate",
+  "year": 1994,
+  "developer": "Probe Software",
+  "releases": [
+    {
+      "id": "RVR-0005281",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Stargate (Europe) (En,Fr,De)",
+          "hash": "5325f84fd73b16f43258a49757763df5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stargate (Japan)",
+          "hash": "6ccb5974e77e47959fd13056d8b92f2f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stargate (USA)",
+          "hash": "8d4249cf09bb6e63a7ef4b80d05da2ad",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023702",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Stargate (World)",
+          "hash": "b24361360667c2730ae9cbe9004b54d0",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024857",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Stargate (USA, Europe)",
+          "hash": "b78fa5e007f119440cacc063493b5084",
+          "serial": "T-81396-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stargate (USA, Europe) (Sample) (NGen)",
+          "hash": "5c1856bdac58e3996737260764038047",
+          "serial": "T-81396-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

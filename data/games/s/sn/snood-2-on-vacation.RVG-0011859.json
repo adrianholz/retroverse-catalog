@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011859",
+  "title": "Snood 2 - On Vacation",
+  "year": 2005,
+  "developer": "Rebellion",
+  "releases": [
+    {
+      "id": "RVR-0012107",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Snood 2 - On Vacation (Europe) (En,Fr,De,Es,It)",
+          "hash": "1205d76449958f1d204f380499c7cfff",
+          "serial": "B2VP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Snood 2 - On Vacation (USA)",
+          "hash": "1d15cd3454a3566dc51d9321563d8c12",
+          "serial": "B2VE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

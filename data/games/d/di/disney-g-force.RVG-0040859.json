@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0040859",
+  "title": "Disney G-Force",
+  "releases": [
+    {
+      "id": "RVR-0041523",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Disney G-Force (Europe) (De,It)",
+          "serial": "BLES-00573",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney G-Force (Europe) (En,Fr,Es,Nl)",
+          "serial": "BLES-00572",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney G-Force (Russia)",
+          "serial": "BLES-00575",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney G-Force (Scandinavia) (En,Sv,No,Da)",
+          "serial": "BLES-00574",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney G-Force (USA) (En,Fr,Es)",
+          "serial": "BLUS-30354",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

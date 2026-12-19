@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0032243",
+  "title": "Rage Racer",
+  "releases": [
+    {
+      "id": "RVR-0032907",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Rage Racer (Europe)",
+          "serial": "SCES-00650",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rage Racer (Japan)",
+          "serial": "SLPS-00600",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rage Racer (Japan) (Rev 1)",
+          "serial": "SLPS-00600",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rage Racer (USA)",
+          "serial": "SLUS-00403",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

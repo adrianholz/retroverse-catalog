@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023862",
+  "title": "John Madden Football '93",
+  "developer": "Electronic Arts",
+  "releases": [
+    {
+      "id": "RVR-0024366",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "John Madden Football '93 (USA, Europe)",
+          "hash": "5046a4926046bcd2df4ff64b9cabb155",
+          "serial": "T-50446-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "John Madden Football '93 (USA, Europe) (Rev 1)",
+          "hash": "2e4cd50db602ce319740b4007149ba7f",
+          "serial": "T-50446-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

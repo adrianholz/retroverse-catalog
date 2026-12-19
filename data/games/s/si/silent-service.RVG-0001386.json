@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001386",
+  "title": "Silent Service",
+  "year": 1989,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0001386",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Silent Service (Europe)",
+          "hash": "bc2ef8eb3da2ee4aa087a18bab0f8900",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Service (USA)",
+          "hash": "b1ecb18ff1c741658d8e9afb6a7b0baa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Service (USA) (Rev 1)",
+          "hash": "c278e2e24b65e6bc04ce042a224e8081",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0037594",
+  "title": "Need for Speed - Carbon",
+  "releases": [
+    {
+      "id": "RVR-0038258",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Need for Speed - Carbon (Europe) (En,Nl,Sv,Da,Fi,Pl,Cs,Hu)",
+          "serial": "SLES-54322",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Carbon (Europe) (Es,It)",
+          "serial": "SLES-54323",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Carbon (Europe) (Fr,De)",
+          "serial": "SLES-54493",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Carbon (Europe, Australia)",
+          "serial": "SLES-54321",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Carbon (Japan)",
+          "serial": "SLPM-55061, SLPM-66617, SLPM-66869",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Carbon (Russia)",
+          "serial": "SLES-54324",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Carbon (USA, Canada)",
+          "serial": "SLUS-21493, SLUS-21493GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

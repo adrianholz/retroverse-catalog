@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042368",
+  "title": "TimeShift",
+  "releases": [
+    {
+      "id": "RVR-0043032",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "TimeShift (Europe) (En,Fr,Es,It)",
+          "serial": "BLES-00159",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TimeShift (Germany)",
+          "serial": "BLES-00160",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TimeShift (USA) (v01.01)",
+          "serial": "BLUS-30090",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TimeShift (USA) (v01.02)",
+          "serial": "BLUS-30090",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

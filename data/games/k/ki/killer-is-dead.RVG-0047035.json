@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047035",
+  "title": "Killer Is Dead",
+  "releases": [
+    {
+      "id": "RVR-0047699",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Killer Is Dead (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "VW-2006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killer Is Dead (Japan) (En,Ja)",
+          "serial": "VW-2006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killer Is Dead (USA)",
+          "serial": "VW-2006",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

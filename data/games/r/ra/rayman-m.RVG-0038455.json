@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038455",
+  "title": "Rayman M",
+  "releases": [
+    {
+      "id": "RVR-0039119",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Rayman M (Europe) (En,Fr,De,Es,It) (v1.02)",
+          "serial": "SLES-50457",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman M (Europe) (En,Fr,De,Es,It) (v2.00)",
+          "serial": "SLES-50457, SLES-504573",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

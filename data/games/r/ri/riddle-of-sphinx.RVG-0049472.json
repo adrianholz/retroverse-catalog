@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049472",
+  "title": "Riddle of the Sphinx",
+  "developer": "Imagic",
+  "releases": [
+    {
+      "id": "RVR-0050178",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Riddle of the Sphinx (Europe)",
+          "hash": "083e7cae41a874b2f9b61736c37d2ffe",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Riddle of the Sphinx (USA)",
+          "hash": "a995b6cbdb1f0433abc74050808590e6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

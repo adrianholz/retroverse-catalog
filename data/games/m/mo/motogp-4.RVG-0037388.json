@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037388",
+  "title": "MotoGP 4",
+  "releases": [
+    {
+      "id": "RVR-0038052",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "MotoGP 4 (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SCES-52892",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotoGP 4 (Japan)",
+          "serial": "SLPS-25561",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MotoGP 4 (USA)",
+          "serial": "SLUS-21159",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

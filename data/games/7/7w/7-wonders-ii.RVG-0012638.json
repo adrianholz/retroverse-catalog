@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0012638",
+  "title": "7 Wonders II",
+  "releases": [
+    {
+      "id": "RVR-0012888",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "7 Wonders II (Europe)",
+          "serial": "B7WP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "7 Wonders II (Europe) (En,Fr)",
+          "serial": "B7WX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "7 Wonders II (Germany)",
+          "serial": "B7WD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "7 Wonders II (USA)",
+          "serial": "B7WE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

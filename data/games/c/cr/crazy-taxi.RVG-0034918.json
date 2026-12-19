@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0034918",
+  "title": "Crazy Taxi",
+  "releases": [
+    {
+      "id": "RVR-0035582",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Crazy Taxi (Europe, Australia) (En,Fr,De,Es)",
+          "serial": "SLES-50215",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crazy Taxi (Japan)",
+          "serial": "SLPM-62102",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crazy Taxi (USA)",
+          "serial": "SLUS-20202",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crazy Taxi (USA) (Greatest Hits)",
+          "serial": "SLUS-20202GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

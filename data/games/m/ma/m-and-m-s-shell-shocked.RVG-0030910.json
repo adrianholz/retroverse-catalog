@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0030910",
+  "title": "M&M's - Shell Shocked",
+  "releases": [
+    {
+      "id": "RVR-0031574",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "M&M's - Shell Shocked (Europe)",
+          "serial": "SLES-03999",
+          "source": "libretro-database"
+        },
+        {
+          "name": "M&M's - Shell Shocked (France)",
+          "serial": "SLES-04001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "M&M's - Shell Shocked (Germany)",
+          "serial": "SLES-04002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "M&M's - Shell Shocked (USA)",
+          "serial": "SLUS-01306",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001044",
+  "title": "Monster in My Pocket",
+  "year": 1992,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0001044",
+      "system": "nes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Monster in My Pocket (Europe)",
+          "hash": "33427756c0c58fe934f13fc408ac7ec2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster in My Pocket (USA)",
+          "hash": "ac30d59eab5e2240eb5c6c53f41ec49b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

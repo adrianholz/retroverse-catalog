@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0010732",
+  "title": "Dynasty Warriors Advance",
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0010963",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Dynasty Warriors Advance (Europe) (En,Fr,De,Es,It)",
+          "hash": "e36e394b1d44b3c50cd8630d54da9e4d",
+          "serial": "B36P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dynasty Warriors Advance (USA)",
+          "hash": "2a2661cbc8e3891864fdc1d34f9d1c9b",
+          "serial": "B36E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

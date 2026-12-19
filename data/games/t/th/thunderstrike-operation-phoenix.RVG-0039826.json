@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039826",
+  "title": "Thunderstrike - Operation Phoenix",
+  "releases": [
+    {
+      "id": "RVR-0040490",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Thunderstrike - Operation Phoenix (Asia)",
+          "serial": "SCPS-55008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thunderstrike - Operation Phoenix (USA) (v1.00)",
+          "serial": "SLUS-20232",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thunderstrike - Operation Phoenix (USA) (v2.00)",
+          "serial": "SLUS-20232",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

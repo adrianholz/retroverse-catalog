@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0049632",
+  "title": "Tomarc the Barbarian",
+  "year": 1984,
+  "developer": "Xonox",
+  "releases": [
+    {
+      "id": "RVR-0050339",
+      "system": "atari2600",
+      "year": 1984,
+      "versions": [
+        {
+          "name": "Tomarc the Barbarian (USA)",
+          "hash": "32dcd1b535f564ee38143a70a8146efe",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053272",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "TOMARC the Barbarian (USA)",
+          "hash": "05bb27ab721b0cfd8ce5157102f73e39",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035614",
+  "title": "The Fast and the Furious",
+  "releases": [
+    {
+      "id": "RVR-0036278",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Fast and the Furious, The (Europe)",
+          "serial": "SLES-54483",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fast and the Furious, The (USA) (v1.01)",
+          "serial": "SLUS-21449",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fast and the Furious, The (USA) (v3.00)",
+          "serial": "SLUS-21449",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

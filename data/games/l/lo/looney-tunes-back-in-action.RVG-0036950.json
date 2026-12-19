@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036950",
+  "title": "Looney Tunes - Back in Action",
+  "releases": [
+    {
+      "id": "RVR-0037614",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Looney Tunes - Back in Action (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51794",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Looney Tunes - Back in Action (USA)",
+          "serial": "SLUS-20853",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

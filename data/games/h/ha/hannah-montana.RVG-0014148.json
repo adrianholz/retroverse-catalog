@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0014148",
+  "title": "Hannah Montana",
+  "releases": [
+    {
+      "id": "RVR-0014398",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Hannah Montana (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "AHNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hannah Montana (USA)",
+          "serial": "AHNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

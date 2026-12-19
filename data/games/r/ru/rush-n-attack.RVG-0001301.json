@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001301",
+  "title": "Rush'n Attack",
+  "year": 1987,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0001301",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Rush'n Attack (Europe)",
+          "hash": "9b06a7a8fcc6ac399f397e962a947c96",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rush'n Attack (USA)",
+          "hash": "0b423bf38720009871742388b9414878",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

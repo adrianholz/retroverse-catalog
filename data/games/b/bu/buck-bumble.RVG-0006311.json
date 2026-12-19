@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006311",
+  "title": "Buck Bumble",
+  "year": 1998,
+  "developer": "Argonaut Software",
+  "releases": [
+    {
+      "id": "RVR-0006357",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Buck Bumble (Europe) (En,Fr,De,Es,It)",
+          "hash": "a2e4be02876cb0f0d1e925ff95090c96",
+          "serial": "NBLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buck Bumble (Japan)",
+          "hash": "aee981977d8f069003574cd10a268d47",
+          "serial": "NBLJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buck Bumble (USA)",
+          "hash": "41417fce2b37eaae787c5a845a0015c4",
+          "serial": "NBLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

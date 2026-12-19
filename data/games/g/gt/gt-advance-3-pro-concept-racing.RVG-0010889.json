@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010889",
+  "title": "GT Advance 3 - Pro Concept Racing",
+  "year": 2002,
+  "developer": "MTO",
+  "releases": [
+    {
+      "id": "RVR-0011123",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "GT Advance 3 - Pro Concept Racing (Europe)",
+          "hash": "df7b1d5fb2f71445497feabf7babb8ef",
+          "serial": "A2GP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GT Advance 3 - Pro Concept Racing (USA)",
+          "hash": "c283484d8f35b059bbff9e4d852c5420",
+          "serial": "A2GE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

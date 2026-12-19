@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025363",
+  "title": "Batman Returns",
+  "releases": [
+    {
+      "id": "RVR-0026027",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Batman Returns (Europe)",
+          "serial": "4401",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Batman Returns (USA)",
+          "serial": "4401",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

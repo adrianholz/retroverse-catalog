@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019604",
+  "title": "The Legend of Zelda - Collector's Edition",
+  "releases": [
+    {
+      "id": "RVR-0019855",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Legend of Zelda, The - Collector's Edition (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-PZLP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend of Zelda, The - Collector's Edition (USA, Canada)",
+          "serial": "DL-DOL-PZLE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

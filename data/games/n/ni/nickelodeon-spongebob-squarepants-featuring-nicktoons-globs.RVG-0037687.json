@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0037687",
+  "title": "Nickelodeon SpongeBob SquarePants featuring Nicktoons - Globs of Doom",
+  "releases": [
+    {
+      "id": "RVR-0038351",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Nickelodeon SpongeBob SquarePants featuring Nicktoons - Globs of Doom (Australia)",
+          "serial": "SLES-55402/ANZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon SpongeBob SquarePants featuring Nicktoons - Globs of Doom (Europe) (De,Es,It)",
+          "serial": "SLES-55272",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon SpongeBob SquarePants featuring Nicktoons - Globs of Doom (Europe) (En,Fr)",
+          "serial": "SLES-55271",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon SpongeBob SquarePants featuring Nicktoons - Globs of Doom (USA)",
+          "serial": "SLUS-21818",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

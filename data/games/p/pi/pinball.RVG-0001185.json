@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0001185",
+  "title": "Pinball",
+  "releases": [
+    {
+      "id": "RVR-0001185",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Pinball (Europe, Asia) (En)",
+          "hash": "4380e5b9edab63b677a6dfa11a39ec71",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pinball (Japan) (En) (Animal Crossing)",
+          "hash": "438b82eeb85cfff7936ec83730da1ff0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pinball (Japan, USA) (En)",
+          "hash": "ad809323fe92d0e083bf77ccecae462e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pinball (Japan, USA) (En) (Animal Crossing)",
+          "hash": "bfab5f738adb919f1ba389f5c38deb67",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pinball (USA) (e-Reader)",
+          "hash": "af0b15298bbee2946a8caf0028048a58",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

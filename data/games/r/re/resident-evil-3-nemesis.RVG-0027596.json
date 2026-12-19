@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027596",
+  "title": "Resident Evil 3 - Nemesis",
+  "releases": [
+    {
+      "id": "RVR-0028260",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Resident Evil 3 - Nemesis (Europe)",
+          "serial": "T-7021D-05, T-7021D-56",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 3 - Nemesis (Europe) (Fr,Es)",
+          "serial": "T-7021D-72",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 3 - Nemesis (Germany)",
+          "serial": "T-7021D-18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 3 - Nemesis (USA)",
+          "serial": "T-1220N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

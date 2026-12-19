@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010944",
+  "title": "Golden Sun - The Lost Age",
+  "year": 2003,
+  "developer": "Camelot Software Planning",
+  "releases": [
+    {
+      "id": "RVR-0011178",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Golden Sun - The Lost Age (USA, Europe)",
+          "hash": "8efe8b2aaed97149e897570cd123ff6e",
+          "serial": "AGFE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golden Sun - The Lost Age (USA, Europe) (Virtual Console)",
+          "hash": "3730141d2551bea28ffeeded3996a62e",
+          "serial": "AGFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

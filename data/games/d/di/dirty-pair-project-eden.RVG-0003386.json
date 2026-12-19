@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003386",
+  "title": "Dirty Pair - Project Eden",
+  "year": 1987,
+  "developer": "Daiei Seisakusho",
+  "releases": [
+    {
+      "id": "RVR-0003390",
+      "system": "fds",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Dirty Pair - Project Eden (Japan)",
+          "hash": "3339fe118797d085a272f89578f83dd4",
+          "serial": "DPR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dirty Pair - Project Eden (Japan) (Rev 1) (Disk Writer)",
+          "hash": "4722edf5caa94b134dbaf7d62b854283",
+          "serial": "DPR",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

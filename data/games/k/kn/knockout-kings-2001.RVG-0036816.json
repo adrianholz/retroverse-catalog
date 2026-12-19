@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0036816",
+  "title": "Knockout Kings 2001",
+  "releases": [
+    {
+      "id": "RVR-0037480",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Knockout Kings 2001 (Europe)",
+          "serial": "SLES-50128",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Knockout Kings 2001 (France)",
+          "serial": "SLES-50129",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Knockout Kings 2001 (Germany)",
+          "serial": "SLES-50130",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Knockout Kings 2001 (Japan)",
+          "serial": "SLPS-20095",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Knockout Kings 2001 (USA)",
+          "serial": "SLUS-20150",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

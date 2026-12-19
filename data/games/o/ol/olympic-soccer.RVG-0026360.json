@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0026360",
+  "title": "Olympic Soccer",
+  "releases": [
+    {
+      "id": "RVR-0027024",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Olympic Soccer (Europe) (En,Fr,De,Es,It)",
+          "serial": "T-7904H-09, T-7904H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Olympic Soccer (Germany)",
+          "serial": "T-07904H-18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Olympic Soccer (Japan)",
+          "serial": "T-7304G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Olympic Soccer (USA)",
+          "serial": "T-7904H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

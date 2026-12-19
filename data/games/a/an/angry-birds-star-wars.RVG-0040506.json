@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040506",
+  "title": "Angry Birds Star Wars",
+  "releases": [
+    {
+      "id": "RVR-0041170",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Angry Birds Star Wars (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01943",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Angry Birds Star Wars (Europe) (Ru,Ar)",
+          "serial": "BLES-01960",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Angry Birds Star Wars (USA, Canada) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31273",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

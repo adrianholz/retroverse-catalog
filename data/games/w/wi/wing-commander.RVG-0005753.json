@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0005753",
+  "title": "Wing Commander",
+  "year": 1992,
+  "developer": "Origin Systems",
+  "releases": [
+    {
+      "id": "RVR-0005797",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Wing Commander (Europe)",
+          "hash": "a8f7acbe9dfee7efc3e581a445238c50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wing Commander (Germany)",
+          "hash": "dfbc169b9927f0e8881857889ec9811e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wing Commander (Germany) (Rev 1)",
+          "hash": "a1b7c3a1f75ea9b385263b181117770c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wing Commander (Japan)",
+          "hash": "0a8c257612b2e42624dc81ac8fbaf03e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wing Commander (USA)",
+          "hash": "19c9a9f9e6835bd2879d8c9bad3830ad",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

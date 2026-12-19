@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004068",
+  "title": "Eek! The Cat",
+  "year": 1994,
+  "developer": "RedOctane",
+  "releases": [
+    {
+      "id": "RVR-0004091",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Eek! The Cat (Europe)",
+          "hash": "af7367f02a1aaff00816b7a833e59624",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eek! The Cat (USA)",
+          "hash": "93051005958b352dd3ebd2d0545df15e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0043231",
+  "title": "Ghostbusters - The Video Game",
+  "year": 2009,
+  "releases": [
+    {
+      "id": "RVR-0043895",
+      "system": "psp",
+      "year": 2009,
+      "versions": [
+        {
+          "name": "Ghostbusters - The Video Game (Europe) (En,Fr,Es,Nl)",
+          "serial": "UCES-01276",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghostbusters - The Video Game (Europe) (Fr,De,It)",
+          "serial": "UCES-01321",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ghostbusters - The Video Game (USA)",
+          "serial": "ULUS-10486",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

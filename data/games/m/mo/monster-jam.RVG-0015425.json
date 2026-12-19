@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015425",
+  "title": "Monster Jam",
+  "releases": [
+    {
+      "id": "RVR-0015675",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Monster Jam (Europe) (Fr,De,Es,It)",
+          "serial": "YMOX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Jam (USA)",
+          "serial": "YMOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Jam (United Kingdom)",
+          "serial": "YMOP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

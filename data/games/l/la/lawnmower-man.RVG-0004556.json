@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0004556",
+  "title": "The Lawnmower Man",
+  "year": 1993,
+  "developer": "Sales Curve Interactive",
+  "releases": [
+    {
+      "id": "RVR-0004585",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Lawnmower Man, The (Europe)",
+          "hash": "c8a0016e08b1f233e19fd128bf375c44",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lawnmower Man, The (USA)",
+          "hash": "c72a0d2030b6b9cdfe94d64b75753dd7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007504",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Lawnmower Man, The (Europe)",
+          "hash": "0bd1cf9c439b7095a64b4f76a5d16021",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lawnmower Man, The (USA) (Proto 1) (Not For Resale)",
+          "hash": "bc4576a905da6160758264e6b070f8d0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lawnmower Man, The (USA) (Proto 2) (1993-11-10)",
+          "hash": "02069fbf36f31f5d01adc1ac4d9d0770",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

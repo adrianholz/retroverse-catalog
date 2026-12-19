@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036742",
+  "title": "KimiKiss",
+  "releases": [
+    {
+      "id": "RVR-0037406",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "KimiKiss (Japan)",
+          "serial": "SLPS-25643",
+          "source": "libretro-database"
+        },
+        {
+          "name": "KimiKiss (Japan) (ebKore Plus)",
+          "serial": "SLPS-25850",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

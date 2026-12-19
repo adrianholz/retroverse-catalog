@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012071",
+  "title": "Totally Spies!",
+  "year": 2005,
+  "developer": "Mistic Software",
+  "releases": [
+    {
+      "id": "RVR-0012321",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Totally Spies! (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "39e615ddc9695deb0dab06dbd98b7841",
+          "serial": "BTUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Totally Spies! (USA)",
+          "hash": "0309e2dda3ec19ee11c2afb0c22ff3ef",
+          "serial": "BTUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "RVG-0001001",
+  "title": "Mickey's Adventure in Numberland",
+  "year": 1994,
+  "developer": "Beam Software",
+  "releases": [
+    {
+      "id": "RVR-0001001",
+      "system": "nes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Mickey's Adventure in Numberland (USA)",
+          "hash": "0c2871619f49701e398135e32e5b2381",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

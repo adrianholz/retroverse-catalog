@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0037206",
+  "title": "Medal of Honor - Rising Sun",
+  "releases": [
+    {
+      "id": "RVR-0037870",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Medal of Honor - Rising Sun (Asia)",
+          "serial": "SLAJ-25030",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Rising Sun (Europe, Australia) (En,It,Nl,Sv,Da)",
+          "serial": "SLES-51873",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Rising Sun (Germany)",
+          "serial": "SLES-51875-P/GER",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Rising Sun (Japan)",
+          "serial": "SLPM-55002, SLPM-65469, SLPM-65757",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Rising Sun (Korea)",
+          "serial": "SLKA-25140",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Rising Sun (Spain)",
+          "serial": "SLES-51876",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Rising Sun (USA)",
+          "serial": "SLUS-20753, SLUS-20753GH, SLUS-20753P3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

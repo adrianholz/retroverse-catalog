@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007504",
+  "title": "Mortal Kombat 3",
+  "year": 1995,
+  "developer": "Midway",
+  "releases": [
+    {
+      "id": "RVR-0007639",
+      "system": "gb",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Mortal Kombat 3 (Europe)",
+          "hash": "2aff6ad314aa6833e558f2b8b8cdac91",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mortal Kombat 3 (USA, Europe)",
+          "hash": "c19d61e31d6aebc12abf80d628a7bd09",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

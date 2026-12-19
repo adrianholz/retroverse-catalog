@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039362",
+  "title": "Sonic Gems Collection",
+  "releases": [
+    {
+      "id": "RVR-0040026",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Sonic Gems Collection (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-53350",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Gems Collection (Japan) (En,Ja)",
+          "serial": "SLPM-66074",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Gems Collection (Korea)",
+          "serial": "SLKA-25308",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

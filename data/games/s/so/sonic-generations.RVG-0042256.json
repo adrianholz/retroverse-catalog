@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0042256",
+  "title": "Sonic Generations",
+  "releases": [
+    {
+      "id": "RVR-0042920",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Sonic Generations (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLES-01236",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Generations (USA, Asia) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLAS-50405, BLUS-30612, BLUS-30612GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

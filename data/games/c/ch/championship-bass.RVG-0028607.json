@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028607",
+  "title": "Championship Bass",
+  "releases": [
+    {
+      "id": "RVR-0029271",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Championship Bass (Europe)",
+          "serial": "SLES-02775",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Championship Bass (Japan)",
+          "serial": "SLPS-02674",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Championship Bass (USA)",
+          "serial": "SLUS-01084",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

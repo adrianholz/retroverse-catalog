@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047829",
+  "title": "Tom Clancy's H.A.W.X. 2",
+  "releases": [
+    {
+      "id": "RVR-0048493",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Tom Clancy's H.A.W.X. 2 (Japan) (En,Ja)",
+          "serial": "US-2120",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's H.A.W.X. 2 (UK, Russia)",
+          "serial": "US-2120",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's H.A.W.X. 2 (USA, Europe) (En,Fr,De,Es,It,Pl)",
+          "serial": "US-2120",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

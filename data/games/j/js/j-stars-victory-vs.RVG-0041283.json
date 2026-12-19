@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041283",
+  "title": "J-Stars Victory Vs",
+  "releases": [
+    {
+      "id": "RVR-0041947",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "J-Stars Victory Vs (Japan)",
+          "serial": "BLJS-10258",
+          "source": "libretro-database"
+        },
+        {
+          "name": "J-Stars Victory Vs+ (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-02136",
+          "source": "libretro-database"
+        },
+        {
+          "name": "J-Stars Victory Vs+ (USA) (En,Fr,Es)",
+          "serial": "BLUS-31519",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

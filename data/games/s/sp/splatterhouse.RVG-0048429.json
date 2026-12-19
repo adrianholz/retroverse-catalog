@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048429",
+  "title": "Splatterhouse",
+  "year": 1990,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0049117",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Splatterhouse (Japan) (En)",
+          "hash": "ea2eaf7aa11a639d13a6119dd3c3f6dc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Splatterhouse (USA)",
+          "hash": "f6690ec0f440ced641718d6bc52e3fbd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

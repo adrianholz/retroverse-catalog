@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007056",
+  "title": "Donkey Kong Land III",
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0007143",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Donkey Kong Land III (USA, Europe) (Rev 1) (SGB Enhanced)",
+          "hash": "333444e90c0bfb99c4ff89fdcb920fe4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong Land III (USA, Europe) (SGB Enhanced)",
+          "hash": "2e46072ce2416feb18f4bd1e9943546c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

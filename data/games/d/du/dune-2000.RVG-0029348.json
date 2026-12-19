@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0029348",
+  "title": "Dune 2000",
+  "releases": [
+    {
+      "id": "RVR-0030012",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Dune 2000 (Europe)",
+          "serial": "SLES-02247",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dune 2000 (France)",
+          "serial": "SLES-02248",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dune 2000 (Germany)",
+          "serial": "SLES-02249",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dune 2000 (USA)",
+          "serial": "SLUS-00973",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

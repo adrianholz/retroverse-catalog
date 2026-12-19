@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031758",
+  "title": "PaRappa the Rapper",
+  "releases": [
+    {
+      "id": "RVR-0032422",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "PaRappa the Rapper (Asia) (En,Ja,Fr,De,Es,It,Zh)",
+          "serial": "SCPS-45051",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PaRappa the Rapper (Japan)",
+          "serial": "SCPS-18002, SCPS-91070, SCPS-91307",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PaRappa the Rapper (USA) (En,Fr,De,Es,It)",
+          "serial": "SCUS-94183",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

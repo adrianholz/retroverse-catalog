@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000291",
+  "title": "Conflict",
+  "year": 1989,
+  "developer": "Vic Tokai",
+  "releases": [
+    {
+      "id": "RVR-0000291",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Conflict (Japan)",
+          "hash": "49e851e8da7b552ba88dba61a64c94f2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Conflict (USA)",
+          "hash": "f6f7a8ef4b9c2f0ab1066272b47a5000",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

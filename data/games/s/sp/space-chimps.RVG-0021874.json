@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021874",
+  "title": "Space Chimps",
+  "releases": [
+    {
+      "id": "RVR-0022125",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Space Chimps (Europe) (En,Es)",
+          "serial": "RVL-RP9X-EUU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Chimps (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RP9P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Chimps (USA) (En,Fr)",
+          "serial": "RVL-RP9E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

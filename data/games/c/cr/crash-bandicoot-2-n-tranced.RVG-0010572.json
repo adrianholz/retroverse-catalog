@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010572",
+  "title": "Crash Bandicoot 2 - N-Tranced",
+  "year": 2003,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0010801",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Crash Bandicoot 2 - N-Tranced (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "03beecd053b2ddf56341a6a981c561fc",
+          "serial": "AC8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash Bandicoot 2 - N-Tranced (USA)",
+          "hash": "617b2b2590e2925228dbdb162b05d6f6",
+          "serial": "AC8E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

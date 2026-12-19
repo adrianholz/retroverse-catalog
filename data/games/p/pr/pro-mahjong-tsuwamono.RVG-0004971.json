@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004971",
+  "title": "Pro Mahjong Tsuwamono",
+  "year": 1997,
+  "developer": "Culture Brain",
+  "releases": [
+    {
+      "id": "RVR-0005004",
+      "system": "snes",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Pro Mahjong Tsuwamono (Japan)",
+          "hash": "836437c26b4fa24defc32f9c350849b6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pro Mahjong Tsuwamono (Japan) (Renkaban)",
+          "hash": "2ee8d8407a5d9b65453617230403ea33",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

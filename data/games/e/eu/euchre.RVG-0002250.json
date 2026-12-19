@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002250",
+  "title": "Euchre",
+  "releases": [
+    {
+      "id": "RVR-0002250",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Euchre (World) (NESDev 2018) (Aftermarket) (Unl)",
+          "hash": "62a535bf01fc2f58c3d1310ffef86723",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euchre (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "7df982e438db67c206e229d4bc05f717",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

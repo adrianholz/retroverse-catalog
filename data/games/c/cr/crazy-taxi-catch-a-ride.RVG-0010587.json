@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010587",
+  "title": "Crazy Taxi - Catch a Ride",
+  "year": 2003,
+  "developer": "Graphic State Games",
+  "releases": [
+    {
+      "id": "RVR-0010816",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Crazy Taxi - Catch a Ride (Europe) (En,Fr,De,Es,It)",
+          "hash": "603470cb171bc53491b0a8643f1302ef",
+          "serial": "A3CP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crazy Taxi - Catch a Ride (USA)",
+          "hash": "8bcf4e0da6be539f2099c683ff897b43",
+          "serial": "A3CE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

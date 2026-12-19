@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039499",
+  "title": "Street Hoops",
+  "releases": [
+    {
+      "id": "RVR-0040163",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Street Hoops (Europe, Australia)",
+          "serial": "SLES-50862",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Street Hoops (USA)",
+          "serial": "SLUS-20299",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012167",
+  "title": "WinX Club - Quest for the Codex",
+  "year": 2006,
+  "developer": "Powerhead Games",
+  "releases": [
+    {
+      "id": "RVR-0012417",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "WinX Club - Quest for the Codex (Europe) (En,Fr,De,Es,It)",
+          "hash": "978e59b7362c79193131a35c277e07c0",
+          "serial": "BWVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WinX Club - Quest for the Codex (USA)",
+          "hash": "6b99728fa21d6c6442bd1ebe919affa7",
+          "serial": "BWVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

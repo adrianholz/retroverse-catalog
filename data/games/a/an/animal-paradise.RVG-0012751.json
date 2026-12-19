@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0012751",
+  "title": "Animal Paradise",
+  "releases": [
+    {
+      "id": "RVR-0013001",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Animal Paradise (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "A8DP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Animal Paradise (USA) (En,Fr,Es)",
+          "serial": "CPRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

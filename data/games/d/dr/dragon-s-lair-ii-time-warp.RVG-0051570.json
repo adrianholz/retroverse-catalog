@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0051570",
+  "title": "Dragon's Lair II - Time Warp",
+  "releases": [
+    {
+      "id": "RVR-0052372",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Dragon's Lair II - Time Warp (Europe)",
+          "serial": "810-0125, 810-0127",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon's Lair II - Time Warp (USA)",
+          "serial": "310-690-139-2, 310690139-2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon's Lair II - Time Warp (USA) (Alt 2)",
+          "serial": "310-690-139-2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon's Lair II - Time Warp (USA) (Alt)",
+          "serial": "310-690-139-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

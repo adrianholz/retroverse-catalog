@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0009509",
+  "title": "Xtreme Wheels",
+  "year": 2000,
+  "developer": "Spike Co",
+  "releases": [
+    {
+      "id": "RVR-0009731",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Xtreme Wheels (Europe)",
+          "hash": "90d9ddb15cc652fcd3a158a54ece8808",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xtreme Wheels (Japan) (Possible Proto) (NP)",
+          "hash": "ae0a7c2524b627b354098078def54f18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xtreme Wheels (USA)",
+          "hash": "9f28e403eb338a7457f54dee7a6f443e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

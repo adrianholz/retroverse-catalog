@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026214",
+  "title": "Magic Carpet",
+  "releases": [
+    {
+      "id": "RVR-0026878",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Magic Carpet (Europe) (En,Fr,De,Es,Sv)",
+          "serial": "T-5006H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magic Carpet (Japan)",
+          "serial": "T-10611G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magic Carpet (USA)",
+          "serial": "T-5006H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

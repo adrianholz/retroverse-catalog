@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009023",
+  "title": "The Mummy Returns",
+  "year": 2001,
+  "developer": "Game Brains",
+  "releases": [
+    {
+      "id": "RVR-0009238",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Mummy Returns, The (Europe) (En,Fr,De,Es,It)",
+          "hash": "ee4fc61afd79c8a20e57fa04f49ad1b3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mummy Returns, The (USA)",
+          "hash": "b03138ad381d8581f245ca6ff88f9ef8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

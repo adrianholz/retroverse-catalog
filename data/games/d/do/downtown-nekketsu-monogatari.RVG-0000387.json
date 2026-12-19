@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0000387",
+  "title": "Downtown - Nekketsu Monogatari",
+  "year": 1989,
+  "releases": [
+    {
+      "id": "RVR-0000387",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Downtown - Nekketsu Monogatari (Japan)",
+          "hash": "229f875862a572ee0fbebaa48acc4937",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Downtown - Nekketsu Monogatari (Japan) (Virtual Console)",
+          "hash": "de1c18d43ea912119d3fd16d0a0183a7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

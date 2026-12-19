@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022594",
+  "title": "RoboCop Versus The Terminator",
+  "developer": "NMS Software",
+  "releases": [
+    {
+      "id": "RVR-0022861",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "RoboCop Versus The Terminator (Europe, Brazil) (En)",
+          "hash": "7e29ab7dae0049e1e3944af7da2757fb",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023649",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "RoboCop Versus The Terminator (USA, Europe)",
+          "hash": "d19dc027e7aff95a1abfd0db074e1cf2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "RVG-0003687",
+  "title": "Aladdin",
+  "year": 1993,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0003700",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Aladdin (Europe)",
+          "hash": "4d426a7ed36cd7ef896e31cdd48ed24e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aladdin (France)",
+          "hash": "61a86aee5792eaf64a04bcb30257d985",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aladdin (Germany)",
+          "hash": "01aa89137b747dc68e108234b4973afa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aladdin (Japan)",
+          "hash": "12da508b745c4402641ddc95028fd677",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aladdin (Spain)",
+          "hash": "6b09f8c51e5c989d950f9510f1f73224",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aladdin (USA)",
+          "hash": "8e00910312b30663768d907114d301c2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aladdin (World) (Disney Classic Games)",
+          "hash": "96d395b194695181fa249b88fa410412",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0010535",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Aladdin (Europe) (En,Fr,De,Es)",
+          "hash": "8ed4304e943b553f8ff3abc1e66ea91e",
+          "serial": "BADP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aladdin (Japan)",
+          "hash": "70245e4d52cfb1af2533fedc6191dcb5",
+          "serial": "AJ6J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aladdin (USA) (En,Fr,De,Es)",
+          "hash": "4bda2a3e0249dfd09330dabc3aa20978",
+          "serial": "BADE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

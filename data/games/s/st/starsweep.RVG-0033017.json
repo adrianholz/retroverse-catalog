@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033017",
+  "title": "StarSweep",
+  "releases": [
+    {
+      "id": "RVR-0033681",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "StarSweep (Europe)",
+          "serial": "SLES-02921",
+          "source": "libretro-database"
+        },
+        {
+          "name": "StarSweep (Japan)",
+          "serial": "SLPS-01040",
+          "source": "libretro-database"
+        },
+        {
+          "name": "StarSweep (Japan) (Demo 1)",
+          "serial": "SLPM-80136",
+          "source": "libretro-database"
+        },
+        {
+          "name": "StarSweep (Japan) (Demo 2)",
+          "serial": "SLPM-80151",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

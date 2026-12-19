@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041542",
+  "title": "Minecraft - PlayStation 3 Edition",
+  "releases": [
+    {
+      "id": "RVR-0042206",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Minecraft - PlayStation 3 Edition (Europe, Australia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko,Pl,Ru,Tr)",
+          "serial": "BLES-01976",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Minecraft - PlayStation 3 Edition (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Zh,Ko,Pl,Ru,Tr)",
+          "serial": "BCUS-3000385, BLUS-31426",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

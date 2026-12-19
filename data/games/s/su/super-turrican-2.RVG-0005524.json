@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005524",
+  "title": "Super Turrican 2",
+  "year": 1995,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0005563",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Super Turrican 2 (Europe)",
+          "hash": "d1e0d498d4a59721b7d3b643d22a78eb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Turrican 2 (USA)",
+          "hash": "635243459310d48bf42e27e5f692e236",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Turrican 2 (USA) (Strictly Limited Games)",
+          "hash": "b6c714958f719c0d9daac204c12763ca",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

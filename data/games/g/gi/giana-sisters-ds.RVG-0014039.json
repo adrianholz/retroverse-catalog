@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0014039",
+  "title": "Giana Sisters DS",
+  "releases": [
+    {
+      "id": "RVR-0014289",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Giana Sisters DS (Europe) (En,Fr,De,Es,It)",
+          "serial": "CYYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Giana Sisters DS (USA)",
+          "serial": "BZIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

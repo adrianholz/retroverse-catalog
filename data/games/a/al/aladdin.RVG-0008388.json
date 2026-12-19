@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008388",
+  "title": "Aladdin",
+  "year": 2000,
+  "developer": "Virgin",
+  "releases": [
+    {
+      "id": "RVR-0008580",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Aladdin (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "bad95d30c38a92e7906feecb6d6bd272",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aladdin (USA)",
+          "hash": "644c2c3cf2dc2e3fce741844e497a18f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

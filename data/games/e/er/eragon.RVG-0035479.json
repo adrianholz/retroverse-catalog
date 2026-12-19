@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035479",
+  "title": "Eragon",
+  "releases": [
+    {
+      "id": "RVR-0036143",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Eragon (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-54159",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eragon (Russia)",
+          "serial": "SLES-54160",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eragon (USA)",
+          "serial": "SLUS-21322",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

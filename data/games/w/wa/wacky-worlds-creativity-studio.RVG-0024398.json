@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024398",
+  "title": "Wacky Worlds Creativity Studio",
+  "year": 1994,
+  "developer": "Jar Head Games",
+  "releases": [
+    {
+      "id": "RVR-0025032",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Wacky Worlds Creativity Studio (USA)",
+          "hash": "def151887d5fd58b778df4ee077192c6",
+          "serial": "MK-1713-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wacky Worlds Creativity Studio (USA) (Sega Channel)",
+          "hash": "081f65232caba220f2653261a30caca1",
+          "serial": "MK-1713-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024575",
+  "title": "Deer Hunter",
+  "releases": [
+    {
+      "id": "RVR-0025222",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Deer Hunter (Russia) (Aftermarket) (Unl)",
+          "hash": "7460ebc6648ec4db75e2a8842886e042",
+          "serial": "0200211-11",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Deer Hunter (Russia) (Aftermarket) (Unl) (Alt)",
+          "hash": "e8283b24cd551a420414c16733d286d5",
+          "serial": "0200211-09",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

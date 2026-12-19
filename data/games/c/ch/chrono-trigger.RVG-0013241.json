@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0013241",
+  "title": "Chrono Trigger",
+  "year": 2008,
+  "developer": "Square Enix",
+  "releases": [
+    {
+      "id": "RVR-0013491",
+      "system": "nds",
+      "year": 2008,
+      "versions": [
+        {
+          "name": "Chrono Trigger (Europe) (En,Fr)",
+          "serial": "YQUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chrono Trigger (Japan) (En,Ja)",
+          "serial": "YQUJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chrono Trigger (USA) (En,Fr)",
+          "serial": "YQUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

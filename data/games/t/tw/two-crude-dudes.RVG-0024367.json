@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0024367",
+  "title": "Two Crude Dudes",
+  "year": 1992,
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0024994",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Two Crude Dudes (Europe)",
+          "hash": "716c52cde8c209d3c3abd54b9d00d132",
+          "serial": "MK-1141",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Two Crude Dudes (USA)",
+          "hash": "36f90726fa2158885d5265bb4b50c8ee",
+          "serial": "T-13026-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Two Crude Dudes (World) (Evercade)",
+          "hash": "3f201d36a3620c38a8a440188dee837f",
+          "serial": "T-13026-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

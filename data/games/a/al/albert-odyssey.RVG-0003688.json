@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0003688",
+  "title": "Albert Odyssey",
+  "year": 1993,
+  "developer": "Tokai Engineering",
+  "releases": [
+    {
+      "id": "RVR-0003701",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Albert Odyssey (Japan)",
+          "hash": "8822eb60ec69ede557c3294bae005b32",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Albert Odyssey (Japan) (8-23)",
+          "hash": "f016b4eab7a1bde71864bb909971a888",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Albert Odyssey (Japan) (Rev 1)",
+          "hash": "0b34ddd5c3426ef7113841b130910cc4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

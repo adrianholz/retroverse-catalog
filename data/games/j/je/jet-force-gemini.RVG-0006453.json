@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006453",
+  "title": "Jet Force Gemini",
+  "year": 1999,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0006499",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Jet Force Gemini (Europe) (En,Fr,De,Es)",
+          "hash": "baaf237e71aa7526c9b2f01c08b68a53",
+          "serial": "NJFP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jet Force Gemini (USA)",
+          "hash": "772cc6eab2620d2d3cdc17bbc26c4f68",
+          "serial": "NJFE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

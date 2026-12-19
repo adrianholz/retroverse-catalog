@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019838",
+  "title": "Rally Championship",
+  "releases": [
+    {
+      "id": "RVR-0020089",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Rally Championship (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "DL-DOL-GRAP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rally Championship (USA)",
+          "serial": "DL-DOL-GRAE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

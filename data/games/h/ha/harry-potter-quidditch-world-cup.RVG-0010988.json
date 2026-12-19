@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010988",
+  "title": "Harry Potter - Quidditch World Cup",
+  "year": 2003,
+  "developer": "Magic Pockets",
+  "releases": [
+    {
+      "id": "RVR-0011222",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Harry Potter - Quidditch World Cup (Japan)",
+          "hash": "bcd9c88dff944b4a2174bc238a628e76",
+          "serial": "BHPJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter - Quidditch World Cup (USA, Europe) (En,Fr,De,Es,It,Nl,Da)",
+          "hash": "211f243e032b967e01ff97907b29f56a",
+          "serial": "BHPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

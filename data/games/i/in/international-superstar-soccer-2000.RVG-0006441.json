@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0006441",
+  "title": "International Superstar Soccer 2000",
+  "year": 2000,
+  "developer": "Konami Computer Entertainment Osaka",
+  "releases": [
+    {
+      "id": "RVR-0006487",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "International Superstar Soccer 2000 (Europe) (En,De)",
+          "hash": "9f101b6f6bef4f267deb5c6c37a24b97",
+          "serial": "NISX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "International Superstar Soccer 2000 (Europe) (Fr,It)",
+          "hash": "cc2be97a16744860fae8a94611479c4c",
+          "serial": "NISY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "International Superstar Soccer 2000 (USA) (En,Es)",
+          "hash": "23a4ed8d79882594206173b1d476f0e9",
+          "serial": "NISE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "International Superstar Soccer 2000 (USA) (En,Es) (Rev 1)",
+          "hash": "de9498be76134bd066aa714ce2c71a16",
+          "serial": "NISE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

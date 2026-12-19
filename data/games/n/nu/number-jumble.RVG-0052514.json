@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0052514",
+  "title": "Number Jumble",
+  "year": 1983,
+  "developer": "Mattel Electronics",
+  "releases": [
+    {
+      "id": "RVR-0053390",
+      "system": "intellivision",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Number Jumble (USA) (Proto)",
+          "hash": "f11987699a66c59ac874a50a5d905647",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Number Jumble (USA) (Proto) (Intellivision Lives!)",
+          "hash": "294473b9091ca56382522b5843877256",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

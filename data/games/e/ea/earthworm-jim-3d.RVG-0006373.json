@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006373",
+  "title": "Earthworm Jim 3D",
+  "year": 1999,
+  "developer": "VIS Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0006419",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Earthworm Jim 3D (Europe) (En,Fr,De,Es,It)",
+          "hash": "bf2df4b86faa2181a7acfe2643fa2293",
+          "serial": "NJMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Earthworm Jim 3D (USA)",
+          "hash": "980dfb38ad9a883119de135f45b7db36",
+          "serial": "NJME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

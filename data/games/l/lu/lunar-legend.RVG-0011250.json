@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011250",
+  "title": "Lunar Legend",
+  "year": 2002,
+  "developer": "Game Arts",
+  "releases": [
+    {
+      "id": "RVR-0011487",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Lunar Legend (Japan)",
+          "hash": "1e087998d7f24a69579d107f7671f7db",
+          "serial": "ALNJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lunar Legend (USA)",
+          "hash": "ae5ee35f0aadf386cb6918a2d83f5a3b",
+          "serial": "ALNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

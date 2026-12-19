@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000691",
+  "title": "Home Alone",
+  "year": 1991,
+  "developer": "Bethesda Softworks",
+  "releases": [
+    {
+      "id": "RVR-0000691",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Home Alone (USA)",
+          "hash": "b1759492f6c18682f43d465e831f1419",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Home Alone (USA) (Rev 1)",
+          "hash": "a4c7d9fd8c0691644039b9ed3f9701db",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

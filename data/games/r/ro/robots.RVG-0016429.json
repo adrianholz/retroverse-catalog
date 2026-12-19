@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016429",
+  "title": "Robots",
+  "releases": [
+    {
+      "id": "RVR-0016679",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Robots (Europe) (En,Fr,De,Es,It)",
+          "serial": "ARBP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robots (Japan)",
+          "serial": "ARBJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robots (USA)",
+          "serial": "ARBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

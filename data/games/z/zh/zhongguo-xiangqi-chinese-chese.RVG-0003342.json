@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003342",
+  "title": "Zhongguo Xiangqi - Chinese Chese",
+  "releases": [
+    {
+      "id": "RVR-0003342",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Zhongguo Xiangqi - Chinese Chese (Asia) (Extract) (Unl)",
+          "hash": "58ab861e5e93dc47f40ec1be604f6f8f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zhongguo Xiangqi - Chinese Chese (Asia) (TXC) (Extract) (Unl)",
+          "hash": "9540143fd68832fa1f90714be28e3d40",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zhongguo Xiangqi - Chinese Chese (China) (Unl)",
+          "hash": "20c9c9be71f15618f652f40bf2079618",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

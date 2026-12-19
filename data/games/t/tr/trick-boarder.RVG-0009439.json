@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009439",
+  "title": "Trick Boarder",
+  "year": 2000,
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0009660",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Trick Boarder (Europe)",
+          "hash": "2400e6b73383221778c0d83eb0a1ebd4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Trick Boarder (USA)",
+          "hash": "fb3c040f2cc720ee26f9744e55371d07",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048219",
+  "title": "Cyber Core",
+  "year": 1990,
+  "developer": "Alfa System",
+  "releases": [
+    {
+      "id": "RVR-0048888",
+      "system": "pcengine",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Cyber Core (Japan) (En)",
+          "hash": "a389bc9609008c30a1eb5c6eb983751c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cyber-Core (USA)",
+          "hash": "c16b1aee2d7023b410dd5e513c4aec0b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

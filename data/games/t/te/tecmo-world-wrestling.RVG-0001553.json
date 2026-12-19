@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001553",
+  "title": "Tecmo World Wrestling",
+  "year": 1989,
+  "developer": "Tecmo",
+  "releases": [
+    {
+      "id": "RVR-0001553",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Tecmo World Wrestling (Europe)",
+          "hash": "71565b4920f493ffe6e27b49eb1b661f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tecmo World Wrestling (USA)",
+          "hash": "cc266d277e94c13ce1735672b183bfc5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tecmo World Wrestling (USA) (Sample) (1989-10-20)",
+          "hash": "3fa0d1ac4babdcb021c540cab3e2ac0c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

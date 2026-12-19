@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033925",
+  "title": "Wipeout XL",
+  "releases": [
+    {
+      "id": "RVR-0034589",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Wipeout XL (Japan, Asia)",
+          "serial": "SCPS-45078, SIPS-60010",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wipeout XL (USA)",
+          "serial": "SCUS-94351",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

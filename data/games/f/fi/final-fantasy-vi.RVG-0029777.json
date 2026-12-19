@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029777",
+  "title": "Final Fantasy VI",
+  "releases": [
+    {
+      "id": "RVR-0030441",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Final Fantasy VI (Europe, Australia)",
+          "serial": "SCES-03828",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy VI (Japan, Asia)",
+          "serial": "SCPS-45387, SLPM-86198, SLPS-01950",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

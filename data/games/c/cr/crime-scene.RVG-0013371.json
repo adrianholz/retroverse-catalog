@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013371",
+  "title": "Crime Scene",
+  "releases": [
+    {
+      "id": "RVR-0013621",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Crime Scene (Europe) (En,Fr,De,Es,It)",
+          "serial": "CUIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crime Scene (USA) (En,Fr,Es)",
+          "serial": "CUIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

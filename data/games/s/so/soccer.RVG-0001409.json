@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001409",
+  "title": "Soccer",
+  "releases": [
+    {
+      "id": "RVR-0001409",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Soccer (Europe)",
+          "hash": "bf40369da6fefb904a087699d2283218",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soccer (Japan, USA) (En)",
+          "hash": "c432b613606c41bafa4a09470d75e75f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

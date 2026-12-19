@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0020045",
+  "title": "WWE Day of Reckoning",
+  "releases": [
+    {
+      "id": "RVR-0020296",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "WWE Day of Reckoning (Europe)",
+          "serial": "DL-DOL-GWPP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE Day of Reckoning (Europe) (Rev 1)",
+          "serial": "DL-DOL-GWPP-NOE, DL-DOL-GWPP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE Day of Reckoning (Japan)",
+          "serial": "DL-DOL-GWPJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE Day of Reckoning (USA)",
+          "serial": "DL-DOL-GWPE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE Day of Reckoning (USA) (Rev 1)",
+          "serial": "DL-DOL-GWPE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

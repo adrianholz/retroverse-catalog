@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039360",
+  "title": "Soldier of Fortune - Gold Edition",
+  "releases": [
+    {
+      "id": "RVR-0040024",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Soldier of Fortune - Gold Edition (Europe) (En,Fr,De,Es,It) (v1.01)",
+          "serial": "SLES-50739",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soldier of Fortune - Gold Edition (Europe) (En,Fr,De,Es,It) (v2.00)",
+          "serial": "SLES-50739",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soldier of Fortune - Gold Edition (USA)",
+          "serial": "SLUS-20084",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

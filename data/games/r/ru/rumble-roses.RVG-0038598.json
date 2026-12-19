@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0038598",
+  "title": "Rumble Roses",
+  "releases": [
+    {
+      "id": "RVR-0039262",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Rumble Roses (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52535",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rumble Roses (Japan)",
+          "serial": "SLPM-65885, SLPM-66085",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rumble Roses (Japan) (Taikenban)",
+          "serial": "SLPM-61106",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rumble Roses (Korea)",
+          "serial": "SLKA-25234",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rumble Roses (USA)",
+          "serial": "SLUS-20970",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

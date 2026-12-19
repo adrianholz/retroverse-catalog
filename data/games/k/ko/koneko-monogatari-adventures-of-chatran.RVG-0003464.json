@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0003464",
+  "title": "Koneko Monogatari - The Adventures of Chatran",
+  "year": 1986,
+  "developer": "Marionette Co., Ltd.",
+  "releases": [
+    {
+      "id": "RVR-0003472",
+      "system": "fds",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Koneko Monogatari - The Adventures of Chatran (Japan)",
+          "hash": "af8a32bc2eeca242a12b23c46c305f06",
+          "serial": "KOM",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Koneko Monogatari - The Adventures of Chatran (Japan) (Sample) (1986-07-03)",
+          "hash": "38078e2e3b6a01473874608f1362c35a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

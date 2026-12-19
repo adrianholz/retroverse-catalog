@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010475",
+  "title": "Brother Bear",
+  "year": 2003,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0010703",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Brother Bear (Europe)",
+          "hash": "80112ba773c8b8072502f46c1781561f",
+          "serial": "BBRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brother Bear (Europe) (Fr,De,Es,It,Nl,Sv,Da)",
+          "hash": "b8b752c5659e94c0474fe6050df498f2",
+          "serial": "BBRX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brother Bear (USA)",
+          "hash": "1bdadffe311ef9fa231c799806ad5ca3",
+          "serial": "BBRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

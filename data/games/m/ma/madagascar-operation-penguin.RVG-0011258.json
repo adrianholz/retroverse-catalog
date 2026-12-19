@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0011258",
+  "title": "Madagascar - Operation Penguin",
+  "year": 2005,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0011495",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Madagascar - Operation Penguin (Europe)",
+          "hash": "9cc7dcf1d0f07687abeec84995c226b2",
+          "serial": "BM7P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madagascar - Operation Penguin (Europe) (Fr,De)",
+          "hash": "2da2e4acdc19c3fcc3e66f8f4cfd3606",
+          "serial": "BM7X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madagascar - Operation Penguin (Europe) (It,Nl)",
+          "hash": "b038a9370b9a3924d38faa4eae6254d3",
+          "serial": "BM7Y",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madagascar - Operation Penguin (USA)",
+          "hash": "87da43aaad7b9fd2b8af57e8e3c71283",
+          "serial": "BM7E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

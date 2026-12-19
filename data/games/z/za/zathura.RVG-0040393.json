@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040393",
+  "title": "Zathura",
+  "releases": [
+    {
+      "id": "RVR-0041057",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Zathura (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-53696",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zathura (USA)",
+          "serial": "SLUS-21336",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

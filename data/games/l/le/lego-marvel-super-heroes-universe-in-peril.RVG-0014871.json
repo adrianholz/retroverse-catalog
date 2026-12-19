@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014871",
+  "title": "LEGO Marvel Super Heroes - Universe in Peril",
+  "releases": [
+    {
+      "id": "RVR-0015121",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "LEGO Marvel Super Heroes - Universe in Peril (Europe) (En,Fr,De,Es,It,Nl,Da)",
+          "serial": "TLMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Marvel Super Heroes - Universe in Peril (Germany) (En,Fr,De,Es,It,Nl,Da)",
+          "serial": "TLMD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Marvel Super Heroes - Universe in Peril (USA) (En,Fr,Es,Pt)",
+          "serial": "TLME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

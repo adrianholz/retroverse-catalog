@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0039454",
+  "title": "Star Wars - Bounty Hunter",
+  "releases": [
+    {
+      "id": "RVR-0040118",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Star Wars - Bounty Hunter (Europe)",
+          "serial": "SLES-50831",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Bounty Hunter (France)",
+          "serial": "SLES-50832",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Bounty Hunter (Germany)",
+          "serial": "SLES-50833",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Bounty Hunter (Italy)",
+          "serial": "SLES-50834",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Bounty Hunter (Spain)",
+          "serial": "SLES-50835",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Bounty Hunter (USA)",
+          "serial": "SLUS-20420, SLUS-20420GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

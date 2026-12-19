@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010508",
+  "title": "Casper",
+  "year": 2002,
+  "developer": "Planet Interactive",
+  "releases": [
+    {
+      "id": "RVR-0010736",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Casper (Europe) (En,Fr,De,Es,It,Nl,Pt)",
+          "hash": "3bc985416f6229eb8c51457c51a64f6d",
+          "serial": "ACSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Casper (USA) (En,Fr,Es)",
+          "hash": "a6c803e0887f46db78bdf095628ed7de",
+          "serial": "ACSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

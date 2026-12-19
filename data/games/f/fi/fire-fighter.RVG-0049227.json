@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049227",
+  "title": "Fire Fighter",
+  "developer": "Imagic",
+  "releases": [
+    {
+      "id": "RVR-0049928",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Fire Fighter (Europe)",
+          "hash": "90d77e966793754ab4312c47b42900b1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fire Fighter (USA)",
+          "hash": "d09f1830fb316515b90694c45728d702",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

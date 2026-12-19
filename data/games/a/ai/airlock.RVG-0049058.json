@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0049058",
+  "title": "Airlock",
+  "developer": "Data Age",
+  "releases": [
+    {
+      "id": "RVR-0049753",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Airlock (Europe)",
+          "hash": "62899430338e0538ee93397867d85957",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Airlock (USA)",
+          "hash": "4d77f291dca1518d7d8e47838695f54b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Airlock (USA) (Proto)",
+          "hash": "8c7e5e2329f4f4e06cbcc994a30fd352",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

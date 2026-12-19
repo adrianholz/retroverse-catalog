@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0007394",
+  "title": "Looney Tunes",
+  "year": 1998,
+  "developer": "Sunsoft",
+  "releases": [
+    {
+      "id": "RVR-0007524",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Looney Tunes (USA, Europe)",
+          "hash": "6e9dd3c1fb169da79292a1962e95a884",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0009112",
+      "system": "gbc",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Looney Tunes (Europe) (GB Compatible)",
+          "hash": "a539a0ae1b1ed8034fc3a4733b4298c3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Looney Tunes (USA) (GB Compatible)",
+          "hash": "f687b51a0fab72e03766356b62261a49",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

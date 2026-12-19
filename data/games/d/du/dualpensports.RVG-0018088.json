@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0018088",
+  "title": "DualPenSports",
+  "releases": [
+    {
+      "id": "RVR-0018339",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "DualPenSports (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-APPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DualPenSports (USA) (En,Fr)",
+          "serial": "CTR-P-APPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

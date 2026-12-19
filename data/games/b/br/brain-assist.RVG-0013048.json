@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013048",
+  "title": "Brain Assist",
+  "releases": [
+    {
+      "id": "RVR-0013298",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Brain Assist (Europe) (En,Fr,De,Es,It)",
+          "serial": "AU7P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brain Assist (USA) (En,Fr,De,Es,It)",
+          "serial": "AU7E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013888",
+  "title": "Fishdom",
+  "releases": [
+    {
+      "id": "RVR-0014138",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Fishdom (Europe) (Fr,De)",
+          "serial": "BFDX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fishdom (Europe) (Fr,Nl)",
+          "serial": "BFDY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fishdom (USA) (En,Fr)",
+          "serial": "BFDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

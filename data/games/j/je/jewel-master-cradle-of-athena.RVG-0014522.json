@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014522",
+  "title": "Jewel Master - Cradle of Athena",
+  "releases": [
+    {
+      "id": "RVR-0014772",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Jewel Master - Cradle of Athena (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BJ7X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jewel Master - Cradle of Athena (USA) (En,Fr,Es)",
+          "serial": "BJ7E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jewel Master - Cradle of Athena (USA) (En,Fr,Es) (Rev 1)",
+          "serial": "BJ7E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007825",
+  "title": "Speedball 2 - Brutal Deluxe",
+  "developer": "Spidersoft",
+  "releases": [
+    {
+      "id": "RVR-0007995",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Speedball 2 - Brutal Deluxe (Japan) (En) (Possible Proto)",
+          "hash": "44f9973289c92ac906d06ab7ead244ad",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Speedball 2 - Brutal Deluxe (USA, Europe)",
+          "hash": "d7fb01dec29a52de74e5b335b8619e0a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

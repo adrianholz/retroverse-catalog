@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045317",
+  "title": "Kakuto Chojin",
+  "releases": [
+    {
+      "id": "RVR-0045981",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Kakuto Chojin (Japan)",
+          "serial": "MS-012",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kakuto Chojin (USA)",
+          "serial": "MS-012",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kakuto Chojin (USA) (Rev 1)",
+          "serial": "MS-012",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

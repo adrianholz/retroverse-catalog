@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0041964",
+  "title": "Red Faction - Guerrilla",
+  "releases": [
+    {
+      "id": "RVR-0042628",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Red Faction - Guerrilla (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00496",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Faction - Guerrilla (Europe) (En,Pl,Ru,Cs,Ar)",
+          "serial": "BLES-00498",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Faction - Guerrilla (Germany)",
+          "serial": "BLES-00497",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Faction - Guerrilla (Japan)",
+          "serial": "BLJS-10086",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Faction - Guerrilla (UK)",
+          "serial": "BLES-00592",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Faction - Guerrilla (USA, Korea) (En,Fr)",
+          "serial": "BLKS-20105, BLUS-30258",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

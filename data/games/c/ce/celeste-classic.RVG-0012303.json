@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012303",
+  "title": "Celeste Classic",
+  "releases": [
+    {
+      "id": "RVR-0012553",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Celeste Classic (World) (Aftermarket) (Unl)",
+          "hash": "d5b7c99707098401f12f6e4dfac87c9f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Celeste Classic (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "3018514472c092f0603c4a77d3918304",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Celeste Classic (World) (v1.2) (Aftermarket) (Unl)",
+          "hash": "9bcd687293600451abdd0f181b2427e8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

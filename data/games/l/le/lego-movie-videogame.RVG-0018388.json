@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0018388",
+  "title": "The LEGO Movie Videogame",
+  "releases": [
+    {
+      "id": "RVR-0018639",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "LEGO Movie Videogame, The (Europe) (En,Fr,Es,It,Nl,Da)",
+          "serial": "CTR-P-AFJP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Movie Videogame, The (Germany) (En,Fr,De,Es,It,Nl,Da)",
+          "serial": "CTR-P-AFJD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Movie Videogame, The (Japan)",
+          "serial": "CTR-P-AFJJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Movie Videogame, The (USA) (En,Fr,Es,Pt)",
+          "serial": "CTR-P-AFJE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

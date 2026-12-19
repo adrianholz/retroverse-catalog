@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0045129",
+  "title": "ESPN NFL Football",
+  "releases": [
+    {
+      "id": "RVR-0045793",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "ESPN NFL Football (Europe)",
+          "serial": "SE-044",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ESPN NFL Football (USA)",
+          "serial": "SE-034",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

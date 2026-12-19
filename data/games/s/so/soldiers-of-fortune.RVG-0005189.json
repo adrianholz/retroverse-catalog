@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0005189",
+  "title": "Soldiers of Fortune",
+  "year": 1993,
+  "developer": "The Bitmap Brothers",
+  "releases": [
+    {
+      "id": "RVR-0005227",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Soldiers of Fortune (USA)",
+          "hash": "f6afe62ee85f004b35c36b8f92944cae",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024808",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Soldiers of Fortune (USA)",
+          "hash": "b90ff517cba6492377e02d23fcda4b80",
+          "serial": "T-124016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

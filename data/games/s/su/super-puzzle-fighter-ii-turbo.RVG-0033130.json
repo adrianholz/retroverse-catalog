@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033130",
+  "title": "Super Puzzle Fighter II Turbo",
+  "releases": [
+    {
+      "id": "RVR-0033794",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Super Puzzle Fighter II Turbo (Europe)",
+          "serial": "SLES-00605",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Puzzle Fighter II Turbo (USA)",
+          "serial": "SLUS-00418",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

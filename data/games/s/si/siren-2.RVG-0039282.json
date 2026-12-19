@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039282",
+  "title": "Siren 2",
+  "releases": [
+    {
+      "id": "RVR-0039946",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Siren 2 (Asia)",
+          "serial": "SCAJ-20167",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Siren 2 (Japan)",
+          "serial": "SCPS-15106, SCPS-19326",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

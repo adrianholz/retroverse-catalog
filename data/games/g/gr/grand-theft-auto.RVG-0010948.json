@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010948",
+  "title": "Grand Theft Auto",
+  "year": 2004,
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0011182",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Grand Theft Auto (Europe) (En,Fr,De,Es,It)",
+          "hash": "b4d933095f1be113f2b64f61e21b4055",
+          "serial": "BGTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grand Theft Auto (USA)",
+          "hash": "2c8ef9cce9f46b55247468ea449aeade",
+          "serial": "BGTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

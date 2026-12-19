@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026961",
+  "title": "18 Wheeler - American Pro Trucker",
+  "releases": [
+    {
+      "id": "RVR-0027625",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "18 Wheeler - American Pro Trucker (Europe) (En,Fr,De,Es)",
+          "serial": "952-0158-50, MK-51064-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "18 Wheeler - American Pro Trucker (Japan)",
+          "serial": "HDR-0080",
+          "source": "libretro-database"
+        },
+        {
+          "name": "18 Wheeler - American Pro Trucker (USA)",
+          "serial": "51064",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

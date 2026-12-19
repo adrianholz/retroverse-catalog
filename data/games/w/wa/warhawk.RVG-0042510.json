@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042510",
+  "title": "Warhawk",
+  "releases": [
+    {
+      "id": "RVR-0043174",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Warhawk (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Ru)",
+          "serial": "BCES-00008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warhawk (Korea)",
+          "serial": "BCKS-10012",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warhawk (USA, Canada)",
+          "serial": "BCUS-98117, BCUS-98162",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

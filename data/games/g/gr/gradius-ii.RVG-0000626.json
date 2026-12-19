@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000626",
+  "title": "Gradius II",
+  "year": 1988,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0000626",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Gradius II (Japan) (En)",
+          "hash": "148f4d81c1b833fd16f8ea51152ad3a9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gradius II (Japan) (En) (Virtual Console)",
+          "hash": "379451f7e2243c8018ddf03de6b28b03",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

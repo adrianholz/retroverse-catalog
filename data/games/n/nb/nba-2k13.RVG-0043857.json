@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0043857",
+  "title": "NBA 2K13",
+  "year": 2012,
+  "releases": [
+    {
+      "id": "RVR-0044521",
+      "system": "psp",
+      "year": 2012,
+      "versions": [
+        {
+          "name": "NBA 2K13 (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-01578",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K13 (Japan)",
+          "serial": "ULJS-00596",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K13 (USA)",
+          "serial": "ULUS-10598",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

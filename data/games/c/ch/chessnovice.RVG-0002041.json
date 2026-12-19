@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002041",
+  "title": "Chessnovice",
+  "releases": [
+    {
+      "id": "RVR-0002041",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Chessnovice (World) (Aftermarket) (Unl)",
+          "hash": "765b7339b1e8a0e4b8de7c032132bba4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chessnovice (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "700d5442eedc55a455a7adb9bbad3ea3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

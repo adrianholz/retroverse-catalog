@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007757",
+  "title": "Sa-Ga 3 - Jikuu no Hasha",
+  "year": 1991,
+  "developer": "Square",
+  "releases": [
+    {
+      "id": "RVR-0007921",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Sa-Ga 3 - Jikuu no Hasha (Japan)",
+          "hash": "fcfa7b01f96b5546defb6b3c739f4008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sa-Ga 3 - Jikuu no Hasha (World) (Ja) (Collection of SaGa)",
+          "hash": "acc561d478839c1f3e5548355fce9e3b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

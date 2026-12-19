@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0039889",
+  "title": "Tony Hawk's Pro Skater 4",
+  "releases": [
+    {
+      "id": "RVR-0040553",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tony Hawk's Pro Skater 4 (Europe, Australia)",
+          "serial": "SLES-51130",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 4 (France)",
+          "serial": "SLES-51131",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 4 (Germany)",
+          "serial": "SLES-51132",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 4 (USA) (v1.02)",
+          "serial": "SLUS-20504",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 4 (USA) (v2.01)",
+          "serial": "SLUS-20504GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

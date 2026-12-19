@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015307",
+  "title": "Meteos - Vs. Oleana",
+  "releases": [
+    {
+      "id": "RVR-0015557",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Meteos - Vs. Oleana (Europe) (DS Broadcast)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Meteos - Vs. Oleana (Japan) (DS Broadcast)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Meteos - Vs. Oleana (USA) (DS Broadcast)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

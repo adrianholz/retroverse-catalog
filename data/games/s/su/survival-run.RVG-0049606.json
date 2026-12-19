@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049606",
+  "title": "Survival Run",
+  "year": 1983,
+  "developer": "Milton Bradley",
+  "releases": [
+    {
+      "id": "RVR-0050313",
+      "system": "atari2600",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Survival Run (USA)",
+          "hash": "85e564dae5687e431955056fbda10978",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Survival Run (USA) (Proto)",
+          "hash": "59e53894b3899ee164c91cfa7842da66",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

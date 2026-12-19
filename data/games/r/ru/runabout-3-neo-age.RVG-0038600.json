@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038600",
+  "title": "Runabout 3 - Neo Age",
+  "releases": [
+    {
+      "id": "RVR-0039264",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Runabout 3 - Neo Age (Europe)",
+          "serial": "SLES-51223",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Runabout 3 - Neo Age (Japan)",
+          "serial": "SLPS-25108",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

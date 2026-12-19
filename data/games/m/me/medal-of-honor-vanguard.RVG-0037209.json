@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0037209",
+  "title": "Medal of Honor - Vanguard",
+  "releases": [
+    {
+      "id": "RVR-0037873",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Medal of Honor - Vanguard (Asia)",
+          "serial": "SLAJ-25095",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Vanguard (Europe, Australia) (En,Fr,De,Es,It,Nl,Pl,Cs,Hu)",
+          "serial": "SLES-54683",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Vanguard (Japan)",
+          "serial": "SLPM-55076, SLPM-66752",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medal of Honor - Vanguard (USA)",
+          "serial": "SLUS-21597, SLUS-21597GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010962",
+  "title": "Gyakuten Saiban",
+  "year": 2001,
+  "developer": "Capcom Production Studio 4",
+  "releases": [
+    {
+      "id": "RVR-0011196",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Gyakuten Saiban (Japan)",
+          "hash": "a476526adc63d7e287d905eb7251d120",
+          "serial": "ASBJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gyakuten Saiban (Japan) (Rev 1)",
+          "hash": "c5780d2cd4873e19434e54595722ed5d",
+          "serial": "ASBJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gyakuten Saiban (Japan) (Rev 1) (Virtual Console)",
+          "hash": "bbec581c212be984bcf2d4baf2b71207",
+          "serial": "ASBJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

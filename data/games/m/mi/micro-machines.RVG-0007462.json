@@ -1,0 +1,77 @@
+{
+  "id": "RVG-0007462",
+  "title": "Micro Machines",
+  "year": 1993,
+  "developer": "Codemasters",
+  "releases": [
+    {
+      "id": "RVR-0007595",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Micro Machines (USA, Europe)",
+          "hash": "0631158ead23bfed84cd3a5010eb9295",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0022801",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Micro Machines (Europe)",
+          "hash": "a90cf8d68fa8b1f0ba00f0ddb9d547b7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023564",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Micro Machines (USA, Europe)",
+          "hash": "c08b950e8ab836a737b07374f8235955",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024496",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Micro Machines (Europe)",
+          "hash": "bdd8341f55f01202a48fcddf5bf80ff7",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Micro Machines (Europe) (Rev 1)",
+          "hash": "096a90957fe6945593ccdc9e34894daa",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Micro Machines (Europe) (Rev 2)",
+          "hash": "aee593260dc6d484534b30914bba1768",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Micro Machines (USA)",
+          "hash": "ee7375a2a9e37f8b509a89a6bc894376",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Micro Machines (USA) (Rev 1)",
+          "hash": "a3e8d48a5ffc999a3eecab8788765352",
+          "serial": "00000000-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

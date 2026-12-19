@@ -1,0 +1,48 @@
+{
+  "id": "RVG-0005092",
+  "title": "Sangokushi III",
+  "year": 1992,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0005128",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Sangokushi III (Hong Kong)",
+          "hash": "05d483000fb14dbea39b63a575e976fd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sangokushi III (Japan)",
+          "hash": "60b56608523e48f29fe209e2c720dc64",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sangokushi III (Japan) (Rev 1)",
+          "hash": "e1ec46e56d5797cd29165f8cc4cc65a2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sangokushi III (Japan) (Rev 2)",
+          "hash": "b291dfdc157a69adb0025130df8ef721",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024751",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Sangokushi III (Japan)",
+          "hash": "b0e87b97d9d4c4f5a1de0fbc2834bf86",
+          "serial": "T-76093-10",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

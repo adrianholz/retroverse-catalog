@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019869",
+  "title": "SSX 3",
+  "releases": [
+    {
+      "id": "RVR-0020120",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "SSX 3 (Europe) (En,Fr,De,Es)",
+          "serial": "DL-DOL-GXBP-EUR, DL-DOL-GXBP-NOE, DL-DOL-GXBP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX 3 (Japan)",
+          "serial": "DL-DOL-GXBJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SSX 3 (USA)",
+          "serial": "DL-DOL-GXBE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

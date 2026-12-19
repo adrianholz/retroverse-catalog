@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0024043",
+  "title": "OutRun 2019",
+  "year": 1993,
+  "developer": "Sims",
+  "releases": [
+    {
+      "id": "RVR-0024598",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "OutRun 2019 (Europe)",
+          "hash": "df66b228101eeb987734fe9f547cefb5",
+          "serial": "MK-1118-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "OutRun 2019 (Japan) (En)",
+          "hash": "f9e6d205c1a4d8b8e8f9ede5d4de9677",
+          "serial": "T-44033-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "OutRun 2019 (USA)",
+          "hash": "402a6b80a138eefc426b27c24d4aa3f5",
+          "serial": "MK-1118-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

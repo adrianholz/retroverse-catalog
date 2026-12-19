@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0024062",
+  "title": "Pebble Beach Golf Links",
+  "year": 1994,
+  "developer": "T&E Soft",
+  "releases": [
+    {
+      "id": "RVR-0024625",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Pebble Beach Golf Links (Europe)",
+          "hash": "33ba556c98d908da0481c0a18cd4f7df",
+          "serial": "MK-1231-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pebble Beach Golf Links (USA)",
+          "hash": "5d00e3e55b83ad10d4021c75b0030c88",
+          "serial": "MK-1231-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pebble Beach Golf Links (USA) (Rev A) (Sega Channel)",
+          "hash": "6e0a90f45aa7c14662f2a8ee4ba55cdc",
+          "serial": "MK-1231-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

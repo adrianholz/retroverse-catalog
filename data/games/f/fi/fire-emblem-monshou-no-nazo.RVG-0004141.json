@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004141",
+  "title": "Fire Emblem - Monshou no Nazo",
+  "year": 1994,
+  "developer": "Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0004165",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Fire Emblem - Monshou no Nazo (Japan)",
+          "hash": "2d674a5b82f7691cdb27702031d0f960",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fire Emblem - Monshou no Nazo (Japan) (Rev 1)",
+          "hash": "0cb432dd9d5c1afa5048334b110fddc0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

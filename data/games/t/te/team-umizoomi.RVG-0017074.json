@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017074",
+  "title": "Team Umizoomi",
+  "releases": [
+    {
+      "id": "RVR-0017324",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Team Umizoomi (Europe)",
+          "serial": "B55P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Team Umizoomi (USA)",
+          "serial": "B55E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

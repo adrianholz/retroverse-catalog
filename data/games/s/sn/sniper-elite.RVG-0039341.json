@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039341",
+  "title": "Sniper Elite",
+  "releases": [
+    {
+      "id": "RVR-0040005",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Sniper Elite (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51820",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sniper Elite (Germany)",
+          "serial": "SLES-53758",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sniper Elite (USA)",
+          "serial": "SLUS-21231",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

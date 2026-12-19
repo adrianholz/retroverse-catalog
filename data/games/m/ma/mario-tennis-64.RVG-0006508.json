@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006508",
+  "title": "Mario Tennis 64",
+  "year": 2000,
+  "developer": "Camelot Software Planning",
+  "releases": [
+    {
+      "id": "RVR-0006554",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Mario Tennis 64 (Japan)",
+          "hash": "8eb1c2443d0b2e6eda52a4eea66d6c35",
+          "serial": "NM8J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Tennis 64 (Japan) (Wii Virtual Console)",
+          "hash": "137a4e7dd0485edccb3bf598b1472d11",
+          "serial": "NM8J",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

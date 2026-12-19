@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019797",
+  "title": "Pac-Man Vs.",
+  "releases": [
+    {
+      "id": "RVR-0020048",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Pac-Man Vs. (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-PRJP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man Vs. (Japan)",
+          "serial": "DL-DOL-PRJJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man Vs. (Japan) (Club Nintendo Genteiban)",
+          "serial": "DL-DOL-PCPJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man Vs. (USA)",
+          "serial": "DL-DOL-PRJE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

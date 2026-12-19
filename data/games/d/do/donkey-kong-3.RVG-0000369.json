@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0000369",
+  "title": "Donkey Kong 3",
+  "releases": [
+    {
+      "id": "RVR-0000369",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Donkey Kong 3 (USA) (e-Reader)",
+          "hash": "458b99674cdb1d77d543d33d8a4ca980",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong 3 (World)",
+          "hash": "a2b5bddb4c7a5a39c8fac13e64494c9a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong 3 (World) (Animal Crossing)",
+          "hash": "d8d53431a07e504ddd48c3809722a7c3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

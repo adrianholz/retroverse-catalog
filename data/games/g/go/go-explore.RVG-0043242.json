@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0043242",
+  "title": "Go!Explore",
+  "releases": [
+    {
+      "id": "RVR-0043906",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Go!Explore (Belgium, Netherlands) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "UCES-00885",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Go!Explore (France) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "UCES-00882",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Go!Explore (Germany) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "UCES-00886",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Go!Explore (Italy) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "UCES-00884",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Go!Explore (Scandinavia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "UCES-00883",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Go!Explore (Spain, Portugal) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "UCES-00853",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Go!Explore (UK) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "UCES-00881",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

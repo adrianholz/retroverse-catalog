@@ -1,0 +1,55 @@
+{
+  "id": "RVG-0004507",
+  "title": "King of the Monsters",
+  "year": 1991,
+  "developer": "SNK",
+  "releases": [
+    {
+      "id": "RVR-0004536",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "King of the Monsters (Europe)",
+          "hash": "5cd22310c303a7440a3f456d91ee8fc2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of the Monsters (Japan)",
+          "hash": "014ddd12b6bd169038cfec3c81c4684c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of the Monsters (USA)",
+          "hash": "0114bcf4facaa50808d665185f427d75",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024395",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "King of the Monsters (Europe)",
+          "hash": "11e05717321fa42f7c66d20613c1d51d",
+          "serial": "MK-1086-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of the Monsters (Japan)",
+          "hash": "69f1b273f695032f0b542421928e8e9a",
+          "serial": "G-4104-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of the Monsters (USA)",
+          "hash": "f3bc95d05f6290a3dceea499b3bba094",
+          "serial": "T-103026-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

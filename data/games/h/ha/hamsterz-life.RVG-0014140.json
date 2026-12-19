@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0014140",
+  "title": "Hamsterz Life",
+  "releases": [
+    {
+      "id": "RVR-0014390",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Hamsterz Life (Europe)",
+          "serial": "ALVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hamsterz Life (USA)",
+          "serial": "ALVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

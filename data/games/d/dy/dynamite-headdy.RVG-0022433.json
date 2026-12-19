@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0022433",
+  "title": "Dynamite Headdy",
+  "year": 1994,
+  "developer": "Minato Giken",
+  "releases": [
+    {
+      "id": "RVR-0022692",
+      "system": "mastersystem",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Dynamite Headdy (Brazil) (En)",
+          "hash": "7f57481d870465fc3a6412d87f0a8e38",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023442",
+      "system": "gamegear",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Dynamite Headdy (Japan) (En)",
+          "hash": "79a0d819e9cddebcb80e28a174ff2005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dynamite Headdy (USA, Europe)",
+          "hash": "2da61f019f30eb0795cfd6eb9d5b54c6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

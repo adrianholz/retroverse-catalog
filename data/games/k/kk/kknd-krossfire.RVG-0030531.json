@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030531",
+  "title": "KKND Krossfire",
+  "releases": [
+    {
+      "id": "RVR-0031195",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "KKND Krossfire (Europe)",
+          "serial": "SLES-01246",
+          "source": "libretro-database"
+        },
+        {
+          "name": "KKND Krossfire (France)",
+          "serial": "SLES-01616",
+          "source": "libretro-database"
+        },
+        {
+          "name": "KKND Krossfire (Germany)",
+          "serial": "SLES-01617",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

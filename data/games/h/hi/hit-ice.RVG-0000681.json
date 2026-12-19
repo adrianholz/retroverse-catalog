@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000681",
+  "title": "Hit the Ice",
+  "year": 1993,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0000681",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Hit the Ice (USA) (Proto 1)",
+          "hash": "8a1513853e9d2a7070e3ca0a5cfb8621",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hit the Ice (USA) (Proto 2)",
+          "hash": "7111a88c8ef60719ea4d1cac48804f88",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0003823",
+  "title": "Boxing Legends of the Ring",
+  "year": 1993,
+  "developer": "Sculptured Software",
+  "releases": [
+    {
+      "id": "RVR-0003840",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Boxing Legends of the Ring (Europe)",
+          "hash": "60c260a1771d1548e2ad4fc48ea474db",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Boxing Legends of the Ring (USA)",
+          "hash": "26b891c2de994abd162a1daf1077ab64",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023990",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Boxing Legends of the Ring (USA)",
+          "hash": "078031c74d8882d78f4638483394d3ca",
+          "serial": "00107026-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

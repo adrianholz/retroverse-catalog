@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0048622",
+  "title": "Dungeon Explorer II",
+  "releases": [
+    {
+      "id": "RVR-0049315",
+      "system": "pcenginecd",
+      "versions": [
+        {
+          "name": "Dungeon Explorer II (Japan)",
+          "serial": "HCD3034",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dungeon Explorer II (USA)",
+          "serial": "TGXCD1034",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

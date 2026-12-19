@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034364",
+  "title": "Assault Suits Valken",
+  "releases": [
+    {
+      "id": "RVR-0035028",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Assault Suits Valken (Europe)",
+          "serial": "SLES-53233",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Assault Suits Valken (Japan)",
+          "serial": "SLPM-62501",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Assault Suits Valken (Korea)",
+          "serial": "SLKA-15023",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

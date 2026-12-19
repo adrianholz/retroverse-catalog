@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0031730",
+  "title": "OverBlood",
+  "releases": [
+    {
+      "id": "RVR-0032394",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "OverBlood (Europe)",
+          "serial": "SLES-00768",
+          "source": "libretro-database"
+        },
+        {
+          "name": "OverBlood (France)",
+          "serial": "SLES-00769",
+          "source": "libretro-database"
+        },
+        {
+          "name": "OverBlood (Germany)",
+          "serial": "SLES-00770",
+          "source": "libretro-database"
+        },
+        {
+          "name": "OverBlood (Japan)",
+          "serial": "SLPS-00392, SLPS-91032",
+          "source": "libretro-database"
+        },
+        {
+          "name": "OverBlood (Japan) (Major Wave)",
+          "serial": "SLPM-86641",
+          "source": "libretro-database"
+        },
+        {
+          "name": "OverBlood (USA)",
+          "serial": "SLUS-00464",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

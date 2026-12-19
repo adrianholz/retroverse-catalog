@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0013805",
+  "title": "Escape the Museum",
+  "releases": [
+    {
+      "id": "RVR-0014055",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Escape the Museum (Europe) (En,Fr,It)",
+          "serial": "BE3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Escape the Museum (Europe) (En,Fr,Nl)",
+          "serial": "BE3X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Escape the Museum (Germany)",
+          "serial": "BE3D",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Escape the Museum (USA) (En,Fr,De,Es)",
+          "serial": "BESE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

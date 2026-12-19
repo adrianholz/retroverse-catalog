@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041598",
+  "title": "Musou Orochi Z",
+  "releases": [
+    {
+      "id": "RVR-0042262",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Musou Orochi Z (Asia)",
+          "serial": "BLAS-50130",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Musou Orochi Z (Japan) (v01.01)",
+          "serial": "BLJM-60139",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Musou Orochi Z (Japan) (v02.01)",
+          "serial": "BLJM-55031, BLJM-60139",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

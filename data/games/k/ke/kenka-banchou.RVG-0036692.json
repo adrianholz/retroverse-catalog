@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036692",
+  "title": "Kenka Banchou",
+  "releases": [
+    {
+      "id": "RVR-0037356",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Kenka Banchou (Japan)",
+          "serial": "SLPM-66035",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kenka Banchou (Japan) (PlayStation 2 the Best)",
+          "serial": "SLPM-74221",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kenka Banchou (Japan) (Shokai Seisanban)",
+          "serial": "SLPM-65974",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

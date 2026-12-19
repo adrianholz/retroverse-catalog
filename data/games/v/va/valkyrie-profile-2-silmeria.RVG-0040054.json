@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0040054",
+  "title": "Valkyrie Profile 2 - Silmeria",
+  "releases": [
+    {
+      "id": "RVR-0040718",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Valkyrie Profile 2 - Silmeria (Europe, Australia)",
+          "serial": "SLES-54644",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valkyrie Profile 2 - Silmeria (France)",
+          "serial": "SLES-54645",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valkyrie Profile 2 - Silmeria (Germany)",
+          "serial": "SLES-54646",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valkyrie Profile 2 - Silmeria (Italy)",
+          "serial": "SLES-54647",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valkyrie Profile 2 - Silmeria (Japan, Korea)",
+          "serial": "SCKA-20079, SLPM-66419, SLPM-66782",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valkyrie Profile 2 - Silmeria (Spain)",
+          "serial": "SLES-54648",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valkyrie Profile 2 - Silmeria (USA)",
+          "serial": "SLUS-21452, SLUS-21452GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005310",
+  "title": "Super Casino - Caesars Palace",
+  "year": 1993,
+  "developer": "Illusion Softworks",
+  "releases": [
+    {
+      "id": "RVR-0005349",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Super Casino - Caesars Palace (Japan)",
+          "hash": "249cf91b9341cf8572f4bdd4b8d944e6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Casino - Caesars Palace (Japan) (Rev 1)",
+          "hash": "80541ad79f0bcaa7869eabf18f035639",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

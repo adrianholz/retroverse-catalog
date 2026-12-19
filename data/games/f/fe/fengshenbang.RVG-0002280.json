@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002280",
+  "title": "Fengshenbang",
+  "releases": [
+    {
+      "id": "RVR-0002280",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Fengshenbang (China) (Jncota) (Aftermarket) (Unl)",
+          "hash": "495bd11cf2154df6cc9d5da84bbf8cf5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fengshenbang (Taiwan) (C&E) (Unl)",
+          "hash": "f47f098fdd8547dad31a7952eb7e690b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

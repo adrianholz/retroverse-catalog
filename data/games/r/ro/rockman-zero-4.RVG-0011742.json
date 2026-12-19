@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011742",
+  "title": "Rockman Zero 4",
+  "year": 2005,
+  "developer": "Inti Creates",
+  "releases": [
+    {
+      "id": "RVR-0011986",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Rockman Zero 4 (Japan)",
+          "hash": "d4e3855b1e6630921de0e188ac974ebf",
+          "serial": "B4ZJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman Zero 4 (Japan) (Virtual Console)",
+          "hash": "9edaad5e2b87cf196443a996a0bdf0e2",
+          "serial": "B4ZJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

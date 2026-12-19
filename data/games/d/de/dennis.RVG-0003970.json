@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0003970",
+  "title": "Dennis",
+  "year": 1994,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0003993",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Dennis (Europe)",
+          "hash": "f7b44a729385c61084681f3f086ffda1",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007129",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Dennis (Europe)",
+          "hash": "2fa78f748aa9bced4cedd95f330c9a11",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

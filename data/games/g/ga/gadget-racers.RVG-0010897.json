@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010897",
+  "title": "Gadget Racers",
+  "year": 2003,
+  "developer": "Electronics Application",
+  "releases": [
+    {
+      "id": "RVR-0011131",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Gadget Racers (Europe) (En,Fr,De)",
+          "hash": "963c095c626a5dac37251853d406597f",
+          "serial": "AQ2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gadget Racers (USA)",
+          "hash": "484128abb48b33871c909403c90b9b04",
+          "serial": "AQAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

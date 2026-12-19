@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028443",
+  "title": "Bomberman World",
+  "releases": [
+    {
+      "id": "RVR-0029107",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Bomberman World (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SCES-01078",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman World (Japan)",
+          "serial": "SLPS-01155",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman World (Japan) (Rev 1)",
+          "serial": "SLPS-91149",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bomberman World (USA)",
+          "serial": "SLUS-00680",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

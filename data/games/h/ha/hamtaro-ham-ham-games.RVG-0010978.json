@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0010978",
+  "title": "Hamtaro - Ham-Ham Games",
+  "developer": "AlphaDream",
+  "releases": [
+    {
+      "id": "RVR-0011212",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Hamtaro - Ham-Ham Games (Europe) (En,Fr,De,Es,It)",
+          "hash": "58495bb95bd130a980821fd1e8ca38b5",
+          "serial": "B85P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hamtaro - Ham-Ham Games (Japan, USA) (En,Ja)",
+          "hash": "9eecb3d524fe8bc2362b3f0b1045f4ab",
+          "serial": "B85A",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

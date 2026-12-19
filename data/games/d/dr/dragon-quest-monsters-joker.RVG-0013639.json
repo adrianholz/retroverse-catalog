@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013639",
+  "title": "Dragon Quest Monsters - Joker",
+  "releases": [
+    {
+      "id": "RVR-0013889",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Dragon Quest Monsters - Joker (Europe) (En,Fr,De,Es,It)",
+          "serial": "AJRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Quest Monsters - Joker (Japan)",
+          "serial": "AJRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Quest Monsters - Joker (USA)",
+          "serial": "AJRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

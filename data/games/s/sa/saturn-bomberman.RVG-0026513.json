@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0026513",
+  "title": "Saturn Bomberman",
+  "releases": [
+    {
+      "id": "RVR-0027177",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Saturn Bomberman (Europe)",
+          "serial": "MK81070-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saturn Bomberman (Japan)",
+          "serial": "T-14302G, T-14314G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saturn Bomberman (Japan) (SegaNet)",
+          "serial": "T-14305G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Saturn Bomberman (USA) (1S)",
+          "serial": "81070",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

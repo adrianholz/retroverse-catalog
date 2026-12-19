@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004010",
+  "title": "Doraemon - Nobita to Yousei no Kuni",
+  "year": 1993,
+  "developer": "Epoch",
+  "releases": [
+    {
+      "id": "RVR-0004033",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Doraemon - Nobita to Yousei no Kuni (Japan)",
+          "hash": "d55864ce134ec6a67a02805401765f61",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Doraemon - Nobita to Yousei no Kuni (Japan) (Rev 1)",
+          "hash": "6b179fa5b98b1cb006c1f899829178fb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

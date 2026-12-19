@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011871",
+  "title": "Space Invaders",
+  "developer": "Torus Games",
+  "releases": [
+    {
+      "id": "RVR-0012119",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Space Invaders (France)",
+          "hash": "581120b8e9bbe9b3409ff219ee3d1b78",
+          "serial": "AIDF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Invaders (USA, Europe)",
+          "hash": "2ae83e668d4098f60a686962ae8ea71a",
+          "serial": "AIDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

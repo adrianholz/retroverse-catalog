@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042334",
+  "title": "Tales of Xillia",
+  "releases": [
+    {
+      "id": "RVR-0042998",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Tales of Xillia (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "BLES-01815",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of Xillia (Japan, Asia)",
+          "serial": "BLAS-50371, BLJB-93502, BLJS-10120, BLJS-50036",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of Xillia (USA) (En,Fr,Es)",
+          "serial": "BLUS-31006, BLUS-31006LE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

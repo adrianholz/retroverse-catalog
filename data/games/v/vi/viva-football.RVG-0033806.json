@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033806",
+  "title": "Viva Football",
+  "releases": [
+    {
+      "id": "RVR-0034470",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Viva Football (Europe) (En,Fr,De,Es,It,Pt)",
+          "serial": "SLES-00761",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Viva Football (Europe) (En,Fr,De,Es,It,Pt) (Rev 1)",
+          "serial": "SLES-00761",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Viva Football (Europe) (En,Fr,De,Es,It,Pt) (Rev 2)",
+          "serial": "SLES-007612",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

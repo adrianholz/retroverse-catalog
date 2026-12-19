@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0010866",
+  "title": "Franklin the Turtle",
+  "year": 2005,
+  "developer": "InterActive Vision Games",
+  "releases": [
+    {
+      "id": "RVR-0011099",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Franklin the Turtle (Europe) (En,Fr,De,Es,It,Sv,No,Da,Fi) (Rev 2)",
+          "hash": "fc13f41345df4aba40ffc69402e64704",
+          "serial": "BFKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Franklin the Turtle (Europe) (En,Fr,De,It,Sv,No,Da,Fi)",
+          "hash": "62b84a21cff0c51dbeead301010dc5ef",
+          "serial": "BFKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Franklin the Turtle (Europe) (En,Fr,De,It,Sv,No,Da,Fi) (Rev 1)",
+          "hash": "5c76354506a11fe8883783fa3bd07e62",
+          "serial": "BFKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Franklin the Turtle (USA) (En,Fr,De,Es,It,Sv,No,Da,Fi)",
+          "hash": "e582614d06f941ff491543a721a9acb0",
+          "serial": "BFKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

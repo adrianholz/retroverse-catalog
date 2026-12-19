@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041163",
+  "title": "Guitar Hero - Van Halen",
+  "releases": [
+    {
+      "id": "RVR-0041827",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Guitar Hero - Van Halen (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "BLES-00578",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero - Van Halen (USA) (En,Fr)",
+          "serial": "BLUS-30291",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero - Van Halen (USA) (En,Fr) (Promo)",
+          "serial": "BLUS-30460",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

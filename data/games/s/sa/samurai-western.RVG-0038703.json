@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038703",
+  "title": "Samurai Western",
+  "releases": [
+    {
+      "id": "RVR-0039367",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Samurai Western (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53234",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Samurai Western (USA)",
+          "serial": "SLUS-21187",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Samurai Western (USA) (Trade Demo)",
+          "serial": "SLUS-28051",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0008475",
+  "title": "Bob the Builder - Fix it Fun!",
+  "year": 2000,
+  "developer": "Tiertex",
+  "releases": [
+    {
+      "id": "RVR-0008670",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Bob the Builder - Fix it Fun! (Europe) (En,Fr,De,Es,Nl)",
+          "hash": "19b640026da40602272559d1ed35bbba",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bob the Builder - Fix it Fun! (Europe) (En,Fr,It)",
+          "hash": "d7b8309532d3316447a9202cb2f19018",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bob the Builder - Fix it Fun! (Europe) (En,Sv,No,Da,Fi)",
+          "hash": "65ddb5e5db1b3f932d44a28c802e63cc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bob the Builder - Fix it Fun! (USA)",
+          "hash": "215988e7a70cfbd0f45fe5c247ee0c55",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014995",
+  "title": "Lock's Quest",
+  "releases": [
+    {
+      "id": "RVR-0015245",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Lock's Quest (Europe) (En,Fr,De,Es,It)",
+          "serial": "CSPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lock's Quest (Europe) (En,Sv,No,Da,Fi)",
+          "serial": "CSPX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lock's Quest (USA) (En,Fr)",
+          "serial": "CSPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

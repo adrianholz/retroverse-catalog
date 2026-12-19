@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0007090",
+  "title": "DragonHeart",
+  "developer": "Torus Games",
+  "releases": [
+    {
+      "id": "RVR-0007177",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "DragonHeart (France)",
+          "hash": "97c000e7b02914512ee05b1159371483",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DragonHeart (USA, Europe)",
+          "hash": "f9e94b9a134d900a3b971e206f4e826c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

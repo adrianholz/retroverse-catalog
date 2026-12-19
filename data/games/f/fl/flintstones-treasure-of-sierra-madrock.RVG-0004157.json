@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004157",
+  "title": "The Flintstones - The Treasure of Sierra Madrock",
+  "year": 1994,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0004181",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Flintstones, The - The Treasure of Sierra Madrock (Europe)",
+          "hash": "4af381c7fc97fe63feb5b005efb53b76",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flintstones, The - The Treasure of Sierra Madrock (Japan)",
+          "hash": "1f4035249a43573f3b65a6fd0d047c35",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flintstones, The - The Treasure of Sierra Madrock (USA)",
+          "hash": "c7db2a255421554ba940099caad060ee",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

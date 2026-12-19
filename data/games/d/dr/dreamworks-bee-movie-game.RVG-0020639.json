@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020639",
+  "title": "DreamWorks Bee Movie Game",
+  "releases": [
+    {
+      "id": "RVR-0020890",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "DreamWorks Bee Movie Game (Europe) (En,Nl)",
+          "serial": "RVL-RBEP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Bee Movie Game (Europe) (Fr,De,Es,It)",
+          "serial": "RVL-RBEX-EUU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Bee Movie Game (USA)",
+          "serial": "RVL-RBEE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

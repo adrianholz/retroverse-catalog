@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022352",
+  "title": "Alien Syndrome",
+  "year": 1987,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022608",
+      "system": "mastersystem",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Alien Syndrome (Japan) (En)",
+          "hash": "c352bd773dc9cd909a8c1707ccb54d40",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien Syndrome (USA, Europe, Brazil) (En)",
+          "hash": "732808a44a90b780454a1eb6adbf3957",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

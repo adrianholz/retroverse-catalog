@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009073",
+  "title": "Oddworld Adventures 2",
+  "year": 2000,
+  "developer": "Saffire",
+  "releases": [
+    {
+      "id": "RVR-0009288",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Oddworld Adventures 2 (Europe) (En,Fr,De,Es,It) (GB Compatible)",
+          "hash": "68715e0a2805e3fc019fec35a9cff0d4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Oddworld Adventures 2 (USA) (En,Fr,De,Es,It) (GB Compatible)",
+          "hash": "627c3542307661990802806ebd0acd90",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

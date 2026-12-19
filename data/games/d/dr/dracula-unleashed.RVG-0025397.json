@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0025397",
+  "title": "Dracula Unleashed",
+  "releases": [
+    {
+      "id": "RVR-0026061",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Dracula Unleashed (Europe) (Disc 1)",
+          "serial": "4420",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dracula Unleashed (Europe) (Disc 2)",
+          "serial": "4420",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dracula Unleashed (USA) (Disc 1)",
+          "serial": "4420",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dracula Unleashed (USA) (Disc 2)",
+          "serial": "4420",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

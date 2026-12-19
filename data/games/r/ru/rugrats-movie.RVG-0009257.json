@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0009257",
+  "title": "The Rugrats Movie",
+  "year": 1999,
+  "developer": "Software Creations",
+  "releases": [
+    {
+      "id": "RVR-0009475",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Rugrats Movie, The (Europe) (SGB Enhanced) (GB Compatible)",
+          "hash": "bf5c2f39b42212b8af8776b12f31d466",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rugrats Movie, The (USA) (SGB Enhanced) (GB Compatible)",
+          "hash": "1383da42b08bf94b6fad381cada66fad",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rugrats Movie, The (World) (Retro Rewind Collection) (SGB Enhanced) (GB Compatible)",
+          "hash": "3aeff16dec6f007ed975f367d03eb761",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

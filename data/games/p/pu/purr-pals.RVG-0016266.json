@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016266",
+  "title": "Purr Pals",
+  "releases": [
+    {
+      "id": "RVR-0016516",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Purr Pals (Europe) (En,Es,It)",
+          "serial": "AQ9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Purr Pals (Europe) (En,Fr,De)",
+          "serial": "AQ9X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Purr Pals (USA)",
+          "serial": "AQ9E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

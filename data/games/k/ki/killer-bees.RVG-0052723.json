@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0052723",
+  "title": "Killer Bees",
+  "year": 1983,
+  "developer": "Magnavox",
+  "releases": [
+    {
+      "id": "RVR-0053614",
+      "system": "odyssey2",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Killer Bees (Europe)",
+          "hash": "d9722861bc5d7f611c21abf26cf8fd5b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Killer Bees (USA)",
+          "hash": "5e7a037e1aa1f59ad2be80452f81cc38",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

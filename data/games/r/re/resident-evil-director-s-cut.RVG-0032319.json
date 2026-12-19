@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0032319",
+  "title": "Resident Evil - Director's Cut",
+  "releases": [
+    {
+      "id": "RVR-0032983",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Resident Evil - Director's Cut (Europe)",
+          "serial": "SLES-00969",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil - Director's Cut (France)",
+          "serial": "SLES-00970",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil - Director's Cut (Germany)",
+          "serial": "SLES-00971",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil - Director's Cut (USA)",
+          "serial": "SLUS-00551",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010959",
+  "title": "Gunstar Super Heroes",
+  "year": 2005,
+  "developer": "Treasure",
+  "releases": [
+    {
+      "id": "RVR-0011193",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Gunstar Super Heroes (Japan)",
+          "hash": "ed09ecf8c9d1ae485cf3c12cf2184756",
+          "serial": "BGXJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gunstar Super Heroes (USA)",
+          "hash": "a5b75829debc9262b08076a94c8473eb",
+          "serial": "BHGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

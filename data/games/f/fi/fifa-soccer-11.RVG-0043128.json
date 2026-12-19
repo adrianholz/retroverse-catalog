@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043128",
+  "title": "FIFA Soccer 11",
+  "releases": [
+    {
+      "id": "RVR-0043792",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "FIFA Soccer 11 (Canada) (En,Fr)",
+          "serial": "ULUS-10545",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Soccer 11 (USA) (En,Es) (v1.00)",
+          "serial": "ULUS-10550",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Soccer 11 (USA) (En,Es) (v2.00)",
+          "serial": "ULUS-10550",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

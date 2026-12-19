@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000914",
+  "title": "Lunar Pool",
+  "year": 1987,
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0000914",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Lunar Pool (Europe)",
+          "hash": "89b3dff0c5c330871ee831ffa1b849cb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lunar Pool (USA)",
+          "hash": "789ee538b73e401809ff3926b8871845",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

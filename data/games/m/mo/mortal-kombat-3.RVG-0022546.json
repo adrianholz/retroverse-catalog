@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022546",
+  "title": "Mortal Kombat 3",
+  "developer": "Software Creations",
+  "releases": [
+    {
+      "id": "RVR-0022810",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Mortal Kombat 3 (Brazil) (En)",
+          "hash": "3ba73c09f35ea91bf36cd0b01bc1c044",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023573",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Mortal Kombat 3 (Europe)",
+          "hash": "034cc8983558b3e42a4b9c2217d1bb68",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

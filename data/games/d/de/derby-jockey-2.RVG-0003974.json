@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003974",
+  "title": "Derby Jockey 2",
+  "year": 1995,
+  "developer": "Graphic Research",
+  "releases": [
+    {
+      "id": "RVR-0003997",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Derby Jockey 2 (Japan)",
+          "hash": "02db4c4683070b1ab20a25c902aeff01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Derby Jockey 2 (Japan) (Rev 1)",
+          "hash": "1e0337e3429a9b05ce24f34e620815fd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

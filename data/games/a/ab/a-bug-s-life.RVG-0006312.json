@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0006312",
+  "title": "A Bug's Life",
+  "year": 1999,
+  "developer": "Traveller's Tales",
+  "releases": [
+    {
+      "id": "RVR-0006358",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Bug's Life, A (Europe)",
+          "hash": "ed3e962653a1cd56aab175deee6ee52a",
+          "serial": "NBYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bug's Life, A (France)",
+          "hash": "d2860d4fbd0ec4b2711a6ef8d78f9866",
+          "serial": "NBYF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bug's Life, A (Germany)",
+          "hash": "cbef54768670f4b5602ccbc90150007a",
+          "serial": "NBYD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bug's Life, A (Italy)",
+          "hash": "e3609fd12369c464e832c6d2a4d20790",
+          "serial": "NBYI",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bug's Life, A (USA)",
+          "hash": "7fd6bffb80f920e01ef869829d485ea3",
+          "serial": "NBYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

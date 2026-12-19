@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005630",
+  "title": "Tom and Jerry",
+  "year": 1993,
+  "developer": "Riedel Software Productions",
+  "releases": [
+    {
+      "id": "RVR-0005672",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Tom and Jerry (Europe)",
+          "hash": "730eff17e6df2ddf4e2a8511f12f5b19",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom and Jerry (USA)",
+          "hash": "bc16be2e9c7e170f7cd10da919f3e099",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

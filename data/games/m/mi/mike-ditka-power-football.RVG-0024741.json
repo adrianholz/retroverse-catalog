@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0024741",
+  "title": "Mike Ditka Power Football",
+  "developer": "Accolade",
+  "releases": [
+    {
+      "id": "RVR-0025391",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Mike Ditka Power Football (USA, Europe) (Unl)",
+          "hash": "0df01daf6765a1c38377210e7957955d",
+          "serial": "ACLD005-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mike Ditka Power Football (USA, Europe) (Unl) (Alt)",
+          "hash": "60d51185c2a016223139e8e6ed8551ef",
+          "serial": "ACLD005-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

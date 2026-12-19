@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039439",
+  "title": "Spyro - Enter the Dragonfly",
+  "releases": [
+    {
+      "id": "RVR-0040103",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Spyro - Enter the Dragonfly (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-51043",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spyro - Enter the Dragonfly (USA)",
+          "serial": "SLUS-20315, SLUS-20315GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

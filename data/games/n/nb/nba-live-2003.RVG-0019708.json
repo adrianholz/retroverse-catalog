@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019708",
+  "title": "NBA Live 2003",
+  "releases": [
+    {
+      "id": "RVR-0019959",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "NBA Live 2003 (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GNLP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 2003 (France)",
+          "serial": "DL-DOL-GNLF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 2003 (USA)",
+          "serial": "DL-DOL-GNLE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

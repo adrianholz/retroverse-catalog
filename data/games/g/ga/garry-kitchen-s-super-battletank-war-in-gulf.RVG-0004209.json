@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0004209",
+  "title": "Garry Kitchen's Super Battletank - War in the Gulf",
+  "year": 1992,
+  "developer": "Absolute Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0004233",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Garry Kitchen's Super Battletank - War in the Gulf (USA)",
+          "hash": "87b3518e0e3a15655d2d8d4cba0bdf9a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Garry Kitchen's Super Battletank - War in the Gulf (USA) (Rev 1)",
+          "hash": "7bf610f0e0f5a6867696424715853fcb",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024257",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Garry Kitchen's Super Battletank - War in the Gulf (USA)",
+          "hash": "6bb84cefe5cbb94050fd6dc345cfecca",
+          "serial": "T-86016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

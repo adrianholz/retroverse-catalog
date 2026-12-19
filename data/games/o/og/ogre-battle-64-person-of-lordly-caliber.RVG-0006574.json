@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0006574",
+  "title": "Ogre Battle 64 - Person of Lordly Caliber",
+  "year": 1999,
+  "developer": "Quest",
+  "releases": [
+    {
+      "id": "RVR-0006620",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Ogre Battle 64 - Person of Lordly Caliber (Japan) (Rev 1)",
+          "hash": "a45c39767d33ac21956a3d4e6c03cfa1",
+          "serial": "NOBJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ogre Battle 64 - Person of Lordly Caliber (Japan) (Rev 1) (Wii Virtual Console)",
+          "hash": "55cd360f12be8063c9e7b6f59f268170",
+          "serial": "NOBJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ogre Battle 64 - Person of Lordly Caliber (USA)",
+          "hash": "f666e020218392e52662fddfa1ea4f21",
+          "serial": "NOBE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ogre Battle 64 - Person of Lordly Caliber (USA) (Rev 1)",
+          "hash": "ebb4b4d2808df427aaa3085a41b8a954",
+          "serial": "NOBE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ogre Battle 64 - Person of Lordly Caliber (USA, Europe) (Rev 1) (Wii Virtual Console)",
+          "hash": "f04c8f511b678301b21c54a27cb08bb9",
+          "serial": "NOBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019369",
+  "title": "Freekstyle",
+  "releases": [
+    {
+      "id": "RVR-0019620",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Freekstyle (Europe) (En,Fr,De)",
+          "serial": "DL-DOL-GFKP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Freekstyle (USA)",
+          "serial": "DL-DOL-GFKE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

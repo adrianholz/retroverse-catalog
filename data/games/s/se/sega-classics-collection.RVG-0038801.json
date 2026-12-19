@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038801",
+  "title": "Sega Classics Collection",
+  "releases": [
+    {
+      "id": "RVR-0039465",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Sega Classics Collection (Europe, Australia)",
+          "serial": "SLES-53461",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Classics Collection (USA)",
+          "serial": "SLUS-21009",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

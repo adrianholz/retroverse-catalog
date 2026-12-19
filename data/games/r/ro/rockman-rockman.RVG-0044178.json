@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0044178",
+  "title": "Rockman Rockman",
+  "year": 2006,
+  "releases": [
+    {
+      "id": "RVR-0044842",
+      "system": "psp",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Rockman Rockman (Asia)",
+          "serial": "UCAS-40208, ULAS-42050",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman Rockman (Japan)",
+          "serial": "ULJM-05044, ULJM-05391",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

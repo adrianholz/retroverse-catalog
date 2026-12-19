@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043139",
+  "title": "Family Guy - Video Game!",
+  "releases": [
+    {
+      "id": "RVR-0043803",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Family Guy - Video Game! (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00601",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Family Guy - Video Game! (Europe, Australia)",
+          "serial": "ULES-00567",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Family Guy - Video Game! (USA)",
+          "serial": "ULUS-10185",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

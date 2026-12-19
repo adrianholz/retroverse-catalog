@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011196",
+  "title": "LEGO Star Wars - The Video Game",
+  "year": 2005,
+  "developer": "Griptonite Games",
+  "releases": [
+    {
+      "id": "RVR-0011433",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "LEGO Star Wars - The Video Game (Japan)",
+          "hash": "875112adceb14c80ef4e67fdb4d37826",
+          "serial": "BLWJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Star Wars - The Video Game (USA, Europe) (En,Fr,De,Es,It,Nl,Da)",
+          "hash": "caa2d80d5c14a76d1f482f7589281c22",
+          "serial": "BLWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

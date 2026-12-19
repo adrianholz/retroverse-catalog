@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0020900",
+  "title": "Heatseeker",
+  "releases": [
+    {
+      "id": "RVR-0021151",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Heatseeker (Europe) (En,Fr)",
+          "serial": "RVL-RHSP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heatseeker (Europe) (Es,It)",
+          "serial": "RVL-RHSY-EUT",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heatseeker (Europe) (Fr,De)",
+          "serial": "RVL-RHSX-EUU",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heatseeker (USA)",
+          "serial": "RVL-RHSE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

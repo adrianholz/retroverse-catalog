@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011851",
+  "title": "Sky Dancers - They Magically Fly!",
+  "year": 2005,
+  "developer": "David A. Palmer Productions",
+  "releases": [
+    {
+      "id": "RVR-0012099",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Sky Dancers - They Magically Fly! (Europe) (En,Fr,De,Es,It)",
+          "hash": "3841de81f12bb38566934a3657f09372",
+          "serial": "B4DP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sky Dancers - They Magically Fly! (USA)",
+          "hash": "fedf94e93a79d35f70ea85a78fdee5aa",
+          "serial": "B4DE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

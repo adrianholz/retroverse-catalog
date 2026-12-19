@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014110",
+  "title": "Guitar Hero - On Tour - Modern Hits",
+  "releases": [
+    {
+      "id": "RVR-0014360",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Guitar Hero - On Tour - Modern Hits (Europe) (Fr,De,Es,It)",
+          "serial": "C6QX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero - On Tour - Modern Hits (USA) (En,Fr)",
+          "serial": "C6QE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guitar Hero - On Tour - Modern Hits (United Kingdom)",
+          "serial": "C6QP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

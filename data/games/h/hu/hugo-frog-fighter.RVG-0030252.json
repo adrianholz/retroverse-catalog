@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0030252",
+  "title": "Hugo - Frog Fighter",
+  "releases": [
+    {
+      "id": "RVR-0030916",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Hugo - Frog Fighter (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "SLES-03686",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hugo - Frog Fighter (France)",
+          "serial": "SLES-03744",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

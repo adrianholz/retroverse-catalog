@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0046339",
+  "title": "BioShock",
+  "releases": [
+    {
+      "id": "RVR-0047003",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "BioShock (Germany) (En,De)",
+          "serial": "TT-2062",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BioShock (Japan) (En,Ja)",
+          "serial": "TT-2079",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BioShock (Korea) (En,Ko)",
+          "serial": "TT-2082",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BioShock (World) (En,Fr,De,Es,It)",
+          "serial": "TT-2008",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

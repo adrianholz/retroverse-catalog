@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039553",
+  "title": "Super Puzzle Bobble",
+  "releases": [
+    {
+      "id": "RVR-0040217",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Super Puzzle Bobble (Japan)",
+          "serial": "SLPM-62016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Puzzle Bobble (Japan) (Taikenban)",
+          "serial": "SLPM-60115",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Puzzle Bobble (Korea)",
+          "serial": "SLPM-64512",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

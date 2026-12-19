@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038110",
+  "title": "Panic Palette",
+  "releases": [
+    {
+      "id": "RVR-0038774",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Panic Palette (Japan)",
+          "serial": "SLPM-66762",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Panic Palette (Japan) (Genteiban)",
+          "serial": "SLPM-66761",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

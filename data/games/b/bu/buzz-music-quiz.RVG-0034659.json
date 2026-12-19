@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0034659",
+  "title": "Buzz! The Music Quiz",
+  "releases": [
+    {
+      "id": "RVR-0035323",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Buzz! The Music Quiz (Australia)",
+          "serial": "SCES-53669/ANZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! The Music Quiz (Europe)",
+          "serial": "SCES-53304",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! The Music Quiz (Europe) (Es,Pt)",
+          "serial": "SCES-53308",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! The Music Quiz (Europe) (Fr,De,It,Nl)",
+          "serial": "SCES-53305/FRE, SCES-53305/USK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! The Music Quiz (Europe) (Pl,Ru,Cs)",
+          "serial": "SCES-53663/POL, SCES-53663/RUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz! The Music Quiz (Scandinavia) (Sv,No,Da,Fi)",
+          "serial": "SCES-53307",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

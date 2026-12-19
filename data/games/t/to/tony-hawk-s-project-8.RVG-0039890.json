@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039890",
+  "title": "Tony Hawk's Project 8",
+  "releases": [
+    {
+      "id": "RVR-0040554",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Tony Hawk's Project 8 (Europe)",
+          "serial": "SLES-54389",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Project 8 (Europe) (Fr,De,Es,It)",
+          "serial": "SLES-54390",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Project 8 (USA)",
+          "serial": "SLUS-21444, SLUS-21444GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

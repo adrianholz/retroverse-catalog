@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002130",
+  "title": "DENDY Compo II",
+  "releases": [
+    {
+      "id": "RVR-0002130",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "DENDY Compo II (World) (Aftermarket) (Unl)",
+          "hash": "9c07a6ce22f5d5db0270cf09d8932985",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DENDY Compo II (World) (NTSC) (Aftermarket) (Unl)",
+          "hash": "fad66bb1b90c4d35757f4bf2e3b2113f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

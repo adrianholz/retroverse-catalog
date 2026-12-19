@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033868",
+  "title": "Warzone 2100",
+  "releases": [
+    {
+      "id": "RVR-0034532",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Warzone 2100 (Europe) (En,Es,It)",
+          "serial": "SLES-00937",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warzone 2100 (France)",
+          "serial": "SLES-01742",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warzone 2100 (Germany)",
+          "serial": "SLES-01743",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warzone 2100 (USA)",
+          "serial": "SLUS-00819",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

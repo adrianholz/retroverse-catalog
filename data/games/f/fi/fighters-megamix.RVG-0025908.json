@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025908",
+  "title": "Fighters Megamix",
+  "releases": [
+    {
+      "id": "RVR-0026572",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Fighters Megamix (Europe)",
+          "serial": "MK81073-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighters Megamix (Japan) (2M)",
+          "serial": "GS-9126",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fighters Megamix (USA)",
+          "serial": "81073",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

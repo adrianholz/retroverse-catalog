@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011592",
+  "title": "Pocket Monsters - FireRed",
+  "year": 2004,
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0011833",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Pocket Monsters - FireRed (Japan)",
+          "hash": "47596db5a16556c60027e7bf372ec917",
+          "serial": "BPRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocket Monsters - FireRed (Japan) (Rev 1)",
+          "hash": "ff25067b591ba324cd44689a9ba8aa48",
+          "serial": "BPRJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

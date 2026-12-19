@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015523",
+  "title": "My Horse & Me",
+  "releases": [
+    {
+      "id": "RVR-0015773",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "My Horse & Me (Europe) (En,Fr,De,Es,It,Nl,Sv,Da)",
+          "serial": "YHSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "My Horse & Me (Europe) (En,Fr,De,Es,It,Nl,Sv,Da) (Rev 1)",
+          "serial": "YHSP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "My Horse & Me (USA) (En,Fr,Es)",
+          "serial": "YHSE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

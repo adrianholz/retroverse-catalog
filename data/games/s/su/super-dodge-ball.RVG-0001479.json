@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001479",
+  "title": "Super Dodge Ball",
+  "year": 1989,
+  "developer": "Million",
+  "releases": [
+    {
+      "id": "RVR-0001479",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Super Dodge Ball (USA)",
+          "hash": "6e44871b462ce90c99d9a9a8fff637a8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Dodge Ball (USA) (Virtual Console)",
+          "hash": "0c802c8cf4a76bf2b0db13fcf129ac89",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Dodge Ball (World) (Evercade)",
+          "hash": "871942a3921f8679b6eba1da697868f2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

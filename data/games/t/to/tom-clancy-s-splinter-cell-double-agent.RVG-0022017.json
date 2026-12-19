@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0022017",
+  "title": "Tom Clancy's Splinter Cell - Double Agent",
+  "releases": [
+    {
+      "id": "RVR-0022268",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Tom Clancy's Splinter Cell - Double Agent (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RTCP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell - Double Agent (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "RVL-RTCP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell - Double Agent (USA) (En,Fr,Es)",
+          "serial": "RVL-RTCE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

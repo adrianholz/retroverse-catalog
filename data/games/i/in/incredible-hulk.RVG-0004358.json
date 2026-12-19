@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0004358",
+  "title": "The Incredible Hulk",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0004386",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Incredible Hulk, The (Europe)",
+          "hash": "37d27c5b88e4a25d079c0e02635bb438",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Incredible Hulk, The (USA)",
+          "hash": "557a08391bccdc111ddda81d3f950cb7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

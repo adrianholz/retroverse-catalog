@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023545",
+  "title": "Boogerman - A Pick and Flick Adventure",
+  "year": 1994,
+  "developer": "Interplay",
+  "releases": [
+    {
+      "id": "RVR-0023987",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Boogerman - A Pick and Flick Adventure (Europe)",
+          "hash": "7b144947f6e8842dd4419d5166cddff6",
+          "serial": "T-125066-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Boogerman - A Pick and Flick Adventure (USA)",
+          "hash": "265a10bf2ea2d1ee30e6cde631d54474",
+          "serial": "T-125066-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

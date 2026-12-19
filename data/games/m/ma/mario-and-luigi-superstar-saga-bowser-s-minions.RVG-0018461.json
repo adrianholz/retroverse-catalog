@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0018461",
+  "title": "Mario & Luigi - Superstar Saga + Bowser's Minions",
+  "releases": [
+    {
+      "id": "RVR-0018712",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Mario & Luigi - Superstar Saga + Bowser's Minions (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CTR-P-BRMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario & Luigi - Superstar Saga + Bowser's Minions (USA) (En,Fr,Es)",
+          "serial": "CTR-P-BRME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

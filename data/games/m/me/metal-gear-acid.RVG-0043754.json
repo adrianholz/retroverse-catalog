@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043754",
+  "title": "Metal Gear Acid",
+  "releases": [
+    {
+      "id": "RVR-0044418",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Metal Gear Acid (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Acid (Japan)",
+          "serial": "ULJM-05001, ULJM-08001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Gear Acid (USA)",
+          "serial": "ULUS-10006",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

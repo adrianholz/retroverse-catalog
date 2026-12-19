@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036031",
+  "title": "Grooverider",
+  "releases": [
+    {
+      "id": "RVR-0036695",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Grooverider (Europe)",
+          "serial": "SLES-51999",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grooverider (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-52058",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

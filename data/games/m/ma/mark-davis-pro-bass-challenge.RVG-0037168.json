@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037168",
+  "title": "Mark Davis Pro Bass Challenge",
+  "releases": [
+    {
+      "id": "RVR-0037832",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Mark Davis Pro Bass Challenge (Europe)",
+          "serial": "SLES-51749, SLES-517492",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mark Davis Pro Bass Challenge (USA)",
+          "serial": "SLUS-20646",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

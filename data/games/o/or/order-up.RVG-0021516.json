@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0021516",
+  "title": "Order Up!",
+  "releases": [
+    {
+      "id": "RVR-0021767",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Order Up! (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-ROXX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Order Up! (UK)",
+          "serial": "RVL-ROXP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Order Up! (USA)",
+          "serial": "RVL-ROXE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Order Up! (USA) (Rev 1)",
+          "serial": "RVL-ROXE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

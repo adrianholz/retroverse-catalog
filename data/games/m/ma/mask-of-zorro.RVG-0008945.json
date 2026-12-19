@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008945",
+  "title": "The Mask of Zorro",
+  "year": 2000,
+  "developer": "Ubisoft",
+  "releases": [
+    {
+      "id": "RVR-0009159",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Mask of Zorro, The (Europe)",
+          "hash": "a119452d83b0a2e72bfc0ac706325667",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mask of Zorro, The (USA)",
+          "hash": "a0ceaf6ebf640a48e2bf54478d2e4a63",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

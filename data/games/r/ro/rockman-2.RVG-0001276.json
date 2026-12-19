@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001276",
+  "title": "Rockman 2",
+  "releases": [
+    {
+      "id": "RVR-0001276",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Rockman 2 (Japan) (Capcom Town)",
+          "hash": "59a0bac68c3b31d76d3e88fa6266d458",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman 2 (Taiwan) (En) (Rockman 123)",
+          "hash": "22469e3e736f0bb15ede12cd30a18882",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

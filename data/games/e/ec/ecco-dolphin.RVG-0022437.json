@@ -1,0 +1,67 @@
+{
+  "id": "RVG-0022437",
+  "title": "Ecco the Dolphin",
+  "year": 1992,
+  "developer": "Novotrade",
+  "releases": [
+    {
+      "id": "RVR-0022696",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Ecco the Dolphin (Europe, Brazil) (En)",
+          "hash": "bea00f9b73ac248bafa7e406a5489b32",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023445",
+      "system": "gamegear",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Ecco the Dolphin (Japan)",
+          "hash": "a506fc04c7a0dfaf37423ff0a38aeb2e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ecco the Dolphin (USA, Europe, Brazil) (En)",
+          "hash": "ccd970b22303887734fafb8e45b1e43f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024175",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Ecco the Dolphin (Japan)",
+          "hash": "fdfc181b6f949788f336662dbabf5929",
+          "serial": "G-4106-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ecco the Dolphin (USA, Europe, Korea) (En)",
+          "hash": "18b49fe6ad55975b6021b40b193035f5",
+          "serial": "MK-1042-00",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025644",
+      "system": "sega32x",
+      "versions": [
+        {
+          "name": "Ecco the Dolphin (USA) (Auto Demo)",
+          "hash": "c2b642fdcfff8bff511e45203a1e8679",
+          "serial": "Version-10",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

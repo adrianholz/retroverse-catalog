@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0035653",
+  "title": "Final Fantasy XI - Online",
+  "releases": [
+    {
+      "id": "RVR-0036317",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Final Fantasy XI - Online (Japan)",
+          "serial": "SLPS-25160, SLPS-25200",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy XI - Online (USA, Canada)",
+          "serial": "SCUS-97266",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

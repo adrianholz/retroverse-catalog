@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003086",
+  "title": "Sudoku 23",
+  "releases": [
+    {
+      "id": "RVR-0003086",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Sudoku 23 (World) (Aftermarket) (Unl)",
+          "hash": "95c43822652871d86c9c318608278619",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sudoku 23 (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "b19d5598adf70f1e8b6fe149c15622b2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sudoku 23 (World) (v1.2) (Aftermarket) (Unl)",
+          "hash": "87255ce7f4b34e04a861eb315fc6937d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

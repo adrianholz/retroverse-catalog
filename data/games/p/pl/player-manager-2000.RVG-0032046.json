@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032046",
+  "title": "Player Manager 2000",
+  "releases": [
+    {
+      "id": "RVR-0032710",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Player Manager 2000 (Europe)",
+          "serial": "SLES-02325",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Player Manager 2000 (Germany)",
+          "serial": "SLES-02613",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Player Manager 2000 (Portugal)",
+          "serial": "SLES-02844",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0039385",
+  "title": "Soulcalibur III",
+  "releases": [
+    {
+      "id": "RVR-0040049",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Soulcalibur III (Asia)",
+          "serial": "SCAJ-20159",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur III (Europe, Australia) (En,Fr,De,Es,It) (v1.00)",
+          "serial": "SCES-53312",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur III (Europe, Australia) (En,Fr,De,Es,It) (v2.00)",
+          "serial": "SCES-53312",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur III (Japan) (Taikenban Special Disk)",
+          "serial": "SLPM-61133",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur III (Japan) (v1.01)",
+          "serial": "SLPS-25577",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur III (Japan) (v2.00)",
+          "serial": "SLPS-25577",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur III (Korea)",
+          "serial": "SCKA-20059",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soulcalibur III (USA)",
+          "serial": "SLUS-21216, SLUS-21216GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

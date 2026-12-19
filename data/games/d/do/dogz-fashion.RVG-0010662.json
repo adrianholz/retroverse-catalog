@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0010662",
+  "title": "Dogz - Fashion",
+  "year": 2006,
+  "releases": [
+    {
+      "id": "RVR-0010891",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Dogz - Fashion (Europe)",
+          "hash": "c3ad9a91e86b6195451fa0fcf695fb79",
+          "serial": "BFEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dogz - Fashion (USA)",
+          "hash": "6c4adc19a909f934c7c01c4f889a12d9",
+          "serial": "BFEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

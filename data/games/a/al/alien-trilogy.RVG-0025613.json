@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0025613",
+  "title": "Alien Trilogy",
+  "releases": [
+    {
+      "id": "RVR-0026277",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Alien Trilogy (Europe) (En,Fr,Es,It) (7S)",
+          "serial": "T-8113H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien Trilogy (Germany)",
+          "serial": "T-8113H-18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien Trilogy (Japan)",
+          "serial": "T-8113G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien Trilogy (USA)",
+          "serial": "T-8113H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

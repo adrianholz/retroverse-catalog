@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010420",
+  "title": "Beyblade V-Force - Ultimate Blader Jam",
+  "year": 2003,
+  "developer": "Full Fat",
+  "releases": [
+    {
+      "id": "RVR-0010644",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Beyblade V-Force - Ultimate Blader Jam (Europe) (En,Fr,De,Es,It)",
+          "hash": "d3057e966f2383ba5664d4523d8f6df1",
+          "serial": "BEYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beyblade V-Force - Ultimate Blader Jam (USA)",
+          "hash": "de37c8d6f9b8cd56dfd81ca0f754e54b",
+          "serial": "BEYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

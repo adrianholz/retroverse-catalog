@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049093",
+  "title": "Bermuda Triangle",
+  "developer": "Data Age",
+  "releases": [
+    {
+      "id": "RVR-0049788",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Bermuda Triangle (Europe)",
+          "hash": "36c993dc328933e4dd6374a8ffe224f4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bermuda Triangle (USA)",
+          "hash": "b8ed78afdb1e6cfe44ef6e3428789d5f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

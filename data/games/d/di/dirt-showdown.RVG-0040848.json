@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040848",
+  "title": "Dirt Showdown",
+  "releases": [
+    {
+      "id": "RVR-0041512",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Dirt Showdown (Europe, Asia) (En,Fr,De,Es,It)",
+          "serial": "BLAS-50481, BLES-01578",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dirt Showdown (Japan)",
+          "serial": "BLJM-60494",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dirt Showdown (USA, Canada) (En,Fr,Es)",
+          "serial": "BLUS-30938",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

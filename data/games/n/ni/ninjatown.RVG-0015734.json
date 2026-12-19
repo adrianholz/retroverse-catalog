@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015734",
+  "title": "Ninjatown",
+  "releases": [
+    {
+      "id": "RVR-0015984",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Ninjatown (Europe) (En,Fr,De,Es,It)",
+          "serial": "CNJP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninjatown (USA)",
+          "serial": "CNJE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

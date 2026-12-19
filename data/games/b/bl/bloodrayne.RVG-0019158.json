@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019158",
+  "title": "BloodRayne",
+  "releases": [
+    {
+      "id": "RVR-0019409",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "BloodRayne (Europe)",
+          "serial": "DL-DOL-GBDP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BloodRayne (France)",
+          "serial": "DL-DOL-GBDF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BloodRayne (Spain)",
+          "serial": "DL-DOL-GBDS-ESP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BloodRayne (USA)",
+          "serial": "DL-DOL-GBDE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

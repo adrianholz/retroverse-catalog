@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016738",
+  "title": "Skate It",
+  "releases": [
+    {
+      "id": "RVR-0016988",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Skate It (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CSVP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skate It (USA) (En,Fr,De,Es,It,Nl)",
+          "serial": "CSVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

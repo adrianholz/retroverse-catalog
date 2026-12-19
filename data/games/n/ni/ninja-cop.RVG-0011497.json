@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0011497",
+  "title": "Ninja Cop",
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0011736",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Ninja Cop (Europe)",
+          "hash": "8f71cc21f97599f376b71a0953db1847",
+          "serial": "ANXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Cop (Europe) (Limited Run Games)",
+          "hash": "3f561dd14404f605fb7d3117f216c44c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

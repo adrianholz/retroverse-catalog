@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0031590",
+  "title": "Novastorm",
+  "releases": [
+    {
+      "id": "RVR-0032254",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Novastorm (Europe) (Disc 1)",
+          "serial": "SCES-00011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Novastorm (Europe) (Disc 2)",
+          "serial": "SCES-10011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Novastorm (Japan) (Disc 1)",
+          "serial": "SLPS-00314",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Novastorm (Japan) (Disc 2)",
+          "serial": "SLPS-00315",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Novastorm (USA) (Disc 1)",
+          "serial": "SCUS-94404",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Novastorm (USA) (Disc 2)",
+          "serial": "SCUS-94407",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

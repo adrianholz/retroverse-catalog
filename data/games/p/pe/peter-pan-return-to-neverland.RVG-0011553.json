@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0011553",
+  "title": "Peter Pan - Return to Neverland",
+  "year": 2002,
+  "developer": "Crawfish Interactive",
+  "releases": [
+    {
+      "id": "RVR-0011792",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Peter Pan - Return to Neverland (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "989135c9dd288d2c5731c2563c7863ea",
+          "serial": "APPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Peter Pan - Return to Neverland (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)",
+          "hash": "9edc43748f363213ceef64b3f3aa4cda",
+          "serial": "APPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Peter Pan - Return to Neverland (USA)",
+          "hash": "d7c540384eff184dbd81292f3f7f8c29",
+          "serial": "APPE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Peter Pan - Return to Neverland (USA) (Rev 1)",
+          "hash": "09963ea87f2efed0f73883e68def20f6",
+          "serial": "APPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

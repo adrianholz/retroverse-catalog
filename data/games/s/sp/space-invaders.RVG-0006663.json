@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006663",
+  "title": "Space Invaders",
+  "year": 1999,
+  "developer": "Z-Axis",
+  "releases": [
+    {
+      "id": "RVR-0006709",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Space Invaders (USA)",
+          "hash": "c72417e0f8f043f9f11851633c4b1a57",
+          "serial": "NIVE",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0009541",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Space Invaders (USA, Europe) (GB Compatible)",
+          "hash": "46e0e199f58aebbb75b4ed16da5aae60",
+          "serial": "AIVE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043772",
+  "title": "Mind Quiz - Exercise Your Brain",
+  "releases": [
+    {
+      "id": "RVR-0044436",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Mind Quiz - Exercise Your Brain (Europe) (En,Fr,De)",
+          "serial": "ULES-00555",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mind Quiz - Exercise Your Brain (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00701",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mind Quiz - Exercise Your Brain (USA)",
+          "serial": "ULUS-10178",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

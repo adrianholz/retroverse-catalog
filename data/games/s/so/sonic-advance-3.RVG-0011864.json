@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0011864",
+  "title": "Sonic Advance 3",
+  "year": 2004,
+  "developer": "Sonic Team / Dimps",
+  "releases": [
+    {
+      "id": "RVR-0012112",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Sonic Advance 3 (Europe) (En,Ja,Fr,De,Es,It)",
+          "hash": "e6b78109c11d82f621db846da70bc30a",
+          "serial": "B3SP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Advance 3 (Japan) (En,Ja,Fr,De,Es,It)",
+          "hash": "a2bd14f0b57836fe7288e03a6fc154fa",
+          "serial": "B3SJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Advance 3 (Japan) (En,Ja,Fr,De,Es,It) (Virtual Console)",
+          "hash": "d794f41257ac22c50b117f49484feefa",
+          "serial": "B3SJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Advance 3 (USA) (En,Ja,Fr,De,Es,It)",
+          "hash": "e0533faf6aa36e3111669574f1c5df92",
+          "serial": "B3SE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

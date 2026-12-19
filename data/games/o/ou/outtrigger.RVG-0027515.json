@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027515",
+  "title": "Outtrigger",
+  "releases": [
+    {
+      "id": "RVR-0028179",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Outtrigger (Europe) (En,Fr,De,Es)",
+          "serial": "952-0162-50, MK-51102-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Outtrigger (Japan)",
+          "serial": "HDR-0118",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Outtrigger (USA)",
+          "serial": "51102",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

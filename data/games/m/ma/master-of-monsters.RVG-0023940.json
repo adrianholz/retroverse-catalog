@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023940",
+  "title": "Master of Monsters",
+  "year": 1991,
+  "developer": "Renovation Products",
+  "releases": [
+    {
+      "id": "RVR-0024463",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Master of Monsters (Japan)",
+          "hash": "1b6e81696b813d5dfe3528df043f86ba",
+          "serial": "T-63013-03",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Master of Monsters (USA)",
+          "hash": "6fd2ba6b00c102debe3dcbe6257656c1",
+          "serial": "T-63013-03",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

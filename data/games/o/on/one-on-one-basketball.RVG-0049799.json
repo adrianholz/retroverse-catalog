@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049799",
+  "title": "One-on-One Basketball",
+  "developer": "Computer Magic",
+  "releases": [
+    {
+      "id": "RVR-0050572",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "One-on-One Basketball (Europe)",
+          "hash": "8dba0425f0262e5704581d8757a1a6e3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "One-on-One Basketball (USA)",
+          "hash": "74569571a208f8b0b1ccfb22d7c914e1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046675",
+  "title": "Duke Nukem Forever",
+  "releases": [
+    {
+      "id": "RVR-0047339",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Duke Nukem Forever (Japan) (En,Ja)",
+          "serial": "TT-2125",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Duke Nukem Forever (UK)",
+          "serial": "TT-2126",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Duke Nukem Forever (World) (En,Fr,De,Es,It)",
+          "serial": "TT-2126",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

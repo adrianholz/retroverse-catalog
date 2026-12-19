@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019768",
+  "title": "Nickelodeon SpongeBob SquarePants - Battle for Bikini Bottom",
+  "releases": [
+    {
+      "id": "RVR-0020019",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Nickelodeon SpongeBob SquarePants - Battle for Bikini Bottom (Europe)",
+          "serial": "DL-DOL-GQPP-NOE, DL-DOL-GQPP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon SpongeBob SquarePants - Battle for Bikini Bottom (USA)",
+          "serial": "DL-DOL-GQPE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

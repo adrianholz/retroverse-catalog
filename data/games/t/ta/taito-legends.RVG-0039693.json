@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039693",
+  "title": "Taito Legends",
+  "releases": [
+    {
+      "id": "RVR-0040357",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Taito Legends (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53438",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Taito Legends (Germany)",
+          "serial": "SLES-53966",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Taito Legends (Korea)",
+          "serial": "SLKA-15056",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Taito Legends (USA)",
+          "serial": "SLUS-21122",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

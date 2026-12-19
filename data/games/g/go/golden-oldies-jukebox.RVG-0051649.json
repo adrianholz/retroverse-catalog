@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0051649",
+  "title": "Golden Oldies Jukebox",
+  "releases": [
+    {
+      "id": "RVR-0052451",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Golden Oldies Jukebox (Europe)",
+          "serial": "310690006-2, 699-006-2, 810-0185, 812-0018, 813-0018, 815-0011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golden Oldies Jukebox (USA)",
+          "serial": "310-690-054-2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golden Oldies Jukebox (USA) (Rev 1)",
+          "serial": "310690006-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

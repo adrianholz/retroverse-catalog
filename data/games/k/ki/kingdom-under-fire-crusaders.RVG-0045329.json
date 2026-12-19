@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045329",
+  "title": "Kingdom Under Fire - The Crusaders",
+  "releases": [
+    {
+      "id": "RVR-0045993",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Kingdom Under Fire - The Crusaders (Europe) (En,Fr,De,It)",
+          "serial": "PL-004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Under Fire - The Crusaders (Japan)",
+          "serial": "PL-005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Under Fire - The Crusaders (USA, Korea) (En,Ko)",
+          "serial": "PL-002",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

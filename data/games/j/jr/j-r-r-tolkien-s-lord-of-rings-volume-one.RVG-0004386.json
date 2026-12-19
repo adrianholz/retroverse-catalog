@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004386",
+  "title": "J.R.R. Tolkien's The Lord of the Rings - Volume One",
+  "year": 1995,
+  "developer": "Interplay Productions",
+  "releases": [
+    {
+      "id": "RVR-0004414",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "J.R.R. Tolkien's The Lord of the Rings - Volume One (Europe)",
+          "hash": "3ff7bd6fbbf6ca7c20381d12df9e5050",
+          "source": "libretro-database"
+        },
+        {
+          "name": "J.R.R. Tolkien's The Lord of the Rings - Volume One (Germany)",
+          "hash": "4e6a28fc481fd0d5f3b93c2179e8d7e9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "J.R.R. Tolkien's The Lord of the Rings - Volume One (Germany) (Sample)",
+          "hash": "f0021da95f5b1e313802ad2c16ff04b4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0001540",
+  "title": "Target - Renegade",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0001540",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Target - Renegade (USA)",
+          "hash": "1713e526eeaefe4c8940c856b7e3e04e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Target - Renegade (World) (Evercade)",
+          "hash": "f31d1bc67a69f6b399f702c309957fed",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

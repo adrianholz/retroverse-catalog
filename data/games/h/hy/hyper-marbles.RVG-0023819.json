@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0023819",
+  "title": "Hyper Marbles",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0024317",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Hyper Marbles (Japan) (Game no Kanzume Otokuyou)",
+          "hash": "570f91b5c425e3527ec0077c186adaa4",
+          "serial": "00054503-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hyper Marbles (Japan) (Sega Game Toshokan)",
+          "hash": "74eee7f1e3bd336bf684e46622b61212",
+          "serial": "00054503-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

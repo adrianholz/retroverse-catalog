@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042292",
+  "title": "Steins;Gate",
+  "releases": [
+    {
+      "id": "RVR-0042956",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Steins;Gate (Europe)",
+          "serial": "BLES-02142",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Steins;Gate (Japan)",
+          "serial": "BLJM-60462",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Steins;Gate (USA)",
+          "serial": "BLUS-31538",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

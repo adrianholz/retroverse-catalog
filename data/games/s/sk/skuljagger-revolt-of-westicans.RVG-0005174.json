@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005174",
+  "title": "Skuljagger - Revolt of the Westicans",
+  "year": 1992,
+  "developer": "American Game Cartridges",
+  "releases": [
+    {
+      "id": "RVR-0005212",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Skuljagger - Revolt of the Westicans (USA)",
+          "hash": "665f1a4a60ee1f70fef1cde6d028fe4f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skuljagger - Revolt of the Westicans (World) (Evercade)",
+          "hash": "48421557187aec8e199137397fc7d08c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

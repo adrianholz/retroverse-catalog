@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0024175",
+  "title": "Segapede",
+  "releases": [
+    {
+      "id": "RVR-0024762",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Segapede (USA) (Proto 1)",
+          "hash": "c889d569b0c701984498eb21828ccb09",
+          "serial": "00001014-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Segapede (USA) (Proto 2)",
+          "hash": "72b6095a290eb39183c602be6f1e2d20",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

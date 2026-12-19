@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041200",
+  "title": "Heavy Fire - Afghanistan",
+  "releases": [
+    {
+      "id": "RVR-0041864",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Heavy Fire - Afghanistan (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01602",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heavy Fire - Afghanistan (Japan) (En,Ja)",
+          "serial": "BLJM-60504",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heavy Fire - Afghanistan (USA)",
+          "serial": "BLUS-30856",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

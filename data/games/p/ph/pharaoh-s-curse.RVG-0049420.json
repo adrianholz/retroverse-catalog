@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049420",
+  "title": "Pharaoh's Curse",
+  "developer": "TechnoVision",
+  "releases": [
+    {
+      "id": "RVR-0050125",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Pharaoh's Curse (Europe)",
+          "hash": "3577e19714921912685bb0e32ddf943c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pharaoh's Curse (USA)",
+          "hash": "62f74a2736841191135514422b20382d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

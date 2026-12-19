@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046139",
+  "title": "Xbox Demo Disc Version 4.2",
+  "releases": [
+    {
+      "id": "RVR-0046803",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Xbox Demo Disc Version 4.2 (USA)",
+          "serial": "XK-044",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xbox Demo Disc Version 4.2 (USA) (ESRB RP-M)",
+          "serial": "XK-044",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xbox Demo Disc Version 4.2 (USA) (Rev 1)",
+          "serial": "XK-044",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0044647",
+  "title": "Valhalla Knights 2",
+  "year": 2008,
+  "releases": [
+    {
+      "id": "RVR-0045311",
+      "system": "psp",
+      "year": 2008,
+      "versions": [
+        {
+          "name": "Valhalla Knights 2 (Europe)",
+          "serial": "ULES-01265",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valhalla Knights 2 (Japan)",
+          "serial": "ULJS-00138",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Valhalla Knights 2 (USA)",
+          "serial": "ULUS-10366",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

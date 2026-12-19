@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000987",
+  "title": "Metal Max",
+  "year": 1991,
+  "developer": "Crea-Tech Inc.",
+  "releases": [
+    {
+      "id": "RVR-0000987",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Metal Max (Japan)",
+          "hash": "f458676f51302d6aab2f7a3adce97d6a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Max (Japan) (Virtual Console)",
+          "hash": "6708c55d23d34763a57da59706bcd870",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

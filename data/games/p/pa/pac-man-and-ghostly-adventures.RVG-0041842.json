@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041842",
+  "title": "Pac-Man and the Ghostly Adventures",
+  "releases": [
+    {
+      "id": "RVR-0042506",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Pac-Man and the Ghostly Adventures (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01901, BLES-019012",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man and the Ghostly Adventures (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31217",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

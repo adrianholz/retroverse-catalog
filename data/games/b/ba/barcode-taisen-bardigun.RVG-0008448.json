@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008448",
+  "title": "Barcode Taisen Bardigun",
+  "year": 1998,
+  "developer": "Graphic Research",
+  "releases": [
+    {
+      "id": "RVR-0008641",
+      "system": "gbc",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Barcode Taisen Bardigun (Japan) (Rev 1) (SGB Enhanced) (GB Compatible)",
+          "hash": "a28184f9cd3f24e67c3fb5d84b3aa78b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barcode Taisen Bardigun (Japan) (SGB Enhanced) (GB Compatible)",
+          "hash": "00ca1749b004d4c38cdfc884bd547f72",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

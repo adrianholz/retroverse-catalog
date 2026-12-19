@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015870",
+  "title": "Pac'n Roll",
+  "releases": [
+    {
+      "id": "RVR-0016120",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Pac'n Roll (Europe) (En,Fr,De,Es,It)",
+          "serial": "APNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac'n Roll (Japan)",
+          "serial": "APNJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac'n Roll (USA)",
+          "serial": "APNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

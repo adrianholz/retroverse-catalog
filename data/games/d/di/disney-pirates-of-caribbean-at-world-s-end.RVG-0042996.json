@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042996",
+  "title": "Disney Pirates of the Caribbean - At World's End",
+  "releases": [
+    {
+      "id": "RVR-0043660",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Disney Pirates of the Caribbean - At World's End (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "ULES-00727",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Pirates of the Caribbean - At World's End (Russia)",
+          "serial": "ULES-00728",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Pirates of the Caribbean - At World's End (USA)",
+          "serial": "ULUS-10252",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

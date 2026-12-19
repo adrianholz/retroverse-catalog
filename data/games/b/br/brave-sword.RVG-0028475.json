@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028475",
+  "title": "Brave Sword",
+  "releases": [
+    {
+      "id": "RVR-0029139",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Brave Sword (Japan)",
+          "serial": "SLPS-02889",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brave Sword (Japan) (Taikenban)",
+          "serial": "SLPM-80577",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

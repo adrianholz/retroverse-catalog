@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0029985",
+  "title": "Global Domination",
+  "releases": [
+    {
+      "id": "RVR-0030649",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Global Domination (Europe)",
+          "serial": "SLES-01419",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Global Domination (France)",
+          "serial": "SLES-01422",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Global Domination (Germany)",
+          "serial": "SLES-01423",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Global Domination (Italy)",
+          "serial": "SLES-01424",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Global Domination (Spain)",
+          "serial": "SLES-01425",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

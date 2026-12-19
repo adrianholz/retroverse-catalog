@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0011316",
+  "title": "Medabots AX - Metabee Ver.",
+  "year": 2002,
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0011555",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Medabots AX - Metabee Ver. (Europe) (En,Fr,De,Es,It)",
+          "hash": "f14d377341c6afba46d3db0fabf12062",
+          "serial": "AK8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medabots AX - Metabee Ver. (Europe) (En,Fr,De,Es,It) (Virtual Console)",
+          "hash": "6090bbe71705b8d3a9be397f51d29e12",
+          "serial": "AK8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medabots AX - Metabee Ver. (USA)",
+          "hash": "c83c580d9ab765af26ca3a3ead0cd518",
+          "serial": "AK8E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medabots AX - Metabee Ver. (USA) (Virtual Console)",
+          "hash": "a177481ebdc538ad11692b49367ce18d",
+          "serial": "AK8E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

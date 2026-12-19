@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008387",
+  "title": "AirForce Delta",
+  "year": 2000,
+  "developer": "Climax Studios",
+  "releases": [
+    {
+      "id": "RVR-0008579",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "AirForce Delta (Japan)",
+          "hash": "9d64f8607e9bc3e788f30fff123be448",
+          "source": "libretro-database"
+        },
+        {
+          "name": "AirForce Delta (USA)",
+          "hash": "ee37c79e8df6475d90e99e527823f92f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

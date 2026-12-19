@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002648",
+  "title": "Minekart Madness",
+  "releases": [
+    {
+      "id": "RVR-0002648",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Minekart Madness (World) (MMC1) (Aftermarket) (Unl)",
+          "hash": "fa69c44993124b09bab6e08689a51ce8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Minekart Madness (World) (NESDev 2022) (Mapper 28) (Aftermarket) (Unl)",
+          "hash": "b8e9961dab7897477e2bd6d408f0f4ac",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0036156",
+  "title": "Harry Potter - Quidditch World Cup",
+  "releases": [
+    {
+      "id": "RVR-0036820",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Harry Potter - Quidditch World Cup (Asia)",
+          "serial": "SLAJ-15007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter - Quidditch World Cup (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)",
+          "serial": "SLES-51787",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter - Quidditch World Cup (Japan)",
+          "serial": "SLPM-62408",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter - Quidditch World Cup (Korea)",
+          "serial": "SLKA-15016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter - Quidditch World Cup (USA) (En,Fr,Es)",
+          "serial": "SLUS-20769",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

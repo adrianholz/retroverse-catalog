@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004912",
+  "title": "Picross NP Vol. 6",
+  "year": 2000,
+  "developer": "Jupiter Multimedia",
+  "releases": [
+    {
+      "id": "RVR-0004945",
+      "system": "snes",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Picross NP Vol. 6 (Japan) (NP)",
+          "hash": "d86f9b3598db6c8f900ac2e12106b705",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Picross NP Vol. 6 (Japan) (Rev 1) (NP)",
+          "hash": "407a863f90b50be7a41fc9171bf1c63f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

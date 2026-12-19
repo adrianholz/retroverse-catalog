@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038901",
+  "title": "Shin Megami Tensei - Digital Devil Saga",
+  "releases": [
+    {
+      "id": "RVR-0039565",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Shin Megami Tensei - Digital Devil Saga (Europe)",
+          "serial": "SLES-53458",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shin Megami Tensei - Digital Devil Saga (USA)",
+          "serial": "SLUS-20974",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shin Megami Tensei - Digital Devil Saga (USA) (Trade Demo)",
+          "serial": "SLUS-28049",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

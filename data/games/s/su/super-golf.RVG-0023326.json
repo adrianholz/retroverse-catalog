@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023326",
+  "title": "Super Golf",
+  "year": 1991,
+  "developer": "Sigma Enterprises",
+  "releases": [
+    {
+      "id": "RVR-0023709",
+      "system": "gamegear",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Super Golf (Japan) (En)",
+          "hash": "f2b5123b3614388677c9c15adaaa8d64",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Golf (USA)",
+          "hash": "6073a1adbbbc637b661e2f77a49d50df",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

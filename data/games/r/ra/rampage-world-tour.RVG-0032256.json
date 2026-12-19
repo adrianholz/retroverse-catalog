@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032256",
+  "title": "Rampage - World Tour",
+  "releases": [
+    {
+      "id": "RVR-0032920",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Rampage - World Tour (Europe)",
+          "serial": "SLES-01011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rampage - World Tour (USA)",
+          "serial": "SLUS-00549",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

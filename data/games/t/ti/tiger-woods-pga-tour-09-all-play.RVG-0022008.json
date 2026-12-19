@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0022008",
+  "title": "Tiger Woods PGA Tour 09 - All-Play",
+  "releases": [
+    {
+      "id": "RVR-0022259",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Tiger Woods PGA Tour 09 - All-Play (Europe)",
+          "serial": "RVL-R9TP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 09 - All-Play (Japan)",
+          "serial": "RVL-R9TJ-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 09 - All-Play (Korea)",
+          "serial": "RVL-R9TK-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger Woods PGA Tour 09 - All-Play (USA)",
+          "serial": "RVL-R9TE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

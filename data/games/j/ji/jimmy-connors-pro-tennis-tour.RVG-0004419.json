@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0004419",
+  "title": "Jimmy Connors Pro Tennis Tour",
+  "year": 1992,
+  "developer": "Blue Byte",
+  "releases": [
+    {
+      "id": "RVR-0004447",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Jimmy Connors Pro Tennis Tour (Europe)",
+          "hash": "c3fa909cd175b5e179d74f7b1bf0f9ad",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jimmy Connors Pro Tennis Tour (France)",
+          "hash": "7424445c51692ead97568e0a53b3d4a0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jimmy Connors Pro Tennis Tour (Germany)",
+          "hash": "6ca06d22206dcad105a8426c943287b1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jimmy Connors Pro Tennis Tour (Japan) (En)",
+          "hash": "f9be2cd00aa7dfaa64a963d099309e18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jimmy Connors Pro Tennis Tour (USA)",
+          "hash": "106290995e3295b9d13c888e806a491a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

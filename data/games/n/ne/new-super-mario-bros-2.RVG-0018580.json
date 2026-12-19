@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0018580",
+  "title": "New Super Mario Bros. 2",
+  "releases": [
+    {
+      "id": "RVR-0018831",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "New Super Mario Bros. 2 (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru)",
+          "serial": "CTR-P-ABEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New Super Mario Bros. 2 (Japan)",
+          "serial": "CTR-P-ABEJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New Super Mario Bros. 2 (Korea)",
+          "serial": "CTR-P-ABEK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New Super Mario Bros. 2 (Taiwan) (Tw, Cn Region Lock)",
+          "serial": "CTR-P-ABEW",
+          "source": "libretro-database"
+        },
+        {
+          "name": "New Super Mario Bros. 2 (USA) (En,Fr,Es)",
+          "serial": "CTR-P-ABEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

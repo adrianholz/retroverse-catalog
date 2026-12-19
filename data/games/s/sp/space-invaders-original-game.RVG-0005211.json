@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005211",
+  "title": "Space Invaders - The Original Game",
+  "year": 1994,
+  "developer": "Taito",
+  "releases": [
+    {
+      "id": "RVR-0005250",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Space Invaders - The Original Game (Japan)",
+          "hash": "f0789172fcc8941bc37e65e451d53318",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Invaders - The Original Game (Japan) (3-11)",
+          "hash": "8ec262084f891d5b30b017148c4d4c1d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Invaders - The Original Game (Japan) (3-2)",
+          "hash": "acfee2662d4736044cbc9e7ec1ffe760",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006280",
+  "title": "Automobili Lamborghini",
+  "year": 1997,
+  "developer": "Titus Interactive",
+  "releases": [
+    {
+      "id": "RVR-0006326",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Automobili Lamborghini (Europe)",
+          "hash": "7853f02dc66a35bc8c2bc33d03b8f0ca",
+          "serial": "NLCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Automobili Lamborghini (USA)",
+          "hash": "ec39579f066a9714ff030d07dec3c9d3",
+          "serial": "NLCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "RVG-0004450",
+  "title": "Jurassic Park Part 2 - The Chaos Continues",
+  "year": 1994,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0004479",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Jurassic Park Part 2 - The Chaos Continues (Europe) (En,Fr,De,It)",
+          "hash": "aefb5332aca8cbd4fdb3f96c848e2a65",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park Part 2 - The Chaos Continues (USA) (En,Fr,De,It)",
+          "hash": "64d367e1406fc39281443da9cfd9f015",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007433",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Jurassic Park Part 2 - The Chaos Continues (USA, Europe) (En,Fr,De,It)",
+          "hash": "b94eb524347bb0a8a5c151b59ad63cfa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park Part 2 - The Chaos Continues (World) (En,Fr,De,It) (Limited Run Games)",
+          "hash": "d6cb91d1abe2a3ee95a5f12c05161663",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

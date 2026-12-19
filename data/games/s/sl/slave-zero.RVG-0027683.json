@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027683",
+  "title": "Slave Zero",
+  "releases": [
+    {
+      "id": "RVR-0028347",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Slave Zero (Europe) (En,Fr,De,Es,It)",
+          "serial": "T-15104D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Slave Zero (USA)",
+          "serial": "T-15106N",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Slave Zero (USA) (Rev A)",
+          "serial": "T-15106N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

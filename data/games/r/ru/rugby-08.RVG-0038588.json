@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0038588",
+  "title": "Rugby 08",
+  "releases": [
+    {
+      "id": "RVR-0039252",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Rugby 08 (Europe, Australia)",
+          "serial": "SLES-54810",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rugby 08 (France)",
+          "serial": "SLES-54811",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rugby 08 (Japan)",
+          "serial": "SLPM-55128, SLPM-66836",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rugby 08 (USA)",
+          "serial": "SLUS-21640",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

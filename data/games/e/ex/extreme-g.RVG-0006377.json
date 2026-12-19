@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006377",
+  "title": "Extreme-G",
+  "year": 1997,
+  "developer": "Probe Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0006423",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Extreme-G (Europe) (En,Fr,De,Es,It)",
+          "hash": "3b2ca0da0810c95b31df8c1fb8811be2",
+          "serial": "NEGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Extreme-G (Japan)",
+          "hash": "a7cd65e5a4a8838d1cd452ba66e74df6",
+          "serial": "NEGJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Extreme-G (USA)",
+          "hash": "3e660d3f991c0529e90bfec0244db31a",
+          "serial": "NEGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

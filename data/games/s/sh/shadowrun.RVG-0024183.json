@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024183",
+  "title": "Shadowrun",
+  "year": 1994,
+  "developer": "Sky Fallen",
+  "releases": [
+    {
+      "id": "RVR-0024770",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Shadowrun (Asia) (En)",
+          "hash": "e1c549eb7a842594a99ab8993d01b427",
+          "serial": "MK-1352-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadowrun (USA)",
+          "hash": "53090bcd67a0b6262f71ef7c5838c02b",
+          "serial": "MK-1352-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

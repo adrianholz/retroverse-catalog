@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004860",
+  "title": "PGA Tour 96",
+  "year": 1996,
+  "developer": "Black Pearl Software",
+  "releases": [
+    {
+      "id": "RVR-0004891",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "PGA Tour 96 (Europe)",
+          "hash": "ab7d5210186a01822f4d0dd3c2af8001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PGA Tour 96 (USA)",
+          "hash": "dfa7fbca475c837b75906a4dcb46356a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PGA Tour 96 (USA) (Rev 1)",
+          "hash": "2759ab6e44ed541cd5bea4967b13930d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

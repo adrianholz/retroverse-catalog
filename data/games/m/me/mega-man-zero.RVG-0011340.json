@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011340",
+  "title": "Mega Man Zero",
+  "year": 2002,
+  "developer": "Inti Creates",
+  "releases": [
+    {
+      "id": "RVR-0011579",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Mega Man Zero (USA) (Virtual Console)",
+          "hash": "c75988e7042168414e341c102dc7776c",
+          "serial": "AZCE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man Zero (USA, Europe)",
+          "hash": "b24a17d080a01a404cbf018ba42b9803",
+          "serial": "AZCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023330",
+  "title": "Tails Adventure",
+  "year": 1995,
+  "developer": "Aspect",
+  "releases": [
+    {
+      "id": "RVR-0023721",
+      "system": "gamegear",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Tails Adventure (World) (En,Ja)",
+          "hash": "a8bdb1beed088ff83c725c5af6b85e1f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tails Adventure (World) (En,Ja) (Virtual Console)",
+          "hash": "c2fe111a6e569ec6d58b9ecc32de0e12",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

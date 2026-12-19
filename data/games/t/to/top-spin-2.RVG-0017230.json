@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017230",
+  "title": "Top Spin 2",
+  "releases": [
+    {
+      "id": "RVR-0017481",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Top Spin 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "A2TP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Spin 2 (USA) (En,Fr,De,Es,It)",
+          "serial": "A2TE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

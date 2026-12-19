@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031233",
+  "title": "Monkey Magic",
+  "releases": [
+    {
+      "id": "RVR-0031897",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Monkey Magic (Japan)",
+          "serial": "SLPS-02583",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monkey Magic (USA)",
+          "serial": "SLUS-00930",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

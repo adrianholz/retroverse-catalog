@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0004601",
+  "title": "Madden NFL '94",
+  "year": 1993,
+  "developer": "High Score Productions",
+  "releases": [
+    {
+      "id": "RVR-0004630",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Madden NFL '94 (Europe)",
+          "hash": "c2fc84a296e192ff1c7119d0cd1a165a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL '94 (USA)",
+          "hash": "de29c57948c9e53b1b4e1ca9aba5b3eb",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024442",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Madden NFL '94 (USA, Europe)",
+          "hash": "9ca0c88961d110eaef383a0d8e3f22f6",
+          "serial": "T-50676-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

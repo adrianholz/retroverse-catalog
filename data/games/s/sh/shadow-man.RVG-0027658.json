@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027658",
+  "title": "Shadow Man",
+  "releases": [
+    {
+      "id": "RVR-0028322",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Shadow Man (Europe) (En,Fr,Es,It)",
+          "serial": "T-8104D-05, T-8104D-13",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow Man (Germany)",
+          "serial": "T-8104D-18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow Man (USA)",
+          "serial": "T-8106N",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow Man (USA) (Rev A)",
+          "serial": "T-8106N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

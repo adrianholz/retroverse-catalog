@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042563",
+  "title": "World Soccer Winning Eleven 2011",
+  "releases": [
+    {
+      "id": "RVR-0043227",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "World Soccer Winning Eleven 2011 (Asia) (En,Zh)",
+          "serial": "BLAS-50231",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Soccer Winning Eleven 2011 (Japan) (En,Ja)",
+          "serial": "BLJM-60271",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Soccer Winning Eleven 2011 (Korea)",
+          "serial": "BLKS-20220, BLKS-20278",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

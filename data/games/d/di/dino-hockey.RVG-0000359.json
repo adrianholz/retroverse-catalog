@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0000359",
+  "title": "Dino Hockey",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0000359",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Dino Hockey (USA) (Proto 1)",
+          "hash": "b73cb730493120e01924970dbc697c3d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dino Hockey (USA) (Proto 2)",
+          "hash": "ccec6d6260a647c3c610d9fd0a59e319",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

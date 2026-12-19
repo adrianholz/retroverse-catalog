@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0036046",
+  "title": "Guilty Gear X Plus",
+  "releases": [
+    {
+      "id": "RVR-0036710",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Guilty Gear X Plus (Japan)",
+          "serial": "SLPS-20137, SLPS-73005",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear X Plus (Japan) (DX Pack)",
+          "serial": "SLPS-20136",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear X Plus (Japan) (Taikenban)",
+          "serial": "SLPM-60162",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear X Plus (Korea)",
+          "serial": "SLPM-64525",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

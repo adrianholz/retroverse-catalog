@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0010472",
+  "title": "Britney's Dance Beat",
+  "year": 2002,
+  "releases": [
+    {
+      "id": "RVR-0010700",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Britney's Dance Beat (Europe)",
+          "hash": "dcaf52240df58d7f9d6be95e918c7bb3",
+          "serial": "ABYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Britney's Dance Beat (Europe) (En,De)",
+          "hash": "9c6a3c4c14ff9d8ca6df08f3f251c63f",
+          "serial": "ABYY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Britney's Dance Beat (Europe) (En,Fr)",
+          "hash": "b9434c3f72e6e0d1b79eb7ab65634840",
+          "serial": "ABYX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Britney's Dance Beat (USA)",
+          "hash": "bb1a8e9129d4d2dcb4bbb3e4879ee97b",
+          "serial": "ABYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

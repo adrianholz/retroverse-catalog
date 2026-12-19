@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0044195",
+  "title": "SCEJ PSP Browser",
+  "releases": [
+    {
+      "id": "RVR-0044859",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "SCEJ PSP Browser (Japan) (UTST-99261)",
+          "serial": "UTST-99261",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SCEJ PSP Browser (Japan) (UTST-99281)",
+          "serial": "UTST-99281",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

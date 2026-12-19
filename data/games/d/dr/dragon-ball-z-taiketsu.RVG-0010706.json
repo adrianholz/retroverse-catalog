@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010706",
+  "title": "Dragon Ball Z - Taiketsu",
+  "year": 2003,
+  "developer": "Webfoot Technologies",
+  "releases": [
+    {
+      "id": "RVR-0010936",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Dragon Ball Z - Taiketsu (Europe) (En,Fr,De,Es,It)",
+          "hash": "0fd6897002244985cab200501e1b48c9",
+          "serial": "BDBP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Z - Taiketsu (USA)",
+          "hash": "b7b1550606411b985b54f75f0750feb1",
+          "serial": "BDBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

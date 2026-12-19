@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019385",
+  "title": "Gauntlet - Dark Legacy",
+  "releases": [
+    {
+      "id": "RVR-0019636",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Gauntlet - Dark Legacy (Europe) (En,Fr,De)",
+          "serial": "DL-DOL-GUNP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gauntlet - Dark Legacy (USA)",
+          "serial": "DL-DOL-GUNE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gauntlet - Dark Legacy (USA) (Rev 1)",
+          "serial": "DL-DOL-GUNE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

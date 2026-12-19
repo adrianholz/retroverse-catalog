@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003394",
+  "title": "Egger Land",
+  "year": 1987,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0003398",
+      "system": "fds",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Egger Land (Japan)",
+          "hash": "ec94e229cdd700bbdc66d283d0e3801f",
+          "serial": "EGL",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Egger Land (Japan) (Rev 1) (Possible Proto)",
+          "hash": "9193e78a2bd7d64373c403e8be7d5b51",
+          "serial": "EGL",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

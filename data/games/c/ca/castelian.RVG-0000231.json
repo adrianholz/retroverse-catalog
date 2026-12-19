@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0000231",
+  "title": "Castelian",
+  "year": 1991,
+  "developer": "Bits Studios",
+  "releases": [
+    {
+      "id": "RVR-0000231",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Castelian (Europe)",
+          "hash": "8a02e0ae95786510fae3af7449ccfd3f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castelian (USA)",
+          "hash": "c9ab137a3fd7153569ec74b943644d18",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007065",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Castelian (Europe)",
+          "hash": "3502be0da5d444ec144aae9ce1409e0d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Castelian (USA)",
+          "hash": "21cc47b68fc7c9c56ef3393dbe528600",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

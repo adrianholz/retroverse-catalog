@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0026096",
+  "title": "Impact Racing",
+  "releases": [
+    {
+      "id": "RVR-0026760",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Impact Racing (Europe)",
+          "serial": "T-6010H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Impact Racing (Japan)",
+          "serial": "T-7307G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Impact Racing (Korea)",
+          "serial": "T-26806H-08",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Impact Racing (USA)",
+          "serial": "T-8139H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

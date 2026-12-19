@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0041141",
+  "title": "Gran Turismo 6",
+  "releases": [
+    {
+      "id": "RVR-0041805",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Gran Turismo 6 (Asia) (En,Zh,Ko)",
+          "serial": "BCAS-25020, BCKS-15015",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gran Turismo 6 (Europe)",
+          "serial": "BCES-01977",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gran Turismo 6 (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Pl,Ru,El,Cs,Hu,Tr)",
+          "serial": "BCES-01893",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gran Turismo 6 (Japan)",
+          "serial": "BCJB-95503, BCJS-37015, BCJS-37016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gran Turismo 6 (Latin America) (En,Es,Pt)",
+          "serial": "BCUS-99247",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gran Turismo 6 (USA, Canada) (En,Ja,Fr)",
+          "serial": "BCUS-98296",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

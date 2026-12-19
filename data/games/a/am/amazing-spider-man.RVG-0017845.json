@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017845",
+  "title": "The Amazing Spider-Man",
+  "releases": [
+    {
+      "id": "RVR-0018096",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Amazing Spider-Man, The (Europe) (En,Es,It)",
+          "serial": "CTR-P-AS8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Amazing Spider-Man, The (Europe) (Fr,De)",
+          "serial": "CTR-P-AS8D",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Amazing Spider-Man, The (USA) (En,Fr,Es)",
+          "serial": "CTR-P-AS8E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

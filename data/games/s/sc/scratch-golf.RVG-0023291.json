@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023291",
+  "title": "Scratch Golf",
+  "year": 1994,
+  "developer": "Eleca",
+  "releases": [
+    {
+      "id": "RVR-0023657",
+      "system": "gamegear",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Scratch Golf (Japan)",
+          "hash": "ffde26c2f9ab968113f87d1528bfc817",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Scratch Golf (USA)",
+          "hash": "a469a38397a5d530313beb549182558d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

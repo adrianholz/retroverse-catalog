@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023827",
+  "title": "Insector X",
+  "year": 1990,
+  "developer": "Sage's Creation",
+  "releases": [
+    {
+      "id": "RVR-0024326",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Insector X (Japan, Korea) (En)",
+          "hash": "ae4322417c5827364837d04a2952facb",
+          "serial": "T-28023-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Insector X (USA)",
+          "hash": "77574085187602bf50dd1167da389f60",
+          "serial": "T-28026-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

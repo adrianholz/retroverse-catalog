@@ -1,0 +1,59 @@
+{
+  "id": "RVG-0003379",
+  "title": "BurgerTime",
+  "year": 1988,
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0003381",
+      "system": "fds",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "BurgerTime (Japan) (Disk Writer)",
+          "hash": "8cb74cfe93d17e45cb9e942a86e4a550",
+          "serial": "BGT",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0049816",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "BurgerTime (USA)",
+          "hash": "0443cfa9872cdb49069186413275fa21",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burgertime (USA) (PROPER 12K)",
+          "hash": "e2cf4aa5515463e0b0030da5451079c2",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053148",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "BurgerTime (USA, Europe)",
+          "hash": "927ce5ba5bf3e0f6c8c5a115db51f264",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053314",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "BurgerTime (USA, Europe)",
+          "hash": "d81075a4c254463724ac3bab0b500a08",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0006452",
+  "title": "Jeremy McGrath Supercross 2000",
+  "year": 2000,
+  "releases": [
+    {
+      "id": "RVR-0006498",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Jeremy McGrath Supercross 2000 (Europe)",
+          "hash": "4c5be1bfc1cccff501eba2a685226962",
+          "serial": "NCOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jeremy McGrath Supercross 2000 (USA)",
+          "hash": "8046a4b8abd4353b2ab9696106ccf8d2",
+          "serial": "NCOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

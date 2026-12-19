@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0000118",
+  "title": "Balloon Fight",
+  "year": 1985,
+  "releases": [
+    {
+      "id": "RVR-0000118",
+      "system": "nes",
+      "year": 1985,
+      "versions": [
+        {
+          "name": "Balloon Fight (Europe)",
+          "hash": "3eb2a56c3c7656b21f29942d24f42c95",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Balloon Fight (Europe) (Virtual Console)",
+          "hash": "bac639db86f4bcac7672123575cc26da",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Balloon Fight (Japan) (En)",
+          "hash": "1457475741846a01399dc663135a60c1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Balloon Fight (Japan) (En) (Animal Crossing)",
+          "hash": "6057888d733f24a3f80ba9f2065c90f0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Balloon Fight (USA)",
+          "hash": "70c309cb6b9ead20c06d554cf48b3993",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Balloon Fight (USA) (e-Reader)",
+          "hash": "ff8e9f3d8df4e728bbad11fd4d6e44fc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

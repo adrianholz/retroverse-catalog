@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028579",
+  "title": "Carmageddon",
+  "releases": [
+    {
+      "id": "RVR-0029243",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Carmageddon (Europe) (En,Fr,Es,It)",
+          "serial": "SLES-01960",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Carmageddon (Germany) (En,Fr,De,Es)",
+          "serial": "SLES-01961",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

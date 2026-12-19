@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036337",
+  "title": "Ice Age 2 - The Meltdown",
+  "releases": [
+    {
+      "id": "RVR-0037001",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Ice Age 2 - The Meltdown (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-53984",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ice Age 2 - The Meltdown (Russia)",
+          "serial": "SLES-54147",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ice Age 2 - The Meltdown (USA)",
+          "serial": "SLUS-21307",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

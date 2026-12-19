@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010979",
+  "title": "Hamtaro - Ham-Ham Heartbreak",
+  "year": 2003,
+  "developer": "Pax Softonica",
+  "releases": [
+    {
+      "id": "RVR-0011213",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Hamtaro - Ham-Ham Heartbreak (Europe) (En,Fr,De,Es,It)",
+          "hash": "5b565a961547d6d0980c57e2529130e1",
+          "serial": "AH3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hamtaro - Ham-Ham Heartbreak (USA)",
+          "hash": "42cca53c94c0bb8e5146631945bf0cd9",
+          "serial": "AH3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

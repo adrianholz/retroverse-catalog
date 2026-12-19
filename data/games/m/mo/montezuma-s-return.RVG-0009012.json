@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009012",
+  "title": "Montezuma's Return!",
+  "year": 1998,
+  "developer": "Tarantula Studios",
+  "releases": [
+    {
+      "id": "RVR-0009227",
+      "system": "gbc",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Montezuma's Return! (Europe) (En,Fr,De,Es,It) (GB Compatible)",
+          "hash": "ee44254c96fa9318a26a1a5b0a9b48fe",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Montezuma's Return! (USA) (En,Es) (GB Compatible)",
+          "hash": "5f821976274f5e6147f2354a6d01f098",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

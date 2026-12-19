@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041830",
+  "title": "PES 2010 - Pro Evolution Soccer",
+  "releases": [
+    {
+      "id": "RVR-0042494",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "PES 2010 - Pro Evolution Soccer (Europe) (En,Nl,Sv,Ru,El)",
+          "serial": "BLES-00688",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2010 - Pro Evolution Soccer (Europe) (Fr,De,Es,It,Pt)",
+          "serial": "BLES-00689",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2010 - Pro Evolution Soccer (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-30404",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

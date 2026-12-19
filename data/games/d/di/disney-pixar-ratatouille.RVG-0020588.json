@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0020588",
+  "title": "Disney-Pixar Ratatouille",
+  "releases": [
+    {
+      "id": "RVR-0020839",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Disney-Pixar Ratatouille (Europe) (Es,Pt)",
+          "serial": "RVL-RLWZ-EUT",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Ratatouille (Europe) (Fr,De,Nl)",
+          "serial": "RVL-RLWX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Ratatouille (Europe) (It,El)",
+          "serial": "RVL-RLWY-EUU-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Ratatouille (Scandinavia) (Sv,No,Da,Fi)",
+          "serial": "RVL-RLWW-SCN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Ratatouille (UK, Australia)",
+          "serial": "RVL-RLWP-AUS, RVL-RLWP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Ratatouille (USA)",
+          "serial": "RVL-RLWE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

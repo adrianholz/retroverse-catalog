@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025564",
+  "title": "Thunderhawk",
+  "releases": [
+    {
+      "id": "RVR-0026228",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Thunderhawk (Europe) (En,Fr,De,Es)",
+          "serial": "T-115015-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thunderhawk (Japan)",
+          "serial": "T-60134",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

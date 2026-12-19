@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044758",
+  "title": "Yggdra Union",
+  "releases": [
+    {
+      "id": "RVR-0045422",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Yggdra Union (Japan)",
+          "serial": "ULJM-05299",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yggdra Union (Japan) (Taikenban)",
+          "serial": "ULJM-91012",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yggdra Union (USA)",
+          "serial": "ULUS-10368",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

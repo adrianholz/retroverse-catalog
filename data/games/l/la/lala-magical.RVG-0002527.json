@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002527",
+  "title": "Lala the Magical",
+  "releases": [
+    {
+      "id": "RVR-0002527",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Lala the Magical (World) (Aftermarket) (Unl)",
+          "hash": "1e3f9155e5fb43344448e8a67b75ca26",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lala the Magical (World) (NESDev 2016) (Aftermarket) (Unl)",
+          "hash": "9d5077ebf295550a9365e4c8edeacbaf",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004698",
+  "title": "Mighty Max",
+  "year": 1995,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0004727",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Mighty Max (USA)",
+          "hash": "ef03535ce894aedabe6c098f6b858d87",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mighty Max (USA) (Auto Demo)",
+          "hash": "7f8b8563fa238d7902c62f3a39dcdd8d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045259",
+  "title": "Harry Potter - Quidditch World Cup",
+  "releases": [
+    {
+      "id": "RVR-0045923",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Harry Potter - Quidditch World Cup (Asia) (En,Fr,Es)",
+          "serial": "EA-061",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter - Quidditch World Cup (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "serial": "EA-061",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter - Quidditch World Cup (USA) (En,Fr,Es)",
+          "serial": "EA-061",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006684",
+  "title": "Supercross 2000",
+  "year": 1999,
+  "developer": "MBL Research",
+  "releases": [
+    {
+      "id": "RVR-0006731",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Supercross 2000 (Europe) (En,Fr,De)",
+          "hash": "6d58a01ef7a7a7c779d2a66315992c5f",
+          "serial": "NSXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Supercross 2000 (USA)",
+          "hash": "60347200a1a7cabc0d849ee69ec51df7",
+          "serial": "NSXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

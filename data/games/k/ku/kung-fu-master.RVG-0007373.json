@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0007373",
+  "title": "Kung-Fu Master",
+  "year": 1987,
+  "developer": "Irem",
+  "releases": [
+    {
+      "id": "RVR-0007498",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Kung-Fu Master (USA, Europe)",
+          "hash": "18fe3526f170f47a277e0fac17d90170",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050022",
+      "system": "atari2600",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Kung-Fu Master (USA)",
+          "hash": "5b92a93b23523ff16e2789b820e2a4c5",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050562",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Kung-Fu Master (Europe)",
+          "hash": "2931b75811ad03f3ac9330838f3d231b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kung-Fu Master (USA)",
+          "hash": "f57d0af323d4e173fb49ed447f0563d7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

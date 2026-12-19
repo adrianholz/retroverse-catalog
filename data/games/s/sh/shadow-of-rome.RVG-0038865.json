@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0038865",
+  "title": "Shadow of Rome",
+  "releases": [
+    {
+      "id": "RVR-0039529",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Shadow of Rome (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-52950",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow of Rome (Japan)",
+          "serial": "SLPM-65883, SLPM-66745",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow of Rome (Japan) (Taikenban 1)",
+          "serial": "SLPM-61109",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow of Rome (Japan) (Taikenban 2)",
+          "serial": "SLPM-61114",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shadow of Rome (USA)",
+          "serial": "SLUS-20902",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

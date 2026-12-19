@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001590",
+  "title": "Times of Lore",
+  "year": 1990,
+  "developer": "Origin Systems",
+  "releases": [
+    {
+      "id": "RVR-0001590",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Times of Lore (Japan)",
+          "hash": "3b3ba742dcc3e185ae7d4985056525c7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Times of Lore (USA)",
+          "hash": "72e67409dfe1d61a6a3852e55ed5a1cc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

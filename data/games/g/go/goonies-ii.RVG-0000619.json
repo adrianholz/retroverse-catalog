@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000619",
+  "title": "The Goonies II",
+  "year": 1987,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0000619",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Goonies II, The (Europe)",
+          "hash": "9e1a2506e75d135858f2e5198f1c2442",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Goonies II, The (USA)",
+          "hash": "6ce1f32c9177b0b79b390b5ce6a2db52",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0023314",
+  "title": "Sonic Labyrinth",
+  "developer": "Minato Giken",
+  "releases": [
+    {
+      "id": "RVR-0023685",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Sonic Labyrinth (World)",
+          "hash": "aa6598585b2cdb92a14476beeb34991b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Labyrinth (World) (Virtual Console)",
+          "hash": "27c46dadda7bd6d04bd7863975cdde39",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

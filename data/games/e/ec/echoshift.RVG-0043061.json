@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0043061",
+  "title": "Echoshift",
+  "year": 2010,
+  "releases": [
+    {
+      "id": "RVR-0043725",
+      "system": "psp",
+      "year": 2010,
+      "versions": [
+        {
+          "name": "Echoshift (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (v1.00)",
+          "serial": "UCES-01313",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Echoshift (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (v2.00)",
+          "serial": "UCES-01313",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Echoshift (Korea)",
+          "serial": "UCKS-45142",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

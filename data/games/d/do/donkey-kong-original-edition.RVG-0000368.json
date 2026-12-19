@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0000368",
+  "title": "Donkey Kong - Original Edition",
+  "releases": [
+    {
+      "id": "RVR-0000368",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Donkey Kong - Original Edition (Europe) (Wii Virtual Console)",
+          "hash": "d67adc0d78f9961fb43b6b6103c56e55",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong - Original Edition (USA, Europe) (3DS Virtual Console)",
+          "hash": "c50d0ddb64ad3c74e8b235cbd4b1f35e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

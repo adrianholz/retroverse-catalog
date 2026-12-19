@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0047902",
+  "title": "Venetica",
+  "releases": [
+    {
+      "id": "RVR-0048566",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Venetica (Europe)",
+          "serial": "DT-2001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Venetica (USA)",
+          "serial": "EV-2007",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001612",
+  "title": "Total Recall",
+  "year": 1990,
+  "developer": "Interplay",
+  "releases": [
+    {
+      "id": "RVR-0001612",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Total Recall (Europe)",
+          "hash": "4826ae64ad8af18ce3d8415f6cdcb6bd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Total Recall (USA)",
+          "hash": "ebc2dd139240c6a138eb466e4d88c05d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

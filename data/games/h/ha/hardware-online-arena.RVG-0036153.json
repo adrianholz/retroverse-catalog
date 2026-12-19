@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036153",
+  "title": "Hardware - Online Arena",
+  "releases": [
+    {
+      "id": "RVR-0036817",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Hardware - Online Arena (Australia)",
+          "serial": "SCES-51977",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hardware - Online Arena (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-51593",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

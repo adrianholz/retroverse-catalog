@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0041911",
+  "title": "Prototype 2",
+  "releases": [
+    {
+      "id": "RVR-0042575",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Prototype 2 (Europe) (En,Fr,De)",
+          "serial": "BLES-01532",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prototype 2 (Europe) (Es,It)",
+          "serial": "BLES-01533",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prototype 2 (Germany)",
+          "serial": "BLES-01536",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prototype 2 (Poland)",
+          "serial": "BLES-01535",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prototype 2 (Russia)",
+          "serial": "BLES-01534",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Prototype 2 (USA, Korea) (En,Fr)",
+          "serial": "BCKS-10220, BLUS-30756",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

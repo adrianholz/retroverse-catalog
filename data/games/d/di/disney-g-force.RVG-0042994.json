@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042994",
+  "title": "Disney G-Force",
+  "releases": [
+    {
+      "id": "RVR-0043658",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Disney G-Force (Europe) (De,It)",
+          "serial": "ULES-01239",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney G-Force (Europe) (En,Fr,Es,Nl)",
+          "serial": "ULES-01238",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney G-Force (Russia)",
+          "serial": "ULES-01240",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney G-Force (USA) (En,Fr,Es)",
+          "serial": "ULUS-10439",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

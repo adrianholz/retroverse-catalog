@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025435",
+  "title": "Hook",
+  "releases": [
+    {
+      "id": "RVR-0026099",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Hook (Europe)",
+          "serial": "T-93055-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hook (USA)",
+          "serial": "T-06205, T-93175",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

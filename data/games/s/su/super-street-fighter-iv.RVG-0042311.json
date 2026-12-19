@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042311",
+  "title": "Super Street Fighter IV",
+  "releases": [
+    {
+      "id": "RVR-0042975",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Super Street Fighter IV (Europe) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "BLES-00770",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter IV (Japan)",
+          "serial": "BLJM-60203",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Street Fighter IV (USA) (En,Ja,Fr,De,Es,It,Ko)",
+          "serial": "BLUS-30453, BLUS-30453GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0009516",
+  "title": "Yu-Gi-Oh! - Duelo en las Tinieblas",
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0009738",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Yu-Gi-Oh! - Duelo en las Tinieblas (Spain)",
+          "hash": "cdb21e5e2502dc8b9d0cc0acde7841fc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yu-Gi-Oh! - Duelo en las Tinieblas (World) (Es) (Early Days Collection)",
+          "hash": "57668627e94a89a7af41106f1e824f29",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

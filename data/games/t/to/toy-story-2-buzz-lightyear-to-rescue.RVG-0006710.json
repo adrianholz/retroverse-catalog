@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0006710",
+  "title": "Toy Story 2 - Buzz Lightyear to the Rescue!",
+  "year": 1999,
+  "developer": "Traveller's Tales",
+  "releases": [
+    {
+      "id": "RVR-0006757",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Toy Story 2 - Buzz Lightyear to the Rescue! (Europe)",
+          "hash": "5f2c9e5e39ab09311d96e6c751184b6b",
+          "serial": "NTHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toy Story 2 - Buzz Lightyear to the Rescue! (Europe) (Rev 1) (Proto)",
+          "hash": "e479135de052deebfbf321f935cd357a",
+          "serial": "NTHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toy Story 2 - Buzz Lightyear to the Rescue! (USA)",
+          "hash": "b44e9c2d9d2f2de3af4793b824ccf936",
+          "serial": "NTHE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Toy Story 2 - Buzz Lightyear to the Rescue! (USA) (Rev 1)",
+          "hash": "cd61a7fdbd7297733b246204e8360d83",
+          "serial": "NTHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

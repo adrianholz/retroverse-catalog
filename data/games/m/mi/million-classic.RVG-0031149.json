@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0031149",
+  "title": "Million Classic",
+  "releases": [
+    {
+      "id": "RVR-0031813",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Million Classic (Japan) (Disc 1) (Honpen Game Sen'you)",
+          "serial": "SLPS-01609",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Million Classic (Japan) (Disc 1) (Honpen Game Sen'you) (Nescafe-ban)",
+          "serial": "SLPM-80397",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Million Classic (Japan) (Disc 2) (Taisen Game Sen'you)",
+          "serial": "SLPS-01610",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Million Classic (Japan) (Disc 2) (Taisen Game Sen'you) (Nescafe-ban)",
+          "serial": "SLPM-80398",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

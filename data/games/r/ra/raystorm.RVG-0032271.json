@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032271",
+  "title": "RayStorm",
+  "releases": [
+    {
+      "id": "RVR-0032935",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "RayStorm (Europe)",
+          "serial": "SCES-00742",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RayStorm (Japan, Asia)",
+          "serial": "SCPS-45005, SLPS-00678, SLPS-91050",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RayStorm (USA)",
+          "serial": "SLUS-00482",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

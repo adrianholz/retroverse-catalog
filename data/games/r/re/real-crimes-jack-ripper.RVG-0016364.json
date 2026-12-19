@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016364",
+  "title": "Real Crimes - Jack the Ripper",
+  "releases": [
+    {
+      "id": "RVR-0016614",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Real Crimes - Jack the Ripper (Europe) (En,Fr,De,Es)",
+          "serial": "BJ5X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Real Crimes - Jack the Ripper (Europe) (En,Fr,De,Nl)",
+          "serial": "BJ5Y",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Real Crimes - Jack the Ripper (United Kingdom)",
+          "serial": "BJ5P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

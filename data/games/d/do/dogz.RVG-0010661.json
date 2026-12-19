@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0010661",
+  "title": "Dogz",
+  "year": 2005,
+  "developer": "Backbone Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0010890",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Dogz (Europe)",
+          "hash": "75ec8b0b1bc187f559b3571a0f0dfa4d",
+          "serial": "B82P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dogz (Europe) (En,Fr,De,It)",
+          "hash": "d97380d2fc4230738bf6f6080c577b94",
+          "serial": "B82Y",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dogz (France)",
+          "hash": "2a04b5eab350d2863809b3b516210d41",
+          "serial": "B82X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dogz (USA)",
+          "hash": "3981044ebb25a3db6b6f5da9725e4f4e",
+          "serial": "B82E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

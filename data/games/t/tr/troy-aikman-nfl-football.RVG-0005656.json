@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0005656",
+  "title": "Troy Aikman NFL Football",
+  "year": 1994,
+  "releases": [
+    {
+      "id": "RVR-0005698",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Troy Aikman NFL Football (Europe)",
+          "hash": "b34b11f1392ea668f56f8a58b8178aa3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Troy Aikman NFL Football (USA)",
+          "hash": "71985780a2bf4c752ce95c76708f73ba",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0049479",
+  "title": "Roc 'n Rope",
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0050185",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Roc 'n Rope (USA)",
+          "hash": "65bd29e8ab1b847309775b0de6b2e4fe",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053240",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Roc 'N Rope (USA, Europe)",
+          "hash": "e2c60e37df1e7205eecba716dd3d5f84",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

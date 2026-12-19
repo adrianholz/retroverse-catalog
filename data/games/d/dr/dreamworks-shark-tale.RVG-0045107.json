@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045107",
+  "title": "DreamWorks Shark Tale",
+  "releases": [
+    {
+      "id": "RVR-0045771",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "DreamWorks Shark Tale (Europe) (Fr,De)",
+          "serial": "AV-056",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Shark Tale (Italy)",
+          "serial": "AV-056",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Shark Tale (USA, Europe)",
+          "serial": "AV-056",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

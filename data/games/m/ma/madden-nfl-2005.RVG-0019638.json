@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019638",
+  "title": "Madden NFL 2005",
+  "releases": [
+    {
+      "id": "RVR-0019889",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Madden NFL 2005 (Europe)",
+          "serial": "DL-DOL-GNQP-EUR, DL-DOL-GNQP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 2005 (USA)",
+          "serial": "DL-DOL-GNQE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

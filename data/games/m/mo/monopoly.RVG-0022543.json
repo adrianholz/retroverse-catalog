@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022543",
+  "title": "Monopoly",
+  "year": 1988,
+  "developer": "Nexa",
+  "releases": [
+    {
+      "id": "RVR-0022807",
+      "system": "mastersystem",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Monopoly (USA, Europe)",
+          "hash": "b887836983fccb5ec706630cf835939f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monopoly (USA, Europe) (Rev A)",
+          "hash": "f2d360f60acd4ca1e50ab301e20de581",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

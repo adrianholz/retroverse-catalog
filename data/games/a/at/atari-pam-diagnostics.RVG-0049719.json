@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0049719",
+  "title": "Atari PAM Diagnostics",
+  "releases": [
+    {
+      "id": "RVR-0050431",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Atari PAM Diagnostics (USA) (v1.1)",
+          "hash": "884c77a8c8f7d672fca5c831c8c13ffb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Atari PAM Diagnostics (USA) (v2.0)",
+          "hash": "78ccbcbb6b4d17b749ebb012e4878008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Atari PAM Diagnostics (USA) (v2.3)",
+          "hash": "32a6d0de4f1728dee163eb2d4b3f49f1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020878",
+  "title": "Harry Potter and the Deathly Hallows - Part 1",
+  "releases": [
+    {
+      "id": "RVR-0021129",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Harry Potter and the Deathly Hallows - Part 1 (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-SHHP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harry Potter and the Deathly Hallows - Part 1 (USA) (En,Fr,Es)",
+          "serial": "RVL-SHHE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

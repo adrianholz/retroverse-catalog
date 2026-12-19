@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0023543",
+  "title": "Bonanza Bros.",
+  "releases": [
+    {
+      "id": "RVR-0023985",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Bonanza Bros. (Japan, Europe) (En,Ja)",
+          "hash": "9c6b56e9916aadee638f93c7f4bb1e20",
+          "serial": "G-4046-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bonanza Bros. (Japan, Europe) (En,Ja) (Rev A)",
+          "hash": "acf4aa6aea84be72afaa1a86954b85cb",
+          "serial": "G-4046-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bonanza Bros. (USA, Europe, Korea) (En) (Rev B)",
+          "hash": "dc3847b07cd94a15b1b9e0fb2ff5db11",
+          "serial": "MK-1124-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

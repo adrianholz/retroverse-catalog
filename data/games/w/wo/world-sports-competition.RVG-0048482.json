@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048482",
+  "title": "World Sports Competition",
+  "year": 1993,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0049174",
+      "system": "pcengine",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "World Sports Competition (USA)",
+          "hash": "e413c2a7769831419c4efc9782dc4f97",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Sports Competition (USA, Europe) (Wii U Virtual Console)",
+          "hash": "193c00ae4e592d3c288e34e893726b05",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

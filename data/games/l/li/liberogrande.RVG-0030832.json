@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0030832",
+  "title": "LiberoGrande",
+  "releases": [
+    {
+      "id": "RVR-0031496",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "LiberoGrande (Europe)",
+          "serial": "SCES-01430",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LiberoGrande (Japan, Asia)",
+          "serial": "SCPS-45343, SLPS-01681",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006696",
+  "title": "Tigger's Honey Hunt",
+  "year": 2000,
+  "developer": "Doki Denki Studio",
+  "releases": [
+    {
+      "id": "RVR-0006743",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Tigger's Honey Hunt (Europe) (En,Fr,De,Es,It,Nl,Da)",
+          "hash": "a09663b596f348d28af846a51375eb81",
+          "serial": "NT9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tigger's Honey Hunt (USA)",
+          "hash": "f8636514b5b0edebf376c3111d24417a",
+          "serial": "NT9E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

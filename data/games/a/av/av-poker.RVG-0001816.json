@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001816",
+  "title": "AV Poker",
+  "releases": [
+    {
+      "id": "RVR-0001816",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "AV Poker (Japan) (Rev 1) (Unl)",
+          "hash": "4d5af84761ed723037744c00b80f5b9d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "AV Poker (Japan) (Unl)",
+          "hash": "1c498f9519eb5b065f7eb629b9a45b7c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

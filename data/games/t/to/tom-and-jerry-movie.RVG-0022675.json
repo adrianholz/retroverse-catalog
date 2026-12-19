@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0022675",
+  "title": "Tom and Jerry - The Movie",
+  "year": 1993,
+  "developer": "Sims",
+  "releases": [
+    {
+      "id": "RVR-0022944",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Tom and Jerry - The Movie (Europe, Brazil) (En)",
+          "hash": "965e5576d569794aa27e89048855615f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023740",
+      "system": "gamegear",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Tom and Jerry - The Movie (Japan, Brazil) (En,Ja)",
+          "hash": "ab48136eff306e35ec68ebea10b5559b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom and Jerry - The Movie (USA, Europe) (En,Ja)",
+          "hash": "c0246eed0c11ebe7a9b144a00ed61df1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

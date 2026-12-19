@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0000785",
+  "title": "Journey to Silius",
+  "year": 1990,
+  "developer": "Tokai Engineering",
+  "releases": [
+    {
+      "id": "RVR-0000785",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Journey to Silius (Europe)",
+          "hash": "2f9bbf2ef75549339d9008f9405003bd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Journey to Silius (USA)",
+          "hash": "4844ff2dac4a0136050b18ad310a09f9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Journey to Silius (World) (Evercade)",
+          "hash": "480b2a0ade5f06285890f9d962ec048c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

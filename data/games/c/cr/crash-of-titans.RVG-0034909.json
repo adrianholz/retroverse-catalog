@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0034909",
+  "title": "Crash of the Titans",
+  "releases": [
+    {
+      "id": "RVR-0035573",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Crash of the Titans (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-54841",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash of the Titans (Russia)",
+          "serial": "SLES-54843",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash of the Titans (Scandinavia) (En,Sv,No,Da,Fi)",
+          "serial": "SLES-54842",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash of the Titans (USA)",
+          "serial": "SLUS-21583",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028215",
+  "title": "Atlantis - Das sagenhafte Abenteuer",
+  "releases": [
+    {
+      "id": "RVR-0028879",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Atlantis - Das sagenhafte Abenteuer (Germany) (Disc 1)",
+          "serial": "SLES-01603",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Atlantis - Das sagenhafte Abenteuer (Germany) (Disc 2)",
+          "serial": "SLES-11603",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Atlantis - Das sagenhafte Abenteuer (Germany) (Disc 3)",
+          "serial": "SLES-21603",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

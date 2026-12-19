@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014292",
+  "title": "Hot Wheels - Track Attack",
+  "releases": [
+    {
+      "id": "RVR-0014542",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Hot Wheels - Track Attack (Brazil) (En,Es,Pt) (NDSi Enhanced)",
+          "serial": "VHWX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hot Wheels - Track Attack (Europe) (En,Fr,De,Es,It,Nl) (NDSi Enhanced)",
+          "serial": "VHWV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hot Wheels - Track Attack (USA) (En,Fr) (NDSi Enhanced)",
+          "serial": "VHWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

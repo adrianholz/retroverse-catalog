@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011941",
+  "title": "Super Black Bass Advance",
+  "year": 2001,
+  "developer": "Starfish",
+  "releases": [
+    {
+      "id": "RVR-0012189",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Super Black Bass Advance (Europe)",
+          "hash": "fe1bd7d414d0a710ef17d38cec1a76cc",
+          "serial": "AABP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Black Bass Advance (Japan)",
+          "hash": "624a73d3cb69e50c0a1cc9de726083ec",
+          "serial": "AABJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

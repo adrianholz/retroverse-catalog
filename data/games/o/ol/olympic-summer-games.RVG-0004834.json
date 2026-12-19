@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0004834",
+  "title": "Olympic Summer Games",
+  "year": 1996,
+  "developer": "Tiertex Design Studios",
+  "releases": [
+    {
+      "id": "RVR-0004865",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Olympic Summer Games (Europe)",
+          "hash": "8ab1fe6f37d3c826b01a09be6c36933b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Olympic Summer Games (USA)",
+          "hash": "f082072b16e7ed337503ec4df334171f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007721",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Olympic Summer Games (USA, Europe) (SGB Enhanced)",
+          "hash": "2bda57560f54fe854ea5d53b60bd22a8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

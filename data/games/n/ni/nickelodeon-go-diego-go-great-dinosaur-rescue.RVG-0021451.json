@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021451",
+  "title": "Nickelodeon Go Diego Go! Great Dinosaur Rescue",
+  "releases": [
+    {
+      "id": "RVR-0021702",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Nickelodeon Go Diego Go! Great Dinosaur Rescue (Europe) (En,Fr,Nl)",
+          "serial": "RVL-RIGP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Go Diego Go! Great Dinosaur Rescue (USA)",
+          "serial": "RVL-RIGE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Go Diego Go! Great Dinosaur Rescue (USA) (En,Fr) (Rev 1)",
+          "serial": "RVL-RIGE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

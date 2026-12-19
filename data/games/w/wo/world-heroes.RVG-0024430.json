@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024430",
+  "title": "World Heroes",
+  "year": 1994,
+  "developer": "ADK",
+  "releases": [
+    {
+      "id": "RVR-0025072",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "World Heroes (Asia) (En)",
+          "hash": "cb51f914152982d4d05fb7b321defcfe",
+          "serial": "MK-1547-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Heroes (USA)",
+          "hash": "6e177a1d74b0648c0b4afe311171cf27",
+          "serial": "MK-1547-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

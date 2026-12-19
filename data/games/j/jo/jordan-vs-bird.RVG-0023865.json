@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023865",
+  "title": "Jordan vs Bird",
+  "developer": "Electronic Arts",
+  "releases": [
+    {
+      "id": "RVR-0024370",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Jordan vs Bird (USA, Europe)",
+          "hash": "ccd6d37edf46f4cbcd13f5677fa8e7a0",
+          "serial": "T-50346-0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jordan vs Bird (USA, Europe) (Rev 1)",
+          "hash": "0b37c95079a0c8e64230df35eb3888c2",
+          "serial": "T-50346-1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "RVG-0004003",
+  "title": "Donkey Kong Country",
+  "year": 1994,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0004026",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Donkey Kong Country (Europe) (En,Fr,De)",
+          "hash": "cd502daddcc7ea3fb2e86c1f0f8b93c8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong Country (Europe) (En,Fr,De) (Rev 1)",
+          "hash": "00f0ba49b5b2f140b307afbed33c7997",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong Country (USA)",
+          "hash": "30c5f292ff4cbbfcc00fd8fa96c2de3b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong Country (USA) (Rev 1)",
+          "hash": "323a37ccba32104beef7ff7dfc7ce894",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong Country (USA) (Rev 2)",
+          "hash": "2e604bc12fb8f9467765c807c24877fa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong Country (USA, Europe) (Rev 2) (Virtual Console, Classic Mini, Switch Online)",
+          "hash": "0cb7bb0387e0464ec0cfce6355be3511",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0010901",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Donkey Kong Country (Europe) (En,Fr,De,Es,It)",
+          "hash": "c1fb9badf816b6d7836f4990f8119815",
+          "serial": "A5NP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong Country (USA)",
+          "hash": "b3806462180cda73d1f8f48d72236394",
+          "serial": "A5NE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

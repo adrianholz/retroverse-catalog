@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040858",
+  "title": "Disney Epic Mickey 2 - The Power of Two",
+  "releases": [
+    {
+      "id": "RVR-0041522",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Disney Epic Mickey 2 - The Power of Two (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru)",
+          "serial": "BLES-01627",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Epic Mickey 2 - The Power of Two (Europe) (En,Sv,No,Da,Pl,Cs,Ar,Tr)",
+          "serial": "BLES-01628",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Epic Mickey 2 - The Power of Two (USA, Korea) (En,Fr,Es,Pt)",
+          "serial": "BCKS-10238, BLUS-30962",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

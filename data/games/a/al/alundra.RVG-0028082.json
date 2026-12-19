@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0028082",
+  "title": "Alundra",
+  "releases": [
+    {
+      "id": "RVR-0028746",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Alundra (Europe)",
+          "serial": "SLES-01135",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alundra (France)",
+          "serial": "SLES-01198",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alundra (Germany)",
+          "serial": "SLES-01256",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alundra (Italy)",
+          "serial": "SLES-01257",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alundra (Japan)",
+          "serial": "SCPS-10035",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alundra (Spain)",
+          "serial": "SLES-01258",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alundra (USA)",
+          "serial": "SLUS-00553, SLUS-00553A, SLUS-00553B, SLUS-00553C, SLUS-00553D, SLUS-00553E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alundra (USA) (Rev 1)",
+          "serial": "SLUS-00553B, SLUS-00553D, SLUS-00553G, SLUS-00553H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

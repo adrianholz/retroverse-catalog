@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004831",
+  "title": "Ogre Battle - The March of the Black Queen",
+  "year": 1995,
+  "developer": "Quest",
+  "releases": [
+    {
+      "id": "RVR-0004862",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Ogre Battle - The March of the Black Queen (USA)",
+          "hash": "64a824be35bfbb7797e8cfe6cccc5dec",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ogre Battle - The March of the Black Queen (USA, Europe) (Virtual Console)",
+          "hash": "a8de9bb235319ef9b6b96b26f1296783",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

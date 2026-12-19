@@ -1,0 +1,63 @@
+{
+  "id": "RVG-0006589",
+  "title": "Pokemon Puzzle League",
+  "year": 2000,
+  "developer": "Nintendo Software Technology / Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0006635",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Pokemon Puzzle League (Europe)",
+          "hash": "2ef9fa16de2a09ea15b6289447f40490",
+          "serial": "NPNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Puzzle League (Europe) (Wii Virtual Console)",
+          "hash": "fbf566693bca3145d86df34d18dcdd43",
+          "serial": "NPNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Puzzle League (France)",
+          "hash": "a3ba044dfc00bb766b4b2bfb9d4b5be9",
+          "serial": "NPNF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Puzzle League (France) (Wii Virtual Console)",
+          "hash": "866d401c51cc05a3188c9a2d4e7bfee5",
+          "serial": "NPNF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Puzzle League (Germany)",
+          "hash": "000364bac80e41d9060a31a5923874b7",
+          "serial": "NPND",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Puzzle League (Germany) (Wii Virtual Console)",
+          "hash": "45b507aaaf0ccdb6efe3cd717f0ddb95",
+          "serial": "NPND",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Puzzle League (USA)",
+          "hash": "e722576a15182cfed6782379ce4bc8be",
+          "serial": "NPNE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Puzzle League (USA) (Wii Virtual Console)",
+          "hash": "d6f58b98115e78d841089074401ae524",
+          "serial": "NPNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

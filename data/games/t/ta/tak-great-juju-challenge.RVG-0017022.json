@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017022",
+  "title": "Tak - The Great Juju Challenge",
+  "releases": [
+    {
+      "id": "RVR-0017272",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Tak - The Great Juju Challenge (Europe)",
+          "serial": "A3TP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tak - The Great Juju Challenge (Europe) (En,Fr,De,Nl)",
+          "serial": "A3TX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tak - The Great Juju Challenge (USA)",
+          "serial": "A3TE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

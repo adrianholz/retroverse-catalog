@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005600",
+  "title": "The Terminator",
+  "year": 1993,
+  "developer": "Mindscape",
+  "releases": [
+    {
+      "id": "RVR-0005640",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Terminator, The (Europe)",
+          "hash": "b82a150b3dd309d694db9e19f4c50d86",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Terminator, The (USA)",
+          "hash": "44ea32a5a4e5600282a16b094641ce07",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

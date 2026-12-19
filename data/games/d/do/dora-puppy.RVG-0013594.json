@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013594",
+  "title": "Dora Puppy",
+  "releases": [
+    {
+      "id": "RVR-0013844",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Dora Puppy (Canada) (En,Fr)",
+          "serial": "BDPL",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dora Puppy (USA)",
+          "serial": "BDPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

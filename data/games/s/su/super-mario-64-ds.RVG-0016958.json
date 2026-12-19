@@ -1,0 +1,60 @@
+{
+  "id": "RVG-0016958",
+  "title": "Super Mario 64 DS",
+  "year": 2005,
+  "developer": "Nintendo EAD",
+  "releases": [
+    {
+      "id": "RVR-0017208",
+      "system": "nds",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Super Mario 64 DS (Europe) (En,Fr,De,Es,It)",
+          "serial": "ASMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario 64 DS (Europe) (En,Fr,De,Es,It) (Wii U Virtual Console)",
+          "serial": "WUP-N-DASP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario 64 DS (Japan)",
+          "serial": "ASMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario 64 DS (Japan) (Rev 1)",
+          "serial": "ASMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario 64 DS (Japan) (Rev 1) (Wii U Virtual Console)",
+          "serial": "WUP-N-DASJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario 64 DS (Korea)",
+          "serial": "ASMK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario 64 DS (USA)",
+          "serial": "ASME",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario 64 DS (USA) (Rev 1) (Wii U Virtual Console)",
+          "serial": "WUP-N-DASE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario 64 DS (USA, Australia) (Rev 1)",
+          "serial": "ASME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

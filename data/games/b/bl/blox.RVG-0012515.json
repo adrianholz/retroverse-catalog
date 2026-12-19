@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0012515",
+  "title": "BLOX",
+  "developer": "Christian Radke (KR155E)",
+  "releases": [
+    {
+      "id": "RVR-0012765",
+      "system": "virtualboy",
+      "versions": [
+        {
+          "name": "BLOX (World) (v1.0) (Aftermarket) (Unl)",
+          "hash": "231145f89792e8399a730612e97ae4df",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BLOX (World) (v1.1) (Aftermarket) (Unl)",
+          "hash": "f82d4c9fdd81518537d88f70c6602bb5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

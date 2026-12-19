@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009158",
+  "title": "Pop'n Pop",
+  "year": 2001,
+  "developer": "Imaginative Technology Land",
+  "releases": [
+    {
+      "id": "RVR-0009374",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Pop'n Pop (Europe)",
+          "hash": "a96e95e150e34db6080724c5eeec1348",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pop'n Pop (Japan)",
+          "hash": "33a1389fb8bdc2c4caa3859213140c79",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

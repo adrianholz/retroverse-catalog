@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035486",
+  "title": "Eternal Ring",
+  "releases": [
+    {
+      "id": "RVR-0036150",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Eternal Ring (Europe)",
+          "serial": "SLES-50051",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eternal Ring (Japan)",
+          "serial": "SLPS-25001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eternal Ring (USA)",
+          "serial": "SLUS-20015",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

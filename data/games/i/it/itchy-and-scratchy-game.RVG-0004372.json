@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0004372",
+  "title": "The Itchy & Scratchy Game",
+  "year": 1995,
+  "developer": "Bits Studios",
+  "releases": [
+    {
+      "id": "RVR-0004400",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Itchy & Scratchy Game, The (Europe)",
+          "hash": "207c00aae8f1def78bde238b6740bf3c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Itchy & Scratchy Game, The (USA)",
+          "hash": "fa3c211a2f115ccf90518ed91097b395",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024333",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Itchy & Scratchy Game, The (USA) (Proto)",
+          "hash": "64f51f149825ee44aa36bcbaea55e961",
+          "serial": "T-081286-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

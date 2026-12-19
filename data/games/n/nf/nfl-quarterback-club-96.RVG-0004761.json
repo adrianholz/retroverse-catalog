@@ -1,0 +1,63 @@
+{
+  "id": "RVG-0004761",
+  "title": "NFL Quarterback Club 96",
+  "year": 1995,
+  "developer": "Iguana Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0004791",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "NFL Quarterback Club 96 (Europe)",
+          "hash": "fcd126a28f94a44314ca3b5e0a826a14",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NFL Quarterback Club 96 (Europe) (Sample)",
+          "hash": "d0ac8ecf45a99c310370fac78933b9df",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NFL Quarterback Club 96 (Japan) (En)",
+          "hash": "d67a3e33268937c39c764bb8b2eaf220",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NFL Quarterback Club 96 (USA)",
+          "hash": "d036d484f2f2a50a45b34f45fc6fd360",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007662",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "NFL Quarterback Club 96 (Japan) (En) (Proto)",
+          "hash": "e7305eeee86bd45eb4c9043b75199f62",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NFL Quarterback Club 96 (USA, Europe)",
+          "hash": "0e6d310f979c83bf1dfa01da803038d4",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024551",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "NFL Quarterback Club 96 (USA, Europe)",
+          "hash": "8b99a84e9e661dccf4f79dbd7b149953",
+          "serial": "T-081586-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

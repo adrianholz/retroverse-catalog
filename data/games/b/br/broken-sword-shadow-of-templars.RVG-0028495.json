@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028495",
+  "title": "Broken Sword - The Shadow of the Templars",
+  "releases": [
+    {
+      "id": "RVR-0029159",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Broken Sword - The Shadow of the Templars (Europe)",
+          "serial": "SCES-00346",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Broken Sword - The Shadow of the Templars (Italy)",
+          "serial": "SCES-00468",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Broken Sword - The Shadow of the Templars (USA)",
+          "serial": "SLUS-00484",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

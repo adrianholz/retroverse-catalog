@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0024257",
+  "title": "Steel Talons",
+  "developer": "Tengen",
+  "releases": [
+    {
+      "id": "RVR-0024859",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Steel Talons (Japan, Korea) (En,Ja)",
+          "hash": "edfa7b1d6ce95725d2803b8f82e01b90",
+          "serial": "T-48103-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Steel Talons (USA, Europe)",
+          "hash": "4523a96042e40b0d1ad24cc80be72c37",
+          "serial": "T-48146-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

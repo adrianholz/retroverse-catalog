@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0051861",
+  "title": "Louis Armstrong - An American Songbook",
+  "releases": [
+    {
+      "id": "RVR-0052663",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Louis Armstrong - An American Songbook (Europe)",
+          "serial": "310690031-2, 699-031-2, 810-0188, 812-0019, 813-0021, 815-0012",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Louis Armstrong - An American Songbook (Japan)",
+          "serial": "PCIM-00014",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Louis Armstrong - An American Songbook (USA)",
+          "serial": "310690031-2, 422-843-615-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

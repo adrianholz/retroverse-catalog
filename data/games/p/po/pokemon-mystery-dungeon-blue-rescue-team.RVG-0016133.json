@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0016133",
+  "title": "Pokemon Mystery Dungeon - Blue Rescue Team",
+  "releases": [
+    {
+      "id": "RVR-0016383",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Pokemon Mystery Dungeon - Blue Rescue Team (Europe) (En,Fr,De,Es,It)",
+          "serial": "APHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Mystery Dungeon - Blue Rescue Team (Europe) (En,Fr,De,Es,It) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Mystery Dungeon - Blue Rescue Team (USA) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAXE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Mystery Dungeon - Blue Rescue Team (USA, Australia)",
+          "serial": "APHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

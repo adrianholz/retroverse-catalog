@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0047038",
+  "title": "Kinect Disneyland Adventures",
+  "releases": [
+    {
+      "id": "RVR-0047702",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Kinect Disneyland Adventures (Europe) (Fr,De,It)",
+          "serial": "MS-2497",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kinect Disneyland Adventures (Japan) (En,Ja)",
+          "serial": "MS-2497",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kinect Disneyland Adventures (USA, Europe) (En,Nl,Pt,Sv,No,Da,Fi,Ko,Pl,Ru)",
+          "serial": "MS-2497",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kinect Disneyland Adventures (World) (En,Fr,Es,Zh,Ko)",
+          "serial": "MS-2497",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

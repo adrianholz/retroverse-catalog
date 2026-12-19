@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024989",
+  "title": "Cosmic Carnage",
+  "year": 1995,
+  "developer": "Givro",
+  "releases": [
+    {
+      "id": "RVR-0025641",
+      "system": "sega32x",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Cosmic Carnage (Europe)",
+          "hash": "8aadc467d31bc64f95a7fbe8f95afeb3",
+          "serial": "MK-84700-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cosmic Carnage (Japan, USA) (En)",
+          "hash": "32f3002a46a462735aa12ca856cb7652",
+          "serial": "MK-84700-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

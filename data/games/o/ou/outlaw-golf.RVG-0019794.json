@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019794",
+  "title": "Outlaw Golf",
+  "releases": [
+    {
+      "id": "RVR-0020045",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Outlaw Golf (Europe) (En,Fr,De)",
+          "serial": "DL-DOL-GOFP-EUR-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Outlaw Golf (USA)",
+          "serial": "DL-DOL-GOFE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

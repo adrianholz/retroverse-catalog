@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0005409",
+  "title": "Super Kick Off",
+  "year": 1992,
+  "developer": "Anco",
+  "releases": [
+    {
+      "id": "RVR-0005448",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Super Kick Off (Japan)",
+          "hash": "e7d4ea57bab4b5f2ecbcf7c9d9b89eb8",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008045",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Super Kick Off (Europe) (En,Fr,De,It,Nl)",
+          "hash": "7d6eb2f521febcf05cb445f6f37b3ba3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

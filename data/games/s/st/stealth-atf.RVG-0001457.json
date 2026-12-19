@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001457",
+  "title": "Stealth ATF",
+  "year": 1989,
+  "developer": "Imagineer",
+  "releases": [
+    {
+      "id": "RVR-0001457",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Stealth ATF (Europe)",
+          "hash": "4083b05955fbde8d08a5c9d486408eb1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stealth ATF (USA)",
+          "hash": "a4ac5c3c2c5ffdd767bb7cbfc082ba62",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

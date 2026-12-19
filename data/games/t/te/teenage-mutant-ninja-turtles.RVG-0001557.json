@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0001557",
+  "title": "Teenage Mutant Ninja Turtles",
+  "year": 1989,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0001557",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Teenage Mutant Ninja Turtles (Australia)",
+          "hash": "c80868fc7c0d16c2ed76186e1783ece2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles (Japan)",
+          "hash": "ad72b2fe3cacc4a336a405e37ee3c320",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles (Japan) (En) (The Cowabunga Collection)",
+          "hash": "9480817ea69870a345d9e4e85dd6a38b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles (USA)",
+          "hash": "2dddc2cae0a7fe890235aef72a9a86ae",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles (USA) (The Cowabunga Collection)",
+          "hash": "f80737f6eccc1e64d8a714ffff5098f4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles (USA) (Virtual Console)",
+          "hash": "e39e6c202b7a904b8de9fab351682361",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

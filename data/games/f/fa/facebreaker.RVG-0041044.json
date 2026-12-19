@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041044",
+  "title": "FaceBreaker",
+  "releases": [
+    {
+      "id": "RVR-0041708",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "FaceBreaker (Europe) (En,Fr,De)",
+          "serial": "BLES-00291",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FaceBreaker (Japan)",
+          "serial": "BLJM-60095",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FaceBreaker (USA) (En,Fr)",
+          "serial": "BLUS-30158",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010750",
+  "title": "Earthworm Jim 2",
+  "year": 2002,
+  "developer": "Super Empire",
+  "releases": [
+    {
+      "id": "RVR-0010982",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Earthworm Jim 2 (Europe) (En,Fr,De,Es,It)",
+          "hash": "3414c77d76eb093abc478f67ef7ec3b9",
+          "serial": "AJ4P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Earthworm Jim 2 (USA)",
+          "hash": "41c45028c30a5f0241f5b479a954c745",
+          "serial": "AJ4E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

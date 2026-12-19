@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0015032",
+  "title": "Lunar Knights",
+  "year": 2007,
+  "developer": "Kojima Productions",
+  "releases": [
+    {
+      "id": "RVR-0015282",
+      "system": "nds",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "Lunar Knights (Europe) (En,Fr,De,Es,It)",
+          "serial": "ALKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lunar Knights (USA) (En,Es)",
+          "serial": "ALKE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lunar Knights (USA) (Video)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

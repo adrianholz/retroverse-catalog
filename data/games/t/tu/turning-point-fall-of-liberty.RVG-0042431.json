@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042431",
+  "title": "Turning Point - Fall of Liberty",
+  "releases": [
+    {
+      "id": "RVR-0043095",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Turning Point - Fall of Liberty (Europe) (En,Es,It)",
+          "serial": "BLES-00196",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turning Point - Fall of Liberty (Europe) (Fr,De)",
+          "serial": "BLES-00197",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turning Point - Fall of Liberty (USA) (En,Es,It)",
+          "serial": "BLUS-30119",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

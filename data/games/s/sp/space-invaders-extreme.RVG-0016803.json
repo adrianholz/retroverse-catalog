@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016803",
+  "title": "Space Invaders Extreme",
+  "releases": [
+    {
+      "id": "RVR-0017053",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Space Invaders Extreme (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "YXXP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Invaders Extreme (Japan)",
+          "serial": "YXXJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Invaders Extreme (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "YXXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

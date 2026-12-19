@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033814",
+  "title": "WCW Backstage Assault",
+  "releases": [
+    {
+      "id": "RVR-0034478",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "WCW Backstage Assault (Europe)",
+          "serial": "SLES-03168",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WCW Backstage Assault (USA)",
+          "serial": "SLUS-01274",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

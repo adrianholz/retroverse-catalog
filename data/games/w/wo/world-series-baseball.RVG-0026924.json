@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0026924",
+  "title": "World Series Baseball",
+  "releases": [
+    {
+      "id": "RVR-0027588",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "World Series Baseball (Europe)",
+          "serial": "MK81109-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Series Baseball (USA)",
+          "serial": "81109",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

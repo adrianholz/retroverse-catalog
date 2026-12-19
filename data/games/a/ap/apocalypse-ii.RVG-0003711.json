@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0003711",
+  "title": "Apocalypse II",
+  "developer": "Psygnosis",
+  "releases": [
+    {
+      "id": "RVR-0003725",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Apocalypse II (Europe) (Proto 1)",
+          "hash": "d6338907994390837d6dbb8d3b99563f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Apocalypse II (Europe) (Proto 2)",
+          "hash": "2f640607c1f49f5cfe6118df59de1eda",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

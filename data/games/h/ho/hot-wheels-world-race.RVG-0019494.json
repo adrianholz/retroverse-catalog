@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0019494",
+  "title": "Hot Wheels - World Race",
+  "releases": [
+    {
+      "id": "RVR-0019745",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Hot Wheels - World Race (Europe)",
+          "serial": "DL-DOL-GHRP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hot Wheels - World Race (USA) (Rev 1)",
+          "serial": "DL-DOL-GHRE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

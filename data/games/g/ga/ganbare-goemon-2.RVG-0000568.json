@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000568",
+  "title": "Ganbare Goemon 2",
+  "year": 1989,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0000568",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Ganbare Goemon 2 (Japan)",
+          "hash": "de9de5e4032f03ef63f9d3ef0ee131d3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ganbare Goemon 2 (Japan) (Wii Virtual Console)",
+          "hash": "c169cc8c3e52003d179d67e532f01a05",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0005717",
+  "title": "Virtual Wars",
+  "year": 1994,
+  "developer": "Sales Curve Interactive",
+  "releases": [
+    {
+      "id": "RVR-0005760",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Virtual Wars (Japan)",
+          "hash": "5d5909c652e7d0e58cdaf3f24ca11e67",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008188",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Virtual Wars (Japan)",
+          "hash": "0b72b9f0c2ce0b832c650bbcc974b023",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

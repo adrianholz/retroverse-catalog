@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0006620",
+  "title": "Ready 2 Rumble Boxing",
+  "year": 1999,
+  "developer": "Point of View",
+  "releases": [
+    {
+      "id": "RVR-0006666",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Ready 2 Rumble Boxing (Europe) (En,Fr,De)",
+          "hash": "adc95ae01855fa305b13f8b22427e597",
+          "serial": "NRDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ready 2 Rumble Boxing (USA)",
+          "hash": "a42f6f14f7ea10abeb3b55ffd42eb572",
+          "serial": "NRDE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ready 2 Rumble Boxing (USA) (LodgeNet)",
+          "hash": "ba7a6054cedf7851b1d8f20efecb02a7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

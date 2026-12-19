@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042744",
+  "title": "BlazBlue - Continuum Shift II",
+  "releases": [
+    {
+      "id": "RVR-0043408",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "BlazBlue - Continuum Shift II (Asia) (En,Ja,Zh,Ko)",
+          "serial": "UCAS-40337, UCKS-45170",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BlazBlue - Continuum Shift II (Europe) (En,Ja,Zh,Ko)",
+          "serial": "ULES-01526",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BlazBlue - Continuum Shift II (Japan)",
+          "serial": "ULJM-05850",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BlazBlue - Continuum Shift II (USA) (En,Ja,Zh,Ko)",
+          "serial": "ULUS-10579",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

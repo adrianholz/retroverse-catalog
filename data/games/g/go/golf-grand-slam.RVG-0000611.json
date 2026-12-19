@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000611",
+  "title": "Golf Grand Slam",
+  "year": 1991,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0000611",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Golf Grand Slam (Japan)",
+          "hash": "bc40439a1e654ac6c5565be3e48146dc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golf Grand Slam (USA)",
+          "hash": "96d9f8c0dba2b53a249b88d7cd685dab",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

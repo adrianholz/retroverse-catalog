@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004113",
+  "title": "Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo",
+  "year": 1998,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0004136",
+      "system": "snes",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo (Japan) (NP)",
+          "hash": "065dfeb6da891c18d86464c1ed398869",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo (Japan) (Rev 1) (NP)",
+          "hash": "786667f6f3ae979c70c9062446e94d71",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

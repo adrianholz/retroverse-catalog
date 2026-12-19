@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006378",
+  "title": "Extreme-G XG2",
+  "year": 1998,
+  "developer": "Probe Software",
+  "releases": [
+    {
+      "id": "RVR-0006424",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Extreme-G XG2 (Europe) (En,Fr,De,Es,It)",
+          "hash": "bb7f98e657fb4b5fcc7dc04bd72e2d2b",
+          "serial": "NG2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Extreme-G XG2 (Japan)",
+          "hash": "f17884a2c16fb6fd11a74d65b1388b4a",
+          "serial": "NG2J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Extreme-G XG2 (USA)",
+          "hash": "44fe06ba3686c02a7988f27600a533da",
+          "serial": "NG2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

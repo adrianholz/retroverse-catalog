@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038990",
+  "title": "Silent Hill - Shattered Memories",
+  "releases": [
+    {
+      "id": "RVR-0039654",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Silent Hill - Shattered Memories (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-55569",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill - Shattered Memories (Japan)",
+          "serial": "SLPM-55231",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silent Hill - Shattered Memories (USA) (En,Fr,Es)",
+          "serial": "SLUS-21899",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

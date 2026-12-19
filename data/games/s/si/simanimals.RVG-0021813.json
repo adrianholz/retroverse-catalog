@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021813",
+  "title": "SimAnimals",
+  "releases": [
+    {
+      "id": "RVR-0022064",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "SimAnimals (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+          "serial": "RVL-R4AP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimAnimals (Japan)",
+          "serial": "RVL-R4AJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimAnimals (USA) (En,Fr,Es)",
+          "serial": "RVL-R4AE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

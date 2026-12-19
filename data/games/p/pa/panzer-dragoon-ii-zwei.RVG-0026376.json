@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026376",
+  "title": "Panzer Dragoon II Zwei",
+  "releases": [
+    {
+      "id": "RVR-0027040",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Panzer Dragoon II Zwei (Europe)",
+          "serial": "81022-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Panzer Dragoon II Zwei (Japan)",
+          "serial": "GS-9049, GS-9124",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Panzer Dragoon II Zwei (USA)",
+          "serial": "81022",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

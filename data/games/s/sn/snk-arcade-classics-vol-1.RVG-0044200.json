@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0044200",
+  "title": "SNK Arcade Classics Vol. 1",
+  "releases": [
+    {
+      "id": "RVR-0044864",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "SNK Arcade Classics Vol. 1 (Europe)",
+          "serial": "ULES-01105",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SNK Arcade Classics Vol. 1 (Japan) (En,Ja)",
+          "serial": "ULJS-00193",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SNK Arcade Classics Vol. 1 (Korea)",
+          "serial": "ULKS-46179",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SNK Arcade Classics Vol. 1 (USA)",
+          "serial": "ULUS-10338",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

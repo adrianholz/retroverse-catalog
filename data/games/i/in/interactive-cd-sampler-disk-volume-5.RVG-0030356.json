@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030356",
+  "title": "Interactive CD Sampler Disk Volume 5",
+  "releases": [
+    {
+      "id": "RVR-0031020",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Interactive CD Sampler Disk Volume 5 (USA)",
+          "serial": "PBPX-95003, SCUS-94232",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Interactive CD Sampler Disk Volume 5 (USA) (Rev 1)",
+          "serial": "SCUS-94222, SCUS-94232",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Interactive CD Sampler Disk Volume 5 (USA) (SCUS-94224)",
+          "serial": "SCUS-94224",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

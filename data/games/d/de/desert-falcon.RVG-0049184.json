@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0049184",
+  "title": "Desert Falcon",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0049882",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Desert Falcon (USA)",
+          "hash": "fd4f5536fd80f35c64d365df85873418",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050541",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Desert Falcon (Europe)",
+          "hash": "2d5d99b993a885b063f9f22ce5e6523d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Desert Falcon (USA)",
+          "hash": "95ac811c7d27af0032ba090f28c107bd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

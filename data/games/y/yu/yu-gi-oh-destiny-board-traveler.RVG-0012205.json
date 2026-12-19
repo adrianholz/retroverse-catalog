@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0012205",
+  "title": "Yu-Gi-Oh! - Destiny Board Traveler",
+  "year": 2004,
+  "releases": [
+    {
+      "id": "RVR-0012455",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Yu-Gi-Oh! - Destiny Board Traveler (Europe) (En,Fr,De,Es,It)",
+          "hash": "dfb46ddc7be8f75d7ad429b60b646aaa",
+          "serial": "BYDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yu-Gi-Oh! - Destiny Board Traveler (USA)",
+          "hash": "875524c19ada69a0c9f3e585e6bedaa2",
+          "serial": "BYDE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Yu-Gi-Oh! - Destiny Board Traveler (USA) (Early Days Collection)",
+          "hash": "db4eca15664f70e935595a9fd810a417",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

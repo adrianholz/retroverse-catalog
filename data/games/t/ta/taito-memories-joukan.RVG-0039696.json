@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039696",
+  "title": "Taito Memories - Joukan",
+  "releases": [
+    {
+      "id": "RVR-0040360",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Taito Memories - Joukan (Japan)",
+          "serial": "SLPM-66057",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Taito Memories - Joukan (Japan) (Eternal Hits)",
+          "serial": "SLPM-66775",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Taito Memories - Joukan (Japan) (Taito Best)",
+          "serial": "SLPM-66402",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

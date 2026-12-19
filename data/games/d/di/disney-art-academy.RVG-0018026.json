@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018026",
+  "title": "Disney Art Academy",
+  "releases": [
+    {
+      "id": "RVR-0018277",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Disney Art Academy (Europe) (En,Fr,De,Es,It)",
+          "serial": "CTR-P-BWDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Art Academy (Japan)",
+          "serial": "CTR-P-BWDJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Art Academy (USA)",
+          "serial": "CTR-P-BWDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001781",
+  "title": "3-in-1 2p Pak",
+  "releases": [
+    {
+      "id": "RVR-0001781",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "3-in-1 2p Pak (World) (Robert L Bryant) (Aftermarket) (Unl)",
+          "hash": "a03a8a2695c2bb058ea7a47c6c447111",
+          "source": "libretro-database"
+        },
+        {
+          "name": "3-in-1 2p Pak (World) (Sly Dog Studios) (Aftermarket) (Unl)",
+          "hash": "766cd20be1ebc216da3b1e794b14a295",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

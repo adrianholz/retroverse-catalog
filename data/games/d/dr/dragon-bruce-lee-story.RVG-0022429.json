@@ -1,0 +1,55 @@
+{
+  "id": "RVG-0022429",
+  "title": "Dragon - The Bruce Lee Story",
+  "year": 1994,
+  "developer": "Acclaim",
+  "releases": [
+    {
+      "id": "RVR-0022688",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Dragon - The Bruce Lee Story (Europe)",
+          "hash": "f86e099ca8e407a65a7751d84c2ee519",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023438",
+      "system": "gamegear",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Dragon - The Bruce Lee Story (Europe)",
+          "hash": "c1473dfb6c51fbbc0632fe60d8438ffc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon - The Bruce Lee Story (USA)",
+          "hash": "81e7bea1c445540544002a5ccf91fe3c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024140",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Dragon - The Bruce Lee Story (Europe)",
+          "hash": "a279a2fa2317f9081ba02226cce6b1ed",
+          "serial": "T-70286-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon - The Bruce Lee Story (USA)",
+          "hash": "94ebb9a19bbb7b5749bf07ab3ce8fbb9",
+          "serial": "T-81496-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

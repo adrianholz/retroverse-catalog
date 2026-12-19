@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0004571",
+  "title": "Liberty or Death",
+  "year": 1994,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0004600",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Liberty or Death (USA)",
+          "hash": "e78225e115a0ad655454cb0e970717e6",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024427",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Liberty or Death (USA)",
+          "hash": "8ce95e5651cb94755a42986de74e0f65",
+          "serial": "T-76106-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029761",
+  "title": "Final Fantasy",
+  "releases": [
+    {
+      "id": "RVR-0030425",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Final Fantasy (Japan)",
+          "serial": "SLPS-03430",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy (Japan) (Premium Package)",
+          "serial": "SLPS-03500",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

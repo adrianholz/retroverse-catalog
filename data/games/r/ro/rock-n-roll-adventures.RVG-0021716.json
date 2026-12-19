@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021716",
+  "title": "Rock'N'Roll Adventures",
+  "releases": [
+    {
+      "id": "RVR-0021967",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Rock'N'Roll Adventures (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RRAX-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rock'N'Roll Adventures (UK)",
+          "serial": "RVL-RRAP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rock'N'Roll Adventures (USA)",
+          "serial": "RVL-RRAE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

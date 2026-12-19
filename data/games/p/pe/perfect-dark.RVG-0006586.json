@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0006586",
+  "title": "Perfect Dark",
+  "year": 2000,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0006632",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Perfect Dark (Europe) (En,Fr,De,Es,It)",
+          "hash": "d9b5cd305d228424891ce38e71bc9213",
+          "serial": "NPDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Perfect Dark (Japan)",
+          "hash": "538d2b75945eae069b29c46193e74790",
+          "serial": "NPDJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Perfect Dark (USA)",
+          "hash": "7f4171b0c8d17815be37913f535e4e93",
+          "serial": "NPDE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Perfect Dark (USA) (Rev 1)",
+          "hash": "e03b088b6ac9e0080440efed07c1e40f",
+          "serial": "NPDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

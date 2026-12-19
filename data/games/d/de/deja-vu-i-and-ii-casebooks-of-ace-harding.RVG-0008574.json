@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0008574",
+  "title": "Deja Vu I & II - The Casebooks of Ace Harding",
+  "year": 1999,
+  "developer": "Infinite Ventures",
+  "releases": [
+    {
+      "id": "RVR-0008773",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Deja Vu I & II - The Casebooks of Ace Harding (Europe) (En,Fr)",
+          "hash": "e51c03fc9ed1a31a9e2be404f9e01068",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Deja Vu I & II - The Casebooks of Ace Harding (Europe) (Fr,De)",
+          "hash": "497e32beeface0c5dac4bfe84a5964b6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Deja Vu I & II - The Casebooks of Ace Harding (USA)",
+          "hash": "d63504ea68f55d3c290cd01d71d4d1cc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

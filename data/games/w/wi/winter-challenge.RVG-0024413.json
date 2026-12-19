@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0024413",
+  "title": "Winter Challenge",
+  "developer": "MindSpan",
+  "releases": [
+    {
+      "id": "RVR-0025054",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Winter Challenge (USA, Europe) (Rev 1)",
+          "hash": "882565088f39ff017d1ff7005784c9c4",
+          "serial": "ACLD007-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Winter Challenge (World) (Evercade)",
+          "hash": "f34a9bcea46d9f18af53e3eac3faeee9",
+          "serial": "ACLD007-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

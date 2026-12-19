@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0023470",
+  "title": "Alex Kidd in the Enchanted Castle",
+  "year": 1989,
+  "releases": [
+    {
+      "id": "RVR-0023891",
+      "system": "megadrive",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Alex Kidd in the Enchanted Castle (Europe)",
+          "hash": "cdcabca95b071e06eb278f67d700557c",
+          "serial": "00054004-02",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alex Kidd in the Enchanted Castle (USA)",
+          "hash": "6dee3627fa7a28267efd07c51a467ad6",
+          "serial": "00054004-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alex Kidd in the Enchanted Castle (USA) (Sega Channel)",
+          "hash": "8bc3489147d516edbb2d299791974abd",
+          "serial": "00054004-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

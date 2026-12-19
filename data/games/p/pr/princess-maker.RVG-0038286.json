@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038286",
+  "title": "Princess Maker",
+  "releases": [
+    {
+      "id": "RVR-0038950",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Princess Maker (Japan)",
+          "serial": "SLPS-20361",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Princess Maker (Korea)",
+          "serial": "SLKA-15031",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

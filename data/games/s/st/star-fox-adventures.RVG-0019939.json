@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0019939",
+  "title": "Star Fox Adventures",
+  "releases": [
+    {
+      "id": "RVR-0020190",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Star Fox Adventures (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GSAP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Fox Adventures (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "DL-DOL-GSAP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Fox Adventures (Japan)",
+          "serial": "DL-DOL-GSAJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Fox Adventures (Japan) (Rev 1)",
+          "serial": "DL-DOL-GSAJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Fox Adventures (USA)",
+          "serial": "DL-DOL-GSAE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Fox Adventures (USA) (Rev 1)",
+          "serial": "DL-DOL-GSAE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

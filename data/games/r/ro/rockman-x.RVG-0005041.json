@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005041",
+  "title": "Rockman X",
+  "year": 1994,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0005076",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Rockman X (Japan)",
+          "hash": "9963dd54175bbe2d02999f4ced43f829",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman X (Japan) (Rev 1)",
+          "hash": "19bf3ac320754ae21b586ce112b19ec5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman X (World) (Ja) (Mega Man X Legacy Collection)",
+          "hash": "d1db4d338ffcc950d6fe2d2b25a7c4fa",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

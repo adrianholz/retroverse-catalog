@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020075",
+  "title": "Zapper",
+  "releases": [
+    {
+      "id": "RVR-0020326",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Zapper (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)",
+          "serial": "DL-DOL-GZPP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zapper (USA)",
+          "serial": "DL-DOL-GZPE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

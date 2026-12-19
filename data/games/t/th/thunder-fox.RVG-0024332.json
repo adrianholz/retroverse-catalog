@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024332",
+  "title": "Thunder Fox",
+  "year": 1991,
+  "developer": "Aisystem Tokyo",
+  "releases": [
+    {
+      "id": "RVR-0024949",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Thunder Fox (Japan)",
+          "hash": "8431e1a6744b8994f366a91c9e47377d",
+          "serial": "T-11113-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thunder Fox (USA)",
+          "hash": "ca6f52b094db8bb2c5a4deaebe6b56ce",
+          "serial": "T-11066-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

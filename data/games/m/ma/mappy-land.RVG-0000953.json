@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0000953",
+  "title": "Mappy-Land",
+  "year": 1986,
+  "developer": "Taxan USA Corp.",
+  "releases": [
+    {
+      "id": "RVR-0000953",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Mappy-Land (Japan)",
+          "hash": "1e1b063e1fc7ebd648bc687dfd0709a3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mappy-Land (USA)",
+          "hash": "c6e0793a6053685e2af1934588268bae",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mappy-Land (USA, Europe) (Namco Museum Archives Vol 2)",
+          "hash": "a73b1b704e42969aa2e95a898a5023e8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mappy-Land (USA, Europe) (Virtual Console)",
+          "hash": "6e3d02aa5ea9e1dc02caaabfd789e98f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

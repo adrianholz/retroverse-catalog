@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041631",
+  "title": "NBA 2K8",
+  "releases": [
+    {
+      "id": "RVR-0042295",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "NBA 2K8 (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00138",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K8 (Japan)",
+          "serial": "BLJS-10018",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 2K8 (USA)",
+          "serial": "BLUS-30077",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034188",
+  "title": "Ace Combat 04 - Shattered Skies",
+  "releases": [
+    {
+      "id": "RVR-0034852",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Ace Combat 04 - Shattered Skies (Japan)",
+          "serial": "SLPS-25052, SLPS-73205, SLPS-73410",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ace Combat 04 - Shattered Skies (Japan) (Taikenban)",
+          "serial": "SLPM-60149",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ace Combat 04 - Shattered Skies (USA)",
+          "serial": "SLUS-20152, SLUS-20152GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025414",
+  "title": "Eye of the Beholder",
+  "releases": [
+    {
+      "id": "RVR-0026078",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Eye of the Beholder (Europe)",
+          "serial": "4655-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eye of the Beholder (Japan)",
+          "serial": "T-75014",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Eye of the Beholder (USA)",
+          "serial": "4655",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

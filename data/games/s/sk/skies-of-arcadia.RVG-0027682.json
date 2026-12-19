@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027682",
+  "title": "Skies of Arcadia",
+  "releases": [
+    {
+      "id": "RVR-0028346",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Skies of Arcadia (Europe) (En,Fr,De,Es) (Disc 1)",
+          "serial": "MK-51052-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skies of Arcadia (Europe) (En,Fr,De,Es) (Disc 2)",
+          "serial": "MK-51052-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skies of Arcadia (USA) (Disc 1)",
+          "serial": "51052",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skies of Arcadia (USA) (Disc 2)",
+          "serial": "51052",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

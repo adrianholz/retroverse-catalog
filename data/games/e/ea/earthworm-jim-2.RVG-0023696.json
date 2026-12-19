@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023696",
+  "title": "Earthworm Jim 2",
+  "year": 1995,
+  "developer": "Playmates Interactive",
+  "releases": [
+    {
+      "id": "RVR-0024170",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Earthworm Jim 2 (Europe)",
+          "hash": "fa52bcb320299c6b51c7f47caa303da8",
+          "serial": "T-70446-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Earthworm Jim 2 (USA)",
+          "hash": "2ed39b147fa5fa67d6d0707f54a5a078",
+          "serial": "T-132056-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

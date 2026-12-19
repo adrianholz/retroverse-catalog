@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0006739",
+  "title": "WWF Attitude",
+  "year": 1999,
+  "developer": "Acclaim Studios Salt Lake City",
+  "releases": [
+    {
+      "id": "RVR-0006786",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "WWF Attitude (Europe)",
+          "hash": "3fdb2e5f9982fda2c2344a883b8ab6ef",
+          "serial": "NTIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF Attitude (Germany)",
+          "hash": "b86ec8d19d7d1a50ea900ea10355a735",
+          "serial": "NTID",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF Attitude (USA)",
+          "hash": "9faf514cb3dbb742c129deb395dca342",
+          "serial": "NTIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

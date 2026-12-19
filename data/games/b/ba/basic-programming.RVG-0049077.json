@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049077",
+  "title": "BASIC Programming",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0049772",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "BASIC Programming (Europe)",
+          "hash": "b061e98a4c854a672aadefa233236e51",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BASIC Programming (USA)",
+          "hash": "9f48eeb47836cf145a15771775f0767a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

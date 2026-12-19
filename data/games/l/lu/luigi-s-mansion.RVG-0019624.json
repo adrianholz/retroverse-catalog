@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019624",
+  "title": "Luigi's Mansion",
+  "releases": [
+    {
+      "id": "RVR-0019875",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Luigi's Mansion (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GLMP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Luigi's Mansion (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "DL-DOL-GLMP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Luigi's Mansion (USA, Canada)",
+          "serial": "DL-DOL-GLME-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

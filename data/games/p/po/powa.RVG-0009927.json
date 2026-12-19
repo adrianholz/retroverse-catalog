@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0009927",
+  "title": "POWA!",
+  "releases": [
+    {
+      "id": "RVR-0010149",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "POWA! (World) (En) (GB Compatible) (Aftermarket) (Unl)",
+          "hash": "c9c39627ee5049e47ce1acd67fff7b8a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "POWA! (World) (Eu) (GB Compatible) (Aftermarket) (Unl)",
+          "hash": "f985329ca65d773c7bdb40e22612199a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "POWA! (World) (Ja) (GB Compatible) (Aftermarket) (Unl)",
+          "hash": "79057202277940eb8a37257ebcb513c3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

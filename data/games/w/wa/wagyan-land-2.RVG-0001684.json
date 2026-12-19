@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001684",
+  "title": "Wagyan Land 2",
+  "year": 1990,
+  "developer": "Now Production",
+  "releases": [
+    {
+      "id": "RVR-0001684",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Wagyan Land 2 (Japan)",
+          "hash": "4238f0a8612ea6b4bcbd39c416a64321",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wagyan Land 2 (Japan) (Virtual Console)",
+          "hash": "ee219ebb5b48c88582bd0580753f7a98",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

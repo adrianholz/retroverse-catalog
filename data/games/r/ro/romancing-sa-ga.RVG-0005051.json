@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0005051",
+  "title": "Romancing Sa-Ga",
+  "year": 1992,
+  "releases": [
+    {
+      "id": "RVR-0005087",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Romancing Sa-Ga (Japan)",
+          "hash": "be7435592c3b20da2ff1f814616c3d19",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Romancing Sa-Ga (Japan) (Rev 1)",
+          "hash": "91d84cbb88f28c50f14c8302cfa1dcd1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Romancing Sa-Ga (Japan) (Rev 1) (Virtual Console)",
+          "hash": "b03597cd69e764e4063f1b95fe4e028c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

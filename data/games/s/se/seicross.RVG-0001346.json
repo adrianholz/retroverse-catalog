@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0001346",
+  "title": "Seicross",
+  "year": 1986,
+  "developer": "Nichibutsu",
+  "releases": [
+    {
+      "id": "RVR-0001346",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Seicross (Japan) (En)",
+          "hash": "da992a40c38b770085c68ee3f8fcef8a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Seicross (Japan) (En) (Sample)",
+          "hash": "a2290d65e13896457cc1fa0c3b7dfc27",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Seicross (Japan) (Virtual Console)",
+          "hash": "ab8e55bf0490779c87cd7a8fe61d44d8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Seicross (USA)",
+          "hash": "1e24273e31739910afe602515fb22ad8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

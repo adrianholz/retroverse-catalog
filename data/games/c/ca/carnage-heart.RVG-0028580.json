@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028580",
+  "title": "Carnage Heart",
+  "releases": [
+    {
+      "id": "RVR-0029244",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Carnage Heart (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-00441",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Carnage Heart (Japan)",
+          "serial": "SLPS-00151",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Carnage Heart (USA)",
+          "serial": "SCUS-94604",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Carnage Heart (USA) (Mission Briefing)",
+          "serial": "SCUS-94604, SCUS-94964",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

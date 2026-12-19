@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040622",
+  "title": "Biohazard 5 - Alternative Edition",
+  "releases": [
+    {
+      "id": "RVR-0041286",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Biohazard 5 - Alternative Edition (Japan) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLJM-60199",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Biohazard 5 - Alternative Edition (Japan) (En,Ja,Fr,De,Es,It) (PlayStation Move Taiou)",
+          "serial": "BLJM-55019, BLJM-60283",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041094",
+  "title": "Fuel",
+  "releases": [
+    {
+      "id": "RVR-0041758",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Fuel (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00570",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fuel (Japan)",
+          "serial": "BLJM-60163",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fuel (USA) (En,Fr,Es)",
+          "serial": "BLUS-30314",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025870",
+  "title": "EGWord",
+  "releases": [
+    {
+      "id": "RVR-0026534",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "EGWord (Japan) (1M)",
+          "serial": "T-7626G",
+          "source": "libretro-database"
+        },
+        {
+          "name": "EGWord (Japan) (Rev A) (10M)",
+          "serial": "T-7626G",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

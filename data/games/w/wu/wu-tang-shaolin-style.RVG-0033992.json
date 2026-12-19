@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033992",
+  "title": "Wu-Tang - Shaolin Style",
+  "releases": [
+    {
+      "id": "RVR-0034656",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Wu-Tang - Shaolin Style (France)",
+          "serial": "SLES-02171",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wu-Tang - Shaolin Style (Germany)",
+          "serial": "SLES-02172",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wu-Tang - Shaolin Style (Japan)",
+          "serial": "SLPM-86944",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wu-Tang - Shaolin Style (USA)",
+          "serial": "SLUS-00929",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

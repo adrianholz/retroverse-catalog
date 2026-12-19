@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019864",
+  "title": "Rogue Ops",
+  "releases": [
+    {
+      "id": "RVR-0020115",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Rogue Ops (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)",
+          "serial": "DL-DOL-GP9P-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rogue Ops (Japan)",
+          "serial": "DL-DOL-GP9J-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rogue Ops (USA)",
+          "serial": "DL-DOL-GP9E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

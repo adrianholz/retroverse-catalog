@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0028482",
+  "title": "Breath of Fire III",
+  "releases": [
+    {
+      "id": "RVR-0029146",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Breath of Fire III (Europe)",
+          "serial": "SLES-01304",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Breath of Fire III (France)",
+          "serial": "SLES-01319",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Breath of Fire III (Germany)",
+          "serial": "SLES-01320",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Breath of Fire III (Japan)",
+          "serial": "SLPS-00990",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Breath of Fire III (Japan) (Rev 1)",
+          "serial": "SLPM-86720",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Breath of Fire III (USA)",
+          "serial": "SLUS-00422",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

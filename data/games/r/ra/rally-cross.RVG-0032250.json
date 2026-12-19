@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032250",
+  "title": "Rally Cross",
+  "releases": [
+    {
+      "id": "RVR-0032914",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Rally Cross (Europe)",
+          "serial": "SCES-00408",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rally Cross (Japan)",
+          "serial": "SIPS-60022",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rally Cross (USA)",
+          "serial": "SCUS-94308",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

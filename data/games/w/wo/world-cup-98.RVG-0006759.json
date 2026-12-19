@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0006759",
+  "title": "World Cup 98",
+  "year": 1998,
+  "releases": [
+    {
+      "id": "RVR-0006806",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "World Cup 98 (Europe) (En,Fr,De,Es,It,Nl,Sv,Da)",
+          "hash": "3aa263aca66f3a07bb081b575d66deeb",
+          "serial": "N8WP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Cup 98 (USA) (En,Fr,De,Es,It,Nl,Sv,Da)",
+          "hash": "4bef5e9aa9e71205dac1a7060e778235",
+          "serial": "N8WE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

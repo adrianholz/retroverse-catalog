@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027451",
+  "title": "Mr. Driller",
+  "releases": [
+    {
+      "id": "RVR-0028115",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Mr. Driller (Europe) (En,Fr,De,Es,It)",
+          "serial": "T-7020D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Driller (Japan)",
+          "serial": "T-1402M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Driller (USA)",
+          "serial": "T-1402N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0011429",
+  "title": "Monsters, Inc.",
+  "year": 2002,
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0011668",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Monsters, Inc. (Europe) (En,Es,Nl)",
+          "hash": "d3bc617082a50dcfa360c10f6ec5f845",
+          "serial": "AMXX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monsters, Inc. (Europe) (En,Fr,It)",
+          "hash": "03e0114f2ed087104a007594d36f70df",
+          "serial": "AMXY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monsters, Inc. (Japan)",
+          "hash": "d94b4031b5f5b39281075ae4e0ea76d6",
+          "serial": "AMXJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monsters, Inc. (USA, Europe)",
+          "hash": "3e4a2e644d21654e1e5c68baa9115df9",
+          "serial": "AMXE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

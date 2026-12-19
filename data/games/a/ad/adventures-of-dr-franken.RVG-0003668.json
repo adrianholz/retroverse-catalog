@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003668",
+  "title": "The Adventures of Dr. Franken",
+  "year": 1993,
+  "developer": "MotiveTime",
+  "releases": [
+    {
+      "id": "RVR-0003680",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Adventures of Dr. Franken, The (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "hash": "2a1e41a27c859e9dcbaea55a6611ffab",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Adventures of Dr. Franken, The (USA)",
+          "hash": "30f7ba1f2d2148a3e72880ed00939863",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

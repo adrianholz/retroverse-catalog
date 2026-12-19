@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010582",
+  "title": "Crash of the Titans",
+  "year": 2007,
+  "developer": "Amaze Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0010811",
+      "system": "gba",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "Crash of the Titans (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "e2403303923bf63cd48c4b32e918b246",
+          "serial": "BQCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash of the Titans (USA) (En,Fr)",
+          "hash": "fdef312709444d6d901b8b7c619f5913",
+          "serial": "BQCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

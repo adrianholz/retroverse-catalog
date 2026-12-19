@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044044",
+  "title": "Pipe Mania",
+  "releases": [
+    {
+      "id": "RVR-0044708",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Pipe Mania (Asia) (En,Fr)",
+          "serial": "UCAS-40215, UCKS-45095",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pipe Mania (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-01094",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pipe Mania (USA) (En,Fr)",
+          "serial": "ULUS-10359",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

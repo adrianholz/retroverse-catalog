@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011344",
+  "title": "Megaman - Battle Chip Challenge",
+  "developer": "Inti Creates",
+  "releases": [
+    {
+      "id": "RVR-0011583",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Megaman - Battle Chip Challenge (Europe)",
+          "hash": "e42148c3e79f7d5f7a9f3b63939b68c2",
+          "serial": "A89P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Megaman - Battle Chip Challenge (Europe) (Virtual Console)",
+          "hash": "d2b0cab71d1c40aa38e94eeb2d1c8718",
+          "serial": "A89P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

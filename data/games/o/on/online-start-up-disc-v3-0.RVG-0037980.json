@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037980",
+  "title": "Online Start-Up Disc v3.0",
+  "releases": [
+    {
+      "id": "RVR-0038644",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Online Start-Up Disc v3.0 (USA)",
+          "serial": "PBPX---95239, PBPX-95239",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Online Start-Up Disc v3.0 (USA) (Rev 1)",
+          "serial": "PBPX-95242",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Online Start-Up Disc v3.0 (USA) (Rev 2)",
+          "serial": "SCUS-97425",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

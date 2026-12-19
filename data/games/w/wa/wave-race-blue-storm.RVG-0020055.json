@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020055",
+  "title": "Wave Race - Blue Storm",
+  "releases": [
+    {
+      "id": "RVR-0020306",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Wave Race - Blue Storm (Europe, Australia)",
+          "serial": "DL-DOL-GWRP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wave Race - Blue Storm (Japan)",
+          "serial": "DL-DOL-GWRJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wave Race - Blue Storm (USA)",
+          "serial": "DL-DOL-GWRE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

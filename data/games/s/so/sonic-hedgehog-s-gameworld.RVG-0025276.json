@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0025276",
+  "title": "Sonic The Hedgehog's Gameworld",
+  "releases": [
+    {
+      "id": "RVR-0025940",
+      "system": "pico",
+      "versions": [
+        {
+          "name": "Sonic The Hedgehog's Gameworld (Japan)",
+          "hash": "fc9f9e294f09072956227c2d0dad903e",
+          "serial": "HPC-6010-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic The Hedgehog's Gameworld (Japan) (Rev A)",
+          "hash": "abee1c260e051ee1b52b651fbb6d6355",
+          "serial": "HPC-6010-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic The Hedgehog's Gameworld (USA)",
+          "hash": "825674b726b2545019c4b7bdee05d6b7",
+          "serial": "MK-49049-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

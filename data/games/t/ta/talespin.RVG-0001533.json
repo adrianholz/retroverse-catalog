@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0001533",
+  "title": "TaleSpin",
+  "year": 1991,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0001533",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "TaleSpin (Europe)",
+          "hash": "ced3c31404b2f2da3c4c6e6bb090e752",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TaleSpin (USA)",
+          "hash": "b1a918fd10db74b1b1db5b60b30611f8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TaleSpin (World) (The Disney Afternoon Collection)",
+          "hash": "1c6e46878f238db88d3281ba9a457885",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

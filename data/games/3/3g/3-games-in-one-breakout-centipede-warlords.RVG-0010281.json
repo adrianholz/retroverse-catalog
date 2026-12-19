@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010281",
+  "title": "3 Games in One! - Breakout + Centipede + Warlords",
+  "year": 2005,
+  "developer": "Epicenter Interactive",
+  "releases": [
+    {
+      "id": "RVR-0010503",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "3 Games in One! - Breakout + Centipede + Warlords (Europe) (En,Fr,De,Es,It)",
+          "hash": "b6d0bdfb98d0ab084087e7284cb53bb6",
+          "serial": "B6ZP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "3 Games in One! - Breakout + Centipede + Warlords (USA)",
+          "hash": "cab2a6bb0d3c754ccf75ac3b3dc94cb0",
+          "serial": "B6ZE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

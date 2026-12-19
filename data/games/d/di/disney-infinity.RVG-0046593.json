@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0046593",
+  "title": "Disney Infinity",
+  "releases": [
+    {
+      "id": "RVR-0047257",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Disney Infinity (Europe) (En,Es)",
+          "serial": "BV-2078",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Infinity (Europe) (En,Pl,Ru,Ar)",
+          "serial": "BV-2078",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Infinity (Europe) (Fr,De,It,Nl)",
+          "serial": "BV-2078",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Infinity (Scandinavia) (Sv,No,Da,Fi)",
+          "serial": "BV-2078",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney Infinity (USA) (En,Fr,Es,Pt)",
+          "serial": "BV-2078",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

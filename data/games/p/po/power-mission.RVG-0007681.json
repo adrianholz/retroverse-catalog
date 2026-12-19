@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0007681",
+  "title": "Power Mission",
+  "year": 1991,
+  "developer": "Graphic Research",
+  "releases": [
+    {
+      "id": "RVR-0007838",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Power Mission (Japan) (En)",
+          "hash": "cfee195bfd47e8e061ed67b9545242a4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Mission (Japan) (En) (Rev 1)",
+          "hash": "5d516b5de2bf54fb6c687f1838b628cc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Mission (USA)",
+          "hash": "3c8dfc25fd8d2691cfe1cb2c375e097c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

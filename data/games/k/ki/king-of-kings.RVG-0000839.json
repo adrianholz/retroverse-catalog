@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000839",
+  "title": "King of Kings",
+  "year": 1988,
+  "developer": "Atlus",
+  "releases": [
+    {
+      "id": "RVR-0000839",
+      "system": "nes",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "King of Kings (Japan)",
+          "hash": "b86da9fffe656105e34ce8df4cd5e9d9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Kings (Japan) (Namcot Collection)",
+          "hash": "4180b0ab9070e6140b851528648797f1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

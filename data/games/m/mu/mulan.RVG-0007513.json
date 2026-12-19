@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0007513",
+  "title": "Mulan",
+  "year": 1998,
+  "releases": [
+    {
+      "id": "RVR-0007650",
+      "system": "gb",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Mulan (Europe) (SGB Enhanced)",
+          "hash": "314ca1610e00861bc97611c8f874503a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mulan (USA) (SGB Enhanced)",
+          "hash": "32731c8db5e2a1e91ed583e67f89bb6b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

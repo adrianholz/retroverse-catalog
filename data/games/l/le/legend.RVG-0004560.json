@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0004560",
+  "title": "Legend",
+  "year": 1994,
+  "developer": "Arcade Zone",
+  "releases": [
+    {
+      "id": "RVR-0004589",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Legend (Europe)",
+          "hash": "313e7f130b73b8f50bc2930ac8a7fe8f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend (USA)",
+          "hash": "0c684458019a60b0e16acb408f1418ea",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend (World) (Piko Interactive)",
+          "hash": "3a8d1e33acd44e15f3f88bea10fa2502",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Legend (World) (QUByte Classics)",
+          "hash": "99c070d3cdf193582a3413168bba546f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

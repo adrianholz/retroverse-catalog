@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002225",
+  "title": "Dudes with Attitude",
+  "releases": [
+    {
+      "id": "RVR-0002225",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Dudes with Attitude (USA) (MB-91) (Unl)",
+          "hash": "305ea31f3a1bfa85eb698f96097342f0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dudes with Attitude (USA) (NINA-06) (Unl)",
+          "hash": "cf36e9f6ec49b7b428eb5c4ab610d8ba",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0036052",
+  "title": "Guilty Gear XX Accent Core Plus",
+  "releases": [
+    {
+      "id": "RVR-0036716",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Guilty Gear XX Accent Core Plus (Europe)",
+          "serial": "SLES-55483",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear XX Accent Core Plus (Japan)",
+          "serial": "SLPM-66965",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear XX Accent Core Plus (Japan) (Append Ban)",
+          "serial": "SLPM-66964",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guilty Gear XX Accent Core Plus (USA)",
+          "serial": "SLUS-21847",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

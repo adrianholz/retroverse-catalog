@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0016785",
+  "title": "Sonic Rush",
+  "year": 2005,
+  "developer": "Dimps",
+  "releases": [
+    {
+      "id": "RVR-0017035",
+      "system": "nds",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Sonic Rush (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "ASCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Rush (Japan) (En,Ja,Fr,De,Es,It)",
+          "serial": "ASCJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Rush (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "ASCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

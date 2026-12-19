@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0021221",
+  "title": "Mario Party 9",
+  "releases": [
+    {
+      "id": "RVR-0021472",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Mario Party 9 (Asia)",
+          "serial": "RVL-SSQW-CHT-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 9 (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-SSQP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 9 (Japan)",
+          "serial": "RVL-SSQJ-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 9 (Korea)",
+          "serial": "RVL-SSQK-KOR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Party 9 (USA, Asia) (En,Fr,Es)",
+          "serial": "RVL-SSQE-MDE-B0, RVL-SSQE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

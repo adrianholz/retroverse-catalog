@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018366",
+  "title": "LEGO Batman 3 - Beyond Gotham",
+  "releases": [
+    {
+      "id": "RVR-0018617",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "LEGO Batman 3 - Beyond Gotham (Europe) (En,Fr,De,Es,It,Nl,Da)",
+          "serial": "CTR-P-BTMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Batman 3 - Beyond Gotham (Spain) (En,Fr,De,Es,It,Nl,Da)",
+          "serial": "CTR-P-BTMX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "LEGO Batman 3 - Beyond Gotham (USA) (En,Fr,Es,Pt)",
+          "serial": "CTR-P-BTME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

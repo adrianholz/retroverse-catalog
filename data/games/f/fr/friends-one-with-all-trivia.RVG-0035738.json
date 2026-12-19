@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0035738",
+  "title": "Friends - The One with All the Trivia",
+  "releases": [
+    {
+      "id": "RVR-0036402",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Friends - The One with All the Trivia (Europe)",
+          "serial": "SLES-53761",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Friends - The One with All the Trivia (Netherlands)",
+          "serial": "SLES-53955",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Friends - The One with All the Trivia (USA)",
+          "serial": "SLUS-21313",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

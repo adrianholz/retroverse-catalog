@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0003423",
+  "title": "Fire Bam",
+  "year": 1988,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0003427",
+      "system": "fds",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Fire Bam (Japan)",
+          "hash": "736a9ca3edb290730fd00fe692d068fd",
+          "serial": "FBM",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

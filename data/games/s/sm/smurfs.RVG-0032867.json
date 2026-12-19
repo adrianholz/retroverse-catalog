@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032867",
+  "title": "The Smurfs",
+  "releases": [
+    {
+      "id": "RVR-0033531",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Smurfs, The (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-01749",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Smurfs, The (USA) (En,Fr,Es)",
+          "serial": "SLUS-01008",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

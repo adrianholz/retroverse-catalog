@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0043802",
+  "title": "ModNation Racers",
+  "releases": [
+    {
+      "id": "RVR-0044466",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "ModNation Racers (Asia) (En,Zh,Ko)",
+          "serial": "UCAS-40305, UCKS-45154",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ModNation Racers (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+          "serial": "UCES-01327",
+          "source": "libretro-database"
+        },
+        {
+          "name": "ModNation Racers (USA) (En,Fr,Es)",
+          "serial": "UCUS-98741, ULUS-98741",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

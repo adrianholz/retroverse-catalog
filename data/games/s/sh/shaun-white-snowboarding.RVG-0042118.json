@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0042118",
+  "title": "Shaun White Snowboarding",
+  "releases": [
+    {
+      "id": "RVR-0042782",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Shaun White Snowboarding (Asia) (En,Fr,De,Es,It)",
+          "serial": "BLAS-50083",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shaun White Snowboarding (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00403",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shaun White Snowboarding (Europe) (Pl,Ru)",
+          "serial": "BLES-00445",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shaun White Snowboarding (Japan)",
+          "serial": "BLJM-60131, BLJM-60184",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shaun White Snowboarding (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30223",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shaun White Snowboarding (USA) (En,Fr,De,Es,It) (Target Limited Edition)",
+          "serial": "BLUS-30233",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0024963",
+  "title": "Wukong Waizhuan",
+  "developer": "GameTek",
+  "releases": [
+    {
+      "id": "RVR-0025615",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Wukong Waizhuan (Taiwan) (Unl)",
+          "hash": "9d51b121ebf442a1f7c65a92e3ec1109",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wukong Waizhuan (Taiwan) (Unl) (Alt)",
+          "hash": "2982732d367be2d1d29673ba74585aac",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

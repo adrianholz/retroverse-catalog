@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000340",
+  "title": "Deja Vu",
+  "year": 1990,
+  "developer": "Seika Corporation",
+  "releases": [
+    {
+      "id": "RVR-0000340",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Deja Vu (Sweden)",
+          "hash": "40167b2a4866d44fdad1e491ce8d50d1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Deja Vu (USA)",
+          "hash": "ed0a5c2ad1b301f1e29bf76223ec1053",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

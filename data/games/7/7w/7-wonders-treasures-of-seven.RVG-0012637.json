@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012637",
+  "title": "7 Wonders - Treasures of Seven",
+  "releases": [
+    {
+      "id": "RVR-0012887",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "7 Wonders - Treasures of Seven (Europe)",
+          "serial": "B7GP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "7 Wonders - Treasures of Seven (France) (Fr,Nl)",
+          "serial": "B7VF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "7 Wonders - Treasures of Seven (USA)",
+          "serial": "B7VE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

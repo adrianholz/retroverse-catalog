@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020789",
+  "title": "GT Pro Series",
+  "releases": [
+    {
+      "id": "RVR-0021040",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "GT Pro Series (Europe)",
+          "serial": "RVL-RGTP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GT Pro Series (Japan)",
+          "serial": "RVL-RGTJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GT Pro Series (USA)",
+          "serial": "RVL-RGTE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028623",
+  "title": "The Chessmaster 3-D",
+  "releases": [
+    {
+      "id": "RVR-0029287",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Chessmaster 3-D, The (Europe)",
+          "serial": "SLES-00187",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chessmaster 3-D, The (USA)",
+          "serial": "SLUS-00052",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

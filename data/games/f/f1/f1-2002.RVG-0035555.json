@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0035555",
+  "title": "F1 2002",
+  "releases": [
+    {
+      "id": "RVR-0036219",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "F1 2002 (Asia)",
+          "serial": "SLPM-62243",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2002 (Europe) (En,Fr,De,Nl)",
+          "serial": "SLES-50874",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2002 (Italy)",
+          "serial": "SLES-50875",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2002 (Japan)",
+          "serial": "SLPS-20199",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 2002 (USA) (En,Fr,De)",
+          "serial": "SLUS-20455",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

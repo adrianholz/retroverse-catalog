@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0022516",
+  "title": "Lemmings",
+  "developer": "Probe Software",
+  "releases": [
+    {
+      "id": "RVR-0022778",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Lemmings (Europe, Brazil) (En)",
+          "hash": "b190f17a46ba9cc66676e7174209c24e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023534",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Lemmings (World)",
+          "hash": "49d07d8b68d59535d9b51ae5efdbbdac",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

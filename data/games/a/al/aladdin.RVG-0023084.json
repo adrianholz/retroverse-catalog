@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023084",
+  "title": "Aladdin",
+  "year": 1994,
+  "developer": "Sims",
+  "releases": [
+    {
+      "id": "RVR-0023362",
+      "system": "gamegear",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Aladdin (Japan) (En)",
+          "hash": "258abbcd90fe78e19c53c39ce9150106",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Aladdin (USA, Europe, Brazil) (En)",
+          "hash": "1ab3a94109af90a333a68479a02a5643",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

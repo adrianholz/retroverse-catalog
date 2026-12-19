@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024436",
+  "title": "World of Illusion Starring Mickey Mouse and Donald Duck",
+  "year": 1992,
+  "releases": [
+    {
+      "id": "RVR-0025078",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "World of Illusion Starring Mickey Mouse and Donald Duck (Europe)",
+          "hash": "c6ba2aa696d90bbcc21aec786877fcee",
+          "serial": "MK-1070-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World of Illusion Starring Mickey Mouse and Donald Duck (USA, Korea) (En)",
+          "hash": "c2c5a4b990ce72f98b7b7f236e66c022",
+          "serial": "MK-1070-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

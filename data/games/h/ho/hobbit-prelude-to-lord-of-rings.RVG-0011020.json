@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011020",
+  "title": "The Hobbit - The Prelude to the Lord of the Rings",
+  "year": 2002,
+  "developer": "Saffire",
+  "releases": [
+    {
+      "id": "RVR-0011256",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Hobbit, The - The Prelude to the Lord of the Rings (Europe) (En,Fr,De,Es,It)",
+          "hash": "c3ef5da0b49da2e7a124d5d94f19daf7",
+          "serial": "AH9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hobbit, The - The Prelude to the Lord of the Rings (USA)",
+          "hash": "03aaa67fcb972ec6bce6f1c6863026da",
+          "serial": "AH9E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

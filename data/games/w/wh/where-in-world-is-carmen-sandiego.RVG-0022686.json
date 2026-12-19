@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022686",
+  "title": "Where in the World is Carmen Sandiego",
+  "year": 1989,
+  "developer": "Venture Technologies",
+  "releases": [
+    {
+      "id": "RVR-0022955",
+      "system": "mastersystem",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Where in the World is Carmen Sandiego (Brazil)",
+          "hash": "551e85dc05f12557a56a6528aab6421a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Where in the World is Carmen Sandiego (USA)",
+          "hash": "29dcfcf773ceb9ef29b524183ad89d8c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

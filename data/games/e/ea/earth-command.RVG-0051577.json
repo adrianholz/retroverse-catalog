@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0051577",
+  "title": "Earth Command",
+  "releases": [
+    {
+      "id": "RVR-0052379",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Earth Command (Europe)",
+          "serial": "810-0072",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Earth Command (France)",
+          "serial": "812-0072",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Earth Command (Germany)",
+          "serial": "813-0033",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Earth Command (Netherlands)",
+          "serial": "814-0040",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Earth Command (USA)",
+          "serial": "310690291-2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

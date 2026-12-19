@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040588",
+  "title": "Battlefield 3",
+  "releases": [
+    {
+      "id": "RVR-0041252",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Battlefield 3 (Asia) (En,Zh)",
+          "serial": "BLAS-50381",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battlefield 3 (Europe, Australia) (En,Fr,De,Es,It,Pl,Ru)",
+          "serial": "BLES-01275",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battlefield 3 (Japan)",
+          "serial": "BLJM-55062, BLJM-60384, BLJM-60565, BLJM-61196",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battlefield 3 (USA, Asia) (En,Fr)",
+          "serial": "BLAS-50384, BLAS-50517, BLUS-30762, BLUS-30762GH, BLUS-30762GHF, BLUS-30762LE, BLUS-30762LEF, BLUS-30762SA, BLUS-31068, BLUS-31068F",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

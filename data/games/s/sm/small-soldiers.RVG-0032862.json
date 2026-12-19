@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0032862",
+  "title": "Small Soldiers",
+  "releases": [
+    {
+      "id": "RVR-0033526",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Small Soldiers (Europe)",
+          "serial": "SLES-01580",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Small Soldiers (France)",
+          "serial": "SLES-01581",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Small Soldiers (Germany)",
+          "serial": "SLES-01582",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Small Soldiers (USA)",
+          "serial": "SLUS-00781",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

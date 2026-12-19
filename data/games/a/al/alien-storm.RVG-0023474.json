@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0023474",
+  "title": "Alien Storm",
+  "year": 1991,
+  "releases": [
+    {
+      "id": "RVR-0023895",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Alien Storm (World)",
+          "hash": "b63052973d5d550087d6b36ce8487fb1",
+          "serial": "00001121-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien Storm (World) (SEGA Classic Collection)",
+          "hash": "a7a4c8b3fee11badd96afa030b18b5c7",
+          "serial": "00001121-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

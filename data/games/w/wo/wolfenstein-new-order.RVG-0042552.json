@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042552",
+  "title": "Wolfenstein - The New Order",
+  "releases": [
+    {
+      "id": "RVR-0043216",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Wolfenstein - The New Order (Europe) (En,Fr,Es,It,Pl,Ru)",
+          "serial": "BLES-01909",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wolfenstein - The New Order (Germany)",
+          "serial": "BLES-01910",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wolfenstein - The New Order (Japan)",
+          "serial": "BLJM-61201",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wolfenstein - The New Order (USA, Asia) (En,Fr,Es)",
+          "serial": "BLAS-50726, BLUS-31220",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

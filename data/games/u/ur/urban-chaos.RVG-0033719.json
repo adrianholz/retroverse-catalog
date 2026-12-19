@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033719",
+  "title": "Urban Chaos",
+  "releases": [
+    {
+      "id": "RVR-0034383",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Urban Chaos (Europe) (En,Es,It)",
+          "serial": "SLES-02071",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Urban Chaos (France)",
+          "serial": "SLES-02354",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Urban Chaos (Germany)",
+          "serial": "SLES-02355, SLES-023552",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Urban Chaos (USA)",
+          "serial": "SLUS-01091",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

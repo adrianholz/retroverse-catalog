@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0001693",
+  "title": "Warpman",
+  "releases": [
+    {
+      "id": "RVR-0001693",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Warpman (Japan) (En)",
+          "hash": "ddda8653ebc615881fdc67ef8d82169f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warpman (World) (Evercade)",
+          "hash": "8c7544be6a2afe20dfb940c059284ae7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warpman (World) (Namcot Collection)",
+          "hash": "66f87c4452dc5f9e1310d9639f19b994",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warpman (World) (Rev 1) (Namcot Collection)",
+          "hash": "e18e6f3b20fdd90cacee5a347314ffc5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0051279",
+  "title": "Bertelsmann Universallexikon",
+  "releases": [
+    {
+      "id": "RVR-0052081",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "Bertelsmann Universallexikon (Germany) (Fur CD-i Player mit Digital Video Cartridge)",
+          "serial": "813-0135",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bertelsmann Universallexikon (Germany) (Fur CD-i Player ohne Digital Video Cartridge)",
+          "serial": "813-0114",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

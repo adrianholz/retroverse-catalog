@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010851",
+  "title": "Fire Emblem - Fuuin no Tsurugi",
+  "year": 2002,
+  "developer": "Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0011084",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Fire Emblem - Fuuin no Tsurugi (Japan)",
+          "hash": "8643fe7632d4895dcaaca230475e70fb",
+          "serial": "AFEJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fire Emblem - Fuuin no Tsurugi (Japan) (Virtual Console)",
+          "hash": "319ae22870572aed14a1d7861e1c025f",
+          "serial": "AFEJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

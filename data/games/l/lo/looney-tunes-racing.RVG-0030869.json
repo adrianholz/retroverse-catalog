@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0030869",
+  "title": "Looney Tunes Racing",
+  "releases": [
+    {
+      "id": "RVR-0031533",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Looney Tunes Racing (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-03127",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Looney Tunes Racing (USA) (En,Fr,Es)",
+          "serial": "SLUS-01145",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

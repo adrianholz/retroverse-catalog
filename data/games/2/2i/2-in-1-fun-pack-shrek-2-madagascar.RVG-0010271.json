@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0010271",
+  "title": "2-in-1 Fun Pack - Shrek 2 + Madagascar",
+  "year": 2006,
+  "releases": [
+    {
+      "id": "RVR-0010493",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "2-in-1 Fun Pack - Shrek 2 + Madagascar (Europe)",
+          "hash": "0af8fb79e9986400fd05dacf0a4373e8",
+          "serial": "BXGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "2-in-1 Fun Pack - Shrek 2 + Madagascar (USA)",
+          "hash": "a160e317dcbd117035214cb47f35c466",
+          "serial": "BXGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0052742",
+  "title": "Neutron Star",
+  "releases": [
+    {
+      "id": "RVR-0053633",
+      "system": "odyssey2",
+      "versions": [
+        {
+          "name": "Neutron Star (Europe)",
+          "hash": "a619ab051d75934fa06f339c61250a00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Neutron Star (Europe) (Proto)",
+          "hash": "f60fa7d5ed0e8e6a262f0136db60268a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

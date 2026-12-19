@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0001053",
+  "title": "Mr. Gimmick",
+  "releases": [
+    {
+      "id": "RVR-0001053",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Mr. Gimmick (Europe)",
+          "hash": "592cc41069fc872a625d2703d342a224",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Gimmick (USA) (Proto 1)",
+          "hash": "94d0cd2e9c652797ec2dd7ee1ffc1436",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Gimmick (USA) (Proto 2)",
+          "hash": "a6aa16e6d96e2c9106698354a26d4e83",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Gimmick (World) (Evercade)",
+          "hash": "e8b518695ee29d1ea3a53196cea9ef0a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

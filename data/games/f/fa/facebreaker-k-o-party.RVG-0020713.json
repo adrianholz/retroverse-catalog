@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0020713",
+  "title": "FaceBreaker K.O. Party",
+  "releases": [
+    {
+      "id": "RVR-0020964",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "FaceBreaker K.O. Party (Europe) (En,Fr,De)",
+          "serial": "RVL-RFQP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FaceBreaker K.O. Party (Japan)",
+          "serial": "RVL-RFQJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FaceBreaker K.O. Party (Korea)",
+          "serial": "RVL-RFQK-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FaceBreaker K.O. Party (USA) (En,Fr)",
+          "serial": "RVL-RFQE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

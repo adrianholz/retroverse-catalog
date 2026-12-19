@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0033555",
+  "title": "Tony Hawk's Pro Skater 2",
+  "releases": [
+    {
+      "id": "RVR-0034219",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tony Hawk's Pro Skater 2 (Europe, Australia)",
+          "serial": "SLES-02908",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 2 (France)",
+          "serial": "SLES-02909",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 2 (Germany)",
+          "serial": "SLES-02910",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 2 (Japan)",
+          "serial": "SLPM-86751",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tony Hawk's Pro Skater 2 (USA)",
+          "serial": "SLUS-01066, SLUS-01066GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

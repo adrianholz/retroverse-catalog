@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0022646",
+  "title": "Strider II",
+  "year": 1993,
+  "developer": "Tiertex",
+  "releases": [
+    {
+      "id": "RVR-0022914",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Strider II (Europe, Brazil) (En)",
+          "hash": "8336c9a48390889fb3e17cd6f9471ae1",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024874",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Strider II (Europe)",
+          "hash": "479ce05afb9d7491702be248d0bd20f3",
+          "serial": "T-79036-50",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

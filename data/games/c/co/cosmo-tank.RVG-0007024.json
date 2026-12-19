@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007024",
+  "title": "Cosmo Tank",
+  "year": 1990,
+  "developer": "Atlus",
+  "releases": [
+    {
+      "id": "RVR-0007104",
+      "system": "gb",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Cosmo Tank (Japan)",
+          "hash": "f3580f0bfcc3b39d94eee79820c9946d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cosmo Tank (USA)",
+          "hash": "b340bad71c781bd1394d95241ed1adce",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

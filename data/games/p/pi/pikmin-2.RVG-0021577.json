@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021577",
+  "title": "Pikmin 2",
+  "releases": [
+    {
+      "id": "RVR-0021828",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Pikmin 2 (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "RVL-R92P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pikmin 2 (Japan) (Rev 1)",
+          "serial": "RVL-R92J-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pikmin 2 (USA) (En,Fr,Es)",
+          "serial": "RVL-R92E-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

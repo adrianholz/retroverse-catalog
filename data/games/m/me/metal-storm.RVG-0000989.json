@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000989",
+  "title": "Metal Storm",
+  "year": 1991,
+  "developer": "Tamtex",
+  "releases": [
+    {
+      "id": "RVR-0000989",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Metal Storm (USA)",
+          "hash": "bd7da02aa57f292cfd3902f6a5b73a59",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Storm (World) (Retro-Bit)",
+          "hash": "9af9a3e99fb2efe43aa85a299bbc94ef",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

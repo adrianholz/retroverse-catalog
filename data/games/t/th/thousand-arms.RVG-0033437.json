@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0033437",
+  "title": "Thousand Arms",
+  "releases": [
+    {
+      "id": "RVR-0034101",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Thousand Arms (Japan) (Disc 1)",
+          "serial": "SLPS-01780",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thousand Arms (Japan) (Disc 2)",
+          "serial": "SLPS-01781",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thousand Arms (USA) (Disc 1)",
+          "serial": "SLUS-00845",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Thousand Arms (USA) (Disc 2)",
+          "serial": "SLUS-00858",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

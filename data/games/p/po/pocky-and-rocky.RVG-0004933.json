@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004933",
+  "title": "Pocky & Rocky",
+  "year": 1993,
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0004966",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Pocky & Rocky (Europe)",
+          "hash": "be3e7907aebc9da95c061b9f45cfab59",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pocky & Rocky (USA)",
+          "hash": "e74e067787723bc54093a9c03f290e5d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

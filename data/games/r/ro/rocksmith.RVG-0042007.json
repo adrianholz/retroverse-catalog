@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0042007",
+  "title": "Rocksmith",
+  "releases": [
+    {
+      "id": "RVR-0042671",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Rocksmith (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+          "serial": "BLES-01216",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rocksmith (Japan)",
+          "serial": "BLJM-60419",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rocksmith (USA) (En,Fr,Es)",
+          "serial": "BLUS-30670",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rocksmith (USA) (En,Fr,Es) (Best Buy Edition)",
+          "serial": "BLUS-30871",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rocksmith (USA) (En,Fr,Es) (Guitar and Bass)",
+          "serial": "BLUS-31031",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

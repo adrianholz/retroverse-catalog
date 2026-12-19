@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0024248",
+  "title": "Spot Goes to Hollywood",
+  "year": 1995,
+  "releases": [
+    {
+      "id": "RVR-0024849",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Spot Goes to Hollywood (Europe)",
+          "hash": "dd71ff588dbf89c11d7e885cf511d717",
+          "serial": "T-70326-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spot Goes to Hollywood (USA)",
+          "hash": "f3c5a2a9eae5cffbdc9f87c20fb492fc",
+          "serial": "T-81616-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0045967",
+  "title": "TimeSplitters - Future Perfect",
+  "releases": [
+    {
+      "id": "RVR-0046631",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "TimeSplitters - Future Perfect (Asia) (En,Fr,De,Es,It)",
+          "serial": "EA-102",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TimeSplitters - Future Perfect (Europe) (En,Fr,De,Es,It)",
+          "serial": "EA-102",
+          "source": "libretro-database"
+        },
+        {
+          "name": "TimeSplitters - Future Perfect (USA)",
+          "serial": "EA-102",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

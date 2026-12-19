@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005207",
+  "title": "Space Ace",
+  "year": 1994,
+  "developer": "Oxford Digital Enterprises",
+  "releases": [
+    {
+      "id": "RVR-0005245",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Space Ace (Europe)",
+          "hash": "364e90ef9f7c00e203204357c8e1d289",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Ace (Japan) (En)",
+          "hash": "bfb35aa992b217264bbaaee76444aa4a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Space Ace (USA)",
+          "hash": "5ec5f824457eddedcb4a6200acfc7137",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033817",
+  "title": "WCW vs. the World",
+  "releases": [
+    {
+      "id": "RVR-0034481",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "WCW vs. the World (Europe)",
+          "serial": "SLES-00763",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WCW vs. the World (USA)",
+          "serial": "SLUS-00455",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

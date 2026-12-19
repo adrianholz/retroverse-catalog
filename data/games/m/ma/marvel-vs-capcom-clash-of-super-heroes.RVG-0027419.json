@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027419",
+  "title": "Marvel vs. Capcom - Clash of Super Heroes",
+  "releases": [
+    {
+      "id": "RVR-0028083",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Marvel vs. Capcom - Clash of Super Heroes (Europe)",
+          "serial": "T-7002D-51, T-7002D-61",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel vs. Capcom - Clash of Super Heroes (Japan)",
+          "serial": "T-1202M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel vs. Capcom - Clash of Super Heroes (Japan) (Tentou Taikenban)",
+          "serial": "610-7121",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Marvel vs. Capcom - Clash of Super Heroes (USA)",
+          "serial": "T-1202N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

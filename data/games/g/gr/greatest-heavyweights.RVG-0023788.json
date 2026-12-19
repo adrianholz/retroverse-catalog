@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0023788",
+  "title": "Greatest Heavyweights",
+  "year": 1993,
+  "developer": "Acme Animation",
+  "releases": [
+    {
+      "id": "RVR-0024283",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Greatest Heavyweights (Europe)",
+          "hash": "6ba9e256579f0cbfa18abb96acc5b24d",
+          "serial": "MK-1228-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Greatest Heavyweights (Japan) (En)",
+          "hash": "8662fc03ecb681fb5a463a2e9bb2ae41",
+          "serial": "G-5538-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Greatest Heavyweights (USA)",
+          "hash": "a2319592a31d22d9ec4501ce4c188152",
+          "serial": "MK-1228-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

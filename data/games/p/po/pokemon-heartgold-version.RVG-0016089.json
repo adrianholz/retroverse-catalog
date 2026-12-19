@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0016089",
+  "title": "Pokemon - HeartGold Version",
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0016339",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Pokemon - HeartGold Version (Europe)",
+          "serial": "IPKE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon - HeartGold Version (USA)",
+          "serial": "IPKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0030251",
+  "title": "Hugo - Black Diamond Fever",
+  "releases": [
+    {
+      "id": "RVR-0030915",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Hugo - Black Diamond Fever (Europe) (En,Sv,Fi)",
+          "serial": "SLES-03487",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hugo - Black Diamond Fever (Europe) (Es,It,Pt)",
+          "serial": "SLES-03514",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hugo - Black Diamond Fever (Europe) (Fr,De,Nl)",
+          "serial": "SLES-03513",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hugo - Black Diamond Fever (Scandinavia) (Sv,No,Da)",
+          "serial": "SLES-03512",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

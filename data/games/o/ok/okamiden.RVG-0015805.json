@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015805",
+  "title": "Okamiden",
+  "releases": [
+    {
+      "id": "RVR-0016055",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Okamiden (Europe)",
+          "serial": "BOOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Okamiden (USA)",
+          "serial": "BOOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

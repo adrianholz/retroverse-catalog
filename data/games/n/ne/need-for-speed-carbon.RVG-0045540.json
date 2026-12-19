@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0045540",
+  "title": "Need for Speed - Carbon",
+  "releases": [
+    {
+      "id": "RVR-0046204",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Need for Speed - Carbon (Europe)",
+          "serial": "EA-158",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Carbon (France)",
+          "serial": "EA-158",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Carbon (Germany)",
+          "serial": "EA-158",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Carbon (USA)",
+          "serial": "EA-158",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

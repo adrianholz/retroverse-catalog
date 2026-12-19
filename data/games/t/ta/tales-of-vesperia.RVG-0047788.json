@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047788",
+  "title": "Tales of Vesperia",
+  "releases": [
+    {
+      "id": "RVR-0048452",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Tales of Vesperia (Europe) (En,Fr,De)",
+          "serial": "NM-2053",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of Vesperia (Japan, Korea)",
+          "serial": "NM-2025",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of Vesperia (USA)",
+          "serial": "NM-2025",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

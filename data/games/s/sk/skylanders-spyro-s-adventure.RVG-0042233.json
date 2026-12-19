@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042233",
+  "title": "Skylanders - Spyro's Adventure",
+  "releases": [
+    {
+      "id": "RVR-0042897",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Skylanders - Spyro's Adventure (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)",
+          "serial": "BLES-01272",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skylanders - Spyro's Adventure (Europe) (Pl,Ru)",
+          "serial": "BLES-01751",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skylanders - Spyro's Adventure (Japan)",
+          "serial": "BLJM-61044",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Skylanders - Spyro's Adventure (USA) (En,Fr)",
+          "serial": "BLUS-30779",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

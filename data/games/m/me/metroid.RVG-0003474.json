@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0003474",
+  "title": "Metroid",
+  "year": 1986,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0003482",
+      "system": "fds",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Metroid (Japan) (Rev 1)",
+          "hash": "867ea5239cd206c5e2cd8b4f131a965b",
+          "serial": "MET",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid (Japan) (Rev 2)",
+          "hash": "d68f36d25a3474663bb1decfe0fcb395",
+          "serial": "MET",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid (Japan) (Rev 3)",
+          "hash": "bb765939f75bcf9234b4bf77ca04281b",
+          "serial": "MET",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid (Japan) (Rev 3) (3DS Virtual Console)",
+          "hash": "2f1ff14ce96dcc83654c325d914cc165",
+          "serial": "MET",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid (Japan) (Rev 3) (Wii and Wii U Virtual Console)",
+          "hash": "66af3a6411dc8c251c9c0ea6579b0ed7",
+          "serial": "MET",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

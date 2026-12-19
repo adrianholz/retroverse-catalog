@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0021745",
+  "title": "Safecracker",
+  "releases": [
+    {
+      "id": "RVR-0021996",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Safecracker (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RQFP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Safecracker (USA)",
+          "serial": "RVL-RQFE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

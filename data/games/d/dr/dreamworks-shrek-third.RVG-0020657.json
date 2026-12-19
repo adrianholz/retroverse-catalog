@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0020657",
+  "title": "DreamWorks Shrek the Third",
+  "releases": [
+    {
+      "id": "RVR-0020908",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "DreamWorks Shrek the Third (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RSKX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Shrek the Third (UK)",
+          "serial": "RVL-RSKP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Shrek the Third (USA)",
+          "serial": "RVL-RSKE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Shrek the Third (USA) (Rev 1)",
+          "serial": "RVL-RSKE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

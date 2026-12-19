@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011949",
+  "title": "Super Dropzone - Intergalactic Rescue Mission",
+  "year": 2003,
+  "developer": "Pocket Studios",
+  "releases": [
+    {
+      "id": "RVR-0012198",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Super Dropzone - Intergalactic Rescue Mission (Europe)",
+          "hash": "0c5d34497c80ce931a91238c54c7e668",
+          "serial": "AZNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Dropzone - Intergalactic Rescue Mission (USA)",
+          "hash": "82f6103c5fc2315e7f11128b9940602f",
+          "serial": "AZNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

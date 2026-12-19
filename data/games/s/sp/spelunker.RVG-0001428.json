@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0001428",
+  "title": "Spelunker",
+  "year": 1985,
+  "developer": "Micro Graphic Image",
+  "releases": [
+    {
+      "id": "RVR-0001428",
+      "system": "nes",
+      "year": 1985,
+      "versions": [
+        {
+          "name": "Spelunker (Japan)",
+          "hash": "fa06939555ba9fc56039e1b7a171eb07",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spelunker (Japan) (Virtual Console)",
+          "hash": "dfadc9d6e1ff51ab4eaef62762922582",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spelunker (USA)",
+          "hash": "d5c3481edf3d8356b28a4d92aedfa969",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spelunker (USA, Europe) (Virtual Console)",
+          "hash": "7e0b52a8eb3df9359068945816a402b7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

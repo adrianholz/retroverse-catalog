@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0022801",
+  "title": "Crazy Pinball",
+  "releases": [
+    {
+      "id": "RVR-0023073",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Crazy Pinball (World) (Aftermarket) (Unl)",
+          "hash": "c041041d932346e85da0e9a61c686f51",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crazy Pinball (World) (SRAM) (Aftermarket) (Unl)",
+          "hash": "8dc6002e19f66bd7dba7f9adb6f8918e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

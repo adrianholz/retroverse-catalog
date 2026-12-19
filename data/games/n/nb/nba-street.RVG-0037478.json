@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0037478",
+  "title": "NBA Street",
+  "releases": [
+    {
+      "id": "RVR-0038142",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "NBA Street (Europe) (En,Fr)",
+          "serial": "SLES-50219",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Street (Japan)",
+          "serial": "SLPS-20107",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Street (Japan) (Taikenban)",
+          "serial": "SLPM-60152",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Street (USA)",
+          "serial": "SLUS-20187GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

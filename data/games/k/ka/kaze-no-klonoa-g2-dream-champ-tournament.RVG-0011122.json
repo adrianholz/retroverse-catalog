@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011122",
+  "title": "Kaze no Klonoa G2 - Dream Champ Tournament",
+  "year": 2002,
+  "developer": "Now Production",
+  "releases": [
+    {
+      "id": "RVR-0011359",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Kaze no Klonoa G2 - Dream Champ Tournament (Japan)",
+          "hash": "37f5b0e5b014994f923ac1e9e3300643",
+          "serial": "AN6J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kaze no Klonoa G2 - Dream Champ Tournament (Japan) (Virtual Console)",
+          "hash": "61540060f79a51a0c4f56ec9a6a638b2",
+          "serial": "AN6J",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0037425",
+  "title": "My Street",
+  "releases": [
+    {
+      "id": "RVR-0038089",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "My Street (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCED-51677, SCES-51677",
+          "source": "libretro-database"
+        },
+        {
+          "name": "My Street (USA)",
+          "serial": "SCUS-97212",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

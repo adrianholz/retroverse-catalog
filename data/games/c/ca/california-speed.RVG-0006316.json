@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006316",
+  "title": "California Speed",
+  "year": 1998,
+  "developer": "Midway",
+  "releases": [
+    {
+      "id": "RVR-0006362",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "California Speed (Europe) (En,Fr,De,Es,It) (Proto)",
+          "hash": "29b79bf5812e5f9e5ecef073d59f8915",
+          "serial": "NCLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "California Speed (USA)",
+          "hash": "965ad2fa317f0644e49a89a3219719cb",
+          "serial": "NCLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0041197",
+  "title": "Haze",
+  "releases": [
+    {
+      "id": "RVR-0041861",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Haze (Asia) (En,Fr,Es)",
+          "serial": "BCAS-20030, BCKS-10026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Haze (Europe) (En,Fr,Es,It)",
+          "serial": "BLES-00157",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Haze (Germany) (En,De)",
+          "serial": "BLES-00164",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Haze (Japan)",
+          "serial": "BLJS-10019",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Haze (Russia)",
+          "serial": "BLES-00169",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Haze (USA) (En,Fr,Es)",
+          "serial": "BLUS-30094",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

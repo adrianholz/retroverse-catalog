@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011368",
+  "title": "Metal Slug Advance",
+  "year": 2004,
+  "developer": "Noise Factory",
+  "releases": [
+    {
+      "id": "RVR-0011607",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Metal Slug Advance (Europe)",
+          "hash": "584fa297b632cff5b54c2def93c0de2f",
+          "serial": "BSMP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Slug Advance (Japan)",
+          "hash": "4c57eb408a29a61d7c0c3f9e2cfa15eb",
+          "serial": "BSMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metal Slug Advance (USA)",
+          "hash": "6838eb5df807a0f3299ad76066d59d26",
+          "serial": "BSME",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

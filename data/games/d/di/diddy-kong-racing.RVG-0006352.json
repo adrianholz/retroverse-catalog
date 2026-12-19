@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0006352",
+  "title": "Diddy Kong Racing",
+  "year": 1997,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0006398",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Diddy Kong Racing (Europe) (En,Fr,De)",
+          "hash": "0f0b7b78b345fbf2581d834cb4a81245",
+          "serial": "NDYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Diddy Kong Racing (Europe) (En,Fr,De) (Rev 1)",
+          "hash": "6b2bafe540e0af052a78e85b992be999",
+          "serial": "NDYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Diddy Kong Racing (Japan)",
+          "hash": "10747662a55241b9234cd114c940504f",
+          "serial": "NDYJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Diddy Kong Racing (USA) (En,Fr)",
+          "hash": "4f0e07f0eeac7e5d7ce3a75461888d03",
+          "serial": "NDYE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Diddy Kong Racing (USA) (En,Fr) (Rev 1)",
+          "hash": "b31f8cca50f31acc9b999ed5b779d6ed",
+          "serial": "NDYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

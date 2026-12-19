@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0036226",
+  "title": "High Heat Major League Baseball 2003",
+  "releases": [
+    {
+      "id": "RVR-0036890",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "High Heat Major League Baseball 2003 (Europe, Australia)",
+          "serial": "SLES-50638",
+          "source": "libretro-database"
+        },
+        {
+          "name": "High Heat Major League Baseball 2003 (Japan)",
+          "serial": "SLPM-62190",
+          "source": "libretro-database"
+        },
+        {
+          "name": "High Heat Major League Baseball 2003 (Korea)",
+          "serial": "SLPM-64535",
+          "source": "libretro-database"
+        },
+        {
+          "name": "High Heat Major League Baseball 2003 (USA)",
+          "serial": "SLUS-20298",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011583",
+  "title": "Pitfall - The Lost Expedition",
+  "year": 2004,
+  "developer": "Torus Games",
+  "releases": [
+    {
+      "id": "RVR-0011823",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Pitfall - The Lost Expedition (Europe)",
+          "hash": "4d424166fab5fe230b46793f8659e8a5",
+          "serial": "BPHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pitfall - The Lost Expedition (USA)",
+          "hash": "e1b65755d37a64d3ab7605d5dac86b56",
+          "serial": "BPHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

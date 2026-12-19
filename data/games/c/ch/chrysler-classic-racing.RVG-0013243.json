@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013243",
+  "title": "Chrysler Classic Racing",
+  "releases": [
+    {
+      "id": "RVR-0013493",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Chrysler Classic Racing (Europe) (En,Fr,De,Es,It)",
+          "serial": "CCYP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chrysler Classic Racing (USA) (En,Fr,De,Es,It)",
+          "serial": "CCYE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

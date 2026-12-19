@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0003982",
+  "title": "Desert Strike - Wangan Sakusen",
+  "developer": "Visual Concepts",
+  "releases": [
+    {
+      "id": "RVR-0004005",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Desert Strike - Wangan Sakusen (Japan)",
+          "hash": "f1755f08db760b3136d9d9ac962cb05a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024118",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Desert Strike - Wangan Sakusen (Japan, Korea) (Ja)",
+          "hash": "414a548a2ab68a8e4840359c08b24ab9",
+          "serial": "T-106093-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

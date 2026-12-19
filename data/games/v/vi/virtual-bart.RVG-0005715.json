@@ -1,0 +1,43 @@
+{
+  "id": "RVG-0005715",
+  "title": "Virtual Bart",
+  "year": 1994,
+  "developer": "Sculptured Software",
+  "releases": [
+    {
+      "id": "RVR-0005758",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Virtual Bart (Europe)",
+          "hash": "9611dc53a742f3d1316e64009c8306d2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtual Bart (Japan) (En)",
+          "hash": "22137a2223cfc876e301685ce5bf8804",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtual Bart (USA)",
+          "hash": "924a6a1beaa3c4eaf419f8c4ac53dde7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025023",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Virtual Bart (World)",
+          "hash": "7f3de83f6406cd4ff0894b7d02c73d71",
+          "serial": "T-81206-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

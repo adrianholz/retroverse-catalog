@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0005583",
+  "title": "Teenage Mutant Hero Turtles - Tournament Fighters",
+  "year": 1993,
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0005623",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Teenage Mutant Hero Turtles - Tournament Fighters (Europe)",
+          "hash": "f009f85c09b421748c8944957f7efeb7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024934",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Teenage Mutant Hero Turtles - Tournament Fighters (Europe)",
+          "hash": "4a123a906db13ac79e881bb35c7a1a0c",
+          "serial": "T-95066-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

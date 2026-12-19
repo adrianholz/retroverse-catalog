@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0040885",
+  "title": "Disney-Pixar Toy Story 3",
+  "releases": [
+    {
+      "id": "RVR-0041549",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Disney-Pixar Toy Story 3 (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "BLES-00876",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Toy Story 3 (Scandinavia) (Sv,No,Da,Fi)",
+          "serial": "BLES-00879",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Toy Story 3 (UAE) (En,Ar)",
+          "serial": "BLES-00878/E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Toy Story 3 (USA) (En,Fr,Es)",
+          "serial": "BLUS-30480",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Toy Story 3 (USA) (En,Fr,Es) (Toy Box Special Edition)",
+          "serial": "BLUS-30556",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

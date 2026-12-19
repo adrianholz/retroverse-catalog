@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0023780",
+  "title": "Golden Axe",
+  "year": 1989,
+  "releases": [
+    {
+      "id": "RVR-0024272",
+      "system": "megadrive",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Golden Axe (USA) (Rev B) (Sega Smash Pack)",
+          "hash": "6d002051ef939bd73cd122539db0ab1f",
+          "serial": "00054018-02",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golden Axe (World)",
+          "hash": "04d2c7da9aac3fbeadf6bb8ccd27b560",
+          "serial": "00054018-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golden Axe (World) (Rev A)",
+          "hash": "e4263c39487f0b55e8f33cbd5acd9b93",
+          "serial": "00054018-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0045166",
+  "title": "Fable",
+  "releases": [
+    {
+      "id": "RVR-0045830",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Fable (Asia) (En,Zh,Ko)",
+          "serial": "MS-013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fable (Europe) (En,Es,It)",
+          "serial": "MS-013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fable (Europe) (En,Fr,De)",
+          "serial": "MS-013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fable (Japan) (En,Ja)",
+          "serial": "MS-013",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fable (USA) (Limited Edition Bonus DVD)",
+          "serial": "MS-128",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fable (USA, Europe)",
+          "serial": "MS-013",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

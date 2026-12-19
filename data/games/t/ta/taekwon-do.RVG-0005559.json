@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005559",
+  "title": "Taekwon-Do",
+  "year": 1994,
+  "developer": "Human Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0005598",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Taekwon-Do (Japan) (Ja,Ko)",
+          "hash": "e9eb2c3d0b6e21baafbfc4b614e04a3f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Taekwon-Do (Korea)",
+          "hash": "4c9dc70fd849a41644c81a0ffc8dee11",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

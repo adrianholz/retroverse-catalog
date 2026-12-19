@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0022125",
+  "title": "We Sing 80s",
+  "releases": [
+    {
+      "id": "RVR-0022376",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "We Sing 80s (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-SW8P-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "We Sing 80s (Germany) (En,De)",
+          "serial": "RVL-SW8D-GER-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "We Sing 80s (USA) (En,Fr,Es)",
+          "serial": "RVL-SW8E-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

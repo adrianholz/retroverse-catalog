@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0017964",
+  "title": "Cloudy with a Chance of Meatballs 2",
+  "releases": [
+    {
+      "id": "RVR-0018215",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Cloudy with a Chance of Meatballs 2 (Europe) (En,Fr,De,It,Nl)",
+          "serial": "CTR-P-AD5Z",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cloudy with a Chance of Meatballs 2 (USA)",
+          "serial": "CTR-P-AD5E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Cloudy with a Chance of Meatballs 2 (United Kingdom)",
+          "serial": "CTR-P-AD5P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0004855",
+  "title": "Outlander",
+  "year": 1993,
+  "developer": "Mindscape",
+  "releases": [
+    {
+      "id": "RVR-0004886",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Outlander (Europe)",
+          "hash": "118a9a4b87e7ff79a6f5346670752d54",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Outlander (USA)",
+          "hash": "8ae0a302b1312691aee276b91e9714bf",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024601",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Outlander (USA)",
+          "hash": "34dcdc7f7c33ce7ef58687a43c5c548f",
+          "serial": "T-87036-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

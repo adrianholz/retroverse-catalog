@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019504",
+  "title": "Ikaruga",
+  "releases": [
+    {
+      "id": "RVR-0019755",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Ikaruga (Europe)",
+          "serial": "DL-DOL-GIKP-UKV-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ikaruga (Japan)",
+          "serial": "DL-DOL-GIKJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ikaruga (USA)",
+          "serial": "DL-DOL-GIKE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

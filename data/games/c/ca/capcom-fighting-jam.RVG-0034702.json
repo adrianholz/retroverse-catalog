@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034702",
+  "title": "Capcom Fighting Jam",
+  "releases": [
+    {
+      "id": "RVR-0035366",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Capcom Fighting Jam (Europe, Australia)",
+          "serial": "SLES-52854",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Capcom Fighting Jam (Japan)",
+          "serial": "SLPM-65794",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

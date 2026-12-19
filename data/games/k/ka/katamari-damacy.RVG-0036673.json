@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0036673",
+  "title": "Katamari Damacy",
+  "releases": [
+    {
+      "id": "RVR-0037337",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Katamari Damacy (Japan) (Taikenban 1)",
+          "serial": "SLPM-60213",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Katamari Damacy (Japan) (Taikenban 2)",
+          "serial": "PAPX-90234, SLPM-60239",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Katamari Damacy (Japan) (v1.03)",
+          "serial": "SLPS-25360",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Katamari Damacy (Japan) (v2.00)",
+          "serial": "SLPS-25360, SLPS-73210, SLPS-73240",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Katamari Damacy (USA)",
+          "serial": "SLUS-21008",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

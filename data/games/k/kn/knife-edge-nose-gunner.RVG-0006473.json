@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0006473",
+  "title": "Knife Edge - Nose Gunner",
+  "year": 1998,
+  "releases": [
+    {
+      "id": "RVR-0006519",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Knife Edge - Nose Gunner (Europe)",
+          "hash": "d31a94a5685a21a932cc886d64cc9b21",
+          "serial": "NKEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Knife Edge - Nose Gunner (Japan)",
+          "hash": "436ba873e9466aab237d9429348a5f70",
+          "serial": "NKEJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Knife Edge - Nose Gunner (USA)",
+          "hash": "8043d829fcd4f8f72dd81e5c6dde916f",
+          "serial": "NKEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

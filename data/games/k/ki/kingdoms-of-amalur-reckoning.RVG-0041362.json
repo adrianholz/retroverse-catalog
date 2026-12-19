@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041362",
+  "title": "Kingdoms of Amalur - Reckoning",
+  "releases": [
+    {
+      "id": "RVR-0042026",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Kingdoms of Amalur - Reckoning (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01251",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdoms of Amalur - Reckoning (Japan)",
+          "serial": "BLJS-10191",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdoms of Amalur - Reckoning (USA, Asia) (En,Fr,De,Es,It)",
+          "serial": "BLAS-50443, BLUS-30710",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0000974",
+  "title": "Mega Man 5",
+  "year": 1992,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0000974",
+      "system": "nes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Mega Man 5 (Europe)",
+          "hash": "0d395117c6eb6ba494b59fe2e2cd048b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man 5 (Europe) (Virtual Console)",
+          "hash": "ac89c3f4e3a0c8b85392e06fec8335ad",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man 5 (USA)",
+          "hash": "4482fbbbc77e03266b979f5028d4b51d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man 5 (USA) (Virtual Console)",
+          "hash": "8453ea3f3096412bff739d48aa386146",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Man 5 (World) (Mega Man Legacy Collection)",
+          "hash": "0292adc9e38e77687f5d09718a768b45",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0017521",
+  "title": "Wordmaster",
+  "releases": [
+    {
+      "id": "RVR-0017772",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Wordmaster (Europe)",
+          "serial": "CWOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wordmaster (USA)",
+          "serial": "CWOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0036777",
+  "title": "Kingdom Hearts II",
+  "releases": [
+    {
+      "id": "RVR-0037441",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Kingdom Hearts II (Europe, Australia)",
+          "serial": "SLES-54114",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Hearts II (France)",
+          "serial": "SLES-54232",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Hearts II (Germany)",
+          "serial": "SLES-54233",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Hearts II (Italy)",
+          "serial": "SLES-54234",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Hearts II (Japan)",
+          "serial": "SLPM-55019, SLPM-66233",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Hearts II (Spain)",
+          "serial": "SLES-54235",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Hearts II (USA)",
+          "serial": "SLUS-21005, SLUS-21005GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

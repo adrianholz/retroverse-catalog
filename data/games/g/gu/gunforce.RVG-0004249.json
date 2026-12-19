@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004249",
+  "title": "GunForce",
+  "year": 1992,
+  "developer": "Bits Studios",
+  "releases": [
+    {
+      "id": "RVR-0004277",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "GunForce (Europe) (Proto)",
+          "hash": "052bba7ae0ffd1dc5796aa7665843cdc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GunForce (Japan) (En)",
+          "hash": "f026a8e4f069513e74895f3e2b627de1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GunForce (USA)",
+          "hash": "c77b2f22f465bcb8fd1e6c779d21f2e1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

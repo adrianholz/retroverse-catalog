@@ -1,0 +1,50 @@
+{
+  "id": "RVG-0015169",
+  "title": "Mario Kart DS",
+  "year": 2005,
+  "developer": "Nintendo EAD",
+  "releases": [
+    {
+      "id": "RVR-0015419",
+      "system": "nds",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Mario Kart DS (Europe) (En,Fr,De,Es,It)",
+          "serial": "AMCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Kart DS (Europe) (En,Fr,De,Es,It) (Wii U Virtual Console)",
+          "serial": "WUP-N-DACP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Kart DS (Japan)",
+          "serial": "AMCJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Kart DS (Japan) (Wii U Virtual Console)",
+          "serial": "WUP-N-DACJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Kart DS (Korea)",
+          "serial": "AMCK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Kart DS (USA) (En,Fr,De,Es,It) (Wii U Virtual Console)",
+          "serial": "WUP-N-DACE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Kart DS (USA, Australia) (En,Fr,De,Es,It)",
+          "serial": "AMCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

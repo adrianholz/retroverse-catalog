@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0033380",
+  "title": "Tekken 2",
+  "releases": [
+    {
+      "id": "RVR-0034044",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tekken 2 (Europe)",
+          "serial": "SCES-00255",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken 2 (Europe) (EDC)",
+          "serial": "SCES-00255/T",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken 2 (Japan)",
+          "serial": "SLPS-00300",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken 2 (Japan) (Rev 1)",
+          "serial": "SLPS-00300, SLPS-91055",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken 2 (USA)",
+          "serial": "SLUS-00213",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tekken 2 (USA) (Rev 1)",
+          "serial": "SLUS-00213",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

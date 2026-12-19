@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036379",
+  "title": "International Golf Pro",
+  "releases": [
+    {
+      "id": "RVR-0037043",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "International Golf Pro (Europe)",
+          "serial": "SLES-52349",
+          "source": "libretro-database"
+        },
+        {
+          "name": "International Golf Pro (Europe) (Fr,De,Es,It)",
+          "serial": "SLES-52350",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

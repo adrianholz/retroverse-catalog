@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010705",
+  "title": "Dragon Ball Z - Supersonic Warriors",
+  "year": 2004,
+  "developer": "Cavia",
+  "releases": [
+    {
+      "id": "RVR-0010935",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Dragon Ball Z - Supersonic Warriors (Europe) (En,Fr,De,Es,It)",
+          "hash": "571dbfec3908d625676669ed68a8f530",
+          "serial": "AZJP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Ball Z - Supersonic Warriors (USA)",
+          "hash": "09f49996195a3fce6141306f9eeb2944",
+          "serial": "AZJE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

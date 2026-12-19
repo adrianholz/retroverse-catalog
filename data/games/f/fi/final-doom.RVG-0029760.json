@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029760",
+  "title": "Final Doom",
+  "releases": [
+    {
+      "id": "RVR-0030424",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Final Doom (Europe)",
+          "serial": "SLES-00487",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Doom (Japan)",
+          "serial": "SLPS-00727",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Doom (USA)",
+          "serial": "SLUS-00331",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

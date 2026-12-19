@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025583",
+  "title": "Wolfchild",
+  "releases": [
+    {
+      "id": "RVR-0026247",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Wolfchild (Europe)",
+          "serial": "4404",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wolfchild (Japan)",
+          "serial": "T-60104",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wolfchild (USA)",
+          "serial": "T-6403",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

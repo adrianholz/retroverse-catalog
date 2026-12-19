@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041616",
+  "title": "NBA 07",
+  "releases": [
+    {
+      "id": "RVR-0042280",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "NBA 07 (Asia) (v01.00)",
+          "serial": "BCAS-20006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 07 (Japan) (v02.00)",
+          "serial": "BCJS-30006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA 07 (USA)",
+          "serial": "BCUS-98102",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

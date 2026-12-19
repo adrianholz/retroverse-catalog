@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0026802",
+  "title": "Tomb Raider",
+  "releases": [
+    {
+      "id": "RVR-0027466",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Tomb Raider (Europe)",
+          "serial": "MK81086-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider (USA) (4S)",
+          "serial": "T-7910H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

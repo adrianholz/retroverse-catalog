@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0050346",
+  "title": "Faselei!",
+  "year": 1999,
+  "developer": "Sacnoth",
+  "releases": [
+    {
+      "id": "RVR-0051137",
+      "system": "ngpc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Faselei! (Japan)",
+          "hash": "08b5385bd6d1fdcfed39bdb411fabd85",
+          "serial": "0051",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Faselei! (USA, Europe)",
+          "hash": "f580078164dc2b8dffb9f38eeec1035d",
+          "serial": "0090",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

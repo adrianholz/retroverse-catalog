@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001231",
+  "title": "Quinty",
+  "year": 1989,
+  "developer": "Game Freak",
+  "releases": [
+    {
+      "id": "RVR-0001231",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Quinty (Japan)",
+          "hash": "c8f37bd24fbed6395eb834daecbdcf50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Quinty (Japan) (Namcot Collection)",
+          "hash": "1b89c60bc5ab9c7a9bb390b2bc5d05db",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

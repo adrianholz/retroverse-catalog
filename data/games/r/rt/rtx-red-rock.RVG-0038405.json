@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0038405",
+  "title": "RTX - Red Rock",
+  "releases": [
+    {
+      "id": "RVR-0039069",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "RTX - Red Rock (Europe)",
+          "serial": "SLES-51069",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RTX - Red Rock (France)",
+          "serial": "SLES-51070",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RTX - Red Rock (Germany)",
+          "serial": "SLES-51071",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RTX - Red Rock (Italy)",
+          "serial": "SLES-51072",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RTX - Red Rock (Spain)",
+          "serial": "SLES-51073",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RTX - Red Rock (USA)",
+          "serial": "SLUS-20491",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

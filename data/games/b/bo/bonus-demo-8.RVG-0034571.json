@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034571",
+  "title": "Bonus Demo 8",
+  "releases": [
+    {
+      "id": "RVR-0035235",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Bonus Demo 8 (Geu) (Germany) (En,Fr,De,Es,It)",
+          "serial": "SCED-53018",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bonus Demo 8 (Old) (Europe, Australia)",
+          "serial": "SCED-52932",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bonus Demo 8 (You) (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCED-52933",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

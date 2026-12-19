@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0011166",
+  "title": "Konami Krazy Racers",
+  "year": 2001,
+  "releases": [
+    {
+      "id": "RVR-0011403",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Konami Krazy Racers (Europe)",
+          "hash": "ce7bb230439440ab28ea9d5d6b19cc01",
+          "serial": "AKWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Konami Krazy Racers (Europe) (Virtual Console)",
+          "hash": "b529df3eeff903b24a6d6f4f5541ec99",
+          "serial": "AKWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Konami Krazy Racers (USA)",
+          "hash": "c1d1bb9da3a5566a34a92dac25e6bc04",
+          "serial": "AKWE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Konami Krazy Racers (USA) (Virtual Console)",
+          "hash": "6055deb1d8e3cf3df590588a89c24975",
+          "serial": "AKWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

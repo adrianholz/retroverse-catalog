@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0016858",
+  "title": "Spore Creatures",
+  "releases": [
+    {
+      "id": "RVR-0017108",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Spore Creatures (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "YSPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spore Creatures (Japan) (En,Ja)",
+          "serial": "YSPJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spore Creatures (Korea) (En,Ko)",
+          "serial": "YSPK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spore Creatures (USA) (En,Fr,De,Es,It,Nl)",
+          "serial": "YSPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0028775",
+  "title": "Crash Bandicoot 2 - Cortex Strikes Back",
+  "releases": [
+    {
+      "id": "RVR-0029439",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Crash Bandicoot 2 - Cortex Strikes Back (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-00967",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash Bandicoot 2 - Cortex Strikes Back (Europe, Australia) (En,Fr,De,Es,It) (EDC)",
+          "serial": "SCES-00967",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash Bandicoot 2 - Cortex Strikes Back (USA)",
+          "serial": "SCUS-94154",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0036701",
+  "title": "Kessen II",
+  "releases": [
+    {
+      "id": "RVR-0037365",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Kessen II (Europe)",
+          "serial": "SLES-50578",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kessen II (France)",
+          "serial": "SLES-50579",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kessen II (Germany)",
+          "serial": "SLES-50580",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kessen II (Japan)",
+          "serial": "SLPM-65015, SLPM-65437, SLPM-66093, SLPM-74413",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kessen II (Japan) (Super Value Set)",
+          "serial": "SLPM-65031",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kessen II (USA)",
+          "serial": "SLUS-20275",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

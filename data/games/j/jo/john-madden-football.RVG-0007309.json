@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0007309",
+  "title": "John Madden Football",
+  "releases": [
+    {
+      "id": "RVR-0007425",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "John Madden Football (USA) (Proto 1) (SGB Enhanced)",
+          "hash": "b9d8e38d12aad3046b0e2e6fd1ce4944",
+          "source": "libretro-database"
+        },
+        {
+          "name": "John Madden Football (USA) (Proto 2) (SGB Enhanced)",
+          "hash": "e76328b0795af8cd85a70e84c1ef4722",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

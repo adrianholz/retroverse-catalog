@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0012514",
+  "title": "3D Crosswords",
+  "releases": [
+    {
+      "id": "RVR-0012764",
+      "system": "virtualboy",
+      "versions": [
+        {
+          "name": "3D Crosswords (World) (Emulator Version) (Aftermarket) (Unl)",
+          "hash": "cef10df7728f4398af46d51efc89d3d0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "3D Crosswords (World) (Hardware Version) (Aftermarket) (Unl)",
+          "hash": "35554dcf602fd2452d7adb033a85cc40",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

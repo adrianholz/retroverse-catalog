@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011889",
+  "title": "The SpongeBob SquarePants Movie",
+  "year": 2004,
+  "developer": "WayForward Technologies",
+  "releases": [
+    {
+      "id": "RVR-0012137",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "SpongeBob SquarePants Movie, The (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "8ea169d37c038ea5f0cf9a1fb39554b7",
+          "serial": "BSNX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SpongeBob SquarePants Movie, The (USA)",
+          "hash": "8d76ff1a5411fbd8ba0010dbcd0e5aa2",
+          "serial": "BSNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

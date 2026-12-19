@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041981",
+  "title": "Ride",
+  "releases": [
+    {
+      "id": "RVR-0042645",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Ride (Europe) (En,Fr,De,Es,It,Pl,Ru,Tr)",
+          "serial": "BLES-02133",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ride (Japan)",
+          "serial": "BLJM-61294",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

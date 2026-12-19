@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0039976",
+  "title": "Ty the Tasmanian Tiger",
+  "releases": [
+    {
+      "id": "RVR-0040640",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Ty the Tasmanian Tiger (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51220",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ty the Tasmanian Tiger (USA) (En,Fr,De,Es)",
+          "serial": "SLUS-20571, SLUS-20571GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048382",
+  "title": "Power Golf",
+  "year": 1989,
+  "developer": "Hudson Soft",
+  "releases": [
+    {
+      "id": "RVR-0049064",
+      "system": "pcengine",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Power Golf (Japan) (En)",
+          "hash": "c9acd977deb987ad2c63d43e57be2f35",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Golf (USA)",
+          "hash": "8a524c7491bd6614e9c92bb7117a57f3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

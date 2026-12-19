@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0024061",
+  "title": "Payne Stewart Pro Golf",
+  "releases": [
+    {
+      "id": "RVR-0024624",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Payne Stewart Pro Golf (USA) (Proto 1)",
+          "hash": "dd6c6a45a386d0f54178bc1369bafc6a",
+          "serial": "XXXXXXXX-XX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Payne Stewart Pro Golf (USA) (Proto 2)",
+          "hash": "d22339c2dd7e68665e2331e3618a5d23",
+          "serial": "XXXXXXXX-XX",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

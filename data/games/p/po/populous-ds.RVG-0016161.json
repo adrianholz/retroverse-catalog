@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016161",
+  "title": "Populous DS",
+  "releases": [
+    {
+      "id": "RVR-0016411",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Populous DS (Europe) (En,Fr,De,Es,It)",
+          "serial": "YPOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Populous DS (Japan)",
+          "serial": "YPOJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Populous DS (USA)",
+          "serial": "YPOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030316",
+  "title": "I.Q Final",
+  "releases": [
+    {
+      "id": "RVR-0030980",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "I.Q Final (Japan)",
+          "serial": "SCPS-10071, SCPS-91311",
+          "source": "libretro-database"
+        },
+        {
+          "name": "I.Q Final (Japan) (Muryou Rental-ban)",
+          "serial": "PAPX-90063",
+          "source": "libretro-database"
+        },
+        {
+          "name": "I.Q Final (Japan) (Taikenban)",
+          "serial": "PCPX-96137",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

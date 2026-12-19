@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038476",
+  "title": "Red Dead Revolver",
+  "releases": [
+    {
+      "id": "RVR-0039140",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Red Dead Revolver (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52478",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Dead Revolver (Japan)",
+          "serial": "SLPM-65854",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Red Dead Revolver (USA)",
+          "serial": "SLUS-20500, SLUS-20500GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

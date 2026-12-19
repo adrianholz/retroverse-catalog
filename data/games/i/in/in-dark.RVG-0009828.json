@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0009828",
+  "title": "In the Dark",
+  "releases": [
+    {
+      "id": "RVR-0010050",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "In the Dark (World) (REMIX) (GB Compatible) (Aftermarket) (Unl)",
+          "hash": "68d64443baebfb03fcc47a652590497d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "In the Dark (World) (SGB Enhanced) (GB Compatible) (Aftermarket) (Unl)",
+          "hash": "8de5e624fe203a7b65c48e5994cc9bf0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

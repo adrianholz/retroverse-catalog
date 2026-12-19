@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0020277",
+  "title": "Billy the Wizard - Rocket Broomstick Racing",
+  "releases": [
+    {
+      "id": "RVR-0020528",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Billy the Wizard - Rocket Broomstick Racing (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-RBZX-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Billy the Wizard - Rocket Broomstick Racing (UK)",
+          "serial": "RVL-RBZP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Billy the Wizard - Rocket Broomstick Racing (USA)",
+          "serial": "RVL-RBZE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

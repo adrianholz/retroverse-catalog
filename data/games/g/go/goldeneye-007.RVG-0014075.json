@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0014075",
+  "title": "GoldenEye 007",
+  "releases": [
+    {
+      "id": "RVR-0014325",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "GoldenEye 007 (Canada) (Fr)",
+          "serial": "BJCZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GoldenEye 007 (France)",
+          "serial": "BJCF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GoldenEye 007 (Germany)",
+          "serial": "BJCD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GoldenEye 007 (Italy)",
+          "serial": "BJCI",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GoldenEye 007 (Spain)",
+          "serial": "BJCS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GoldenEye 007 (USA)",
+          "serial": "BJCE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "GoldenEye 007 (United Kingdom)",
+          "serial": "BJCP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

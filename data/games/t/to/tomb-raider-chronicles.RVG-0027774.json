@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027774",
+  "title": "Tomb Raider Chronicles",
+  "releases": [
+    {
+      "id": "RVR-0028438",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Tomb Raider Chronicles (Europe)",
+          "serial": "T-36815D-05",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider Chronicles (Spain)",
+          "serial": "T-36815D-06",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tomb Raider Chronicles (USA)",
+          "serial": "T-36812N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

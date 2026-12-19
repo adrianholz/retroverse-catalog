@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003114",
+  "title": "Super Homebrew War",
+  "releases": [
+    {
+      "id": "RVR-0003114",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Super Homebrew War (World) (Aftermarket) (Unl)",
+          "hash": "a0689b35d74ed2219d465107bb9a4989",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Homebrew War (World) (NESDev 2018) (Aftermarket) (Unl)",
+          "hash": "a490fd025bc2cb7e3b23ae02e12a4f37",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Homebrew War (World) (v1.3) (Aftermarket) (Unl)",
+          "hash": "eb530937169264299a90bbb297c999aa",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

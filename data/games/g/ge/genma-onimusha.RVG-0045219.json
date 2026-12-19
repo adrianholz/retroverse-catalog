@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0045219",
+  "title": "Genma Onimusha",
+  "releases": [
+    {
+      "id": "RVR-0045883",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Genma Onimusha (Europe) (En,Fr,De)",
+          "serial": "CC-001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Genma Onimusha (Japan) (Demo 2)",
+          "serial": "CC-001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Genma Onimusha (Japan) (En,Ja)",
+          "serial": "CC-001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Genma Onimusha (Japan) (En,Ja) (Demo 1)",
+          "serial": "CC-006",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Genma Onimusha (USA) (En,Ja)",
+          "serial": "CC-001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

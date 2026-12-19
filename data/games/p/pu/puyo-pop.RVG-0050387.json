@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0050387",
+  "title": "Puyo Pop",
+  "year": 1999,
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0051178",
+      "system": "ngpc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Puyo Pop (Japan) (En,Ja) (v05)",
+          "hash": "7ff625dc216783b034b011351c98255f",
+          "serial": "0041",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puyo Pop (USA) (En,Ja) (v06)",
+          "hash": "c9c71e905dd74c9b58467c3fa78b3be1",
+          "serial": "0041",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

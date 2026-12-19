@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049171",
+  "title": "Dan Kitchen's Tomcat - The F-14 Fighter Simulator",
+  "developer": "Absolute Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0049869",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Dan Kitchen's Tomcat - The F-14 Fighter Simulator (Europe)",
+          "hash": "2ac3a08cfbf1942ba169c3e9e6c47e09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dan Kitchen's Tomcat - The F-14 Fighter Simulator (USA)",
+          "hash": "3ac6c50a8e62d4ce71595134cbd8035e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

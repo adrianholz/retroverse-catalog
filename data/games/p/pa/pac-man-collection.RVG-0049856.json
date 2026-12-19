@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0049856",
+  "title": "Pac-Man Collection",
+  "releases": [
+    {
+      "id": "RVR-0050637",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Pac-Man Collection (World) (Digital) (NTSC) (Aftermarket) (Unl)",
+          "hash": "290dbb0fa08f4750a5934bbdc27dc5bc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man Collection (World) (Digital) (PAL) (Aftermarket) (Unl)",
+          "hash": "d622c9de8a823ba1c079510cef6ed817",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "RVG-0022158",
+  "title": "Wii Sports",
+  "releases": [
+    {
+      "id": "RVR-0022409",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Wii Sports (Asia)",
+          "serial": "RVL-RSPW-CHT-B0, RVL-RSPW-TWN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wii Sports (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "RVL-RSPP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wii Sports (Europe, Australia) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "RVL-RSPP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wii Sports (Japan)",
+          "serial": "RVL-RSPJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wii Sports (Japan) (Rev 1)",
+          "serial": "RVL-RSPJ-JPN-1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wii Sports (Korea)",
+          "serial": "RVL-RSPK-KOR-1, RVL-RSPK-KOR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wii Sports (USA)",
+          "serial": "RVL-RSPE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wii Sports (USA) (Rev 1)",
+          "serial": "RVL-RSPE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

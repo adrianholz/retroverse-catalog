@@ -1,0 +1,20 @@
+{
+  "id": "RVG-0007297",
+  "title": "Jeopardy!",
+  "year": 1991,
+  "developer": "Data Design Interactive",
+  "releases": [
+    {
+      "id": "RVR-0007411",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Jeopardy! (USA)",
+          "hash": "60ef5ffc3af0ac5110c2b31e83570494",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

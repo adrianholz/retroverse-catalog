@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0049646",
+  "title": "Up 'n Down",
+  "developer": "Sega",
+  "releases": [
+    {
+      "id": "RVR-0050354",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Up 'n Down (USA)",
+          "hash": "a499d720e7ee35c62424de882a3351b6",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053281",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Up 'n Down (USA)",
+          "hash": "90e261510765deecaeac8283aa88d815",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "RVG-0003542",
+  "title": "Super Mario Bros.",
+  "year": 1986,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0003553",
+      "system": "fds",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Super Mario Bros. (Japan) (En)",
+          "hash": "293303fe565de2333bc1e4115d38fa3f",
+          "serial": "SMA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

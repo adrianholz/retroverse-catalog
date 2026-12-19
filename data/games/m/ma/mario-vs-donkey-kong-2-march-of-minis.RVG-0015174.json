@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0015174",
+  "title": "Mario vs. Donkey Kong 2 - March of the Minis",
+  "year": 2007,
+  "developer": "Nintendo Software Technology",
+  "releases": [
+    {
+      "id": "RVR-0015424",
+      "system": "nds",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "Mario vs. Donkey Kong 2 - March of the Minis (Europe) (En,Fr,De,Es,It)",
+          "serial": "AMQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario vs. Donkey Kong 2 - March of the Minis (Europe) (En,Fr,De,Es,It) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario vs. Donkey Kong 2 - March of the Minis (USA)",
+          "serial": "AMQE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario vs. Donkey Kong 2 - March of the Minis (USA) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

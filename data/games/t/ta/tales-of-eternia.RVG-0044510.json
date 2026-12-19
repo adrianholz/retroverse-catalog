@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044510",
+  "title": "Tales of Eternia",
+  "releases": [
+    {
+      "id": "RVR-0045174",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Tales of Eternia (Europe) (v1.00)",
+          "serial": "ULES-00176",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of Eternia (Europe) (v2.02)",
+          "serial": "ULES-00176",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of Eternia (Japan)",
+          "serial": "ULJS-00015, ULJS-19004",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

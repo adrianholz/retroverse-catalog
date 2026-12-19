@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026778",
+  "title": "Three Dirty Dwarves",
+  "releases": [
+    {
+      "id": "RVR-0027442",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Three Dirty Dwarves (Europe)",
+          "serial": "MK81033-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Three Dirty Dwarves (Japan) (2M)",
+          "serial": "GS-9137",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Three Dirty Dwarves (USA)",
+          "serial": "14002",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

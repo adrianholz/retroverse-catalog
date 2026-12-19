@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029050",
+  "title": "Diablo",
+  "releases": [
+    {
+      "id": "RVR-0029714",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Diablo (Europe) (En,Fr,De,Sv)",
+          "serial": "SLES-01156",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Diablo (Japan)",
+          "serial": "SLPS-01416",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Diablo (USA) (En,Fr,De,Sv)",
+          "serial": "SLUS-00619",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

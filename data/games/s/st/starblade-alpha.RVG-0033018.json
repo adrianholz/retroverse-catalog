@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033018",
+  "title": "Starblade Alpha",
+  "releases": [
+    {
+      "id": "RVR-0033682",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Starblade Alpha (Europe)",
+          "serial": "SCES-00034",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Starblade Alpha (Japan)",
+          "serial": "SLPS-00022",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Starblade Alpha (USA)",
+          "serial": "SLUS-00057",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

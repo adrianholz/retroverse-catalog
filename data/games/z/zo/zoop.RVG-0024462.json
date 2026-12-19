@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024462",
+  "title": "Zoop",
+  "year": 1995,
+  "developer": "Viacom New Media",
+  "releases": [
+    {
+      "id": "RVR-0025109",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Zoop (Europe)",
+          "hash": "ffee23596eed8b6a50138c6c63349ecc",
+          "serial": "T-139086-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zoop (USA)",
+          "hash": "c4c9fe0959ee29953cf23c095981ca81",
+          "serial": "T-139086-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

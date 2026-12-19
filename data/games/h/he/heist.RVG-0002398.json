@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0002398",
+  "title": "Heist",
+  "releases": [
+    {
+      "id": "RVR-0002398",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Heist (World) (Aftermarket) (Unl)",
+          "hash": "2cb07251844f8d450b447f17d238d586",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Heist (World) (v1.1) (NESDev 2022) (Aftermarket) (Unl)",
+          "hash": "108c83abc9746dc84f6a9e66d23fe476",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

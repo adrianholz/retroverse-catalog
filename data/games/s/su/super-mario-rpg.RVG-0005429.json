@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005429",
+  "title": "Super Mario RPG",
+  "year": 1996,
+  "developer": "Square",
+  "releases": [
+    {
+      "id": "RVR-0005468",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Super Mario RPG (Japan)",
+          "hash": "59483feb9eb20207e3241e005fbdde7e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Mario RPG (Japan) (Virtual Console)",
+          "hash": "b252cc16c8b96675103dbe5d56ec37f9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

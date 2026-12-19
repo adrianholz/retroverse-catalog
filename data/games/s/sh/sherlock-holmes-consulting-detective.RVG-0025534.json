@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025534",
+  "title": "Sherlock Holmes - Consulting Detective",
+  "releases": [
+    {
+      "id": "RVR-0026198",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Sherlock Holmes - Consulting Detective (Europe)",
+          "serial": "4650",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sherlock Holmes - Consulting Detective (USA)",
+          "serial": "T-4501",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

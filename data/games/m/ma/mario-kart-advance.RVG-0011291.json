@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0011291",
+  "title": "Mario Kart Advance",
+  "year": 2001,
+  "developer": "Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0011530",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Mario Kart Advance (Japan)",
+          "hash": "f35d2f567edd9c04e7f9647edb206995",
+          "serial": "AMKJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Kart Advance (Japan) (3DS Virtual Console)",
+          "hash": "b354078c54b943bdc6d2227e4686ea0f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Kart Advance (Japan) (Virtual Console)",
+          "hash": "ffb9c2fe3dc23fd7796f71f7d54fe447",
+          "serial": "AMKJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0006944",
+  "title": "Black Bass - Lure Fishing",
+  "year": 1994,
+  "developer": "Hot-B",
+  "releases": [
+    {
+      "id": "RVR-0007006",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Black Bass - Lure Fishing (USA)",
+          "hash": "88908153a898e5d91a02206dbb03713a",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008663",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Black Bass - Lure Fishing (USA, Europe) (GB Compatible)",
+          "hash": "a30b8e40344bcfbeb08110c79de4af14",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042462",
+  "title": "Unreal Tournament III",
+  "releases": [
+    {
+      "id": "RVR-0043126",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Unreal Tournament III (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00200",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Unreal Tournament III (Germany) (En,De)",
+          "serial": "BLES-00201",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Unreal Tournament III (Korea)",
+          "serial": "BLKS-20058",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Unreal Tournament III (USA, Canada)",
+          "serial": "BLUS-30086",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

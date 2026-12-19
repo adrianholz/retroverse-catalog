@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0049730",
+  "title": "Defender",
+  "year": 1983,
+  "developer": "Williams",
+  "releases": [
+    {
+      "id": "RVR-0050449",
+      "system": "atari5200",
+      "versions": [
+        {
+          "name": "Defender (USA)",
+          "hash": "27d5f32b0d46d3d80773a2b505f95046",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0053163",
+      "system": "colecovision",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Defender (USA)",
+          "hash": "00123e08f138b7094601ea8d13d5336d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Defender (USA) (BUG Fixed)",
+          "hash": "ad5000952034853819769ce22b9cf788",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

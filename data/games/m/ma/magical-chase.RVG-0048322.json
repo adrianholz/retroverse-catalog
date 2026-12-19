@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048322",
+  "title": "Magical Chase",
+  "year": 1991,
+  "developer": "Quest",
+  "releases": [
+    {
+      "id": "RVR-0048999",
+      "system": "pcengine",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Magical Chase (Japan)",
+          "hash": "373c071a8379ab61de47a34170c4fa41",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magical Chase (USA)",
+          "hash": "74d9f1bd96ba2690ed4cb989ebaeb948",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

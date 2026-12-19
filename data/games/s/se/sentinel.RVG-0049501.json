@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0049501",
+  "title": "Sentinel",
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050207",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Sentinel (USA)",
+          "hash": "8da51e0c4b6b46f7619425119c7d018e",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050586",
+      "system": "atari7800",
+      "versions": [
+        {
+          "name": "Sentinel (Europe)",
+          "hash": "5469b4de0608f23a5c4f98f331c9e75f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sentinel (USA) (Proto)",
+          "hash": "b697d9c2d1b9f6cb21041286d1bbfa7f",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

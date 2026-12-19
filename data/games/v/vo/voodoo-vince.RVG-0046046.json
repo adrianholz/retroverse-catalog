@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0046046",
+  "title": "Voodoo Vince",
+  "releases": [
+    {
+      "id": "RVR-0046710",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Voodoo Vince (Europe) (En,Fr,De,Es)",
+          "serial": "MS-095",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Voodoo Vince (Japan) (En,Fr,De,Es)",
+          "serial": "MS-095",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Voodoo Vince (USA)",
+          "serial": "MS-095",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

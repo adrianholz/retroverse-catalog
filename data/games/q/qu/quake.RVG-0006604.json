@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0006604",
+  "title": "Quake",
+  "year": 1998,
+  "releases": [
+    {
+      "id": "RVR-0006650",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Quake (Europe)",
+          "hash": "592ce7718efdd1ff2f077c9b2b5275fb",
+          "serial": "NQKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Quake (USA)",
+          "hash": "097605021951024c3ecb2d502c0c2a9f",
+          "serial": "NQKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

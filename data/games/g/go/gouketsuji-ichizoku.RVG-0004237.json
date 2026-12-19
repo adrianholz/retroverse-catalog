@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0004237",
+  "title": "Gouketsuji Ichizoku",
+  "year": 1994,
+  "developer": "Atlus",
+  "releases": [
+    {
+      "id": "RVR-0004264",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Gouketsuji Ichizoku (Japan)",
+          "hash": "3f5a432ef53daf9dd40d9e4df49bf2d2",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024276",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Gouketsuji Ichizoku (Japan)",
+          "hash": "18ff626a183c188f789d71f17dd739d5",
+          "serial": "T-144013-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034004",
+  "title": "X-Men - Mutant Academy 2",
+  "releases": [
+    {
+      "id": "RVR-0034668",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "X-Men - Mutant Academy 2 (Europe)",
+          "serial": "SLES-03630",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Men - Mutant Academy 2 (Japan)",
+          "serial": "SLPM-87077",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Men - Mutant Academy 2 (USA)",
+          "serial": "SLUS-01382",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "RVG-0006492",
+  "title": "Magical Tetris Challenge",
+  "year": 1999,
+  "developer": "Capcom",
+  "releases": [
+    {
+      "id": "RVR-0006538",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Magical Tetris Challenge (Europe)",
+          "hash": "20e51b27e8098a9d101b44689014c281",
+          "serial": "NMTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magical Tetris Challenge (Germany)",
+          "hash": "e0992a90191be4f1b2ba02258599334e",
+          "serial": "NMTD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magical Tetris Challenge (USA)",
+          "hash": "79fcc98002d1f4c79deaf55784222df8",
+          "serial": "NMTE",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0009144",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Magical Tetris Challenge (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+          "hash": "7fd49763f6a8aceb6aea4cfe601a8b10",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magical Tetris Challenge (Europe) (En,Fr,De,Es,It,Nl,Sv) (Rev 1)",
+          "hash": "4ff574fadd50a18d7e93fe0d7dc4c8d1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magical Tetris Challenge (USA)",
+          "hash": "a13623a452327ede4553ee2bd1b89a1a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0034988",
+  "title": "DVD Player Version 2.14",
+  "releases": [
+    {
+      "id": "RVR-0035652",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "DVD Player Version 2.14 (Australia) (En,Fr,De,Es,It,Nl,Pt)",
+          "serial": "PBPX-95220",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DVD Player Version 2.14 (Europe)",
+          "serial": "PBPX-95219",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DVD Player Version 2.14 (Japan)",
+          "serial": "PBPX-95222",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DVD Player Version 2.14 (USA)",
+          "serial": "PBPX-95223",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

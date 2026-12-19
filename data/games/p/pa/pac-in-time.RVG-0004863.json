@@ -1,0 +1,41 @@
+{
+  "id": "RVG-0004863",
+  "title": "Pac-In-Time",
+  "year": 1994,
+  "developer": "Kalisto",
+  "releases": [
+    {
+      "id": "RVR-0004894",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Pac-In-Time (Europe)",
+          "hash": "78fa69ff44ee2f6aaf0808057ecf5b40",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-In-Time (Japan)",
+          "hash": "60455599fb4c31c28033d786bad106c1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-In-Time (USA)",
+          "hash": "1269eeade22c26680798ed6a4262d73c",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023603",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Pac-in-Time (USA) (Proto)",
+          "hash": "64109fe1d3d3e34b2963b80685a3f28a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

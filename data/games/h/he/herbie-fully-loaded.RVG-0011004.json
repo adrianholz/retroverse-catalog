@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011004",
+  "title": "Herbie - Fully Loaded",
+  "year": 2005,
+  "developer": "Climax Group",
+  "releases": [
+    {
+      "id": "RVR-0011240",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Herbie - Fully Loaded (Europe) (En,Fr,De)",
+          "hash": "f74baab7b2516b43119d23292033c735",
+          "serial": "B8FP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Herbie - Fully Loaded (USA)",
+          "hash": "9824d54e798f7985d620b41abd722993",
+          "serial": "B8FE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

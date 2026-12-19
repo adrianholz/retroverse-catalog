@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040630",
+  "title": "Blades of Time",
+  "releases": [
+    {
+      "id": "RVR-0041294",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Blades of Time (Europe) (En,Fr,De,Es,It,Ru)",
+          "serial": "BLES-01395",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blades of Time (Japan)",
+          "serial": "BLJM-60388",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blades of Time (USA, Korea) (En,Fr,Es)",
+          "serial": "BLKS-20336, BLUS-30833",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

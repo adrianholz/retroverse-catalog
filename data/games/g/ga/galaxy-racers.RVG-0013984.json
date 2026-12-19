@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013984",
+  "title": "Galaxy Racers",
+  "releases": [
+    {
+      "id": "RVR-0014234",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Galaxy Racers (Europe) (En,Fr,De,Es,It)",
+          "serial": "BGQP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Galaxy Racers (USA) (En,Fr,De,Es,It)",
+          "serial": "BGQE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

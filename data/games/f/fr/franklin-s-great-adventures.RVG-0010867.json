@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010867",
+  "title": "Franklin's Great Adventures",
+  "year": 2006,
+  "developer": "Neko Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0011100",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Franklin's Great Adventures (Europe) (En,Fr,De,Es,It,Nl,Pt,Da)",
+          "hash": "f5a10aeab11d8f77be5cd4d9be1c2766",
+          "serial": "BFLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Franklin's Great Adventures (USA) (En,Fr,Es)",
+          "hash": "36eaf4fec9e81f3ea44869033996cedd",
+          "serial": "BFLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

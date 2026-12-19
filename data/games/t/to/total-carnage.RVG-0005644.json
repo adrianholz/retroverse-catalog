@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005644",
+  "title": "Total Carnage",
+  "year": 1993,
+  "developer": "Black Pearl Software",
+  "releases": [
+    {
+      "id": "RVR-0005686",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Total Carnage (Europe)",
+          "hash": "9b7cac35c8462c0405cd82ac4b9a023e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Total Carnage (USA)",
+          "hash": "4a781d38bcf6bdc21336b98d6faee664",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033768",
+  "title": "Vib-Ribbon",
+  "releases": [
+    {
+      "id": "RVR-0034432",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Vib-Ribbon (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-02873",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vib-Ribbon (Japan, Asia)",
+          "serial": "SCPS-18012, SCPS-45469, SCPS-91213, SCPS-91308",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048243",
+  "title": "Dragon Spirit",
+  "year": 1988,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0048914",
+      "system": "pcengine",
+      "year": 1988,
+      "versions": [
+        {
+          "name": "Dragon Spirit (Japan) (En)",
+          "hash": "0a459d74f0545f4538705276422be34e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragon Spirit (USA)",
+          "hash": "1fe13078c7aba4ef0777d5a470d56986",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

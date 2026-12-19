@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039545",
+  "title": "Super Dragon Ball Z",
+  "releases": [
+    {
+      "id": "RVR-0040209",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Super Dragon Ball Z (Europe)",
+          "serial": "SLES-54161",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Dragon Ball Z (Japan)",
+          "serial": "SLPS-25642",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Super Dragon Ball Z (USA)",
+          "serial": "SLUS-21442",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

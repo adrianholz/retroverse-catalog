@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0001278",
+  "title": "Rockman 3 - Dr. Wily no Saigo!",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0001278",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Rockman 3 - Dr. Wily no Saigo! (Japan)",
+          "hash": "4f168c40ef35e5a0f4256d707067526f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rockman 3 - Dr. Wily no Saigo! (Japan) (Virtual Console)",
+          "hash": "5121aac71508b1f453fc49ea28c4b7bd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

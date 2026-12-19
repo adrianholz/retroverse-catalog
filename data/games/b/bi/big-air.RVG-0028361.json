@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028361",
+  "title": "Big Air",
+  "releases": [
+    {
+      "id": "RVR-0029025",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Big Air (Europe) (En,Fr,De,Sv)",
+          "serial": "SLES-01531",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Big Air (USA)",
+          "serial": "SLUS-00645",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

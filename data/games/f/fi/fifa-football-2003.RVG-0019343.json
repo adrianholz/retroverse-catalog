@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0019343",
+  "title": "FIFA Football 2003",
+  "releases": [
+    {
+      "id": "RVR-0019594",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "FIFA Football 2003 (Europe)",
+          "serial": "DL-DOL-GFAP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Football 2003 (France)",
+          "serial": "DL-DOL-GFAF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Football 2003 (Germany)",
+          "serial": "DL-DOL-GFAD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Football 2003 (Italy)",
+          "serial": "DL-DOL-GFAI-ITA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Football 2003 (Spain)",
+          "serial": "DL-DOL-GFAS-ESP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

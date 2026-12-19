@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025449",
+  "title": "Lethal Enforcers",
+  "releases": [
+    {
+      "id": "RVR-0026113",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Lethal Enforcers (Europe)",
+          "serial": "T-95015-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lethal Enforcers (Japan)",
+          "serial": "T-95014",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lethal Enforcers (USA)",
+          "serial": "T-95015",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

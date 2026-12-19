@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007054",
+  "title": "Donkey Kong Land",
+  "year": 1995,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0007141",
+      "system": "gb",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Donkey Kong Land (Japan) (SGB Enhanced)",
+          "hash": "94d72bf09aa55761cfa723882dafc131",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong Land (USA, Europe) (SGB Enhanced)",
+          "hash": "89bb0d67d5af35c2ebf09d9aef2e34ad",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

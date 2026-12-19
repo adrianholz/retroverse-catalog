@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011326",
+  "title": "Medarot Ni Core - Kuwagata",
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0011565",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Medarot Ni Core - Kuwagata (Japan)",
+          "hash": "55198b6049bbc81860889039e93b464e",
+          "serial": "A5QJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medarot Ni Core - Kuwagata (Japan) (Virtual Console)",
+          "hash": "36efd004fd521bd4a03727347792ebd0",
+          "serial": "A5QJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

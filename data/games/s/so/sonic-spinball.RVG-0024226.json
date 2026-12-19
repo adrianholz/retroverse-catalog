@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0024226",
+  "title": "Sonic Spinball",
+  "year": 1993,
+  "developer": "Sega Technical Institute",
+  "releases": [
+    {
+      "id": "RVR-0024821",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Sonic Spinball (Europe)",
+          "hash": "800c7c12bc1eae7ddb61186875b29733",
+          "serial": "MK-1537-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Spinball (Europe) (Mega Drive Mini, Genesis Mini)",
+          "hash": "81b12228005b3af373574f89ab92fe66",
+          "serial": "MK-1537-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Spinball (Japan)",
+          "hash": "3a12dc6b4f41681e0dc0ae3b2f894b4f",
+          "serial": "G-4112-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Spinball (USA)",
+          "hash": "841e347b30a6e298ee2b0c722f19fe74",
+          "serial": "MK-1537-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Spinball (USA) (Sega Channel)",
+          "hash": "3597c4d816515e406bbbad090114577b",
+          "serial": "MK-1537-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

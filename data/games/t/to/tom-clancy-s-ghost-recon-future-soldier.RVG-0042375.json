@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042375",
+  "title": "Tom Clancy's Ghost Recon - Future Soldier",
+  "releases": [
+    {
+      "id": "RVR-0043039",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Tom Clancy's Ghost Recon - Future Soldier (Europe) (En,Pl,Ru)",
+          "serial": "BLES-00924",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon - Future Soldier (Europe, Korea) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)",
+          "serial": "BLES-00922, BLKS-20264",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon - Future Soldier (Japan)",
+          "serial": "BLJM-60219",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon - Future Soldier (USA) (En,Fr,De,Es,It,Nl,Pt)",
+          "serial": "BLUS-30521, BLUS-30521GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

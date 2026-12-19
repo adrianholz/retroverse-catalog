@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027704",
+  "title": "Speed Devils",
+  "releases": [
+    {
+      "id": "RVR-0028368",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Speed Devils (Europe) (En,Fr,De,Es,It)",
+          "serial": "T-17702D-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Speed Devils (Japan)",
+          "serial": "T-17702M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Speed Devils (USA)",
+          "serial": "T-17702N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

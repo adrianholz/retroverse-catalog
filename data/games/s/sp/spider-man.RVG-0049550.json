@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049550",
+  "title": "Spider-Man",
+  "developer": "Parker Brothers",
+  "releases": [
+    {
+      "id": "RVR-0050256",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Spider-Man (Europe)",
+          "hash": "e77ec259e1387bc308b0534647a89198",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Spider-Man (USA)",
+          "hash": "199eb0b8dce1408f3f7d46411b715ca9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

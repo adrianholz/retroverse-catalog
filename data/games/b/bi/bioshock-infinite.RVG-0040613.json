@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040613",
+  "title": "BioShock Infinite",
+  "releases": [
+    {
+      "id": "RVR-0041277",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "BioShock Infinite (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01705",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BioShock Infinite (Japan)",
+          "serial": "BLJS-10207",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BioShock Infinite (USA) (En,Fr,De,Es,It,Pt) (Greatest Hits)",
+          "serial": "BLUS-31177GH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "BioShock Infinite (USA, Asia) (En,Fr,De,Es,It,Pt)",
+          "serial": "BLAS-50565, BLUS-30629",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

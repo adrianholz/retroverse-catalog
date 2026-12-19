@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015428",
+  "title": "Monster Lab",
+  "releases": [
+    {
+      "id": "RVR-0015678",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Monster Lab (Europe) (En,Fr,De,Es,It)",
+          "serial": "YQLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster Lab (USA) (En,Fr,De,Es,It)",
+          "serial": "YQLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0029679",
+  "title": "FIFA Football 2003",
+  "releases": [
+    {
+      "id": "RVR-0030343",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "FIFA Football 2003 (Europe) (En,Nl,Sv)",
+          "serial": "SLES-03977",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Football 2003 (France)",
+          "serial": "SLES-03978",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Football 2003 (Germany)",
+          "serial": "SLES-03979",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Football 2003 (Italy)",
+          "serial": "SLES-03980",
+          "source": "libretro-database"
+        },
+        {
+          "name": "FIFA Football 2003 (Spain)",
+          "serial": "SLES-03981",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

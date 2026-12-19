@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011683",
+  "title": "R-Type III - The Third Lightning",
+  "year": 2003,
+  "developer": "Raylight Studios",
+  "releases": [
+    {
+      "id": "RVR-0011925",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "R-Type III - The Third Lightning (Europe) (En,Fr,De,Es,It)",
+          "hash": "fb85f8209fe4ea11e6578b11e8194546",
+          "serial": "BR3P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R-Type III - The Third Lightning (USA)",
+          "hash": "188e4a01bf62230b7b50eaeb9355bd42",
+          "serial": "BR3E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

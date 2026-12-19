@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0044915",
+  "title": "Burnout Revenge",
+  "releases": [
+    {
+      "id": "RVR-0045579",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Burnout Revenge (Asia)",
+          "serial": "EA-118",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout Revenge (Europe) (En,Fr,De)",
+          "serial": "EA-118",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout Revenge (Europe) (Es,It,Nl,Sv,Da,Fi)",
+          "serial": "EA-118",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout Revenge (USA)",
+          "serial": "EA-118",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

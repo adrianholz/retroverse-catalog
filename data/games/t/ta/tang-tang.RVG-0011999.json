@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011999",
+  "title": "Tang Tang",
+  "year": 2001,
+  "developer": "GameVision",
+  "releases": [
+    {
+      "id": "RVR-0012248",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Tang Tang (Europe) (En,Fr,De,Es,It,Fi)",
+          "hash": "4f6d310cc67afaa9424269904229ea3b",
+          "serial": "ATAP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tang Tang (USA)",
+          "hash": "b8f6082b8f1a88b9dab0565ca19a2e64",
+          "serial": "ATAE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

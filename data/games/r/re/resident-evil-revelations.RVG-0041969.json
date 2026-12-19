@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0041969",
+  "title": "Resident Evil - Revelations",
+  "releases": [
+    {
+      "id": "RVR-0042633",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Resident Evil - Revelations (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Pl,Ru)",
+          "serial": "BLES-01773",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil - Revelations (USA, Asia) (En,Ja,Fr,De,Es,It,Nl,Pt,Pl,Ru)",
+          "serial": "BLAS-50598, BLKS-20428, BLUS-31051",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

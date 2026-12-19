@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0020441",
+  "title": "Coraline",
+  "releases": [
+    {
+      "id": "RVR-0020692",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Coraline (Europe) (En,Fr,De,Es,It)",
+          "serial": "RVL-RKLP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Coraline (USA) (En,Fr,Es)",
+          "serial": "RVL-RKLE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

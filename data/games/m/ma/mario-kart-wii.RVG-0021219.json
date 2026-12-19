@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0021219",
+  "title": "Mario Kart Wii",
+  "releases": [
+    {
+      "id": "RVR-0021470",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Mario Kart Wii (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "RVL-RMCP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Kart Wii (Japan)",
+          "serial": "RVL-RMCJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Kart Wii (Korea)",
+          "serial": "RVL-RMCK-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mario Kart Wii (USA) (En,Fr,Es)",
+          "serial": "RVL-RMCE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

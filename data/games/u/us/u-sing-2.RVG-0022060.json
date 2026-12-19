@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0022060",
+  "title": "U-Sing 2",
+  "releases": [
+    {
+      "id": "RVR-0022311",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "U-Sing 2 (Europe)",
+          "serial": "RVL-SU3P-UKV-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "U-Sing 2 (France)",
+          "serial": "RVL-SU3F-FRA-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "U-Sing 2 (Germany)",
+          "serial": "RVL-SU3D-NOE-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "U-Sing 2 (Netherlands)",
+          "serial": "RVL-SU3H-HOL-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "U-Sing 2 (Spain)",
+          "serial": "RVL-SU3S-ESP-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

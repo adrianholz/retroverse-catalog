@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031285",
+  "title": "Motorhead",
+  "releases": [
+    {
+      "id": "RVR-0031949",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Motorhead (Europe)",
+          "serial": "SLES-00556",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Motorhead (USA)",
+          "serial": "SLUS-00717",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

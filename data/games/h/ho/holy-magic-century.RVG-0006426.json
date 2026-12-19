@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0006426",
+  "title": "Holy Magic Century",
+  "year": 1998,
+  "developer": "Imagineer",
+  "releases": [
+    {
+      "id": "RVR-0006472",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Holy Magic Century (Europe)",
+          "hash": "80cc112f62e9a8581a1bb6a1d1e1488b",
+          "serial": "NETP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Holy Magic Century (France)",
+          "hash": "988f5abd96259196343659e913666820",
+          "serial": "NETF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Holy Magic Century (Germany)",
+          "hash": "ab676c3e9d26a77450ddb4aacd1a3861",
+          "serial": "NETD",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008981",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Holy Magic Century (Europe) (En,Fr,De) (SGB Enhanced) (GB Compatible)",
+          "hash": "d7f3a39d4fde196fbe2ddbb2a6e575a3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

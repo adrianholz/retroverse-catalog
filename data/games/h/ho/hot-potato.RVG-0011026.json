@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0011026",
+  "title": "Hot Potato!",
+  "year": 2001,
+  "developer": "Pukka Games",
+  "releases": [
+    {
+      "id": "RVR-0011262",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Hot Potato! (Europe)",
+          "hash": "10e47426da21bd7ba064a388c8498fdb",
+          "serial": "AHPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hot Potato! (Europe) (En,Fr,De)",
+          "hash": "c08873913df3c4e4739b648fa96128a4",
+          "serial": "AHPX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hot Potato! (USA)",
+          "hash": "176da8ac357508b17baa922352a30568",
+          "serial": "AHPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

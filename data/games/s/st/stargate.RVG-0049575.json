@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049575",
+  "title": "Stargate",
+  "year": 1984,
+  "developer": "Vid Kidz",
+  "releases": [
+    {
+      "id": "RVR-0050282",
+      "system": "atari2600",
+      "year": 1984,
+      "versions": [
+        {
+          "name": "Stargate (Europe)",
+          "hash": "493de059b32f84ab29cde6213964aeee",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Stargate (USA)",
+          "hash": "0c48e820301251fbb6bcdc89bd3555d9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

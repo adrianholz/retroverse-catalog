@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0001263",
+  "title": "RoadBlasters",
+  "year": 1999,
+  "releases": [
+    {
+      "id": "RVR-0001263",
+      "system": "nes",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "RoadBlasters (Europe)",
+          "hash": "12b5c22ed4fe2761e376dc86b157d469",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RoadBlasters (USA)",
+          "hash": "4706d5c09acab9b0fe009ccaf4b8bfb6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

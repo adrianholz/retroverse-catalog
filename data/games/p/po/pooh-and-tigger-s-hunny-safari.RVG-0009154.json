@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009154",
+  "title": "Pooh and Tigger's Hunny Safari",
+  "year": 2001,
+  "developer": "Digital Eclipse",
+  "releases": [
+    {
+      "id": "RVR-0009370",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Pooh and Tigger's Hunny Safari (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "7a58b84e406bd4df6b3c3b8807493aa8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pooh and Tigger's Hunny Safari (USA)",
+          "hash": "5f872189d58f841b5672d4cb11ec3bbb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

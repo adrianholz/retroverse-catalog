@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0039616",
+  "title": "Surf's Up",
+  "releases": [
+    {
+      "id": "RVR-0040280",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Surf's Up (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-54583",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Surf's Up (Europe, Australia) (En,Fr,Es)",
+          "serial": "SLES-54826",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Surf's Up (USA)",
+          "serial": "SLUS-21572",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

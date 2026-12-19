@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042336",
+  "title": "Tales of Xillia 2",
+  "releases": [
+    {
+      "id": "RVR-0043000",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Tales of Xillia 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01962",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of Xillia 2 (Japan)",
+          "serial": "BLJS-10188",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tales of Xillia 2 (USA) (En,Fr,Es)",
+          "serial": "BLUS-31397, BLUS-31447",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

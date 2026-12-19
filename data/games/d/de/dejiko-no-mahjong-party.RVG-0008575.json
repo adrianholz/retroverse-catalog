@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0008575",
+  "title": "Dejiko no Mahjong Party",
+  "year": 2000,
+  "releases": [
+    {
+      "id": "RVR-0008774",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Dejiko no Mahjong Party (Japan)",
+          "hash": "314fddcec1489efe4a4f959d353ee4db",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dejiko no Mahjong Party (Japan) (Rev 1) (Proto)",
+          "hash": "3b24fbc8e72140fab38a9874b587c479",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

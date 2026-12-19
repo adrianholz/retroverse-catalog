@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005670",
+  "title": "Turn and Burn - No-Fly Zone",
+  "year": 1994,
+  "developer": "Imagineering",
+  "releases": [
+    {
+      "id": "RVR-0005712",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Turn and Burn - No-Fly Zone (Europe)",
+          "hash": "a658e07ac87b65e06451b35dadf4a75b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turn and Burn - No-Fly Zone (Spain)",
+          "hash": "9fff57f3b20c518e456fe79ad5e46d1d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turn and Burn - No-Fly Zone (USA)",
+          "hash": "ff5c2c53b4b82afa4c3b960c9cc8aa95",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

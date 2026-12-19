@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0028535",
+  "title": "C-12 - Final Resistance",
+  "releases": [
+    {
+      "id": "RVR-0029199",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "C-12 - Final Resistance (Europe)",
+          "serial": "SCES-03364",
+          "source": "libretro-database"
+        },
+        {
+          "name": "C-12 - Final Resistance (Europe) (Es,It)",
+          "serial": "SCES-03366",
+          "source": "libretro-database"
+        },
+        {
+          "name": "C-12 - Final Resistance (Europe) (Fr,De)",
+          "serial": "SCES-03365",
+          "source": "libretro-database"
+        },
+        {
+          "name": "C-12 - Final Resistance (Russia)",
+          "serial": "SCES-03426",
+          "source": "libretro-database"
+        },
+        {
+          "name": "C-12 - Final Resistance (USA)",
+          "serial": "SCUS-94666",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

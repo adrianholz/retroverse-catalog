@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0030122",
+  "title": "Harvest Moon - Back to Nature",
+  "releases": [
+    {
+      "id": "RVR-0030786",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Harvest Moon - Back to Nature (Europe) (En,De)",
+          "serial": "SLES-02781",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harvest Moon - Back to Nature (Europe) (En,De) (Rev 1)",
+          "serial": "GER, SLES-02781",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harvest Moon - Back to Nature (USA)",
+          "serial": "SLUS-01115",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Harvest Moon - Back to Nature (USA) (Trade Demo)",
+          "serial": "SLUS-81115",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

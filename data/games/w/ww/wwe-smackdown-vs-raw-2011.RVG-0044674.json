@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044674",
+  "title": "WWE SmackDown vs. Raw 2011",
+  "releases": [
+    {
+      "id": "RVR-0045338",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "WWE SmackDown vs. Raw 2011 (Europe)",
+          "serial": "ULES-01472",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown vs. Raw 2011 (Korea)",
+          "serial": "ULKS-46260",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWE SmackDown vs. Raw 2011 (USA)",
+          "serial": "ULUS-10543",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

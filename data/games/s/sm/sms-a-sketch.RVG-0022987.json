@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0022987",
+  "title": "SMS-A-Sketch",
+  "releases": [
+    {
+      "id": "RVR-0023263",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "SMS-A-Sketch (World) (Demo 1) (Aftermarket) (Unl)",
+          "hash": "25f627e560cc869c8d7457a8fdd01408",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SMS-A-Sketch (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "0fe84f6dd55e9e57a6576b354e33e1c6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SMS-A-Sketch (World) (Demo 3) (Aftermarket) (Unl)",
+          "hash": "6a42e688112ffa6e2440d3e78b2638e6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

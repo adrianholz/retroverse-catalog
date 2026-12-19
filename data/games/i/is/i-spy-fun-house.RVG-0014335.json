@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014335",
+  "title": "I Spy - Fun House",
+  "releases": [
+    {
+      "id": "RVR-0014585",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "I Spy - Fun House (Europe)",
+          "serial": "YP5P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "I Spy - Fun House (Europe) (En,Ru) (Proto)",
+          "serial": "YP5X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "I Spy - Fun House (USA)",
+          "serial": "YP5E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

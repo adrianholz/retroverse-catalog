@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003177",
+  "title": "Titanic",
+  "releases": [
+    {
+      "id": "RVR-0003177",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Titanic (China) (Dragon Co.) (Aftermarket) (Unl)",
+          "hash": "e2c394d590bd2028bacd9560b651f37b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Titanic (China) (Mars Production) (Unl)",
+          "hash": "024f213611c5ed2b69b25b38f48a5cf7",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

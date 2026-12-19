@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0001407",
+  "title": "Snow Brothers",
+  "year": 1991,
+  "developer": "Toaplan",
+  "releases": [
+    {
+      "id": "RVR-0001407",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Snow Brothers (Europe)",
+          "hash": "c7a7be2231e861b0d142ac67f987cc0c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Snow Brothers (USA)",
+          "hash": "3d675e5adfa038f68598b9f4d1a37a80",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007978",
+      "system": "gb",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Snow Brothers (Europe)",
+          "hash": "a94e7294260b4266af7d0283c95f0018",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Snow Brothers (USA)",
+          "hash": "b4cee49981c3124df8bbd40a60426f9e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

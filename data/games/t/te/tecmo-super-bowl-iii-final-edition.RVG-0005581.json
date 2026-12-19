@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0005581",
+  "title": "Tecmo Super Bowl III - Final Edition",
+  "year": 1995,
+  "developer": "Tecmo",
+  "releases": [
+    {
+      "id": "RVR-0005621",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Tecmo Super Bowl III - Final Edition (Japan) (En)",
+          "hash": "54a61236464ba8dedca795e641890637",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tecmo Super Bowl III - Final Edition (USA)",
+          "hash": "5ee901377b87e1c5c80c71b8ab6e2dd3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024927",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Tecmo Super Bowl III - Final Edition (USA)",
+          "hash": "c94397c4255bef131843b95ea6d641dc",
+          "serial": "T-36066-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

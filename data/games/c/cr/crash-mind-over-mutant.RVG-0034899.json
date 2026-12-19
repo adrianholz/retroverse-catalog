@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0034899",
+  "title": "Crash - Mind over Mutant",
+  "releases": [
+    {
+      "id": "RVR-0035563",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Crash - Mind over Mutant (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-55204",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash - Mind over Mutant (Russia) (En,Ru)",
+          "serial": "SLES-55206",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash - Mind over Mutant (Scandinavia) (En,Sv,No,Da,Fi)",
+          "serial": "SLES-55205",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash - Mind over Mutant (USA)",
+          "serial": "SLUS-21728",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

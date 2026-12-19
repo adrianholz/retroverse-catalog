@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0043256",
+  "title": "The Golden Compass",
+  "year": 2007,
+  "releases": [
+    {
+      "id": "RVR-0043920",
+      "system": "psp",
+      "year": 2007,
+      "versions": [
+        {
+          "name": "Golden Compass, The (Europe) (En,Nl,Sv,No,Da)",
+          "serial": "ULES-00950",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golden Compass, The (USA)",
+          "serial": "ULUS-10315",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

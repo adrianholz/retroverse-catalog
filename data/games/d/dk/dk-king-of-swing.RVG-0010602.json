@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0010602",
+  "title": "DK - King of Swing",
+  "developer": "Paon",
+  "releases": [
+    {
+      "id": "RVR-0010831",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "DK - King of Swing (Europe) (En,Fr,De,Es,It)",
+          "hash": "1d8b145985bb38f9de77405c9f1fa60b",
+          "serial": "BBKP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DK - King of Swing (USA)",
+          "hash": "054223e916f9a4f543812ae795145cb5",
+          "serial": "BBKE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

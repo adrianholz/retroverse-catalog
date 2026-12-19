@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0022304",
+  "title": "Star Jacker",
+  "year": 1983,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022557",
+      "system": "sg1000",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Star Jacker (Japan)",
+          "hash": "eccad04698782862f3785ff9708f73e8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Jacker (Japan, Europe) (En) (Rev 2)",
+          "hash": "22200ef1461212cacdc58f6636d759fd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Jacker (Japan, Europe, Australia, New Zealand) (En) (Rev 1)",
+          "hash": "658ede490eae6af2b0f61dd136761d95",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

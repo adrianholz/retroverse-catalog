@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0020548",
+  "title": "Disney G-Force",
+  "releases": [
+    {
+      "id": "RVR-0020799",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Disney G-Force (Europe) (De,It)",
+          "serial": "RVL-RUEX-EUU-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney G-Force (Europe) (En,Fr,Es,Nl)",
+          "serial": "RVL-RUEP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney G-Force (Russia)",
+          "serial": "RVL-RUER-RUS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney G-Force (Scandinavia) (En,Sv,No,Da)",
+          "serial": "RVL-RUEY-SCN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney G-Force (USA) (En,Fr,Es)",
+          "serial": "RVL-RUEE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

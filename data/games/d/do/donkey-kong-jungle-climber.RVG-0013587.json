@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0013587",
+  "title": "Donkey Kong - Jungle Climber",
+  "releases": [
+    {
+      "id": "RVR-0013837",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Donkey Kong - Jungle Climber (Europe) (En,Fr,De,Es,It)",
+          "serial": "ABUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong - Jungle Climber (Europe) (En,Fr,De,Es,It) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAJP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong - Jungle Climber (Japan)",
+          "serial": "ABUJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donkey Kong - Jungle Climber (Japan) (Wii U Virtual Console)",
+          "serial": "WUP-N-DAJJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

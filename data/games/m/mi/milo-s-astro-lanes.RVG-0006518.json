@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006518",
+  "title": "Milo's Astro Lanes",
+  "year": 1998,
+  "developer": "Player 1",
+  "releases": [
+    {
+      "id": "RVR-0006564",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Milo's Astro Lanes (Europe)",
+          "hash": "43b02af2789990a14f77ce020e6f135c",
+          "serial": "NBRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Milo's Astro Lanes (USA)",
+          "hash": "4f256146bac4a3dde5ad0d5f9c909251",
+          "serial": "NBRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

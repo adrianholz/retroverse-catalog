@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0008812",
+  "title": "Jeremy McGrath Supercross 2000",
+  "developer": "M4 Ltd.",
+  "releases": [
+    {
+      "id": "RVR-0009019",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Jeremy McGrath Supercross 2000 (Japan) (En) (Possible Proto) (NP)",
+          "hash": "600e9e24ebbe4f2b8a09d429b4aee54c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jeremy McGrath Supercross 2000 (USA, Europe)",
+          "hash": "0143dbb62b1a88e7cce65f9779ce9d4b",
+          "serial": "AJUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0049062",
+  "title": "Alpha Beam with Ernie",
+  "developer": "Children's Computer Workshop",
+  "releases": [
+    {
+      "id": "RVR-0049757",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Alpha Beam with Ernie (Europe)",
+          "hash": "b0ba51723b9330797985808db598fc31",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alpha Beam with Ernie (Europe) (Alt)",
+          "hash": "f2d40c70cf3e1d03bc112796315888d9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alpha Beam with Ernie (Japan, USA) (En)",
+          "hash": "9e01f7f95cb8596765e03b9a36e8e33c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

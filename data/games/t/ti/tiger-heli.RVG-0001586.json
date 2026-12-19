@@ -1,0 +1,50 @@
+{
+  "id": "RVG-0001586",
+  "title": "Tiger-Heli",
+  "year": 1986,
+  "developer": "Toaplan",
+  "releases": [
+    {
+      "id": "RVR-0001586",
+      "system": "nes",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Tiger-Heli (Europe)",
+          "hash": "55fbf65662d16fac0e7add2be833e86e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger-Heli (Europe) (Rev 1)",
+          "hash": "1b42d292d81b87e1fe17963b115a3fe2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger-Heli (Japan)",
+          "hash": "630f5c2d4ccfd00db2b4cfcf5932155c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger-Heli (Japan) (Toaplan Arcade Garage)",
+          "hash": "e350c3f40183560d7e4ff0ac69ebd4e9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger-Heli (USA)",
+          "hash": "a7f714f1d65fe923a37ff886e8fdda2f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger-Heli (USA) (Rev 1) (Possible Proto)",
+          "hash": "78d64de5d37536c4d9b4e96ae8cb7e92",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiger-Heli (USA) (Toaplan Arcade Garage)",
+          "hash": "b4b20522172211f104d47bc94447297e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

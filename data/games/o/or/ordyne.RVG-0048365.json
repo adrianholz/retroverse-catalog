@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048365",
+  "title": "Ordyne",
+  "year": 1989,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0049046",
+      "system": "pcengine",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Ordyne (Japan)",
+          "hash": "2e3bd6ee158b239ff9a650d434bd92b3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ordyne (USA)",
+          "hash": "d803eb8f622521e515ff1dd715e725c0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

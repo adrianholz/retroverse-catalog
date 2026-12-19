@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0000125",
+  "title": "Barbie",
+  "year": 1991,
+  "developer": "Imagineer",
+  "releases": [
+    {
+      "id": "RVR-0000125",
+      "system": "nes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Barbie (Europe)",
+          "hash": "9171bad743a22af653de81ef1503f018",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie (USA)",
+          "hash": "682f1344778ee49fd77189cde5747f9f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Barbie (USA) (Rev 1)",
+          "hash": "d09ff4d1649e9e1f048d4b82fe265d1a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

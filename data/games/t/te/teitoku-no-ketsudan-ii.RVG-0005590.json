@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005590",
+  "title": "Teitoku no Ketsudan II",
+  "year": 1995,
+  "developer": "Koei",
+  "releases": [
+    {
+      "id": "RVR-0005630",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Teitoku no Ketsudan II (Japan)",
+          "hash": "99de0f32588960906b3f5305ef3c04d5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Teitoku no Ketsudan II (Japan) (Rev 1)",
+          "hash": "e3465e0eacd7e74b274c1347cab58af3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

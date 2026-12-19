@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027329",
+  "title": "Illbleed",
+  "releases": [
+    {
+      "id": "RVR-0027993",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Illbleed (Japan) (En,Ja)",
+          "serial": "T-45601M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Illbleed (Taiwan)",
+          "serial": "T-45601M-11",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Illbleed (USA)",
+          "serial": "T-46001N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

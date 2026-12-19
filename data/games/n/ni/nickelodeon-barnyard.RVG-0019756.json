@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019756",
+  "title": "Nickelodeon Barnyard",
+  "releases": [
+    {
+      "id": "RVR-0020007",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Nickelodeon Barnyard (Europe)",
+          "serial": "DL-DOL-GYAP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Barnyard (Europe) (Fr,Es,It,Nl)",
+          "serial": "DL-DOL-GYAX-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nickelodeon Barnyard (USA)",
+          "serial": "DL-DOL-GYAE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

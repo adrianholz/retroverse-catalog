@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0022699",
+  "title": "World Grand Prix",
+  "year": 1986,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022969",
+      "system": "mastersystem",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "World Grand Prix (Europe)",
+          "hash": "72b55720de75072a2feceab9ca4367b0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Grand Prix (USA, Brazil) (En)",
+          "hash": "75550fca836414ce7286c294d03c1b04",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

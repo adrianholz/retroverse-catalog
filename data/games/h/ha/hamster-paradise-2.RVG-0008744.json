@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0008744",
+  "title": "Hamster Paradise 2",
+  "year": 2000,
+  "developer": "Digital Kids",
+  "releases": [
+    {
+      "id": "RVR-0008949",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Hamster Paradise 2 (Japan)",
+          "hash": "a290f281cde7d00059e0e567bffb0d3b",
+          "serial": "BHMJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hamster Paradise 2 (Japan) (Rev 1)",
+          "hash": "deef0140c464bff3435061b90e01b70d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0044910",
+  "title": "Buffy the Vampire Slayer",
+  "releases": [
+    {
+      "id": "RVR-0045574",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Buffy the Vampire Slayer (Asia)",
+          "serial": "EA-018",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buffy the Vampire Slayer (Europe)",
+          "serial": "EA-018",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buffy the Vampire Slayer (USA)",
+          "serial": "EA-018",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

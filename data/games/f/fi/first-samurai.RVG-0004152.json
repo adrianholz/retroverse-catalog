@@ -1,0 +1,35 @@
+{
+  "id": "RVG-0004152",
+  "title": "First Samurai",
+  "year": 1993,
+  "developer": "Vivid Image",
+  "releases": [
+    {
+      "id": "RVR-0004176",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "First Samurai (Europe)",
+          "hash": "4a1bb571c917b1a410fef58b5614547d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "First Samurai (Japan)",
+          "hash": "78d8898b37390d3a29a44d2c71458fb1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "First Samurai (USA)",
+          "hash": "8a72b499041f58ee065d314f445a67a3",
+          "source": "libretro-database"
+        },
+        {
+          "name": "First Samurai (World) (QUByte Classics)",
+          "hash": "7648be5380826fe30d1dd705020cc74b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

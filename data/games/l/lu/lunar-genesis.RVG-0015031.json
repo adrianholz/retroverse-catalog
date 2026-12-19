@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0015031",
+  "title": "Lunar - Genesis",
+  "releases": [
+    {
+      "id": "RVR-0015281",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Lunar - Genesis (Europe)",
+          "serial": "ALUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Lunar - Genesis (Japan)",
+          "serial": "ALUJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

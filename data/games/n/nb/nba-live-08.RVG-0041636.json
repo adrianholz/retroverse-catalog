@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041636",
+  "title": "NBA Live 08",
+  "releases": [
+    {
+      "id": "RVR-0042300",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "NBA Live 08 (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00119",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 08 (Japan)",
+          "serial": "BLJM-60045",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NBA Live 08 (USA)",
+          "serial": "BLUS-30060",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

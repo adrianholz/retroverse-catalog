@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004608",
+  "title": "Magic Boy",
+  "year": 1994,
+  "developer": "JVC",
+  "releases": [
+    {
+      "id": "RVR-0004637",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Magic Boy (Europe)",
+          "hash": "311448b02774f68d3e17b65c3dba25d6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Magic Boy (USA)",
+          "hash": "fd2313f2b0ad28e8de1c6523fa363bd0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

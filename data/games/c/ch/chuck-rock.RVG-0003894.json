@@ -1,0 +1,58 @@
+{
+  "id": "RVG-0003894",
+  "title": "Chuck Rock",
+  "year": 1992,
+  "developer": "Core Design",
+  "releases": [
+    {
+      "id": "RVR-0003915",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Chuck Rock (Europe)",
+          "hash": "5b403d2786e96cebdac9ad459855a217",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chuck Rock (USA)",
+          "hash": "b6117d7ae13c9afc785d5b6b0afd8bae",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007093",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Chuck Rock (USA, Europe)",
+          "hash": "435b566a4b3745b0acc5a976bedd9245",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0022661",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Chuck Rock (Europe, Brazil) (En)",
+          "hash": "2594f33f210ee4cf6356ac7b2ab8c4e7",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023411",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Chuck Rock (World)",
+          "hash": "86a3221d3d74133c84f658939fd6e928",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

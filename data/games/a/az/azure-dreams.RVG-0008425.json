@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0008425",
+  "title": "Azure Dreams",
+  "developer": "Konami",
+  "releases": [
+    {
+      "id": "RVR-0008618",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Azure Dreams (Europe) (En,Fr,De) (SGB Enhanced) (GB Compatible)",
+          "hash": "f6b6ddfaaf03392dc469f4eed49ec15d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Azure Dreams (USA) (SGB Enhanced) (GB Compatible)",
+          "hash": "464acbe3c82887db897c39cdba877237",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

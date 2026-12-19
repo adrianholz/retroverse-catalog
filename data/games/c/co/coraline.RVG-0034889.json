@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034889",
+  "title": "Coraline",
+  "releases": [
+    {
+      "id": "RVR-0035553",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Coraline (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-55470",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Coraline (USA) (En,Fr,Es)",
+          "serial": "SLUS-21854",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

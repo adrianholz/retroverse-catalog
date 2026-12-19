@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005639",
+  "title": "Top Racer",
+  "year": 1992,
+  "developer": "Kemco",
+  "releases": [
+    {
+      "id": "RVR-0005681",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Top Racer (Japan) (En)",
+          "hash": "bfebdb22fa71d87e81f41982e798530d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Racer (World) (Piko Interactive)",
+          "hash": "b26095d3c9eefe11037b554b56bcf2fb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

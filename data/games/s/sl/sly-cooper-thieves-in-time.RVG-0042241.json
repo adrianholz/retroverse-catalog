@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042241",
+  "title": "Sly Cooper - Thieves in Time",
+  "releases": [
+    {
+      "id": "RVR-0042905",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Sly Cooper - Thieves in Time (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,El,Cs,Tr)",
+          "serial": "BCES-01284/EXP, BCES-01284/GER",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sly Cooper - Thieves in Time (Korea) (En,Fr,Es,Pt)",
+          "serial": "BCKS-10229",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sly Cooper - Thieves in Time (UK)",
+          "serial": "BCES-01285",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sly Cooper - Thieves in Time (USA) (En,Fr,Es,Pt)",
+          "serial": "BCUS-98247",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

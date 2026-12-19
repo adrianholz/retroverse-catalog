@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040944",
+  "title": "Duke Nukem Forever",
+  "releases": [
+    {
+      "id": "RVR-0041608",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Duke Nukem Forever (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-01147",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Duke Nukem Forever (Europe, Asia)",
+          "serial": "BLAS-50341, BLES-01297",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Duke Nukem Forever (Japan)",
+          "serial": "BLJS-10121",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Duke Nukem Forever (USA) (En,Fr,De,Es,It)",
+          "serial": "BLUS-30615",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

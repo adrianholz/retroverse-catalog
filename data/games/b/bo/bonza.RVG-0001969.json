@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001969",
+  "title": "Bonza",
+  "releases": [
+    {
+      "id": "RVR-0001969",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Bonza (Russia) (Unl)",
+          "hash": "dead6d988422c072a557915fc083fe5a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bonza (Russia) (v1.1) (Unl)",
+          "hash": "b80038d41b02842093b73f7e3fdc4e0b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

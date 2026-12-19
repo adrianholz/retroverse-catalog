@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0036012",
+  "title": "Grandia II",
+  "releases": [
+    {
+      "id": "RVR-0036676",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Grandia II (Europe)",
+          "serial": "SLES-50498",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grandia II (Japan, Asia)",
+          "serial": "SCPS-55012, SLPM-65081",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Grandia II (USA)",
+          "serial": "SLUS-20194",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

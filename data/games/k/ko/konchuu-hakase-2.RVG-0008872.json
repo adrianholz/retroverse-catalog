@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008872",
+  "title": "Konchuu Hakase 2",
+  "year": 1999,
+  "developer": "J-Wing",
+  "releases": [
+    {
+      "id": "RVR-0009081",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Konchuu Hakase 2 (Japan) (Rev 1) (SGB Enhanced) (GB Compatible)",
+          "hash": "4c634b29b3f20529cc4e0808199fa73e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Konchuu Hakase 2 (Japan) (SGB Enhanced) (GB Compatible)",
+          "hash": "0db5276e6a52112bcb71dd20f4f39782",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

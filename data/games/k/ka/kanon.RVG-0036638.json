@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036638",
+  "title": "Kanon",
+  "releases": [
+    {
+      "id": "RVR-0037302",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Kanon (Japan)",
+          "serial": "SLPS-20121",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kanon (Japan) (Best-ban)",
+          "serial": "SLPM-65842",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

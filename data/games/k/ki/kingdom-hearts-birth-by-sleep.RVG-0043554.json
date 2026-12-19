@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0043554",
+  "title": "Kingdom Hearts - Birth by Sleep",
+  "year": 2010,
+  "releases": [
+    {
+      "id": "RVR-0044218",
+      "system": "psp",
+      "year": 2010,
+      "versions": [
+        {
+          "name": "Kingdom Hearts - Birth by Sleep (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-01441",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Hearts - Birth by Sleep (Japan, Asia)",
+          "serial": "UCAS-40295, ULJM-05600",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Hearts - Birth by Sleep (USA) (En,Fr,Es)",
+          "serial": "UCUS-98173, ULUS-10505",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

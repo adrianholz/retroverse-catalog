@@ -1,0 +1,18 @@
+{
+  "id": "RVG-0010885",
+  "title": "GBA Jukebox",
+  "releases": [
+    {
+      "id": "RVR-0011119",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "GBA Jukebox (USA)",
+          "hash": "3c68616a3a2a29733bf1aacbebca01a9",
+          "serial": "ZMPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

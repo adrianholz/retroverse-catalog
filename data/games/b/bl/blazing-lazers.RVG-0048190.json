@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0048190",
+  "title": "Blazing Lazers",
+  "year": 1989,
+  "developer": "Compile",
+  "releases": [
+    {
+      "id": "RVR-0048855",
+      "system": "pcengine",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Blazing Lazers (USA)",
+          "hash": "3c2f85fc7898de73a7c789033d22b8f5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blazing Lazers (World) (Wii U Virtual Console)",
+          "hash": "95b746797cee1976e3a84e1538dad6c1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

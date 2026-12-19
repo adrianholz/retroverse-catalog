@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032925",
+  "title": "South Park Rally",
+  "releases": [
+    {
+      "id": "RVR-0033589",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "South Park Rally (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-02690",
+          "source": "libretro-database"
+        },
+        {
+          "name": "South Park Rally (Europe, Australia)",
+          "serial": "SLES-02352",
+          "source": "libretro-database"
+        },
+        {
+          "name": "South Park Rally (USA)",
+          "serial": "SLUS-00984",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019127",
+  "title": "Baldur's Gate - Dark Alliance",
+  "releases": [
+    {
+      "id": "RVR-0019378",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Baldur's Gate - Dark Alliance (Europe) (Rev 1)",
+          "serial": "DL-DOL-GDEP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baldur's Gate - Dark Alliance (France)",
+          "serial": "DL-DOL-GDEF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baldur's Gate - Dark Alliance (Germany)",
+          "serial": "DL-DOL-GDED-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baldur's Gate - Dark Alliance (USA)",
+          "serial": "DL-DOL-GDEE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

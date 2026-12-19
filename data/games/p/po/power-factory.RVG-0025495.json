@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025495",
+  "title": "Power Factory",
+  "releases": [
+    {
+      "id": "RVR-0026159",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Power Factory (Europe)",
+          "serial": "T-93035-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Factory (USA)",
+          "serial": "T-93035",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0012958",
+  "title": "Beyblade - Metal Fusion",
+  "releases": [
+    {
+      "id": "RVR-0013208",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Beyblade - Metal Fusion (USA) (En,Fr,Es)",
+          "serial": "BBUE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beyblade - Metal Fusion (USA) (En,Fr,Es) (Collector's Edition)",
+          "serial": "BBUY",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beyblade - Metal Fusion (USA) (En,Fr,Es) (Toys'R'Us Exclusive)",
+          "serial": "BBUX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Beyblade - Metal Fusion (USA) (En,Fr,Es) (Walmart Exclusive)",
+          "serial": "BBUZ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038597",
+  "title": "Rumble Racing",
+  "releases": [
+    {
+      "id": "RVR-0039261",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Rumble Racing (Europe) (En,Fr,De)",
+          "serial": "SLES-50120",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rumble Racing (USA)",
+          "serial": "SLUS-20174",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

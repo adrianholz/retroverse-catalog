@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010580",
+  "title": "Crash Nitro Kart",
+  "year": 2003,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0010809",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Crash Nitro Kart (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "41832956ab0723ca79d6883c4492fe84",
+          "serial": "BCNP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crash Nitro Kart (USA)",
+          "hash": "9e6ff628db81caa74dca356eaadadac9",
+          "serial": "BCNE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

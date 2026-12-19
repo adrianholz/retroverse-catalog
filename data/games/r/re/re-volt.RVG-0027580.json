@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0027580",
+  "title": "Re-Volt",
+  "releases": [
+    {
+      "id": "RVR-0028244",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "Re-Volt (Europe) (En,Fr,De,Es,It)",
+          "serial": "T-8107D-05",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Re-Volt (Japan)",
+          "serial": "T-8101M",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Re-Volt (USA)",
+          "serial": "T-8109N",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

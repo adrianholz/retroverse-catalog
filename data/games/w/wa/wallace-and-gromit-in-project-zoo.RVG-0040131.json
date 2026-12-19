@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040131",
+  "title": "Wallace & Gromit in Project Zoo",
+  "releases": [
+    {
+      "id": "RVR-0040795",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Wallace & Gromit in Project Zoo (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51989",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wallace & Gromit in Project Zoo (Germany)",
+          "serial": "SLES-52026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wallace & Gromit in Project Zoo (UK)",
+          "serial": "SLES-51372",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wallace & Gromit in Project Zoo (USA)",
+          "serial": "SLUS-20647",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

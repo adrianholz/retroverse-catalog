@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006350",
+  "title": "Destruction Derby 64",
+  "year": 1999,
+  "developer": "Looking Glass Studios",
+  "releases": [
+    {
+      "id": "RVR-0006396",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Destruction Derby 64 (Europe) (En,Fr,De)",
+          "hash": "bda717ecc8434f12f313342485828b58",
+          "serial": "NDEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Destruction Derby 64 (USA)",
+          "hash": "7fccb47498eec06e96ae9372247d1e90",
+          "serial": "NDEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

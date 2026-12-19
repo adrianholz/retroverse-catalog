@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0046550",
+  "title": "Dead or Alive 4",
+  "releases": [
+    {
+      "id": "RVR-0047214",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Dead or Alive 4 (Asia) (En,Ja,Fr,De,Es,It,Zh,Ko)",
+          "serial": "TC-2001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead or Alive 4 (Japan) (En,Ja,Fr,De,Es,It)",
+          "serial": "TC-2001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead or Alive 4 (USA, Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "TC-2001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead or Alive 4 (USA, Europe) (En,Ja,Fr,De,Es,It,Zh,Ko) (Rev 1)",
+          "serial": "TC-2001",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

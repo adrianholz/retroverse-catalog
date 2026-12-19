@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040759",
+  "title": "Crysis 2",
+  "releases": [
+    {
+      "id": "RVR-0041423",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Crysis 2 (Europe, Australia) (En,Fr,De,Es,It,Pl,Ru,Cs,Tr)",
+          "serial": "BLES-01060",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crysis 2 (Japan)",
+          "serial": "BLJM-60311",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crysis 2 (USA, Canada) (En,Fr,Es)",
+          "serial": "BLUS-30631, BLUS-30631LE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

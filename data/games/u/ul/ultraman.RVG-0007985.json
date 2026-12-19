@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0007985",
+  "title": "Ultraman",
+  "year": 1993,
+  "developer": "BEC",
+  "releases": [
+    {
+      "id": "RVR-0008169",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Ultraman (Japan)",
+          "hash": "1b5aebb54d59121d8dc3188929295607",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025002",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Ultraman (Japan)",
+          "hash": "8952cf5509449e3c2ce61424d4807161",
+          "serial": "16023-0000",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

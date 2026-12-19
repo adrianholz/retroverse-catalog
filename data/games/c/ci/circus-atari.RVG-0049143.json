@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0049143",
+  "title": "Circus Atari",
+  "year": 1980,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0049839",
+      "system": "atari2600",
+      "year": 1980,
+      "versions": [
+        {
+          "name": "Circus Atari (Europe)",
+          "hash": "30e0ab8be713208ae9a978b34e9e8e8c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Circus Atari (Japan, USA) (En)",
+          "hash": "a7b96a8150600b3e800a4689c3ec60a2",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

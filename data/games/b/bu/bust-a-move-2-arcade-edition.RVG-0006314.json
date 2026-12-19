@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006314",
+  "title": "Bust-A-Move 2 - Arcade Edition",
+  "year": 1998,
+  "developer": "Probe Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0006360",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Bust-A-Move 2 - Arcade Edition (Europe)",
+          "hash": "094f639a9ba63b2136d2887c8d72bca0",
+          "serial": "NBUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bust-A-Move 2 - Arcade Edition (USA)",
+          "hash": "8897a39e34aee4d3f807af255c6617d6",
+          "serial": "NBUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

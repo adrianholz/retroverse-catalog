@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032371",
+  "title": "Robo Pit",
+  "releases": [
+    {
+      "id": "RVR-0033035",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Robo Pit (Europe)",
+          "serial": "SLES-00452",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robo Pit (Japan)",
+          "serial": "SLPS-00165, SLPS-02054",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Robo Pit (USA)",
+          "serial": "SLUS-00316",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

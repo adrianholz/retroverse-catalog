@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009192",
+  "title": "Puzzled",
+  "year": 2001,
+  "developer": "Elo Interactive Media GmbH",
+  "releases": [
+    {
+      "id": "RVR-0009408",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Puzzled (Europe) (En,Fr,De)",
+          "hash": "ccdcb901229a2278d0be673472f411b9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puzzled (USA)",
+          "hash": "9108d1246f11d0e0f2cec608e79efd65",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

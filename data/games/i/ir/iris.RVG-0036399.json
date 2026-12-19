@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0036399",
+  "title": "Iris",
+  "releases": [
+    {
+      "id": "RVR-0037063",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Iris (Japan)",
+          "serial": "SLPM-66384, SLPS-25216",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Iris (Japan) (Shokai Genteiban)",
+          "serial": "SLPS-25215",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

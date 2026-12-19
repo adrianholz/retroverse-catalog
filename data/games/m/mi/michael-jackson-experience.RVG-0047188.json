@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047188",
+  "title": "Michael Jackson - The Experience",
+  "releases": [
+    {
+      "id": "RVR-0047852",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Michael Jackson - The Experience (Japan) (En,Ja)",
+          "serial": "US-2129",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Michael Jackson - The Experience (Russia)",
+          "serial": "US-2129",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Michael Jackson - The Experience (USA, Europe) (En,Fr,De,Es,It,Nl,Pl)",
+          "serial": "US-2129",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

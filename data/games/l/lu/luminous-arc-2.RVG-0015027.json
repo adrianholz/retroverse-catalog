@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0015027",
+  "title": "Luminous Arc 2",
+  "developer": "imageepoch",
+  "releases": [
+    {
+      "id": "RVR-0015277",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Luminous Arc 2 (Europe)",
+          "serial": "YL2P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Luminous Arc 2 (USA)",
+          "serial": "YL2E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

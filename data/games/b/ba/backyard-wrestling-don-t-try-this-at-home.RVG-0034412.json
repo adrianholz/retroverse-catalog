@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034412",
+  "title": "Backyard Wrestling - Don't Try This at Home",
+  "releases": [
+    {
+      "id": "RVR-0035076",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Backyard Wrestling - Don't Try This at Home (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51986",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Backyard Wrestling - Don't Try This at Home (Japan)",
+          "serial": "SLPS-25341",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Backyard Wrestling - Don't Try This at Home (USA)",
+          "serial": "SLUS-20638",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

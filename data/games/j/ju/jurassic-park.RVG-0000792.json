@@ -1,0 +1,99 @@
+{
+  "id": "RVG-0000792",
+  "title": "Jurassic Park",
+  "year": 1993,
+  "developer": "Ocean Software",
+  "releases": [
+    {
+      "id": "RVR-0000792",
+      "system": "nes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Jurassic Park (Europe) (En,Fr,De,Es)",
+          "hash": "0bda46ab6243a07fb256bc866354e5bd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park (USA)",
+          "hash": "b7ad9b9236eb92c85ca01aed6f883684",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park (World) (Limited Run Games)",
+          "hash": "f29b9ec04bc2163447a6b0d65718bbc2",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0004478",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Jurassic Park (Europe)",
+          "hash": "fa583b9d1a2dcc270a8fc91259b89c96",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park (France)",
+          "hash": "c0c7e365d54ca41cf619908449ed069c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park (Germany)",
+          "hash": "d4f063f065bd06935dc3f75732df9450",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park (Italy)",
+          "hash": "f859c4f7c9d2bf507287f7208d44df7f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park (Japan)",
+          "hash": "46ad51fa248a84a8879ba67389bc3878",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park (Spain)",
+          "hash": "961167da14c524d1f5d0458745028017",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park (USA)",
+          "hash": "bb9c2f667ced16a2e605b385c041c744",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park (USA) (Rev 1)",
+          "hash": "ff42b93f32c7921a88ef46fdf79a8445",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007432",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Jurassic Park (Europe) (En,Fr,De,Es,It)",
+          "hash": "7173cecc94bcdb7aeb7240ae87491044",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park (USA)",
+          "hash": "d11d2dc76c6d743c3cc791104a2bdae2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Jurassic Park (World) (Limited Run Games)",
+          "hash": "2e9fa0faf7589fdb355427808ded931c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

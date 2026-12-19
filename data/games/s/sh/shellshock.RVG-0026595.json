@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0026595",
+  "title": "Shellshock",
+  "releases": [
+    {
+      "id": "RVR-0027259",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Shellshock (Europe)",
+          "serial": "T-11502H-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shellshock (France)",
+          "serial": "T-11502H-09",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shellshock (Germany)",
+          "serial": "T-11502H-18",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shellshock (USA)",
+          "serial": "T-7901H",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

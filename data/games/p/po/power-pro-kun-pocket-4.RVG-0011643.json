@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011643",
+  "title": "Power Pro Kun Pocket 4",
+  "year": 2002,
+  "developer": "Diamond Head",
+  "releases": [
+    {
+      "id": "RVR-0011885",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Power Pro Kun Pocket 4 (Japan)",
+          "hash": "4d5f240b6a56582f7743287726e6242b",
+          "serial": "AP4J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Pro Kun Pocket 4 (Japan) (Rev 1)",
+          "hash": "70a5faaf9b9bfe3bebd8ccff75a6155b",
+          "serial": "AP4J",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

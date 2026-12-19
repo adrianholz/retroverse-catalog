@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016346",
+  "title": "Rainbow Islands Revolution",
+  "releases": [
+    {
+      "id": "RVR-0016596",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Rainbow Islands Revolution (Europe)",
+          "serial": "ARIP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rainbow Islands Revolution (USA)",
+          "serial": "ARIE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

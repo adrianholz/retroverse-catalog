@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028004",
+  "title": "Actua Soccer 3",
+  "releases": [
+    {
+      "id": "RVR-0028668",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Actua Soccer 3 (Europe)",
+          "serial": "SLES-01210",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Actua Soccer 3 (France)",
+          "serial": "SLES-01644",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Actua Soccer 3 (Germany)",
+          "serial": "SLES-01645",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Actua Soccer 3 (Italy)",
+          "serial": "SLES-01646",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

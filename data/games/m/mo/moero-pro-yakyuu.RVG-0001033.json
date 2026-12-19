@@ -1,0 +1,40 @@
+{
+  "id": "RVG-0001033",
+  "title": "Moero!! Pro Yakyuu",
+  "year": 1987,
+  "developer": "Tose",
+  "releases": [
+    {
+      "id": "RVR-0001033",
+      "system": "nes",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Moero!! Pro Yakyuu (Japan)",
+          "hash": "8e3cc32da81864fc6f7a65010a400763",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Moero!! Pro Yakyuu (Japan) (Rev 1)",
+          "hash": "231532551a0d61dae01c6dfe2aa86cf4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Moero!! Pro Yakyuu (Japan) (Rev 2)",
+          "hash": "5d6015794b6fc55b6487aa65ae61be78",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Moero!! Pro Yakyuu (Japan) (Rev 3)",
+          "hash": "09d32d4ce80e4e9a38cb7593f491c002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Moero!! Pro Yakyuu (Japan) (Rev 3) (Virtual Console)",
+          "hash": "29e9edbf01d7f14758fd2bd6cecbe089",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

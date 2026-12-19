@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035866",
+  "title": "Garfield - Lasagna World Tour",
+  "releases": [
+    {
+      "id": "RVR-0036530",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Garfield - Lasagna World Tour (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-54817",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Garfield - Lasagna World Tour (Europe) (En,Sv,No,Da,Fi)",
+          "serial": "SLES-55042",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Garfield - Lasagna World Tour (Europe) (Fr,Nl)",
+          "serial": "SLES-55043",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Garfield - Lasagna World Tour (USA)",
+          "serial": "SLUS-21749",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

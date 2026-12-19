@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0039364",
+  "title": "Sonic Mega Collection Plus",
+  "releases": [
+    {
+      "id": "RVR-0040028",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Sonic Mega Collection Plus (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-52998",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Mega Collection Plus (Japan)",
+          "serial": "SLPM-65758",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Mega Collection Plus (Korea)",
+          "serial": "SLKA-25233",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sonic Mega Collection Plus (USA)",
+          "serial": "SLUS-20917, SLUS-20917GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

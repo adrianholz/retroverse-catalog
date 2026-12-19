@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0029490",
+  "title": "Euro Demo 09",
+  "releases": [
+    {
+      "id": "RVR-0030154",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Euro Demo 09 (Europe)",
+          "serial": "SCED-00361",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 09 (France)",
+          "serial": "SCED-00772",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 09 (Germany)",
+          "serial": "SCED-00674",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

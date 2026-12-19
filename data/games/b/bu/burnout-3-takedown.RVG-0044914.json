@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0044914",
+  "title": "Burnout 3 - Takedown",
+  "releases": [
+    {
+      "id": "RVR-0045578",
+      "system": "xbox",
+      "versions": [
+        {
+          "name": "Burnout 3 - Takedown (Asia, Korea)",
+          "serial": "EA-091",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout 3 - Takedown (Europe) (En,Es,Nl,Sv)",
+          "serial": "EA-091",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout 3 - Takedown (Europe) (Fr,De,It)",
+          "serial": "EA-091",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout 3 - Takedown (USA)",
+          "serial": "EA-091",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0051593",
+  "title": "English Interactive",
+  "releases": [
+    {
+      "id": "RVR-0052395",
+      "system": "cdi",
+      "versions": [
+        {
+          "name": "English Interactive (Korea) (Disc 01) (Units 1-3)",
+          "serial": "GIT-PA06",
+          "source": "libretro-database"
+        },
+        {
+          "name": "English Interactive (Korea) (Disc 02) (Units 4-6)",
+          "serial": "GIT-PA07",
+          "source": "libretro-database"
+        },
+        {
+          "name": "English Interactive (Korea) (Disc 03) (Units 7-9)",
+          "serial": "GIT-PA08",
+          "source": "libretro-database"
+        },
+        {
+          "name": "English Interactive (Korea) (Disc 04) (Units 10-12)",
+          "serial": "GIT-PA09",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

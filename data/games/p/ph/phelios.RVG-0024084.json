@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0024084",
+  "title": "Phelios",
+  "year": 1990,
+  "developer": "Namco",
+  "releases": [
+    {
+      "id": "RVR-0024647",
+      "system": "megadrive",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Phelios (Europe)",
+          "hash": "049dd9663d4a19d241e78e7eaffc8b2b",
+          "serial": "MK-1131-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phelios (Japan) (En)",
+          "hash": "9de042308ba18ecbc622556f5b9b81a0",
+          "serial": "T-14013-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phelios (Japan) (En) (Virtual Console)",
+          "hash": "4984024f3d8059692a32ad0682031e65",
+          "serial": "T-14013-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phelios (USA)",
+          "hash": "ab720f3ec45423c794403e9830a00032",
+          "serial": "T-14013-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Phelios (World) (Evercade)",
+          "hash": "758fcfe0ec3b6e433a9b925bf5405f38",
+          "serial": "T-14013-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000697",
+  "title": "Hoops",
+  "year": 1989,
+  "developer": "Aicom",
+  "releases": [
+    {
+      "id": "RVR-0000697",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Hoops (Europe)",
+          "hash": "d1378c7a22c1ea0e1f40d0b8a7fcc2fd",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Hoops (USA)",
+          "hash": "c28547862cce2c60c10efe88efe31dd4",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

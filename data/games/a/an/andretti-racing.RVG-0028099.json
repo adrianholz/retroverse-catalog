@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0028099",
+  "title": "Andretti Racing",
+  "releases": [
+    {
+      "id": "RVR-0028763",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Andretti Racing (Europe)",
+          "serial": "SLES-00438",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Andretti Racing (France)",
+          "serial": "SLES-00439",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Andretti Racing (Germany)",
+          "serial": "SLES-00440",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Andretti Racing (Japan)",
+          "serial": "SLPS-00759",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Andretti Racing (USA)",
+          "serial": "SLUS-00264",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

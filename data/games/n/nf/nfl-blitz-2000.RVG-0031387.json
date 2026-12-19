@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0031387",
+  "title": "NFL Blitz 2000",
+  "releases": [
+    {
+      "id": "RVR-0032051",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "NFL Blitz 2000 (Europe)",
+          "serial": "SLES-02335",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NFL Blitz 2000 (USA)",
+          "serial": "SLUS-00861, SLUS-00861GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

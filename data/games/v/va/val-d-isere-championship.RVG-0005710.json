@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005710",
+  "title": "Val d'Isere Championship",
+  "year": 1994,
+  "developer": "Mindscape",
+  "releases": [
+    {
+      "id": "RVR-0005753",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Val d'Isere Championship (Europe)",
+          "hash": "c9e6044768e8d0d903a621d71d6687f9",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Val d'Isere Championship (Europe) (Rev 1)",
+          "hash": "71d70b2395f6200f08a4dbcc7ff1c73d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

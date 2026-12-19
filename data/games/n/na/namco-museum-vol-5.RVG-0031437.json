@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031437",
+  "title": "Namco Museum Vol. 5",
+  "releases": [
+    {
+      "id": "RVR-0032101",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Namco Museum Vol. 5 (Europe)",
+          "serial": "SCES-00702",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum Vol. 5 (Japan)",
+          "serial": "SLPS-00705, SLPS-91162",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Namco Museum Vol. 5 (USA)",
+          "serial": "SLUS-00417",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

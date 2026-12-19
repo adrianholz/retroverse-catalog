@@ -1,0 +1,51 @@
+{
+  "id": "RVG-0006994",
+  "title": "Casper",
+  "year": 2000,
+  "developer": "Funcom",
+  "releases": [
+    {
+      "id": "RVR-0007064",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Casper (Europe)",
+          "hash": "a614bbd7851374a870e57f43896ffe0e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Casper (USA)",
+          "hash": "792c706a0addebed39d177077a1caac0",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008709",
+      "system": "gbc",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Casper (Europe) (En,Es,It)",
+          "hash": "ba199806fd4f5af5f76fd9c1515b299d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Casper (Europe) (En,Fr,De)",
+          "hash": "fdf70472390282fe62765a0838318e52",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Casper (USA)",
+          "hash": "e99687d3558fd7fc4af702ea1abd9957",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Casper (USA) (Rev 1) (Proto)",
+          "hash": "1453eaee1c4c0197b2feed653e5ff342",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

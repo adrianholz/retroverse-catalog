@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0011347",
+  "title": "Megaman - Battle Network 3 - Blue Version",
+  "developer": "Capcom Production Studio 2",
+  "releases": [
+    {
+      "id": "RVR-0011586",
+      "system": "gba",
+      "versions": [
+        {
+          "name": "Megaman - Battle Network 3 - Blue Version (Europe)",
+          "hash": "c1f7ade0ebce39a97c6efcad33661e20",
+          "serial": "A3XP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Megaman - Battle Network 3 - Blue Version (Europe) (Virtual Console)",
+          "hash": "e23c4d809417568bcbfb93172609c77e",
+          "serial": "A3XP",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

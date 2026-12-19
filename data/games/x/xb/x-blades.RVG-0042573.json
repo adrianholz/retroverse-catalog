@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042573",
+  "title": "X-Blades",
+  "releases": [
+    {
+      "id": "RVR-0043237",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "X-Blades (Europe) (En,Fr,De,Es,It,Pl,Ru,Cs,Hu,Ro)",
+          "serial": "BLES-00473",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Blades (Japan)",
+          "serial": "BLJM-60149",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Blades (UK)",
+          "serial": "BLES-00447",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Blades (USA) (En,Fr,Es)",
+          "serial": "BLUS-30241",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

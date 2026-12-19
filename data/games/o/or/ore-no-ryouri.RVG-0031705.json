@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0031705",
+  "title": "Ore no Ryouri",
+  "releases": [
+    {
+      "id": "RVR-0032369",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Ore no Ryouri (Japan)",
+          "serial": "SCPS-10099, SCPS-91207",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ore no Ryouri (Japan) (Demo 1)",
+          "serial": "PAPX-90084",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ore no Ryouri (Japan) (Demo 2)",
+          "serial": "PAPX-90089, PAPX-90090",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

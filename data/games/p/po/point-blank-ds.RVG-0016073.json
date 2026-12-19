@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016073",
+  "title": "Point Blank DS",
+  "releases": [
+    {
+      "id": "RVR-0016323",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Point Blank DS (Europe) (En,Fr,De,Es)",
+          "serial": "AGLP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Point Blank DS (USA)",
+          "serial": "AGLE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

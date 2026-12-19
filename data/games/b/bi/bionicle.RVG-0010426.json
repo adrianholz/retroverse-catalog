@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010426",
+  "title": "Bionicle",
+  "year": 2003,
+  "developer": "Möbius Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0010650",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Bionicle (Europe) (En,Fr,De,Da)",
+          "hash": "2c60af1c2c17377c27b2d9aac79f0cea",
+          "serial": "BIOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bionicle (USA)",
+          "hash": "1934b7380ba91e4966f12c2968451289",
+          "serial": "BIOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

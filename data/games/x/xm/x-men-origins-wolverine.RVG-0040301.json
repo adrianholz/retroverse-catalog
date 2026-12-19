@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040301",
+  "title": "X-Men Origins - Wolverine",
+  "releases": [
+    {
+      "id": "RVR-0040965",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "X-Men Origins - Wolverine (Europe) (De,Es,It)",
+          "serial": "SLES-55495",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Men Origins - Wolverine (Europe) (En,Fr)",
+          "serial": "SLES-55494",
+          "source": "libretro-database"
+        },
+        {
+          "name": "X-Men Origins - Wolverine (USA) (En,Fr)",
+          "serial": "SLUS-21880",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033867",
+  "title": "Warriors of Might and Magic",
+  "releases": [
+    {
+      "id": "RVR-0034531",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Warriors of Might and Magic (Europe) (En,Es,It)",
+          "serial": "SLES-03330",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warriors of Might and Magic (Europe) (En,Fr,De)",
+          "serial": "SLES-03263",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warriors of Might and Magic (USA)",
+          "serial": "SLUS-01204",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

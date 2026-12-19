@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023722",
+  "title": "F1 Circus MD",
+  "year": 1991,
+  "developer": "Nichibutsu",
+  "releases": [
+    {
+      "id": "RVR-0024200",
+      "system": "megadrive",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "F1 Circus MD (Japan)",
+          "hash": "211d119a11102a8feccc78e2231a54b5",
+          "serial": "T-71013-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F1 Circus MD (USA) (Proto) (Sega Channel)",
+          "hash": "5428986be40a0256182077ae796d169e",
+          "serial": "T-71013-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

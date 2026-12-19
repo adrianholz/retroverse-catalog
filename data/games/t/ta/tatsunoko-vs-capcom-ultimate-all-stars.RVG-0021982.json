@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021982",
+  "title": "Tatsunoko vs. Capcom - Ultimate All-Stars",
+  "releases": [
+    {
+      "id": "RVR-0022233",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Tatsunoko vs. Capcom - Ultimate All-Stars (Europe)",
+          "serial": "RVL-STKP-UKV-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tatsunoko vs. Capcom - Ultimate All-Stars (Japan)",
+          "serial": "RVL-STKJ-JPN-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tatsunoko vs. Capcom - Ultimate All-Stars (USA)",
+          "serial": "RVL-STKE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0013487",
+  "title": "Dementium II",
+  "releases": [
+    {
+      "id": "RVR-0013737",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Dementium II (Europe) (En,Fr,De,Es,It)",
+          "serial": "BDEP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dementium II (USA) (En,Fr,De,Es,It)",
+          "serial": "BDEE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

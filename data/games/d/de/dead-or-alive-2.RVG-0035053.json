@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0035053",
+  "title": "Dead or Alive 2",
+  "releases": [
+    {
+      "id": "RVR-0035717",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Dead or Alive 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-50003",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dead or Alive 2 (Japan)",
+          "serial": "SLPS-25002",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014071",
+  "title": "Golden Sun - Dark Dawn",
+  "releases": [
+    {
+      "id": "RVR-0014321",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Golden Sun - Dark Dawn (Europe) (En,Fr,De,Es,It)",
+          "serial": "BO5P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golden Sun - Dark Dawn (USA) (Video)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Golden Sun - Dark Dawn (USA, Australia) (En,Es)",
+          "serial": "BO5E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

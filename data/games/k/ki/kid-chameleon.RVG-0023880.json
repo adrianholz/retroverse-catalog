@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0023880",
+  "title": "Kid Chameleon",
+  "developer": "Sega Technical Institute",
+  "releases": [
+    {
+      "id": "RVR-0024390",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Kid Chameleon (USA, Europe)",
+          "hash": "756e603b6cf9b3ebbb1b0f79d9447e43",
+          "serial": "MK-1010-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kid Chameleon (World) (Mega Drive PlayTV)",
+          "hash": "d7a8204bc3dc06eccd238b4cbee9db81",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

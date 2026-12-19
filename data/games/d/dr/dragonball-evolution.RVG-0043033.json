@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0043033",
+  "title": "Dragonball - Evolution",
+  "releases": [
+    {
+      "id": "RVR-0043697",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Dragonball - Evolution (Asia)",
+          "serial": "UCAS-40256, UCKS-45118",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragonball - Evolution (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-01227",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragonball - Evolution (Japan)",
+          "serial": "ULJS-00184",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dragonball - Evolution (USA)",
+          "serial": "ULUS-10415",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

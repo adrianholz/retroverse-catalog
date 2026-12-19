@@ -1,0 +1,20 @@
+{
+  "id": "RVG-0007194",
+  "title": "Golf Classic",
+  "year": 1993,
+  "developer": "Unexpected Development",
+  "releases": [
+    {
+      "id": "RVR-0007296",
+      "system": "gb",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Golf Classic (Europe) (SGB Enhanced)",
+          "hash": "4b49017d182635c587ef2e3001769785",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

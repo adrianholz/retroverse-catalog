@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0006851",
+  "title": "4-in-1 Fun Pak",
+  "developer": "Beam Software",
+  "releases": [
+    {
+      "id": "RVR-0006898",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "4-in-1 Fun Pak (Japan)",
+          "hash": "f1724349b22aa4f3a3e6c30d97117040",
+          "source": "libretro-database"
+        },
+        {
+          "name": "4-in-1 Fun Pak (USA, Europe)",
+          "hash": "b8d609b5dbac6a2dae6087fd9feec196",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

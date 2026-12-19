@@ -1,0 +1,38 @@
+{
+  "id": "RVG-0005130",
+  "title": "Shin Megami Tensei",
+  "year": 1992,
+  "developer": "Atlus",
+  "releases": [
+    {
+      "id": "RVR-0005166",
+      "system": "snes",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Shin Megami Tensei (Japan)",
+          "hash": "9055814b1782cadd538c78ae773826b8",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shin Megami Tensei (Japan) (Rev 1)",
+          "hash": "2da54797ddf350a71e170110553ed8a5",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0012053",
+      "system": "gba",
+      "year": 2003,
+      "versions": [
+        {
+          "name": "Shin Megami Tensei (Japan)",
+          "hash": "25b2d758e9abc435441414aab6d43431",
+          "serial": "AAUJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

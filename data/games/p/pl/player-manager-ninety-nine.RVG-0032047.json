@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032047",
+  "title": "Player Manager Ninety Nine",
+  "releases": [
+    {
+      "id": "RVR-0032711",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Player Manager Ninety Nine (Europe)",
+          "serial": "SLES-01346",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Player Manager Ninety Nine (Germany)",
+          "serial": "SLES-01766",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Player Manager Ninety Nine (UK)",
+          "serial": "SLES-02132",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

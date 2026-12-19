@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0028810",
+  "title": "The Crow - City of Angels",
+  "releases": [
+    {
+      "id": "RVR-0029474",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Crow, The - City of Angels (Europe)",
+          "serial": "SLES-00279",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crow, The - City of Angels (Germany)",
+          "serial": "SLES-00648",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crow, The - City of Angels (Japan)",
+          "serial": "SLPS-00769",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crow, The - City of Angels (USA)",
+          "serial": "SLUS-00242",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

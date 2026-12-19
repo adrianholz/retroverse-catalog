@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0035241",
+  "title": "Disney-Pixar Cars - Mater-National Championship",
+  "releases": [
+    {
+      "id": "RVR-0035905",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Disney-Pixar Cars - Mater-National Championship (Europe) (Fr,Nl)",
+          "serial": "SLES-55026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars - Mater-National Championship (Europe, Australia)",
+          "serial": "SLES-55025",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars - Mater-National Championship (Scandinavia) (En,Sv,No,Da)",
+          "serial": "SLES-55030",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Disney-Pixar Cars - Mater-National Championship (USA, Canada)",
+          "serial": "SLUS-21637",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

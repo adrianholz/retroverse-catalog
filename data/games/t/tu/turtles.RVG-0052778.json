@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0052778",
+  "title": "Turtles",
+  "year": 1983,
+  "developer": "Magnavox",
+  "releases": [
+    {
+      "id": "RVR-0053669",
+      "system": "odyssey2",
+      "year": 1983,
+      "versions": [
+        {
+          "name": "Turtles (Europe)",
+          "hash": "817d89146f3b9914e7d502212917cc23",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Turtles (USA)",
+          "hash": "07737e70c041742dbcd8c52efda4edab",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

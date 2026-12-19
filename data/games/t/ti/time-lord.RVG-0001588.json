@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0001588",
+  "title": "Time Lord",
+  "year": 1990,
+  "developer": "Rare",
+  "releases": [
+    {
+      "id": "RVR-0001588",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Time Lord (Europe)",
+          "hash": "c6809fa829814a356446ce0b36f60ebf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Lord (USA)",
+          "hash": "8b179585fd5d6d7f4ecaa9196381a46d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

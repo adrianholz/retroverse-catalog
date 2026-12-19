@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0004226",
+  "title": "Go Go Ackman",
+  "year": 1994,
+  "developer": "Banpresto",
+  "releases": [
+    {
+      "id": "RVR-0004252",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Go Go Ackman (Japan)",
+          "hash": "698ec39014f45d1ecea6ecc7d5223664",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0007287",
+      "system": "gb",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Go Go Ackman (Japan) (SGB Enhanced)",
+          "hash": "d6665854fdfe6d6d34c03b56d641d193",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041047",
+  "title": "Falling Skies - The Game",
+  "releases": [
+    {
+      "id": "RVR-0041711",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Falling Skies - The Game (Brazil) (En,Pt)",
+          "serial": "BLUS-31516",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Falling Skies - The Game (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-02041",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Falling Skies - The Game (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31195",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

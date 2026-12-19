@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0018329",
+  "title": "Kingdom Hearts 3D - Dream Drop Distance",
+  "releases": [
+    {
+      "id": "RVR-0018580",
+      "system": "n3ds",
+      "versions": [
+        {
+          "name": "Kingdom Hearts 3D - Dream Drop Distance (Europe) (En,Fr,De)",
+          "serial": "CTR-P-AKHP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Hearts 3D - Dream Drop Distance (Japan)",
+          "serial": "CTR-P-AKHJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kingdom Hearts 3D - Dream Drop Distance (USA) (En,Fr)",
+          "serial": "CTR-P-AKHE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

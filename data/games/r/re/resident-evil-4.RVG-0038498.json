@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0038498",
+  "title": "Resident Evil 4",
+  "releases": [
+    {
+      "id": "RVR-0039162",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Resident Evil 4 (Asia)",
+          "serial": "SLAJ-25073",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 4 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-53702",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 4 (Germany) (En,Fr,De,Es,It)",
+          "serial": "SLES-53756",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Resident Evil 4 (USA)",
+          "serial": "SLUS-21134, SLUS-21134GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

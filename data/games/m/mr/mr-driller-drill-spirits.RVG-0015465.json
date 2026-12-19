@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015465",
+  "title": "Mr. Driller - Drill Spirits",
+  "releases": [
+    {
+      "id": "RVR-0015715",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Mr. Driller - Drill Spirits (Europe)",
+          "serial": "ADRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Driller - Drill Spirits (Japan)",
+          "serial": "ADRJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mr. Driller - Drill Spirits (USA)",
+          "serial": "ADRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

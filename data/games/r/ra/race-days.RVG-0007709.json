@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007709",
+  "title": "Race Days",
+  "year": 1994,
+  "developer": "Gremlin Interactive",
+  "releases": [
+    {
+      "id": "RVR-0007871",
+      "system": "gb",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Race Days (Europe)",
+          "hash": "b65938f85944bda47e59c123537abea0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Race Days (USA)",
+          "hash": "4e4d51039cce43b11f51191dc7a6bcd9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

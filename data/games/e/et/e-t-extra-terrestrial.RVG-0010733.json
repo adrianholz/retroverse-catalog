@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010733",
+  "title": "E.T. - The Extra-Terrestrial",
+  "year": 2001,
+  "developer": "Fluid Studios",
+  "releases": [
+    {
+      "id": "RVR-0010964",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "E.T. - The Extra-Terrestrial (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "85f8893a2c07ead2a164f823d665f415",
+          "serial": "AETP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "E.T. - The Extra-Terrestrial (USA)",
+          "hash": "d8b6d1af6d00558c3bb33d81ad18c483",
+          "serial": "AETE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

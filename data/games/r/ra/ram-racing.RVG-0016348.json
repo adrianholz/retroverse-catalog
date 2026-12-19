@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016348",
+  "title": "Ram Racing",
+  "releases": [
+    {
+      "id": "RVR-0016598",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Ram Racing (Europe) (En,Fr,De,Es,It)",
+          "serial": "TRRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ram Racing (USA) (En,Fr,Es)",
+          "serial": "TRRE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

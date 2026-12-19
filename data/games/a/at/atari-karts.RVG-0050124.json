@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0050124",
+  "title": "Atari Karts",
+  "year": 1995,
+  "developer": "Miracle Designs",
+  "releases": [
+    {
+      "id": "RVR-0050912",
+      "system": "jaguar",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Atari Karts (World)",
+          "hash": "33bb6d4d2aa39989e9aa650e4cbeee88",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Atari Karts (World)",
+          "hash": "cb492f093cd9e22a913d158741e8f00a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

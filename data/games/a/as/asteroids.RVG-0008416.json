@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0008416",
+  "title": "Asteroids",
+  "developer": "Syrox Developments, Ltd.",
+  "releases": [
+    {
+      "id": "RVR-0008609",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Asteroids (USA, Europe) (GB Compatible)",
+          "hash": "cfac8209d5119235f678303dfb3cc0f2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Asteroids (World) (ModRetro Chromatic)",
+          "hash": "0261ef53aa352b3df31d43eb58278008",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

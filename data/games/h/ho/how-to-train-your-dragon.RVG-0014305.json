@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0014305",
+  "title": "How to Train Your Dragon",
+  "releases": [
+    {
+      "id": "RVR-0014555",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "How to Train Your Dragon (Europe) (En,Fr)",
+          "serial": "BHDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "How to Train Your Dragon (Europe) (Es,It)",
+          "serial": "BHDX",
+          "source": "libretro-database"
+        },
+        {
+          "name": "How to Train Your Dragon (USA) (En,Fr)",
+          "serial": "BHDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

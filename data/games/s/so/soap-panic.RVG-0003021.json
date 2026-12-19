@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0003021",
+  "title": "Soap Panic",
+  "releases": [
+    {
+      "id": "RVR-0003021",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Soap Panic (Japan) (Unl)",
+          "hash": "2e20fa88084510aeb952d907e9e2f88e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Soap Panic (Japan) (v1.1) (Unl)",
+          "hash": "47aad84147910d633e95ca9274a06924",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

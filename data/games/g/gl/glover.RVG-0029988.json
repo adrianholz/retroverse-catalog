@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029988",
+  "title": "Glover",
+  "releases": [
+    {
+      "id": "RVR-0030652",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Glover (Europe) (En,Fr,De,It)",
+          "serial": "SLES-02213",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Glover (USA)",
+          "serial": "SLUS-00890",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

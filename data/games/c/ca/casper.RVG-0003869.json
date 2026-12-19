@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0003869",
+  "title": "Casper",
+  "year": 1996,
+  "developer": "Interplay Productions",
+  "releases": [
+    {
+      "id": "RVR-0003888",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Casper (Europe)",
+          "hash": "915d7368e777da1f4356fe0d7c71af39",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Casper (USA)",
+          "hash": "01d9fc846d4d979435ad71d062a5c658",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

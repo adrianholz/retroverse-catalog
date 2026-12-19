@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019657",
+  "title": "Mat Hoffman's Pro BMX 2",
+  "releases": [
+    {
+      "id": "RVR-0019908",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Mat Hoffman's Pro BMX 2 (Europe)",
+          "serial": "DL-DOL-GMHP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mat Hoffman's Pro BMX 2 (France)",
+          "serial": "DL-DOL-GMHF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mat Hoffman's Pro BMX 2 (USA)",
+          "serial": "DL-DOL-GMHE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

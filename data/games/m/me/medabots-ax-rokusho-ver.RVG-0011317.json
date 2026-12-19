@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0011317",
+  "title": "Medabots AX - Rokusho Ver.",
+  "year": 2002,
+  "developer": "Natsume",
+  "releases": [
+    {
+      "id": "RVR-0011556",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Medabots AX - Rokusho Ver. (Europe) (En,Fr,De,Es,It)",
+          "hash": "a6e3e17f96065a33c8ad3b540583fb64",
+          "serial": "AK9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medabots AX - Rokusho Ver. (Europe) (En,Fr,De,Es,It) (Virtual Console)",
+          "hash": "898100fd892e820942867d94939f8505",
+          "serial": "AK9P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medabots AX - Rokusho Ver. (USA)",
+          "hash": "08a002ca5de6e28726c3d17644137b23",
+          "serial": "AK9E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Medabots AX - Rokusho Ver. (USA) (Virtual Console)",
+          "hash": "8fef2a90bef400616bfe5788d1c68f09",
+          "serial": "AK9E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

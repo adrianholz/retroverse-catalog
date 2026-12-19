@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0027796",
+  "title": "US Shenmue",
+  "releases": [
+    {
+      "id": "RVR-0028460",
+      "system": "dreamcast",
+      "versions": [
+        {
+          "name": "US Shenmue (Japan) (En,Ja) (Disc 1)",
+          "serial": "HDR-0156",
+          "source": "libretro-database"
+        },
+        {
+          "name": "US Shenmue (Japan) (En,Ja) (Disc 2)",
+          "serial": "HDR-0156",
+          "source": "libretro-database"
+        },
+        {
+          "name": "US Shenmue (Japan) (En,Ja) (Disc 3)",
+          "serial": "HDR-0156",
+          "source": "libretro-database"
+        },
+        {
+          "name": "US Shenmue (Japan) (En,Ja) (Shenmue Passport)",
+          "serial": "HDR-0156",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

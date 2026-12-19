@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0034614",
+  "title": "Burnout Revenge",
+  "releases": [
+    {
+      "id": "RVR-0035278",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Burnout Revenge (Asia)",
+          "serial": "SLAJ-25066",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout Revenge (Europe) (Es,It,Nl,Sv,Fi)",
+          "serial": "SLES-53506",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout Revenge (Europe, Australia) (En,Fr,De)",
+          "serial": "SLES-53507",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout Revenge (Japan)",
+          "serial": "SLPM-66108, SLPM-66652",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout Revenge (Korea)",
+          "serial": "SLKA-25304",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Burnout Revenge (USA, Canada)",
+          "serial": "SLUS-21242, SLUS-21242GH, SLUS-21242P3F, SLUS-27013F",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

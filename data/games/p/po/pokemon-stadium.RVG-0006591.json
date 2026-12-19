@@ -1,0 +1,75 @@
+{
+  "id": "RVG-0006591",
+  "title": "Pokemon Stadium",
+  "year": 1998,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0006637",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Pokemon Stadium (Europe)",
+          "hash": "2859090d78581e0925a3af8045e81e4b",
+          "serial": "NPOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Stadium (Europe) (Rev 1)",
+          "hash": "31ee2de8e65e30f5934c450dbaa924f0",
+          "serial": "NPOP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Stadium (France)",
+          "hash": "0e85a098d0f0e8a7eb572a69612a6873",
+          "serial": "NPOF",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Stadium (Germany)",
+          "hash": "24be2ccb0dea0755908c02bf67e22fe5",
+          "serial": "NPOD",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Stadium (Italy)",
+          "hash": "a81321759af38beb30a40fdaca2ea22a",
+          "serial": "NPOI",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Stadium (Japan)",
+          "hash": "c46e087d966a35095df96799b0b4ffae",
+          "serial": "CPSJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Stadium (Spain)",
+          "hash": "d14a499bc4e324974eae3e42dec58625",
+          "serial": "NPOS",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Stadium (USA)",
+          "hash": "ed1378bc12115f71209a77844965ba50",
+          "serial": "NPOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Stadium (USA) (Rev 1)",
+          "hash": "40e03eda831c01e0a12294287fd240e2",
+          "serial": "NPOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Stadium (USA) (Rev 2)",
+          "hash": "6dc6820cef755fc1253d06df45c9bd2a",
+          "serial": "NPOE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040592",
+  "title": "Bayonetta",
+  "releases": [
+    {
+      "id": "RVR-0041256",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Bayonetta (Europe) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLES-00599",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bayonetta (Japan, Asia) (En,Ja,Fr,De,Es,It) (v01.00)",
+          "serial": "BCKS-10100, BLAS-50164, BLJM-60174",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bayonetta (Japan, Korea) (En,Ja,Fr,De,Es,It) (v02.00)",
+          "serial": "BCKS-10139, BLJM-55016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bayonetta (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLUS-30367",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

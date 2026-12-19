@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0032177",
+  "title": "Puchi Carat",
+  "releases": [
+    {
+      "id": "RVR-0032841",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Puchi Carat (Europe)",
+          "serial": "SLES-02070",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puchi Carat (Japan)",
+          "serial": "SLPM-86545, SLPS-01435",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

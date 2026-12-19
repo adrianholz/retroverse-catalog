@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0005782",
+  "title": "World Heroes",
+  "year": 1993,
+  "developer": "Sunsoft",
+  "releases": [
+    {
+      "id": "RVR-0005826",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "World Heroes (Europe)",
+          "hash": "8a5ea6e6f32295721f587ae81e965482",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Heroes (Japan)",
+          "hash": "fb8f93519a7aca817b93b331bfe012d2",
+          "source": "libretro-database"
+        },
+        {
+          "name": "World Heroes (USA)",
+          "hash": "082862713dc4664a53426cd75971079c",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

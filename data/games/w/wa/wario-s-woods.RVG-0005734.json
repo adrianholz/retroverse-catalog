@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005734",
+  "title": "Wario's Woods",
+  "year": 1994,
+  "developer": "Nintendo R&D1 / Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0005777",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Wario's Woods (Europe)",
+          "hash": "1b559446ce5caf763bd10f133ad58d25",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wario's Woods (USA)",
+          "hash": "f5c1bd28f88529473ab205b3f364def8",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

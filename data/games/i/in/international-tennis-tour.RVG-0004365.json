@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0004365",
+  "title": "International Tennis Tour",
+  "year": 1993,
+  "developer": "Loriciels",
+  "releases": [
+    {
+      "id": "RVR-0004393",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "International Tennis Tour (Europe)",
+          "hash": "55ccb28e6a7764d69d0500383e897002",
+          "source": "libretro-database"
+        },
+        {
+          "name": "International Tennis Tour (Japan) (En)",
+          "hash": "08f5f1736968581949716e1d180bd132",
+          "source": "libretro-database"
+        },
+        {
+          "name": "International Tennis Tour (USA)",
+          "hash": "7eff7dddd0c944359b95c90f4c4a915d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

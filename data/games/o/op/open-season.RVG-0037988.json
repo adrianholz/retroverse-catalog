@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037988",
+  "title": "Open Season",
+  "releases": [
+    {
+      "id": "RVR-0038652",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Open Season (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)",
+          "serial": "SLES-54316",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Open Season (Europe) (En,Fr,Es,Nl)",
+          "serial": "SLES-54310",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Open Season (USA)",
+          "serial": "SLUS-21467",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

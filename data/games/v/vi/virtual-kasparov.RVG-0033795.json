@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033795",
+  "title": "Virtual Kasparov",
+  "releases": [
+    {
+      "id": "RVR-0034459",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Virtual Kasparov (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "SLES-03288",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtual Kasparov (USA) (En,Fr,Es)",
+          "serial": "SLUS-01341",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "RVG-0022459",
+  "title": "G-LOC - Air Battle",
+  "year": 1990,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022718",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "G-LOC - Air Battle (Europe, Brazil) (En)",
+          "hash": "7ccd2885039eb291e5ef8789173b4e13",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023467",
+      "system": "gamegear",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "G-LOC - Air Battle (Japan)",
+          "hash": "28962f99e33c4f7fb8e513b539fb28f0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "G-LOC - Air Battle (Japan) (Rev 1)",
+          "hash": "d8c531467266d86139d0ec4d3cc79439",
+          "source": "libretro-database"
+        },
+        {
+          "name": "G-LOC - Air Battle (USA, Europe, Brazil) (En)",
+          "hash": "ec61986c03b1bb9c1862bddd6432bf26",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

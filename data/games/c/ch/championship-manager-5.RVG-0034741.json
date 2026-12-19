@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0034741",
+  "title": "Championship Manager 5",
+  "releases": [
+    {
+      "id": "RVR-0035405",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Championship Manager 5 (Europe, Australia) (En,Sv,No,Da)",
+          "serial": "SLES-53027",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Championship Manager 5 (Portugal)",
+          "serial": "SLES-53223",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Championship Manager 5 (Spain)",
+          "serial": "SLES-53224",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

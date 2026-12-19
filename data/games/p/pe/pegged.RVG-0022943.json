@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0022943",
+  "title": "Pegged",
+  "releases": [
+    {
+      "id": "RVR-0023218",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Pegged (World) (v1.00) (Aftermarket) (Unl)",
+          "hash": "c7573f90adfbb06ee9d108e7b1652ca5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pegged (World) (v1.02) (Aftermarket) (Unl)",
+          "hash": "dc5d65d6ead53f371c348676987d2afb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pegged (World) (v1.02b) (Aftermarket) (Unl)",
+          "hash": "15661d0b9422a358e9028c91cf5c7bcb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0000514",
+  "title": "Fester's Quest",
+  "year": 1989,
+  "developer": "Sunsoft",
+  "releases": [
+    {
+      "id": "RVR-0000514",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Fester's Quest (Europe)",
+          "hash": "5de24cd5374ba0937bd8a8152eaa669d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fester's Quest (Europe) (Rev 1)",
+          "hash": "23e966eebc1b39413de25101f329798d",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fester's Quest (USA)",
+          "hash": "4f2fb7724e7f69b4a5e651b1e43432ad",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

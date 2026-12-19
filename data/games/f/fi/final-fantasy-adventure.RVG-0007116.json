@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007116",
+  "title": "Final Fantasy Adventure",
+  "year": 1991,
+  "developer": "Square",
+  "releases": [
+    {
+      "id": "RVR-0007213",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Final Fantasy Adventure (USA)",
+          "hash": "24cd3bdf490ef2e1aa6a8af380eccd78",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy Adventure (World) (Collection of Mana)",
+          "hash": "8c1c4b2e451fb7d695441b9be03e4d30",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

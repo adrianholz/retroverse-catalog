@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0009426",
+  "title": "Top Gear Pocket",
+  "year": 1999,
+  "developer": "Vision Works",
+  "releases": [
+    {
+      "id": "RVR-0009647",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Top Gear Pocket (Japan) (En) (Rumble Version)",
+          "hash": "b3f1a058f5702384af5e5d79ee855824",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Gear Pocket (USA) (Rumble Version)",
+          "hash": "809251d6205bc712211fbcab55190a3a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

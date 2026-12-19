@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0005680",
+  "title": "Ultima - Runes of Virtue II",
+  "year": 1994,
+  "developer": "Origin Systems",
+  "releases": [
+    {
+      "id": "RVR-0005722",
+      "system": "snes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Ultima - Runes of Virtue II (USA)",
+          "hash": "27968dfca9cbca44b2d233083ec765ea",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0008165",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "Ultima - Runes of Virtue II (USA)",
+          "hash": "15cd267d7805fe9f1769e9644a9cec2e",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0002684",
+  "title": "Musical Quest",
+  "releases": [
+    {
+      "id": "RVR-0002684",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Musical Quest (World) (En,Fi) (Proto 3) (PAL) (Aftermarket) (Unl)",
+          "hash": "ba065992cd7130e8dcf67c3457d96b47",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Musical Quest (World) (Proto 1) (NTSC) (Aftermarket) (Unl)",
+          "hash": "3eecb6bcd61e55ca86d4ae87bf9edcbf",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Musical Quest (World) (Proto 1) (PAL) (Aftermarket) (Unl)",
+          "hash": "35293fa489826a535acde2aae1222717",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Musical Quest (World) (Proto 2) (NTSC) (Aftermarket) (Unl)",
+          "hash": "2b4b3117e190cd075dce7a6d77febecb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

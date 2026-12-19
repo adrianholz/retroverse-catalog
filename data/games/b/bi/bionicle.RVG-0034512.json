@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034512",
+  "title": "Bionicle",
+  "releases": [
+    {
+      "id": "RVR-0035176",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Bionicle (Europe) (En,Fr,De,Es,It,Da)",
+          "serial": "SLES-51956",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Bionicle (USA)",
+          "serial": "SLUS-20818",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

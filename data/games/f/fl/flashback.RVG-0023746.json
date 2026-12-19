@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023746",
+  "title": "Flashback",
+  "year": 1993,
+  "developer": "U.S. Gold",
+  "releases": [
+    {
+      "id": "RVR-0024229",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Flashback (Europe) (En,Fr)",
+          "hash": "afe56361b8bbe014dee830baffa8257d",
+          "serial": "T-79066-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Flashback (Japan)",
+          "hash": "8fa191c0920db05a0e74d49ace265769",
+          "serial": "T-15083",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

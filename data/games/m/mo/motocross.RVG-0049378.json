@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0049378",
+  "title": "Motocross",
+  "releases": [
+    {
+      "id": "RVR-0050082",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Motocross (Europe) (Quelle)",
+          "hash": "a20b7abbcdf90fbc29ac0fafa195bd12",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Motocross (Europe) (Suntek)",
+          "hash": "f5a2f6efa33a3e5541bc680e9dc31d5b",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

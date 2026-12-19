@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0003493",
+  "title": "Othello",
+  "year": 1986,
+  "developer": "HAL Laboratory",
+  "releases": [
+    {
+      "id": "RVR-0003501",
+      "system": "fds",
+      "year": 1986,
+      "versions": [
+        {
+          "name": "Othello (Japan) (DV 2)",
+          "hash": "907f107fce9fe854c55827e9d0d72df5",
+          "serial": "OTH",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Othello (Japan) (DV 3, 5) (Disk Writer)",
+          "hash": "110b8b96eb9a47ba782b71ff6d34c535",
+          "serial": "OTH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004665",
+  "title": "MechWarrior 3050",
+  "year": 1995,
+  "developer": "Malibu Games",
+  "releases": [
+    {
+      "id": "RVR-0004694",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "MechWarrior 3050 (Europe)",
+          "hash": "b2c93e20065b90873d10949e810da5e5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "MechWarrior 3050 (USA)",
+          "hash": "eacf64068aa69a47a82d110f074ff4c6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

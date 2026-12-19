@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0052453",
+  "title": "Buzz Bombers",
+  "developer": "Mattel Electronics",
+  "releases": [
+    {
+      "id": "RVR-0053315",
+      "system": "intellivision",
+      "versions": [
+        {
+          "name": "Buzz Bombers (USA, Europe)",
+          "hash": "0032f034ed1d761d1f0dff79115fec78",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Buzz Bombers (USA, Europe) (Intellivision Lives!)",
+          "hash": "2b928547d16f0ebc08e7b310e170d000",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

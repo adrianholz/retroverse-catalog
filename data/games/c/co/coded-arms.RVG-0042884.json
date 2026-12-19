@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0042884",
+  "title": "Coded Arms",
+  "year": 2005,
+  "releases": [
+    {
+      "id": "RVR-0043548",
+      "system": "psp",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Coded Arms (Asia) (En,Ja)",
+          "serial": "ULAS-42009",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Coded Arms (Europe) (En,Fr,De,Es,It)",
+          "serial": "ULES-00124",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Coded Arms (Japan) (En,Ja)",
+          "serial": "ULJM-05024",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Coded Arms (USA)",
+          "serial": "ULUS-10019",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

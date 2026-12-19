@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0033478",
+  "title": "Tiny Tank",
+  "releases": [
+    {
+      "id": "RVR-0034142",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Tiny Tank (Europe)",
+          "serial": "SCES-01338",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiny Tank (France)",
+          "serial": "SCES-02072",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiny Tank (Germany)",
+          "serial": "SCES-02073",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiny Tank (Italy)",
+          "serial": "SCES-02074",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiny Tank (Spain)",
+          "serial": "SCES-02075",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tiny Tank (USA)",
+          "serial": "SCUS-94427",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

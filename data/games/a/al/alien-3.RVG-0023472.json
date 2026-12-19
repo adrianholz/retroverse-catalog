@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0023472",
+  "title": "Alien 3",
+  "developer": "Probe Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0023893",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "Alien 3 (USA, Europe)",
+          "hash": "f9e32be60028206b3716f64f2ba0ab00",
+          "serial": "T-081096-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Alien 3 (USA, Europe) (Rev A)",
+          "hash": "793b92cd4a66921db6ca4f582a690db5",
+          "serial": "T--81096-01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

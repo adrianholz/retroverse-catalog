@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038292",
+  "title": "PrintFan",
+  "releases": [
+    {
+      "id": "RVR-0038956",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "PrintFan (Japan) (v1.00)",
+          "serial": "SLPM-62025",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PrintFan (Japan) (v2.00)",
+          "serial": "SLPM-62025",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

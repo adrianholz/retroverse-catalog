@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0003709",
+  "title": "Another World",
+  "year": 1993,
+  "developer": "Delphine Software International",
+  "releases": [
+    {
+      "id": "RVR-0003723",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Another World (Europe)",
+          "hash": "9075cb9a818c85b477a4f496fd529bed",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023903",
+      "system": "megadrive",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Another World (Europe)",
+          "hash": "8cc928edf09159401618e273028216ea",
+          "serial": "T-70106-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

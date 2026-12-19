@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0041709",
+  "title": "Ninja Gaiden Sigma 2",
+  "releases": [
+    {
+      "id": "RVR-0042373",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Ninja Gaiden Sigma 2 (Asia)",
+          "serial": "BLAS-50160",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Gaiden Sigma 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "BLES-00736",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Gaiden Sigma 2 (Japan)",
+          "serial": "BLJM-60168",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Gaiden Sigma 2 (Korea)",
+          "serial": "BLKS-20170",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Gaiden Sigma 2 (USA) (En,Ja,Fr,De,Es,It)",
+          "serial": "BLUS-30380",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

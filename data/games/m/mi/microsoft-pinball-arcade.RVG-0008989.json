@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008989",
+  "title": "Microsoft Pinball Arcade",
+  "year": 2001,
+  "developer": "Saffire",
+  "releases": [
+    {
+      "id": "RVR-0009204",
+      "system": "gbc",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Microsoft Pinball Arcade (Europe)",
+          "hash": "49bc624c902fcb2e4892e5c823c987d0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Microsoft Pinball Arcade (USA)",
+          "hash": "31f7a606b52e8d10fc010b4efe9fb514",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

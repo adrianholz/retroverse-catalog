@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0002710",
+  "title": "Nessy the NES Robot",
+  "releases": [
+    {
+      "id": "RVR-0002710",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Nessy the NES Robot (World) (Demo 1) (Byte-Off 2019) (Aftermarket) (Unl)",
+          "hash": "bce1aa9181277586c602130d514ecbce",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nessy the NES Robot (World) (Demo 2) (Aftermarket) (Unl)",
+          "hash": "e2e4d61892cc274575a09beee06b7ce7",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nessy the NES Robot (World) (v1.25) (Aftermarket) (Unl)",
+          "hash": "ccd4e30108382b1d9c395c4a7fe08ab6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Nessy the NES Robot (World) (v1.30) (Aftermarket) (Unl)",
+          "hash": "5ec9904fe3cca3a91a32579be2b39526",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

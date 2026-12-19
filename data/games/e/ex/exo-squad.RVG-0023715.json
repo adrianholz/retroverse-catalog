@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023715",
+  "title": "Exo Squad",
+  "year": 1995,
+  "developer": "Playmates Interactive",
+  "releases": [
+    {
+      "id": "RVR-0024192",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Exo Squad (Europe)",
+          "hash": "d3b8d025b4273f7c9e8b81c11d5bcd93",
+          "serial": "T-132026-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Exo Squad (USA)",
+          "hash": "3297aed1b8bb83cca67bc2e24f84414a",
+          "serial": "T-132026-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

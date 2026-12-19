@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006553",
+  "title": "NFL Quarterback Club 2000",
+  "year": 1999,
+  "developer": "Acclaim Studios Austin",
+  "releases": [
+    {
+      "id": "RVR-0006599",
+      "system": "n64",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "NFL Quarterback Club 2000 (Europe)",
+          "hash": "75c0121d84915bf5c1fbd389cf9f9c17",
+          "serial": "NQBP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "NFL Quarterback Club 2000 (USA)",
+          "hash": "ec18e3131040842e32ebab66c7496ebd",
+          "serial": "NQBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0026566",
+  "title": "Sega Touring Car Championship",
+  "releases": [
+    {
+      "id": "RVR-0027230",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Sega Touring Car Championship (Europe)",
+          "serial": "MK81216-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Touring Car Championship (Japan)",
+          "serial": "GS-9164",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sega Touring Car Championship (USA)",
+          "serial": "81216",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

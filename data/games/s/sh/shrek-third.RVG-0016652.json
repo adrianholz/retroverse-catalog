@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0016652",
+  "title": "Shrek the Third",
+  "releases": [
+    {
+      "id": "RVR-0016902",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Shrek the Third (Europe)",
+          "serial": "A3SP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Shrek the Third (USA)",
+          "serial": "A3SE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

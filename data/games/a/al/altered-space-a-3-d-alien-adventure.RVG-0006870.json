@@ -1,0 +1,30 @@
+{
+  "id": "RVG-0006870",
+  "title": "Altered Space - A 3-D Alien Adventure",
+  "year": 1991,
+  "developer": "Software Creations",
+  "releases": [
+    {
+      "id": "RVR-0006925",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Altered Space - A 3-D Alien Adventure (Europe)",
+          "hash": "b4ab37ee420c11285be1c634c34f5726",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Altered Space - A 3-D Alien Adventure (Japan) (En)",
+          "hash": "3208cc9ee33a163cd7cad242db3e1f4a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Altered Space - A 3-D Alien Adventure (USA)",
+          "hash": "012ee0a196c03cca91a43a9eadbecfb6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

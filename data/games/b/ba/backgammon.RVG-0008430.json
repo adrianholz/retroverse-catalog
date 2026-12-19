@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0008430",
+  "title": "Backgammon",
+  "developer": "Altron",
+  "releases": [
+    {
+      "id": "RVR-0008623",
+      "system": "gbc",
+      "versions": [
+        {
+          "name": "Backgammon (Europe) (En,Fr,De,Es) (GB Compatible)",
+          "hash": "ff1b35a16b0eca8e1fb10af164e66421",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Backgammon (Japan) (GB Compatible)",
+          "hash": "d14c8cbcca2510a3c92107312999bebc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

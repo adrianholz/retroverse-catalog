@@ -1,0 +1,31 @@
+{
+  "id": "RVG-0022513",
+  "title": "Land of Illusion Starring Mickey Mouse",
+  "year": 1993,
+  "developer": "SEGA",
+  "releases": [
+    {
+      "id": "RVR-0022775",
+      "system": "mastersystem",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Land of Illusion Starring Mickey Mouse (Europe, Brazil) (En)",
+          "hash": "07fac1d61bc20cf6eb298f66ec2ffe49",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023531",
+      "system": "gamegear",
+      "versions": [
+        {
+          "name": "Land of Illusion Starring Mickey Mouse (USA, Europe, Brazil) (En)",
+          "hash": "4f423e63523bafdc7311d790850ace58",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

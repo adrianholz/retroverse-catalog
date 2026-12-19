@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025584",
+  "title": "Wonder Dog",
+  "releases": [
+    {
+      "id": "RVR-0026248",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Wonder Dog (Europe)",
+          "serial": "4428",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wonder Dog (Japan)",
+          "serial": "T-60074",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wonder Dog (USA)",
+          "serial": "T-6402",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

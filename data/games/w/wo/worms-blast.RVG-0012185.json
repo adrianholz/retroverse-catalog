@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0012185",
+  "title": "Worms Blast",
+  "year": 2002,
+  "developer": "Fluid Studios",
+  "releases": [
+    {
+      "id": "RVR-0012435",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Worms Blast (Europe) (En,Fr,De,Es,It)",
+          "hash": "caf46477c33a49dacf2d08aed205909b",
+          "serial": "AWBP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Worms Blast (World) (En,Fr,De,Es,It) (Evercade)",
+          "hash": "5b3fe36c1893e41b7a0df26765e190cd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

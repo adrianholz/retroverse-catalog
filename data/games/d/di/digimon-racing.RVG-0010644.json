@@ -1,0 +1,33 @@
+{
+  "id": "RVG-0010644",
+  "title": "Digimon Racing",
+  "year": 2004,
+  "developer": "Griptonite Games",
+  "releases": [
+    {
+      "id": "RVR-0010873",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Digimon Racing (Europe) (En,Fr,De,Es,It)",
+          "hash": "2af323f1b5a498d3060b5b8fb94410ed",
+          "serial": "BDGP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Digimon Racing (Japan)",
+          "hash": "bc1769f39636fca6e05efdf0b2431b35",
+          "serial": "BDJJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Digimon Racing (USA) (En,Fr,De,Es,It)",
+          "hash": "0b8e817c956bf56035c3a5c73174f81b",
+          "serial": "BDGE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

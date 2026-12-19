@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0042698",
+  "title": "Astonishia Story",
+  "releases": [
+    {
+      "id": "RVR-0043362",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Astonishia Story (Europe)",
+          "serial": "ULES-00363",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Astonishia Story (Japan)",
+          "serial": "ULJM-05176",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Astonishia Story (Korea)",
+          "serial": "ULKS-46021",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Astonishia Story (USA)",
+          "serial": "ULUS-10083",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

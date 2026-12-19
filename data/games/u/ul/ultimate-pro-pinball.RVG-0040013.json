@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040013",
+  "title": "Ultimate Pro Pinball",
+  "releases": [
+    {
+      "id": "RVR-0040677",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Ultimate Pro Pinball (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SLES-53508",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ultimate Pro Pinball (Japan)",
+          "serial": "SLPM-62698",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

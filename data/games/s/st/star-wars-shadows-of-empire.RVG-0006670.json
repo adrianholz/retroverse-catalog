@@ -1,0 +1,45 @@
+{
+  "id": "RVG-0006670",
+  "title": "Star Wars - Shadows of the Empire",
+  "year": 1996,
+  "developer": "LucasArts",
+  "releases": [
+    {
+      "id": "RVR-0006716",
+      "system": "n64",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Star Wars - Shadows of the Empire (Europe)",
+          "hash": "591cf8e672c9cc0fe9c871cc56dcc854",
+          "serial": "NSWP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Shadows of the Empire (USA)",
+          "hash": "5cce8ad5f86e8a373a7525dc4c7e6705",
+          "serial": "NSWE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Shadows of the Empire (USA) (Rev 1)",
+          "hash": "fa635e837275d28fd5a24d5675ba42c8",
+          "serial": "NSWE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Shadows of the Empire (USA) (Rev 2)",
+          "hash": "c7b40352aad8d863d88d51672f9a0087",
+          "serial": "NSWE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Wars - Shadows of the Empire (USA) (Rev 3) (Limited Run Games)",
+          "hash": "4e12b97690897465a27bdf0dda722826",
+          "serial": "NSWE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

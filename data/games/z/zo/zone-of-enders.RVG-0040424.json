@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0040424",
+  "title": "Zone of the Enders",
+  "releases": [
+    {
+      "id": "RVR-0041088",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Zone of the Enders (Europe) (En,Fr,De,It)",
+          "serial": "SLES-50111",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Zone of the Enders (USA)",
+          "serial": "SLUS-20148",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

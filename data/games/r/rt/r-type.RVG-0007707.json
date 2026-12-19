@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0007707",
+  "title": "R-Type",
+  "year": 1989,
+  "developer": "Irem",
+  "releases": [
+    {
+      "id": "RVR-0007869",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "R-Type (Japan) (En)",
+          "hash": "89bdc38fd17a6c969306f756edef8a70",
+          "source": "libretro-database"
+        },
+        {
+          "name": "R-Type (USA, Europe)",
+          "hash": "972dc35b3b2bd0762999b1ae48da94f6",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0049080",
+      "system": "pcengine",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "R-Type (USA)",
+          "hash": "0e0040142b5227f2b85be27364d5ea01",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

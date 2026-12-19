@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040590",
+  "title": "Battlefield Hardline",
+  "releases": [
+    {
+      "id": "RVR-0041254",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Battlefield Hardline (Europe) (En,Fr,De,Es,It,Pl,Ru)",
+          "serial": "BLES-02039",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battlefield Hardline (Japan) (En,Ja)",
+          "serial": "BLJM-61203",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battlefield Hardline (USA) (En,Fr,Es,Pt)",
+          "serial": "BLUS-31440, BLUS-31539",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

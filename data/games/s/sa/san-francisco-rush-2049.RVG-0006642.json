@@ -1,0 +1,26 @@
+{
+  "id": "RVG-0006642",
+  "title": "San Francisco Rush 2049",
+  "year": 2000,
+  "releases": [
+    {
+      "id": "RVR-0006688",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "San Francisco Rush 2049 (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "02b16ac23998f78f09af6513f4acb664",
+          "serial": "NRUP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "San Francisco Rush 2049 (USA)",
+          "hash": "af5be0adff51a8e9c6d771282c295810",
+          "serial": "NRUE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

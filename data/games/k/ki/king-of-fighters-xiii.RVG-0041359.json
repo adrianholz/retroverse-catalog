@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0041359",
+  "title": "The King of Fighters XIII",
+  "releases": [
+    {
+      "id": "RVR-0042023",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "King of Fighters XIII, The (Asia)",
+          "serial": "BLAS-50366",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Fighters XIII, The (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)",
+          "serial": "BLES-01409",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Fighters XIII, The (Japan)",
+          "serial": "BLJS-10147",
+          "source": "libretro-database"
+        },
+        {
+          "name": "King of Fighters XIII, The (USA) (En,Ja,Fr,De,Es,It,Zh,Ko)",
+          "serial": "BLUS-30845",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

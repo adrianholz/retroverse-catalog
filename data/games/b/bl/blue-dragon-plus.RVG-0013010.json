@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0013010",
+  "title": "Blue Dragon Plus",
+  "releases": [
+    {
+      "id": "RVR-0013260",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Blue Dragon Plus (Europe) (En,Fr,De,Es,It)",
+          "serial": "YYBP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blue Dragon Plus (Japan)",
+          "serial": "YYBJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blue Dragon Plus (USA)",
+          "serial": "YYBE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

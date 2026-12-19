@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0039844",
+  "title": "Time Crisis 3",
+  "releases": [
+    {
+      "id": "RVR-0040508",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Time Crisis 3 (Asia)",
+          "serial": "SCAJ-20060",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Crisis 3 (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "SCES-51844",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Crisis 3 (Japan)",
+          "serial": "SLPS-25290",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Crisis 3 (Japan) (Tentou Taikenban)",
+          "serial": "SLPM-60217",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Crisis 3 (Japan) (With GunCon2)",
+          "serial": "SLPS-25289",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Crisis 3 (Korea)",
+          "serial": "SCKA-20015",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Time Crisis 3 (USA)",
+          "serial": "SLUS-20645",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

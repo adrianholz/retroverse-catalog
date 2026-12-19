@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011536",
+  "title": "Over the Hedge - Hammy Goes Nuts!",
+  "year": 2006,
+  "developer": "Vicarious Visions",
+  "releases": [
+    {
+      "id": "RVR-0011775",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Over the Hedge - Hammy Goes Nuts! (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "ec77810214f9b39fdc7fe1f2f1cf5cc3",
+          "serial": "BH7P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Over the Hedge - Hammy Goes Nuts! (USA)",
+          "hash": "691ea58d7b3c1adb7c6e01792bd2d140",
+          "serial": "BH7E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

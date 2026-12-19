@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0024172",
+  "title": "Second Samurai",
+  "year": 1994,
+  "developer": "Vivid Image",
+  "releases": [
+    {
+      "id": "RVR-0024759",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Second Samurai (Europe)",
+          "hash": "333f15e8bc4ecacf168b399a988fe1e7",
+          "serial": "T-113106-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Second Samurai (World) (QUByte Classics)",
+          "hash": "2ea988757c849eb4a875d3a01c75367a",
+          "serial": "T-113106-50",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

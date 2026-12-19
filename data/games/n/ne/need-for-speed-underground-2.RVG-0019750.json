@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0019750",
+  "title": "Need for Speed - Underground 2",
+  "releases": [
+    {
+      "id": "RVR-0020001",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Need for Speed - Underground 2 (Europe, Australia)",
+          "serial": "DL-DOL-GUGP-EUR, DL-DOL-GUGP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Underground 2 (France)",
+          "serial": "DL-DOL-GUGF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Underground 2 (Germany)",
+          "serial": "DL-DOL-GUGD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Underground 2 (Japan)",
+          "serial": "DL-DOL-G2NJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Underground 2 (Latin America)",
+          "serial": "DL-DOL-GUYE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Underground 2 (USA)",
+          "serial": "DL-DOL-GUGE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0005110",
+  "title": "Septentrion",
+  "year": 1993,
+  "developer": "Human Entertainment",
+  "releases": [
+    {
+      "id": "RVR-0005146",
+      "system": "snes",
+      "year": 1993,
+      "versions": [
+        {
+          "name": "Septentrion (Japan)",
+          "hash": "8390060497fa77efff7c1b2fb2ac1ca4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Septentrion (Japan)",
+          "hash": "d01a75b293ca025a3e4054cf6a290659",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

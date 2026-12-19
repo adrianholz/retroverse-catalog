@@ -1,0 +1,55 @@
+{
+  "id": "RVG-0005725",
+  "title": "WWF WrestleMania - The Arcade Game",
+  "year": 1995,
+  "developer": "Sculptured Software",
+  "releases": [
+    {
+      "id": "RVR-0005768",
+      "system": "snes",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "WWF WrestleMania - The Arcade Game (Europe)",
+          "hash": "fb0bec0bbcd24b0e5db937b5690e3434",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF WrestleMania - The Arcade Game (Japan) (En)",
+          "hash": "bcfa10cca3dfcf9b7e4167b1fbae1096",
+          "source": "libretro-database"
+        },
+        {
+          "name": "WWF WrestleMania - The Arcade Game (USA)",
+          "hash": "815629ac8614abe5daf02bdb669595c3",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025030",
+      "system": "megadrive",
+      "versions": [
+        {
+          "name": "WWF WrestleMania - The Arcade Game (USA, Europe)",
+          "hash": "72a02a9eb90740ef618f8fce968c4a1b",
+          "serial": "T-81546-00",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0025678",
+      "system": "sega32x",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "WWF WrestleMania - The Arcade Game (USA)",
+          "hash": "8456cae9975ba6cb041c4ef2be54b1a1",
+          "serial": "T-8110B-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

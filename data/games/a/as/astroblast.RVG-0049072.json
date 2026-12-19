@@ -1,0 +1,28 @@
+{
+  "id": "RVG-0049072",
+  "title": "Astroblast",
+  "developer": "Mattel",
+  "releases": [
+    {
+      "id": "RVR-0049767",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Astroblast (Europe)",
+          "hash": "46e9428848c9ea71a4d8f91ff81ac9cc",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Astroblast (USA)",
+          "hash": "75169c08b56e4e6c36681e599c4d8cc5",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Astroblast (USA) (v1.1)",
+          "hash": "170e7589a48739cfb9cc782cbb0fe25a",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

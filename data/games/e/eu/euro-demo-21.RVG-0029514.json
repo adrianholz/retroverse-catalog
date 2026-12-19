@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0029514",
+  "title": "Euro Demo 21",
+  "releases": [
+    {
+      "id": "RVR-0030178",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Euro Demo 21 (Europe)",
+          "serial": "SCED-00817",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Euro Demo 21 (France)",
+          "serial": "SCED-01114",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

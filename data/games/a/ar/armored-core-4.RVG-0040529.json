@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0040529",
+  "title": "Armored Core 4",
+  "releases": [
+    {
+      "id": "RVR-0041193",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Armored Core 4 (Europe) (En,Fr,It)",
+          "serial": "BLES-00039",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core 4 (Japan) (The Best Collection)",
+          "serial": "BLJM-60062",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core 4 (Japan, Asia)",
+          "serial": "BCAS-20005, BLJM-60012",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Armored Core 4 (USA)",
+          "serial": "BLUS-30027",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

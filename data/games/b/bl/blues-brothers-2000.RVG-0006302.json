@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0006302",
+  "title": "Blues Brothers 2000",
+  "year": 2000,
+  "developer": "Player 1",
+  "releases": [
+    {
+      "id": "RVR-0006348",
+      "system": "n64",
+      "year": 2000,
+      "versions": [
+        {
+          "name": "Blues Brothers 2000 (Europe) (En,Fr,De,Es,It,Nl)",
+          "hash": "31b4a8ed52b48e756b344c9f22736e50",
+          "serial": "NBPP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Blues Brothers 2000 (USA)",
+          "hash": "997fd8f79cd6f3cd1c1c1fd21e358717",
+          "serial": "NBPE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

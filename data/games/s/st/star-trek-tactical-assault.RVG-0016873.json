@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0016873",
+  "title": "Star Trek - Tactical Assault",
+  "releases": [
+    {
+      "id": "RVR-0017123",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Star Trek - Tactical Assault (Europe)",
+          "serial": "ATJP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Trek - Tactical Assault (USA)",
+          "serial": "ATJE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Star Trek - Tactical Assault (USA) (Video)",
+          "serial": "NTRJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

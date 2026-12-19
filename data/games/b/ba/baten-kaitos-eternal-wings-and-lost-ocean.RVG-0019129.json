@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019129",
+  "title": "Baten Kaitos - Eternal Wings and the Lost Ocean",
+  "releases": [
+    {
+      "id": "RVR-0019380",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Baten Kaitos - Eternal Wings and the Lost Ocean (Europe) (En,Fr,De,Es,It) (Disc 1)",
+          "serial": "DL-DOL-GKBP-0-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baten Kaitos - Eternal Wings and the Lost Ocean (Europe) (En,Fr,De,Es,It) (Disc 2)",
+          "serial": "DL-DOL-GKBP-1-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baten Kaitos - Eternal Wings and the Lost Ocean (USA) (Disc 1)",
+          "serial": "DL-DOL-GKBE-0-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baten Kaitos - Eternal Wings and the Lost Ocean (USA) (Disc 2)",
+          "serial": "DL-DOL-GKBE-1-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0015675",
+  "title": "Need for Speed - Undercover",
+  "releases": [
+    {
+      "id": "RVR-0015925",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Need for Speed - Undercover (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "CNDP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Undercover (Korea)",
+          "serial": "CNDK",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Undercover (USA) (En,Fr,De,Es,It,Nl)",
+          "serial": "CNDE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0040155",
+  "title": "Way of the Samurai",
+  "releases": [
+    {
+      "id": "RVR-0040819",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Way of the Samurai (Europe) (En,Fr,De)",
+          "serial": "SLES-50921",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Way of the Samurai (Korea)",
+          "serial": "SLPM-64527",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Way of the Samurai (USA)",
+          "serial": "SLUS-20407",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

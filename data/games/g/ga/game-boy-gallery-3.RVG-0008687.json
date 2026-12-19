@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0008687",
+  "title": "Game Boy Gallery 3",
+  "year": 1999,
+  "developer": "Nintendo",
+  "releases": [
+    {
+      "id": "RVR-0008891",
+      "system": "gbc",
+      "year": 1999,
+      "versions": [
+        {
+          "name": "Game Boy Gallery 3 (Australia) (SGB Enhanced) (GB Compatible)",
+          "hash": "809ec52e50279a174a4908e3ea46dcf6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Game Boy Gallery 3 (Japan) (SGB Enhanced) (GB Compatible)",
+          "hash": "1c7355ed58daf1ebcceea71ba5cbb694",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

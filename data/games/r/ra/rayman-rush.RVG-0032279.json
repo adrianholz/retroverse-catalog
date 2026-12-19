@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0032279",
+  "title": "Rayman Rush",
+  "releases": [
+    {
+      "id": "RVR-0032943",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Rayman Rush (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-03812",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman Rush (Korea)",
+          "serial": "SLPM-88503",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Rayman Rush (USA)",
+          "serial": "SLUS-01458",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

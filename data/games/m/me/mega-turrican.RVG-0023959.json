@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0023959",
+  "title": "Mega Turrican",
+  "year": 1994,
+  "developer": "Factor 5",
+  "releases": [
+    {
+      "id": "RVR-0024482",
+      "system": "megadrive",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Mega Turrican (Europe)",
+          "hash": "de3c63abb34a54d264f8d5ea1bcb40d9",
+          "serial": "T-93246-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Turrican (Japan) (En) (Proto)",
+          "hash": "5878569bf3a7efde76fc7120fb3299de",
+          "serial": "00000001-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Turrican (USA)",
+          "hash": "8d73db292f0f4c838e72086fb3d5896b",
+          "serial": "T-13086-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Mega Turrican (USA, Europe) (Virtual Console)",
+          "hash": "2a69cba305fc404f9e50b3ba1683d3a3",
+          "serial": "T-13086-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

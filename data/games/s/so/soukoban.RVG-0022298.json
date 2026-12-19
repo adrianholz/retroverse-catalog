@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0022298",
+  "title": "Soukoban",
+  "year": 1985,
+  "developer": "Thinking Rabbit",
+  "releases": [
+    {
+      "id": "RVR-0022551",
+      "system": "sg1000",
+      "year": 1985,
+      "versions": [
+        {
+          "name": "Soukoban (Japan, Australia) (Ja)",
+          "hash": "6cae3b6286041e742020aeb3cd2bdf52",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023690",
+      "system": "gamegear",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Soukoban (Japan) (En)",
+          "hash": "0a98b767910b054ca3c5263eba3bfbdc",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

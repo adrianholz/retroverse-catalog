@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0039615",
+  "title": "Superman Returns",
+  "releases": [
+    {
+      "id": "RVR-0040279",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Superman Returns (Europe)",
+          "serial": "SLES-53746",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Superman Returns (France)",
+          "serial": "SLES-54348",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Superman Returns (Germany)",
+          "serial": "SLES-54350",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Superman Returns (Italy)",
+          "serial": "SLES-54349",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Superman Returns (Korea)",
+          "serial": "SLKA-25367",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Superman Returns (Spain)",
+          "serial": "SLES-54351",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Superman Returns (USA)",
+          "serial": "SLUS-21434",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0038046",
+  "title": "PES 2009 - Pro Evolution Soccer",
+  "releases": [
+    {
+      "id": "RVR-0038710",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "PES 2009 - Pro Evolution Soccer (Europe) (En,Es,It,Pt)",
+          "serial": "SLES-55406",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2009 - Pro Evolution Soccer (Europe) (Fr,De)",
+          "serial": "SLES-55405",
+          "source": "libretro-database"
+        },
+        {
+          "name": "PES 2009 - Pro Evolution Soccer (USA) (En,Fr,Es,Pt)",
+          "serial": "SLUS-21821",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

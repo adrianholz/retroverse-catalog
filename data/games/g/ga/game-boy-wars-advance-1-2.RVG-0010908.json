@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010908",
+  "title": "Game Boy Wars Advance 1+2",
+  "year": 2004,
+  "developer": "Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0011142",
+      "system": "gba",
+      "year": 2004,
+      "versions": [
+        {
+          "name": "Game Boy Wars Advance 1+2 (Japan)",
+          "hash": "08d5c8e67cf1cdba2e55452c2e2414c1",
+          "serial": "BGWJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Game Boy Wars Advance 1+2 (Japan) (Virtual Console)",
+          "hash": "09fb223b7d964fe31b097574d54c3dd4",
+          "serial": "BGWJ",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

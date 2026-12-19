@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0037036",
+  "title": "Madden NFL 06",
+  "releases": [
+    {
+      "id": "RVR-0037700",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Madden NFL 06 (Europe)",
+          "serial": "SLES-53510",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 06 (Japan)",
+          "serial": "SLPM-66204",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 06 (USA)",
+          "serial": "SLUS-21213",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

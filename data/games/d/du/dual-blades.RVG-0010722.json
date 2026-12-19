@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0010722",
+  "title": "Dual Blades",
+  "year": 2002,
+  "developer": "Vivid Image",
+  "releases": [
+    {
+      "id": "RVR-0010953",
+      "system": "gba",
+      "year": 2002,
+      "versions": [
+        {
+          "name": "Dual Blades (Japan)",
+          "hash": "6f152b5eb5292f837b2d75b101ee9d55",
+          "serial": "AB9J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Dual Blades (USA)",
+          "hash": "efa8473a8125181965f08156c95cc6bb",
+          "serial": "AB9E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

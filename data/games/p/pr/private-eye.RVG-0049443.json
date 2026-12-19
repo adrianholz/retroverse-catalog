@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049443",
+  "title": "Private Eye",
+  "developer": "Activision",
+  "releases": [
+    {
+      "id": "RVR-0050148",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Private Eye (Europe)",
+          "hash": "1266b3fd632c981f3ef9bdbf9f86ce9a",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Private Eye (USA)",
+          "hash": "ef3a4f64b6494ba770862768caf04b86",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

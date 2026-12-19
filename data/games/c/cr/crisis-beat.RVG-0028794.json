@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028794",
+  "title": "Crisis Beat",
+  "releases": [
+    {
+      "id": "RVR-0029458",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Crisis Beat (Europe)",
+          "serial": "SLES-02793",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Crisis Beat (Japan)",
+          "serial": "SLPS-01430",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

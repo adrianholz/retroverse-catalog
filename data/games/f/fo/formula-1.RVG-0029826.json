@@ -1,0 +1,37 @@
+{
+  "id": "RVG-0029826",
+  "title": "Formula 1",
+  "releases": [
+    {
+      "id": "RVR-0030490",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Formula 1 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-00298",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula 1 (Europe) (En,Fr,De,Es,It) (Rev 1)",
+          "serial": "SLES-00298",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula 1 (Japan)",
+          "serial": "SIPS-60011",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula 1 (USA)",
+          "serial": "SCUS-94353",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Formula 1 (USA) (Rev 1)",
+          "serial": "SCUS-94353",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

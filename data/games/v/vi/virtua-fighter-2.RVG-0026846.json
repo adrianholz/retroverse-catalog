@@ -1,0 +1,47 @@
+{
+  "id": "RVG-0026846",
+  "title": "Virtua Fighter 2",
+  "releases": [
+    {
+      "id": "RVR-0027510",
+      "system": "saturn",
+      "versions": [
+        {
+          "name": "Virtua Fighter 2 (Europe) (Made in USA)",
+          "serial": "MK81014-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter 2 (Europe) (Rev A) (Made in USA)",
+          "serial": "MK81014-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter 2 (Japan) (Mihonban)",
+          "serial": "SGS-9079",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter 2 (Japan) (Rev B) (39B)",
+          "serial": "GS-9079",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter 2 (Japan) (Rev C) (42M)",
+          "serial": "GS-9146",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter 2 (Korea)",
+          "serial": "GS-9507J, MK-81014-08",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtua Fighter 2 (USA)",
+          "serial": "81014, 81606",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

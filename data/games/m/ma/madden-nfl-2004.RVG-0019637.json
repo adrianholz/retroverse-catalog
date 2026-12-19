@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0019637",
+  "title": "Madden NFL 2004",
+  "releases": [
+    {
+      "id": "RVR-0019888",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Madden NFL 2004 (Europe)",
+          "serial": "DL-DOL-GQXP-EUR, DL-DOL-GQXP-UKV",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 2004 (USA)",
+          "serial": "DL-DOL-GQXE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Madden NFL 2004 (USA) (Rev 1)",
+          "serial": "DL-DOL-GQXE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

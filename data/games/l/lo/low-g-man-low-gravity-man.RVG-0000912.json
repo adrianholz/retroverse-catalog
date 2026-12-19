@@ -1,0 +1,29 @@
+{
+  "id": "RVG-0000912",
+  "title": "Low G Man - The Low Gravity Man",
+  "year": 1990,
+  "releases": [
+    {
+      "id": "RVR-0000912",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Low G Man - The Low Gravity Man (Europe)",
+          "hash": "e105a6f8cf47e5bed1d254adf2a326ca",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Low G Man - The Low Gravity Man (USA)",
+          "hash": "34d59639a79fa576e2e7d86593261fe4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Low G Man - The Low Gravity Man (USA) (Sample)",
+          "hash": "8d630003b5e185ade5734bd7aa1c2bfe",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

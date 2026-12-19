@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0015424",
+  "title": "Monster House",
+  "releases": [
+    {
+      "id": "RVR-0015674",
+      "system": "nds",
+      "versions": [
+        {
+          "name": "Monster House (Europe) (En,Fr,De,Es,It,Sv,Da)",
+          "serial": "AM8X",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster House (Japan)",
+          "serial": "AM8J",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster House (USA) (En,Fr)",
+          "serial": "AM8E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Monster House (United Kingdom)",
+          "serial": "AM8P",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

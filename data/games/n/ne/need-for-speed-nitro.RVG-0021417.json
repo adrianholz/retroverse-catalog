@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0021417",
+  "title": "Need for Speed - Nitro",
+  "releases": [
+    {
+      "id": "RVR-0021668",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Need for Speed - Nitro (Europe) (En,Fr,De,Es,It,Nl)",
+          "serial": "RVL-R7XP-EUR-B0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Nitro (Japan)",
+          "serial": "RVL-R7XJ-JPN-B1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Need for Speed - Nitro (USA) (En,Fr,Es)",
+          "serial": "RVL-R7XE-USA-B0",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0023494",
+  "title": "Atomic Runner",
+  "year": 1992,
+  "developer": "Data East",
+  "releases": [
+    {
+      "id": "RVR-0023921",
+      "system": "megadrive",
+      "year": 1992,
+      "versions": [
+        {
+          "name": "Atomic Runner (Europe)",
+          "hash": "b953ab20d7bd508bd15d369339c67256",
+          "serial": "MK1140-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Atomic Runner (USA)",
+          "hash": "6ddf32102f20c6f91b0d97bb5da5caad",
+          "serial": "T-13073-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

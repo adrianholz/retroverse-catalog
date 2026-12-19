@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042166",
+  "title": "The Sims 3",
+  "releases": [
+    {
+      "id": "RVR-0042830",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Sims 3, The (Europe, Australia) (En,Fr,De,Es,It,Nl,Pl,Ru)",
+          "serial": "BLES-01016",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sims 3, The (Japan)",
+          "serial": "BLJM-60399",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Sims 3, The (USA) (En,Fr,De,Es,It,Nl,Pl,Ru)",
+          "serial": "BLUS-30609, BLUS-30609GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

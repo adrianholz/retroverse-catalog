@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000739",
+  "title": "The Incredible Crash Dummies",
+  "year": 1994,
+  "developer": "Software Creations",
+  "releases": [
+    {
+      "id": "RVR-0000739",
+      "system": "nes",
+      "year": 1994,
+      "versions": [
+        {
+          "name": "Incredible Crash Dummies, The (Europe)",
+          "hash": "f82bf7439cba1b7a987cdb695da47000",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Incredible Crash Dummies, The (USA)",
+          "hash": "b9c932f97c2f17034dfa29ff73accbef",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

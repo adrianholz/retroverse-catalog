@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0047358",
+  "title": "Ninja Gaiden 3",
+  "releases": [
+    {
+      "id": "RVR-0048022",
+      "system": "xbox360",
+      "versions": [
+        {
+          "name": "Ninja Gaiden 3 (Europe)",
+          "serial": "KV-2004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Gaiden 3 (Japan)",
+          "serial": "KV-2004",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Gaiden 3 (USA)",
+          "serial": "KV-2004",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

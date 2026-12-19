@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0025503",
+  "title": "Puggsy",
+  "releases": [
+    {
+      "id": "RVR-0026167",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Puggsy (Europe)",
+          "serial": "T-113035-50",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Puggsy (USA)",
+          "serial": "T-113035",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001989",
+  "title": "Brony Blaster",
+  "releases": [
+    {
+      "id": "RVR-0001989",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Brony Blaster (World) (Proto 1) (Aftermarket) (Unl)",
+          "hash": "5178ff7b83f57ebdfa868a6e135e0678",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Brony Blaster (World) (Proto 2) (NESWorld) (Aftermarket) (Unl)",
+          "hash": "b8c0e2204d76d3c1ed732e1f3af1e3cb",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

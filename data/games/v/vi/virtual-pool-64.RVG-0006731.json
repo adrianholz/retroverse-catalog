@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0006731",
+  "title": "Virtual Pool 64",
+  "year": 1998,
+  "developer": "Celeris",
+  "releases": [
+    {
+      "id": "RVR-0006778",
+      "system": "n64",
+      "year": 1998,
+      "versions": [
+        {
+          "name": "Virtual Pool 64 (Europe)",
+          "hash": "ab68fb43f012c1a45af1dbcc8e8c109c",
+          "serial": "NVRP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtual Pool 64 (USA)",
+          "hash": "6d3db67319da339df4b68ad0084904d5",
+          "serial": "NVRE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Virtual Pool 64 (USA) (LodgeNet)",
+          "hash": "8e7d473161cb685909bc762a32aa850d",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

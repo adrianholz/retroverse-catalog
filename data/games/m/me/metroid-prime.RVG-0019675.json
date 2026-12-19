@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0019675",
+  "title": "Metroid Prime",
+  "releases": [
+    {
+      "id": "RVR-0019926",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Metroid Prime (Europe) (En,Fr,De,Es,It)",
+          "serial": "DL-DOL-GM8P-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid Prime (Japan)",
+          "serial": "DL-DOL-GM8J-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid Prime (Korea)",
+          "serial": "DL-DOL-GM8E-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid Prime (USA)",
+          "serial": "DL-DOL-GM8E-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid Prime (USA) (Rev 2)",
+          "serial": "DL-DOL-GM8E-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Metroid Prime (USA, Canada) (Rev 1)",
+          "serial": "DL-DOL-GM8E-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

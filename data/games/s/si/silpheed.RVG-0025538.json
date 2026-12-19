@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0025538",
+  "title": "Silpheed",
+  "releases": [
+    {
+      "id": "RVR-0026202",
+      "system": "segacd",
+      "versions": [
+        {
+          "name": "Silpheed (Europe)",
+          "serial": "4423",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silpheed (Japan)",
+          "serial": "T-45054",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Silpheed (USA)",
+          "serial": "4423",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

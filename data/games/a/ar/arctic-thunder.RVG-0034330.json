@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0034330",
+  "title": "Arctic Thunder",
+  "releases": [
+    {
+      "id": "RVR-0034994",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Arctic Thunder (Europe) (En,Fr,De)",
+          "serial": "SLES-50274",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Arctic Thunder (USA)",
+          "serial": "SLUS-20217",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

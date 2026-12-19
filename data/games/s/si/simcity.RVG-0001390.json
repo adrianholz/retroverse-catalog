@@ -1,0 +1,51 @@
+{
+  "id": "RVG-0001390",
+  "title": "SimCity",
+  "year": 1991,
+  "developer": "Maxis Software",
+  "releases": [
+    {
+      "id": "RVR-0001390",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "SimCity (USA) (Proto)",
+          "hash": "096a257ca8dcd7dd981f46fcb8d269bc",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0005204",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "SimCity (Europe)",
+          "hash": "13cc9509758072502ecd8721f5f09fcb",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimCity (France)",
+          "hash": "2f1c1a70f2268b4c37e2a095a9be0058",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimCity (Germany)",
+          "hash": "d0142f63a3dee58f97c21d939b6dbd60",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimCity (Japan)",
+          "hash": "fbb0966e5f977af9e3f475c3da667526",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SimCity (USA)",
+          "hash": "23715fc7ef700b3999384d5be20f4db5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

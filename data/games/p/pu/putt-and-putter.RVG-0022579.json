@@ -1,0 +1,36 @@
+{
+  "id": "RVG-0022579",
+  "title": "Putt & Putter",
+  "year": 1991,
+  "developer": "Sims",
+  "releases": [
+    {
+      "id": "RVR-0022845",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Putt & Putter (Europe, Brazil) (En)",
+          "hash": "c13dab68a85fef5ba28ae0f5ba4fd05f",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0023632",
+      "system": "gamegear",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Putt & Putter (Japan, Korea) (En)",
+          "hash": "1ebb46ce09cc88c6ddb62f6318e958a4",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Putt & Putter (USA, Europe, Brazil) (En)",
+          "hash": "61c0b40329f89007ab44cc5eb29addfd",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

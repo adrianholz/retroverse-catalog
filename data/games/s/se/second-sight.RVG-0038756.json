@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0038756",
+  "title": "Second Sight",
+  "releases": [
+    {
+      "id": "RVR-0039420",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Second Sight (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-52670",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Second Sight (USA)",
+          "serial": "SLUS-21033",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

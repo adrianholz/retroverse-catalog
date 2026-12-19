@@ -1,0 +1,44 @@
+{
+  "id": "RVG-0004002",
+  "title": "Donald in Maui Mallard",
+  "year": 1995,
+  "developer": "Disney Interactive",
+  "releases": [
+    {
+      "id": "RVR-0004025",
+      "system": "snes",
+      "versions": [
+        {
+          "name": "Donald in Maui Mallard (Europe)",
+          "hash": "dc886eda4c45ae4c7fde88e2b4b8cfc1",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0024130",
+      "system": "megadrive",
+      "year": 1995,
+      "versions": [
+        {
+          "name": "Donald in Maui Mallard (Brazil) (En)",
+          "hash": "f8e870b82457981b9a659792717be43f",
+          "serial": "T-239016-00",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donald in Maui Mallard (Europe) (Rev A)",
+          "hash": "989ae9c548dbf6ce7243fc27619b67cb",
+          "serial": "MK-1192-01",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Donald in Maui Mallard (USA) (Sega Channel)",
+          "hash": "7a17da2e87bbe67eb9b8359ce99fd14e",
+          "serial": "T-239016-00",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

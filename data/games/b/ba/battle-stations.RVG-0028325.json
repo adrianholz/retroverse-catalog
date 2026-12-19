@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0028325",
+  "title": "Battle Stations",
+  "releases": [
+    {
+      "id": "RVR-0028989",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Battle Stations (Europe) (En,Fr,De)",
+          "serial": "SLES-00662",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Battle Stations (USA)",
+          "serial": "SLUS-00456",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

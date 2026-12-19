@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000132",
+  "title": "Baseball Simulator 1.000",
+  "year": 1990,
+  "developer": "Culture Brain",
+  "releases": [
+    {
+      "id": "RVR-0000132",
+      "system": "nes",
+      "year": 1990,
+      "versions": [
+        {
+          "name": "Baseball Simulator 1.000 (USA)",
+          "hash": "d474ca3fe3ceb6d1025a1260da313223",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Baseball Simulator 1.000 (USA) (Virtual Console)",
+          "hash": "0e2b7f9ee2bf1278b447438f0236f9e3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

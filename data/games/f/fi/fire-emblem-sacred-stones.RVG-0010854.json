@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0010854",
+  "title": "Fire Emblem - The Sacred Stones",
+  "year": 2005,
+  "developer": "Intelligent Systems",
+  "releases": [
+    {
+      "id": "RVR-0011087",
+      "system": "gba",
+      "year": 2005,
+      "versions": [
+        {
+          "name": "Fire Emblem - The Sacred Stones (Europe) (En,Fr,De,Es,It)",
+          "hash": "8f0dad780f01ce002331693f4733f27e",
+          "serial": "BE8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fire Emblem - The Sacred Stones (Europe) (En,Fr,De,Es,It) (Virtual Console)",
+          "hash": "e80a4cbcfdf598b7efcf80be26c55f56",
+          "serial": "BE8P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fire Emblem - The Sacred Stones (USA) (Virtual Console)",
+          "hash": "84c0b60d9fb6c9d94e057a0f67c31cf6",
+          "serial": "BE8E",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Fire Emblem - The Sacred Stones (USA, Australia)",
+          "hash": "005531fef9efbb642095fb8f64645236",
+          "serial": "BE8E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

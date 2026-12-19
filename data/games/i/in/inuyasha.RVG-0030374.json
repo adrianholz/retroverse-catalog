@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0030374",
+  "title": "Inuyasha",
+  "releases": [
+    {
+      "id": "RVR-0031038",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Inuyasha (Japan)",
+          "serial": "SLPS-03374",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Inuyasha (Japan) (Rev 1)",
+          "serial": "SLPS-03374",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Inuyasha (Japan) (Shokai Seisanban)",
+          "serial": "SLPS-03361",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

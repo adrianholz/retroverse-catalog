@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0042509",
+  "title": "Warhammer 40,000 - Space Marine",
+  "releases": [
+    {
+      "id": "RVR-0043173",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Warhammer 40,000 - Space Marine (Europe) (En,Fr,De,Es,It,Nl,Pl,Ru)",
+          "serial": "BLES-01347, BLES-013472",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warhammer 40,000 - Space Marine (Japan)",
+          "serial": "BLJM-60392",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Warhammer 40,000 - Space Marine (USA) (En,Fr,De,Es,It,Nl,Pl,Ru)",
+          "serial": "BLUS-30432",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0036700",
+  "title": "Kessen",
+  "releases": [
+    {
+      "id": "RVR-0037364",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Kessen (Europe)",
+          "serial": "SLES-50018",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kessen (France)",
+          "serial": "SLES-50019",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kessen (Germany)",
+          "serial": "SLES-50020",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kessen (Japan) (v1.50)",
+          "serial": "SLPM-65001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kessen (Japan) (v2.10)",
+          "serial": "SLPM-65030, SLPM-65753, SLPM-74401",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Kessen (USA)",
+          "serial": "SLUS-20098",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

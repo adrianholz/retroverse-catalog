@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0021480",
+  "title": "Ninja Reflex",
+  "releases": [
+    {
+      "id": "RVR-0021731",
+      "system": "wii",
+      "versions": [
+        {
+          "name": "Ninja Reflex (Europe, Australia) (En,Fr,De,Es,It)",
+          "serial": "RVL-RNZP-AUS, RVL-RNZP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Reflex (Japan)",
+          "serial": "RVL-RNZJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Reflex (Korea)",
+          "serial": "RVL-RNZK-KOR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Ninja Reflex (USA) (En,Fr,Es)",
+          "serial": "RVL-RNZE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

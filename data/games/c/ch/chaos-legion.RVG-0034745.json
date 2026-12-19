@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0034745",
+  "title": "Chaos Legion",
+  "releases": [
+    {
+      "id": "RVR-0035409",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Chaos Legion (Europe) (En,Fr,De,Es,It)",
+          "serial": "SLES-51553",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chaos Legion (Japan) (En,Ja)",
+          "serial": "SLPM-65249",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chaos Legion (Korea)",
+          "serial": "SLKA-25026",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chaos Legion (USA) (En,Ja,Fr,Es)",
+          "serial": "SLUS-20695",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

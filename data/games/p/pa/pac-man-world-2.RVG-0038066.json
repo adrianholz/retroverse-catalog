@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0038066",
+  "title": "Pac-Man World 2",
+  "releases": [
+    {
+      "id": "RVR-0038730",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "Pac-Man World 2 (Europe) (En,Fr,De,Es,It)",
+          "serial": "SCES-50888",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man World 2 (Japan, Asia)",
+          "serial": "SCPS-55038, SLPS-25141",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man World 2 (USA) (v1.00)",
+          "serial": "SLUS-20224",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pac-Man World 2 (USA) (v2.00)",
+          "serial": "SLUS-20224GH, SLUS-20224P3",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

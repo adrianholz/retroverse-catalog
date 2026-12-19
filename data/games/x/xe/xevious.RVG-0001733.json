@@ -1,0 +1,34 @@
+{
+  "id": "RVG-0001733",
+  "title": "Xevious",
+  "year": 1984,
+  "releases": [
+    {
+      "id": "RVR-0001733",
+      "system": "nes",
+      "year": 1984,
+      "versions": [
+        {
+          "name": "Xevious (Europe)",
+          "hash": "c992bd209a931d79f3e1ece5a13ac759",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xevious (Japan) (En)",
+          "hash": "8df1706c635f745a10d051e6063b310f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xevious (Japan) (En) (Rev 1)",
+          "hash": "5729506cd87f3abf093c44dd6b5a6619",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Xevious (World) (Namcot Collection, Namco Museum Archives Vol 1)",
+          "hash": "04c1cf84a3b9fbb012cd34e331b4cfac",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

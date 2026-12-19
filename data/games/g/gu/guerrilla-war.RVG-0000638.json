@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0000638",
+  "title": "Guerrilla War",
+  "year": 1989,
+  "developer": "SNK",
+  "releases": [
+    {
+      "id": "RVR-0000638",
+      "system": "nes",
+      "year": 1989,
+      "versions": [
+        {
+          "name": "Guerrilla War (Europe)",
+          "hash": "3850ae940d87632d62393d30951e900e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Guerrilla War (USA)",
+          "hash": "8b71e0a0662bd476a08635fcad1629a5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

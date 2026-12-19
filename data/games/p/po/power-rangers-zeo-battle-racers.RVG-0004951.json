@@ -1,0 +1,24 @@
+{
+  "id": "RVG-0004951",
+  "title": "Power Rangers Zeo - Battle Racers",
+  "year": 1996,
+  "releases": [
+    {
+      "id": "RVR-0004984",
+      "system": "snes",
+      "year": 1996,
+      "versions": [
+        {
+          "name": "Power Rangers Zeo - Battle Racers (Europe)",
+          "hash": "e19ba660e4d6c744234137a6faaa0cda",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Power Rangers Zeo - Battle Racers (USA)",
+          "hash": "1b92a6e65433de62272d32aa3cf28e52",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

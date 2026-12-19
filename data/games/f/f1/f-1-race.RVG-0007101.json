@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0007101",
+  "title": "F-1 Race",
+  "releases": [
+    {
+      "id": "RVR-0007192",
+      "system": "gb",
+      "versions": [
+        {
+          "name": "F-1 Race (World)",
+          "hash": "3ad6a2e9c2872cd8f92d86e18332262c",
+          "source": "libretro-database"
+        },
+        {
+          "name": "F-1 Race (World) (Rev 1)",
+          "hash": "8ac5c061641b2a8b4c44b46ef693aeef",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

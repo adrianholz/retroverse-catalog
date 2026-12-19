@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0041486",
+  "title": "Major League Baseball 2K11",
+  "releases": [
+    {
+      "id": "RVR-0042150",
+      "system": "ps3",
+      "versions": [
+        {
+          "name": "Major League Baseball 2K11 (Europe)",
+          "serial": "BLES-01321",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Major League Baseball 2K11 (Japan)",
+          "serial": "BLJS-10112",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Major League Baseball 2K11 (USA)",
+          "serial": "BLUS-30719",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

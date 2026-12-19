@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0004210",
+  "title": "Gdleen",
+  "year": 1991,
+  "developer": "Jorudan",
+  "releases": [
+    {
+      "id": "RVR-0004234",
+      "system": "snes",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Gdleen (Japan)",
+          "hash": "8ceb98c7faa02fe0e254dc11689c32d6",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Gdleen (Japan) (Rev 1)",
+          "hash": "06c360e481287d9b79b2abc9fc7fa713",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

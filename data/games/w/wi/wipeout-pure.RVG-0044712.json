@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0044712",
+  "title": "Wipeout Pure",
+  "releases": [
+    {
+      "id": "RVR-0045376",
+      "system": "psp",
+      "versions": [
+        {
+          "name": "Wipeout Pure (Asia) (En,Ja)",
+          "serial": "UCAS-40012",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wipeout Pure (Europe) (En,Fr,De,Es,It)",
+          "serial": "UCES-00001",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wipeout Pure (Japan) (En,Ja)",
+          "serial": "UCJS-10007",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wipeout Pure (Korea)",
+          "serial": "UCKS-45008",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wipeout Pure (USA) (En,Fr,Es) (v1.04)",
+          "serial": "UCUS-98612",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wipeout Pure (USA) (En,Fr,Es) (v2.00)",
+          "serial": "UCUS-98612GH",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

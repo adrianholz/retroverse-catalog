@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0035366",
+  "title": "DreamWorks Kung Fu Panda",
+  "releases": [
+    {
+      "id": "RVR-0036030",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "DreamWorks Kung Fu Panda (Europe) (De,Es)",
+          "serial": "SLES-55236",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Kung Fu Panda (Europe, Australia) (En,Fr,Nl)",
+          "serial": "SLES-55031",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Kung Fu Panda (Italy) (En,It)",
+          "serial": "SLES-55235",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Kung Fu Panda (Korea)",
+          "serial": "SLKA-25436",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Kung Fu Panda (Sweden)",
+          "serial": "SLES-55234",
+          "source": "libretro-database"
+        },
+        {
+          "name": "DreamWorks Kung Fu Panda (USA)",
+          "serial": "SLUS-21757",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0011632",
+  "title": "Pokemon Mystery Dungeon - Red Rescue Team",
+  "year": 2006,
+  "developer": "Chunsoft",
+  "releases": [
+    {
+      "id": "RVR-0011874",
+      "system": "gba",
+      "year": 2006,
+      "versions": [
+        {
+          "name": "Pokemon Mystery Dungeon - Red Rescue Team (Europe) (En,Fr,De,Es,It)",
+          "hash": "9837da1fdfe900c52f2109d9718d4e85",
+          "serial": "B24P",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Pokemon Mystery Dungeon - Red Rescue Team (USA, Australia)",
+          "hash": "2100cf6f17e12cd34f1513647dfa506b",
+          "serial": "B24E",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

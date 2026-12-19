@@ -1,0 +1,32 @@
+{
+  "id": "RVG-0019983",
+  "title": "Tetris Worlds",
+  "releases": [
+    {
+      "id": "RVR-0020234",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Tetris Worlds (Europe) (En,Fr,De)",
+          "serial": "DL-DOL-GTRP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris Worlds (Japan)",
+          "serial": "DL-DOL-GTRJ-JPN",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris Worlds (USA)",
+          "serial": "DL-DOL-GTRE-USA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Tetris Worlds (USA) (Rev 1)",
+          "serial": "DL-DOL-GTRE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

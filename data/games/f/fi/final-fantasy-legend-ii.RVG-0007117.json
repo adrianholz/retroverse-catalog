@@ -1,0 +1,25 @@
+{
+  "id": "RVG-0007117",
+  "title": "Final Fantasy Legend II",
+  "year": 1991,
+  "developer": "Square",
+  "releases": [
+    {
+      "id": "RVR-0007214",
+      "system": "gb",
+      "year": 1991,
+      "versions": [
+        {
+          "name": "Final Fantasy Legend II (USA)",
+          "hash": "2bb0df1b672253aaa5f9caf9aab78224",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Final Fantasy Legend II (World) (Collection of SaGa)",
+          "hash": "72f7848571d4048d95ef2063a856d820",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

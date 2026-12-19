@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0019183",
+  "title": "Call of Duty 2 - Big Red One",
+  "releases": [
+    {
+      "id": "RVR-0019434",
+      "system": "gc",
+      "versions": [
+        {
+          "name": "Call of Duty 2 - Big Red One (Europe)",
+          "serial": "DL-DOL-GQCP-EUR",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 2 - Big Red One (France)",
+          "serial": "DL-DOL-GQCF-FRA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 2 - Big Red One (Germany)",
+          "serial": "DL-DOL-GQCD-NOE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 2 - Big Red One (Italy)",
+          "serial": "DL-DOL-GQCI-ITA",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 2 - Big Red One (Spain)",
+          "serial": "DL-DOL-GQCS-ESP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Call of Duty 2 - Big Red One (USA)",
+          "serial": "DL-DOL-GQCE-USA",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

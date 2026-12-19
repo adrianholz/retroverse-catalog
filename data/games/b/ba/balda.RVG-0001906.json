@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0001906",
+  "title": "Balda",
+  "releases": [
+    {
+      "id": "RVR-0001906",
+      "system": "nes",
+      "versions": [
+        {
+          "name": "Balda (Russia) (Subor Keyboard) (Unl)",
+          "hash": "1e5288debd49da2fca38c3d5caf6dd1e",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Balda (Russia) (Unl)",
+          "hash": "d72ff021fa50470c2380e121a36a97e6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0012062",
+  "title": "Top Gear GT Championship",
+  "year": 2001,
+  "developer": "Vision Works",
+  "releases": [
+    {
+      "id": "RVR-0012312",
+      "system": "gba",
+      "year": 2001,
+      "versions": [
+        {
+          "name": "Top Gear GT Championship (Europe)",
+          "hash": "d2937931c759f1d3f9a4c7f49dca7261",
+          "serial": "ATCP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Top Gear GT Championship (USA)",
+          "hash": "ad0952bfb34dfedb56b1a009ea1656de",
+          "serial": "ATCE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0003408",
+  "title": "Famicom Mukashibanashi - Shin Onigashima - Zenpen",
+  "year": 1987,
+  "developer": "Pax Softnica",
+  "releases": [
+    {
+      "id": "RVR-0003412",
+      "system": "fds",
+      "year": 1987,
+      "versions": [
+        {
+          "name": "Famicom Mukashibanashi - Shin Onigashima - Zenpen (Japan) (DV 1)",
+          "hash": "3fec4814765cf83cae9c9f6dde37874e",
+          "serial": "ON1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Famicom Mukashibanashi - Shin Onigashima - Zenpen (Japan) (DV 2, 3) (Disk Writer)",
+          "hash": "efebcb43329b1818035ff5ebdc347793",
+          "serial": "ON1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Famicom Mukashibanashi - Shin Onigashima - Zenpen (Japan) (DV 3) (3DS Virtual Console)",
+          "hash": "d20245ab0adf0979641a119172c40ab0",
+          "serial": "ON1",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Famicom Mukashibanashi - Shin Onigashima - Zenpen (Japan) (DV 3) (Wii and Wii U Virtual Console)",
+          "hash": "53621b34043e04f965c72142c74318fd",
+          "serial": "ON1",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0022362",
+  "title": "Assault City",
+  "developer": "Sanritsu Denki",
+  "releases": [
+    {
+      "id": "RVR-0022618",
+      "system": "mastersystem",
+      "versions": [
+        {
+          "name": "Assault City (Europe) (Joypad)",
+          "hash": "b13632f6e0e0b495aae726aec9ba66d0",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Assault City (Europe, Brazil) (En) (Light Phaser)",
+          "hash": "4354119b151d9129d31918865db9b1c9",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

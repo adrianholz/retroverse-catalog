@@ -1,0 +1,27 @@
+{
+  "id": "RVG-0033754",
+  "title": "Vanishing Point",
+  "releases": [
+    {
+      "id": "RVR-0034418",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Vanishing Point (Europe) (En,Fr,De,Es)",
+          "serial": "SLES-02534",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vanishing Point (Italy)",
+          "serial": "SLES-02796",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Vanishing Point (USA)",
+          "serial": "SLUS-01109",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

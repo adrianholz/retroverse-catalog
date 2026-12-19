@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0052428",
+  "title": "Victory",
+  "developer": "Exidy",
+  "releases": [
+    {
+      "id": "RVR-0053283",
+      "system": "colecovision",
+      "versions": [
+        {
+          "name": "Victory (Europe)",
+          "hash": "a31facd8adc1134942d9f4102dd3fa9f",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Victory (USA)",
+          "hash": "200aa603996bfd2734e353098ebe8dd5",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

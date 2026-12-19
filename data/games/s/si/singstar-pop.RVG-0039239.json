@@ -1,0 +1,42 @@
+{
+  "id": "RVG-0039239",
+  "title": "SingStar Pop",
+  "releases": [
+    {
+      "id": "RVR-0039903",
+      "system": "ps2",
+      "versions": [
+        {
+          "name": "SingStar Pop (Australia)",
+          "serial": "SCES-53183/ANZ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar Pop (Europe)",
+          "serial": "SCES-53178",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar Pop (France)",
+          "serial": "SCES-53179",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar Pop (Spain)",
+          "serial": "SCES-53182",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar Pop (UAE)",
+          "serial": "SCES-53565",
+          "source": "libretro-database"
+        },
+        {
+          "name": "SingStar Pop (USA)",
+          "serial": "SCUS-97580, SCUS-97591",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

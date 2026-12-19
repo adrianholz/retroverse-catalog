@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033731",
+  "title": "VIP Demo",
+  "releases": [
+    {
+      "id": "RVR-0034395",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "VIP Demo (Europe, Australia)",
+          "serial": "SCES-00236",
+          "source": "libretro-database"
+        },
+        {
+          "name": "VIP Demo (Germany)",
+          "serial": "SCES-00237",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

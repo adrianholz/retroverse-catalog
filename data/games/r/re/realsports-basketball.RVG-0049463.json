@@ -1,0 +1,41 @@
+{
+  "id": "RVG-0049463",
+  "title": "RealSports Basketball",
+  "year": 1982,
+  "developer": "Atari",
+  "releases": [
+    {
+      "id": "RVR-0050169",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "RealSports Basketball (Europe) (Proto)",
+          "hash": "8a183b6357987db5170c5cf9f4a113e5",
+          "source": "libretro-database"
+        }
+      ]
+    },
+    {
+      "id": "RVR-0050494",
+      "system": "atari5200",
+      "year": 1982,
+      "versions": [
+        {
+          "name": "RealSports Basketball (USA) (Proto) (1982-11-05)",
+          "hash": "a71bfb11676a4e4694af66e311721a1b",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RealSports Basketball (USA) (Proto) (1983-10-31)",
+          "hash": "cfd05f2a0ea1068718d1149dbd1f19fa",
+          "source": "libretro-database"
+        },
+        {
+          "name": "RealSports Basketball (USA) (Proto) (1983-12-16)",
+          "hash": "e056001d304db597bdd21b2968fcc3e6",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

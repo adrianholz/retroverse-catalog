@@ -1,0 +1,22 @@
+{
+  "id": "RVG-0033905",
+  "title": "Wing Over",
+  "releases": [
+    {
+      "id": "RVR-0034569",
+      "system": "psx",
+      "versions": [
+        {
+          "name": "Wing Over (Europe)",
+          "serial": "SLES-00540",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Wing Over (Japan)",
+          "serial": "SLPS-00598",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

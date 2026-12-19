@@ -1,0 +1,23 @@
+{
+  "id": "RVG-0049670",
+  "title": "Winter Games",
+  "developer": "Action Graphics",
+  "releases": [
+    {
+      "id": "RVR-0050378",
+      "system": "atari2600",
+      "versions": [
+        {
+          "name": "Winter Games (Australia)",
+          "hash": "8c36ed2352801031516695d1eeefe617",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Winter Games (USA)",
+          "hash": "83fafd7bd12e3335166c6314b3bde528",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}

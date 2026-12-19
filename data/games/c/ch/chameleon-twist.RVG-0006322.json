@@ -1,0 +1,39 @@
+{
+  "id": "RVG-0006322",
+  "title": "Chameleon Twist",
+  "year": 1997,
+  "developer": "Japan System Supply",
+  "releases": [
+    {
+      "id": "RVR-0006368",
+      "system": "n64",
+      "year": 1997,
+      "versions": [
+        {
+          "name": "Chameleon Twist (Europe)",
+          "hash": "1cd90b13b7fd6afdcb838f801d807826",
+          "serial": "NCTP",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chameleon Twist (Japan)",
+          "hash": "c0eb519122d63a944a122437ec1b98ee",
+          "serial": "NCTJ",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chameleon Twist (USA)",
+          "hash": "397be52d4fb7df1e26c6275e05425571",
+          "serial": "NCTE",
+          "source": "libretro-database"
+        },
+        {
+          "name": "Chameleon Twist (USA) (Rev 1)",
+          "hash": "d8a88acfcd89df7a59d9a1b050fda740",
+          "serial": "NCTE",
+          "source": "libretro-database"
+        }
+      ]
+    }
+  ]
+}
